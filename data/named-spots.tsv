@@ -1,0 +1,51 @@
+name	playfield	x z	respawn_s	source
+Amok Baraton	4872	1130.9 2114.6		capture
+Brisk Dryad	4872	1056.7 2633.9		capture
+Cimi-El	4872	1434.2 2406.4		capture
+Force Recon Commander 191	670	1085.5 2771.1		capture
+Heckler of Elements	4872	1272.4 2298.8		capture
+Heckler of Harmony	4872	1270.4 2271.3		capture
+High Commander Fredrickson	551	2606.2 3646.2		capture
+Hwall	4310	900.8 1560.0		capture
+Julia DeSilva	6013	437.6 710.2		capture
+OT Special Forces	610	2048.6 661.7		capture
+Sizzling Synaptid	4873	2160.0 1530.4		capture
+Babyface	625	3462.5 550.9		capture
+Bileswarm Worker	625	3597.0 517.7		capture
+Cyborg Aggressor	625	4285.1 802.5		capture
+Cyborg Constructor	625	4306.2 771.7		capture
+Drill Surgeon	625	3181.5 557.1		capture
+Fearplanter	625	3253.0 496.8		capture
+Black Hat	600	3584.1 1085.5		capture
+Crypto Cracker	600	3581.2 1043.5		capture
+Minibronto	647	1050.9 1879.6		capture
+Nanobot Hacker	600	3559.1 1048.9		capture
+Omni-Pol Elite Guard	700	619.3 468.3		capture
+Anun Slicer	505	2138.7 2803.9		capture
+Supply Master Smug	551	2880 3560	10800	documented
+High Commander Fredrickson	551	2600 3644	21600	documented
+Stella Barnes	540	448 286		documented
+Commander Jocasta	1833		18000	documented
+Neleb the Deranged	1933		1200	documented
+Clawfinger Forefather	1862		1500	documented
+Prototype Inferno	1833		1200	documented
+Unionist Agitator Scarpese	760		900	documented
+Unredeemed Vanya	4628		7200	documented
+Xark the Battletoad	4605		7200	documented
+Razor the Battletoad	4605		7200	documented
+Aries	4328	149 281	21600	documented
+Leo	4328	149 281	21600	documented
+Virgo	4328	149 281	21600	documented
+Aquarius	4328	478 147	21600	documented
+Cancer	4328	478 147	21600	documented
+Gemini	4328	478 147	21600	documented
+Libra	4328	389 254	21600	documented
+Pisces	4328	389 254	21600	documented
+Taurus	4328	389 254	21600	documented
+Capricorn	4328	400 386	21600	documented
+Sagittarius	4328	400 386	21600	documented
+Scorpio	4328	400 386	21600	documented
+Escaped Gargantula	685		65400	documented
+Clan Modified A-4000	505		65400	documented
+The Night Heart	4330		21600	documented
+Central Hellion Fanatic	620		10800	documented

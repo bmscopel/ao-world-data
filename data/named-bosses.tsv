@@ -1,0 +1,101 @@
+names	playfields	coords	level	family	respawn_s	source
+Medusa Dyna Boss	750	1450 620	145	medusa	1200	documented
+Tentacle Mutant Dyna Boss	750	270 3345	145	tentacle mutant	1200	documented
+Mutant Dyna Boss	750	1970 2130	150	mutant	1200	documented
+Ninja-droid Dyna Boss	750	1390 1730	155	ninja droid	1200	documented
+Wounded Predator/Limping Predator/Howling Predator/Pained Predator	4540,4541,4544	745 953;861 1919	75	predator	1200	documented
+Ossuz/Zias/Tdecin/Athlar	4541,4543	966 777;490 1510	85	hiathlin	1200	documented
+Ichiachich/Tuaninnik/Suininnik/Aniuchach/Inicha	4540,4541,4544	556 640;855 2448	115	mortiig	1200	documented
+Asperous Imp/Disturbing Imp/Screeching Imp/Cacophonous Imp	4541,4544	634 1383;1164 1567	115	imp	1200	documented
+Swirling Eremite/Bending Eremite/Coiling Eremite	4540	1931 1070	85	eremite	1200	documented
+Waning Soul/Comatosed Soul/Lost Soul	4540,4543	1434 939;656 884	80	spirit	1200	documented
+Limber Dryad/Brutish Dryad	4540,4541	1226 1302;696 914	75	dryad	1200	documented
+Catervauling Minx/Howling Minx	4541,4544	930 1480;1164 1567	115	minx	1200	documented
+Sadistic Soul Dredge	4543,4540	701 940;1548 1008	85	soul dredge	1200	documented
+Ardent Pi Shere	4541	930 1480	70	kuir	1200	documented
+Laki/Keppur/Vinstur	4880	1077 803;1058 410;1130 618	120-130	beit	1200	documented
+Boggy Girder/Dirty Girder/Sloughy Girder/Quaggy Girder	4880	1395 335;1521 164	120-130	girder	1200	documented
+Bending Eremite/Coiling Eremite/Crinkling Eremite/Swirling Eremite/Twirling Eremite	4880	985 993;971 1064;852 1018;467 653	130	eremite	1200	documented
+Beefy Spider/Gross Spider/Heavy Spider/Obese Spider	4880	1339 1018;1377 1077;1386 1030;1397 1055	130	spider	1200	documented
+Nebamun/Webensenu/Nabur/Sa-en-ank/Thapt/Kheferu	4880	1744 935;1813 1037;1866 933;1930 997;1768 1038;2007 1080	120	croaker	1200	documented
+Barking Chimera/Growling Chimera/Snarling Chimera/Yapping Chimera	4880	1306 1580;1457 1663;1439 1813;1443 1933	130	chimera	1200	documented
+Harijay Durjand/Gir Bhavina/Madanda Vishudr/Saunik Ray	4880	1097 1750;1002 1750;1001 1848;1097 1847	130	rash	1200	documented
+Haxxor/Roxxor	4881	790 1173;792 1174	130	leet	1200	documented
+Beefy Spider/Gross Spider/Heavy Spider/Obese Spider	4881	291 891;305 959;254 984;392 948;203 1218;147 1073;177 1130;271 1198	130	spider	1200	documented
+Viram Ravata/Yotidar Baliddh/Nab Vangana/Pusu Omankan	4881	627 1422;722 1421;721 1324;624 1324	130	rash	1200	documented
+Benacen/Asatix/Atezac/Coah/Caal/Snaamehiel	4881	1337 1181;1326 1191;1403 1186;1440 1289;1534 1268;1427 1331	130	hiathlin	1200	documented
+Shadowy Bravado/Shadowy Illusion/Shadowy Deception	4881	1009 1231;1041 1228;1190 1498	130	shadow	1200	documented
+Crocked Casuist/Demonic Apparition/Demonic Mirage	4881	1031 1279;1224 1497;1212 1524;1247 1527	130	demon	1200	documented
+Neferu/Tcheser/Shet/Penkha/Sebtitis/Ptahmose	4881	1658 1216;1668 1251;1700 1246;1722 1198;1804 1306;1819 1383	130	croaker	1200	documented
+Oppressing Soul Dredge/Harrowing Soul Dredge/Dismal Soul Dredge/Jejune Soul Dredge/Prosy Soul Dredge/Pleasant Soul Dredge/Gentle Soul Dredge	4881	1472 1766;1468 1729;1398 1635;1310 1628;1283 1707;1260 1705;1292 1727	130	soul dredge	1200	documented
+Mirthful Spirit/Euphoric Spirit/Jovial Spirit/Plagued Spirit/Blah Spirit/Tormented Spirit/Dolored Spirit/Tortured Spirit/Gloomy Spirit/Listless Spirit	4881	1332 1749;1365 1789;1388 1760;1513 1783;1468 1729;1584 1754;1599 1715;1595 1773;1329 1586;1461 1661	130	spirit	1200	documented
+Noxious Minx/Mephitic Minx	4881	1466 1799;1447 1799	130	minx	1200	documented
+Rancid Imp/Festering Imp/Pustular Imp/Purulent Imp	4881	1506 1815;1506 1833;1518 1842;1488 1841	130	imp	1200	documented
+Naxos/Lesvos/Kalymnos	4881	1854 1536;1828 1578;1736 1680	200-210	golem	1500	documented
+Sifnos/Poros	4881	1790 1558;1556 1772	200-220	horror	1500	documented
+Zodiac/Timid Spectral Scourge/Senior Subjugator/Pandemonium Subjugator	4328		260		1800	documented
+Aries/Leo/Virgo/Aquarius/Cancer/Gemini/Libra/Pisces/Taurus/Capricorn/Sagittarius/Scorpio	4328	149 281;149 281;149 281;478 147;478 147;478 147;389 254;389 254;389 254;400 386;400 386;400 386	240		21600	documented
+The Night Heart	4330		280		21600	documented
+The Beast	4331		300		32400	documented
+Ilari Khazoh Ra/Sigma - Chemist Khazoh Ra/Ankari Khazoh Ra/Cha Khazoh Ra	4374				1800	documented
+Strike Foreman/Eumenides/Vergil Aeneid	127		19/20/30-32		600	documented
+Abmouth Supremus	127	330.5 95.7	30	md:155962	600	documented
+Strike Foreman/Eumenides/Vergil Aeneid/Abmouth Supremus	9070		19/20/30-32/30		600	documented
+The Curator	1931	191 352	52-55	md:22802	600	documented
+The Re-Animator	1931	60 295	58-60		600	documented
+Lien the Memorystalker	1931	69 234	64-66		600	documented
+Defender of the Three	1931,9061		40-42	md:38394	600	documented
+Guardian of Tomorrow	1931,9061		67-69	md:22798	600	documented
+Khalum	1931,9061		73	md:95352	600	documented
+Uklesh the Frozen/Aztur the Immortal/Nematet the Custodian of Time/Windcaller Yatila/Acolyte Betany	1931,9061		73/74/66-68/55-57/		600	documented
+The Curator	9061		52-55	md:22802	600	documented
+The Re-Animator/Lien the Memorystalker	9061		58-60/64-66		600	documented
+Neleb the Deranged/Pulsing Hatred	1933		/50		1800	documented
+Clawfinger Forefather/Den Smuggler Pilot/Den Mantis Queen	1862				1800	documented
+Bane/Alpha Skincrawler/Cerubin the Rejected/Awakened Pit Demon	4805		90/90/150/		1800	documented
+General Severus/Eradicator Deimos/Techleader Praetor/Prototype Inferno/Commander Jocasta/Augmented Cyborg Hellfury	1833		82/78//85/90/		1800	documented
+Awakened Mezzorash	6012	490 899			1800	documented
+Chief Virologist	6012	460 145			1800	documented
+Commando Leonson/Commando Halling/Commando Bergmark/Commando Baate	6012	897 842;665 1260;530 1080;932 1046			1800	documented
+Brittle Cha/Brittle Rimah/Brittle Xoch/Brittle Ilari	6011	510 841;443 843;562 823;593 729			1800	documented
+Evolved Alien Entity	6011	722 593			1800	documented
+Clan Modified A-4000	505	1105 2520			64800	documented
+Colonel Frank Kaehler	716	700 2000	200		64800	documented
+Commander Kelly Frederickson	646	1750 1100	200		64800	documented
+Daria Marie Walzer	695	1782 2062			64800	documented
+Diamondine Soldier	620	1925 1450	260-280		1200	documented
+Fiery Soldier	620	365 2060	260-280		1200	documented
+Notum Soldier	620	2000 2400	260-280		1200	documented
+Obediency Enforcer	620	1250 2800			1200	documented
+Ian Warr/Nelly Johnson/Patricia Johnson/Peter Lee/Ris Lee	620	720 1380;720 1380;720 1380;720 1380;720 1380	300		1200	documented
+Elian Zuwadza	687	450 1300	110		64800	documented
+Escaped Gargantula	685	2160 1150	115		64800	documented
+General Kronilis	570	2000 2500			1200	documented
+General Vivyan	570	2115 1764	300		300	documented
+R-2000 Vermin Disposal Unit	647	742 1832	100	md:17714	64800	documented
+Torrith the Ancient	647	276 1937	115	md:17693	64800	documented
+Iron Reet	696	857 986			64800	documented
+Lab Director	1941	380 365	80		900	documented
+T.I.M.	1941	380 245	100	md:22821	1800	documented
+Tri-Plumbo	1941	140 175	80	md:152519	300	documented
+Ljotur the Lunatic	595	1103 722			1200	documented
+The Pest	595	1360 2300			1200	documented
+Marcus Robicheaux	665	1500 2900	105		64800	documented
+Mick 'Nugget' McMullet	670	1100 3700	165	md:26097	64800	documented
+Professor Van Horn	565	2900 1600	180		64800	documented
+The One	615	2259 1807	200		1200	documented
+Tarasque	120	115 300	200	md:158175	32400	documented
+Administrator DeValos	120	115 300	300	md:26092	32400	documented
+Morgan Le Faye/Lord Ghasap	120		115/200		32400	documented
+Venerable Ecclesiast Cama Bela/Empath Alyssa/Redeemed Cama	4627		185/190/200		1800	documented
+Patriarch Prophet Nar Van/Omega Carlos Truhillo/Unredeemed Vanya	4628		185/190/200		1800	documented
+Venerable Ecclesiast Gil Bela/Empath Joshua Kahn/Redeemed Gilthar	4625		160/165/170		1800	documented
+Patriarch Prophet Man Dal/Omega Eva Pourais/Unredeemed Dalja	4626		160/165/170		1800	documented
+Venerable Ecclesiast Gal Gil/Empath Sir Gawain/Redeemed Lord Galahad	4629		215/230/255		1800	documented
+Patriarch Prophet Man Mord/Omega Sir Vortigern/Unredeemed Lord Mordeth	4630		215/230/255		1800	documented
+Master Genesplicer - Cha'Khaz	4365		220		1800	documented
+Embalmer Cha'Khaz	4366		220		1800	documented
+Field Marshal - Cha'Khaz/Field Support - Cha'Khaz	4367		220		1800	documented
+Artillery Commander/Field Marshal - Cha'Khaz/Field Support - Cha'Khaz/Master Genesplicer - Cha'Khaz/Proto Embalmer - Cha'Khaz	4370		220		1800	documented
+Chief Xenobiologist Nicholson	6012	490 899			1800	documented
+Assembler Leader	6011	409 397			1800	documented

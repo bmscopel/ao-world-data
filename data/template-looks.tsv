@@ -1,0 +1,656 @@
+hash|name	stat	value
+BART|Bartender	359	26092
+BART|Bartender	64	40694
+BART|Bartender	4	1
+BART|Bartender	59	2
+BART|Bartender	tex0	8712
+BART|Bartender	tex1	118176
+BART|Bartender	tex2	164804
+BART|Bartender	tex3	118179
+BART|Bartender	tex4	22638
+IACR|Ina Charlotta Kern	359	258667
+IACR|Ina Charlotta Kern	64	223830
+IACR|Ina Charlotta Kern	4	1
+IACR|Ina Charlotta Kern	59	3
+IACR|Ina Charlotta Kern	tex0	248008
+IACR|Ina Charlotta Kern	tex1	253315
+IACR|Ina Charlotta Kern	tex2	247988
+IACR|Ina Charlotta Kern	tex3	253302
+IACR|Ina Charlotta Kern	tex4	9624
+KAHY|Kate Hayes - Rubi-Ka Tours	359	262895
+KAHY|Kate Hayes - Rubi-Ka Tours	64	40650
+KAHY|Kate Hayes - Rubi-Ka Tours	4	1
+KAHY|Kate Hayes - Rubi-Ka Tours	59	3
+KAHY|Kate Hayes - Rubi-Ka Tours	tex1	247955
+KAHY|Kate Hayes - Rubi-Ka Tours	tex2	247989
+KAHY|Kate Hayes - Rubi-Ka Tours	tex3	247909
+KAHY|Kate Hayes - Rubi-Ka Tours	tex4	248030
+SDDL|Sprysi D'Lere	359	274389
+SDDL|Sprysi D'Lere	64	40135
+SDDL|Sprysi D'Lere	4	3
+SDDL|Sprysi D'Lere	59	3
+SDDL|Sprysi D'Lere	tex1	247960
+SDDL|Sprysi D'Lere	tex2	247995
+SDDL|Sprysi D'Lere	tex3	247914
+SDDL|Sprysi D'Lere	tex4	248054
+NLMI|Newland Militia Guard	359	26097
+NLMI|Newland Militia Guard	64	40111
+NLMI|Newland Militia Guard	4	4
+NLMI|Newland Militia Guard	59	2
+NLMI|Newland Militia Guard	tex0	226858
+NLMI|Newland Militia Guard	tex1	226860
+NLMI|Newland Militia Guard	tex2	226859
+NLMI|Newland Militia Guard	tex3	226861
+NLMI|Newland Militia Guard	tex4	226857
+MPGO|Male Prison Guard	359	26097
+MPGO|Male Prison Guard	64	20009
+MPGO|Male Prison Guard	4	4
+MPGO|Male Prison Guard	59	1
+MPGO|Male Prison Guard	tex0	9408
+MPGO|Male Prison Guard	tex1	8741
+MPGO|Male Prison Guard	tex2	9416
+MPGO|Male Prison Guard	tex3	9400
+MPGO|Male Prison Guard	tex4	9417
+PUEU|Ofoz	359	26139
+PUEU|Ofoz	64	40249
+PUEU|Ofoz	4	2
+PUEU|Ofoz	59	2
+PUEU|Ofoz	tex1	247939
+PUEU|Ofoz	tex2	247978
+PUEU|Ofoz	tex3	247893
+PUEU|Ofoz	tex4	248018
+A138|Clan Organization Items Merchant	359	26137
+A138|Clan Organization Items Merchant	64	40209
+A138|Clan Organization Items Merchant	4	2
+A138|Clan Organization Items Merchant	tex1	37030
+A138|Clan Organization Items Merchant	tex2	40903
+A138|Clan Organization Items Merchant	tex3	37031
+A138|Clan Organization Items Merchant	tex4	30883
+A138|Clan Organization Items Merchant	mesh	0:40209:0:4
+A138|Clan Organization Items Merchant	mesh	1:7777:0:2
+A137|Calista Zazzera	359	274388
+A137|Calista Zazzera	64	223881
+A137|Calista Zazzera	4	2
+A137|Calista Zazzera	tex1	247962
+A137|Calista Zazzera	tex2	247999
+A137|Calista Zazzera	tex3	247916
+A137|Calista Zazzera	tex4	248055
+A137|Calista Zazzera	mesh	0:223881:0:4
+A137|Calista Zazzera	mobmeshs_raw	0x000058750000000000000000
+A136|Clan Male Prison Guard	359	26097
+A136|Clan Male Prison Guard	64	40111
+A136|Clan Male Prison Guard	4	4
+A136|Clan Male Prison Guard	tex0	22614
+A136|Clan Male Prison Guard	tex1	285058
+A136|Clan Male Prison Guard	tex2	22602
+A136|Clan Male Prison Guard	tex3	285062
+A136|Clan Male Prison Guard	tex4	22644
+A136|Clan Male Prison Guard	mesh	0:20009:31712:2
+A136|Clan Male Prison Guard	mesh	0:40111:0:4
+A136|Clan Male Prison Guard	mesh	1:27723:0:2
+A133|Eleanor Kiamarli	359	262965
+A133|Eleanor Kiamarli	64	40661
+A133|Eleanor Kiamarli	4	1
+A133|Eleanor Kiamarli	tex0	256271
+A133|Eleanor Kiamarli	tex1	248877
+A133|Eleanor Kiamarli	tex3	248876
+A133|Eleanor Kiamarli	tex4	248880
+A133|Eleanor Kiamarli	mesh	0:40661:0:4
+A133|Eleanor Kiamarli	mesh	1:21130:0:2
+A134|Ramon Bauer	359	246449
+A134|Ramon Bauer	64	40700
+A134|Ramon Bauer	4	1
+A134|Ramon Bauer	tex0	22614
+A134|Ramon Bauer	tex1	206163
+A134|Ramon Bauer	tex2	22602
+A134|Ramon Bauer	tex3	206162
+A134|Ramon Bauer	tex4	206164
+A134|Ramon Bauer	mesh	0:40700:0:4
+A134|Ramon Bauer	mesh	1:21130:0:2
+A132|Male Watcher	359	26139
+A132|Male Watcher	64	40249
+A132|Male Watcher	4	2
+A132|Male Watcher	tex0	22614
+A132|Male Watcher	tex1	285058
+A132|Male Watcher	tex2	22602
+A132|Male Watcher	tex3	285062
+A132|Male Watcher	tex4	22644
+A132|Male Watcher	mesh	0:20077:31712:2
+A132|Male Watcher	mesh	0:40249:0:4
+A132|Male Watcher	mesh	1:99154:0:2
+A130|Maike Ro	359	26076
+A130|Maike Ro	64	40635
+A130|Maike Ro	4	1
+A130|Maike Ro	tex1	253314
+A130|Maike Ro	tex2	14045
+A130|Maike Ro	tex3	253301
+A130|Maike Ro	tex4	22628
+A130|Maike Ro	mesh	0:40635:0:4
+A131|Male High Commander	359	26092
+A131|Male High Commander	64	40694
+A131|Male High Commander	4	1
+A131|Male High Commander	tex0	22614
+A131|Male High Commander	tex1	285058
+A131|Male High Commander	tex2	22602
+A131|Male High Commander	tex3	285062
+A131|Male High Commander	tex4	22644
+A131|Male High Commander	mesh	0:20111:31712:2
+A131|Male High Commander	mesh	0:40694:0:4
+A131|Male High Commander	mesh	1:21130:0:2
+A129|Robert Ryan	359	258663
+A129|Robert Ryan	64	40115
+A129|Robert Ryan	4	4
+A129|Robert Ryan	tex0	248006
+A129|Robert Ryan	tex1	247939
+A129|Robert Ryan	tex2	247978
+A129|Robert Ryan	tex3	247893
+A129|Robert Ryan	tex4	248018
+A129|Robert Ryan	mesh	0:40115:0:4
+A129|Robert Ryan	mobmeshs_raw	0x000022050000000000000000
+A128|Vanguard Commander	359	206792
+A128|Vanguard Commander	64	40629
+A128|Vanguard Commander	4	1
+A128|Vanguard Commander	tex0	22614
+A128|Vanguard Commander	tex1	206163
+A128|Vanguard Commander	tex2	22602
+A128|Vanguard Commander	tex3	206162
+A128|Vanguard Commander	tex4	206164
+A128|Vanguard Commander	mesh	0:20094:31712:2
+A128|Vanguard Commander	mesh	0:40629:0:4
+A128|Vanguard Commander	mesh	1:21130:0:2
+A127|Vanguard Watcher	359	206794
+A127|Vanguard Watcher	64	40249
+A127|Vanguard Watcher	4	2
+A127|Vanguard Watcher	tex0	22614
+A127|Vanguard Watcher	tex1	206163
+A127|Vanguard Watcher	tex2	22602
+A127|Vanguard Watcher	tex3	206162
+A127|Vanguard Watcher	tex4	206164
+A127|Vanguard Watcher	mesh	0:20077:31712:2
+A127|Vanguard Watcher	mesh	0:40249:0:4
+A127|Vanguard Watcher	mesh	1:21130:0:2
+A126|Graham Simmonds	359	165187
+A126|Graham Simmonds	64	40687
+A126|Graham Simmonds	4	1
+A126|Graham Simmonds	tex1	247970
+A126|Graham Simmonds	tex2	247990
+A126|Graham Simmonds	tex3	85940
+A126|Graham Simmonds	tex4	248031
+A126|Graham Simmonds	mesh	0:40687:0:4
+A126|Graham Simmonds	mobmeshs_raw	0x000022090000000000000000
+A125|Annie Kingsglade	359	258661
+A125|Annie Kingsglade	64	223843
+A125|Annie Kingsglade	4	1
+A125|Annie Kingsglade	tex1	247960
+A125|Annie Kingsglade	tex2	247995
+A125|Annie Kingsglade	tex3	247914
+A125|Annie Kingsglade	tex4	248054
+A125|Annie Kingsglade	mesh	0:223843:0:4
+A125|Annie Kingsglade	mobmeshs_raw	0x000022940000000000000000
+A124|Teleporter Technician	359	204977
+A124|Teleporter Technician	64	40680
+A124|Teleporter Technician	4	1
+A124|Teleporter Technician	tex0	215123
+A124|Teleporter Technician	tex1	215121
+A124|Teleporter Technician	tex2	215122
+A124|Teleporter Technician	tex3	215120
+A124|Teleporter Technician	tex4	215124
+A124|Teleporter Technician	mesh	0:205120:0:2
+A124|Teleporter Technician	mesh	0:40680:0:4
+A090|Fresh Enforcer	359	26103
+A090|Fresh Enforcer	64	40103
+A090|Fresh Enforcer	4	4
+A090|Fresh Enforcer	tex1	22586
+A090|Fresh Enforcer	tex2	9619
+A090|Fresh Enforcer	tex3	22557
+A090|Fresh Enforcer	tex4	22645
+A090|Fresh Enforcer	mesh	0:40103:0:4
+A090|Fresh Enforcer	mesh	1:7826:0:2
+A075|Gianna Molla	359	254445
+A075|Gianna Molla	64	40244
+A075|Gianna Molla	4	2
+A075|Gianna Molla	tex1	247938
+A075|Gianna Molla	tex2	248887
+A075|Gianna Molla	tex3	247892
+A075|Gianna Molla	tex4	248047
+A075|Gianna Molla	mesh	0:40244:0:4
+A075|Gianna Molla	mobmeshs_raw	0x000022B50000000000000000
+A073|Nihana Fincher	359	26137
+A073|Nihana Fincher	64	40207
+A073|Nihana Fincher	4	2
+A073|Nihana Fincher	tex0	256220
+A073|Nihana Fincher	tex1	256218
+A073|Nihana Fincher	tex2	256219
+A073|Nihana Fincher	tex3	256217
+A073|Nihana Fincher	tex4	256216
+A073|Nihana Fincher	mesh	0:40207:0:4
+A073|Nihana Fincher	mesh	5:214602:213685:0
+A073|Nihana Fincher	mobmeshs_raw	0x000023010000000000000000
+A072|Deidre Lux	359	26076
+A072|Deidre Lux	64	40635
+A072|Deidre Lux	4	1
+A072|Deidre Lux	tex1	40898
+A072|Deidre Lux	tex2	40903
+A072|Deidre Lux	tex3	40892
+A072|Deidre Lux	tex4	40907
+A072|Deidre Lux	mesh	0:204941:0:0
+A072|Deidre Lux	mesh	0:40635:0:4
+A072|Deidre Lux	mesh	1:99150:0:2
+A071|Male Prison Guard	359	26097
+A071|Male Prison Guard	64	40111
+A071|Male Prison Guard	4	4
+A071|Male Prison Guard	tex0	9408
+A071|Male Prison Guard	tex1	8741
+A071|Male Prison Guard	tex2	9416
+A071|Male Prison Guard	tex3	9400
+A071|Male Prison Guard	tex4	9417
+A071|Male Prison Guard	mesh	0:20009:0:2
+A071|Male Prison Guard	mesh	0:40111:0:4
+A071|Male Prison Guard	mesh	1:99154:0:2
+A070|Des Morck	359	274385
+A070|Des Morck	64	223890
+A070|Des Morck	4	2
+A070|Des Morck	tex1	22587
+A070|Des Morck	tex2	248878
+A070|Des Morck	tex3	22558
+A070|Des Morck	tex4	22646
+A070|Des Morck	mesh	0:20076:0:0
+A070|Des Morck	mesh	0:223890:0:4
+A070|Des Morck	mobmeshs_raw	0x000023010000000000000000
+A069|Zoftig Blimp	359	205867
+A069|Zoftig Blimp	64	40691
+A069|Zoftig Blimp	4	1
+A069|Zoftig Blimp	tex1	118176
+A069|Zoftig Blimp	tex2	118177
+A069|Zoftig Blimp	tex3	118179
+A069|Zoftig Blimp	tex4	118178
+A069|Zoftig Blimp	mesh	0:204951:0:0
+A069|Zoftig Blimp	mesh	0:40691:0:4
+A068|Seasoned Fixer	359	26076
+A068|Seasoned Fixer	64	40635
+A068|Seasoned Fixer	4	1
+A068|Seasoned Fixer	tex0	8816
+A068|Seasoned Fixer	tex1	8740
+A068|Seasoned Fixer	tex2	9450
+A068|Seasoned Fixer	tex3	8815
+A068|Seasoned Fixer	tex4	8813
+A068|Seasoned Fixer	mesh	0:20092:0:2
+A068|Seasoned Fixer	mesh	0:40635:0:4
+A068|Seasoned Fixer	mesh	1:35543:0:2
+A067|Seasoned Martial Artist	359	26082
+A067|Seasoned Martial Artist	64	40634
+A067|Seasoned Martial Artist	4	1
+A067|Seasoned Martial Artist	tex0	9452
+A067|Seasoned Martial Artist	tex1	9611
+A067|Seasoned Martial Artist	tex2	9450
+A067|Seasoned Martial Artist	tex3	9451
+A067|Seasoned Martial Artist	tex4	9624
+A067|Seasoned Martial Artist	mesh	0:40634:0:4
+A067|Seasoned Martial Artist	mesh	1:30238:0:2
+A066|Male Protector	359	26097
+A066|Male Protector	64	40111
+A066|Male Protector	4	4
+A066|Male Protector	tex0	9408
+A066|Male Protector	tex1	8741
+A066|Male Protector	tex2	9416
+A066|Male Protector	tex3	9400
+A066|Male Protector	tex4	9417
+A066|Male Protector	mesh	0:20009:0:2
+A066|Male Protector	mesh	0:40111:0:4
+A066|Male Protector	mesh	1:99154:0:2
+A065|Female Protector	359	26090
+A065|Female Protector	64	40629
+A065|Female Protector	4	1
+A065|Female Protector	tex0	9408
+A065|Female Protector	tex1	8741
+A065|Female Protector	tex2	9416
+A065|Female Protector	tex3	9400
+A065|Female Protector	tex4	9417
+A065|Female Protector	mesh	0:20094:0:2
+A065|Female Protector	mesh	0:40629:0:4
+A065|Female Protector	mesh	1:99154:0:2
+A063|Seasoned Engineer	359	26103
+A063|Seasoned Engineer	64	40103
+A063|Seasoned Engineer	4	4
+A063|Seasoned Engineer	tex0	9454
+A063|Seasoned Engineer	tex1	8731
+A063|Seasoned Engineer	tex2	22592
+A063|Seasoned Engineer	tex3	22541
+A063|Seasoned Engineer	tex4	22622
+A063|Seasoned Engineer	mesh	0:19997:0:2
+A063|Seasoned Engineer	mesh	0:40103:0:4
+A063|Seasoned Engineer	mesh	1:7777:0:2
+A064|Seasoned Agent	359	26137
+A064|Seasoned Agent	64	40209
+A064|Seasoned Agent	4	2
+A064|Seasoned Agent	tex0	9452
+A064|Seasoned Agent	tex1	8732
+A064|Seasoned Agent	tex2	9450
+A064|Seasoned Agent	tex3	9451
+A064|Seasoned Agent	tex4	9453
+A064|Seasoned Agent	mesh	0:20048:0:2
+A064|Seasoned Agent	mesh	0:40209:0:4
+A064|Seasoned Agent	mesh	1:15839:0:2
+A062|Seasoned Soldier	359	26103
+A062|Seasoned Soldier	64	40103
+A062|Seasoned Soldier	4	4
+A062|Seasoned Soldier	tex0	9418
+A062|Seasoned Soldier	tex1	8729
+A062|Seasoned Soldier	tex2	9420
+A062|Seasoned Soldier	tex3	9419
+A062|Seasoned Soldier	tex4	9425
+A062|Seasoned Soldier	mesh	0:19994:0:2
+A062|Seasoned Soldier	mesh	0:40103:0:4
+A062|Seasoned Soldier	mesh	1:15839:0:2
+A061|Seasoned Adventurer	359	26074
+A061|Seasoned Adventurer	64	40691
+A061|Seasoned Adventurer	4	1
+A061|Seasoned Adventurer	tex0	8745
+A061|Seasoned Adventurer	tex1	15813
+A061|Seasoned Adventurer	tex2	15811
+A061|Seasoned Adventurer	tex3	8730
+A061|Seasoned Adventurer	tex4	8747
+A061|Seasoned Adventurer	mesh	0:20103:0:2
+A061|Seasoned Adventurer	mesh	0:40691:0:4
+A061|Seasoned Adventurer	mesh	1:7777:0:2
+A060|Seasoned Trader	359	26082
+A060|Seasoned Trader	64	40634
+A060|Seasoned Trader	4	1
+A060|Seasoned Trader	tex0	8816
+A060|Seasoned Trader	tex1	42244
+A060|Seasoned Trader	tex2	8814
+A060|Seasoned Trader	tex3	8815
+A060|Seasoned Trader	tex4	42245
+A060|Seasoned Trader	mesh	0:20092:0:2
+A060|Seasoned Trader	mesh	0:40634:0:4
+A060|Seasoned Trader	mesh	1:7796:0:2
+A059|Skilled Contract Killer	359	26137
+A059|Skilled Contract Killer	64	40209
+A059|Skilled Contract Killer	4	2
+A059|Skilled Contract Killer	tex0	40975
+A059|Skilled Contract Killer	tex1	22570
+A059|Skilled Contract Killer	tex2	22594
+A059|Skilled Contract Killer	tex3	22543
+A059|Skilled Contract Killer	tex4	22625
+A059|Skilled Contract Killer	mesh	0:20048:31720:2
+A059|Skilled Contract Killer	mesh	0:40209:0:4
+A059|Skilled Contract Killer	mesh	1:15839:0:2
+A058|Windcaller Karrec	359	40818
+A058|Windcaller Karrec	64	40696
+A058|Windcaller Karrec	4	1
+A058|Windcaller Karrec	tex1	161710
+A058|Windcaller Karrec	tex2	161715
+A058|Windcaller Karrec	tex3	161705
+A058|Windcaller Karrec	tex4	161725
+A058|Windcaller Karrec	mesh	0:20108:161720:2
+A058|Windcaller Karrec	mesh	0:40696:0:4
+A057|Stolt Jensenberg	359	26103
+A057|Stolt Jensenberg	64	40103
+A057|Stolt Jensenberg	4	4
+A057|Stolt Jensenberg	tex1	247970
+A057|Stolt Jensenberg	tex2	81913
+A057|Stolt Jensenberg	tex3	248401
+A057|Stolt Jensenberg	tex4	82114
+A057|Stolt Jensenberg	mesh	0:45747:0:0
+A057|Stolt Jensenberg	mesh	0:40103:0:4
+A056|Ethel Anthony	359	248060
+A056|Ethel Anthony	64	40240
+A056|Ethel Anthony	4	2
+A056|Ethel Anthony	tex1	247930
+A056|Ethel Anthony	tex2	247996
+A056|Ethel Anthony	tex3	85940
+A056|Ethel Anthony	tex4	248030
+A056|Ethel Anthony	mesh	0:20059:0:0
+A056|Ethel Anthony	mesh	0:40240:0:4
+A056|Ethel Anthony	mobmeshs_raw	0x000023400000000000000000
+A054|Tibor 'Rocketman' Nagy	359	204977
+A054|Tibor 'Rocketman' Nagy	64	40680
+A054|Tibor 'Rocketman' Nagy	4	1
+A054|Tibor 'Rocketman' Nagy	tex0	265654
+A054|Tibor 'Rocketman' Nagy	tex1	265650
+A054|Tibor 'Rocketman' Nagy	tex2	265652
+A054|Tibor 'Rocketman' Nagy	tex3	265658
+A054|Tibor 'Rocketman' Nagy	tex4	265656
+A054|Tibor 'Rocketman' Nagy	mesh	0:40680:0:4
+A054|Tibor 'Rocketman' Nagy	mesh	1:264083:0:2
+A053|Metyman	359	254849
+A053|Metyman	mobmeshs_raw	0x000331930000000000000000
+A051|Peacekeeper Constad	359	26092
+A051|Peacekeeper Constad	64	40694
+A051|Peacekeeper Constad	4	1
+A051|Peacekeeper Constad	tex0	286229
+A051|Peacekeeper Constad	tex1	286227
+A051|Peacekeeper Constad	tex2	286228
+A051|Peacekeeper Constad	tex3	286226
+A051|Peacekeeper Constad	tex4	286225
+A051|Peacekeeper Constad	mesh	0:20110:0:0
+A051|Peacekeeper Constad	mesh	0:40694:0:4
+A051|Peacekeeper Constad	mesh	1:268615:0:2
+A051|Peacekeeper Constad	mesh	3:286446:0:0
+A051|Peacekeeper Constad	mobmeshs_raw	0x000427D60000000000000000
+A049|ICC Peacekeeper Commander	359	26092
+A049|ICC Peacekeeper Commander	64	40694
+A049|ICC Peacekeeper Commander	4	1
+A049|ICC Peacekeeper Commander	tex0	286229
+A049|ICC Peacekeeper Commander	tex1	286227
+A049|ICC Peacekeeper Commander	tex2	286228
+A049|ICC Peacekeeper Commander	tex3	286226
+A049|ICC Peacekeeper Commander	tex4	286225
+A049|ICC Peacekeeper Commander	mesh	0:265793:286562:2
+A049|ICC Peacekeeper Commander	mesh	0:40694:0:4
+A049|ICC Peacekeeper Commander	mesh	1:264698:0:2
+A049|ICC Peacekeeper Commander	mesh	3:286446:0:0
+A048|ICC Peacekeeper	359	26090
+A048|ICC Peacekeeper	64	40629
+A048|ICC Peacekeeper	4	1
+A048|ICC Peacekeeper	tex0	286229
+A048|ICC Peacekeeper	tex1	286227
+A048|ICC Peacekeeper	tex2	286228
+A048|ICC Peacekeeper	tex3	286226
+A048|ICC Peacekeeper	tex4	286225
+A048|ICC Peacekeeper	mesh	0:265787:286562:2
+A048|ICC Peacekeeper	mesh	0:40629:0:4
+A048|ICC Peacekeeper	mesh	1:262556:0:2
+A048|ICC Peacekeeper	mesh	3:286467:0:0
+A047|Kate Hayes - Rubi-Ka Tours	359	262895
+A047|Kate Hayes - Rubi-Ka Tours	64	40650
+A047|Kate Hayes - Rubi-Ka Tours	4	1
+A047|Kate Hayes - Rubi-Ka Tours	tex1	247955
+A047|Kate Hayes - Rubi-Ka Tours	tex2	247989
+A047|Kate Hayes - Rubi-Ka Tours	tex3	247909
+A047|Kate Hayes - Rubi-Ka Tours	tex4	248030
+A047|Kate Hayes - Rubi-Ka Tours	mesh	0:204941:0:0
+A047|Kate Hayes - Rubi-Ka Tours	mesh	0:40650:0:4
+A046|Sprysi D'Lere	359	274389
+A046|Sprysi D'Lere	64	40135
+A046|Sprysi D'Lere	4	3
+A046|Sprysi D'Lere	tex1	247960
+A046|Sprysi D'Lere	tex2	247995
+A046|Sprysi D'Lere	tex3	247914
+A046|Sprysi D'Lere	tex4	248054
+A046|Sprysi D'Lere	mesh	0:40135:0:4
+A045|brb	359	247836
+A045|brb	mobmeshs_raw	0x0003C8010000000000000000
+A043|Newland Militia Guard	359	26097
+A043|Newland Militia Guard	64	40111
+A043|Newland Militia Guard	4	4
+A043|Newland Militia Guard	tex0	226858
+A043|Newland Militia Guard	tex1	226860
+A043|Newland Militia Guard	tex2	226859
+A043|Newland Militia Guard	tex3	226861
+A043|Newland Militia Guard	tex4	226857
+A043|Newland Militia Guard	mesh	0:40111:0:4
+A043|Newland Militia Guard	mesh	1:247494:0:2
+A039|Farno Kilharha	359	26092
+A039|Farno Kilharha	64	40694
+A039|Farno Kilharha	4	1
+A039|Farno Kilharha	tex1	253280
+A039|Farno Kilharha	tex2	256237
+A039|Farno Kilharha	tex3	253274
+A039|Farno Kilharha	tex4	256240
+A039|Farno Kilharha	mesh	0:40694:0:4
+A039|Farno Kilharha	mobmeshs_raw	0x000022050000000000000000
+A035|Cliff Malle	359	17660
+A035|Cliff Malle	mobmeshs_raw	0x00036BE50000000000000000
+A034|Reef Salamander	359	30354
+A034|Reef Salamander	mobmeshs_raw	0x000176D00000000000000000
+A028|Manager Travis Molen	359	26084
+A028|Manager Travis Molen	64	40689
+A028|Manager Travis Molen	4	1
+A028|Manager Travis Molen	tex1	164965
+A028|Manager Travis Molen	tex3	21819
+A028|Manager Travis Molen	tex4	21831
+A028|Manager Travis Molen	mesh	0:40689:0:4
+A026|Alien Spider - Zix	359	247728
+A026|Alien Spider - Zix	mobmeshs_raw	0x0003C72A0000000000000001
+A025|Neutral Observer	359	165188
+A025|Neutral Observer	64	40690
+A025|Neutral Observer	4	1
+A025|Neutral Observer	tex1	42262
+A025|Neutral Observer	tex2	42260
+A025|Neutral Observer	tex3	42263
+A025|Neutral Observer	tex4	42261
+A025|Neutral Observer	mesh	0:40690:0:4
+A024|Omni-Tek Recruitment Officer	359	165190
+A024|Omni-Tek Recruitment Officer	64	40680
+A024|Omni-Tek Recruitment Officer	4	1
+A024|Omni-Tek Recruitment Officer	tex1	14039
+A024|Omni-Tek Recruitment Officer	tex2	14035
+A024|Omni-Tek Recruitment Officer	tex3	14044
+A024|Omni-Tek Recruitment Officer	tex4	14033
+A024|Omni-Tek Recruitment Officer	mesh	0:40680:0:4
+A023|Vendor Antonio Stacklund	359	26088
+A023|Vendor Antonio Stacklund	64	40687
+A023|Vendor Antonio Stacklund	4	1
+A023|Vendor Antonio Stacklund	tex1	30862
+A023|Vendor Antonio Stacklund	tex2	40903
+A023|Vendor Antonio Stacklund	tex3	30839
+A023|Vendor Antonio Stacklund	tex4	30886
+A023|Vendor Antonio Stacklund	mesh	0:40687:0:4
+A023|Vendor Antonio Stacklund	mesh	1:7777:0:2
+A022|Omni-Tek Equipment Vendor	359	250380
+A022|Omni-Tek Equipment Vendor	64	40173
+A022|Omni-Tek Equipment Vendor	4	3
+A022|Omni-Tek Equipment Vendor	tex1	22579
+A022|Omni-Tek Equipment Vendor	tex2	9619
+A022|Omni-Tek Equipment Vendor	tex3	22550
+A022|Omni-Tek Equipment Vendor	tex4	22638
+A022|Omni-Tek Equipment Vendor	mesh	0:40173:0:4
+A022|Omni-Tek Equipment Vendor	mesh	1:7777:0:2
+A021|Brandon Thorn	359	204985
+A021|Brandon Thorn	64	40700
+A021|Brandon Thorn	4	1
+A021|Brandon Thorn	tex0	85939
+A021|Brandon Thorn	tex1	120627
+A021|Brandon Thorn	tex3	120625
+A021|Brandon Thorn	tex4	120626
+A021|Brandon Thorn	mesh	0:40700:0:4
+A019|Adri Afeli	359	26092
+A019|Adri Afeli	64	223803
+A019|Adri Afeli	4	1
+A019|Adri Afeli	tex1	22571
+A019|Adri Afeli	tex3	27422
+A019|Adri Afeli	tex4	22626
+A019|Adri Afeli	mesh	0:223803:0:4
+A018|Clan Recruiter	359	165210
+A018|Clan Recruiter	64	40679
+A018|Clan Recruiter	4	1
+A018|Clan Recruiter	tex1	42255
+A018|Clan Recruiter	tex2	81913
+A018|Clan Recruiter	tex3	42254
+A018|Clan Recruiter	tex4	42251
+A018|Clan Recruiter	mesh	0:40679:0:4
+A017|Clan Equipment Vendor	359	250381
+A017|Clan Equipment Vendor	64	40243
+A017|Clan Equipment Vendor	4	2
+A017|Clan Equipment Vendor	tex1	37030
+A017|Clan Equipment Vendor	tex2	40903
+A017|Clan Equipment Vendor	tex3	37031
+A017|Clan Equipment Vendor	tex4	30883
+A017|Clan Equipment Vendor	mesh	0:40243:0:4
+A017|Clan Equipment Vendor	mesh	1:7777:0:2
+A014|Shuttle Saboteur	359	26135
+A014|Shuttle Saboteur	64	40252
+A014|Shuttle Saboteur	4	2
+A014|Shuttle Saboteur	tex0	40975
+A014|Shuttle Saboteur	tex1	21824
+A014|Shuttle Saboteur	tex2	9615
+A014|Shuttle Saboteur	tex3	21819
+A014|Shuttle Saboteur	tex4	21831
+A014|Shuttle Saboteur	mesh	0:20074:17998:2
+A014|Shuttle Saboteur	mesh	0:40252:0:4
+A014|Shuttle Saboteur	mesh	1:15839:0:2
+A013|Climbing Salamander	359	30354
+A013|Climbing Salamander	mobmeshs_raw	0x000176CE0000000000000000
+A012|Stowaway Rollerrat	359	17687
+A012|Stowaway Rollerrat	mobmeshs_raw	0x00009C1E0000000000000000
+A011|ICC Bio-Inspector	359	26151
+A011|ICC Bio-Inspector	64	223923
+A011|ICC Bio-Inspector	4	3
+A011|ICC Bio-Inspector	tex0	286229
+A011|ICC Bio-Inspector	tex1	286227
+A011|ICC Bio-Inspector	tex2	286228
+A011|ICC Bio-Inspector	tex3	286226
+A011|ICC Bio-Inspector	tex4	286225
+A011|ICC Bio-Inspector	mesh	0:223923:0:4
+A011|ICC Bio-Inspector	mesh	1:99154:0:2
+A011|ICC Bio-Inspector	mesh	3:286446:0:0
+A008|ICC Shuttle Guard	359	254118
+A008|ICC Shuttle Guard	64	40627
+A008|ICC Shuttle Guard	4	1
+A008|ICC Shuttle Guard	tex0	286229
+A008|ICC Shuttle Guard	tex1	286227
+A008|ICC Shuttle Guard	tex2	286228
+A008|ICC Shuttle Guard	tex3	286226
+A008|ICC Shuttle Guard	tex4	286225
+A008|ICC Shuttle Guard	mesh	0:265793:286562:2
+A008|ICC Shuttle Guard	mesh	0:40627:0:4
+A008|ICC Shuttle Guard	mesh	1:262556:0:2
+A008|ICC Shuttle Guard	mesh	3:286446:0:0
+A007|Clan Field Surgeon Elsa Oosta	359	26080
+A007|Clan Field Surgeon Elsa Oosta	64	40637
+A007|Clan Field Surgeon Elsa Oosta	4	1
+A007|Clan Field Surgeon Elsa Oosta	tex1	245161
+A007|Clan Field Surgeon Elsa Oosta	tex2	14050
+A007|Clan Field Surgeon Elsa Oosta	tex3	215296
+A007|Clan Field Surgeon Elsa Oosta	tex4	215294
+A007|Clan Field Surgeon Elsa Oosta	mesh	0:40637:0:4
+A003|Shore Snake	359	30252
+A003|Shore Snake	mobmeshs_raw	0x00005B3A0000000000000000
+A001|Island Reet	359	30365
+A001|Island Reet	mobmeshs_raw	0x000176710000000000000000
+A000|Surf Lizard	359	22794
+A000|Surf Lizard	mobmeshs_raw	0x000058F00000000000000000
+A139|Iratius Kaiser	359	258666
+A139|Iratius Kaiser	64	40692
+A139|Iratius Kaiser	4	1
+A139|Iratius Kaiser	tex1	247940
+A139|Iratius Kaiser	tex2	247985
+A139|Iratius Kaiser	tex3	247894
+A139|Iratius Kaiser	tex4	248030
+A139|Iratius Kaiser	mesh	0:40692:0:4
+A139|Iratius Kaiser	mobmeshs_raw	0x000022050000000000000000
+A140|Urban Defense Patroller	359	26097
+A140|Urban Defense Patroller	64	40111
+A140|Urban Defense Patroller	4	4
+A140|Urban Defense Patroller	tex0	22605
+A140|Urban Defense Patroller	tex1	22568
+A140|Urban Defense Patroller	tex2	22592
+A140|Urban Defense Patroller	tex3	22541
+A140|Urban Defense Patroller	tex4	22622
+A140|Urban Defense Patroller	mesh	0:19997:31719:2
+A140|Urban Defense Patroller	mesh	0:40111:0:4
+A140|Urban Defense Patroller	mesh	1:254902:0:2
+A141|CEO Guardian	359	227701
+A141|CEO Guardian	mesh	1:273304:0:2
+A141|CEO Guardian	mobmeshs_raw	0x00036C560000000000000000
+A142|Carlo Pinnetti	359	258209
+A142|Carlo Pinnetti	64	40121
+A142|Carlo Pinnetti	4	4
+A142|Carlo Pinnetti	tex1	284557
+A142|Carlo Pinnetti	tex2	247977
+A142|Carlo Pinnetti	tex3	247887
+A142|Carlo Pinnetti	tex4	248016
+A142|Carlo Pinnetti	mesh	0:204896:0:0
+A142|Carlo Pinnetti	mesh	0:40121:0:4
+A142|Carlo Pinnetti	mesh	1:29084:0:2

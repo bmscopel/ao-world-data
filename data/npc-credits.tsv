@@ -1,0 +1,182 @@
+name	level	credits	corpses	source
+Architect Striker	13	79	2	capture
+Architect Striker	14	85	1	capture
+Architect Striker	15	92	1	capture
+Architect Striker	16	98	2	capture
+Bloodcreeper	24	150	1	capture
+Deranged Shopper	8	47	2	capture
+Deranged Shopper	9	53	1	capture
+Empty Shell	17	105	1	capture
+Empty Shell	19	118	3	capture
+Empty Shell	20	124	1	capture
+Empty Shell	21	131	3	capture
+Fragmented Soul	17	105	1	capture
+Fragmented Soul	18	111	2	capture
+Fragmented Soul	21	131	2	capture
+Incomplete Rebuild	17	105	1	capture
+Incomplete Rebuild	18	111	1	capture
+Incomplete Rebuild	19	118	3	capture
+Incomplete Rebuild	21	131	2	capture
+Infected Attendant	11	14	2	capture
+Infected Attendant	12	15	3	capture
+Infected Attendant	15	19	1	capture
+Infected Attendant	22	28	1	capture
+Infected Attendant	23	29	1	capture
+Infector	16	98	5	capture
+Infector	17	105	4	capture
+Infector	18	111	4	capture
+Infector	19	118	3	capture
+Infector	24	150	5	capture
+Infector	25	156	2	capture
+Looter	9	53	2	capture
+Looter	10	59	9	capture
+Lost Thought	16	20	1	capture
+Lost Thought	18	23	2	capture
+Lost Thought	19	24	1	capture
+Lost Thought	21	26	2	capture
+Lost Thought	22	28	2	capture
+Melded Patterns	18	111	2	capture
+Melded Patterns	20	124	1	capture
+Melded Patterns	21	131	3	capture
+Melded Patterns	24	150	1	capture
+Melded Patterns	25	156	3	capture
+Molested Molecules	19	118	1	capture
+Molested Molecules	20	124	2	capture
+Molested Molecules	21	131	1	capture
+Molested Molecules	22	137	1	capture
+Molested Molecules	23	144	1	capture
+Molested Molecules	24	150	1	capture
+Molested Molecules	25	156	1	capture
+Neural Burnout	16	98	1	capture
+Neural Burnout	17	105	2	capture
+Neural Burnout	18	111	3	capture
+Neural Burnout	23	144	1	capture
+Neural Burnout	25	156	2	capture
+Premature Pattern	16	98	1	capture
+Premature Pattern	17	105	1	capture
+Premature Pattern	18	111	5	capture
+Premature Pattern	19	118	1	capture
+Premature Pattern	22	137	1	capture
+Premature Pattern	23	144	2	capture
+Redundant Scan	19	118	1	capture
+Redundant Scan	20	124	1	capture
+Redundant Scan	21	131	1	capture
+Redundant Scan	22	137	1	capture
+Shadow	9	53	3	capture
+Shadow	10	59	5	capture
+Shadow	11	66	1	capture
+Shadow	13	79	1	capture
+Shadow	14	85	2	capture
+Shadow	15	92	2	capture
+Shadow	21	131	1	capture
+Shadow	22	137	2	capture
+Shadow	23	144	3	capture
+Slum Runner	11	66	1	capture
+Slum Runner	12	72	3	capture
+Slum Runner	15	92	1	capture
+Slum Runner	16	98	5	capture
+Slum Runner	17	105	6	capture
+Slum Runner	18	111	3	capture
+Slum Runner	20	124	1	capture
+Slum Runner	21	131	2	capture
+Slum Runner	22	137	2	capture
+Slum Runner	23	144	3	capture
+Stim Fiend	10	59	6	capture
+Stim Fiend	11	66	2	capture
+Stim Fiend	12	72	4	capture
+Stim Fiend	13	79	2	capture
+Stim Fiend	14	85	1	capture
+Uncontrollable Anger	11	14	1	capture
+Uncontrollable Anger	12	15	2	capture
+Uncontrollable Anger	13	16	2	capture
+Uncontrollable Anger	19	24	1	capture
+Uncontrollable Anger	20	25	1	capture
+Uncontrollable Anger	21	26	1	capture
+Workman Striker	13	79	3	capture
+Workman Striker	14	85	11	capture
+Workman Striker	15	92	12	capture
+Workman Striker	16	98	8	capture
+Workman Striker	17	105	3	capture
+Workman Striker	18	111	2	capture
+Workman Striker	25	156	1	capture
+Cultist	20	371		capture
+Cultist	21	391		capture
+Cultist	22	410		capture
+Cultist	23	430		capture
+Cultist	24	449		capture
+Cultist	25	468		capture
+Cultist	26	492		capture
+Cultist	27	516		capture
+Cultist	28	539		capture
+Cultist	29	563		capture
+Cultist	30	587		capture
+Cultist	31	610		capture
+Cultist	32	634		capture
+Cultist	33	658		capture
+Cultist	34	681		capture
+Cultist	35	705		capture
+Eternal Sentinel	18	111	1	capture
+Eternal Sentinel	19	118	1	capture
+Eternal Sentinel	20	124	1	capture
+Deathless Legionnaire	48	1012	4	capture
+Deathless Legionnaire	49	1036	5	capture
+Deathless Legionnaire	50	1059	10	capture
+Guardian of Tomorrow	68	2830	1	documented
+Gartua the Doorkeeper	65	1592	1	documented
+Defender of the Three	42	1450	2	documented
+The Curator	52	377	1	documented
+Nematet the Custodian of Time	66	2711	1	documented
+Abmouth Supremus	30	587	1	documented
+Vergil Aeneid	29	563	1	capture
+Vergil Aeneid	32	634	1	capture
+Strike Foreman	19	176	2	documented
+Eumenides	20	186	2	capture
+Beach Leet	1	1	8	documented
+Island Reet	1	5	11	documented
+Shore Snake	1	5	1	documented
+Surf Lizard	1	1	7	documented
+Tropical Stalker	5	29	3	documented
+Cliff Malle	3	3	1	documented
+Rollerrat	2	11	1	documented
+Windcaller Yatila	56	424	1	capture
+Reverend Gulard	38	776	2	capture
+The Re-Animator	60	2357	1	capture
+Acolyte Betany	32	634	1	capture
+Uklesh the Frozen	73	625	1	capture
+Khalum	73	625	1	capture
+Aztur the Immortal	74	3184	1	capture
+Disobedient Bot	5	6	2	capture
+Disobedient Bot	6	8	3	capture
+Disobedient Bot	8	10	4	capture
+Disobedient Bot	9	11	3	capture
+Disobedient Bot	10	12	2	capture
+Filth Flea	4	23	9	capture
+Filth Flea	5	29	11	capture
+Filth Flea	6	35	4	capture
+Filth Flea	7	41	2	capture
+Filth Flea	8	47	1	capture
+Filth Flea	11	66	6	capture
+Filth Flea	12	72	2	capture
+Filth Flea	13	79	5	capture
+Filth Flea	15	92	1	capture
+Filth Flea	16	98	1	capture
+Filth Flea	19	118	2	capture
+Filth Flea	20	124	1	capture
+Filth Flea	21	131	2	capture
+Discarded Pet	5	18	1	capture
+Discarded Pet	6	21	3	capture
+Discarded Pet	7	25	8	capture
+Discarded Pet	8	28	1	capture
+Discarded Pet	9	32	4	capture
+Discarded Pet	10	35	8	capture
+Violent Vagabond	6	21	11	capture
+Violent Vagabond	7	25	6	capture
+Violent Vagabond	10	35	3	capture
+Mugger	5	44	7	capture
+Mugger	8	71	6	capture
+Mugger	9	80	6	capture
+Mugger	10	88	6	capture
+Thief	5	29	3	capture
+Ilari Khazoh Ra	190	35507	5	capture
+Ankari Khazoh Ra	190	35507	4	capture
+Cha Khazoh Ra	190	35507	1	capture

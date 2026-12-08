@@ -1,0 +1,114 @@
+name	monsterdata	low_id	high_id	kind	hits	item_name
+Abmouth Supremus	155962	203778	203779	special	27	AoEAttack_001
+Acolyte Felid	26088	123630	123631	equip	2	Cast-Off BBI Sigma III
+Acolyte Opet	26090	129028	129029	equip	1	Unbalanced Sledgehammer
+Anger Manifestation	96195	120634	120635	special	20	MetapetCombatLeftfist_001
+Architect Striker	203743	144742	144743	special	23	SingleBreedMonsterWeapon_001
+Aztur the Immortal	159966	160031	160031	equip	33	Energy Atrox Sword
+Bloodcreeper	30379	121091	121092	special	8	SkinspiderBite_001
+Bureaucrat Secretary	96056	120658	120659	special	13	BureaucratpetRightfist_001
+Cultist	26074	204747	204747	equip	26	Energy Scythe
+Cultist	26082	130163	130164	equip	26	Loose MTI Sword
+Cultist	26103	129028	129029	equip	20	Unbalanced Sledgehammer
+Cultist	26135	158298	158299	equip	45	Dreadful Pitchfork
+Cultist	26137	204747	204747	equip	22	Energy Scythe
+Cultist	26147	144103	144104	equip	10	Cast-off Freedom Arms 4200
+Cultist	26149	124313	124314	equip	14	Rusty Ithaca Ki-8
+Deathless Legionnaire	42981	204747	204747	equip	3	Energy Scythe
+Defender of the Three	38394	205877	205878	special	2	nonCharmable1_001
+Deranged Shopper	203736	125454	125455	equip	1	Creviced Concrete Cushion
+Discarded Pet	17720	144742	144743	special	42	SingleBreedMonsterWeapon_001
+Disobedient Bot	17649	144742	144743	special	3	SingleBreedMonsterWeapon_001
+Empty Shell	203731	144742	144743	special	7	SingleBreedMonsterWeapon_001
+Eternal Sentinel	41690	123381	123382	equip	13	Unbalanced Meat-Cleaver
+Eumenides	203726	123267	123268	equip	6	Ill-Treated Nova Flow - Mk IV
+Exarch Gevarain	40810	204750	204750	equip	10	Howling Skull
+Exarch Li-Po	26157	204750	204750	equip	3	Howling Skull
+Exarch Pilvar	40810	204750	204750	equip	2	Howling Skull
+Exarch Truan	40810	204750	204750	equip	4	Howling Skull
+Filth Flea	17657	201056	201057	special	91	Arms_001
+Fragmented Soul	203729	123687	123688	equip	14	Cast-Off Seburo Bobsons
+Frenzy Embodiment	96195	120634	120635	special	7	MetapetCombatLeftfist_001
+Fury Externalization	96195	120634	120635	special	28	MetapetCombatLeftfist_001
+Gartua the Doorkeeper	159085	130055	130056	equip	9	Featherwood Staff
+Guardian of Tomorrow	22798	208298	208299	special	27	Khalum&GuardAtk2_001
+Incomplete Rebuild	203728	122653	122654	equip	7	Irreparable Silver Miniblaster
+Infected Attendant	96056	144742	144743	special	2	SingleBreedMonsterWeapon_001
+Infector	31909	201062	201063	special	85	PoisonHit_001
+Khalum	95352	208298	208299	special	25	Khalum&GuardAtk2_001
+Killer	96195	120634	120635	special	70	MetapetCombatLeftfist_001
+Looter	203745	123038	123039	equip	44	Ill-Treated Medium Shotgun
+Lost Thought	96193	144742	144743	special	18	SingleBreedMonsterWeapon_001
+Malikai the Faithful	26103	204747	204747	equip	8	Energy Scythe
+Melded Patterns	203747	121817	121818	equip	5	Irreparable Sleekblaster Minor
+Molested Molecules	203746	122216	122217	equip	13	Ill-Treated Stigma Rifle
+Mugger	203734	121567	121567	equip	81	Solar-Powered Pistol
+Murial the Faithful	26090	122181	122181	equip	2	Cast-Off Megajolt
+Nematet the Custodian of Time	26159	163491	163492	special	2	TotwBossWeapon_001
+Neural Burnout	203730	144742	144743	special	15	SingleBreedMonsterWeapon_001
+Oran the Faithful	26101	129028	129029	equip	1	Unbalanced Sledgehammer
+Pallen the Faithful	26074	205900	205901	special	2	Faithcharm1_001
+Premature Pattern	203727	144742	144743	special	3	SingleBreedMonsterWeapon_001
+Reanimated Corpse	41690	150241	150242	equip	7	Blue Zenith Taichi
+Redundant Scan	204178	122026	122027	equip	5	Irreparable Triplejolt
+Reverend Dashell	26135	205903	205904	special	5	Reverendscharm_001
+Reverend Gulard	26147	204750	204750	equip	1	Howling Skull
+Reverend Saxx	26074	204750	204750	equip	3	Howling Skull
+Shadow	30464	201062	201063	special	80	PoisonHit_001
+Slum Runner	55648	201053	201054	special	44	Bite_001
+Stim Fiend	203739	144742	144743	special	58	SingleBreedMonsterWeapon_001
+The Curator	22802	205877	205878	special	4	nonCharmable1_001
+The Re-Animator	26155	204750	204750	equip	4	Howling Skull
+Thief	26092	121567	121567	equip	6	Solar-Powered Pistol
+Uncontrollable Anger	96195	144742	144743	special	16	SingleBreedMonsterWeapon_001
+Vergil Aeneid	203748	122123	122124	equip	18	Cast-Off E-Beamer
+Workman Striker	203854	122905	122906	equip	71	Dull Support Beam
+Wrath Incarnation	96195	120634	120635	special	139	MetapetCombatLeftfist_001
+32-V Docker	17649	120910	120911	special	9	LeetBite1_001
+Angry Minibull	30360	120910	120911	special	57	LeetBite1_001
+Aquaan	30369	120715	120716	special	3	AquaanOnearmslash_001
+Bio-X Terminator	30258	120745	120746	special	2	BiofreakSlash_001
+Blazing Clan Contract Killer	26082	121568	121568	equip	1	Solar-Powered Rifle
+Brain Splitter	96195	150461	150462	special	5	BrainSplitterAtk_001
+Bruiser	26088	121564	121564	equip	4	Worn Baseball Bat
+Burning Cleaning Robot	297023	300523	300524	special	82	NPEFireFighterWeapon_001
+Cedric Harding	165188	258818	258818	equip	1	Flashlight
+Cleaning Robot	297023	120910	120910	special	17	LeetBite1_001
+Cleanmeister Intelligence Robot	297023	120910	120911	special	12	LeetBite1_001
+Desert Reet	30365	121038	121039	special	21	ReetPeck_001
+Dockworker	26137	300455	300455	equip	219	Fire Distinguisher
+Figment of Imagination	100419	150471	150472	special	1	FigmentoIDoppelAtk_001
+Figment of Imagination	40805	271397	271398	equip	5	Sledgehammer - 850
+Figment of Imagination	40810	271591	271592	equip	6	MTI USP 21 - C01
+Figment of Imagination	40814	271503	271504	equip	3	MTI SL70 - C02
+Garbage Flea	17657	120910	120911	special	115	LeetBite1_001
+Gnarl the Roller	17687	121050	121051	special	20	RollerratFaceroll_001
+Guard Turret	209712	207566	207575	special	2	Firstattack_001
+ICC Peacekeeper	26090	265091	265091	equip	78	Ofab Shark Mk 5
+ICC Peacekeeper	26092	265090	265091	equip	20	Ofab Shark Mk 5
+IIV-X Advanced Docker	17649	120910	120911	special	11	LeetBite1_001
+Leet	17655	120910	120911	special	4	LeetBite1_001
+Lolly the Reet	30365	121038	121039	special	6	ReetPeck_001
+Malfunctioning Cleaning Robot	297023	125277	125277	special	77	LizardBite_001
+Marcus Stone	258744	300455	300455	equip	127	Fire Distinguisher
+Mutated Garbage Flea	17657	120910	120911	special	67	LeetBite1_001
+Novice Laseraim	26092	121569	121569	equip	2	Solar-Powered Assault Rifle
+OT Bartender	26139	121567	121567	equip	1	Solar-Powered Pistol
+Pedro Peasley	26097	144742	144743	special	2	SingleBreedMonsterWeapon_001
+Probe 5000-2	20614	120877	120878	special	1	HovertechLaser1_001
+Probe 5000-3	20614	120877	120878	special	1	HovertechLaser1_001
+Protester	203740	284185	284185	equip	2	No Less Than Three Placard
+Rollerrat Queen	40063	121050	121051	special	1	RollerratFaceroll_001
+Rollerrat	17687	120910	120911	special	92	LeetBite1_001
+Roving Eye	96194	150464	150465	special	2	RoavingEyeAtk_001
+SANDSTORM Marauder	26092	260118	260119	special	10	Recon_Mech_Stomp_001
+SANDSTORM Marauder	287217	260118	260119	special	3	Recon_Mech_Stomp_001
+Soft Clan Techwrecker	26137	121565	121565	equip	1	Worn Oak Bo
+Supreme Collector of Waste	17714	120910	120911	special	42	LeetBite1_001
+Urban Defense Patroller	26097	254490	254491	equip	2	Kyr'Ozch Carbine
+Urban Scout Patroller	26137	254490	254491	equip	3	Kyr'Ozch Carbine
+Vanguard Commander	206793	121801	121801	equip	2	Cast-Off Disaffiliation Sniper
+Violent Protester	203740	284185	284185	equip	2	No Less Than Three Placard
+Waste Collector	17714	120910	120911	special	31	LeetBite1_001
+Strike Foreman	203744	122767	122768	equip	2	Ill-Treated Bow-Blaster
+Violent Vagabond	203733	130590	130590	equip	55	Red Wine

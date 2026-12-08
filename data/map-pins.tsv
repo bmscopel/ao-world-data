@@ -1,0 +1,702 @@
+name	playfield	x z	kind	group
+42-48	551	344.4 1054.6	dyna	Dynas/551 Wailing Wastes
+42-48	551	1102.9 2017.5	dyna	Dynas/551 Wailing Wastes
+42-48	551	1742.9 1218.3	dyna	Dynas/551 Wailing Wastes
+48-54	551	1380.8 1378.4	dyna	Dynas/551 Wailing Wastes
+48-54	551	1422.9 1136.7	dyna	Dynas/551 Wailing Wastes
+48-54	551	1582.2 1137.4	dyna	Dynas/551 Wailing Wastes
+48-54	551	1702.0 1737.9	dyna	Dynas/551 Wailing Wastes
+48-54	551	2301.1 1337.5	dyna	Dynas/551 Wailing Wastes
+48-56	551	1141.8 1697.0	dyna	Dynas/551 Wailing Wastes
+54-60	551	541.5 1457.9	dyna	Dynas/551 Wailing Wastes
+54-60	551	1982.0 2577.5	dyna	Dynas/551 Wailing Wastes
+54-60	551	2422.7 1337.5	dyna	Dynas/551 Wailing Wastes
+60-66	551	623.3 3056.9	dyna	Dynas/551 Wailing Wastes
+60-66	551	2340.9 1497.2	dyna	Dynas/551 Wailing Wastes
+66-72	551	1262.2 2537.0	dyna	Dynas/551 Wailing Wastes
+66-72	551	1341.7 2496.9	dyna	Dynas/551 Wailing Wastes
+70-80	551	2341.5 1418.5	dyna	Dynas/551 Wailing Wastes
+84-90	551	983.9 3297.5	dyna	Dynas/551 Wailing Wastes
+84-90	551	1543.6 3338.4	dyna	Dynas/551 Wailing Wastes
+84-90	551	1702.6 3377.0	dyna	Dynas/551 Wailing Wastes
+12-18	565	1261.6 2537.5	dyna	Dynas/565 Newland Desert
+12-18	565	1339.1 2338.8	dyna	Dynas/565 Newland Desert
+18-24	565	2180.2 2737.6	dyna	Dynas/565 Newland Desert
+24-30	565	341.1 1737.6	dyna	Dynas/565 Newland Desert
+24-30	565	735.4 2387.7	dyna	Dynas/565 Newland Desert
+24-30	565	2321.2 1057.7	dyna	Dynas/565 Newland Desert
+24-30	565	2819.1 697.8	dyna	Dynas/565 Newland Desert
+30-36	565	3260.1 2897.7	dyna	Dynas/565 Newland Desert
+36-42	565	459.7 2377.8	dyna	Dynas/565 Newland Desert
+36-42	565	741.7 2897.7	dyna	Dynas/565 Newland Desert
+36-42	565	1220.5 2898.8	dyna	Dynas/565 Newland Desert
+36-42	565	1460.7 2136.4	dyna	Dynas/565 Newland Desert
+36-42	565	1699.5 1577.9	dyna	Dynas/565 Newland Desert
+36-42	565	2099.6 2217.4	dyna	Dynas/565 Newland Desert
+36-42	565	2340.4 657.7	dyna	Dynas/565 Newland Desert
+36-42	565	2620.1 297.9	dyna	Dynas/565 Newland Desert
+36-42	565	2739.9 2457.6	dyna	Dynas/565 Newland Desert
+48-54	565	3419.7 2097.4	dyna	Dynas/565 Newland Desert
+48-54	565	3486.3 1294.2	dyna	Dynas/565 Newland Desert
+54-60	565	2820.8 1217.3	dyna	Dynas/565 Newland Desert
+60-66	565	2660.4 1457.6	dyna	Dynas/565 Newland Desert
+60-70	565	2821.7 1614.3	dyna	Dynas/565 Newland Desert
+102-108	570	1156.9 1144.2	dyna	Dynas/570 Perpetual Wastelands
+102-108	570	1934.8 1380.4	dyna	Dynas/570 Perpetual Wastelands
+102-108	570	1949.4 1388.5	dyna	Dynas/570 Perpetual Wastelands
+126-132	570	3057.8 918.7	dyna	Dynas/570 Perpetual Wastelands
+162-168	570	1458.3 857.2	dyna	Dynas/570 Perpetual Wastelands
+162-168	570	2658.9 2297.7	dyna	Dynas/570 Perpetual Wastelands
+174-180	570	379.0 497.0	dyna	Dynas/570 Perpetual Wastelands
+174-180	570	379.0 897.7	dyna	Dynas/570 Perpetual Wastelands
+180-186	570	459.9 3136.9	dyna	Dynas/570 Perpetual Wastelands
+180-186	570	699.0 2457.3	dyna	Dynas/570 Perpetual Wastelands
+180-186	570	1258.7 2856.9	dyna	Dynas/570 Perpetual Wastelands
+180-186	570	1338.5 3057.8	dyna	Dynas/570 Perpetual Wastelands
+184-190	570	418.5 1497.8	dyna	Dynas/570 Perpetual Wastelands
+195-200	570	1855.8 2799.9	dyna	Dynas/570 Perpetual Wastelands
+198-204	570	2217.6 3337.1	dyna	Dynas/570 Perpetual Wastelands
+198-204	570	2458.4 2657.5	dyna	Dynas/570 Perpetual Wastelands
+198-204	570	2737.8 2456.6	dyna	Dynas/570 Perpetual Wastelands
+198-204	570	2978.3 2937.1	dyna	Dynas/570 Perpetual Wastelands
+198-204	570	3097.9 3258.0	dyna	Dynas/570 Perpetual Wastelands
+198-204	570	3512.8 2018.0	dyna	Dynas/570 Perpetual Wastelands
+204-210	570	3938.4 1776.7	dyna	Dynas/570 Perpetual Wastelands
+228-234	570	3457.7 2937.5	dyna	Dynas/570 Perpetual Wastelands
+240-245	570	3472.2 2976.1	dyna	Dynas/570 Perpetual Wastelands
+18-24	585	1741.0 1937.7	dyna	Dynas/585 Aegean
+30-36	585	1422.1 2618.0	dyna	Dynas/585 Aegean
+30-36	585	1582.0 2777.0	dyna	Dynas/585 Aegean
+30-36	585	1674.3 1718.8	dyna	Dynas/585 Aegean
+30-36	585	1712.7 1718.0	dyna	Dynas/585 Aegean
+30-36	585	2100.8 2337.3	dyna	Dynas/585 Aegean
+36-42	585	1340.6 1898.3	dyna	Dynas/585 Aegean
+48-54	585	980.5 377.7	dyna	Dynas/585 Aegean
+48-54	585	1620.6 2060.6	dyna	Dynas/585 Aegean
+48-54	585	1861.4 2777.7	dyna	Dynas/585 Aegean
+54-60	585	1101.8 1697.4	dyna	Dynas/585 Aegean
+54-60	585	1181.6 938.0	dyna	Dynas/585 Aegean
+54-60	585	1423.3 694.8	dyna	Dynas/585 Aegean
+54-60	585	2121.6 978.1	dyna	Dynas/585 Aegean
+60-66	585	861.3 2337.6	dyna	Dynas/585 Aegean
+66-72	585	382.0 2297.9	dyna	Dynas/585 Aegean
+66-72	585	821.5 977.4	dyna	Dynas/585 Aegean
+72-78	585	469.8 349.0	dyna	Dynas/585 Aegean
+72-78	585	662.5 817.4	dyna	Dynas/585 Aegean
+72-78	585	1305.1 1533.3	dyna	Dynas/585 Aegean
+72-78	585	2059.9 698.1	dyna	Dynas/585 Aegean
+114-120	590	1380.7 2736.3	dyna	Dynas/590 Central Artery Valley
+120-126	590	1701.0 2497.5	dyna	Dynas/590 Central Artery Valley
+126-132	590	860.8 2377.2	dyna	Dynas/590 Central Artery Valley
+132-138	590	459.6 2377.6	dyna	Dynas/590 Central Artery Valley
+138-144	590	421.0 1058.9	dyna	Dynas/590 Central Artery Valley
+138-144	590	940.0 1858.0	dyna	Dynas/590 Central Artery Valley
+144-150	590	500.5 1698.0	dyna	Dynas/590 Central Artery Valley
+144-150	590	2339.9 338.1	dyna	Dynas/590 Central Artery Valley
+144-150	590	3378.9 1377.9	dyna	Dynas/590 Central Artery Valley
+150-156	590	3218.8 1617.4	dyna	Dynas/590 Central Artery Valley
+156-162	590	380.4 418.3	dyna	Dynas/590 Central Artery Valley
+156-162	590	2379.4 2338.2	dyna	Dynas/590 Central Artery Valley
+156-162	590	2620.2 2816.9	dyna	Dynas/590 Central Artery Valley
+156-162	590	3578.0 2937.9	dyna	Dynas/590 Central Artery Valley
+162-168	590	1339.3 857.3	dyna	Dynas/590 Central Artery Valley
+168-174	590	939.7 1539.0	dyna	Dynas/590 Central Artery Valley
+198-204	590	2658.5 297.6	dyna	Dynas/590 Central Artery Valley
+210-216	590	3538.8 1418.0	dyna	Dynas/590 Central Artery Valley
+240-246	590	3499.0 1898.1	dyna	Dynas/590 Central Artery Valley
+270-275	590	3494.7 1903.7	dyna	Dynas/590 Central Artery Valley
+18-24	600	1736.3 2655.8	dyna	Dynas/600 Varmint Woods
+24-30	600	1019.9 2737.9	dyna	Dynas/600 Varmint Woods
+36-42	600	3340.1 2857.1	dyna	Dynas/600 Varmint Woods
+54-60	600	1020.1 298.1	dyna	Dynas/600 Varmint Woods
+60-66	600	1220.9 338.2	dyna	Dynas/600 Varmint Woods
+60-66	600	1420.2 1537.3	dyna	Dynas/600 Varmint Woods
+60-66	600	3059.2 2217.6	dyna	Dynas/600 Varmint Woods
+61-67	600	1300.4 2337.2	dyna	Dynas/600 Varmint Woods
+66-72	600	1140.0 977.7	dyna	Dynas/600 Varmint Woods
+66-72	600	4019.0 1778.3	dyna	Dynas/600 Varmint Woods
+72-78	600	581.4 2537.7	dyna	Dynas/600 Varmint Woods
+72-78	600	699.6 2177.1	dyna	Dynas/600 Varmint Woods
+72-78	600	1340.2 897.5	dyna	Dynas/600 Varmint Woods
+72-78	600	1939.0 1857.8	dyna	Dynas/600 Varmint Woods
+72-78	600	2040.3 394.1	dyna	Dynas/600 Varmint Woods
+72-78	600	4059.6 1337.5	dyna	Dynas/600 Varmint Woods
+75-80	600	2038.3 417.3	dyna	Dynas/600 Varmint Woods
+78-84	600	1380.2 538.7	dyna	Dynas/600 Varmint Woods
+78-84	600	4219.8 377.6	dyna	Dynas/600 Varmint Woods
+96-102	600	1859.8 1097.2	dyna	Dynas/600 Varmint Woods
+126-132	600	1699.7 817.6	dyna	Dynas/600 Varmint Woods
+110-116	605	1473.7 676.0	dyna	Dynas/605 Belial Forest
+132-138	605	1682.8 3083.0	dyna	Dynas/605 Belial Forest
+132-138	605	2141.0 2965.2	dyna	Dynas/605 Belial Forest
+150-156	605	403.3 2252.2	dyna	Dynas/605 Belial Forest
+156-162	605	1724.0 2568.2	dyna	Dynas/605 Belial Forest
+162-168	605	602.9 1816.9	dyna	Dynas/605 Belial Forest
+162-168	605	2217.6 2501.3	dyna	Dynas/605 Belial Forest
+162-168	605	2522.5 2133.7	dyna	Dynas/605 Belial Forest
+168-174	605	483.9 786.7	dyna	Dynas/605 Belial Forest
+168-174	605	923.5 747.4	dyna	Dynas/605 Belial Forest
+170-176	605	843.4 1935.0	dyna	Dynas/605 Belial Forest
+180-186	605	1682.5 1776.1	dyna	Dynas/605 Belial Forest
+180-186	605	1723.1 1380.2	dyna	Dynas/605 Belial Forest
+186-192	605	1523.8 2107.2	dyna	Dynas/605 Belial Forest
+186-192	605	1765.5 1077.8	dyna	Dynas/605 Belial Forest
+192-198	605	844.3 1341.2	dyna	Dynas/605 Belial Forest
+192-198	605	1505.2 648.4	dyna	Dynas/605 Belial Forest
+192-198	605	2402.6 1459.7	dyna	Dynas/605 Belial Forest
+198-204	605	2403.2 746.6	dyna	Dynas/605 Belial Forest
+204-210	605	1723.4 548.7	dyna	Dynas/605 Belial Forest
+204-210	605	2320.8 1262.5	dyna	Dynas/605 Belial Forest
+36-42	655	1381.4 2699.5	dyna	Dynas/655 Andromeda
+42-48	655	1697.7 2742.2	dyna	Dynas/655 Andromeda
+48-54	655	1217.5 2102.3	dyna	Dynas/655 Andromeda
+60-66	655	3017.5 2227.4	dyna	Dynas/655 Andromeda
+66-72	655	457.9 582.4	dyna	Dynas/655 Andromeda
+72-78	655	1178.9 1419.5	dyna	Dynas/655 Andromeda
+84-90	655	4176.3 422.4	dyna	Dynas/655 Andromeda
+90-96	655	2217.3 1502.2	dyna	Dynas/655 Andromeda
+90-96	655	2936.0 2022.1	dyna	Dynas/655 Andromeda
+96-102	655	4515.5 1146.8	dyna	Dynas/655 Andromeda
+102-108	655	3016.4 302.4	dyna	Dynas/655 Andromeda
+4-5	716	534.5 2181.6	dyna	Dynas/716 Omni Forest
+5-7	716	654.1 2543.3	dyna	Dynas/716 Omni Forest
+6-7	716	374.1 1498.8	dyna	Dynas/716 Omni Forest
+7-8	716	373.8 3181.7	dyna	Dynas/716 Omni Forest
+8-9	716	375.2 1303.4	dyna	Dynas/716 Omni Forest
+9-10	716	536.0 2863.0	dyna	Dynas/716 Omni Forest
+10-12	716	373.5 819.5	dyna	Dynas/716 Omni Forest
+11-12	716	289.7 1057.2	dyna	Dynas/716 Omni Forest
+14-15	716	295.5 623.4	dyna	Dynas/716 Omni Forest
+14-16	716	852.3 3258.6	dyna	Dynas/716 Omni Forest
+15-17	716	535.1 662.1	dyna	Dynas/716 Omni Forest
+16-17	716	654.7 1347.9	dyna	Dynas/716 Omni Forest
+19-21	716	614.6 341.2	dyna	Dynas/716 Omni Forest
+21-23	716	534.8 1019.0	dyna	Dynas/716 Omni Forest
+130-150	750	264.3 3293.3	dyna	Dynas/750 The Reck
+130-160	750	1449.4 573.2	dyna	Dynas/750 The Reck
+140-160	750	1388.4 1681.1	dyna	Dynas/750 The Reck
+140-160	750	1965.3 2077.2	dyna	Dynas/750 The Reck
+Enkindled Spirit 205-215	4005	2324.7 1278.2	dyna	Dynas/4005 Burning Marshes
+Chimera Monitor 210-215	4005	1325.0 579.3	dyna	Dynas/4005 Burning Marshes
+Chimera Trainer 210-215	4005	1384.6 652.1	dyna	Dynas/4005 Burning Marshes
+Conflagrant Spirit 215	4005	2245.0 1389.3	dyna	Dynas/4005 Burning Marshes
+Devoted Spirit Hunter 215	4005	641.2 1311.3	dyna	Dynas/4005 Burning Marshes
+Fanatic Spirit Hunter 215	4005	1383.5 1988.2	dyna	Dynas/4005 Burning Marshes
+Incandescent Spirit 215	4005	2406.7 1344.4	dyna	Dynas/4005 Burning Marshes
+Pursued Spirit 215	4005	717.7 1060.4	dyna	Dynas/4005 Burning Marshes
+Torrid Spirit 215	4005	1472.1 2139.0	dyna	Dynas/4005 Burning Marshes
+Asase's Drudge 240-250	4005	627.7 296.0	dyna	Dynas/4005 Burning Marshes
+Anansi's Left Hand 250	4005	1937.5 1760.1	dyna	Dynas/4005 Burning Marshes
+Anansi's Right Hand 250	4005	1910.9 1600.1	dyna	Dynas/4005 Burning Marshes
+Bigot Helozabasael 250	4005	1479.8 2271.1	dyna	Dynas/4005 Burning Marshes
+Bigot Inmodeah 250	4005	691.6 1148.0	dyna	Dynas/4005 Burning Marshes
+Bigot Laniheanheh 250	4005	1336.2 2477.4	dyna	Dynas/4005 Burning Marshes
+Bigot Nzaemihiel 250	4005	744.9 1182.9	dyna	Dynas/4005 Burning Marshes
+Nyame's Drudge 250	4005	1847.2 1758.6	dyna	Dynas/4005 Burning Marshes
+Tiunissik 250	4005	1597.0 1849.1	dyna	Dynas/4005 Burning Marshes
+Tiunissik's Shadow 250	4005	1594.2 2048.9	dyna	Dynas/4005 Burning Marshes
+Omathon 15	4310	800.5 1749.7	dyna	Dynas/4310 Nascense Frontier
+Soul Dredge 15	4310	869.9 1341.0	dyna	Dynas/4310 Nascense Frontier
+The Lady 15	4310	816.6 1394.7	dyna	Dynas/4310 Nascense Frontier
+Hesosas 18	4310	710.2 1963.1	dyna	Dynas/4310 Nascense Frontier
+Malah-Aya 20	4310	973.6 1601.8	dyna	Dynas/4310 Nascense Frontier
+The Demonic Subjugator 20	4310	730.3 1567.6	dyna	Dynas/4310 Nascense Frontier
+The Lord 20	4310	842.9 1405.0	dyna	Dynas/4310 Nascense Frontier
+Wakhent 45	4310	1169.9 1201.9	dyna	Dynas/4310 Nascense Frontier
+Hwall 110	4310	832.0 1838.0	dyna	Dynas/4310 Nascense Frontier
+Blighter of Growth 28	4311	150.8 1591.1	dyna	Dynas/4311 Nascense Wilds
+Tormenter of Growth 28	4311	157.4 1785.4	dyna	Dynas/4311 Nascense Wilds
+Hateful Weaver 35	4311	205.8 1266.3	dyna	Dynas/4311 Nascense Wilds
+Stunter of Growth 35	4311	700.5 1405.0	dyna	Dynas/4311 Nascense Wilds
+Takheperu 35	4311	162.5 742.1	dyna	Dynas/4311 Nascense Wilds
+Vile Weaver 35	4311	215.5 1169.6	dyna	Dynas/4311 Nascense Wilds
+Mesut-Ra 38	4311	214.4 579.9	dyna	Dynas/4311 Nascense Wilds
+Remur-Nefer 38	4311	211.8 498.2	dyna	Dynas/4311 Nascense Wilds
+Nesbaneb 38-40	4311	138.4 666.3	dyna	Dynas/4311 Nascense Wilds
+Ahwere 40	4311	669.8 1196.4	dyna	Dynas/4311 Nascense Wilds
+Ehmat 40	4311	526.5 1493.3	dyna	Dynas/4311 Nascense Wilds
+Heru-Maat 40	4311	509.6 1450.6	dyna	Dynas/4311 Nascense Wilds
+Ran-Roth Ur 110	4311	477.2 1825.5	dyna	Dynas/4311 Nascense Wilds
+Saliwata 25	4312	1490.5 1712.5	dyna	Dynas/4312 Nascense Swamp
+Malah-Animos 26	4312	1556.4 1758.2	dyna	Dynas/4312 Nascense Swamp
+Malah-Aerarium 27	4312	1621.5 1676.5	dyna	Dynas/4312 Nascense Swamp
+Kumpari 28	4312	1548.7 1542.2	dyna	Dynas/4312 Nascense Swamp
+Malah-Alter 29	4312	1506.0 1611.4	dyna	Dynas/4312 Nascense Swamp
+Waychaw 29	4312	1592.0 1638.6	dyna	Dynas/4312 Nascense Swamp
+Hawilli 30	4312	1661.3 1588.2	dyna	Dynas/4312 Nascense Swamp
+Sashuqa 30	4312	1443.2 1470.1	dyna	Dynas/4312 Nascense Swamp
+Malah-Animi 32	4312	1580.5 1528.2	dyna	Dynas/4312 Nascense Swamp
+Narunkt 32	4312	1526.3 1581.6	dyna	Dynas/4312 Nascense Swamp
+Qallyawi 32	4312	1687.1 1514.6	dyna	Dynas/4312 Nascense Swamp
+Malah-Audisse 33	4312	1720.1 1623.1	dyna	Dynas/4312 Nascense Swamp
+Aquqa 34	4312	1613.7 1606.2	dyna	Dynas/4312 Nascense Swamp
+Malah-Adsunt 35	4312	1568.5 1014.0	dyna	Dynas/4312 Nascense Swamp
+The Mountain Claw 35	4312	1229.7 1686.8	dyna	Dynas/4312 Nascense Swamp
+Malah-Appi 37	4312	1721.5 962.8	dyna	Dynas/4312 Nascense Swamp
+Malah-Alinos 38	4312	1604.3 1248.3	dyna	Dynas/4312 Nascense Swamp
+Direful Weaver 40	4312	1645.8 990.4	dyna	Dynas/4312 Nascense Swamp
+Hatskiri 40	4312	1734.7 1662.9	dyna	Dynas/4312 Nascense Swamp
+Morbid Weaver 43-45	4312	1497.1 1000.7	dyna	Dynas/4312 Nascense Swamp
+Breaker Reijo 170-175	4320	657.9 1313.2	dyna	Dynas/4320 Penumbra Forest
+Exiguous Spirit - Marked by Vanya 170-175	4320	1463.0 2551.4	dyna	Dynas/4320 Penumbra Forest
+Hefty Rafter 170-175	4320	1368.7 297.5	dyna	Dynas/4320 Penumbra Forest
+Imperturbable  Eremite 170-175	4320	1332.3 872.5	dyna	Dynas/4320 Penumbra Forest
+Kumparimk 170-175	4320	1528.6 1262.8	dyna	Dynas/4320 Penumbra Forest
+Malah-Enim 170-175	4320	1524.6 1186.3	dyna	Dynas/4320 Penumbra Forest
+Malah-Enimvero 170-175	4320	1539.8 1120.8	dyna	Dynas/4320 Penumbra Forest
+Meager Spirit 170-175	4320	1428.6 2570.2	dyna	Dynas/4320 Penumbra Forest
+Phlegmatic Eremite 170-175	4320	1215.1 877.6	dyna	Dynas/4320 Penumbra Forest
+Pudgy Stalker 170-175	4320	1492.5 161.0	dyna	Dynas/4320 Penumbra Forest
+Shadowmane 170-175	4320	812.7 1299.9	dyna	Dynas/4320 Penumbra Forest
+Stubby Stalker 170-175	4320	1168.6 238.3	dyna	Dynas/4320 Penumbra Forest
+Wataptu 170-175	4320	1426.6 1291.9	dyna	Dynas/4320 Penumbra Forest
+Floe 170-180	4320	1224.2 583.0	dyna	Dynas/4320 Penumbra Forest
+Riven Rafter 170-180	4320	1203.9 731.6	dyna	Dynas/4320 Penumbra Forest
+Sleet 170-180	4320	1321.7 575.3	dyna	Dynas/4320 Penumbra Forest
+Snappy Rafter 170-180	4320	1252.6 452.4	dyna	Dynas/4320 Penumbra Forest
+A Daring Dryad 175-180	4320	1557.8 714.3	dyna	Dynas/4320 Penumbra Forest
+A Dauntless Dryad 175-180	4320	1549.5 913.0	dyna	Dynas/4320 Penumbra Forest
+A Fearless Dryad 175-180	4320	1484.5 807.4	dyna	Dynas/4320 Penumbra Forest
+A Resolute Dryad 175-180	4320	1623.2 322.9	dyna	Dynas/4320 Penumbra Forest
+The Hollow's Ranger 180-185	4320	1490.2 1705.7	dyna	Dynas/4320 Penumbra Forest
+The Hollow's Warden 180-185	4320	1509.4 1423.9	dyna	Dynas/4320 Penumbra Forest
+Maar 190	4320	333.4 1923.1	dyna	Dynas/4320 Penumbra Forest
+Death Wing 190-200	4320	229.1 1781.5	dyna	Dynas/4320 Penumbra Forest
+Alonissos 200	4320	902.4 860.0	dyna	Dynas/4320 Penumbra Forest
+Lefkada 200	4320	945.1 720.6	dyna	Dynas/4320 Penumbra Forest
+Spirit Trapper 160-170	4321	2326.0 1821.2	dyna	Dynas/4321 Penumbra Valley
+Abnoba 170-175	4321	2605.1 1684.7	dyna	Dynas/4321 Penumbra Valley
+Lithe Stalker 170-175	4321	2524.9 1503.0	dyna	Dynas/4321 Penumbra Valley
+Malah Eadem 170-175	4321	2438.3 2243.9	dyna	Dynas/4321 Penumbra Valley
+Maywaqaham 170-175	4321	2505.7 2270.4	dyna	Dynas/4321 Penumbra Valley
+Nimble Stalker 170-175	4321	2458.9 1358.4	dyna	Dynas/4321 Penumbra Valley
+Skedaddling Spirit 170-175	4321	2344.3 1934.1	dyna	Dynas/4321 Penumbra Valley
+Vadleany 170-175	4321	2425.1 1597.9	dyna	Dynas/4321 Penumbra Valley
+Vamoosing Spirit 170-175	4321	2282.1 1916.5	dyna	Dynas/4321 Penumbra Valley
+Waqamawi 170-175	4321	2505.4 2162.6	dyna	Dynas/4321 Penumbra Valley
+Bony Stalker 170-180	4321	2264.9 786.4	dyna	Dynas/4321 Penumbra Valley
+Boorish Rafter 170-180	4321	2374.7 1423.9	dyna	Dynas/4321 Penumbra Valley
+Meager Stalker 170-180	4321	2080.9 825.0	dyna	Dynas/4321 Penumbra Valley
+Rugged Rafter 170-180	4321	2452.6 1716.0	dyna	Dynas/4321 Penumbra Valley
+Slender Rafter 170-180	4321	2199.8 650.7	dyna	Dynas/4321 Penumbra Valley
+Slight Rafter 170-180	4321	2337.4 700.3	dyna	Dynas/4321 Penumbra Valley
+Akapan 190	4321	2350.0 373.7	dyna	Dynas/4321 Penumbra Valley
+Ipakut 190	4321	2252.0 399.8	dyna	Dynas/4321 Penumbra Valley
+Folegandros 200	4321	2763.3 964.1	dyna	Dynas/4321 Penumbra Valley
+Skyros 200	4321	2749.3 913.7	dyna	Dynas/4321 Penumbra Valley
+Ikaria 200-210	4321	2475.0 421.1	dyna	Dynas/4321 Penumbra Valley
+Zakynthos 200-210	4321	2260.6 307.5	dyna	Dynas/4321 Penumbra Valley
+Chilly Gust 170-175	4322	1772.8 604.7	dyna	Dynas/4322 Penumbra Hollows
+Cool 170-175	4322	1846.7 1258.4	dyna	Dynas/4322 Penumbra Hollows
+Crisp 170-175	4322	1847.3 1290.0	dyna	Dynas/4322 Penumbra Hollows
+Esanell 170-175	4322	1831.5 570.1	dyna	Dynas/4322 Penumbra Hollows
+Arachno Gelida 115	4540	1885.5 722.1	dyna	Dynas/4540 South Elysium
+Rippled Eremite 78-82	4541	410.3 1759.2	dyna	Dynas/4541 West Elysium
+Hiathlin Lookout 95	4543	700.5 717.4	dyna	Dynas/4543 Eastern Elysium
+Apprentice Beasthandler 205-215	4605	3321.6 3060.0	dyna	Dynas/4605 Inferno
+Isham 210-215	4605	2098.6 1816.1	dyna	Dynas/4605 Inferno
+Malah-Furcifera 210-215	4605	2121.9 1786.6	dyna	Dynas/4605 Inferno
+Obsolete Soul Dredge 214-215	4605	3145.9 3142.0	dyna	Dynas/4605 Inferno
+Ahomac 215	4605	2740.6 2267.1	dyna	Dynas/4605 Inferno
+Akshk'i 215	4605	2289.3 2178.1	dyna	Dynas/4605 Inferno
+Aniitap's Shadow 215	4605	2408.8 3164.2	dyna	Dynas/4605 Inferno
+Atakirh 215	4605	1956.6 2377.1	dyna	Dynas/4605 Inferno
+Beast 215	4605	3494.2 1989.0	dyna	Dynas/4605 Inferno
+Distracted Snake Tamer 215	4605	3511.2 1882.2	dyna	Dynas/4605 Inferno
+Estella Fire 215	4605	3551.8 1956.1	dyna	Dynas/4605 Inferno
+Fetid Eremite 215	4605	2606.7 2047.3	dyna	Dynas/4605 Inferno
+Hebiel 215	4605	2709.8 2166.6	dyna	Dynas/4605 Inferno
+Maychwaham 215	4605	2063.4 2081.3	dyna	Dynas/4605 Inferno
+Maychwyawi 215	4605	2644.1 2887.6	dyna	Dynas/4605 Inferno
+Noxious Eremite 215	4605	2610.7 2159.2	dyna	Dynas/4605 Inferno
+Punctilious Hiathlin 215	4605	3328.8 2892.7	dyna	Dynas/4605 Inferno
+Putrid Eremite 215	4605	3430.8 1814.6	dyna	Dynas/4605 Inferno
+Pyiininnik's Shadow 215	4605	3236.9 1622.2	dyna	Dynas/4605 Inferno
+Rotting Eremite 215	4605	3355.0 1827.2	dyna	Dynas/4605 Inferno
+Salahpt 215	4605	2134.9 2569.9	dyna	Dynas/4605 Inferno
+Scrupulous Hiathlin 215	4605	3383.6 3052.7	dyna	Dynas/4605 Inferno
+Silent Spider 215	4605	3205.6 3453.8	dyna	Dynas/4605 Inferno
+Tuq'usk 215	4605	2279.5 1994.9	dyna	Dynas/4605 Inferno
+Tyro Beasthandler 215	4605	3363.4 2974.0	dyna	Dynas/4605 Inferno
+Ushamaham 215	4605	2064.0 2144.8	dyna	Dynas/4605 Inferno
+Afreet Ellis 230	4605	2556.9 2835.9	dyna	Dynas/4605 Inferno
+Anansi's Favorite 230	4605	2715.0 2582.5	dyna	Dynas/4605 Inferno
+Asanon 230	4605	2782.1 2311.0	dyna	Dynas/4605 Inferno
+Bia's Favorite 230	4605	2759.9 2580.6	dyna	Dynas/4605 Inferno
+Creepy Spider 230	4605	3211.6 3357.7	dyna	Dynas/4605 Inferno
+Numiel 230	4605	2810.3 2378.6	dyna	Dynas/4605 Inferno
+Steele Filar 230	4605	2733.1 2862.1	dyna	Dynas/4605 Inferno
+Waywaqa 240-250	4605	3272.1 1380.7	dyna	Dynas/4605 Inferno
+Astypalia 245-250	4605	1768.5 2639.4	dyna	Dynas/4605 Inferno
+Bigot Pohihanepael 245-250	4605	3233.2 3136.1	dyna	Dynas/4605 Inferno
+Tinos 245-250	4605	1597.7 2431.1	dyna	Dynas/4605 Inferno
+Ithaki 248-250	4605	3125.5 3021.3	dyna	Dynas/4605 Inferno
+Spetses 249-250	4605	3258.3 3088.5	dyna	Dynas/4605 Inferno
+Anansi's Disciple 250	4605	3379.2 2619.8	dyna	Dynas/4605 Inferno
+Aniitap 250	4605	2448.6 3282.0	dyna	Dynas/4605 Inferno
+Crete 250	4605	3137.6 2964.8	dyna	Dynas/4605 Inferno
+Hawqana 250	4605	3617.2 2147.8	dyna	Dynas/4605 Inferno
+Ishimk'imk' 250	4605	3570.5 2093.1	dyna	Dynas/4605 Inferno
+Limnos 250	4605	3116.8 2897.2	dyna	Dynas/4605 Inferno
+Medusa Philanderer 250	4605	2563.2 2863.6	dyna	Dynas/4605 Inferno
+Natsmaahpt 250	4605	3052.6 1274.7	dyna	Dynas/4605 Inferno
+Paxos 250	4605	3140.2 3094.8	dyna	Dynas/4605 Inferno
+Phatmos 250	4605	1509.8 2732.8	dyna	Dynas/4605 Inferno
+Pyiininnik 250	4605	3332.6 1614.8	dyna	Dynas/4605 Inferno
+Sanatsimk' 250	4605	3068.2 1429.4	dyna	Dynas/4605 Inferno
+Syros 250	4605	3204.7 2900.9	dyna	Dynas/4605 Inferno
+Ushap'ing 250	4605	3506.6 1344.5	dyna	Dynas/4605 Inferno
+Razor the Battletoad 255	4605	1947.3 2534.1	dyna	Dynas/4605 Inferno
+Xark the Battletoad 255	4605	2926.4 1955.7	dyna	Dynas/4605 Inferno
+Gashing Soul Dredge 150	4872	2897.0 2579.8	dyna	Dynas/4872 Adonis City
+Scratching Soul Dredge 150	4872	2664.6 2561.0	dyna	Dynas/4872 Adonis City
+Snatching Soul Dredge 150	4872	2632.5 2480.4	dyna	Dynas/4872 Adonis City
+Stealing Dryad 150	4872	915.1 2438.5	dyna	Dynas/4872 Adonis City
+Tearing Soul Dredge 150	4872	2762.6 2637.5	dyna	Dynas/4872 Adonis City
+Weary Visitant 150	4872	2773.5 2588.6	dyna	Dynas/4872 Adonis City
+Whispering Visitant 150	4872	2808.7 2478.2	dyna	Dynas/4872 Adonis City
+Wilted Visitant 150	4872	2891.3 2502.5	dyna	Dynas/4872 Adonis City
+Wobbly Visitant 150	4872	2709.3 2487.8	dyna	Dynas/4872 Adonis City
+Delinquent Spirit 155	4872	1576.6 433.3	dyna	Dynas/4872 Adonis City
+Iniquitous Spirit 155	4872	1621.6 499.5	dyna	Dynas/4872 Adonis City
+Slinking Dryad 160	4872	1703.6 2831.0	dyna	Dynas/4872 Adonis City
+Snaking Dryad 160	4872	864.4 2500.7	dyna	Dynas/4872 Adonis City
+Trap 155-160	4873	1714.8 1458.9	dyna	Dynas/4873 Adonis Abyss
+Trip 155-160	4873	1763.5 1489.4	dyna	Dynas/4873 Adonis Abyss
+Trup 155-160	4873	1726.8 1535.8	dyna	Dynas/4873 Adonis Abyss
+Black 160	4873	1645.7 2233.6	dyna	Dynas/4873 Adonis Abyss
+Jukes 160	4873	1817.1 2263.4	dyna	Dynas/4873 Adonis Abyss
+Mull 160	4873	1576.3 2152.3	dyna	Dynas/4873 Adonis Abyss
+Skylight 160	4873	1601.5 2079.1	dyna	Dynas/4873 Adonis Abyss
+Stark 160	4873	1699.6 2319.0	dyna	Dynas/4873 Adonis Abyss
+Tiny 160	4873	1688.4 1504.1	dyna	Dynas/4873 Adonis Abyss
+Turk 160	4873	1746.0 2179.2	dyna	Dynas/4873 Adonis Abyss
+Algid Slither 195	4873	1508.1 3321.4	dyna	Dynas/4873 Adonis Abyss
+Brumal Slither 195	4873	1435.6 3414.1	dyna	Dynas/4873 Adonis Abyss
+Chilly Slither 195	4873	1463.7 3369.6	dyna	Dynas/4873 Adonis Abyss
+Cold Slither 195	4873	1536.8 3275.4	dyna	Dynas/4873 Adonis Abyss
+Iced Slither 195	4873	1396.3 3470.0	dyna	Dynas/4873 Adonis Abyss
+Nippy Slither 195	4873	1372.5 3470.4	dyna	Dynas/4873 Adonis Abyss
+Kheferu 120	4880	2015.3 1081.6	dyna	Dynas/4880 Upper Scheol
+Nabur 120	4880	1874.3 934.1	dyna	Dynas/4880 Upper Scheol
+Nebamun 120	4880	1750.5 936.3	dyna	Dynas/4880 Upper Scheol
+Sa-en-ankh 120	4880	1937.7 998.4	dyna	Dynas/4880 Upper Scheol
+Thapt 120	4880	1775.7 1038.9	dyna	Dynas/4880 Upper Scheol
+Webensenu 120	4880	1820.4 1038.5	dyna	Dynas/4880 Upper Scheol
+Keppur 120-130	4880	1064.6 411.0	dyna	Dynas/4880 Upper Scheol
+Laki 120-130	4880	1084.4 804.6	dyna	Dynas/4880 Upper Scheol
+Vinstur 120-130	4880	1136.8 619.9	dyna	Dynas/4880 Upper Scheol
+Boggy Girder 130	4880	1528.5 165.6	dyna	Dynas/4880 Upper Scheol
+Chafed Minx 130	4880	1051.5 795.4	dyna	Dynas/4880 Upper Scheol
+Corroded Minx 130	4880	873.7 695.3	dyna	Dynas/4880 Upper Scheol
+Dirty Girder 130	4880	1401.9 336.7	dyna	Dynas/4880 Upper Scheol
+Gir Bhavina 130	4880	1007.9 1751.1	dyna	Dynas/4880 Upper Scheol
+Growling Chimera 130	4880	1307.8 1583.3	dyna	Dynas/4880 Upper Scheol
+Harijay Durjand 130	4880	1103.6 1751.1	dyna	Dynas/4880 Upper Scheol
+Madanda Vishudr 130	4880	1007.3 1849.3	dyna	Dynas/4880 Upper Scheol
+Quaggy Girder 130	4880	1589.3 274.5	dyna	Dynas/4880 Upper Scheol
+Saunik Ray 130	4880	1103.9 1848.2	dyna	Dynas/4880 Upper Scheol
+Sloughy Girder 130	4880	1463.9 412.4	dyna	Dynas/4880 Upper Scheol
+Snarling Chimera 130	4880	1449.2 1933.9	dyna	Dynas/4880 Upper Scheol
+Yapping Chimera 130	4880	1445.8 1814.7	dyna	Dynas/4880 Upper Scheol
+Haxxor 110	4881	797.2 1172.8	dyna	Dynas/4881 Lower Scheol
+Roxxor 110	4881	797.8 1175.4	dyna	Dynas/4881 Lower Scheol
+Harrowing Soul Dredge 120	4881	1473.5 1728.7	dyna	Dynas/4881 Lower Scheol
+Oppressing Soul Dredge 120	4881	1479.5 1765.1	dyna	Dynas/4881 Lower Scheol
+Shadowy Bravado 120	4881	1014.7 1231.3	dyna	Dynas/4881 Lower Scheol
+Shadowy Deception 120	4881	1195.4 1497.3	dyna	Dynas/4881 Lower Scheol
+Shadowy Illusion 120	4881	1047.8 1228.4	dyna	Dynas/4881 Lower Scheol
+Asatix 130	4881	1307.5 1183.9	dyna	Dynas/4881 Lower Scheol
+Atezac 130	4881	1410.6 1182.8	dyna	Dynas/4881 Lower Scheol
+Benacen 130	4881	1344.1 1182.4	dyna	Dynas/4881 Lower Scheol
+Blah Spirit 130	4881	1447.5 1690.4	dyna	Dynas/4881 Lower Scheol
+Caal 130	4881	1536.7 1268.1	dyna	Dynas/4881 Lower Scheol
+Coah 130	4881	1445.2 1293.1	dyna	Dynas/4881 Lower Scheol
+Cordial Soul Dredge 130	4881	1299.3 1724.6	dyna	Dynas/4881 Lower Scheol
+Crocked Casuist 130	4881	1231.1 1497.6	dyna	Dynas/4881 Lower Scheol
+Demonic Apparition 130	4881	1218.6 1524.1	dyna	Dynas/4881 Lower Scheol
+Demonic Mirage 130	4881	1253.5 1527.8	dyna	Dynas/4881 Lower Scheol
+Dismal Soul Dredge 130	4881	1402.1 1636.3	dyna	Dynas/4881 Lower Scheol
+Dolored Spirit 130	4881	1606.3 1712.8	dyna	Dynas/4881 Lower Scheol
+Euphoric Spirit 130	4881	1373.0 1790.5	dyna	Dynas/4881 Lower Scheol
+Festering Imp 130	4881	1513.2 1834.6	dyna	Dynas/4881 Lower Scheol
+Gentle Soul Dredge 130	4881	1266.5 1706.6	dyna	Dynas/4881 Lower Scheol
+Gloomy Spirit 130	4881	1328.2 1576.0	dyna	Dynas/4881 Lower Scheol
+Jejune Soul Dredge 130	4881	1314.1 1628.6	dyna	Dynas/4881 Lower Scheol
+Jovial Spirit 130	4881	1393.6 1758.8	dyna	Dynas/4881 Lower Scheol
+Listless Spirit 130	4881	1467.8 1661.3	dyna	Dynas/4881 Lower Scheol
+Mephitic Minx 130	4881	1456.0 1798.9	dyna	Dynas/4881 Lower Scheol
+Mirthful Spirit 130	4881	1344.9 1749.6	dyna	Dynas/4881 Lower Scheol
+Nab Vangana 130	4881	727.0 1324.4	dyna	Dynas/4881 Lower Scheol
+Neferu 130	4881	1665.2 1215.9	dyna	Dynas/4881 Lower Scheol
+Noxious Minx 130	4881	1469.8 1797.8	dyna	Dynas/4881 Lower Scheol
+Penkha 130	4881	1729.0 1198.2	dyna	Dynas/4881 Lower Scheol
+Plagued Spirit 130	4881	1524.5 1784.2	dyna	Dynas/4881 Lower Scheol
+Pleasant Soul Dredge 130	4881	1288.6 1708.1	dyna	Dynas/4881 Lower Scheol
+Prosy Soul Dredge 130	4881	1317.5 1629.3	dyna	Dynas/4881 Lower Scheol
+Ptahmose 130	4881	1826.4 1382.1	dyna	Dynas/4881 Lower Scheol
+Purulent Imp 130	4881	1495.6 1841.2	dyna	Dynas/4881 Lower Scheol
+Pustular Imp 130	4881	1525.6 1840.5	dyna	Dynas/4881 Lower Scheol
+Pusu Omankan 130	4881	629.5 1324.7	dyna	Dynas/4881 Lower Scheol
+Rancid Imp 130	4881	1512.6 1816.6	dyna	Dynas/4881 Lower Scheol
+Rigid Girder 130	4881	1355.7 1482.9	dyna	Dynas/4881 Lower Scheol
+Robust Girder 130	4881	1340.1 1673.5	dyna	Dynas/4881 Lower Scheol
+Rugged Girder 130	4881	1460.5 1459.7	dyna	Dynas/4881 Lower Scheol
+Sebtitis 130	4881	1811.9 1306.0	dyna	Dynas/4881 Lower Scheol
+Shet 130	4881	1708.0 1246.4	dyna	Dynas/4881 Lower Scheol
+Snaamehiel 130	4881	1433.6 1332.5	dyna	Dynas/4881 Lower Scheol
+Solid Girder 130	4881	1474.9 1383.6	dyna	Dynas/4881 Lower Scheol
+Tcheser 130	4881	1676.0 1251.5	dyna	Dynas/4881 Lower Scheol
+Tormented Spirit 130	4881	1590.2 1754.8	dyna	Dynas/4881 Lower Scheol
+Tortured Spirit 130	4881	1600.4 1777.2	dyna	Dynas/4881 Lower Scheol
+Viram Ravata 130	4881	632.1 1421.1	dyna	Dynas/4881 Lower Scheol
+Yotidar Baliddh 130	4881	727.5 1421.5	dyna	Dynas/4881 Lower Scheol
+Moss Covered Altar 140	4881	1332.8 1335.0	dyna	Dynas/4881 Lower Scheol
+Island Heckler 150	4881	1816.8 1570.8	dyna	Dynas/4881 Lower Scheol
+Island Demon 160	4881	1729.0 1732.3	dyna	Dynas/4881 Lower Scheol
+Naxos 200	4881	1861.8 1539.2	dyna	Dynas/4881 Lower Scheol
+Sifnos 200	4881	1797.5 1559.4	dyna	Dynas/4881 Lower Scheol
+Kalymnos 210	4881	1741.7 1687.1	dyna	Dynas/4881 Lower Scheol
+Lesvos 210	4881	1836.9 1578.2	dyna	Dynas/4881 Lower Scheol
+Mykonos 210	4881	1689.6 1711.0	dyna	Dynas/4881 Lower Scheol
+Kefallonia 220	4881	1766.4 1839.0	dyna	Dynas/4881 Lower Scheol
+Poros 220	4881	1563.3 1771.3	dyna	Dynas/4881 Lower Scheol
+General Freewheeler	505	1876.1 1194.4	quest	Quest NPC/505 Avalon
+General Hardbuckle	505	1798.0 1244.1	quest	Quest NPC/505 Avalon
+General Kaehler Jr.	505	783.9 1635.6	quest	Quest NPC/505 Avalon
+Supply Master Eel	505	821.4 1664.6	quest	Quest NPC/505 Avalon
+Calista Zazzera	540	440.7 303.0	quest	Quest NPC/540 Old Athen
+Captain Cante Hawk	540	488.5 285.0	quest	Quest NPC/540 Old Athen
+Clan Party Mixer	540	512.2 291.6	quest	Quest NPC/540 Old Athen
+Eleanor Kiamarli	540	446.1 393.2	quest	Quest NPC/540 Old Athen
+Ramon Bauer	540	502.5 566.8	quest	Quest NPC/540 Old Athen
+Sirocco	540	283.1 207.0	quest	Quest NPC/540 Old Athen
+Annie Kingsglade	545	396.1 339.9	quest	Quest NPC/545 West Athen
+Graham Simmonds	545	395.0 343.9	quest	Quest NPC/545 West Athen
+Tirbo Ratcatcher	545	326.4 357.5	quest	Quest NPC/545 West Athen
+Assault Commander Sleek	550	1721.9 1909.8	quest	Quest NPC/550 Athen Shire
+High Commander Fielding	551	2751.9 3611.7	quest	Quest NPC/551 Wailing Wastes
+High Commander Fredrickson	551	2607.2 3644.5	quest	Quest NPC/551 Wailing Wastes
+High Commander Hoover	551	2598.0 3668.8	quest	Quest NPC/551 Wailing Wastes
+Supply Master Smug	551	2887.1 3554.3	quest	Quest NPC/551 Wailing Wastes
+Ethel Anthony	565	2178.2 1546.3	quest	Quest NPC/565 Newland Desert
+Gilbert Glove	565	3109.4 551.8	quest	Quest NPC/565 Newland Desert
+Herbalist Gerard	565	2814.5 1677.6	quest	Quest NPC/565 Newland Desert
+Investigator Marciello	565	1589.1 2815.6	quest	Quest NPC/565 Newland Desert
+Penelope Magistrale	565	794.6 2317.5	quest	Quest NPC/565 Newland Desert
+Sally Tall	565	1477.3 2759.3	quest	Quest NPC/565 Newland Desert
+Simon Stark	565	1151.5 1747.9	quest	Quest NPC/565 Newland Desert
+Good Time Party Mixer	566	460.3 348.3	quest	Quest NPC/566 Newland City
+Ofoz	566	261.6 319.9	quest	Quest NPC/566 Newland City
+Sprysi D'Lere	566	411.4 307.0	quest	Quest NPC/566 Newland City
+Leona	567	1079.5 444.3	quest	Quest NPC/567 Newland
+Mary-Ann	567	1446.7 384.3	quest	Quest NPC/567 Newland
+Master Divenchy	567	900.4 860.8	quest	Quest NPC/567 Newland
+Sarah Winter	567	641.6 777.7	quest	Quest NPC/567 Newland
+Dodga Demercel	585	606.8 1120.9	quest	Quest NPC/585 Aegean
+Eco Red	585	626.8 1148.5	quest	Quest NPC/585 Aegean
+Pietro Molla	585	537.6 347.9	quest	Quest NPC/585 Aegean
+Bjorn Krax	586	753.8 583.2	quest	Quest NPC/586 Wartorn Valley
+Dr.Krank	590	2962.2 1315.3	quest	Quest NPC/590 Central Artery Valley
+Zibell the Wanderer	590	3429.8 2651.3	quest	Quest NPC/590 Central Artery Valley
+Brigadier Crux	605	3206.0 513.0	quest	Quest NPC/605 Belial Forest
+Research Dome 1 Warden	605	1431.1 2530.7	quest	Quest NPC/605 Belial Forest
+Assault Commander Pax	610	2046.1 645.9	quest	Quest NPC/610 Southern Artery Valley
+Biodome 1 Warden	610	2121.3 2502.2	quest	Quest NPC/610 Southern Artery Valley
+Dr. Hercules Lincoln	610	1131.8 2375.6	quest	Quest NPC/610 Southern Artery Valley
+Major Woon	630	2975.9 677.0	quest	Quest NPC/630 Pleasant Meadows
+Fizzban	640	408.9 354.1	quest	Quest NPC/640 Tir
+Genghis Pan	640	432.9 368.8	quest	Quest NPC/640 Tir
+Iratius Kaiser	640	598.8 348.2	quest	Quest NPC/640 Tir
+High Commander Brock	646	2857.2 743.0	quest	Quest NPC/646 Tir County
+Inventor Bobic	646	1909.7 1396.8	quest	Quest NPC/646 Tir County
+Nodda Gregg	646	1929.1 1496.2	quest	Quest NPC/646 Tir County
+Sam Chin	646	2720.5 619.8	quest	Quest NPC/646 Tir County
+Carillon Thunder	650	1798.1 2206.3	quest	Quest NPC/650 Upper Stret East Bank
+Peal Thunder	650	686.2 1345.8	quest	Quest NPC/650 Upper Stret East Bank
+Annoying Dude	655	3194.5 962.1	quest	Quest NPC/655 Andromeda
+Bored Traveller	655	3307.5 873.4	quest	Quest NPC/655 Andromeda
+Bored Traveller	655	3329.2 873.1	quest	Quest NPC/655 Andromeda
+Colonist	655	3308.1 859.5	quest	Quest NPC/655 Andromeda
+Colonist	655	3319.5 859.8	quest	Quest NPC/655 Andromeda
+Colonist	655	3320.6 876.0	quest	Quest NPC/655 Andromeda
+Colonist	655	3323.5 854.3	quest	Quest NPC/655 Andromeda
+Curious Colonist	655	3312.1 881.2	quest	Quest NPC/655 Andromeda
+Helpful Colonist	655	3332.4 869.8	quest	Quest NPC/655 Andromeda
+Maddy Cardile	655	3334.7 930.5	quest	Quest NPC/655 Andromeda
+Middle-aged Guy	655	3330.1 856.2	quest	Quest NPC/655 Andromeda
+Old Lady	655	3314.6 859.8	quest	Quest NPC/655 Andromeda
+Traveller	655	3330.6 881.9	quest	Quest NPC/655 Andromeda
+Windcaller Karrec	655	3213.1 788.5	quest	Quest NPC/655 Andromeda
+Young Man	655	3315.2 855.1	quest	Quest NPC/655 Andromeda
+Young Woman	655	3314.3 856.2	quest	Quest NPC/655 Andromeda
+Brenda Diamond	665	434.7 2170.5	quest	Quest NPC/665 Broken Shores
+Force Recon Commander 191	670	1082.2 2754.7	quest	Quest NPC/670 Clondyke
+OT Bronto Chef	687	489.3 869.8	quest	Quest NPC/687 Galway Shire
+Spencer Moss	687	204.1 879.7	quest	Quest NPC/687 Galway Shire
+Sydney Finn	687	207.9 879.7	quest	Quest NPC/687 Galway Shire
+Alvin Odeleder	695	1544.1 2499.9	quest	Quest NPC/695 Lush Fields
+Bronto Drover Apprentice	695	2888.3 2903.2	quest	Quest NPC/695 Lush Fields
+OT Party Mixer	695	1527.6 506.9	quest	Quest NPC/695 Lush Fields
+City Administrator - Rex Chapman	705	904.4 522.2	quest	Quest NPC/705 Omni-1 Entertainment
+Sgt. Jasmine Cordell	705	904.2 629.3	quest	Quest NPC/705 Omni-1 Entertainment
+Smokey Willy	705	470.0 1042.9	quest	Quest NPC/705 Omni-1 Entertainment
+Bahirae Serugiusu	710	409.7 394.2	quest	Quest NPC/710 Omni-1 Trade
+Commander Kend Ash	710	434.6 421.8	quest	Quest NPC/710 Omni-1 Trade
+OT Party Mixer	710	397.7 414.4	quest	Quest NPC/710 Omni-1 Trade
+Karly Desal	716	648.1 1658.1	quest	Quest NPC/716 Omni Forest
+Lieutenant Echholt	716	476.5 1817.4	quest	Quest NPC/716 Omni Forest
+Mr. Blake	735	649.3 425.6	quest	Quest NPC/735 Rome Blue district
+Lindalu	740	358.1 286.9	quest	Quest NPC/740 Rome Green district
+Deidre Lux	790	1261.5 2846.6	quest	Quest NPC/790 Stret West Bank
+Gianna Molla	790	1289.0 2979.8	quest	Quest NPC/790 Stret West Bank
+Nihana Fincher	790	1275.0 2908.4	quest	Quest NPC/790 Stret West Bank
+William Robert	790	1194.0 2810.9	quest	Quest NPC/790 Stret West Bank
+Botanist Tuscany Devereaux	791	363.3 769.9	quest	Quest NPC/791 Holes in the Wall
+Corporal Ashley Winstead	791	372.7 749.6	quest	Quest NPC/791 Holes in the Wall
+Dr. Amanda Leon	791	343.2 747.1	quest	Quest NPC/791 Holes in the Wall
+Chief Gunner Kyle Swan	795	3634.8 573.8	quest	Quest NPC/795 The Longest Road
+Investigator - Ace Starr	795	1837.4 1213.6	quest	Quest NPC/795 The Longest Road
+Aleksei Innokenti	800	688.1 473.1	quest	Quest NPC/800 Borealis
+Ina Charlotta Kern	800	653.8 651.2	quest	Quest NPC/800 Borealis
+Peter Roland	800	690.9 478.3	quest	Quest NPC/800 Borealis
+Scientist Maud Stevens	800	492.2 388.9	quest	Quest NPC/800 Borealis
+Unicorn Duty Sergeant	800	628.3 725.9	quest	Quest NPC/800 Borealis
+Secondhand Peddler	6553	3440.8 863.1	quest	Quest NPC/6553 Andromeda - Arete Landing
+Number Nine	1404	1421.8 5369.0	quest	Quest NPC/1404 Lobby
+Ergo, Nascence Guardian of Shadows	4001	1427.0 257.5	quest	Quest NPC/4001 Jobe Research
+One Who Asks The Unasked	4005	1191.8 755.8	quest	Quest NPC/4005 Burning Marshes
+One Who Talks With The Past	4005	1190.6 758.0	quest	Quest NPC/4005 Burning Marshes
+Stephen Richards	4005	2480.6 1182.9	quest	Quest NPC/4005 Burning Marshes
+The One Who Sees Dead People	4005	1173.1 669.4	quest	Quest NPC/4005 Burning Marshes
+Dr. Rosenblatt	4310	879.9 1574.2	quest	Quest NPC/4310 Nascense Frontier
+Emissary of Jobe	4310	851.8 1064.7	quest	Quest NPC/4310 Nascense Frontier
+Sabina Florenta	4310	881.3 1577.2	quest	Quest NPC/4310 Nascense Frontier
+Scientist Donna Red	4310	984.8 1760.4	quest	Quest NPC/4310 Nascense Frontier
+Scientist Veronica Escobar	4310	742.9 1878.4	quest	Quest NPC/4310 Nascense Frontier
+Avatar Urga-Pi Thrak	4311	158.5 1064.0	quest	Quest NPC/4311 Nascense Wilds
+Prophet Yutt Thrak	4311	284.0 1007.7	quest	Quest NPC/4311 Nascense Wilds
+Ecclesiast Aban Fala	4312	1892.0 693.2	quest	Quest NPC/4312 Nascense Swamp
+Seeker Aban Kald-Nuir	4312	1860.5 697.6	quest	Quest NPC/4312 Nascense Swamp
+The One Who Walks In Circles	4312	1281.0 652.4	quest	Quest NPC/4312 Nascense Swamp
+Anticipating Six	4320	1198.7 502.1	quest	Quest NPC/4320 Penumbra Forest
+Baxter Graves	4320	594.8 1796.9	quest	Quest NPC/4320 Penumbra Forest
+Devoted Cama Zean-Mara	4320	1830.1 2587.5	quest	Quest NPC/4320 Penumbra Forest
+Devoted Cama Zean-Mara	4320	1832.4 2589.7	quest	Quest NPC/4320 Penumbra Forest
+One Who Tinkers With Gadgets	4320	1429.7 563.1	quest	Quest NPC/4320 Penumbra Forest
+One Whose Mind Is Riddled	4320	1527.2 1879.7	quest	Quest NPC/4320 Penumbra Forest
+Or-Mada of the Furious Fists	4320	993.2 156.6	quest	Quest NPC/4320 Penumbra Forest
+Or-Mada of the Furious Fists	4320	1841.0 2586.0	quest	Quest NPC/4320 Penumbra Forest
+Ruminating Strife	4320	776.8 1142.9	quest	Quest NPC/4320 Penumbra Forest
+Wandering Chemist - Blessed by Cama	4320	1045.4 1529.1	quest	Quest NPC/4320 Penumbra Forest
+Craig-Or of Preservation	4321	2232.8 1070.4	quest	Quest NPC/4321 Penumbra Valley
+Craig-Or of Preservation	4321	3322.2 1676.3	quest	Quest NPC/4321 Penumbra Valley
+Danny Sawyer	4321	2508.2 912.6	quest	Quest NPC/4321 Penumbra Valley
+Follower Wox-Yutt Van	4321	3380.1 1624.0	quest	Quest NPC/4321 Penumbra Valley
+Shivering Pete	4321	2318.2 1215.3	quest	Quest NPC/4321 Penumbra Valley
+Hiisi Arbiter	4322	1849.9 1106.1	quest	Quest NPC/4322 Penumbra Hollows
+Jobe Investigator George	4335	1400.7 2431.1	quest	Quest NPC/4335 Dark Ruins Solo
+Old Man	4336	1193.4 3296.0	quest	Quest NPC/4336 Alappaa
+Magnus 'Da'Good' Galway	4531	194.1 337.7	quest	Quest NPC/4531 Jobe Harbour
+Portal Technician	4532	370.6 360.1	quest	Quest NPC/4532 Sea of Jobe(Market)
+Devoted Enel Cama-Lux	4540	903.6 1199.2	quest	Quest NPC/4540 South Elysium
+Diviner Enel Thar-Thar	4540	861.4 1192.6	quest	Quest NPC/4540 South Elysium
+Shades Of Grey	4540	1667.7 623.1	quest	Quest NPC/4540 South Elysium
+Sipius Enel Gil-Gil	4540	886.7 1208.7	quest	Quest NPC/4540 South Elysium
+Watcher Enel Hume-Yeol	4540	877.2 1228.6	quest	Quest NPC/4540 South Elysium
+Acolyte Enel Wei	4541	486.8 1397.6	quest	Quest NPC/4541 West Elysium
+Ardent Pi Shere	4541	925.6 1481.1	quest	Quest NPC/4541 West Elysium
+One Who Has Achieved Glory	4541	433.8 997.7	quest	Quest NPC/4541 West Elysium
+Devoted Enel Thar-Ilad	4542	819.5 823.1	quest	Quest NPC/4542 Elysium
+Diviner Enel Wei-Nuir	4542	824.1 810.2	quest	Quest NPC/4542 Elysium
+Ecclesiast Enel Gil	4542	824.4 818.6	quest	Quest NPC/4542 Elysium
+Sipius Enel Mara-Ilad	4542	911.5 854.3	quest	Quest NPC/4542 Elysium
+Watcher Enel Mara-Cama	4542	761.1 935.6	quest	Quest NPC/4542 Elysium
+Devoted Enel Ilad-Ulma	4543	527.9 1760.2	quest	Quest NPC/4543 Eastern Elysium
+Follower Yutt-Ixi Shere	4543	696.5 559.5	quest	Quest NPC/4543 Eastern Elysium
+Fortuitous Hes-Man Shere	4543	706.8 576.8	quest	Quest NPC/4543 Eastern Elysium
+Guard - Elmo Fitz	4543	1004.9 635.3	quest	Quest NPC/4543 Eastern Elysium
+Hypnagogic Ixi-Bhotaar Shere	4543	667.0 565.8	quest	Quest NPC/4543 Eastern Elysium
+One Who Gives Light	4543	718.8 1562.7	quest	Quest NPC/4543 Eastern Elysium
+One Who Has Taken Vow Of Truth	4543	721.1 1553.9	quest	Quest NPC/4543 Eastern Elysium
+One Who Wins Over Mind	4543	714.2 1553.1	quest	Quest NPC/4543 Eastern Elysium
+One With A Graceful Neck	4543	1003.4 1054.3	quest	Quest NPC/4543 Eastern Elysium
+Sipius Enel Lux-Mara	4543	536.5 1758.0	quest	Quest NPC/4543 Eastern Elysium
+Visionist Dom-Xum Shere	4543	698.2 565.1	quest	Quest NPC/4543 Eastern Elysium
+Watcher Enel Ulma-Thar	4543	543.4 1776.8	quest	Quest NPC/4543 Eastern Elysium
+Ergo, Elysium Guardian of Shadows	4544	1118.4 1611.6	quest	Quest NPC/4544 Northern Elysium
+Follower Chi-Nar Shere	4544	1593.9 722.9	quest	Quest NPC/4544 Northern Elysium
+Follower Man-Wox Shere	4544	922.4 398.0	quest	Quest NPC/4544 Northern Elysium
+Fortuitous Jorr-Fes Shere	4544	1592.5 720.3	quest	Quest NPC/4544 Northern Elysium
+Fortuitous Pi-Zul Shere	4544	905.7 399.5	quest	Quest NPC/4544 Northern Elysium
+Guard - Ulf Reinhart	4544	1465.2 1320.3	quest	Quest NPC/4544 Northern Elysium
+Hypnagogic Wox-Xum Shere	4544	1589.9 721.8	quest	Quest NPC/4544 Northern Elysium
+Hypnagogic Xum-Ixi Shere	4544	916.1 392.5	quest	Quest NPC/4544 Northern Elysium
+One Who Overcomes Enemies	4544	1452.9 866.0	quest	Quest NPC/4544 Northern Elysium
+Prophet Nar Shere	4544	920.6 398.0	quest	Quest NPC/4544 Northern Elysium
+The One Loved By The Sun	4544	266.3 1014.2	quest	Quest NPC/4544 Northern Elysium
+Visionist Jorr-Dom Shere	4544	896.3 422.0	quest	Quest NPC/4544 Northern Elysium
+Ergo, Inferno Guardian of Shadows	4605	2795.9 3303.8	quest	Quest NPC/4605 Inferno
+Follower Man-Wox Shere	4622	1426.4 1074.2	quest	Quest NPC/4622 Unredeemed Elysium Temple
+Fortuitous Hes-Man Shere	4622	1226.3 936.0	quest	Quest NPC/4622 Unredeemed Elysium Temple
+Fortuitous Pi-Zul Shere	4622	1168.4 1120.8	quest	Quest NPC/4622 Unredeemed Elysium Temple
+Hypnagogic Ixi-Bhotaar Shere	4622	1262.7 1240.3	quest	Quest NPC/4622 Unredeemed Elysium Temple
+Prophet Nar Shere	4622	1218.3 1283.7	quest	Quest NPC/4622 Unredeemed Elysium Temple
+Visionist Dom-Xum Shere	4622	1219.7 1195.9	quest	Quest NPC/4622 Unredeemed Elysium Temple
+Prophet Eckel Roch	4624	913.9 -3042.0	quest	Quest NPC/4624 Unredeemed Scheol Temple
+Prophet Man Dal	4626	1196.2 -1095979.1	quest	Quest NPC/4626 Unredeemed Adonis Temple
+Sipius Aban Lux-Wei	4676	463.9 497.3	quest	Quest NPC/4676 The Garden of Aban
+Hypnagogic Urga-Lum Thrak	4677	458.6 362.0	quest	Quest NPC/4677 The Garden of Thrak
+Forrester Enel Aban	4678	369.8 416.3	quest	Quest NPC/4678 The Garden of Enel
+Garboil Chi Shere	4680	445.4 524.1	quest	Quest NPC/4680 The Garden of Shere
+Sipius Ocra Nuir-Cama	4682	468.6 495.4	quest	Quest NPC/4682 The Garden of Ocra
+Hypnagogic Urga-Xum Roch	4683	410.9 280.9	quest	Quest NPC/4683 The Garden of Roch
+Immortal Omega Eric Miller	4683	467.9 380.3	quest	Quest NPC/4683 The Garden of Roch
+Diviner Gil Yeol-Ulma	4684	475.9 269.1	quest	Quest NPC/4684 The Garden of Gilthar
+Visionist Bhotaar-Hes Dal	4686	418.6 359.4	quest	Quest NPC/4686 The Garden of Dalja
+Forrester Cama Path	4688	369.1 413.2	quest	Quest NPC/4688 The Garden of Cama
+Or-Mada of the Furious Fists	4688	501.2 223.7	quest	Quest NPC/4688 The Garden of Cama
+Or-Mada of the Furious Fists	4689	495.7 223.7	quest	Quest NPC/4689 Cama's Sanctuary
+Craig-Or of Preservation	4690	646.0 396.6	quest	Quest NPC/4690 The Garden of Vanya
+Garboil Roch Van	4690	445.0 521.3	quest	Quest NPC/4690 The Garden of Vanya
+Craig-Or of Preservation	4691	640.4 396.0	quest	Quest NPC/4691 Vanya's Sanctuary
+Forrester Gal Zean	4692	369.4 412.1	quest	Quest NPC/4692 The Garden of Lord Galahad
+Garboil Hes Mord	4694	445.2 520.7	quest	Quest NPC/4694 The Garden of Lord Mordeth
+Conserver Gil Gala-Hume	4872	2580.3 1660.9	quest	Quest NPC/4872 Adonis City
+Dr. Aleksander Koumas	4872	1425.9 626.4	quest	Quest NPC/4872 Adonis City
+Dr. Marko Steffensen	4872	1918.8 2590.1	quest	Quest NPC/4872 Adonis City
+Fourth Watch Down	4872	1916.0 519.7	quest	Quest NPC/4872 Adonis City
+Mourning Calamity Five	4872	1922.3 1107.2	quest	Quest NPC/4872 Adonis City
+One Who Gives Warnings	4872	2541.6 979.9	quest	Quest NPC/4872 Adonis City
+One Who Remembers The Past	4872	1599.0 2857.1	quest	Quest NPC/4872 Adonis City
+Operator Xum-Nar Dal	4872	1321.2 2391.4	quest	Quest NPC/4872 Adonis City
+Scott Free	4872	1631.4 569.0	quest	Quest NPC/4872 Adonis City
+Ergo, Adonis Guardian of Shadows	4873	1894.5 3813.9	quest	Quest NPC/4873 Adonis Abyss
+One Who Greets Wanderers	4877	123.1 128.7	quest	Quest NPC/4877 Adonis Entrance
+Diviner Ocra Path-Yeol	4880	936.0 1542.9	quest	Quest NPC/4880 Upper Scheol
+Dr. Jones - Physical Anthropologist	4880	1184.9 95.7	quest	Quest NPC/4880 Upper Scheol
+Dr.Hestyia - Archaeologist	4880	815.3 615.5	quest	Quest NPC/4880 Upper Scheol
+Fortuitous Dom-Nar Roch	4880	1589.1 1783.5	quest	Quest NPC/4880 Upper Scheol
+Halcyon Creed	4880	1254.9 854.6	quest	Quest NPC/4880 Upper Scheol
+Karl Berth	4880	1178.4 2052.0	quest	Quest NPC/4880 Upper Scheol
+Laila Saleem	4880	840.5 396.6	quest	Quest NPC/4880 Upper Scheol
+One Who Is Full Of Compassion	4880	1364.8 1917.7	quest	Quest NPC/4880 Upper Scheol
+One Who Is Like The Other	4880	1127.7 324.5	quest	Quest NPC/4880 Upper Scheol
+One Who Is The Same	4880	1129.4 326.4	quest	Quest NPC/4880 Upper Scheol
+One Who Never Stops Looking	4880	1471.5 1462.7	quest	Quest NPC/4880 Upper Scheol
+One Who Will Always Listen	4880	1656.2 879.3	quest	Quest NPC/4880 Upper Scheol
+One Whose Words Are Jumbled	4880	1588.8 679.1	quest	Quest NPC/4880 Upper Scheol
+One With Developing Words	4880	1420.3 235.9	quest	Quest NPC/4880 Upper Scheol
+Scouting Panorama	4880	1269.9 326.0	quest	Quest NPC/4880 Upper Scheol
+Technologist Frank Jobin	4880	1070.8 1814.7	quest	Quest NPC/4880 Upper Scheol
+Tessa Stewart	4880	1164.8 1246.0	quest	Quest NPC/4880 Upper Scheol
+Dr.Curry - Linguistic Anthropologist	4881	1094.0 1139.7	quest	Quest NPC/4881 Lower Scheol
+Dr.Darnell - Social Anthropologist	4881	309.5 1111.0	quest	Quest NPC/4881 Lower Scheol
+Ergo, Scheol Guardian of Shadow	4881	1363.3 1843.4	quest	Quest NPC/4881 Lower Scheol
+One Who Fears Corruption	4881	1180.7 1170.2	quest	Quest NPC/4881 Lower Scheol
+Vanward Four	4881	1114.4 1362.6	quest	Quest NPC/4881 Lower Scheol
+Dr. Torgrim Ness	6011	869.5 5821.6	quest	Quest NPC/6011 Arid Rift(Xan APF)
+Lindsay Wriste	6011	768.9 6473.4	quest	Quest NPC/6011 Arid Rift(Xan APF)
+Sheri Tater	6011	1120.9 5977.6	quest	Quest NPC/6011 Arid Rift(Xan APF)
+Unicorn Commander Ryker	6011	749.0 6392.9	quest	Quest NPC/6011 Arid Rift(Xan APF)
+Unicorn Demolitionist Hock	6011	1208.8 6467.4	quest	Quest NPC/6011 Arid Rift(Xan APF)

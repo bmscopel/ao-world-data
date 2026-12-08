@@ -1,0 +1,495 @@
+playfield	hash	name	monsterdata	sightings	source
+551	1CCL	1st Class Scout Patroller	26137	6	capture
+551	1SCA	1st Class Guard Patroller	26097	11	capture
+670	APOT	Apprentice OT Nano-Technician	26090	1	capture
+6013	AURL	Outzone Supplier	26092	4	capture
+4872	BIDR	Brisk Dryad	209082	4	capture
+685	BODO	Bronto Drover	26103	18	capture
+795	CAQA	Clan Advanced Quality Armorer	26092	1	capture
+550	CAQP	Clan Advanced Quality Pharmacist	26137	4	capture
+551	CDSO	Commander Lang	26125	1	capture
+4872	CDSP	Cascading Spirit	217022	26	capture
+795	CFPE	Clan Food Provider	26151	1	capture
+551	CMCH	Commander Charm	26090	1	capture
+795	CMEH	Clan Basic Tools Merchant	26097	2	capture
+670	CN21	Umpire Oppressor MK II	40073	5	capture
+551	CNBO	Commander Bo	26092	3	capture
+551	CNST	Coordinator Staple	26155	1	capture
+551	COBR	Commander Bart	26159	3	capture
+551	COCN	Commander Cunning	26159	2	capture
+551	COFI	Commander Finch	26092	1	capture
+551	COGE	Commander Grieg	26097	1	capture
+551	COJE	Commander Joe	26092	2	capture
+551	COSY	Coordinator Shelly	26090	2	capture
+551	CRSS	Coordinator Santos	40810	2	capture
+610	CYFX	Cyborg Fixer	17647	2	capture
+2161079	DAKR	Dante Karall	40818	1	capture
+551	DFPA	Defense Patroller	26097	13	capture
+551	ENMP	Engineer Maple	26088	2	capture
+551	FESN	Female Senior Watcher	26082	1	capture
+4605	GAOD	Guardian of Discord	214973	1	capture
+551	GAPT	Guard Patroller	26092	17	capture
+570	GENI	General Nirtox	26076	5	capture
+570	H292	Hardened Criminal	26090	5	capture
+635	H558	Seasoned OT Marksman	26082	12	capture
+795	H762	Skilled Clan Sharpshooter	26103	2	capture
+4630	HYYU	Hypnagogic Yutt-Chi Mord	208746	2	capture
+795	JALA	Jane Law	26137	1	capture
+670	LAMD	Death Squad	267084	18	capture
+635,670	MACO	Male Corporal	26092	4	capture
+610,670	MAEL	Male Elite Guard	26097	17	capture
+685	MAFA	Male Factory Guard	26074	4	capture
+551	MAWC	Male Watch Leader	26103	1	capture
+670	MCTH	Mick 'Nugget' McMullet	26101	1	capture
+570	MSCA	Masked Commando	26092	20	capture
+570	MSCM	Masked Commando Elite	26092	11	capture
+687	N1A4	Elian Zuwadza	258744	1	capture
+795	N1EF	Quintus Romulus	26139	4	capture
+4873	N3A4	Stinger	95357	104	capture
+670	N441	Force Recon Commander 191	267048	2	capture
+610	N443	Assault Commander Pax	26090	5	capture
+550	N44F	Assault Commander Sleek	26090	4	capture
+551	N4B7	High Commander Fielding	26092	2	capture
+551	N4BA	High Commander Fredrickson	26092	1	capture
+2161079	N4C5	Nolan Deslandes	26149	1	capture
+550	N4E0	Trash King Lackey	43352	1	capture
+570	N4E1	Cyborg Brigadier General	17637	2	capture
+570	N4E2	Cyborg Lieutenant Colonel	17645	2	capture
+4872	N54D	White Dryad	209068	95	capture
+4310	N5CA	Hwall	209354	2	capture
+670	NEOT	Neophyte OT Bureaucrat	258744	1	capture
+670	NVOT	Novice OT Engineer	26147	1	capture
+4605	OAOF	Or-Mada of Gear & Ammo	214067	2	capture
+670,685,687	OBCE	OT Bronto Chef	26090	8	capture
+685,687	OFMS	OT Furniture Merchant	26092	6	capture
+610	OFSS	OT Special Forces	267084	18	capture
+610	OIME	Dr. Hercules Lincoln	258744	2	capture
+4872	OMOP	Or-Mada of Protection	214067	4	capture
+740	ONUR	Omni-AF Urban Trooper	26137	4	capture
+4872	OROE	Or-Mada of Gear & Ammo	214067	4	capture
+4872	OROP	Or-Mada of Preservation	214067	5	capture
+670	OTLQ	OT Basic Quality Augmenter	26076	1	capture
+550	OUSN	Outpost Sentry	267084	22	capture
+551	PA1S	1st Class Defense Patroller	26097	15	capture
+4605	RNSP	Relentless Spirit	217008	15	capture
+4872	SKSR	Slinking Spirit	217022	4	capture
+551	SSCL	Smug's Control Tower	201636	10	capture
+551	SUPR	Scout Patroller	26139	13	capture
+685	THES	The Escaped Gargantula	30379	1	capture
+551	TORE	Tower Research Droid v.04	17697	58	capture
+6013	UNHB	Unicorn Coordinator	40818	5	capture
+6013	YPYN	Julia DeSilva	26076	6	capture
+4605	YTGE	Yuttos Inferno Geosurvey Dog	209173	3	capture
+1933	BLEY	Baleful Eye	96194	12	capture
+625	BLQU	Bileswarm Queen	31909	2	capture
+1933	BYOM	Betrayer of Memory	96193	2	capture
+625	CBCO	Cyborg Constructor	17641	14	capture
+625	CYAE	Cyborg Aggressor	17639	18	capture
+625	CYTC	Cyborg Techwrecker	17639	1	capture
+625	DLSG	Drill Surgeon	38385	1	capture
+630	DONR	Doctor Neraal	267084	1	capture
+625	DSPS	Diseased Prisoner	116713	1	capture
+630	FEPA	ICC Peacekeeper	26082	1	capture
+1933	FRNE	Frazzled Nerves	96195	7	capture
+620	GAOT	Valkyrie of the Triumvirate	26123	2	capture
+570	GEVI	General Vivyan	26082	1	capture
+1933	GUOF	Guardian of Thought	95352	10	capture
+630	H697	Seasoned Ruffian	26076	2	capture
+630	H872	Skilled Virusbuilder	26151	3	capture
+1933	JEAL	Jealousy	96194	2	capture
+630	LMMG	Assault Trooper	249667	6	capture
+620	MCCM	Drill Sergeant Sotoh	273427	7	capture
+620	MDCM	Drill Sergeant Weston	273427	4	capture
+1933	MIFR	Mind Fragment	96195	12	capture
+630	MIMO	Corporal Morrisson	26149	1	capture
+1933	MISH	Mind Shard	96193	16	capture
+620	MKCD	Drill Sergeant Estare	273427	1	capture
+630	MLPA	ICC Peacekeeper	26139	2	capture
+620	MRRY	Primary Computer Terminal	273577	3	capture
+615	N1F9	Sean Powell	40810	6	capture
+620	N434	Drill Sergeant Nortin	273427	3	capture
+620	N436	Data Encryption Terminal	273577	6	capture
+630	N445	Major Woon	267170	1	capture
+615	N4E4	Vulture Feuder	30363	1	capture
+615	N503	Dust Brigade Drone - Omega	209712	1	capture
+615	N504	Dust Brigade Security Drone	209712	12	capture
+1933	NETH	Neleb the Deranged	26157	2	capture
+1933	NOHA	Notum Habit	85351	7	capture
+620	OIRX	Secondary Computer Terminal	273577	3	capture
+716	OISC	Omni-Pol Shock Trooper FI677-339	41652	3	capture
+620	ORAU	Order Automator	17697	2	capture
+630	PACS	Pierce Class Slayerdroid	218783	3	capture
+1933	PUHA	Pulsing Hatred	95353	3	capture
+620	QRBL	Quartus Bully	26101	6	capture
+716	RPOR	Reprogrammed OT Warbot	273568	3	capture
+1933	SAED	Sanity's Edge	85351	2	capture
+625	SCPN	Silenced Prisoner	116713	1	capture
+630	SEKI	Sergeant Kingdon	26097	1	capture
+620	SENN	Secundus Nanoaddict	26092	6	capture
+620	TEBU	Tertius Bully	26101	4	capture
+620	TEFE	Tertius Felon	26097	8	capture
+1933	THOF	Thief of Reason	96193	1	capture
+625	UAPR	Umbral Prisoner	116713	2	capture
+1933	UNFE	Unrelenting Fear	30379	5	capture
+120	CCUJ	Man-At-Arms	26092	245	capture
+120	GHMI	Ghasap's Minion	41692	139	capture
+120	SIBE	Sir Bedivere	26101	8	capture
+120	SIGR	Sir Gareth	26139	8	capture
+120	SIKA	Sir Kay	26141	10	capture
+120	SILM	Sir Lamorak	26103	8	capture
+120	SRBS	Sir Bors	26139	7	capture
+120	SRGA	Sir Gaheris	26135	8	capture
+120	SRGW	Sir Gawain	26139	8	capture
+120	SRPR	Sir Percival	26092	8	capture
+120	SRTR	Sir Tristan	26088	8	capture
+4696	TTIB	Or-Mada	214067	14	capture
+4321,4627,4628	FOBE	Forgotten Beast	217019	80	capture
+4320,4627	OLML	Kuir-Mare	214087	9	capture
+4623	XDQL	El-Korat	214083	19	capture
+4872	CBGL	Crabby Golem	214982	2	capture
+4629	SIST	Slinking Spirit	217022	4	capture
+4623,4624	SKST	Slinking Spirit	217022	4	capture
+4504,4505,4540,4541,4542,4543	QTJQ	Len-Dasa	214072	21	capture
+4543,4544	MSOL	Heckler of Elements	214982	6	capture
+4321,4627,4628	SGSI	Slinking Spirit	217022	4	capture
+4320	FBKR	Len-Wu	214072	10	capture
+4872	FHZR	Cantankerous  Golem	214982	1	capture
+6055	MECD	Masked Commando	26092	29	capture
+4872	JLTP	El-Korat	214083	19	capture
+4872	MODA	Mooching Dryad	209068	1	capture
+4005	IESP	Infernal Spirit Hunter	209215	5	capture
+4005	NWCZ	El-Feret	214083	20	capture
+4682,4698,4880	ODOR	Or-Mada of Preservation	214067	6	capture
+4312,4676	OOOS	Or-Mada of Preservation	214067	6	capture
+4676	OROF	Or-Mada of Protection	214067	5	capture
+4312,4676	OROO	Or-Mada of Protection	214067	5	capture
+4320,4688,4689	OMOG	Or-Mada of Gear & Ammo	214067	6	capture
+4312,4676	OOOM	Or-Mada of Gear & Ammo	214067	6	capture
+4532	POTN	Portal Technician	26103	2	capture
+4872	MJKJ	Rawa-El	247042	20	capture
+4321	ROWA	Rowa-El	247043	18	capture
+4321	HCOA	Heckler of Amity	214982	0	capture
+4321	HCOT	Heckler of the Hourglass	214982	0	capture
+4605	HOOO	Heckler of Hope	214982	0	capture
+4881	ISHE	Island Heckler	214982	0	capture
+4872	MSOD	Heckler of Dreams	214982	0	capture
+4881	N275	Brink Heckler	214982	0	capture
+4872	N39A	Heckler of Dreams	214982	0	capture
+4313	N5BB	Heckler of Evolution	214982	0	capture
+4005	FRFL	Fire Flea	17657	0	capture
+6012	MTFL	Mutant Flea	17657	0	capture
+6050	BDRL	Badgering Rollerrat	17687	0	capture
+4694	N2A1	Ardent Nar Mord	208746	0	capture
+4694	N2A2	Ardent Nar Mord	208746	0	capture
+	LTAN	Ardent Nar Mord	208746	0	capture
+4005	FLEK	Follower Eckel-Jorr Mord	208746	0	capture
+4605	FLGB	Follower Gulu-Abad Mord	208746	0	capture
+4005	FTDC	Fortuitous Dom-Chi Mord	208746	0	capture
+4605	FRMN	Fortuitous Man-Lum Mord	208746	0	capture
+4605	N52D	Fortuitous Man-Lum Mord	208746	0	capture
+4694	N237	Garboil Hes Mord	208746	0	capture
+4695	GRIM	Garboil Ixi Mord	208746	0	capture
+4605	HYDO	Hypnagogic Dom-Abad Mord	208746	0	capture
+4695	HYDM	Hypnagogic Dom-Wox Mord	208746	0	capture
+4694	HYOR	Hypnagogic Orma-Lum Mord	208746	0	capture
+4005	HYPI	Hypnagogic Pi-Pi Mord	208746	0	capture
+4630	N260	Immortal Hypnagogic Yutt-Chi Mord	208746	0	capture
+4695	OPHE	Operator Hes-Pi Mord	208746	0	capture
+4694	OPNA	Operator Nar-Chi Mord	208746	0	capture
+4630	SEPP	Patriarch Prophet Man Mord	208746	0	capture
+4630	PRAB	Prophet Abad Mord	208746	0	capture
+4005	VIDH	Visionist Dom-Hes Mord	208746	0	capture
+4694	VSNR	Visionist Nar-Man Mord	208746	0	capture
+	QB70	Blessed Silvertail	208922	0	capture
+	Q0F0	Cursed Silvertail	208922	0	capture
+4504,4541,4542,4543	EHSI	Etheral Silvertail	208922	0	capture
+4505,4540	LCSL	Lucent Silvertail	208922	0	capture
+4505,4540,4543,4544	TQSI	Tranquil Silvertail	208922	0	capture
+4313	ESSI	Young Silvertail	208922	0	capture
+4872	YUGO	Yuttos Adonis Geosurvey Dog	209173	0	capture
+4504,4505,4540,4541,4543,4544	ELGE	Yuttos Elysium Geosurvey Dog	209173	0	capture
+	SODR	Brutal Soul Dredge	209215	0	capture
+4881	CDSD	Cordial Soul Dredge	209215	0	capture
+4881	DSSU	Dismal Soul Dredge	209215	0	capture
+	EISO	Eidolean Soul Dredge	209215	0	capture
+4872	GHSD	Gashing Soul Dredge	209215	0	capture
+4881	GESL	Gentle Soul Dredge	209215	0	capture
+4881	HOSD	Harrowing Soul Dredge	209215	0	capture
+4881	JESL	Jejune Soul Dredge	209215	0	capture
+4881	OPSU	Oppressing Soul Dredge	209215	0	capture
+4881	PNSU	Pleasant Soul Dredge	209215	0	capture
+4881	PSSU	Prosy Soul Dredge	209215	0	capture
+4540,4543	SASU	Sadistic Soul Dredge	209215	0	capture
+4872	SGSR	Scratching Soul Dredge	209215	0	capture
+4872	SISD	Snatching Soul Dredge	209215	0	capture
+	SLSD	Spiritless Soul Dredge	209215	0	capture
+4872	TESU	Tearing Soul Dredge	209215	0	capture
+	THEY	The Elysian Soul Dredge	209215	0	capture
+	IMWX	The Infernal Soul Dredge	209215	0	capture
+	TSSE	The Scheolian Soul Dredge	209215	0	capture
+4881	BESD	Beefy Spider	209347	0	capture
+4880	BFSP	Beefy Spider	209347	0	capture
+4880	CYSD	Canyon Spider	209347	0	capture
+4880	N276	Canyon Spider	209347	0	capture
+4505,4540,4544	CPSP	Chill Spider	209347	0	capture
+4880	GSSP	Gross Spider	209347	0	capture
+4881	N110	Gross Spider	209347	0	capture
+4881	N114	Gross Spider	209347	0	capture
+4880	HESD	Heavy Spider	209347	0	capture
+4881	HVSR	Heavy Spider	209347	0	capture
+4880	HNSR	Highlands Spider	209347	0	capture
+4880	N279	Highlands Spider	209347	0	capture
+4880	N27A	Moor Spider	209347	0	capture
+4881	MUGR	Mutant Granite Spider	209347	0	capture
+4881	N33A	Mutant Granite Spider	209347	0	capture
+4881	OBSD	Obese Spider	209347	0	capture
+4880	OBSR	Obese Spider	209347	0	capture
+4543	CPSD	Shiver Spider	209347	0	capture
+4543	N386	Shiver Spider	209347	0	capture
+4605	LRAN	Silent Spider	209347	0	capture
+4312,4676	OOOA	Or-Mada of Flaming Barrels	214067	0	capture
+4320,4688,4689	ODOF	Or-Mada of the Furious Fists	214067	0	capture
+4320,4688,4689	OMOR	Or-Mada of the Furious Fists	214067	0	capture
+4312,4676	OMOS	Or-Mada of the Furious Fists	214067	0	capture
+4320,4688,4689	OMOU	Or-Mada of the Furious Fists	214067	0	capture
+4688	N5D7	Or-Mada of the Furious Fists	214067	0	capture
+4689	N5D8	Or-Mada of the Furious Fists	214067	0	capture
+750	BGGO	Bog Golem	214982	0	capture
+4872	CYGE	Cranky Golem	214982	0	capture
+4872	CYGL	Cranky Golem	214982	0	capture
+4872	DOGE	Dormant Golem	214982	0	capture
+4872	N398	Dormant Golem	214982	0	capture
+4321	N326	Great Ice Golem	214982	0	capture
+	TAGI	The Great Ice Golem	214982	0	capture
+	LTAO	Ardent Orma Dal	247042	0	capture
+4872	FOMN	Follower Man-Hes Dal	247042	0	capture
+4872	FLNR	Follower Nar-Urga Dal	247042	0	capture
+4626	FRDO	Fortuitous Dom-Roch Dal	247042	0	capture
+4626	FOMA	Fortuitous Man-Nar Dal	247042	0	capture
+4626	FRNA	Fortuitous Nar-Jorr Dal	247042	0	capture
+4872	FRWO	Fortuitous Wox-Pi Dal	247042	0	capture
+4687	GABH	Garboil Bhotaar Dal	247042	0	capture
+4687	HPHE	Hypnagogic Hes-Xum Dal	247042	0	capture
+4872	HYJO	Hypnagogic Jorr-Thrak Dal	247042	0	capture
+4626	HYLU	Hypnagogic Lum-Orma Dal	247042	0	capture
+4687	IGLH	Operator Pi-Nar Dal	247042	0	capture
+4624	SRPH	Patriarch Prophet Dom Dal	247042	0	capture
+4880	N35A	Patriarch Prophet Dom Dal	247042	0	capture
+4626	N1C1	Patriarch Prophet Man Dal	247042	0	capture
+4626	N29D	Prophet Man Dal	247042	0	capture
+4872	VILU	Visionist Lum-Bhotaar Dal	247042	0	capture
+4626	VIUR	Visionist Urga-Wox Dal	247042	0	capture
+	Q479	Primary Terminal	273577	0	capture
+	Q96C	Secondary terminal	273577	0	capture
+605	LIM3	Clan Panther	30356	0	capture
+605	N448	Clan Panther	30356	0	capture
+1862	N495	Den Nano-Mantis	30375	0	capture
+646	N4FD	Mutilated Claw-C22	38387	0	capture
+585	N00A	Blubbag Dyna Boss	40075	0	game client
+585	N00F	Android Dyna Boss	17649	0	game client
+585	N01B	Manteze Dyna Boss	41369	0	capture
+585	N01C	Manteze Dyna Boss	41369	0	capture
+585	N01D	Mechdog Dyna Boss	17720	0	capture
+585	N01E	Android Dyna Boss	17649	0	game client
+585	N025	Android Dyna Boss	17649	0	game client
+585	N02B	Anun Slicer Dyna Boss	38389	0	game client
+585	N02C	Manteze Dyna Boss	41369	0	capture
+655	N02F	Hammerbeast Dyna Boss	30383	0	game client
+655	N036	Shadow Mutant Dyna Boss	30464	0	game client
+655	N03F	Shadow Mutant Dyna Boss	30464	0	game client
+605	N049	Ottou Dyna Boss	22790	0	game client
+605	N05A	Nanofreak Dyna Boss	38394	0	game client
+605	N060	Nanofreak Dyna Boss	38394	0	game client
+605	N061	Biledrinker Dyna Boss	30260	0	capture
+605	N062	Biledrinker Dyna Boss	30260	0	capture
+590	N067	Anun Slicer Dyna Boss	38389	0	game client
+590	N070	Anun Slicer Dyna Boss	38389	0	game client
+590	N073	Nanofreak Dyna Boss	38394	0	game client
+565	N079	Blind Eyemutant Dyna Boss	17653	0	game client
+716	N08F	Blubbag Dyna Boss	40075	0	game client
+716	N091	Igruana Dyna Boss	22794	0	capture
+716	N095	Shadow Mutant Dyna Boss	30464	0	game client
+716	N099	Nighthowler Dyna Boss	30352	0	capture
+570	N09F	Anun Slicer Dyna Boss	38389	0	game client
+570	N0A2	Anun Slicer Dyna Boss	38389	0	game client
+570	N0A3	Anun Slicer Dyna Boss	38389	0	game client
+570	N0A4	Anun Slicer Dyna Boss	38389	0	game client
+570	N0A5	Anun Slicer Dyna Boss	38389	0	game client
+570	N0A6	Anun Slicer Dyna Boss	38389	0	game client
+570	N0A7	Anun Slicer Dyna Boss	38389	0	game client
+570	N0AE	Anun Slicer Dyna Boss	38389	0	game client
+570	N0B0	Sand Demon Dyna Boss	40515	0	capture
+600	N0BB	Manteze Dyna Boss	41369	0	capture
+600	N0BD	Manteze Dyna Boss	41369	0	capture
+600	N0BE	Manteze Dyna Boss	41369	0	capture
+600	N0BF	Manteze Dyna Boss	41369	0	capture
+600	N0C2	Unfinished Breed Dyna Boss	45603	0	game client
+600	N0C3	Unfinished Breed Dyna Boss	45603	0	game client
+600	N0C4	Manteze Dyna Boss	41369	0	capture
+551	N0CB	Clawfinger Forefather Dyna Boss	38387	0	game client
+750	N0DC	Medusa Dyna Boss	26048	0	game client
+4541	N5D1	Rippled Eremite	209158	0	capture
+647	R2RA	R-2000 Vermin Disposal Unit	17714	2	capture
+600	BLHT	Black Hat	26092	6	capture
+750	CN19	GalacTech Pacifier MK III	40073	13	capture
+600	CPCC	Crypto Cracker	26151	5	capture
+600	JALG	Soul Swapper	85351	3	capture
+700	N51A	Omni-Pol Commissioner Lee	262966	2	capture
+750	N51D	Omni Special Forces	26092	27	capture
+700	OATO	Omni-AF Trooper	26151	5	capture
+700	OLEU	Omni-Pol Elite Guard	249667	2	capture
+710	OLLO	OT Basic Quality Pharmacist	26088	6	capture
+710	OOOG	OT Organization Items Merchant	26097	6	capture
+750	SGMO	Sergeant Major Sovic	26074	3	capture
+647	HOOE	Hologram of Adeline Guerra	26155	2	capture
+2161073	AUCB	Augmented Cyborg Devastator	17637	4	capture
+2161073	AUCO	Augmented Cyborg Hellfury	17641	6	capture
+2161073	AUCY	Augmented Cyborg Eradicator	17639	5	capture
+2161073	CYDE	Cyborg Devastator	17647	5	capture
+2161073	CYER	Cyborg Eradicator	17645	2	capture
+2161073	CYHE	Cyborg Hellfury	17639	6	capture
+647,2161073	CYTE	Cyborg Technician	17647	9	capture
+2161073	ERVT	Eradicator Deimos	17641	1	capture
+2161073	GEXL	General Severus	17639	2	capture
+2161073	PRIN	Prototype Inferno	17639	2	capture
+2161073	TEYN	Techleader Praetor	17645	2	capture
+2161073	THVI	Commander Jocasta	154698	2	capture
+505	FEKN	Female Knight Guard	40816	1	capture
+505	SCYW	Anun Slicer	38389	13	capture
+505	EECN	Eel's Control Tower	205627	12	capture
+505	GEFE	General Freewheeler	26092	3	capture
+505	H008	Seasoned OT Soldier	26155	1	capture
+505	N4D0	Dr. Henrik Stevenson	26092	1	capture
+505	N4E3	Hammer Beast	30383	3	capture
+505	OMSL	Omni-Pol Slayerdroid DZ890-7113-809N	22821	9	capture
+505	SGBR	Sergeant Brad	26159	1	capture
+505	SGFR	Sergeant Frank	26097	3	capture
+505	SGJA	Sergeant Janet	26125	1	capture
+505	SGMA	Sergeant Magenta	26092	2	capture
+505	SGRO	Sergeant Rocky	26090	1	capture
+505	SUMS	Supply Master Eel	26135	2	capture
+505	DCRA	Sandcrawler	205934	17	capture
+505	EGMO	Engineer Moses	26088	2	capture
+505	GNHA	General Hardbuckle	26092	1	capture
+505	INOF	Information Officer Schultz	40810	2	capture
+505	IROF	Information Officer Sweeny	26090	2	capture
+505	IROI	Information Officer Stiller	26159	2	capture
+505	OICO	Omni-Pol Command Juggernaut	22798	3	capture
+505	OMUT	Nanomutant	38394	19	capture
+505	SGRI	Sergeant Riff	26159	1	capture
+551	APCM	Apprentice Clan Meta-Physicist	40810	6	capture
+551	FECL	Freshman Clan Doctor	40816	1	capture
+551	IVFP	Novice Clan Agent	26133	1	capture
+551	RECF	Rookie Clan Fixer	26088	1	capture
+551	RPWJ	Neophyte Clan Adventurer	26101	1	capture
+551	SRMH	Clan Trader	40816	3	capture
+-	Q8AE	Alien Agency Handler	283531	2	capture
+505	N568	General Freewheeler	26092	6	capture
+695	NANO	Nanobot Hacker	26137	5	capture
+505	N5B5	Nanomutant	38394	19	capture
+505	N538	Sandcrawler	205934	17	capture
+505	N54B	Supply Master Eel	26135	2	capture
+4872	AXIS	Bronto Mama	30346	1	capture
+551,565,655	BRMS	Bronto Mama	30346	1	capture
+4213,4222	CGDQ	Bronto Mama	30346	1	capture
+4872	CIIT	Bronto Mama	30346	1	capture
+4872	CUSP	Bronto Mama	30346	1	capture
+4872,4873	DAST	Bronto Mama	30346	1	capture
+4872	FOUR	Bronto Mama	30346	1	capture
+4213,4215,4222,4224	JIKI	Bronto Mama	30346	1	capture
+4872	LRDR	Bronto Mama	30346	1	capture
+1862	MN15	Bronto Mama	30346	1	capture
+4872	MRJP	Bronto Mama	30346	1	capture
+4872	VESI	Bronto Mama	30346	1	capture
+4872	WKSO	Bronto Mama	30346	1	capture
+4872	WTDY	Bronto Mama	30346	1	capture
+1833	EIQU	Janella Gheron	26123	1	capture
+647	N4C7	Janella Gheron	26123	1	capture
+550	N4DF	Trash King	45873	1	capture
+4321,4690,4691	CIOO	Craig-Or of Preservation	208640	3	capture
+655	AALV	Leet	17655	25	capture
+1862	DS02	Leet	17655	25	capture
+111	EXDP	Leet	17655	25	capture
+750	SILZ	Leet	17655	25	capture
+790	N1EC	Eddie	26097	2	capture
+790	TOAS	Tattoo Artist	26092	2	capture
+790	WIRB	William Robert	265985	1	capture
+565	TTTK	Mornitor	22794	12	capture
+1862	DS06	Nightcrawler	30379	25	capture
+1862	DS06	Young Malle	17660	28	capture
+610	N443	Assault Commander Pax	26090	1	capture
+550	N44F	Assault Commander Sleek	26090	1	capture
+4872	N395	Brisk Dryad	209082	3	capture
+4364	N40E	Clan Liaison	257054	6	capture
+610	N548	Cyborg Fixer	17647	1	capture
+670	N43D	Death Squad	267084	18	capture
+610	N52F	Dr. Hercules Lincoln	258744	1	capture
+4872	N22A	Dr. Marko Steffensen	268104	1	capture
+687	N1A4	Elian Zuwadza	258744	1	capture
+565	N208	Ethel Anthony	248060	1	capture
+655	N4C1	Fia Lou	26090	3	capture
+670	N441	Force Recon Commander 191	267048	1	capture
+4872	N226	Fourth Watch Down	22802	1	capture
+566	N1E2	Good Time Party Mixer	26151	1	capture
+551	N4B7	High Commander Fielding	26092	1	capture
+551	N4BA	High Commander Fredrickson	26092	1	capture
+551	N4B9	High Commander Hoover	203724	1	capture
+4310	N5CA	Hwall	209354	1	capture
+4872	N23A	Jackson Turnfloat	268105	1	capture
+6013	N3E2	Julia DeSilva	26076	2	capture
+735	N1D6	Mr. Blake	245897	1	capture
+610	N43C	OT Special Forces	267084	5	capture
+566	N1FE	Ofoz	26139	2	capture
+4364	N40F	Omni-Tek Observer	26088	6	capture
+4872	N22C	One Who Remembers The Past	22802	2	capture
+4872	N227	Operator Xum-Nar Dal	247042	1	capture
+550	N447	Outpost Sentry	267084	6	capture
+6013	N470	Outzone Supplier	26092	2	capture
+655	N1F6	Peacekeeper Constad	26092	3	capture
+795	N1EF	Quintus Romulus	26139	1	capture
+566	N1E6	Sprysi D'Lere	274389	2	capture
+4005	N245	Stephen Richards	26131	1	capture
+687	N1D5	Sydney Finn	258346	1	capture
+4605	N243	The Retainer Of Ergo	22802	2	capture
+550	N4E0	Trash King Lackey	43352	1	capture
+6013	N3DA	Unicorn Commander Labbe	257305	3	capture
+6013	N3D5	Unicorn Coordinator	40818	4	capture
+4364	N410	Unicorn Security Administrator	247033	6	capture
+4605	N370	Victor Nonya	26092	1	capture
+4686	N25F	Visionist Bhotaar-Hes Dal	247042	1	capture
+4310	N299	Weaver of Malice	209354	12	capture
+630	N43F	Assault Trooper	249667	6	capture
+625	N454	Babyface	40065	1	capture
+625	N455	Bileswarm Worker	31909	10	capture
+625	N533	Cyborg Aggressor	17639	9	capture
+625	N534	Cyborg Constructor	17641	8	capture
+625	N536	Cyborg Techwrecker	17639	1	capture
+620	N436	Data Encryption Terminal	273577	1	capture
+620	N434	Drill Sergeant Nortin	273427	1	capture
+625	N457	Drill Surgeon	38385	1	capture
+625	N458	Fearplanter	38394	2	capture
+716	N4D1	Lieutenant Echholt	245898	1	capture
+630	N445	Major Woon	267170	1	capture
+615	N1F9	Sean Powell	40810	1	capture
+566	N4B3	Warden Ystanes	26097	1	capture
+600	N5AD	Black Hat	26092	5	capture
+710	N1F5	Commander Kend Ash	246862	1	capture
+600	N5AE	Crypto Cracker	26151	5	capture
+710	N301	Elliot Fairlane	26097	1	capture
+567	N1E8	Leona	254460	1	capture
+710	N1F3	Lieutenant Antonio Neal	26092	1	capture
+567	N205	Mary-Ann	248078	1	capture
+600	N537	Nanobot Hacker	26137	5	capture
+710	N4D2	OT Party Mixer	26137	1	capture
+700	N51A	Omni-Pol Commissioner Lee	262966	1	capture
+700	N51B	Omni-Pol Elite Guard	249667	2	capture
+505	N532	Anun Slicer	38389	12	capture
+505	N4D0	Dr. Henrik Stevenson	26092	1	capture
+505	N568	General Freewheeler	26092	1	capture
+505	N5B5	Nanomutant	38394	16	capture
+505	N538	Sandcrawler	205934	14	capture
+505	N54B	Supply Master Eel	26135	1	capture
+790	N1FB	Deidre Lux	26076	1	capture
+790	N1EC	Eddie	26097	1	capture
+790	N1E9	Gianna Molla	254445	1	capture
+550	N4DF	Trash King	45873	1	capture

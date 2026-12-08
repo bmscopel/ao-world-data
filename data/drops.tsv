@@ -1,0 +1,292 @@
+mob	item_id	item_name	chance_low	chance_high	source
+Cascading Molokh	269992	Bane of Ice	100	100	documented
+Cascading Molokh	270000	Frozen Crystal Compound	100	100	documented
+The Icy Obelisk	270000	Frozen Crystal Compound	100	100	documented
+Captain "Rik-Rak" Jones	156576	Assault-class Tank Armor	100	100	documented
+Administrator DeValos	275382	Nanobot Infusion Device	100	100	documented
+Eumenides	287146	Wall-Mounted Titanium Rod	100	100	documented
+Vergil Aeneid	287146	Wall-Mounted Titanium Rod	100	100	documented
+Abmouth Supremus	287146	Wall-Mounted Titanium Rod	100	100	documented
+Abmouth Supremus	202717	Ring of the Nucleus Basalis	100	100	documented
+The Re-Incarnator	204829	Nano Crystal (Lien's Crystalizer)	100	100	documented
+The Re-Incarnator	206253	Iron-bound Funeral Urn	100	100	documented
+Jeuru the Defiler	206049	Maw of the Abyss	30	35	documented
+Jeuru the Defiler	206056	Icebound Heart	15	20	documented
+Jeuru the Defiler	206061	Frost-bound Reaper	25	30	documented
+Jeuru the Defiler	206053	Prelude to Chaos	20	25	documented
+Jeuru the Defiler	206192	Dominus Robe	9	10	documented
+Jeuru the Defiler	206248	Bloodshed Armband	6	7	documented
+Jeuru the Defiler	206064	Jeuru's Oscillating Ligature	100	100	documented
+Jeuru the Defiler	205957	Carapace of the Infernal Tyrant (Body)	3	4	documented
+Jeuru the Defiler	206204	Twilight's Murder	3	4	documented
+Jeuru the Defiler	206232	Second Circle of the Inner Sanctum	7	8	documented
+Jeuru the Defiler	206257	Inner Sanctum Knowledge (top half of key)	100	100	documented
+Jeuru the Defiler	206477	Small Obsidian Jar	6	7	documented
+Jeuru the Defiler	206253	Iron-bound Funeral Urn	15	20	documented
+Iskop the Idolator	206049	Maw of the Abyss	12	13	documented
+Iskop the Idolator	206056	Icebound Heart	20	25	documented
+Iskop the Idolator	206061	Frost-bound Reaper	30	35	documented
+Iskop the Idolator	206053	Prelude to Chaos	30	35	documented
+Iskop the Idolator	206192	Dominus Robe	9	10	documented
+Iskop the Idolator	206248	Bloodshed Armband	25	30	documented
+Iskop the Idolator	206136	Charred Abaddon Chassis	6	7	documented
+Iskop the Idolator	205961	Carapace of the Infernal Tyrant (Helmet)	6	7	documented
+Iskop the Idolator	206204	Twilight's Murder	40	45	documented
+Iskop the Idolator	206232	Second Circle of the Inner Sanctum	9	10	documented
+Iskop the Idolator	206258	Inner Sanctum Knowledge (bottom half of key)	100	100	documented
+Iskop the Idolator	206477	Small Obsidian Jar	25	30	documented
+Iskop the Idolator	206253	Iron-bound Funeral Urn	9	10	documented
+Dominus Ummoh	206047	Parasitic Hecataleech	10	11	documented
+Dominus Ummoh	206055	Frost Shard	18	20	documented
+Dominus Ummoh	206059	Skull of Misery	3	4	documented
+Dominus Ummoh	206060	Skull of Despair	7	8	documented
+Dominus Ummoh	206018	Mnemonic Fragment	20	25	documented
+Dominus Ummoh	206192	Dominus Robe	20	25	documented
+Dominus Ummoh	206013	Might of the Revenant	10	11	documented
+Dominus Ummoh	206015	Corrupted Flesh	10	11	documented
+Dominus Ummoh	206008	Desecrated Bloodmark	18	20	documented
+Dominus Ummoh	206011	Blighted Soulmark	3	4	documented
+Dominus Ummoh	206136	Charred Abaddon Chassis	14	15	documented
+Dominus Ummoh	205961	Carapace of the Infernal Tyrant (Helmet)	8	9	documented
+Dominus Ummoh	205950	Gloomfall Armor (Helmet)	5	6	documented
+Dominus Ummoh	206201	Bloodslave Ring	3	4	documented
+Dominus Ummoh	206202	Ring of Putrescent Flesh	14	15	documented
+Dominus Ummoh	206203	Ring of Wilting Flame	3	4	documented
+Dominus Ummoh	206237	Third Circle of the Inner Sanctum	13	14	documented
+Dominus Ummoh	206242	Teachings of the Immortal One	7	8	documented
+Dominus Ummoh	206068	Constrained Gridspace Waveform	1	2	documented
+Dominus Ummoh	206254	Rusted Iron-bound Funeral Urn	20	25	documented
+Dominus Ummoh	206017	Rod of Dismissal	20	25	documented
+Dominus Jiannu	206047	Parasitic Hecataleech	8	9	documented
+Dominus Jiannu	206055	Frost Shard	8	9	documented
+Dominus Jiannu	206192	Dominus Robe	9	10	documented
+Dominus Jiannu	206013	Might of the Revenant	4	5	documented
+Dominus Jiannu	206015	Corrupted Flesh	10	11	documented
+Dominus Jiannu	206008	Desecrated Bloodmark	4	5	documented
+Dominus Jiannu	206011	Blighted Soulmark	4	5	documented
+Dominus Jiannu	206136	Charred Abaddon Chassis	4	5	documented
+Dominus Jiannu	206155	Abaddon Upgrade: Skill	9	10	documented
+Dominus Jiannu	206156	Abaddon Upgrade: Essence	9	10	documented
+Dominus Jiannu	205961	Carapace of the Infernal Tyrant (Helmet)	8	9	documented
+Dominus Jiannu	205950	Gloomfall Armor (Helmet)	2	3	documented
+Dominus Jiannu	206201	Bloodslave Ring	11	12	documented
+Dominus Jiannu	206202	Ring of Putrescent Flesh	4	5	documented
+Dominus Jiannu	206203	Ring of Wilting Flame	7	8	documented
+Dominus Jiannu	206237	Third Circle of the Inner Sanctum	3	4	documented
+Dominus Jiannu	206242	Teachings of the Immortal One	4	5	documented
+Dominus Jiannu	206254	Rusted Iron-bound Funeral Urn	3	4	documented
+Dominus Jiannu	287145	Mercury Vapor Excitation Globe	100	100	documented
+Inobak the Gelid	206047	Parasitic Hecataleech	50	55	documented
+Inobak the Gelid	206055	Frost Shard	45	50	documented
+Inobak the Gelid	206057	Gelid Blade of Inobak	100	100	documented
+Inobak the Gelid	206136	Charred Abaddon Chassis	3	4	documented
+Inobak the Gelid	206155	Abaddon Upgrade: Skill	1	2	documented
+Inobak the Gelid	206156	Abaddon Upgrade: Essence	6	7	documented
+Inobak the Gelid	205957	Carapace of the Infernal Tyrant (Body)	3	4	documented
+Inobak the Gelid	205951	Gloomfall Armor (Body)	5	6	documented
+Inobak the Gelid	206201	Bloodslave Ring	1	2	documented
+Inobak the Gelid	206203	Ring of Wilting Flame	3	4	documented
+Inobak the Gelid	206237	Third Circle of the Inner Sanctum	2	3	documented
+Inobak the Gelid	206246	The Primeval Skull	2	3	documented
+Inobak the Gelid	206247	Fist of the Dominator	1	2	documented
+Inobak the Gelid	206068	Constrained Gridspace Waveform	1	2	documented
+Inobak the Gelid	206017	Rod of Dismissal	5	6	documented
+Inobak the Gelid	287145	Mercury Vapor Excitation Globe	100	100	documented
+Mick 'Nugget' McMullet	152713	Shades of Lucubration	100	100	documented
+R-2000 Vermin Disposal Unit	164552	Disposal Unit Electrical Toolset	100	100	documented
+Neleb the Deranged	151895	Neleb's Nano-circuit Robe	100	100	documented
+Neleb the Deranged	151896	Fractured Sanity	100	100	documented
+Neleb the Deranged	152026	Neleb's Notum Battlerod	100	100	documented
+Neleb the Deranged	274972	Dream Mesh Circuit	100	100	documented
+Defender of the Three	204649	Notum Splice	100	100	documented
+Defender of the Three	204750	Howling Skull	100	100	documented
+Windcaller Yatila	204829	Nano Crystal (Lien's Crystalizer)	100	100	documented
+Windcaller Yatila	204653	Barrow Strength	100	100	documented
+Windcaller Yatila	204596	Bloodleech Ring	100	100	documented
+Windcaller Yatila	275083	Red Berry Wine	100	100	documented
+The Re-Animator	204698	Withered Flesh	100	100	documented
+The Re-Animator	204708	Crumbling Funeral Urn	100	100	documented
+The Re-Animator	275083	Red Berry Wine	100	100	documented
+Lien the Memorystalker	204602	Dark Memories	80	90	documented
+Lien the Memorystalker	204603	Memory Loop	30	45	documented
+Lien the Memorystalker	204752	Skull of Lamentation	100	100	documented
+Lien the Memorystalker	204708	Crumbling Funeral Urn	100	100	documented
+The Curator	204577	Notum Ring of the Three	2	3	documented
+The Curator	204578	Notum Ring of the Three	6	7	documented
+The Curator	204579	Notum Ring of the Three	10	11	documented
+The Curator	204758	Rockcrusher Gauntlets	100	100	documented
+The Curator	204651	Touch of the Gripper	100	100	documented
+The Curator	287143	Copper Pail	100	100	documented
+The Curator	204575	Platinum Ring of the Three	1	1	documented
+Nematet the Custodian of Time	204706	Temporal Chalice	100	100	documented
+Nematet the Custodian of Time	204651	Touch of the Gripper	100	100	documented
+Nematet the Custodian of Time	204595	Ring of Weeping Flesh	100	100	documented
+Nematet the Custodian of Time	287143	Copper Pail	100	100	documented
+Nematet the Custodian of Time	204613	Nematet's Inner Eye	3	5	documented
+Guardian of Tomorrow	204601	Guardian Circuit Board	100	100	documented
+Guardian of Tomorrow	204756	Bracelet of Amplified Sound	100	100	documented
+Guardian of Tomorrow	287143	Copper Pail	100	100	documented
+Guardian of Tomorrow	204748	Guardian Tank Armor	4	5	documented
+Uklesh the Frozen	204757	Fist of Orion	100	100	documented
+Uklesh the Frozen	204653	Barrow Strength	100	100	documented
+Khalum	204598	Ring of Eternal Night	100	100	documented
+Aztur the Immortal	204755	Stygian Desolator	100	100	documented
+Aztur the Immortal	204593	Ring of Tattered Flame	100	100	documented
+Aztur the Immortal	287143	Copper Pail	100	100	documented
+The Beast	244750	Sigil of Bahomet	43.27	43.27	documented
+The Beast	244716	Helmet of Hypocrisy	43.27	43.27	documented
+The Beast	244718	Burden of Competence	45.19	45.19	documented
+The Beast	244713	Shoulderplates of Sabotage	44.23	44.23	documented
+The Beast	244717	Cuirass of Obstinacy	42.31	42.31	documented
+The Beast	244705	Sleeves of Senseless Violence	37.5	37.5	documented
+The Beast	244704	Gauntlets of Deformation	50.96	50.96	documented
+The Beast	244712	Armplates of Elimination	33.65	33.65	documented
+The Beast	244715	Greaves of Malfeasance	27.88	27.88	documented
+The Beast	244714	Boots of Concourse	30.77	30.77	documented
+The Beast	246813	Sunrise Hilt	18.27	18.27	documented
+The Beast	246814	Sunset Hilt	4.81	4.81	documented
+The Beast	215442	The Lighter Side	100	100	documented
+The Beast	215445	The Darker Side	100	100	documented
+The Beast	244700	Star of Ardency	3.85	3.85	documented
+The Beast	244693	Star of Enterprice	8.65	8.65	documented
+The Beast	244703	Star of Enticement	6.73	6.73	documented
+The Beast	244691	Star of Equanimity	13.46	13.46	documented
+The Beast	244702	Star of Faith	7.69	7.69	documented
+The Beast	244690	Star of Fidelity	8.65	8.65	documented
+The Beast	244698	Star of Fortitude	14.42	14.42	documented
+The Beast	244695	Star of Freedom	14.42	14.42	documented
+The Beast	244692	Star of Ingenuity	4.81	4.81	documented
+The Beast	244696	Star of Interchange	4.81	4.81	documented
+The Beast	244697	Star of Management	1.92	1.92	documented
+The Beast	244701	Star of Moral	1.92	1.92	documented
+The Beast	244699	Star of Recovery	13.46	13.46	documented
+The Beast	244694	Star of Stealth	9.62	9.62	documented
+Exarch Gevarain	204747	Energy Scythe	100	100	documented
+Exarch Truan	204745	Phase Blade	100	100	documented
+Exarch Ecclese	204759	Exarch Robe	100	100	documented
+Windcaller Tilla	204760	Windcaller Robe	100	100	documented
+Windcaller Donnel	204760	Windcaller Robe	100	100	documented
+Reverend Dashell	204762	Reverend Robe	100	100	documented
+Acolyte Opet	204763	Acolyte Robe	100	100	documented
+Windcaller Tilla	204699	Shadowfade Armor (Body)	100	100	documented
+Reverend Saxx	204700	Shadowfade Armor (Sleeves)	100	100	documented
+Windcaller Yen	204702	Shadowfade Armor (Pants)	100	100	documented
+Windcaller Yen	204703	Shadowfade Armor (Boots)	100	100	documented
+Exarch Ecclese	204579	Notum Ring of the Three	100	100	documented
+Exarch Li-Po	204579	Notum Ring of the Three	100	100	documented
+Windcaller Donnel	204574	Platinum Ring of the Three	100	100	documented
+Exarch Pilvar	204593	Ring of Tattered Flame	100	100	documented
+Exarch Truan	204595	Ring of Weeping Flesh	100	100	documented
+Caska the Faithful	275083	Red Berry Wine	100	100	documented
+Colonel Frank Kaehler	152711	Kaehler Uniform Sleeves	30	30	documented
+Cuty	151745	Candy Cord	100	100	documented
+Ding	152413	Counterfeit Omni Epaulet	100	100	documented
+George	152278	Standard Medical Epaulet	100	100	documented
+Joo	152793	White Sack	100	100	documented
+Morty	152415	Whistle-box	100	100	documented
+Oscar	152796	Metallic Hoop	100	100	documented
+Ownz	151743	Capsule of Thin Blood	100	100	documented
+Polly	152411	Support Wire	100	100	documented
+Powa	152795	Starched Armbands	100	100	documented
+Stumpy	152794	Blue Baby Bronto Boots	100	100	documented
+Daria Marie Walzer	152173	The Third Eye of Daria	5	5	documented
+General Kaehler Jr	202272	Head of General Kaehler	100	100	documented
+Ian Warr	165304	Breastplate of Azure Reveries	100	100	documented
+Iron Reet	152263	Droid Control-device	20	20	documented
+Iron Reet	151692	Modified Aggression Enhancer	80	80	documented
+Jack 'Legchopper' Menendez	152544	Silken Legchopper Gloves	30	30	documented
+Jack 'Legchopper' Menendez	151714	Supporting Carbonan Holster	30	30	documented
+Ljotur the Lunatic	202263	NanoCrystal (Candycane)	100	100	documented
+Den Mantis Queen	157947	Mantis Egg	100	100	documented
+Nelly Johnson	165214	Nelly Johnsons Little Black Dress	100	100	documented
+Notum Soldier	165140	Nophex Plasma Destroyer II	50	50	documented
+Notum Soldier	202280	Pulsing Notum Disruptor	100	100	documented
+Notum Trainee	202281	Erratic Notum Disruptor	100	100	documented
+Obediency Inspector	201941	Fluctuating Anti-Matter Generator	100	100	documented
+Polymorphed Lunatic	154916	Nano Crystal (Team Beacon Warp)	20	20	documented
+Professor Van Horn	151716	Journeyman Durable Boost	95	95	documented
+Professor Van Horn	151680	The Expensive Kevlar Vest of Professor Jones	5	10	documented
+Ris Lee	165176	Fancy Stethoscopic Glasses	100	100	documented
+Special Agent Lamb	201936	NanoCrystal (Resonance Blast)	100	100	documented
+Supply Master Eel	203737	A little brown book	50	50	documented
+Supply Master Eel	203276	A Silver Platter	50	50	documented
+Supply Master Smug	203737	A little brown book	50	50	documented
+Supply Master Smug	203276	A Silver Platter	50	50	documented
+Tarasque	158798	Aura Magnifier	1	1	documented
+Tarasque	158795	Gaily Painted Hood	3	3	documented
+Tarasque	158844	Smelly Butcher Gloves	4	4	documented
+Tarasque	157856	The Edge of the Tarasque	2	2	documented
+T.I.M.	156773	HUD Upgrade: Enhanced Target Acquisition	20	20	documented
+T.I.M.	156774	HUD Upgrade: Personal S.T.M	80	80	documented
+The Pest	201934	NanoCrystal (Corruption of The Pest)	50	50	documented
+The Pest	201938	NanoCrystal (Lick of the Pest)	50	50	documented
+Jeuru the Defiler	205958	Carapace of the Infernal Tyrant (Pants)	3	4	documented
+Jeuru the Defiler	205960	Carapace of the Infernal Tyrant (Boots)	3	4	documented
+Jeuru the Defiler	206196	Bloodseal of the Infernal Tyrant	3	4	documented
+Jeuru the Defiler	206235	Second Circle of the Inner Sanctum	7	8	documented
+Jeuru the Defiler	206236	Second Circle of the Inner Sanctum	7	8	documented
+Iskop the Idolator	205959	Carapace of the Infernal Tyrant (Gloves)	6	7	documented
+Iskop the Idolator	205956	Carapace of the Infernal Tyrant (Sleeves)	6	7	documented
+Iskop the Idolator	206196	Bloodseal of the Infernal Tyrant	6	7	documented
+Iskop the Idolator	206235	Second Circle of the Inner Sanctum	9	10	documented
+Iskop the Idolator	206236	Second Circle of the Inner Sanctum	9	10	documented
+Dominus Ummoh	205959	Carapace of the Infernal Tyrant (Gloves)	8	9	documented
+Dominus Ummoh	205956	Carapace of the Infernal Tyrant (Sleeves)	8	9	documented
+Dominus Ummoh	206196	Bloodseal of the Infernal Tyrant	8	9	documented
+Dominus Ummoh	205953	Gloomfall Armor (Gloves)	5	6	documented
+Dominus Ummoh	205955	Gloomfall Armor (Boots)	5	6	documented
+Dominus Ummoh	206238	Third Circle of the Inner Sanctum	13	14	documented
+Dominus Ummoh	206239	Third Circle of the Inner Sanctum	13	14	documented
+Dominus Jiannu	205959	Carapace of the Infernal Tyrant (Gloves)	8	9	documented
+Dominus Jiannu	205956	Carapace of the Infernal Tyrant (Sleeves)	8	9	documented
+Dominus Jiannu	206196	Bloodseal of the Infernal Tyrant	8	9	documented
+Dominus Jiannu	205953	Gloomfall Armor (Gloves)	2	3	documented
+Dominus Jiannu	205955	Gloomfall Armor (Boots)	2	3	documented
+Dominus Jiannu	206238	Third Circle of the Inner Sanctum	3	4	documented
+Dominus Jiannu	206239	Third Circle of the Inner Sanctum	3	4	documented
+Inobak the Gelid	205958	Carapace of the Infernal Tyrant (Pants)	3	4	documented
+Inobak the Gelid	205960	Carapace of the Infernal Tyrant (Boots)	3	4	documented
+Inobak the Gelid	206196	Bloodseal of the Infernal Tyrant	3	4	documented
+Inobak the Gelid	205954	Gloomfall Armor (Sleeves)	5	6	documented
+Inobak the Gelid	205952	Gloomfall Armor (Pants)	5	6	documented
+Inobak the Gelid	206238	Third Circle of the Inner Sanctum	2	3	documented
+Inobak the Gelid	206239	Third Circle of the Inner Sanctum	2	3	documented
+Windcaller Yatila	204576	Platinum Ring of the Three	6	9	documented
+Nematet the Custodian of Time	204647	Skull of the Ancient	20	20	documented
+Pulsing Hatred	152025	Nervejolter	100	100	documented
+Notum Habit	152027	Neutrino Flash	100	100	documented
+Beach Leet	70562	Battered Low-Tech Armor Gloves	12.5	12.5	documented
+Beach Leet	42640	Monster Parts	50	50	documented
+Beach Leet	259990	Perfectly Formed Seashell	25	25	documented
+Beach Leet	248323	Spinal Section	50	50	documented
+Island Reet	42640	Monster Parts	72.73	72.73	documented
+Island Reet	259990	Perfectly Formed Seashell	36.36	36.36	documented
+Island Reet	248328	Reet Beak	27.27	27.27	documented
+Surf Lizard	85517	Battered Flak Armor Pants	14.29	14.29	documented
+Surf Lizard	85746	Battered Flak Armor Sleeves	14.29	14.29	documented
+Surf Lizard	85714	Battered Light Combat Body Armor	14.29	14.29	documented
+Surf Lizard	70563	Battered Low-Tech Armor Helmet	14.29	14.29	documented
+Surf Lizard	70560	Battered Low-Tech Female Body Armor	14.29	14.29	documented
+Surf Lizard	42640	Monster Parts	28.57	28.57	documented
+Surf Lizard	259987	Yellow Corundum	57.14	57.14	documented
+Discarded Pet	234874	Copper Wire	18.75	18.75	capture
+Discarded Pet	234876	A Burnt Out Memory Chip	18.75	18.75	capture
+Violent Vagabond	130586	Vintage Red Wine	42.86	42.86	capture
+Violent Vagabond	258543	The fr00b T-shirt	57.14	57.14	capture
+Stim Fiend	291043	Health and Nano Stim	46.15	46.15	capture
+Stim Fiend	291082	Health and Nano Recharger	46.15	46.15	capture
+Neleb the Deranged	274971	Dark Dreams	55	55	documented
+Cultist	204571	Bronze Ring of the Three	5.41	5.41	capture
+Cultist	204711	Tattered book: Ape Fist of Khalum (section 1)	2.7	2.7	capture
+Cultist	204712	Tattered book: Ape Fist of Khalum (section 2)	6.76	6.76	capture
+Cultist	204720	Tattered book: Tree of Enlightenment (section 1)	2.7	2.7	capture
+Cultist	204721	Tattered book: Tree of Enlightenment (section 2)	5.41	5.41	capture
+Architect Striker	202756	Construction Sleeves	10	10	documented
+Den Smuggler Pilot	157222	Small Titan Message Container	90	90	documented
+Obediency Enforcer	201942	Contained Anti-Matter Generator	90	90	documented
+Dark Cenobite	245170	Necromancer Cloak	50	50	documented
+Chirops south-west of Newland City	258252	Small Chirop Egg	100	100	documented
+Escaped Gargantula	152259	Gift of the Old Gargantula	50	50	documented
+Unredeemed Vanya	234923	Vanya's Beating Heart	100	100	documented
+Redeemed Cama	234924	Cama's Beating Heart	100	100	documented
+Arctic Leet	234900	Arctic Leet Eyeball	100	100	documented

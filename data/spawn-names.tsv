@@ -1,0 +1,3051 @@
+playfield	hash	name	monsterdata	levels	source
+120	ARAS	Tarasque	158175	200	documented
+120	CCUJ	Man-At-Arms		250	documented
+120	GHMI	Ghasap's Minion		100-110	documented
+120	JALI	Jaded Lizard	17710	100-120	capture
+120	LRGS	Lord Ghasap		120-120	documented
+120	MOLE	Morgan Le Faye		120-120	documented
+120	SALI	Scarred Lizard	17710	100-120	capture
+120	SIBE	Sir Bedivere		300	documented
+120	SIGR	Sir Gareth		300	documented
+120	SIKA	Sir Kay		300	documented
+120	SILM	Sir Lamorak		300	documented
+120	SRBS	Sir Bors		300	documented
+120	SRGA	Sir Gaheris		300	documented
+120	SRGW	Sir Gawain		300	documented
+120	SRPR	Sir Percival		300	documented
+120	SRTR	Sir Tristan		300	documented
+127	ASSU	Abmouth Supremus	155962	30	capture
+127	BQAU	Basic Quality Armorer	26097	180	capture
+127	BQPW	Basic Quality Pharmacist	26151	180	capture
+127	BQWR	Basic Quality Weaponsdealer	26092	180	capture
+127	BTMV	Basic Tools Merchant	26137	180	capture
+127	CARO	Filth Flea	17657	4,5,6,7,8,10,11,12,13,14,15,16,19,20,21,22	capture
+127	CSBI	Container Supplier	26082	180	capture
+127	DCQV	Looter	203745	9,10	capture
+127	DIPE	Discarded Pet	17720	5,6,7,8,9,10	capture
+127	DOPT	Disobedient Bot	17649	5,6,7,8,9,10	capture
+127	DRSH	Deranged Shopper	203736	8,9	capture
+127	EHDL	Architect Striker	203743	13,14,15,16,17,18	capture
+127	EMSE	Empty Shell	203731	17,18,19,20,21	capture
+127	FASO	Fragmented Soul	203729	17,18,19,20,21	capture
+127	FLFE	Filth Flea	17657	4,5,6,7,8,10,11,12,13,14,15,16,19,20,21,22	capture
+127	INFE	Infector	31909	16,17,18,19,20,21,24,25	capture
+127	INPE	Infected Attendant	96056	10,11,12,13,15,16,22,23,24	capture
+127	IORB	Incomplete Rebuild	203728	17,18,19,20,21,22	capture
+127	LPPE	Lost Thought	96193	16,18,19,21,22	capture
+127	MDPA	Melded Patterns	203747	18,19,20,21,22,23,24,25	capture
+127	MEML	Molested Molecules	203746	17,18,19,20,21,22,23,24,25	capture
+127	MENI	Eumenides	203726	20	capture
+127	MUGG	Mugger	203734	5,7,8,9,10	capture
+127	NUBR	Neural Burnout	203730	16,17,18,19,21,22,24,25	capture
+127	NXZP	Shadow	30464	9,10,11,12,13,14,15,16,20,21,22,23,24	capture
+127	PCBN	Thief	26092	5	capture
+127	PMPE	Premature Pattern	203727	16,17,18,19,22,23	capture
+127	RESC	Redundant Scan	204178	19,20,21,22	capture
+127	SLRU	Slum Runner	55648	11,12,13,14,15,16,17,18,19,20,21,22,23	capture
+127	SS01	Bloodcreeper	30379	24,25,30	capture
+127	STFE	Stim Fiend	203739	9,10,11,12,13,14,15,16,17	capture
+127	STFO	Strike Foreman	203744	19	capture
+127	TAIL	Tailor	26076	180	capture
+127	UNPE	Uncontrollable Anger	96195	11,12,13,19,20,21,22,23	capture
+127	VEAE	Vergil Aeneid	203748	30,31,32	capture
+127	VOVG	Violent Vagabond	203733	6,7,8,9,10	capture
+127	WOST	Workman Striker	203854	13,14,15,16,17,18,25	capture
+505	AEFC	Sgt. Eddy		220	documented
+505	CBTR	Cerubin The Reborn	304926	300-300	game client
+505	CLMO	Clan Modified A - 4000		190-190	documented
+505	DCRA	Sandcrawler		100-135	documented
+505	DEPT	Defense Private		150-150	documented
+505	EDFT	Sergeant Harry		160	documented
+505	EECN	Eel's Control Tower		200	documented
+505	EGMO	Engineer Moses		250	documented
+505	FEKI	Female Knight Patroller		155-165	documented
+505	FEKN	Female Knight Guard		160-170	documented
+505	FEVE	Female Veteran Knight Guard	26121	184	capture
+505	GEFE	General Freewheeler		250-250	documented
+505	GEKA	General Kaehler Jr		300-300	documented
+505	GNHA	General Hardbuckle		250-250	documented
+505	INOF	Information Officer Schultz		250	documented
+505	IROF	Information Officer Sweeny		250	documented
+505	IROI	Information Officer Stiller		250	documented
+505	KNLO	Knight Lookout		143-153	documented
+505	KNSE	Knight Sentry		100-110	documented
+505	LUIO	Major Burns	40818	200-240	capture
+505	MAKI	Male Knight Lookout		143-153	documented
+505	MAVT	Male Veteran Knight Guard	26131	184	capture
+505	MJDL	Major Dalton		150-170	documented
+505	MLKN	Male Knight Patroller		155-165	documented
+505	N005	Dr. Henrik Stevenson		150	documented
+505	OICO	Omni-Pol Command Juggernaut		246-250	documented
+505	OMSL	Omni-Pol Slayerdroid DZ890-7113-809N		183-184	documented
+505	OMUT	Nanomutant		100-135	documented
+505	SCPT	Scout Private		150-150	documented
+505	SCYW	Anun Slicer		100-135	documented
+505	SETO	Sergeant Tom		160	documented
+505	SGBR	Sergeant Brad		220	documented
+505	SGFR	Sergeant Frank		220	documented
+505	SGJA	Sergeant Janet		220	documented
+505	SGMA	Sergeant Magenta		220	documented
+505	SGRI	Sergeant Riff		220	documented
+505	SGRO	Sergeant Rocky		220	documented
+505	SUMS	Supply Master Eel		300-300	documented
+505	VEFE	Veteran Female Knight Patroller	40808	175	capture
+505	VTKN	Veteran Knight Sentry		109-119	documented
+540	CBQA	Clan Basic Quality Armorer		180-200	documented
+540	CBQP	Clan Basic Quality Pharmacist		180-200	documented
+540	CCMB	Clan Computer Merchant		180-200	documented
+540	CCSO	Clan Container Supplier		180-200	documented
+540	CFPE	Clan Food Provider		180-200	documented
+540	CLTA	Clan Tailor		180-200	documented
+540	CLZA	Calista Zazzera	274388	197	capture
+540	CMPG	Clan Male Prison Guard	26097	170-200	documented
+540	CNHW	Captain Cante Hawk		220-220	documented
+540	CPMD	Clan Party Mixer		180-200	documented
+540	CSEP	Clan Organization Items Merchant	26137	180-200	capture
+540	DRAC	Draculeet		1	documented
+540	ELKI	Eleanor Kiamarli	262965	220	capture
+540	FEBL	Female Blade		170-198	documented
+540	FEWT	Female Watcher	26090	90-109	capture
+540	MABL	Male Blade		170-198	documented
+540	MAWT	Male Watcher	26139	100	capture
+540	NGUA	Ramon Bauer	246449	250	documented
+540	RANK	Frankenleet		1	documented
+540	SALE	Santa Leet		30	documented
+540	SIRO	Sirocco		99-99	documented
+540	VACM	Vanguard Commander	206793	250	capture
+540	VACO	Vanguard Commander	206793	250	capture
+540	VAWA	Vanguard Watcher	206794	250	capture
+545	ANKI	Annie Kingsglade	258661	150-150	game client
+545	GHSI	Graham Simmonds	165187	95-95	documented
+545	N020	Mr. Gibs		50	documented
+545	RORY	Robert Ryan	258663	40	documented
+545	TIRT	Tirbo Ratcatcher		30-30	documented
+545	UNPU	Uncle Pumpkin-Head		1-15	documented
+545	VAWA	Vanguard Watcher	206794	200	capture
+545	WAYS	Warden Ystanes		177	documented
+550	AACE	Assault Commander Sleek		300-300	documented
+550	CAQP	Clan Advanced Quality Pharmacist		180-200	documented
+550	CSQA	Clan Superior Quality Armorer	26097	175-200	capture
+550	CSQW	Clan Superior Quality Weaponsdealer	26097	175-200	capture
+550	FESN	Female Senior Watcher		110-129	documented
+550	FEWT	Female Watcher	26090	90-109	capture
+550	N026	Andrea Machioni		200	documented
+550	N027	Sam Cadena		125	documented
+550	N028	Sun Tzu		200	documented
+550	OUSN	Outpost Sentry		250	documented
+550	TAKI	Trash King Lackey		130	documented
+550	TRKI	Trash King		145	documented
+551	1CCL	1st Class Scout Patroller		200	documented
+551	1SCA	1st Class Guard Patroller		200	documented
+551	APCM	Apprentice Clan Meta-Physicist		20-23,25-27,25-28	documented
+551	BJLN	Field Commander Lock	26092	150-170	capture
+551	BSMB	VolcanoGnash Stoneflinger	40075	60-66	capture
+551	CAMD	Clan Modified A - 4001		190-190	documented
+551	CDSO	Commander Lang		220	documented
+551	CMCH	Commander Charm		220	documented
+551	CNBO	Commander Bo		160	documented
+551	CNSA	Commander Soul	26092	220-220	capture
+551	CNST	Coordinator Staple		250	documented
+551	COBR	Commander Bart		220	documented
+551	COCN	Commander Cunning		220	documented
+551	COFI	Commander Finch		220	documented
+551	COGE	Commander Grieg		220	documented
+551	COJE	Commander Joe		160	documented
+551	COSY	Coordinator Shelly		250	documented
+551	CRSS	Coordinator Santos		250	documented
+551	DEBG	1st Class Guard Patroller	26097	200-231	capture
+551	DFPA	Defense Patroller		150	documented
+551	ELUN	Electro Unique		130-130	documented
+551	EMGJ	1st Class Defense Patroller	26097	200-240	capture
+551	ENMP	Engineer Maple		250	documented
+551	FECL	Freshman Clan Doctor		32-34	documented
+551	FESN	Female Senior Watcher		110-129	documented
+551	FMWA	Female Watch Leader		130-149	documented
+551	FMWT	Female Watch Captain		150-162	documented
+551	FOYM	Commander Mo	26092	160-160	capture
+551	GAPT	Guard Patroller		150	documented
+551	GFHX	Field Commander Wock	26092	200-240	capture
+551	HMCN	High Commander Frederickson		300	documented
+551	HMCO	High Commander Fredrickson		250-250	documented
+551	HOCV	High Commander Hoover	203724	250	game client
+551	IVFP	Novice Clan Agent		25-50	documented
+551	JGJJ	Field Commander Stock	40818	200-240	capture
+551	MAWC	Male Watch Leader		130-149	documented
+551	MLSN	Male Senior Watcher		110-129	documented
+551	PA1S	1st Class Defense Patroller		200	documented
+551	QOHT	Ergo, Rubi-Ka Guardian of Shadows	236598	220-220	capture
+551	QUOV	1st Class Scout Patroller	26137	200-240	capture
+551	RECF	Rookie Clan Fixer		34-50	documented
+551	RPWJ	Neophyte Clan Adventurer		28-30	documented
+551	SRMH	Clan Trader		25-28,28-30,30-32	documented
+551	SSCL	Smug's Control Tower		200	documented
+551	SUPR	Scout Patroller		150	documented
+551	SYMS	Supply Master Smug		300-300	documented
+551	TORE	Tower Research Droid v.04		124-132	documented
+556	ABIN	Abmouth Indomitus		300	documented
+560	BETT	Boss Turret Spawner		1	documented
+560	CAQP	Clan Advanced Quality Pharmacist		180-200	documented
+560	CAQW	Clan Advanced Quality Weaponsdealer		180-200	documented
+560	CATM	Clan Advanced Tradeskills Merchant		180-200	documented
+560	CCRA	Checkpoint Relay One		1	documented
+560	CCRF	Checkpoint Relay Four		1	documented
+560	CERY	Checkpoint Relay Two		1	documented
+560	CHRL	Checkpoint Relay Three		1	documented
+560	CKRE	Checkpoint Relay Five		1	documented
+560	CN10	Carte Blanche Liberator MK II		197-198	documented
+560	DSNA	Desert Nomad		151-200	documented
+560	ECDR	Eco-Toxicologist Drew		150	documented
+560	FEPR	Female Protector	26090	170-198	documented
+560	FEWT	Female Watcher	26090	120,122,129	capture
+560	MAWT	Male Watcher	26139	131	capture
+560	MLPR	Male Protector	26097	170-198	documented
+560	MPGO	Male Prison Guard	26097	1,250	documented
+560	MSOS	Male Sentinel		170-198,199-200	documented
+560	N035	Elmer Raag		180	documented
+560	UNPU	Uncle Pumpkin-Head		150-200	documented
+560	ZFBL	Zoftig Blimp	205867	90	game client
+565	BQWR	Basic Quality Weaponsdealer	26092	188-200	capture
+565	DSNA	Desert Nomad		1-30	documented
+565	ETAN	Ethel Anthony	248060	190	capture
+565	FEPA	ICC Peacekeeper		90-109	documented
+565	FEWT	Female Watcher	26090	90-109	capture
+565	GIGL	Gilbert Glove	248082	207-207	game client
+565	HBGR	Herbalist Gerard		175-175	documented
+565	INMA	Investigator Marciello		190-190	documented
+565	MAGU	Male Guard	26139	90-109	capture
+565	MASN	Senior ICC Representative		110-129	documented
+565	MLPA	ICC Peacekeeper		90-109	documented
+565	N055	Luke Jefferson		105-110	documented
+565	N056	Bryan Connor		105-110	documented
+565	PNMA	Penelope Magistrale	248087	195-195	game client
+565	PRJN	Professor van Horn		180	documented
+565	SATL	Sally Tall	26121	200	capture
+565	SNSR	Simon Stark	248077	180-180	game client
+565	STJE	Stolt Jensenberg	26103	100	capture
+566	BRBL	brb	247836	2	documented
+566	CGSA	Neutral Clothing Salesman	26092	170	capture
+566	DRAC	Draculeet		1	documented
+566	FAKL	Farno Kilharha	26092	163	capture
+566	FMXT	Furniture Merchant		180-200	documented
+566	FPBY	Food Provider	26090	180-200	capture
+566	GTPM	Good Time Party Mixer	26151	180-200	capture
+566	MPGO	Male Prison Guard	26097	1,250	documented
+566	MUMR	Mia Munro	267318	203-203	game client
+566	NLMI	Newland Militia Guard	26097	202,204,205,206,210,211,212,213,218,219	capture
+566	PACY	Peacekeeper Heather Coursey		250-250	documented
+566	PUEU	Ofoz	26139	39	documented
+566	RANK	Frankenleet		1	documented
+566	SDDL	Sprysi D'Lere	274389	196	documented
+566	THRN	The Ring Guard	284218	220-220	capture
+566	TNRN	The Ring Ticket Salesman	284218	220-220	capture
+566	WAYT	Warden Ystanes		177-177	documented
+567	AIPN	Alien Plant		1-200	documented
+567	BAZL	Leona	254460	9	capture
+567	BQWR	Basic Quality Weaponsdealer	26092	20-30	capture
+567	FOPV	Food Provider	26090	180-200	capture
+567	GRJO	Greasy Joints		130-130	documented
+567	LEWR	Loren Warr		300-300	documented
+567	MADV	Master Divenchy	248088	210-210	game client
+567	MARY	Mary-Ann	248078	160-160	game client
+567	N053	George McByron		1-10	documented
+567	N054	Sarah Winter		10	documented
+567	NLMI	Newland Militia Guard	26097	202,210,219	capture
+567	YXTY	Brian Slominski	26092	1-200	capture
+570	BA02	Humongous Baraton	41694	210-218	game client
+570	BMMM	Avenger Xhur of the Swarm	30375	162-168	capture
+570	DSNA	Desert Nomad		225-275	documented
+570	FMOM	Female Omni-Pol Supreme		199-200	documented
+570	GENI	General Nirtox		300	documented
+570	GEVI	General Vivyan		300-300	documented
+570	MSCA	Masked Commando		250	documented
+570	MSCM	Masked Commando Elite		250	documented
+570	THBN	Thin Bernice	26076	195	capture
+570	UNPU	Uncle Pumpkin-Head		200-250	documented
+585	BCTX	Bronto Chef	26139	190-200	capture
+585	CBAT	Clan Basic Attack Trainer		190-200	documented
+585	CBQA	Clan Basic Quality Armorer		190-200	documented
+585	CBQE	Clan Basic Quantum Engineer		190-200	documented
+585	CBQP	Clan Basic Quality Pharmacist		190-200	documented
+585	CIEC	Clan Basic Quality Augmenter		190-200	documented
+585	DODE	Dodga Demercel		200-200	documented
+585	H094	Rookie Clan Trader		53-58	documented
+585	N057	Eco Red	274289	100	game client
+585	PIML	Pietro Molla		160-160	documented
+586	CBQA	Clan Basic Quality Armorer		10-20	documented
+586	CBQP	Clan Basic Quality Pharmacist		10-20	documented
+586	CBQW	Clan Basic Quality Weaponsdealer		10-20	documented
+586	CIEC	Clan Basic Quality Augmenter		10-20	documented
+586	H236	Fresh Clan Bountyhunter		7-9	documented
+586	N001	Bjorn Krax		100	documented
+586	NUBU	Nuts & Bolts		130	documented
+586	REWR	Reprogrammed Warbot		15-30	documented
+590	FEBL	Female Blade		170-198	documented
+590	MABL	Male Blade		170-198	documented
+590	N033	Dr.Krank		200	documented
+590	N034	Zibell the Wanderer		190	documented
+590	XEGR	Xenobiologist Grimes		125	documented
+595	AVQE	Kendrick Kuzio		160	documented
+595	FECI	Female Criminal		175-210	documented
+595	FOSA	Frothing Sabretooth		210-215	documented
+595	LAFL	Lamb's Apprentice		230-280	documented
+595	LJFO	Ljotur the Lunatic		210-250	documented
+595	LMTH	Lamb's Thug		210-215	documented
+595	TFPO	Rot Plague		186-200	documented
+595	TLHE	The Hollow Reaper		250	documented
+595	TLHW	The Hollow Reaper		250	documented
+600	BLHT	Black Hat		80-90	documented
+600	CAQA	Clan Advanced Quality Armorer		180	documented
+600	CAQP	Clan Advanced Quality Pharmacist		180	documented
+600	CAQW	Clan Advanced Quality Weaponsdealer		180	documented
+600	CPCC	Crypto Cracker		80-90	documented
+600	FEPR	Female Protector	26090	170-179	documented
+600	JALE	Jack Legchopper Clone		109-160	documented
+600	JALG	Soul Swapper		109-149	documented
+600	JATH	Jack "Leg-chopper" Menendez	152241	160	game client
+600	MLPR	Male Protector	26097	170-179	documented
+600	N009	Stanley Adams		140	documented
+600	N010	Eric Mendelson		100	documented
+600	NAHC	Nanobot Hacker	26137	80-90	capture
+605	BRMT	Brood Eremite		132-138	documented
+605	BRTN	Enigma Dog Trainer		200	documented
+605	CN10	Carte Blanche Liberator MK II		197-198	documented
+605	DCEI	Doctor Ellingsen		275	documented
+605	FEHI	Female High Commander		199-200	documented
+605	LIM3	Clan Panther		250	documented
+605	LIML	Brigadier Crux		300	documented
+605	MABL	Male Blade		170-198	documented
+605	MAHI	Male High Commander	26092	199-200	documented
+605	MLCC	Ball		180	documented
+605	MLPR	Male Protector	26097	170-180	documented
+605	REDM	Research Dome 2 Warden		300	documented
+605	RHD1	Research Dome 1 Warden		300	documented
+605	RSDO	Research Dome 3 Warden		300	documented
+605	RTSH	Resurrecting Swamp Hag Clan #1		250-250	documented
+605	RUSM	Resurrecting Swamp Weirder		250	documented
+605	SGBL	Sergeant Billowitz		275	documented
+605	STSC	Stinking Scorpid		205	documented
+605	SWWR	Swamp Warg		175-190	documented
+605	YXWR	A sapling		1	documented
+610	ATCM	Assault Commander Pax		300-300	documented
+610	B11W	Biodome 1 Warden		300	documented
+610	BI2W	Biodome 2 Warden		300	documented
+610	BI3W	Biodome 3 Warden		300	documented
+610	CYFX	Cyborg Fixer		130-130	documented
+610	CYGI	Cyborg Grid-Jumper		130	documented
+610	ERAN	Eroded Ancient Statue		1-1	documented
+610	MAEL	Male Elite Guard		170-198	documented
+610	N021	Moog		100	documented
+610	N022	Richelieu		75	documented
+610	N023	Marvin	17697	200	capture
+610	NF05	Mind Harvester	38394	151-155	capture
+610	NF06	Soulstepper	38394	155-159	capture
+610	OFSS	OT Special Forces		250	documented
+610	OIHQ	OT Superior Quality Pharmacist		180	documented
+610	OIME	Dr. Hercules Lincoln		50	documented
+610	RSSH	Resurrecting Swamp Hag	252056	250-250	capture
+610	SG05	Marsh Warden	30260	191-200	capture
+610	ST52	Soul Snatcher	85351	131-149	capture
+610	TUSI	Tsunayoshi Smith	273477	150	game client
+610	ZATH	Zaal The Immortal		300-300	documented
+615	CBGI	Cyborg Grid-Hacker		130-130	documented
+615	DUBD	Dust Brigade Sniper		230	documented
+615	FATM	Father Time	296486	220-220	game client
+615	FECO	Female Corporal	26090	110-129	capture
+615	FEGU	Female Guard	26090	90-109	capture
+615	FLOH	Follower of The One		180-185	documented
+615	FMSE	Female Sergeant	26149	130-149	capture
+615	H579	Ace OT Mercenary		234-242	documented
+615	H789	Ace OT Spy		240-248	documented
+615	MACA	Male Captain	26151	163-175	capture
+615	MACO	Male Corporal		110-129	documented
+615	MAGU	Male Guard	26139	90-109	capture
+615	MALI	Male Lieutenant	26088	150-162	capture
+615	N050	Rob Mackey		200	documented
+615	N051	Dragor Krupp		200	documented
+615	SEPW	Sean Powell		200-200	documented
+615	TNOR	Harbinger of The One		186-200	documented
+620	DAEC	Data Encryption Terminal		200	documented
+620	DIFO	Diamondine Trainee		244-275	documented
+620	DTBE	Dust Brigade Commando	26092	190-230	capture
+620	GAOT	Valkyrie of the Triumvirate		200-210	documented
+620	H008	Seasoned OT Soldier		122-129	documented
+620	HEFA	Hellion Fanatic		205-205	documented
+620	LTM2	Perimeter Enforcement		250	documented
+620	LTMD	Research Analyst		250	documented
+620	MAGU	Male Guard	26139	90-109	capture
+620	MCCM	Drill Sergeant Sotoh		250	documented
+620	MDCM	Drill Sergeant Weston		250	documented
+620	MDCR	Drill Sergeant Nortin		250	documented
+620	MEGN	Medusa Grandmatriarch		245-285	documented
+620	MKCD	Drill Sergeant Estare		250	documented
+620	MRRY	Primary Computer Terminal		200	documented
+620	NNPR	Notum Profundis	26092	235-245	capture
+620	OEBS	Obediency Enforcer		220-270	documented
+620	OIRX	Secondary Computer Terminal		200	documented
+620	ORAU	Order Automator		220-220	documented
+620	QRBL	Quartus Bully		175-185	documented
+620	QRMI	Quartus Diversionist	26125	175-185	capture
+620	SCNN	Secundus Felon	26097	215-225	capture
+620	SCTG	Secundus Techwrecker	26088	215-225	capture
+620	SEMX	Secundus Scrap Pillager	26082	215-225	capture
+620	SENN	Secundus Nanoaddict		215-225	documented
+620	TEBU	Tertius Bully		195-205	documented
+620	TEFE	Tertius Felon		195-205	documented
+620	TTNA	Tertius Nanogun	26090	195-205	capture
+620	UNAO	Unexplained Alien Tower		250	documented
+625	AEPS	Acidic Prisoner		215	documented
+625	BLQU	Bileswarm Queen		110-116	documented
+625	BWWR	Bileswarm Worker	31909	84-90	capture
+625	CBCO	Cyborg Constructor		150-175	documented
+625	CEDR	Chief Drill Surgeon		90-95	documented
+625	CN19	GalacTech Pacifier MK III		169-170	documented
+625	CYAE	Cyborg Aggressor		150-175	documented
+625	CYNN	Cyborg Nanobiologist		150-175	documented
+625	CYTC	Cyborg Techwrecker		175	documented
+625	DEGU	Derelict Gunman		150-175	documented
+625	DEIV	Explosive Prisoner		215	documented
+625	DEPI	Deadly Prisoner		215	documented
+625	DGPS	Dangerous Prisoner		215-215	documented
+625	DLSG	Drill Surgeon		77-82	documented
+625	DSPS	Diseased Prisoner		215	documented
+625	EXRA	Exiled Raider		150-175	documented
+625	FECA	Female Captain	26137	163-175	capture
+625	FECO	Female Corporal	26090	110-129	capture
+625	FEGU	Female Guard	26090	90-109	capture
+625	FELI	Female Lieutenant	26076	150-162	capture
+625	FMSE	Female Sergeant	26149	130-149	capture
+625	HUCH	Humongous Chaos Beetle		95-100	documented
+625	LJIG	Chaos Beetle		79-84	documented
+625	MACO	Male Corporal		110-129	documented
+625	MAGU	Male Guard	26139	90-109	capture
+625	MALI	Male Lieutenant	26088	150-162	capture
+625	MASR	Male Sergeant	26097	130-149	capture
+625	MUPS	Murderous Prisoner		215-215	documented
+625	OAAV	OT Advanced Quality Pharmacist		180-200	documented
+625	OKKV	Burning Prisoner		215	documented
+625	OTAA	OT Advanced Quality Armorer		180-200	documented
+625	OTTA	OT Tailor	26097	180-200	capture
+625	PSPI	Poisonous Prisoner		215-215	documented
+625	SCPN	Silenced Prisoner		215-215	documented
+625	SUPI	Spiritual Prisoner		215-215	documented
+625	TMPI	Temporal Prisoner		215-215	documented
+625	UAPR	Umbral Prisoner		215-215	documented
+625	VNJG	Banished Con Man		150-175	documented
+630	AQWN	Advanced Quality Weaponsdealer	26097	180-200	capture
+630	BCTX	Bronto Chef	26139	180-200	capture
+630	BQPW	Basic Quality Pharmacist	26151	180-200	capture
+630	BRDR	Bronto Drover Apprentice	26097	101	capture
+630	BTMF	Basic Tradeskills Merchant		180-200	documented
+630	CSBI	Container Supplier	26082	180-200	capture
+630	DONR	Doctor Neraal		275	documented
+630	FEGU	Female Guard	26090	90-109	capture
+630	FEPA	ICC Peacekeeper		90-109	documented
+630	HHCS	Hatchet Class Slayerdroid		120-135	documented
+630	IFDK	Info Disk	273406	1-1	capture
+630	LMMG	Assault Trooper		250	documented
+630	LNM3	Major Woon		300	documented
+630	MACO	Male Corporal		110-129	documented
+630	MAGU	Male Guard	26139	90-109	capture
+630	MIMO	Corporal Morrisson		275	documented
+630	MLPA	ICC Peacekeeper		90-109	documented
+630	N038	Milo Chatter		180	documented
+630	PACS	Pierce Class Slayerdroid		120-135	documented
+630	SEKI	Sergeant Kingdon		275	documented
+630	TAIL	Tailor	26076	180-200	capture
+635	FECO	Female Corporal	26090	90-100,110-129	capture
+635	GRUC	Griefing Uncle Pumpkin-Head		100-150	documented
+635	MACO	Male Corporal		90-109,100-120,110-120	documented
+635	N013	Ron McBain		150	documented
+635	N017	Mikal Watts		120	documented
+635	N018	Monday Klein		130	documented
+635	OBQD	OT Bartender	26139	180-200	capture
+635	OFPO	OT Food Provider	26092	180-200	capture
+635	OPXU	Omni Pol XS	26092	119-120	capture
+640	BMTE	Bomani Toure	267319	184	capture
+640	BTTB	Berta the Bronto-burger-flipper		150-200	documented
+640	CAFO	Channeled Force Arbiter	252176	212	capture
+640	CTSS	Clan Clothing Salesman		170	documented
+640	DEUN	Delta Unit Sentinel		175	documented
+640	FIZZ	Fizzban		100-100	documented
+640	FNCW	Field Commander Wickham		232-240	documented
+640	GEPN	Genghis Pan		150-200	documented
+640	IRKA	Iratius Kaiser	258666	200	capture
+640	MNMA	Mongol Meat Vendor		150-200	documented
+640	SGST	Sentinel Sergeant		205-210	documented
+640	SMCS	Sentinel Commander Higgins		225	documented
+640	SPCD	Supreme Commander Silverstone		300	documented
+640	URDE	Urban Defense Patroller	26097	200	capture
+640	URGU	Urban Guard Patroller		200	documented
+640	URSC	Urban Scout Patroller	26137	200	capture
+646	CESL	Commander Steel		220	documented
+646	CODU	Commander Dunn		220	documented
+646	FMCO	Field Commander Doorman		232-240	documented
+646	GEFR	Commander Kelly Frederickson		200	documented
+646	HHCM	High Commander Brock		200-250	documented
+646	N007	Sam Chin		100	documented
+646	N008	Nodda Gregg		120	documented
+646	THIN	Inventor Bobic		150-200	documented
+646	URDE	Urban Defense Patroller	26097	200	capture
+646	URGU	Urban Guard Patroller		200	documented
+646	URSC	Urban Scout Patroller	26137	200	capture
+647	ABGU	Arbiter's Guardian	165196	220	capture
+647	BNCI	Blind Cultist	26137	300	capture
+647	FEPA	ICC Peacekeeper		100	documented
+647	HOOE	Hologram of Adeline Guerra		200-200	capture
+647	LIME	Live Metal		130-130	documented
+647	R2RA	R-2000 Vermin Disposal Unit		100-100	documented
+647	TOTH	Torrith the Ancient		115-115	documented
+647	XROG	Hermit		200	documented
+650	CLTN	Carillon Thunder		300-300	documented
+650	FECA	Female Captain	26137	170-175	capture
+650	FMSE	Female Sergeant	26149	130-149	capture
+650	FNLK	Atma		300	documented
+650	GRUC	Griefing Uncle Pumpkin-Head		175-200	documented
+650	HUDR	Hunter Droid v5.3		115-135	documented
+650	MASR	Male Sergeant	26097	130-149	capture
+650	N012	John McLane		150	documented
+650	PLTD	Peal Thunder		300-300	documented
+650	SATO	Stealth Trooper		250	documented
+655	01V1	Dockworker	26074,26143,203740	5	capture
+655	ABGU	Arbiter's Guardian	165196	220	capture
+655	ACCL	Colonist		20-200	documented
+655	ACCO	Confused Colonist	204067	5-200	capture
+655	AMME	Merchant	165186	5-200	capture
+655	ATTV	Traveller	165180	5-200	capture
+655	BRME	bileswarm worker	31909	90-96	game client
+655	BRTR	Bored Traveller	165182	69,70,91,153	capture
+655	BYWH	ICC Secretary	284218	220	capture
+655	CDMK	Cody Monkie	26092	89	capture
+655	CUCO	Curious Colonist	165193	134	capture
+655	DMMK	Des Morck	274385	102	capture
+655	EXKI	Young Man	204985	25-200	capture
+655	FECA	Female Captain	26137	163-175	capture
+655	FECO	Female Corporal	26090	110-129	capture
+655	FEGU	Female Guard	26090	90-109	capture
+655	H292	Hardened Criminal		84-90	documented
+655	H527	Hardened Lunatic		83-89	documented
+655	H558	Seasoned OT Marksman		103-110	documented
+655	H568	Rookie Mercenary		50-55	documented
+655	H642	Hardened Plunderer		82-88	documented
+655	H697	Seasoned Ruffian		82-88	documented
+655	H791	Rookie Swindler		43	documented
+655	H872	Skilled Virusbuilder		61-81	documented
+655	H910	OT Citizen - Young Atrox Male		3-4	documented
+655	H914	OT Citizen - Young Opifex Female		1-2	documented
+655	H917	OT Citizen - Adult Atrox Male		9-10	documented
+655	HATH	Robin Marksward	26101	20	capture
+655	HGOA	Hologram of Adeline Guerra	26155	200	capture
+655	HLCO	Helpful Colonist	165185	14,28,84,151	capture
+655	ICFM	ICC Peacekeeper	26090	250	capture
+655	ICJU	ICC Juggernaut	22798	220	capture
+655	ICPA	ICC Peacekeeper Commander	26092	250-250	capture
+655	ICPK	ICC Peacekeeper	26090	200-200	capture
+655	IPPE	ICC Peacekeeper Commander	26092	250	capture
+655	IPPK	Annoying Dude	26103	45-45	capture
+655	KAHE	Kate Hayes - Rubi-Ka Tours	262895	100	capture
+655	MACO	Male Corporal		110-129	documented
+655	MAGU	Male Guard	26139	90-109	documented
+655	MIGU	Middle-aged Guy	165187	5,18,143,182	capture
+655	OLGE	Old Geezer	165212	53,96,169,188	capture
+655	OLLA	Old Lady	165178	36,104,121,186	capture
+655	OLLL	OT Basic Quality Weaponsdealer	26090	180-200	capture
+655	OTLW	OT Basic Quality Armorer	26097	180-200	capture
+655	PEAK	Natalia Akcora	26076	15	capture
+655	PPCD	Peacekeeper Constad	26092	200	capture
+655	QVUS	Fia Lou	26090	10	capture
+655	RPOF	Representative of IPS	26088	25	capture
+655	SALE	Santa Leet		30	documented
+655	UIGU	Unicorn Guard	163003	250	capture
+655	UNPU	Uncle Pumpkin-Head		25-50	documented
+655	VAWT	Transportation Officer Darren Plush	26088	220	capture
+655	WIKA	Windcaller Karrec	40818	200	capture
+655	YOWO	Young Woman	165181	38,48,82,142	capture
+655	ZYBA	Zyvania Bagh	274625	75	capture
+665	AOSE	Brenda Diamond		200	documented
+665	DSNA	Desert Nomad		100-150	documented
+665	DVME	David Meyers		200	documented
+665	FMSE	Female Sergeant	26149	73	capture
+665	GRUC	Griefing Uncle Pumpkin-Head		200-250	documented
+665	H004	Rookie Clan Soldier	26097	47-52	capture
+665	H094	Rookie Clan Trader		53-58	documented
+665	H109	Rookie Clan Bureaucrat		53-58	documented
+665	H139	Rookie Clan Doctor		48-53	documented
+665	H154	Rookie Clan Nano-Technician		52-57	documented
+665	H169	Rookie Clan Meta-Physicist		46-51	documented
+665	H435	Rookie OT Hitman	26076	50-55	capture
+665	H851	Rookie Thief		36-40	documented
+665	HM00	Home Guard	116714	1-250	capture
+665	HM02	Home Shopkeeper	116715	1-250	capture
+665	JOSO	Jon Solare		250	documented
+665	KHSA	Kyr'Ozch Specialist		102-135	capture
+665	LTME	Clan Specialist		250	documented
+665	LTML	Clan Scientist		250	documented
+665	MASR	Male Sergeant	26097	71	capture
+665	MATH	Marcus Robicheaux, Poet Laureate		105	documented
+665	MYAL	Mysterious Alien Tower		250	documented
+665	PEFI	Priest Fontain	116713	200	capture
+665	PRAT	Priest Atalas		250	documented
+665	PROB	Probelet		120-130	documented
+665	TMHI	Trigger Attack		1	documented
+665	UNPU	Uncle Pumpkin-Head		125-150	documented
+670	AGTR	Angel's Trumpet		1-1	documented
+670	APOT	Apprentice OT Nano-Technician		25-30	documented
+670	BODO	Bronto Drover		60-70	documented
+670	CN21	Umpire Oppressor MK II		199-200	documented
+670	FELI	Female Lieutenant	26076	110-129	capture
+670	FHOT	Freshman OT Adventurer	26090	10-15	capture
+670	FYAG	Fly Agaric		1-1	documented
+670	LAMD	Death Squad		250	documented
+670	LCMD	Force Recon Commander 191		300	documented
+670	MACO	Male Corporal		1-200,110-129	documented
+670	MAEL	Male Elite Guard		110-129	documented
+670	MAGU	Male Guard	26139	1-200	capture
+670	MALI	Male Lieutenant	26088	150-162	capture
+670	MCTH	Mick 'Nugget' McMullet	26097	165	documented
+670	MLOM	Male Omni-Pol Supreme	26092	199-200	capture
+670	N044	Halle Ford		110	documented
+670	NEOT	Neophyte OT Bureaucrat		10-25	documented
+670	NVOT	Novice OT Engineer		20-30	documented
+670	OAAV	OT Advanced Quality Pharmacist		120-150	documented
+670	OBCE	OT Bronto Chef		180-200	capture
+670	OCCP	OT Computer Merchant	26135	120-150	capture
+670	OFPO	OT Food Provider	26092	180-200	capture
+670	OHSD	OT Shade	26137	30-35	capture
+670	OLLL	OT Basic Quality Weaponsdealer	26090	120-150	capture
+670	OTLQ	OT Basic Quality Augmenter		120-150	documented
+670	OTLW	OT Basic Quality Armorer	26097	120-150	capture
+670	POLL	Post-Graduate Caroline Poyser		1-200	documented
+670	PX01	Frail Pixie	38414	28-32	capture
+670	PX02	Pixie	38414	40-46	capture
+670	SP03	Twinger Scorpiod	17693	24-27	capture
+685	BODO	Bronto Drover		120-180	documented
+685	GCRC	Galway County Ranger	26074	90-109,120-180	capture
+685	MAFA	Male Factory Guard		120-180	documented
+685	N014	Susan Furor		110	documented
+685	OBCE	OT Bronto Chef	26090	180-200	capture
+685	OBQD	OT Bartender	26139	180-200	capture
+685	OFMS	OT Furniture Merchant		180-200	documented
+685	OFPO	OT Food Provider	26092	180-200	capture
+685	THES	The Escaped Gargantula		115	documented
+685	UNPU	Uncle Pumpkin-Head		10-15	documented
+687	BEIN	Best in Brass	43352	130-130	capture
+687	BUBA	Burger Bar Guard	26103	120-180	capture
+687	MACA	Male Captain	26151	163-175	capture
+687	MALI	Male Lieutenant	26088	150-162	capture
+687	OBBN	OT Bronto Chef	26090	200-200	capture
+687	OBCE	OT Bronto Chef	26090	180-200	capture
+687	OBQD	OT Bartender	26139	180-200	capture
+687	OFMS	OT Furniture Merchant	26092	180-200	capture
+687	ONGT	Sydney Finn	258346	150	game client
+687	SCMO	Spencer Moss	165187	95-95	capture
+695	ALOD	Alvin Odeleder		200-200	documented
+695	BQAU	Basic Quality Armorer	26097	180-200	capture
+695	BTDR	Bronto Drover Apprentice		90-110	documented
+695	DRTH	Daria Marie Walzer	152242	150	game client
+695	EBBR	Ed Burton	26092	170	capture
+695	ETAL	Metalomania		130	documented
+695	FECA	Female Captain	26137	164	capture
+695	FECO	Female Corporal	26090	110-129	capture
+695	FEEL	Female Elite Guard		170-198	documented
+695	FEGU	Female Guard	26090	90-109	capture
+695	FEPA	ICC Peacekeeper		90-109	documented
+695	MACA	Male Captain	26151	166,167	capture
+695	MACO	Male Corporal		110-129	documented
+695	MAEL	Male Elite Guard		170-198	documented
+695	MAGU	Male Guard	26139	90-109	capture
+695	MLPA	ICC Peacekeeper		90-109	documented
+695	N039	Harry		180	documented
+695	N040	Solomonne	120525	180	game client
+695	NANO	Nanobot Hacker		65-81	documented
+695	OFPO	OT Food Provider	26092	180-200	capture
+695	OICO	Omni-Pol Command Juggernaut		246-250	documented
+696	PRJU	The Iron Reet		120	documented
+700	MLOM	Male Omni-Pol Supreme	26092	250	capture
+700	OATO	Omni-AF Trooper		250	documented
+700	OGEE	Omni-Pol Guard		175	documented
+700	OLEU	Omni-Pol Elite Guard		205-210	capture
+700	OPCI	Omni-Pol Commissioner Lee		225	documented
+700	SD07	Omni-Pol Peacekeeper	22821	230-250	capture
+705	BRDI	A Spoiled Brat		200	documented
+705	CAFO	Channeled Force Arbiter	252176	212	capture
+705	CGSS	Omni Clothing Salesman		170	documented
+705	CIAD	City Administrator - Rex Chapman		196-196	documented
+705	FECO	Female Corporal	26090	110	capture
+705	FELI	Female Lieutenant	26076	157	capture
+705	MALI	Male Lieutenant	26088	155	capture
+705	OBCE	OT Bronto Chef		175-200	capture
+705	OFPO	OT Food Provider	26092	175-200	capture
+705	OLLL	OT Basic Quality Weaponsdealer	26090	175-200	capture
+705	OLLO	OT Basic Quality Pharmacist		175-200	documented
+705	OMSF	Omni SF Sergeant	26139	205	capture
+705	OMUA	Omni-AF Urban Trooper	26137,26151	250	capture
+705	ONUR	Omni-AF Urban Trooper	26137,26151	250	capture
+705	OOSA	Omni-Pol Secretary Lambeer		200	documented
+705	OTLW	OT Basic Quality Armorer	26097	175-200	capture
+705	SGJS	Sgt. Jasmine Cordell		220-220	documented
+705	SMWI	Smokey Willy		200-200	documented
+705	UISI	Unicorn Specialist	163003	250	capture
+705	UNSQ	Unicorn Squadleader	247041	250	capture
+710	BHSE	Bahirae Serugiusu	262964	220-220	game client
+710	DRAC	Draculeet		1	documented
+710	ELFA	Elliot Fairlane	26097	200	capture
+710	FEGU	Female Guard	26090	91,96,105	capture
+710	MAGU	Male Guard	26139	108	capture
+710	MALI	Male Lieutenant	26088	152	capture
+710	N041	Iziris Agathon		180	documented
+710	N042	Horatio Campbell		180	documented
+710	OBQD	OT Bartender	26139	180-200	capture
+710	OCCO	OT Container Supplier	26090	180-200	capture
+710	OCCP	OT Computer Merchant	26135	180-200	capture
+710	OFPO	OT Food Provider	26092	180-200	documented
+710	OLLO	OT Basic Quality Pharmacist		180-200	documented
+710	OMPG	OT Male Prison Guard		170-200	documented
+710	OMUA	Omni-AF Urban Trooper	26137,26151	250	capture
+710	ONUR	Omni-AF Urban Trooper	26137,26151	250	capture
+710	OOOG	OT Organization Items Merchant		180-200	documented
+710	OPMU	OT Party Mixer	26137	180-200	capture
+710	OTCM	Commander Kend Ash	246862	250	capture
+710	OTLW	OT Basic Quality Armorer	26097	180-200	capture
+710	OTTA	OT Tailor	26097	193	capture
+710	PLTU	Paolo Turin	267322	176	game client
+710	RANK	Frankenleet		1	documented
+710	SALE	Santa Leet		30	documented
+710	UICO	Unicorn Commander	247033	250	capture
+710	UISI	Unicorn Specialist	163003	250	capture
+710	UNSQ	Unicorn Squadleader	247041	250	capture
+710	WRYS	Warden Ystanes		177	documented
+716	BOMB	Zhyl Kleta the Pus Eyed	30258	8-9	capture
+716	CMMN	Colonel Frank Kaehler	152238	200	game client
+716	FEGU	Female Guard	26090	90-100	capture
+716	FMSE	Female Sergeant	26149	130-140	capture
+716	LIEC	Lieutenant Echholt	245898	200-200	game client
+716	MACO	Male Corporal		110-120	documented
+716	MASR	Male Sergeant	26097	130-149	capture
+716	N003	Karly Desal		107-120	documented
+716	OISC	Omni-Pol Shock Trooper FI677-339		190-195	documented
+716	RPOR	Reprogrammed OT Warbot		15-30	documented
+717	GALV	Galvano		130-130	documented
+717	QOHT	Ergo, Rubi-Ka Guardian of Shadows	236598	220-220	capture
+730	ALGO	Alan Goodwin	267323	204	capture
+730	OMUA	Omni-AF Urban Trooper	26137,26151	250	capture
+730	ONUR	Omni-AF Urban Trooper	26137,26151	250	capture
+730	UICO	Unicorn Commander	247033	255	capture
+730	UISI	Unicorn Specialist	163003	250	capture
+730	UNSQ	Unicorn Squadleader	247041	250	capture
+735	MACA	Male Captain	26151	165	capture
+735	MALI	Male Lieutenant	26088	151,159	capture
+735	MLBL	Mr. Blake	245897	200	capture
+735	OMUA	Omni-AF Urban Trooper	26151	250	capture
+735	ONUR	Omni-AF Urban Trooper	26151	250	capture
+740	LIND	Lindalu	26080	100-100	capture
+740	MALI	Male Lieutenant	26088	150-162	capture
+740	ONUR	Omni-AF Urban Trooper	26137	250	capture
+740	WNCR	Windcaller Cerrak		200	documented
+750	AAHO	Abandoned Hope		225	documented
+750	BGGO	Bog Golem		140-190	documented
+750	CN19	GalacTech Pacifier MK III		170	documented
+750	COWL	Commander Williams		200-200	documented
+750	CYEX	Cyborg Executioner		140-140	documented
+750	DACT	Dragonclaw Knight		150-180	documented
+750	DRKN	Dragonclaw Knight		125-215	documented
+750	EISE	Entvined soldier		105-110	documented
+750	ETGE	Entvined General		210-210	documented
+750	HGCJ	High Commander Jameson		200-200	documented
+750	ME06	Medusa Astrologer Initiate		121-125	documented
+750	MEEL	Medusa Elite		215	documented
+750	OBCE	OT Bronto Chef	26090	150-200	capture
+750	OOSF	Omni Special Forces	26092	150-150	capture
+750	PREU	Prime Evolution Huzzum		120-120	documented
+750	SAWM	Sand Worm		135-150	documented
+750	SGMO	Sergeant Major Sovic		220-220	documented
+750	SLDT	Silent Death	209050	100-110	capture
+750	SNGU	Sentinel Guard		150-150	documented
+750	WASK	Warcheif Skawt		170	documented
+750	WASV	Wasteland Scavenger		125-140	documented
+750	WPPN	M.A.G.S.	22821	200-200	capture
+760	GAUN	Militant Unionist		175	documented
+760	GRUC	Griefing Uncle Pumpkin-Head		125-175	documented
+760	IONI	Unionist		200	documented
+760	N029	Jayne Freud		70	documented
+760	N030	Brian Horn		150	documented
+760	NION	Unionist		200	documented
+760	SNMJ	Unionist Agitator Scarpese	262966	200	game client
+760	UIFR	Unionist Foreman		300-300	documented
+760	UNIO	Unionist		200	documented
+760	UNRL	Unionist Ringleader		205-210	documented
+760	VINI	Virologist Niskala		150	documented
+790	BQAU	Basic Quality Armorer	26097	45	capture
+790	BQWR	Basic Quality Weaponsdealer	26092	45	capture
+790	CSBI	Container Supplier	26082	45	capture
+790	DILU	Deidre Lux	26076	50	capture
+790	FEPA	ICC Peacekeeper		90-109	documented
+790	GIMO	Gianna Molla	254445	160-160	game client
+790	GRUC	Griefing Uncle Pumpkin-Head		50-100	documented
+790	MAGU	Male Guard	26139	90-109	capture
+790	MLPA	ICC Peacekeeper		90-109	documented
+790	MPGO	Male Prison Guard	26097	1,250	documented
+790	N046	Eddie		45	documented
+790	NHFI	Nihana Fincher	26137	192-192	documented
+790	QOHT	Ergo, Rubi-Ka Guardian of Shadows	236598	220-220	capture
+790	TAIL	Tailor	26076	45	capture
+790	TOAS	Tattoo Artist		89	documented
+790	UNPU	Uncle Pumpkin-Head		25-50	documented
+790	WIRB	William Robert		300-300	documented
+791	BCTX	Bronto Chef	26139	25-30	capture
+791	BTTS	Botanist Tuscany Devereaux		100-100	documented
+791	BUBA	Burger Bar Guard		45	documented
+791	COAH	Corporal Ashley Winstead		150-150	documented
+791	DRAM	Dr. Amanda Leon		100-100	documented
+791	EGHE	Engineer Heath Bridges		150	documented
+791	FEPA	ICC Peacekeeper		50-70,90-109	documented
+791	GRUC	Griefing Uncle Pumpkin-Head		25-50	documented
+791	KISW	Killian Sweeney - Rubi-Ka Tours		150	documented
+791	POA9	Prototype A-9000 Guardbot		140	documented
+791	SGMI	Sergeant Marion Sweet		150	documented
+795	BCTX	Bronto Chef	26139	200	capture
+795	CAQA	Clan Advanced Quality Armorer		200	documented
+795	CAQW	Clan Advanced Quality Weaponsdealer		200	documented
+795	CFPE	Clan Food Provider		200	documented
+795	CMEH	Clan Basic Tools Merchant		200	documented
+795	CSBI	Container Supplier	26082	200	capture
+795	DOQE	Quintus Romulus		160	documented
+795	H450	Rookie OT Hunter	26139	50	capture
+795	H729	Rookie Clan Scout		55-60	documented
+795	H762	Skilled Clan Sharpshooter		101-108	documented
+795	JALA	Jane Law		200	documented
+795	LCME	Underground Soldier		250	documented
+795	LTMO	Chief Gunner Kyle Swan		300	documented
+795	MALI	Male Lieutenant	26088	45,45-48,45-55,48-54,60	capture
+795	SP07	Piercer Scorpiod	17693	35-39	capture
+795	SS05	Nightcrawler	30379	44-49	capture
+795	STGU	Stern Guard	26139	40-40	capture
+795	STHS	T.A.M.		300	documented
+795	UNPU	Uncle Pumpkin-Head		25-50	documented
+795	VAIN	Investigator - Ace Starr		50	documented
+800	AKIN	Aleksei Innokenti	258669	170	capture
+800	ANLB	Adrienne Lefebvre		200	documented
+800	ARES	Arbiter's Herald		220-220	capture
+800	CACZ	Careless Citizen	26097	50	capture
+800	DRAC	Draculeet		1	documented
+800	FBLC	Andre Bottle	26147	200	capture
+800	GFLE	Gift Wrapped Leet	289492	35	game client
+800	IACR	Ina Charlotta Kern	258667	120	capture
+800	ICPA	ICC Peacekeeper	26090	250	capture
+800	JELO	Hologram of Jessica Lonare	40816	250	capture
+800	LEKA	Levon Karubian	26092	177	capture
+800	LTGE	Hologram of Lt. Gen.  Rosuma	26092	250	capture
+800	MPGO	Male Prison Guard	26097	1,250	documented
+800	PLME	Penley Meer	267324	189	capture
+800	PTRL	Peter Roland	165187	95	capture
+800	RANK	Frankenleet		1	documented
+800	SEGI	Stolen Gift		1	documented
+800	SIMU	Scientist Maud Stevens		160-160	documented
+800	SLGT	Stolen Gift		1	documented
+800	SOGF	Stolen Gift		1	documented
+800	SOGT	Stolen Gift		1	documented
+800	STGF	Stolen Gift		1	documented
+800	STGI	Stolen Gift		1	documented
+800	TAZR	Hologram of Tarkhan Zora	26092	250	capture
+800	UNDT	Unicorn Duty Sergeant	257040	220	capture
+800	UNPU	Uncle Pumpkin-Head		1-15	documented
+1136	TAIL	Tailor	26076	193	capture
+1137	TAIL	Tailor	26076	193	capture
+1826	RLBT	Dave Rancer		1-200	documented
+1833	AUCB	Augmented Cyborg Devastator		75-77	documented
+1833	AUCO	Augmented Cyborg Hellfury		79-81	documented
+1833	AUCY	Augmented Cyborg Eradicator		74-76	documented
+1833	CYDE	Cyborg Devastator		73-76	documented
+1833	CYER	Cyborg Eradicator		72-75	documented
+1833	CYGA	Cyborg Guardian	17643	70-73	capture
+1833	CYGU	Cyborg Guardian	17643	70-71	capture
+1833	CYHE	Cyborg Hellfury		77-79	documented
+1833	CYTE	Cyborg Technician		70-73	documented
+1833	EIQU	Janella Gheron		160	documented
+1833	ERVT	Eradicator Deimos		77-79	documented
+1833	GEXL	General Severus		82-84	documented
+1833	PRIN	Prototype Inferno		83-85	documented
+1833	TEYN	Techleader Praetor		84-86	documented
+1833	THVI	Commander Jocasta		90	documented
+1836	BNBN	Candi Rose		1-200	documented
+1840	ROBR	Tiny McEntyre		100	documented
+1862	DG06	Clawfinger Forefather		1-200	documented
+1891	HARB	Revanda Magdy		1-200	documented
+1892	ENIT	Richard Doyle		100	documented
+1893	THCB	David Develey		100-150	documented
+1902	BART	Bartender	26092	119	documented
+1902	BEQU	Nolan Deslandes	26149	160	capture
+1902	DAKR	Dante Karall		150	documented
+1902	IMDA	Imelda Dane	248080	150	game client
+1902	MIRM	Misa Ramirez	254371	160	capture
+1902	NDIM	Fritz	248079	119	game client
+1913	BCTX	Bronto Chef	26139		capture
+1913	CILV	Circe Levi	274378	165	game client
+1913	PULC	Pulcinella		185	documented
+1913	RTRT	Rita Deluth		100	documented
+1931	ACAM	Acolyte Amber	26090	41	capture
+1931	ACBT	Acolyte Betany	26143	32	capture
+1931	ACDO	Acolyte Dominic	26092	28,29,30	capture
+1931	ACFE	Acolyte Felid	26088	33	capture
+1931	ACKA	Acolyte Kalen	26076	37,38,39	capture
+1931	ACKE	Acolyte Kellian	26147	29,30,31	capture
+1931	ACOP	Acolyte Opet	26090	32	capture
+1931	ACSE	Acolyte Seleen	26125	27,28,29	capture
+1931	ACVE	Acolyte Verona	26143	37,38,39	capture
+1931	ATBT	Acolyte Bryant	26074	41	capture
+1931	BBOI	Cultist	26082	20,21,22,27,28,30,31,32,33,35	capture
+1931	COKC	Cultist	26147	20,21,22,23,24,26,27,30,31,32,33,34,35	capture
+1931	CSTE	Caska The Faithful	26137	26,27,28	capture
+1931	CULT	Cultist	26103	21,23,24,26,28,29,30,33,35	capture
+1931	CYTH	Cyth the Faithful	26103	34,35	capture
+1931	DELE	Deathless Legionnaire	42981	48,49,50	capture
+1931	DEOF	Defender of the Three	38394	42	capture
+1931	ETGU	Eternal Guardian	45873	52	capture
+1931	ETSE	Eternal Sentinel	41690	18,19,20	capture
+1931	EXEC	Exarch Ecclese	26141	54,55,56	capture
+1931	EXGE	Exarch Gevarain	40810	44	capture
+1931	EXLI	Exarch Li-Po	26157	45,46	capture
+1931	EXPI	Exarch Pilvar	40810	53,54,55	capture
+1931	EXTR	Exarch Truan	40810	53,55,56	capture
+1931	GATH	Gartua the Doorkeeper	159085	62,64,65	capture
+1931	GUOT	Guardian of Tomorrow	22798	68	capture
+1931	KNSL	Cultist	26074	20,22,23,24,27,28,30,31,33,35	capture
+1931	LITH	Lien the Memorystalker	95356	64,66	capture
+1931	MLTH	Malikai the Faithful	26103	30,31,32	capture
+1931	MUTE	Murial the Faithful	26090	34,35,36	capture
+1931	NATH	Nathan the Faithful	26097	29,30	capture
+1931	NMTH	Nematet the Custodian of Time	26159	68	capture
+1931	OLSE	Cultist	26135	26,28,29,32,33,35	capture
+1931	ORTH	Oran the Faithful	26101	26,27	capture
+1931	PATH	Pallen the Faithful	26074	34,36	capture
+1931	PCFH	Cultist	26137	21,22,23,24,25,26,28,29,30,31,33,34,35	capture
+1931	RACO	Reanimated Corpse	41690	17,18,19	capture
+1931	RECA	Reverend Cadelly	26151	37,38	capture
+1931	REDA	Reverend Dashell	26135	42,43,44,45	capture
+1931	REGU	Reverend Gulard	26147	38,39	capture
+1931	REHY	Reverend Hyuan	26074	45,48	capture
+1931	REJU	Reverend Julaan	26151	40	capture
+1931	REOL	Reverend Oluay	26088	31,32,33	capture
+1931	RESX	Reverend Saxx	26074	42,44,45	capture
+1931	THCU	The Curator	22802	54	capture
+1931	TRRN	The Re-Animator	26155	59,60	capture
+1931	UKTH	Uklesh the Frozen	40515	73	capture
+1931	ULTI	Cultist	26149	20,21,22,23,24,25,26,28,29,30,31,32,33,34,35	capture
+1931	WIDO	Windcaller Donnel	26133	48,50	capture
+1931	WIRE	Windcaller Rendal		35,36	capture
+1931	WITI	Windcaller Tilla	26090	49,50	capture
+1931	WIYA	Windcaller Yatila	26151	56,57	capture
+1931	WIYE	Windcaller Yen		35,36	capture
+1933	BIST	Brain Splitter	96195	40-45	capture
+1933	BLEY	Baleful Eye		50-55	documented
+1933	BYOM	Betrayer of Memory		65	documented
+1933	CHHO	Childhood Horror	30379	33-35	capture
+1933	DEPS	Detached Psyche	96193	45-50	capture
+1933	FEOF	Figment of Imagination		40-45,55-60	documented
+1933	FGOF	Figment of Imagination		50-55	documented
+1933	FGOI	Figment of Imagination	40805	35-43	capture
+1933	FIOF	Figment of Imagination		40-45	documented
+1933	FIOI	Figment of Imagination		40-45	documented
+1933	FMOF	Figment of Imagination	40805	42-55	capture
+1933	FMOI	Figment of Imagination		40-45,50-55	documented
+1933	FOOF	Foundation of Sanity	95352	34-36	capture
+1933	FRNE	Frazzled Nerves		50-55	documented
+1933	FROF	Fragment of Sanity	96193	40-45	capture
+1933	GLGR	Gleeful Greeter		32-33	documented
+1933	GUOF	Guardian of Thought		55-60	documented
+1933	JEAL	Jealousy		60	documented
+1933	MIFR	Mind Fragment		50-55	documented
+1933	MISH	Mind Shard		50-55	documented
+1933	NEFE	Nebulous Feeling		45-50,50-55	documented
+1933	NETH	Neleb the Deranged	26157	70	capture
+1933	NOHA	Notum Habit		60	documented
+1933	PUHA	Pulsing Hatred	95353	50	capture
+1933	ROEY	Roving Eye	96194	40-45,45-50,50-55	capture
+1933	SAED	Sanity's Edge		50-55	documented
+1933	SUEM	Suppressed Emotion	96193	45-50	capture
+1933	THOF	Thief of Reason		65	documented
+1933	UNFE	Unrelenting Fear	30379	45	capture
+1941	AOBU	Alpha Bio Construct		70	documented
+1941	BBBR	Beta Bio Construct		70	documented
+1941	BEET	Gunbeetle	40069	65	game client
+1941	BEEU	Blind Eyemutant		80-80	documented
+1941	BHOE	Behaviour Observer		55	documented
+1941	BSDE	Base Defender		50	documented
+1941	BSDF	Base Defender		50	documented
+1941	CAHL	Cargo Haul Bot		41	documented
+1941	CHVN	Chemical Vindicator		70	documented
+1941	CNUN	Containment Unit System Droid		80	documented
+1941	COUI	Containment Unit System Droid		100	documented
+1941	CTBC	Chief Base Protector		54	documented
+1941	CTUI	Containment Unit System Droid		100	documented
+1941	DTAN	Data Analyst - Theresa Cameron		50-50	documented
+1941	DTCO	Data Collector		70	documented
+1941	DYGU	Bodyguard		80	documented
+1941	EFEX	Efficiency Expert - Linda Osmos		50-50	documented
+1941	FAEX	Failed Experimental Mutant		70	documented
+1941	HJTB	Reception Clerk		42	documented
+1941	HNIC	Technician		50	documented
+1941	HVCR	Heavy Cargo Haul Bot		60	documented
+1941	JWBS	Stock Supervisor		45	documented
+1941	KMMF	T.I.M.	22821	100	documented
+1941	LADI	Lab Director		80	documented
+1941	LBAS	Lab Assistant - Evelynn Shead		50-50	documented
+1941	MCRY	Suppressor		59-59	documented
+1941	MNSE	Maintenance Supervisor Johnsson		50	documented
+1941	MSSN	Base Protector		40	documented
+1941	NEUT	Neutralizer		60	documented
+1941	REBT	Refuse Bot		60	documented
+1941	RETC	Research Technician		70	documented
+1941	SAMT	Shadow Mutant		70	documented
+1941	SEDD	Security Droid		42,52	documented
+1941	SRGR	Security Guard	210238	55	game client
+1941	STOR	Security Officer		65	documented
+1941	SYOF	Security Officer		70,80	documented
+1941	SYRD	Maintenance Worker -   Rodriguez		50	documented
+1941	TIPU	Tri Plumbo	152519	80-80	game client
+1941	TXBA	Toxic Bloater		60-70	documented
+1941	TXFO	Toxic Floater		46,50-60	documented
+1943	AASU	Hezak the Immortal		245	documented
+1943	ACTR	Archdeacon Treed		205	documented
+1943	AHTI	Archdeacon Tarrius		205	documented
+1943	ARJR	Archdeacon Jerid		205	documented
+1943	ARWN	Archdeacon Wynna		205	documented
+1943	CESU	Corrupted Soul		185	documented
+1943	CPSO	Jeuru the Defiler		235	documented
+1943	FZTE	Fezael the Watcher		225-225	documented
+1943	HEEH	High Exarch Hannah		187	documented
+1943	HEEN	High Exarch Niaf		187	documented
+1943	HGEA	Iskop the Idolator		235	documented
+1943	HGER	Dominus Facut the Bloodless		235	documented
+1943	HHEA	Elzek the Confessor		300	documented
+1943	HHEX	Dominus Jiannu		235	documented
+1943	HXEC	High Exarch Izbel		187	documented
+1943	HXEH	High Exarch Netole		187	documented
+1943	HXEM	High Exarch Mellou		187	documented
+1943	HXER	High Exarch Leonard		187	documented
+1943	INTH	Inobak the Gelid		237	documented
+1943	LISO	Lingering Soul		150	documented
+1943	OGEL	Dominus Ummoh the Pedagogue		235	documented
+1943	PCJO	Preceptor Jorick		215	documented
+1943	PEAN	Preceptor Andrew		215	documented
+1943	PEBR	Preceptor Brell		215	documented
+1943	PECH	Preceptor Coshi		215	documented
+1943	PEMH	Preceptor Mephast		215	documented
+1943	PESH	Preceptor Shaum		215	documented
+1943	UHSU	Unhallowed Soul		205	documented
+1943	UKOW	Archdeacon Sisto		205	documented
+2013	CIAT	Clan Advanced Quality Augmenter		180-200	documented
+2034	OTLQ	OT Basic Quality Augmenter		1-200	documented
+2052	OIHQ	OT Superior Quality Pharmacist		180-200	documented
+2062	AQPY	Advanced Quality Pharmacist		180-200	documented
+2063	TAIL	Tailor	26076	180-200	capture
+2064	AQAW	Advanced Quality Augmenter	26159	180-200	capture
+2073	AQAW	Advanced Quality Augmenter	26159	180-200	capture
+3100	CLGD	Guide	26076	200	capture
+3101	CLGD	Guide	26076	200	capture
+3102	CLGD	Guide	26076	200	capture
+3103	CLGD	Guide	26076	200	capture
+3104	CLGD	Guide	26076	200	capture
+3105	CLGD	Guide	26076	200	capture
+3106	CLGD	Guide	26076	200	capture
+3107	CLGD	Guide	26076	200	capture
+3108	CLGD	Guide	26076	200	capture
+3109	CLGD	Guide	26076	200	capture
+3110	CLGD	Guide	26076	200	capture
+3111	CLGD	Guide	26076	200	capture
+3112	CLGD	Guide	26076	200	capture
+3113	CLGD	Guide	26076	200	capture
+3114	CLGD	Guide	26076	200	capture
+3115	CLGD	Guide	26076	200	capture
+3116	CLGD	Guide	26076	200	capture
+3117	CLGD	Guide	26076	200	capture
+3120	CLGD	Guide	26076	200	capture
+3121	CLGD	Guide	26076	200	capture
+3122	CLGD	Guide	26076	200	capture
+3123	CLGD	Guide	26076	200	capture
+3124	CLGD	Guide	26076	200	capture
+3125	CLGD	Guide	26076	200	capture
+3126	CLGD	Guide	26076	200	capture
+3127	CLGD	Guide	26076	200	capture
+3128	CLGD	Guide	26076	200	capture
+3129	CLGD	Guide	26076	200	capture
+3130	CLGD	Guide	26076	200	capture
+3131	CLGD	Guide	26076	200	capture
+3132	CLGD	Guide	26076	200	capture
+3133	CLGD	Guide	26076	200	capture
+3134	CLGD	Guide	26076	200	capture
+3135	CLGD	Guide	26076	200	capture
+3136	CLGD	Guide	26076	200	capture
+3137	CLGD	Guide	26076	200	capture
+3138	CLGD	Guide	26076	200	capture
+3139	CLGD	Guide	26076	200	capture
+3140	CLGD	Guide	26076	200	capture
+3141	CLGD	Guide	26076	200	capture
+3142	CLGD	Guide	26076	200	capture
+3143	CLGD	Guide	26076	200	capture
+3144	CLGD	Guide	26076	200	capture
+3145	CLGD	Guide	26076	200	capture
+3146	CLGD	Guide	26076	200	capture
+3147	CLGD	Guide	26076	200	capture
+3148	CLGD	Guide	26076	200	capture
+3149	CLGD	Guide	26076	200	capture
+4001	CCSI	Cascading Spirit	217008	30-30	documented
+4001	GIAA	Gilitrutt Amacione	215030	100	capture
+4001	SCDK	Scientist Drake Rodriguez	26092	200	capture
+4001	STSL	Stalking Slayer	209029	35-40	game client
+4001	XQDC	Ergo, Nascence Guardian of Shadows	236598	220-220	capture
+4005	AADE	Anansi Dreamkeeper		205-205	documented
+4005	AADS	Anansi Disciple		200-200	documented
+4005	AIAR	Anansi's Abettor		240-250	documented
+4005	ANCE	Anansi Cosset	209150	195-205	capture
+4005	ANCH	Anansi's Child	208842	230-240	capture
+4005	ANDV	Anansi Devotee		210-210	documented
+4005	ANGD	Anansi Guardian	209347	220-225	capture
+4005	ANGO	Anansi Gopher		200-200	documented
+4005	ANOR	Anansi Orator		210-210	documented
+4005	ANZE	Anansi Zealot		200-200	documented
+4005	ASCH	Asase's Child		230-240	documented
+4005	ASDR	Asase's Drudge		240-250	documented
+4005	ASGU	Asase's Guardian		220-225	documented
+4005	ASLE	Anansi's Left Hand	208842	250-250	capture
+4005	ASPE	Anansi Protector		210-210	documented
+4005	ASRG	Anansi's Right Hand	208842	250-250	capture
+4005	BGIM	Bigot Inmodeah		250-250	documented
+4005	BIHL	Bigot Helozabasael		250-250	documented
+4005	BILA	Bigot Laniheanheh		250-250	documented
+4005	BINZ	Bigot Nzaemihiel		250-250	documented
+4005	BLEM	Bold Eremite		210-210	documented
+4005	BMFU	Buran-Kuir	208732	195-195	game client
+4005	BMSX	Suir-Dura		198-199	documented
+4005	BWSY	Suir-Shelet, The Custodian		210-210	documented
+4005	BZSR	Blazing Spirit	217022	195-205	capture
+4005	CACN	Chimera Crawler		190-200	documented
+4005	CGSR	Contemplating Spirit		200-200	documented
+4005	CGST	Conflagrant Spirit	217022	215-215	capture
+4005	CHCR	Chimera Crusher		200-200	documented
+4005	CHMO	Chaotic Heckler	214982	230-230	capture
+4005	CIAE	Chimera Aberrant		205-205	documented
+4005	CIDR	Chimera Driver		195-205	documented
+4005	CIMO	Chimera Monitor		210-215	documented
+4005	CITR	Chimera Trainer		210-215	documented
+4005	CROS	Craig-Or of the Furious Fists	208640	200-200	documented
+4005	CULI	Courier Lizard		215-215	documented
+4005	DEML	Desolate Malah		210-210	documented
+4005	DNGA	Diviner Gal Yeol-Path		200-200	documented
+4005	DOGL	Devoted Gal Kald-Zean		200-200	documented
+4005	DVSR	Devoted Spirit Hunter		215-215	documented
+4005	EBOS	Embodiment of Sorrow		215-215	documented
+4005	ENSI	Enkindled Spirit	217022	205-215	capture
+4005	ERAT	Erath-Suir, The Custodian		210-210	documented
+4005	ETMO	Enthralled Molock	214479	230-240	capture
+4005	FASR	Fanatic Spirit Hunter		215-215	documented
+4005	FEVR	Feral Vortexoid Mindbreaker		215-215	documented
+4005	FLEK	Follower Eckel-Jorr Mord		200-200	documented
+4005	FLVO	Feral Vortexoid Soother		210-210	documented
+4005	FLVR	Feral Vortexoid Striker		210-210	documented
+4005	FRFL	Fire Flea		100-100	documented
+4005	FTDC	Fortuitous Dom-Chi Mord		200-200	documented
+4005	GRML	Grieving Malah		210-210	documented
+4005	HKFT	Conflicted Spirit		205-205	documented
+4005	HYPI	Hypnagogic Pi-Pi Mord		200-200	documented
+4005	ICSR	Incandescent Spirit	217019	215-215	capture
+4005	IESP	Infernal Spirit Hunter		195-205	documented
+4005	IUNI	Tiunissik		250-250	documented
+4005	KFBM	Suir-Dara		200-200	documented
+4005	KILF	Spirit of Coercion		210-210	documented
+4005	LFOH	Lord of the Void	213208	250	documented
+4005	LIOX	Anansi Speaker		210-210	documented
+4005	LKTI	Ancient Tombstone	262645	100-100	capture
+4005	MDSP	Meditating Spirit		205-205	documented
+4005	MEER	Meerek-Suir	208849	200-200	game client
+4005	MOPR	Mortiig Predator	209395	210-220	game client
+4005	NDJB	Somphos Sorlivet		215-215	documented
+4005	NKMK	Anansi Storyteller		215-215	documented
+4005	NWCZ	El-Feret		192-192	documented
+4005	NYAB	Nyame's Abettor		240-250	documented
+4005	NYDR	Nyame's Drudge	214479	250-250	capture
+4005	OEWH	One Who Learns The Past		200-200	documented
+4005	OWWA	One Who Talks With The Past		200-200	documented
+4005	OWWH	One Who Talks With The Past		200-200	documented
+4005	OWWS	One Who Is Invited Last	22802	200-200	capture
+4005	OWWW	One Whose Words Happen to Rhyme		200-200	documented
+4005	PDSI	Pursued Spirit		215-215	documented
+4005	PLOL	Planting Old Seeds	22802	200-200	capture
+4005	QCME	Anansi Scribe		210-210	documented
+4005	RNSP	Relentless Spirit		200-200	documented
+4005	RUSR	Ruminating Spirit	217008	205-205	capture
+4005	SIOD	Spirit of Disruption		205-205	documented
+4005	SMAR	Somphos Argeele		210-210	documented
+4005	SOAG	Somphos Argef		210-210	documented
+4005	STRC	Stephen Richards	26131	100-100	capture
+4005	SUGD	Sipius Gal Kald-Ruth		200-200	documented
+4005	SYEM	Shy Eremite		210-210	documented
+4005	TDSR	Torrid Spirit		215-215	documented
+4005	TERF	The Refreshing Care	22802	200-200	capture
+4005	THOH	The One Who Sees Dead People		200-200	documented
+4005	TLLO	The Loving One		200-200	documented
+4005	TNOO	The One Out Of The Cave		200-200	documented
+4005	TUSO	Tiunissik's Shadow		250-250	documented
+4005	UERG	Wandering  Electrical Engineer	22802	200-200	capture
+4005	URSP	Unrepentant Spirit		200-200	documented
+4005	UYSP	Unyielding Spirit	217019	205-205	capture
+4005	VIDH	Visionist Dom-Hes Mord		200-200	documented
+4005	VJXV	Celeth-Kuir, The Custodian		205-205	documented
+4005	WECH	Weakened Chimera		200-200	documented
+4005	WGYI	Wandering  Machinist	22802	200-200	capture
+4005	WTGL	Watcher Gal Gil-Mara		200-200	documented
+4005	YBHN	Suir-Afat, The Custodian		215-215	documented
+4005	YRKO	Myrkon-Suir	208842	198-199	game client
+4005	YTGE	Yuttos Inferno Geosurvey Dog		190-210	documented
+4005	ZXUM	Wandering Toolmaker	22802	200-200	capture
+4310	AKHE	Wakhent		45-45	documented
+4310	ALAH	Malah-Ana	209229	15,16	capture
+4310	ATHL	Hiathlin Prime	209196	29	capture
+4310	CCSP	Cascading Spirit	217008	10	capture
+4310	CIOG	Crippler of Growth	209333	10	capture
+4310	DIGO	Disease-Ridden Rafter	212186	8-10	capture
+4310	DRRS	Dr. Rosenblatt	26131	100	capture
+4310	DRSL	Dreaming Silvertail	208922	15	capture
+4310	EMPT	Tempterus	209189	8,9,10	capture
+4310	ESOJ	Emissary of Jobe	215047	200	capture
+4310	EXFE	Deadly Predator	209022	20	capture
+4310	FRGR	Frail Rafter	212186	10	capture
+4310	GROW	Guardian of the Weak	26097	200	capture
+4310	HIAT	Hiathlin	209196	14,15,16,17	capture
+4310	JOFA	Joshua Falker	259896	100	capture
+4310	KPGF	Hesosas	209196	18-18	capture
+4310	LIHY	Libbie Hyman	259895	100	capture
+4310	LLBE	Barking Chimera	209173	5,6,7,8	capture
+4310	LRBC	Starry Feathers		15-15	documented
+4310	MAYN	Maynatsk		38-38	documented
+4310	MCSR	Menacing Spirit	217008	15	capture
+4310	NASI	Nascence Spirit Hunter	209215	12	capture
+4310	OMAT	Omathon	209196	15	capture
+4310	PAPA	Papagena	236640	15	capture
+4310	PAPO	Swiftwind	208922	10	capture
+4310	PDST	Predator Striker	209022	10,12,13,14,15	capture
+4310	QEGO	Malah-Aya	209229	20	capture
+4310	SAPD	Stalking Predator	209022	11	capture
+4310	SBFN	Sabina Florenta	259890	100	capture
+4310	SCVR	Scientist Veronica Escobar	216693	100	capture
+4310	SCWA	Scuzzy Weaver		40-40	documented
+4310	SLCM	Slivering Chimera		12-15	documented
+4310	SNDA	Scientist Donna Red	216692	100	capture
+4310	SUDR	Soul Dredge	209215	15	capture
+4310	SWSI	Swift Silvertail	208922	5	capture
+4310	TEDM	The Demonic Subjugator	223690	20	capture
+4310	TEMP	Hai-Tempterus	209182	5,8,9,10	capture
+4310	THLO	The Lord	217007	20	capture
+4310	TLLA	The Lady	217022	15	capture
+4310	VDCN	Malah-Annos		40-40	documented
+4310	WROM	Weaver of Malice	209354	15	capture
+4310	YTGS	Yuttos Nascence Geosurvey Dog	209173	10	capture
+4311	AHWE	Ahwere	209319	40	capture
+4311	ALAN	Calan-Cur	246185	36,37,38,39	capture
+4311	ARAD	Barad-Or	208644	45	capture
+4311	ATHL	Hiathlin Prime	209196	22,23,24	capture
+4311	AVUR	Avatar Urga-Pi Thrak	208635	40	capture
+4311	BGOG	Blighter of Growth	209333	28	capture
+4311	CAOR	Craig-Or of Protection	208640	30	capture
+4311	CEON	Croaker of Night	209319	32,33,34,35	capture
+4311	CFOS	Craig-Or of Preservation	208640	30	capture
+4311	CGOF	Craig-Or of Gear & Ammo	208640	30	capture
+4311	CIOA	Craig-Or of Flaming Barrels	208640	30	capture
+4311	CIOG	Crippler of Growth	209333	10	capture
+4311	CROU	Craig-Or of the Furious Fists	208640	30	capture
+4311	CXKJ	Ehmat	209319	40	capture
+4311	DEBE	Deep Breath Nine		40-40	documented
+4311	ESUT	Mesut-Ra	209319	38	capture
+4311	FOCI	Fortuitous Chi-Chi Thrak	208640	40	capture
+4311	FOGL	Follower Gulu-Man Thrak	208647	40	capture
+4311	FOOM	Fortuitous Orma-Yutt Thrak	208640	40	capture
+4311	FOOR	Follower Orma-Urga Thrak	208647	40	capture
+4311	HERU	Heru-Maat	209319	40	capture
+4311	HPMA	Hypnagogic Man-Dom Thrak	208640	40	capture
+4311	HTWE	Hateful Weaver	209354	35	capture
+4311	HYUR	Hypnagogic Urga-Pi Thrak	208640	40	capture
+4311	LFOH	Lord of the Void	213208	250	documented
+4311	MLOF	Heckler of Stones	214982	80	capture
+4311	MOOM	Heckler of Metals	214982	80	capture
+4311	MSOF	Heckler of Earth	214982	80	capture
+4311	NESB	Nesbaneb	209319	38	capture
+4311	ORAD	Orad-Or	208645	50	capture
+4311	PLNZ	Sun-Len	208647	31,32,33,35	capture
+4311	PRYU	Prophet Yutt Thrak	208635	40	capture
+4311	RAIG	Craig-Or	208640	30	capture
+4311	SNOW	Stunter of Growth	209333	35	capture
+4311	TAKH	Takheperu	209319	35	capture
+4311	TMOG	Tormenter of Growth	209333	28	capture
+4311	VIEC	Visionist Eckel-Man Thrak	208640	40	capture
+4311	VIWE	Vile Weaver	209354	35	capture
+4311	WAOD	Weaver of Decay	209354	25,27,28,29	capture
+4311	YTMA	Yuttos Manuals	22802	50	capture
+4311	YUCH	Yuttos Chemicals	22802	50	capture
+4311	YUEL	Yuttos Electronics	22802	50	capture
+4311	YUMA	Yuttos Machines	22802	50	capture
+4311	YUPH	Yuttos Pharmaceuticals	22802	50	capture
+4311	YUTO	Yuttos Tools	22802	50	capture
+4312	AERA	Malah-Aerarium	209229	27	capture
+4312	ALIN	Malah-Alinos		38-38	documented
+4312	ALIW	Saliwata	226557	25	capture
+4312	ASHU	Sashuqa	226557	30	capture
+4312	AUDI	Malah-Audisse	209229	33	capture
+4312	AWIL	Hawilli	226557	30	capture
+4312	DEAA	Devoted Aban Path-Fala		40-40	documented
+4312	DEAB	Devoted Aban Path-Duna	214072	40	capture
+4312	DIAB	Diviner Aban Hume-Ocra	214067	40	capture
+4312	ECAB	Ecclesiast Aban Fala	214078	40	capture
+4312	ERIO	Malah-Appi		37-37	documented
+4312	GQPA	Malah-Animos	209229	26	capture
+4312	HATS	Hatskiri	226557	40	capture
+4312	KUMP	Kumpari		28-28	documented
+4312	LSSR	Long Stare At Danger		40-40	documented
+4312	MAYN	Maynatsk		38-38	documented
+4312	MGEM	Malah-Alter	209229	29	capture
+4312	MLOF	Heckler of Stones	214982	80-80	documented
+4312	MOCA	Mountain Cat		22-25	documented
+4312	MOOM	Heckler of Metals	214982	80-80	documented
+4312	MSOF	Heckler of Earth	214982	80-80	documented
+4312	OMOS	Or-Mada of the Furious Fists	236640	30	capture
+4312	OOOA	Or-Mada of Flaming Barrels	236640	30	capture
+4312	OOOM	Or-Mada of Gear & Ammo	236640	30	capture
+4312	OOOS	Or-Mada of Preservation	236640	30	capture
+4312	OROO	Or-Mada of Protection	236640	30	capture
+4312	PIDR	Cur-Beat	214078	40	capture
+4312	PYGC	Or-Farat	214067	45	capture
+4312	QALL	Qallyawi	226557	32	capture
+4312	QEFS	Or-Jerad	214067	50	capture
+4312	QUQR	Narunkt	226557	32	capture
+4312	SEAB	Seeker Aban Kald-Nuir	214067	40	capture
+4312	SIAN	Sipius Aban Lux-Nuir	214067	40	capture
+4312	SIAU	Sipius Aban Ulma-Kald	214067	40	capture
+4312	SIHA	Spinetooth Hatchling	226557	20,21,22,23,24,25	capture
+4312	SLYA	Len-Dosa	214072	35	capture
+4312	TUMC	The Mountain Claw		35-35	documented
+4312	TWOL	The One Who Walks In Circles		40-40	documented
+4312	WAAA	Watcher Aban Wei-Nuir	214067	40	capture
+4312	WAAB	Watcher Aban Kald-Wei		40-40	documented
+4312	WAYC	Waychaw	226557	29	capture
+4312	WNOG	Malah-Animi	209229	32	capture
+4312	WTXT	Aquqa	226557	34	capture
+4313	AGGL	Waggler		4-4	documented
+4313	BEGR	Beit Gras		4-4	documented
+4313	CRFI	Crippler Fiend		6-7	documented
+4313	CRIP	Crippler		5-6	documented
+4313	CTTC	Celeth-El, the Crystal Guardian		10-10	documented
+4313	DCWA	Deceitful Weaver		1-3	documented
+4313	EDTH	El-Domo, the Forest Ranger		10-10	documented
+4313	ESSI	Young Silvertail		5-5	documented
+4313	GROF	Guardian of Crystals		8-8	documented
+4313	GSTD	Assistant Brad Willis		20-20	documented
+4313	HAMO	Hardened Mortiig	209368	8-8	documented
+4313	HUPD	Hungry Predator		3-5	documented
+4313	IMDR	Imp Disruptor		20-20	documented
+4313	LAOF	Leader of the Pack		5-5	documented
+4313	LUCH	Lurking Chimera		4-4	documented
+4313	MAWA	Massive Waggler		6-6	documented
+4313	PIMR	Primitive Mortiig	209368	6-6	documented
+4313	PODR	Pond Dryad		6-6	documented
+4313	SDOF	Shadowleet of Powah		3-3	documented
+4313	SICL	Shining Coiler		1-2	documented
+4313	SIMR	Silvertail Mare		2-2	documented
+4313	STSH	Scientist Sarah Willis		50-50	documented
+4313	SUJU	Surgeon Julia Dietzman		50-50	documented
+4313	SWSI	Swift Silvertail	208922	2-5	capture
+4313	TDDV	The Devastator		8-15	documented
+4313	TEPD	The Predator Rager		6-7	documented
+4313	THDY	The Dryad Watcher		8-8	documented
+4313	WAOW	Watcher of Woods		8-8	documented
+4320	AADA	A Daring Dryad		175-180	documented
+4320	ACSX	Anticipating Six		200-200	documented
+4320	ADDU	A Dauntless Dryad		175-180	documented
+4320	AEFL	A Fearless Dryad		175-180	documented
+4320	AERL	A Resolute Dryad		175-180	documented
+4320	ALER	Algor Eremite - Blessed by Cama	209158	160,170	documented
+4320	ALON	Alonissos	214982	200	documented
+4320	ATAP	Wataptu		170-175	documented
+4320	BAGV	Baxter Graves		191-191	documented
+4320	BRRJ	Breaker Reijo	159966	170,175	documented
+4320	BYWS	Wandering Metalworker		160-170	documented
+4320	CDXC	Floe	209173	170,180	documented
+4320	CPSK	Corpse Sucker - Blessed by Cama		160-170	documented
+4320	DICM	Diviner Cama Yeol-Ocra		170-170	documented
+4320	DIVR	Disturbed Vortexoid	209448	170-180	documented
+4320	DOCM	Devoted Cama Mea-Mara		170-170	documented
+4320	DOWM	Shadowmane	208929	170,175	documented
+4320	DTWN	Death Wing		190-200	documented
+4320	DVCA	Devoted Cama Hume-Zean		170-170	documented
+4320	DVCM	Devoted Cama Zean-Mara		170-170	documented
+4320	EDQS	Sipius Cama Ilad-Lux		170-170	documented
+4320	EISI	Exiguous Spirit - Marked by Vanya		170-175	documented
+4320	EWGD	El-Afat, The Custodian		175-175	documented
+4320	EYLW	Imperturbable  Eremite		170-175	documented
+4320	FBKR	Len-Wu		160-163	documented
+4320	FODN	Frost Demon		165-180	documented
+4320	FORF	Frosty Rafter - Marked by Vanya		160-170	documented
+4320	GAOI	Guardian of Strife	214973	190,200	documented
+4320	HFRA	Hefty Rafter		170-175	documented
+4320	JASL	Jagged Slither		190-190	documented
+4320	KCNT	Sleet	209173	170,180	documented
+4320	LEFK	Lefkada		200-200	documented
+4320	LNMC	Wandering Chemist - Blessed by Cama		160-170	documented
+4320	MJJL	Malah-Ea - Leader		160-170	documented
+4320	MMCR	Memorial Caretaker		200-200	documented
+4320	MPAR	Kumparimk		170-175	documented
+4320	MPST	Meager Spirit		170-175	documented
+4320	MRCR	Memorial Caretaker		200-200	documented
+4320	NDHN	Malah-Enim		170-175	documented
+4320	NIMV	Malah-Enimvero		170-175	documented
+4320	ODOF	Or-Mada of the Furious Fists		170-170	documented
+4320	OEWL	One Who Walks The Night		200-200	documented
+4320	OEWM	One Whose Mind Is Riddled		200-200	documented
+4320	OFNA	Wandering  Pharmacist		160-170	documented
+4320	OHWL	One Who Lights The Way		200-200	documented
+4320	OLML	Kuir-Mare		168-168	documented
+4320	OMOG	Or-Mada of Gear & Ammo	236640	170-170	documented
+4320	OMOR	Or-Mada of the Furious Fists		170-170	documented
+4320	OMOU	Or-Mada of the Furious Fists		170-170	documented
+4320	OSNS	Suir-Sequi, The Custodian		190-190	documented
+4320	OWWT	One Who Tinkers With Gadgets		200-200	documented
+4320	PHER	Phlegmatic Eremite		170-175	documented
+4320	PUSL	Pudgy Stalker	209022	170,175	documented
+4320	RIRA	Riven Rafter		170-180	documented
+4320	RMSE	Ruminating Strife		200-200	documented
+4320	SACF	Sipius Cama Fala-Thar		170-170	documented
+4320	SNRA	Snappy Rafter		170-180	documented
+4320	STSK	Stubby Stalker		170-175	documented
+4320	TACH	Taigan Chimera		160-170	documented
+4320	TEHO	The Hollow's Warden		180-185	documented
+4320	THHL	The Hollow's Ranger		180-185	documented
+4320	TISA	Taigan Stalker - Tainted		160-170	documented
+4320	UVCD	Savvy Spinetooth - Blessed by Cama		160-170	documented
+4320	WCCM	Watcher Cama Mara-Thar - Leader		170-170	documented
+4320	WHCM	Watcher Cama Shan-Kald		170-170	documented
+4320	XBCU	Kuir-Kaleth, The Custodian		246-246	documented
+4320	XJUX	Maar		190-190	documented
+4320	YNUK	Hiisian Steed - Tainted		160-170	documented
+4321	ABNO	Abnoba		170-175	documented
+4321	ACLT	Arctic Leet	17655	180	documented
+4321	AKAP	Akapan		190-190	documented
+4321	BORT	Boorish Rafter		170-180	documented
+4321	BURA	Buran-Kuiri - Leader		169-170	documented
+4321	BWJU	Eile-Len - Coordinator - Coordinator		160-160	documented
+4321	BYST	Bony Stalker		170-180	documented
+4321	CIOO	Craig-Or of Preservation		160-170	documented
+4321	COCW	Malah-Extus		180-190	documented
+4321	DYSA	Danny Sawyer		187-187	documented
+4321	EITS	Environmental Test Unit 2		200-200	documented
+4321	EOTT	Environmental Test Unit 4		200-200	documented
+4321	EQVD	Eron-Cur - Leader		164-165	documented
+4321	ERTE	Environmental Test Unit 3		200-200	documented
+4321	EVTE	Environmental Test Unit 1		200-200	documented
+4321	FICL	Son-Len - Blessed by Cama		160-160	documented
+4321	FOBE	Forgotten Beast		165-165	documented
+4321	FOLE	Folegandros		200-200	documented
+4321	FOWY	Follower Wox-Yutt Van		170-170	documented
+4321	FTHE	Fortuitous Hes-Yutt Van		170-170	documented
+4321	FTRF	Frosty Rafterr - Twice Marked		160-170	documented
+4321	FUGI	Founding Glacier Five		200-200	documented
+4321	FWQX	Cama-El - Marked by Vanya		165-165	documented
+4321	GAOD	Guardian of Discord		190-200	documented
+4321	HCOA	Heckler of Amity		190-200	documented
+4321	HCOT	Heckler of the Hourglass		190-190	documented
+4321	IKAR	Ikaria		200-210	documented
+4321	IKUS	Baran-Kuir, The Custodian		246-246	documented
+4321	IPAK	Ipakut		190-190	documented
+4321	JDCY	Celeth-El, The Custodian		175-175	documented
+4321	KAKA	Karoliina Kaski		192-192	documented
+4321	KTEN	Rawa-El - Marked!		165-165	documented
+4321	KURD	Kurd-Kuir, The Custodian		180-180	documented
+4321	LEON	Leon-Suir , The Custodian		190-190	documented
+4321	LISL	Lithe Stalker		170-175	documented
+4321	MAEA	Malah Eadem		170-175	documented
+4321	MAYW	Maywaqaham		170-175	documented
+4321	MECR	Memorial Caretaker		200-200	documented
+4321	MIOH	Mortiig of the Hourglass		180-190	documented
+4321	MIVE	Miska Verone		190-190	documented
+4321	MMCK	Memorial Caretaker		200-200	documented
+4321	MMCT	Memorial Caretaker		200-200	documented
+4321	MRSK	Meager Stalker		170-180	documented
+4321	NISK	Nimble Stalker		170-175	documented
+4321	PNFC	Skedaddling Spirit		170-175	documented
+4321	PNSP	Penumbral Spirit Hunter		160-170	documented
+4321	QUDP	Baran-Kuir - Leader		168-168	documented
+4321	RCTX	Aile-Len	208650	160-163	game client
+4321	ROWA	Rowa-El	208586	166-167	game client
+4321	RURA	Rugged Rafter		170-180	documented
+4321	SIPT	Shivering Pete	269838	192-192	game client
+4321	SKYR	Skyros		200-200	documented
+4321	SLRA	Slight Rafter		170-180	documented
+4321	SLRF	Slender Rafter		170-180	documented
+4321	SUGW	Malah-Ea		160-170	documented
+4321	SVSN	Savvy Spinetooth		160-170	documented
+4321	TASA	Taigan Razorclaw		160-170	documented
+4321	TEMG	The Mortiig's Vindicator		200-210	documented
+4321	TGSA	Taigan Stalker - Marked by Vanya		160-170	documented
+4321	THHC	The Heckler's Vindicator		200-210	documented
+4321	TLDV	Splintered Spinetooth		185-195	documented
+4321	TULE	Tundra Leet		180-180	documented
+4321	TWMA	Two-Time Maloney		199-199	documented
+4321	VADL	Vadleany		170-175	documented
+4321	VASP	Vamoosing Spirit		170-175	documented
+4321	VLSI	Voluminous Spirit - Marked by Vanya		165-165	documented
+4321	VSMA	Visionist Man-Bhotaar Van		170-170	documented
+4321	WAQA	Waqamawi		170-175	documented
+4321	WXMU	Ergo, Penumbra Guardian of Shadows	236598	220-220	capture
+4321	XJNO	Coma-El - Marked by Vanya		165-165	documented
+4321	XWQV	Calun-Cur - Leader		163-163	documented
+4321	ZAKY	Zakynthos		200-210	documented
+4322	ADHI	Adumbrate Hiathlin	209196	160-170	documented
+4322	APIO	Tapiolainen		205-205	documented
+4322	CHGU	Chilly Gust		170-175	documented
+4322	ESAN	Esanell		170-175	documented
+4322	GSZE	Crisp		170-175	documented
+4322	HIAI	Hiisi Arbiter		200-200	documented
+4322	HIMD	Hiisi Medicine Man		160-170	documented
+4322	HIWA	Hiisi Warrior - Blessed by Cama		160-170	documented
+4322	HSCA	Hiisi Charmer		160-170	documented
+4322	LMAT	Ilmatar		170-175	documented
+4322	MNUX	Egres		170-175	documented
+4322	NMMY	Turris		170-175	documented
+4322	NYRC	Nyrckes		170-175	documented
+4322	OAIS	Rauni		170-175	documented
+4322	OUWV	Adumbrate Shadow		160-170	documented
+4322	PGWP	Cool		170-175	documented
+4322	WAOK	Kul-Uasa		170-175	documented
+4328	LDOT	Corrupted Xan-Len	214072	220-240	capture
+4328	RASI	Corrupted Hiisi Berserker	159966	220-240	capture
+4328	RGGU	Corrupted Xan-Kuir	208753	220-240	capture
+4328	SLSC	Timid Spectral Scourge	216869	270	documented
+4328	TMSE	Zodiac	216869	250	documented
+4328	TWHR	Corrupted Xan-Cur	208635	220-240	capture
+4328	VIZA	Amesha Vizaresh	209319	300	capture
+4328	YTGO	Yuttos Pandemonium Geosurvey Dog	209173	210-230	capture
+4329	TAPD	Senior Subjugator	223690	275	documented
+4329	THNI	The Night Heart		285	documented
+4330	THPN	The Pandemonium Subjugator	223690	280	documented
+4331	THBA	The Beast		300	documented
+4335	ADIV	Administrator Ivar		180-180	documented
+4335	ADTN	Administrator Tanja		180-180	documented
+4335	CBCP	Climbing Creeper		180-180	documented
+4335	DADF	Dark Defense Turret A		300-300	documented
+4335	DRDE	Dark Defense Turret B		300-300	documented
+4335	DRDF	Dark Defense Turret C		300-300	documented
+4335	DRDN	Dark Defense Turret D		300-300	documented
+4335	JOIN	Jobe Investigator George		200-200	documented
+4335	NMSR	Notum Saturated Rafter		180-180	documented
+4335	SPGU	Spirit Guide Hinnerichsen		190-190	documented
+4335	UWYC	Cultist Bob		170-170	documented
+4335	WOCI	Worshipping Cultist		180-180	documented
+4335	WOCL	Worshipping Cultist		180-180	documented
+4335	WOCS	Worshipping Cultist		180-180	documented
+4335	WRCI	Worshipping Cultist		180-180	documented
+4335	WRCT	Worshipping Cultist		180-180	documented
+4335	WRCU	Worshipping Cultist		180-180	documented
+4335	WSCU	Worshipping Cultist		180-180	documented
+4336	THOL	Old Man		220-220	documented
+4364	CHOT	Chatty OT Bartender	26103	100-100	capture
+4364	CLRS	Clan Liaison	257054	200-200	capture
+4364	ONOR	Omni-Tek Observer	26088	250-250	capture
+4364	RNUG	Researcher - Miranda Prue	257048	160-160	capture
+4364	UCCM	Unicorn Security Administrator	247033	250-250	capture
+4364	UIBU	Unicorn Bursar	257055	250-250	game client
+4364	UIGU	Unicorn Guard	163003	250-250	capture
+4364	UIRC	Unicorn Recruiter	257305	250-250	capture
+4364	UNAC	Unicorn Access Supervisor	257305	220-220	capture
+4365	AJSA	Advance Sentry - Jaax'Uri		250-250	documented
+4365	EDFP	Ensign - Jaax'Nakthi		250-250	documented
+4365	FWFB	Ensign - Ilari'Heru		250-250	documented
+4365	IDUO	Ensign - Cha'Uri		250-250	documented
+4365	IQRY	Ensign - Ilari'Nakthi		250-250	documented
+4365	JOOU	Ensign - Cha'Heru		250-250	documented
+4365	JXIW	Ensign - Ankari'Uri		250-250	documented
+4365	LCZE	Advance Sentry - Jaax'Uri		250-250	documented
+4365	MDBB	Ensign - Cha'Nakthi		250-250	documented
+4365	MHKB	Ensign - Jaax'Sinuh		250-250	documented
+4365	NAUU	Ensign - Jaax'Uri		250-250	documented
+4365	NLUI	Ensign - Rimah'Nakthi		250-250	documented
+4365	NMQP	Ensign - Xoch'Uri		250-250	documented
+4365	NWPA	Ensign - Cha'Sinuh		250-250	documented
+4365	PBHG	Advance Sentry - Rimah'Uri		250-250	documented
+4365	QJEE	Ensign - Rimah'Uri		250-250	documented
+4365	SKCQ	Ensign - Ilari'Uri		250-250	documented
+4365	STSY	Support Sentry - Ilari'Uri		230-230	documented
+4365	UIRE	Unicorn Recon Agent Chittick		220-220	documented
+4365	UQRX	Ensign - Ilari'Sinuh		250-250	documented
+4365	URQM	Ensign - Ankari'Heru		250-250	documented
+4365	VPYC	Ensign - Jaax'Heru		250-250	documented
+4365	VQWE	Ensign - Xoch'Nakthi		250-250	documented
+4365	XGWR	Ensign - Rimah'Heru		250-250	documented
+4365	XHGM	Ensign - Ankari'Sinuh		250-250	documented
+4365	XIGC	Ensign - Xoch'Heru		250-250	documented
+4366	UNAG	Rookie Alien Hunter	258174	220-220	game client
+4367	EDFP	Ensign - Jaax'Nakthi		250-250	documented
+4367	FWFB	Ensign - Ilari'Heru		250-250	documented
+4367	IDUO	Ensign - Cha'Uri		250-250	documented
+4367	IQRY	Ensign - Ilari'Nakthi		250-250	documented
+4367	JOOU	Ensign - Cha'Heru		250-250	documented
+4367	MDBB	Ensign - Cha'Nakthi		250-250	documented
+4367	MHKB	Ensign - Jaax'Sinuh		250-250	documented
+4367	NAUU	Ensign - Jaax'Uri		250-250	documented
+4367	NLUI	Ensign - Rimah'Nakthi		250-250	documented
+4367	NMQP	Ensign - Xoch'Uri		250-250	documented
+4367	NWPA	Ensign - Cha'Sinuh		250-250	documented
+4367	QJEE	Ensign - Rimah'Uri		250-250	documented
+4367	SKCQ	Ensign - Ilari'Uri		250-250	documented
+4367	SXVS	Ensign - Xoch'Sinuh		250-250	documented
+4367	UNFI	Unicorn Field Engineer	257040	220-220	game client
+4367	UQRX	Ensign - Ilari'Sinuh		250-250	documented
+4367	VPYC	Ensign - Jaax'Heru		250-250	documented
+4367	VQWE	Ensign - Xoch'Nakthi		250-250	documented
+4367	WHLB	Ensign - Rimah'Sinuh		250-250	documented
+4367	XGWR	Ensign - Rimah'Heru		250-250	documented
+4367	XIGC	Ensign - Xoch'Heru		250-250	documented
+4370	AIHA	Alien Heavy Patroller		280-280	documented
+4370	AIVC	Alien Vector		250-260	documented
+4370	CHMH	Ensign - Ilari'Heru		255-275	documented
+4370	DNHV	Drone Harvester - Jaax'Sinuh		250-250	documented
+4370	DOHE	Drone Harvester - Jaax'Sinuh		250-250	documented
+4370	FUTN	Ensign - Ankari'Heru		255-275	documented
+4370	GLVR	Ensign - Cha'Uri		255-275	documented
+4370	GTMW	Ensign - Cha'Sinuh		255-275	documented
+4370	HFQV	Ensign - Ilari'Sinuh		255-275	documented
+4370	HRBJ	Ensign - Xoch'Uri		255-275	documented
+4370	HWDU	Ensign - Jaax'Sinuh		255-275	documented
+4370	IJRP	Ensign - Jaax'Uri		255-275	documented
+4370	KGLO	Ensign - Rimah'Heru		255-275	documented
+4370	LQJV	Ensign - Xoch'Sinuh		255-275	documented
+4370	MNXF	Ensign - Jaax'Heru		255-275	documented
+4370	NCSQ	Ensign - Ankari'Uri		255-275	documented
+4370	OTUW	Ensign - Xoch'Heru		255-275	documented
+4370	PJDO	Ensign - Rimah'Uri		255-275	documented
+4370	QMRC	Ensign - Cha'Heru		255-275	documented
+4370	SVPF	Ensign - Jaax'Sinuh		255-275	documented
+4370	UOST	Stock Supervisor Fabio		220-220	documented
+4370	UVMV	Ensign - Ankari'Sinuh		255-275	documented
+4370	WHPC	Ensign - Jaax'Sinuh		255-275	documented
+4370	XMTC	Ensign - Rimah'Sinuh		255-275	documented
+4370	ZOVI	Ensign - Ilari'Uri		255-275	documented
+4374	ALLR	Alien Larvae	253588	130-170	capture
+4374	PYEN	Physics Engineer Hans Paceman		110-110	documented
+4374	UIDU	Unicorn Duty Sergeant	257040	220-220	capture
+4374	XEJA	Xenosociologist Jared Collins		110-110	documented
+4374	ZK3X	Alien Communications Officer		110-175	documented
+4468	OMFL	Omni-Med Field Surgeon		250-250	documented
+4468	UCGR	Unicorn Guard	163003	250-250	capture
+4468	UIFC	Unicorn Field Coordinator Owen		250-250	documented
+4468	UIFM	Unicorn Field Marshal Kurth		250-250	documented
+4468	UIGN	Unicorn Gunner		250-250	documented
+4468	UOSI	Unicorn Sniper		250-250	documented
+4530	YOKJ	Yorick Kjarval	215021	50	capture
+4531	BBAN	Beebela Andravita	215030	30	capture
+4531	BE_A	Donald Sosnowski	204977	1-50	capture
+4531	BIRV	Magnus Galway	215024	10-10	capture
+4531	DCJA	Doctor James Monaghan	215027	40	capture
+4531	ECOF	Exchange Officer of IPS	26092	100	capture
+4531	E_AU	Chong Matt	26133	1-50	capture
+4531	KPTR	Samuel Caesar	215031	25-25	capture
+4531	LALV	Lady Loviza	215052	200	capture
+4531	LCEC	Trond McDougal	215025	45-45	capture
+4531	MAIN	Maintainance Technician	26133	200-200	capture
+4531	MVOL	Pedro Gavrillo	215028	20-20	capture
+4531	OBE_	Olevia Fecat	26143	1-50	capture
+4531	OQOQ	Winnie Glowtail	215023	5-5	capture
+4531	PHTI	Portal Technician	26103	200-200	capture
+4531	QWJW	Jane Simmons	215026	30-30	capture
+4531	SAGL	Sharon Goldman	215029	50	capture
+4531	SIDE	Master Deiros Goldbane	215051	200-200	capture
+4531	WGWA	Angus McDuff	215022	50-50	capture
+4532	ANFR	Anita Franklin	215033	80	capture
+4532	CHDO	Chang Dong	215035	90	capture
+4532	CRTH	Christian Thorwaldsen	215032	80	capture
+4533	JBRS	Jobe Researcher - Ira Atlin	26092	200	capture
+4533	LADA	Lady Darksilver Topaz	215040	200-200	capture
+4533	LAGI	Lady Giljabet Skellibjalla	215047	200	capture
+4533	LAKE	Lady Keldara	215046	200	capture
+4533	LDSA	Lady Sarella Starshyne	215041	200-200	capture
+4533	LOKD	Lord Kaldrani Skallagrim	215043	200	capture
+4533	LUDE	Ludwig DeVille	215037	130-130	capture
+4533	MAIN	Maintainance Technician	26133	100-100	capture
+4533	MOLI	Mohang Li	215036	130-130	capture
+4533	NSFJ	Erlinda Caldon	26137	91-150	capture
+4533	NUXK	Hal Goliday	26074	91-150	capture
+4533	RAMO	Raggie Monaghan	215039	130-130	capture
+4533	SIEI	Master Eilelyen Blacklore		200-200	documented
+4533	SITY	Master Tyrs Tarrasque		200-200	documented
+4533	SIXI	Master Xilith T'Vyn	215044	200-200	capture
+4533	SLCT	Master Cuthulas	215045	200-200	capture
+4533	TRAK	Master Traknavar		200-200	documented
+4533	YAYA	Yasuhiro Yamashita	215038	200-200	capture
+4540	ANIU	Aniuchach		115-115	documented
+4540	BEER	Bending Eremite		85-85	documented
+4540	BUDY	Brutish Dryad		75-75	documented
+4540	CBKW	Comatosed Soul		80-80	documented
+4540	CHTB	Crusher		100-100	documented
+4540	CLMG	Callous Mortiig	209368	100-110	documented
+4540	CLOD	Cur-Lendar		80-90	documented
+4540	CLXG	Cur-Dosa		50-64	documented
+4540	COER	Coiling Eremite		85-85	documented
+4540	CORF	Shore Rafter		80-95	documented
+4540	CPSP	Chill Spider		100-110	documented
+4540	CRRA	Coral Rafter		54-65	documented
+4540	DIEN	Diviner Enel Thar-Thar		70-70	documented
+4540	DOEL	Devoted Enel Cama-Lux		70-70	documented
+4540	DOWL	Shadowleet	226880	1-1	game client
+4540	ELGE	Yuttos Elysium Geosurvey Dog		51-53	documented
+4540	ELSP	Elysian Spirit Hunter		60-80	documented
+4540	FLRA	Flux Rafter		63-66	documented
+4540	FPDB	El-Mada		50-54	documented
+4540	FRGO	Crystal Rafter		75-78	documented
+4540	GEER	Gelid Eremite		50-60	documented
+4540	ICHI	Ichiachich		115-115	documented
+4540	INIC	Inicha		115-115	documented
+4540	ISSP	Insidious Spirit		80-88	documented
+4540	IZFF	El-Moda		60-72	documented
+4540	JBYV	Or-Moda		62-74	documented
+4540	KOLA	Kolaana	209215	52-58	game client
+4540	KVDT	Or-Nodor		83-87	documented
+4540	LCSL	Lucent Silvertail		50-65	documented
+4540	LIMT	Looting Mortiig	209368	85-95	documented
+4540	LMDR	Limber Dryad		75-75	documented
+4540	LTMI	Lost Mortiig	209368	80-80	documented
+4540	LTSL	Lost Soul		80-80	documented
+4540	MJSI	Majestic Silvertail	208929	70-82	game client
+4540	MTCE	Mortiig Chieftain		100-100	documented
+4540	NFQF	Or-Karat		70-82	documented
+4540	OCHQ	Len-Lochquid		70-85	documented
+4540	QTJQ	Len-Dasa		60-74	documented
+4540	SASU	Sadistic Soul Dredge		85-85	documented
+4540	SFSP	Shifty Spirit		80-80	documented
+4540	SGOR	Shades Of Grey		80-80	documented
+4540	SHER	Shell Eremite		75-80	documented
+4540	SIEE	Sipius Enel Gil-Gil		70-70	documented
+4540	SNDY	Shunpike Dryad		64-70	documented
+4540	SPSW	Somphos Swartee		58-64	documented
+4540	SQTH	Squasher		100-100	documented
+4540	SWER	Swirling Eremite		85-85	documented
+4540	TQSI	Tranquil Silvertail		90-90	documented
+4540	TUAN	Tuaninnik		115-115	documented
+4540	UINI	Suininnik		115-115	documented
+4540	WAEL	Watcher Enel Hume-Yeol		70-70	documented
+4540	WASO	Wandering Soul		75-75	documented
+4540	WASU	Waning Soul		80-80	documented
+4540	WIER	Winding Eremite		85-85	documented
+4540	XADO	Calan-Cur	246185	58-64	documented
+4540	YQSI	El-Nodor		80-90	documented
+4541	ACEN	Acolyte Enel Wei		70-70	documented
+4541	ADPI	Ardent Pi Shere		70-70	documented
+4541	ARIM	Archbile Imp		100-110	documented
+4541	ASIM	Asperous Imp		115-115	documented
+4541	BCBU	Athlar		80-80	documented
+4541	BNDA	Bone Dragon		100-110	documented
+4541	BSJY	Kolaana-Ana		70-75	documented
+4541	CCIM	Cacophonous Imp		115-115	documented
+4541	CEMN	Catervauling Minx		115-115	documented
+4541	DCWA	Deceitful Weaver		1-1	documented
+4541	DOWL	Shadowleet	226880	1-1	game client
+4541	DRGQ	Ossuz		80-80	documented
+4541	DSIM	Disturbing Imp		115-115	documented
+4541	DVOF	Devourer of Life	209409	100-106	game client
+4541	EHSI	Etheral Silvertail		60-69	documented
+4541	ELGE	Yuttos Elysium Geosurvey Dog		69-70	documented
+4541	FEER	Fecund Eremite		73-75	documented
+4541	FLAC	Flagging Arcorash	208904	79-83	documented
+4541	FLRA	Flux Rafter		73-75	documented
+4541	FRGO	Crystal Rafter		75-79	documented
+4541	FSCL	Fissure Hiathlin	209196	80-80	documented
+4541	FWKB	Beit		90-92	documented
+4541	HAPD	Heartland Predator		65-70	documented
+4541	HOMI	Howling Minx		115-115	documented
+4541	HOPE	Howling Predator		75-75	documented
+4541	JBYV	Or-Moda		64-68	documented
+4541	LIPR	Limping Predator		75-75	documented
+4541	LSIM	Lost Imp		80-80	documented
+4541	MEGO	Mire Rafter		80-88	documented
+4541	NFQF	Or-Karat		73-77	documented
+4541	NSMX	Tdecin		85-85	documented
+4541	OCHQ	Len-Lochquid		73-77	documented
+4541	ONWO	One Who Has Achieved Glory		80-80	documented
+4541	PIPE	Pained Predator		75-75	documented
+4541	QTJQ	Len-Dasa		64-68	documented
+4541	RKEX	Zias		85-85	documented
+4541	SCIM	Screeching Imp		115-115	documented
+4541	SMGL	Somphos Gulee		72-84	documented
+4541	SOGR	Somphos Grainee		82-86	documented
+4541	VUSH	Vulgar Shadow		81-85	documented
+4541	WOPR	Wounded Predator		75-75	documented
+4541	YTLA	Kolaana-Behn	209222	72-85	game client
+4542	APAR	Apathetic Arcorash	208904	80-80	documented
+4542	BRON	Minibronto	17662	60-63	capture
+4542	BUDY	Brutish Dryad		75-75	documented
+4542	CAHO	Cagey Hoathlan	209203	72-77	documented
+4542	CPOG	Crippler of Growth	209333	106-109	capture
+4542	CRAZ	Craz-Cur		75-80	documented
+4542	CRRA	Coral Rafter		64-65	documented
+4542	DACH	Dachu-Cur		80-89	documented
+4542	DCWA	Deceitful Weaver		1-1	documented
+4542	DEEE	Devoted Enel Thar-Ilad		70-70	documented
+4542	DRAR	Drowsy Arcorash	208904	64-67	documented
+4542	DVOF	Devourer of Life	209409	100-101	game client
+4542	EHSI	Etheral Silvertail		60-75	documented
+4542	FLAC	Flagging Arcorash	208904	76-80	documented
+4542	FLRA	Flux Rafter		68-75	documented
+4542	FRGO	Crystal Rafter		68-85	documented
+4542	HAPD	Heartland Predator		66-70	documented
+4542	HOPE	Howling Predator		75-75	documented
+4542	IZFF	El-Moda		60-70	documented
+4542	JBYV	Or-Moda		62-74	documented
+4542	LDQA	Craz-El		79-84	documented
+4542	LIPR	Limping Predator		75-75	documented
+4542	LMDR	Limber Dryad		75-75	documented
+4542	MEGO	Mire Rafter		82-90	documented
+4542	MJSI	Majestic Silvertail	208929	70-78	game client
+4542	NFQF	Or-Karat		74-77	documented
+4542	OCHQ	Len-Lochquid		74-77	documented
+4542	OLOS	Coloss-Or		80-80	documented
+4542	PIPE	Pained Predator		75-75	documented
+4542	QTJQ	Len-Dasa		68-74	documented
+4542	SIEM	Sipius Enel Mara-Ilad		70-70	documented
+4542	SLSA	Splintered Girder		75-75	documented
+4542	SNDY	Shunpike Dryad		62-70	documented
+4542	TERZ	Terz-El		80-88	documented
+4542	UWXO	Craz-Or		77-84	documented
+4542	WAEE	Watcher Enel Fala-Path		70-70	documented
+4542	WOPR	Wounded Predator		75-75	documented
+4542	WROD	Weaver of Decay	209354	100-106	documented
+4542	WSTN	Dach-Len		78-83	documented
+4542	YQSI	El-Nodor		88-90	documented
+4542	YTMA	Yuttos Manuals	22802	50-50	documented
+4542	YUCH	Yuttos Chemicals	22802	50-50	documented
+4542	YUEL	Yuttos Electronics	22802	50-50	documented
+4542	YUMA	Yuttos Machines	22802	50-50	documented
+4542	YUME	Yuttos Metals		50-50	documented
+4542	YUPH	Yuttos Pharmaceuticals	22802	50-50	documented
+4542	YUTO	Yuttos Tools	22802	50-50	documented
+4543	ANIU	Aniuchach		115-115	documented
+4543	BCBU	Athlar		80-80	documented
+4543	BNDA	Bone Dragon		110-110	documented
+4543	BRHO	Brisk Hoathlan	209203	64-70	documented
+4543	BSJY	Kolaana-Ana		68-74	documented
+4543	CAHO	Cagey Hoathlan	209203	70-80	documented
+4543	CAOS	Comatosed Soul		60-65	documented
+4543	CBKW	Comatosed Soul		80-80	documented
+4543	CLMG	Callous Mortiig	209368	100-110	documented
+4543	CPOG	Crippler of Growth	209333	100-110	capture
+4543	CPSD	Shiver Spider		80-85	documented
+4543	CRAZ	Craz-Cur		70-77	documented
+4543	CRRA	Coral Rafter		52-60	documented
+4543	DACH	Dachu-Cur		80-84	documented
+4543	DOTH	Lodoth-Len		80-85	documented
+4543	DOWL	Shadowleet	226880	1-1	game client
+4543	DRAR	Drowsy Arcorash	208904	64-70	documented
+4543	DRGQ	Ossuz		80-80	documented
+4543	DVEI	Devoted Enel Ilad-Ulma		70-70	documented
+4543	DVOF	Devourer of Life	209409	100-110	game client
+4543	EHSI	Etheral Silvertail		62-66	documented
+4543	ELSP	Elysian Spirit Hunter		72-80	documented
+4543	FLAC	Flagging Arcorash	208904	71-83	documented
+4543	FLRA	Flux Rafter		75-85	documented
+4543	FLYI	Follower Yutt-Ixi Shere		70-70	documented
+4543	FRGO	Crystal Rafter		73-80	documented
+4543	FSCL	Fissure Hiathlin	209196	65-73	documented
+4543	HFQK	Malah		50-65	documented
+4543	HHLU	Hiathlin Lookout		95-95	documented
+4543	HOAT	Hoathlan	209203	50-65	game client
+4543	HYIX	Hypnagogic Ixi-Bhotaar Shere		70-70	documented
+4543	ICHI	Ichiachich		115-115	documented
+4543	INIC	Inicha		115-115	documented
+4543	ISSP	Insidious Spirit		80-86	documented
+4543	IZFF	El-Moda		63-66	documented
+4543	JBYV	Or-Moda		63-68	documented
+4543	KOLA	Kolaana	209215	54-64	game client
+4543	KVDT	Or-Nodor		80-84	documented
+4543	LSHI	Lost Hiathlin	209196	80-80	documented
+4543	LTSL	Lost Soul		80-80	documented
+4543	MCBM	Malah-Dren	209252	80-80	game client
+4543	MEGO	Mire Rafter		80-88	documented
+4543	MOOT	Heckler of Stones	214982	160-180	documented
+4543	MPCG	Malah-Ana	209229	64-70	documented
+4543	MSOA	Heckler of Earth	214982	165-175	documented
+4543	MSOL	Heckler of Elements		165-175	documented
+4543	NSMX	Tdecin		85-85	documented
+4543	OHWH	One Who Has Taken Vow Of Truth		80-80	documented
+4543	OLOS	Coloss-Or		80-85	documented
+4543	ONWH	One Who Gives Light		80-80	documented
+4543	ONWI	One With A Graceful Neck		80-80	documented
+4543	PMDV	Prime Devourer of Life	209409	110-110	documented
+4543	RKEX	Zias		85-85	documented
+4543	SASU	Sadistic Soul Dredge		85-85	documented
+4543	SICL	Shining Coiler		1-1	documented
+4543	SUEL	Sipius Enel Lux-Mara		70-70	documented
+4543	TOOW	One Who Wins Over Mind		80-80	documented
+4543	TQSI	Tranquil Silvertail		80-85	documented
+4543	TUAN	Tuaninnik		115-115	documented
+4543	UINI	Suininnik		115-115	documented
+4543	UWXO	Craz-Or		70-76	documented
+4543	VIDO	Visionist Dom-Xum Shere		70-70	documented
+4543	WASO	Wandering Soul		75-75	documented
+4543	WASU	Waning Soul		80-80	documented
+4543	WROD	Weaver of Decay	209354	100-110	documented
+4543	WTEL	Watcher Enel Ulma-Thar		70-70	documented
+4543	XADO	Calan-Cur	246185	53-66	documented
+4543	YQSI	El-Nodor		80-85	documented
+4543	YTLA	Kolaana-Behn	209222	70-81	game client
+4543	YTMA	Yuttos Manuals	22802	50-50	documented
+4543	YUCH	Yuttos Chemicals	22802	50-50	documented
+4543	YUEL	Yuttos Electronics	22802	50-50	documented
+4543	YUMA	Yuttos Machines	22802	50-50	documented
+4543	YUME	Yuttos Metals		50-50	documented
+4543	YUPH	Yuttos Pharmaceuticals	22802	50-50	documented
+4543	YUTO	Yuttos Tools	22802	50-50	documented
+4544	APAR	Apathetic Arcorash	208904	86-90	documented
+4544	ASIM	Asperous Imp		115-115	documented
+4544	BNDA	Bone Dragon		100-110	documented
+4544	CAOG	Croaker of Night	209319	108-110	documented
+4544	CCIM	Cacophonous Imp		115-115	documented
+4544	CELE	Son-Len	208648	95-95	game client
+4544	CEMN	Catervauling Minx		115-115	documented
+4544	CPOG	Crippler of Growth	209333	100-110	capture
+4544	CPSP	Chill Spider		100-110	documented
+4544	CRAZ	Craz-Cur		82-85	documented
+4544	CULU	Culuth-Len	208652	100-100	game client
+4544	DACH	Dachu-Cur		80-90	documented
+4544	DCWA	Deceitful Weaver		1-1	documented
+4544	DOTH	Lodoth-Len		78-90	documented
+4544	DOWL	Shadowleet	226880	1-1	game client
+4544	DSIM	Disturbing Imp		115-115	documented
+4544	DVOF	Devourer of Life	209409	100-105	game client
+4544	ELGE	Yuttos Elysium Geosurvey Dog		70-70	documented
+4544	FALL	Fallon-Cur	208531	110-110	game client
+4544	FL1M	Follower Man-Wox Shere		70-70	documented
+4544	FLAC	Flagging Arcorash	208904	80-84	documented
+4544	FOCH	Follower Chi-Nar Shere		70-70	documented
+4544	FOHE	Fortuitous Hes-Roch Shere		30-30	documented
+4544	FOJO	Fortuitous Jorr-Fes Shere		70-70	documented
+4544	FOPI	Fortuitous Pi-Zul Shere		70-70	documented
+4544	FRGO	Crystal Rafter		77-81	documented
+4544	HNPR	Hiathlin Patrol		200-200	documented
+4544	HYWO	Hypnagogic Wox-Xum Shere		70-70	documented
+4544	ISSP	Insidious Spirit		83-90	documented
+4544	JJTM	Ergo, Elysium Guardian of Shadows	236598	220-220	capture
+4544	KVDT	Or-Nodor		84-90	documented
+4544	LSEE	Lost Eremite		80-80	documented
+4544	MCBM	Malah-Dren	209252	90-90	game client
+4544	MEGO	Mire Rafter		80-90	documented
+4544	MSOL	Heckler of Elements		160-180	documented
+4544	MUYX	Guard - Ulf Reinhart		200-200	documented
+4544	OEWV	One Who Overcomes Enemies		80-80	documented
+4544	OLOS	Coloss-Or		80-90	documented
+4544	PMDV	Prime Devourer of Life	209409	106-110	documented
+4544	PPNS	Prophet Nar Shere		85-85	documented
+4544	RAUR	Kolaana-Dren		84-90	documented
+4544	SCIM	Screeching Imp		115-115	documented
+4544	SFSP	Shifty Spirit		83-85	documented
+4544	SHER	Shell Eremite		75-80	documented
+4544	SICL	Shining Coiler		1-1	documented
+4544	TELN	The Long One Making Sounds		90-90	documented
+4544	TEOL	The One Loved By The Sun		80-80	documented
+4544	TERZ	Terz-El		80-90	documented
+4544	TQSI	Tranquil Silvertail		80-90	documented
+4544	VIJO	Visionist Jorr-Dom Shere		70-70	documented
+4544	WIER	Winding Eremite		85-85	documented
+4544	WROD	Weaver of Decay	209354	104-106	documented
+4544	WSTN	Dach-Len		78-81	documented
+4544	XUSH	Hypnagogic Xum-Ixi Shere		70-70	documented
+4544	YQSI	El-Nodor		84-90	documented
+4544	YTLA	Kolaana-Behn	209222	84-86	game client
+4544	YTMA	Yuttos Manuals	22802	50-50	documented
+4544	YUCH	Yuttos Chemicals	22802	50-50	documented
+4544	YUEL	Yuttos Electronics	22802	50-50	documented
+4544	YUMA	Yuttos Machines	22802	50-50	documented
+4544	YUME	Yuttos Metals		50-50	documented
+4544	YUPH	Yuttos Pharmaceuticals	22802	50-50	documented
+4544	YUTO	Yuttos Tools	22802	50-50	documented
+4575	MBOF	Agent of IPS	26137	40	capture
+4575	MBOI	Adventurer of IPS	26092	40	capture
+4575	MBOP	Enforcer of IPS	26074	40	capture
+4575	MEOD	Soldier of IPS	159085	40	capture
+4575	MEOI	Bureaucrat of IPS	26137	40	capture
+4575	MFOI	Shade of IPS	26159	40	capture
+4575	MFON	Engineer of IPS	26074	40	capture
+4575	MFOP	Meta-Physicist of IPS	26149	40	capture
+4575	MFOS	Martial Artist of IPS	26097	40	capture
+4575	MIOI	Trader of IPS	26143	40	capture
+4575	MMOF	Doctor of IPS	26092	40	capture
+4575	MOOP	Fixer of IPS	26125	40	capture
+4575	MROS	Keeper of IPS	26103	40	capture
+4575	MSON	Nano-Technician of IPS	26151	40	capture
+4575	PFDD	Professor Dedlock	226383	150	capture
+4576	MDOD	Bureaucrat of IPS	26137	80	capture
+4576	MDOE	Adventurer of IPS	26137	80	capture
+4576	MDOI	Keeper of IPS	26103	80	capture
+4576	MIOD	Soldier of IPS	159085	80	capture
+4576	MIOP	Shade of IPS	26159	80	capture
+4576	MIOR	Engineer of IPS	26074	80	capture
+4576	MMOI	Doctor of IPS	26092	80	capture
+4576	MNOE	Agent of IPS	26137	80	capture
+4576	MNOI	Fixer of IPS	26125	80	capture
+4576	MNOS	Enforcer of IPS	26074	80	capture
+4576	MPOE	Meta-Physicist of IPS	26149	80	capture
+4576	MPOP	Nano-Technician of IPS	26151	80	capture
+4576	MROD	Trader of IPS	26143	80	capture
+4576	MSOP	Martial Artist of IPS	26097	80	capture
+4576	XXMQ	Arul Saba	26074	220	capture
+4577	MDON	Fixer of IPS	26125	150	capture
+4577	MIOE	Shade of IPS	26159	150	capture
+4577	MION	Trader of IPS	26143	150	capture
+4577	MIOS	Meta-Physicist of IPS	26149	150	capture
+4577	MNOD	Engineer of IPS	26074	150	capture
+4577	MNOP	Adventurer of IPS	26137	150	capture
+4577	MPOD	Soldier of IPS	159085	150	capture
+4577	MPON	Keeper of IPS	26103	150	capture
+4577	MPOO	Agent of IPS	26137	150	capture
+4577	MPOR	Enforcer of IPS	26074	150	capture
+4577	MPOS	Martial Artist of IPS	26097	150	capture
+4577	MPOT	Bureaucrat of IPS	26137	150	capture
+4577	MROI	Doctor of IPS	26092	150	capture
+4577	MRON	Nano-Technician of IPS	26151	150	capture
+4582	ACFJ	Scout - Jaax'Sinuh		10-13	documented
+4582	ADAF	Adri Afeli	26092	25	capture
+4582	BNTO	Brandon Thorn	204985	40	capture
+4582	CADR	Cargo Droid	17649	3-4	documented
+4582	CBSN	Climbing Salamander	30354	6-8	documented
+4582	CCRI	Clan Recruiter	165210	40	capture
+4582	CIMA	Cliff Malle	17660	3-4	documented
+4582	CLFI	Clan Field Surgeon Elsa Oosta	26080	100	capture
+4582	CNTD	Clan Equipment Vendor	250381	40-40	capture
+4582	CRDY	Specialist - Cha'Heru		10-13	documented
+4582	CRJU	Cross-Wired Junkbot	45873	5,6,7	capture
+4582	EQVE	Vendor Antonio Stacklund	26088	40	capture
+4582	FDQO	Beach Leet	17655	1-1	capture
+4582	GISK	Giant Snake	30252	6-8	game client
+4582	ICBI	ICC Bio-Inspector	26151	25-25	documented
+4582	ICST	ICC Shuttle Guard	254118	25	capture
+4582	ISRE	Island Reet	30365	1	capture
+4582	LLER	Rollerrat	17687	2-2	capture
+4582	LPAK	Shuttle Saboteur	26135	9-10	documented
+4582	NERE	Neutral Observer	165188	40	capture
+4582	OITA	Omni-Trans Equipment Vendor	250380	40	capture
+4582	OMUI	Omni Unicorn Squadleader Fixx	247041	100	capture
+4582	ONRE	Omni-Tek Recruitment Officer	165190	40	capture
+4582	RFSL	Reef Salamander	30354	4-5	documented
+4582	SHMG	Manager Travis Molen	26084	100	capture
+4582	SORL	Stowaway Rollerrat	17687	5-7	documented
+4582	SRLZ	Surf Lizard	22794	1-1	capture
+4582	SRSK	Shore Snake	30252	1-1	capture
+4582	TPSA	Tropical Stalker	17708	4-5	documented
+4582	WTCO	Waste collector	17714	3-4	capture
+4582	ZIXI	Alien Spider - Zix	247728	3-4	capture
+4605	ACBS	Apprentice Beasthandler		205-215	documented
+4605	AFEL	Afreet Ellis	209458	230-230	capture
+4605	AFER	Afflicted Eremite	209143	195-205	capture
+4605	AHOM	Ahomac	209196	215-215	capture
+4605	AHSO	Antediluvian Spinetooth	233173	195-205	capture
+4605	ANFV	Anansi's Favorite	209347	230-230	capture
+4605	ANII	Aniitap	209395	250-250	capture
+4605	ASDI	Scary Spider	209347	250-250	capture
+4605	BATN	Beasthandler Trainee	209090	195-205	capture
+4605	BIFA	Bia's Favorite	209347	230-230	capture
+4605	CDAW	Beast		215-215	documented
+4605	CESD	Creepy Spider	209347	230-230	capture
+4605	CHMO	Chaotic Heckler	214982	230-230	capture
+4605	CPQI	Atakirh		215-215	documented
+4605	CUHK	Celeth-Suir, The Custodian		220-220	documented
+4605	DHGC	Sanatsimk'		250-250	documented
+4605	DSSA	Distracted Snake Tamer		215-215	documented
+4605	DTGL	Devoted Gal Nuir-Fala	214119	200-200	capture
+4605	EDDJ	Cama-El	246042	192-192	capture
+4605	ELLF	Kuir-Afat, The Custodian	214087	205-205	capture
+4605	ESFI	Estella Fire		215-215	documented
+4605	ESVH	Hebiel	209196	215-215	capture
+4605	FEMR	Fiendish Mortiig	209395	230-240	capture
+4605	FIDR	Fiery Dryad		195-205	documented
+4605	FIMX	Fiery Minx	209229	195-205	capture
+4605	FLGB	Follower Gulu-Abad Mord		200-200	documented
+4605	FRMN	Fortuitous Man-Lum Mord		200-200	documented
+4605	FTER	Fetid Eremite		215-215	documented
+4605	GAHI	Calun-Cur	208636	190-190	capture
+4605	GAHS	Isham	226557	210-215	capture
+4605	GNOD	Guardian of Delusion		230-240	documented
+4605	GUOA	Guardian of Apathy		230-240	documented
+4605	HAPC	Hiathlin Proctor	209203	195-205	capture
+4605	HATM	Phatmos		250-250	documented
+4605	HAWQ	Hawqana		250-250	documented
+4605	HIMK	Ishimk'imk'		250-250	documented
+4605	HOOO	Heckler of Hope		230-240	documented
+4605	HYDO	Hypnagogic Dom-Abad Mord		200-200	documented
+4605	IFSI	Infernal Spirit Hunter	209215	195-205	capture
+4605	IFVO	Infernal Vortexoid	209458	220-225	capture
+4605	INGL	Tuq'usk	233173	215-215	capture
+4605	ITHA	Ithaki		248-250	documented
+4605	IVOK	Ivok-Kuir	208739	196-197	game client
+4605	IZKU	Salahpt	233173	215-215	capture
+4605	JOXC	Cur-Baat	214078	190-190	capture
+4605	KFBM	Suir-Dara		200-200	documented
+4605	KGRL	Anansi's Disciple		250-250	documented
+4605	KSHK	Akshk'i	233173	215-215	capture
+4605	LFOH	Lord of the Void	213208	250	documented
+4605	LIMN	Limnos		250-250	documented
+4605	LQKD	Crete		250-250	documented
+4605	LRAN	Silent Spider		215-215	documented
+4605	LUOS	Aniitap's Shadow	209136	215-215	capture
+4605	LYOD	Kuir-Aman	214087	196-197	capture
+4605	MAFM	Malah-Fama	209252	195-205	capture
+4605	MAFU	Malah-Furcifera	209252	210-215	capture
+4605	MAYC	Maychwaham		215-215	documented
+4605	MEPI	Medusa Philanderer	216869	250-250	capture
+4605	MLFA	Malah-Fulcifera		195-205	documented
+4605	MOOH	Heckler of Harmony	214982	230-230	capture
+4605	MOXB	Ergo, Inferno Guardian of Shadows	236598	220-220	capture
+4605	MRSN	Mature Spinetooth	226557	195-205	capture
+4605	MSLA	Marsh Lizard	17710	195-205	capture
+4605	NAFW	Ushamaham		215-215	documented
+4605	NHTH	Bigot Pohihanepael		245-250	documented
+4605	NUMI	Numiel	209441	230-230	capture
+4605	NVPW	Asanon	209441	230-230	capture
+4605	NWHP	Natsmaahpt		250-250	documented
+4605	NXER	Noxious Eremite	209165	215-215	capture
+4605	OAOF	Or-Mada of Gear & Ammo	214067	200-200	capture
+4605	OBSO	Obsolete Soul Dredge	209215	214-215	capture
+4605	OLCL	El-Korat	214083	192-192	capture
+4605	PTER	Hai-Tempterus	209182	190-195	capture
+4605	PUER	Putrid Eremite		215-215	documented
+4605	PUHI	Punctilious Hiathlin	209203	215-215	capture
+4605	PYII	Pyiininnik		250-250	documented
+4605	PYSH	Pyiininnik's Shadow		215-215	documented
+4605	RATE	Razor the Battletoad		255-255	documented
+4605	RBUU	Spetses		249-250	documented
+4605	REEM	Rotting Eremite	209150	215-215	game client
+4605	RLEW	Cur-Man	214078	190-190	capture
+4605	RNSP	Relentless Spirit	217008	215-215	capture
+4605	RPJV	Syros		250-250	documented
+4605	SAFI	Steele Filar	209458	230-230	capture
+4605	SCHI	Scrupulous Hiathlin	209196	215-215	documented
+4605	SHAP	Ushap'ing		250-250	documented
+4605	SKTC	Suir-Katan, The Custodian	214121	210-210	capture
+4605	SPSD	Scary Spider	209347	220-225	capture
+4605	SSGL	Sipius Gal Jha-Hume	214087	200-200	capture
+4605	STYP	Astypalia		245-250	documented
+4605	THRT	The Retainer Of Ergo	22802	200-200	capture
+4605	TYBE	Tyro Beasthandler	209090	215-215	capture
+4605	UOAN	Paxos		250-250	documented
+4605	VCNO	Victor Nonya	26092	200-200	capture
+4605	VEDE	Vehement Demon	209441	220-225	capture
+4605	VEHA	Vehement Hiathlin	209196	195-205	capture
+4605	VEHT	Vehement Hiathlin	209196	195-205	documented
+4605	VEPE	Venomous Pet		195-205	documented
+4605	VNPC	Fiery Minx	209229	195-205	capture
+4605	WAYW	Waywaqa		240-250	documented
+4605	WCGL	Watcher Gal Nuir-Jha	214087	200-200	capture
+4605	WISA	Wicked Shadow	209136	195-205	capture
+4605	XATH	Xark the Battletoad		255-255	documented
+4605	XWIF	Tinos		245-250	documented
+4605	YCHW	Maychwyawi	226557	215-215	capture
+4605	YJEM	Kuir-Moor	214087	195-195	capture
+4605	ZBXP	Anansi Serf	55648	195-205	capture
+4605	ZHLT	El-Farat	214083	193-195	capture
+4621	DEEE	Devoted Enel Thar-Ilad		70-70	documented
+4621	DVEL	Devoted Enel Thar-Jha		70-70	documented
+4621	ECEE	Ecclesiast Enel Gil		85-85	documented
+4621	EWWN	Diviner Enel Wei-Nuir		70-70	documented
+4621	HGES	Venerable Ecclesiast Ocra Lum		85-85	documented
+4621	IZFF	El-Moda		65-66	documented
+4621	WAEE	Watcher Enel Fala-Path		70-70	documented
+4621	WAEN	Watcher Enel Gil-Wei		70-70	documented
+4621	WTEE	Watcher Enel Mara-Cama		70-70	documented
+4622	FO2B	Follower Bhotaar-Wox Shere		70-70	documented
+4622	FONA	Fortuitous Nar-Bhotaar Shere		70-70	documented
+4622	FOPI	Fortuitous Pi-Zul Shere		70-70	documented
+4622	FRHE	Fortuitous Hes-Man Shere		70-70	documented
+4622	HYIX	Hypnagogic Ixi-Bhotaar Shere		70-70	documented
+4622	PPNS	Prophet Nar Shere		85-85	documented
+4622	SRPE	Patriarch Prophet Dom Roch		85-85	documented
+4622	VIDO	Visionist Dom-Xum Shere		70-70	documented
+4622	XADO	Calan-Cur	246185	65-65	documented
+4623	DEOC	Devoted Ocra Shan-Mara		120-130	documented
+4623	DIOC	Diviner Ocra Bela-Ilad		120-130	documented
+4623	DVOC	Devoted Ocra Cama-Jha		120-130	documented
+4623	ECOC	Ecclesiast Ocra Lux		130-130	documented
+4623	HCEI	Venerable Ecclesiast Ocra Lum		130-130	documented
+4623	PGSR	Piping Spirit		100-112	documented
+4623	SIOC	Sipius Ocra Gil-Fala		120-130	documented
+4623	SKST	Slinking Spirit		95-107	documented
+4623	UNEG	Undead Engineer		150-150	documented
+4623	WAOC	Watcher Ocra Shan-Ruth		120-130	documented
+4623	WAOR	Watcher Ocra Enel-Cama		120-130	documented
+4623	WTOC	Watcher Ocra Path-Jha		120-130	documented
+4623	XDQL	El-Korat		98-108	documented
+4624	ALUN	Calun-Cur	208636	108-118	game client
+4624	FODO	Follower Dom-Thrak Roch		120-130	documented
+4624	FONR	Fortuitous Nar-Eckel Roch		120-130	documented
+4624	FOSH	Fortuitous Shere-Abad Roch		120-130	documented
+4624	FTGU	Fortuitous Gulu-Nar Roch		120-130	documented
+4624	PGSR	Piping Spirit		100-112	documented
+4624	POEC	Prophet Eckel Roch		130-130	documented
+4624	QWXP	Nen-Or	208642	105-115	game client
+4624	SKST	Slinking Spirit		95-107	documented
+4624	SRPH	Patriarch Prophet Dom Dal		130-130	documented
+4624	UNEG	Undead Engineer		150-150	documented
+4625	CDSP	Cascading Spirit	217008	135-135	documented
+4625	DEGL	Devoted Gil Nuir-Hume		150-160	documented
+4625	DVGI	Devoted Gil Wei-Wei		150-160	documented
+4625	ECGI	Ecclesiast Gil Jha		160-160	documented
+4625	SIGI	Sipius Gil Ilad-Ulma		150-160	documented
+4625	SKSR	Slinking Spirit		135-135	documented
+4625	WAGI	Watcher Gil Fala-Kald		150-160	documented
+4625	WAGL	Watcher Gil Nuir-Shan		150-160	documented
+4625	WTGI	Watcher Gil Path-Ulma		150-160	documented
+4626	CDSP	Cascading Spirit	217008	135-135	documented
+4626	FOMA	Fortuitous Man-Nar Dal		150-160	documented
+4626	FRDO	Fortuitous Dom-Roch Dal		150-160	documented
+4626	FRNA	Fortuitous Nar-Jorr Dal		150-160	documented
+4626	HYLU	Hypnagogic Lum-Orma Dal		150-160	documented
+4626	POMN	Prophet Man Dal		160-160	documented
+4626	SKSR	Slinking Spirit		135-135	documented
+4626	VIUR	Visionist Urga-Wox Dal		150-160	documented
+4627	DE2C	Devoted Cama Thar-Yeol		170-180	documented
+4627	DECA	Devoted Cama Gil-Lux		170-180	documented
+4627	DICA	Diviner Cama Mara-Ruth		170-180	documented
+4627	ECCA	Ecclesiast Cama Thar		185-185	documented
+4627	FOBE	Forgotten Beast		165-165	documented
+4627	HHEL	Venerable Ecclesiast Cama Bela		185-185	documented
+4627	SGSI	Slinking Spirit		165-165	documented
+4627	SICM	Sipius Cama Path-Ilad		170-180	documented
+4627	SPGA	Sipius Gal Wei-Zean		200-210	documented
+4627	WACA	Watcher Cama Hume-Ulma		170-180	documented
+4627	WACM	Watcher Cama Mara-Path		170-180	documented
+4627	WTCA	Watcher Cama Gil-Shan		170-180	documented
+4628	CPOO	Follower Xum-Eckel Van		170-180	documented
+4628	FICL	Son-Len - Blessed by Cama		160-160	documented
+4628	FLYT	Follower Yutt-Pi Van		170-180	documented
+4628	FOBE	Forgotten Beast		165-165	documented
+4628	FOMR	Fortuitous Man-Roch Van		170-180	documented
+4628	FOXU	Fortuitous Xum-Gulu Van		170-180	documented
+4628	FRAB	Fortuitous Abad-Fes Van		170-180	documented
+4628	FWQX	Cama-El - Marked by Vanya		165-165	documented
+4628	HPIX	Hypnagogic Ixi-Lum Van		170-180	documented
+4628	HYYU	Hypnagogic Yutt-Chi Mord		200-210	documented
+4628	PRUR	Prophet Urga Van		185-185	documented
+4628	QUDP	Baran-Kuir - Leader		168-168	documented
+4628	SGSI	Slinking Spirit		165-165	documented
+4628	SPPU	Patriarch Prophet Nar Van		185-185	documented
+4628	VIUG	Visionist Urga-Hes Van - Marked by Vanya		170-180	documented
+4629	CISI	Cascading Spirit	217008	195-195	documented
+4629	DOGA	Devoted Gal Jha-Jha		200-210	documented
+4629	DVGA	Devoted Gal Wei-Path		200-210	documented
+4629	HEEL	Venerable Ecclesiast Gal Gil		215-215	documented
+4629	SIST	Slinking Spirit		195-195	documented
+4629	WAGA	Watcher Gal Path-Mara		200-210	documented
+4629	WCGA	Watcher Gal Zean-Path		200-210	documented
+4629	WTGA	Watcher Gal Hume-Ruth		200-210	documented
+4630	BMFU	Buran-Kuir	208732	195-195	game client
+4630	EDDJ	Cama-El	246042	192-192	capture
+4630	FOBT	Fortuitous Bhotaar-Orma Mord	208746	200-210	capture
+4630	FOHS	Fortuitous Hes-Eckel Mord	208746	200-210	capture
+4630	FRBS	Forgotten Beast	217019	195-195	capture
+4630	FRMA	Fortuitous Man-Fes Mord	208746	200-210	capture
+4630	HYYU	Hypnagogic Yutt-Chi Mord	208746	200-210	capture
+4630	IMHY	Immortal Hypnagogic Yutt-Chi Mord		200-210	documented
+4630	MEER	Meerek-Suir	208849	200-200	game client
+4630	PRAB	Prophet Abad Mord		215-215	documented
+4630	SEPP	Patriarch Prophet Man Mord		215-215	documented
+4630	VIDO	Visionist Dom-Xum Shere		70-70	documented
+4630	VIEO	Calan-Cur	246185	190-190	capture
+4630	VUSP	Voluminous Spirit	217007	195-195	capture
+4676	CNAB	Conserver Aban Mara-Shan		40-40	documented
+4676	DIAA	Diviner Aban Gil-Yeol		40-40	documented
+4676	ELOF	El-Mada, Official of Consistency	214083	40	capture
+4676	FOAB	Forrester Aban Cama	214078	40	capture
+4676	OMOS	Or-Mada of the Furious Fists	236640	30	capture
+4676	OOOA	Or-Mada of Flaming Barrels	236640	30	capture
+4676	OOOM	Or-Mada of Gear & Ammo	236640	30	capture
+4676	OOOS	Or-Mada of Preservation	236640	30	capture
+4676	OROF	Or-Mada of Protection	236640	30	capture
+4676	OROO	Or-Mada of Protection	236640	30	capture
+4676	SUAA	Sipius Aban Lux-Wei		40-40	documented
+4677	CAOR	Craig-Or of Protection	208640	30	capture
+4677	CFOS	Craig-Or of Preservation	208640	30	capture
+4677	CGOF	Craig-Or of Gear & Ammo	208640	30	capture
+4677	CIOA	Craig-Or of Flaming Barrels	208640	30	capture
+4677	CROU	Craig-Or of the Furious Fists	208640	30	capture
+4677	GAIX	Garboil Ixi Thrak	208635	40	capture
+4677	HYUG	Hypnagogic Urga-Lum Thrak	208640	40	capture
+4677	OPPI	Operator Pi-Ixi Thrak	208640	40	capture
+4677	SLOI	Son-Len, Official of Power	208646	40	capture
+4677	VSEC	Visionist Eckel-Lum Thrak	208640	40	capture
+4678	COEE	Conserver Enel Gil-Cama		70-70	documented
+4678	DIEE	Diviner Enel Ilad-Hume		70-70	documented
+4678	FOEN	Forrester Enel Aban		70-70	documented
+4678	SIED	Sipius Enel Duna-Path		70-70	documented
+4679	CNEN	Conserver Enel Yeol-Nuir		70-70	documented
+4679	FREN	Forrester Enel Thar		70-70	documented
+4679	SIET	Sipius Enel Thar-Path		70-70	documented
+4680	GACH	Garboil Chi Shere		70-70	documented
+4680	HYMA	Hypnagogic Man-Thrak Shere		70-70	documented
+4680	OPLM	Operator Lum-Man Shere		70-70	documented
+4680	SNOI	Son-Len, Official of Might		95-95	documented
+4680	VIDM	Visionist Dom-Eckel Shere		70-70	documented
+4681	CUOI	Culuth-Len, Official of Might		95-95	documented
+4681	GAYU	Garboil Yutt Shere		70-70	documented
+4681	HYCH	Hypnagogic Chi-Orma Shere		70-70	documented
+4681	OPWO	Operator Wox-Jorr Shere		70-70	documented
+4682	COOC	Conserver Ocra Jha-Ilad		100-100	documented
+4682	DIOR	Diviner Ocra Jha-Nuir		100-100	documented
+4682	FOOC	Forrester Ocra Cama		100-100	documented
+4682	SIOA	Sipius Ocra Nuir-Cama		100-100	documented
+4683	GRCH	Garboil Chi Roch		100-100	documented
+4683	HYUA	Hypnagogic Urga-Xum Roch		100-100	documented
+4683	IMOM	Immortal Omega Eric Miller		135-135	documented
+4683	OPBH	Operator Bhotaar-Bhotaar Roch		100-100	documented
+4683	SLOO	Son-Len, Official of Conquering		110-110	documented
+4683	VIBH	Visionist Bhotaar-Eckel Roch		100-100	documented
+4684	COGL	Conserver Gil Ilad-Kald		140-150	documented
+4684	DNGL	Diviner Gil Yeol-Ulma		140-150	documented
+4684	FOGI	Forrester Gil Ruth		140-150	documented
+4684	SUGL	Sipius Gil Aban-Ruth		140-150	documented
+4685	CNGL	Conserver Gil Duna-Hume		140-140	documented
+4685	FEGI	Forrester Gil Mara		140-150	documented
+4685	SPGI	Sipius Gil Cama-Bela		140-150	documented
+4686	GAEC	Garboil Eckel Dal	247042	140-140	capture
+4686	HYAB	Hypnagogic Abad-Urga Dal	247042	140-140	capture
+4686	ORUG	Operator Urga-Ixi Dal	247042	140-140	capture
+4686	SFOO	Son-Len, Official of Energy	208646	140-140	capture
+4686	SODV	Soul Devourer	246135	200-200	capture
+4686	VIBT	Visionist Bhotaar-Hes Dal	247042	140-140	capture
+4687	CEOI	Culuth-Len, Official of Energy		140-140	documented
+4687	GABH	Garboil Bhotaar Dal		140-140	documented
+4687	HPHE	Hypnagogic Hes-Xum Dal		140-140	documented
+4687	IGLH	Operator Pi-Nar Dal		140-140	documented
+4688	COCM	Conserver Cama Jha-Lux		170-170	documented
+4688	DECM	Diviner Cama Gil-Ilad		170-170	documented
+4688	FRCA	Forrester Cama Path		170-170	documented
+4688	SSCZ	Sipius Cama Shan-Zean		170-170	documented
+4689	CNCA	Conserver Cama Jha-Kald		170-170	documented
+4689	FSCA	Forrester Cama Lux		170-170	documented
+4689	SCCD	Sipius Cama Path-Kald		170-170	documented
+4690	CIOO	Craig-Or of Preservation		170-170	documented
+4690	GARO	Garboil Roch Van		170-170	documented
+4690	HNMN	Hypnagogic Man-Abad Van		170-170	documented
+4690	OEWX	Operator Wox-Gulu Van		170-170	documented
+4690	VIEK	Visionist Eckel-Nar Van		170-170	documented
+4691	CIOO	Craig-Or of Preservation		170-170	documented
+4691	GADO	Garboil Dom Van		170-170	documented
+4691	HYEK	Hypnagogic Eckel-Chi Van		170-170	documented
+4691	OPMN	Operator Man-Gulu Van		170-170	documented
+4692	COGA	Conserver Gal Ilad-Shan		200-200	documented
+4692	DEGH	Diviner Gal Hume-Fala		200-200	documented
+4692	FRGL	Forrester Gal Zean		200-200	documented
+4692	SUGP	Sipius Gal Path-Cama		200-200	documented
+4693	CEGP	Conserver Gal Path-Mara		200-200	documented
+4693	FRGY	Forrester Gal Yeol		200-200	documented
+4693	SPGS	Sipius Gal Shan-Gil		200-200	documented
+4694	CROS	Craig-Or of the Furious Fists	208640	200-200	documented
+4694	GAHE	Garboil Hes Mord		200-200	documented
+4694	HYOR	Hypnagogic Orma-Lum Mord		200-200	documented
+4694	OPNA	Operator Nar-Chi Mord		200-200	documented
+4694	VSNR	Visionist Nar-Man Mord		200-200	documented
+4695	CROS	Craig-Or of the Furious Fists	208640	200-200	documented
+4695	GRIM	Garboil Ixi Mord		200-200	documented
+4695	HYDM	Hypnagogic Dom-Wox Mord		200-200	documented
+4695	OPHE	Operator Hes-Pi Mord		200-200	documented
+4696	CFIK	Suir-Sequi		260-260	documented
+4696	CNDA	Conserver Dan Ilad-Ruth		220-220	documented
+4696	DIDL	Diviner Dan Ulma-Yeol		220-220	documented
+4696	DODA	Devoted Dan Kald-Cama		220-220	documented
+4696	DODN	Devoted Dan Ruth-Yeol		220-220	documented
+4696	DQJZ	Cur-Crest		244-244	documented
+4696	DVDU	Diviner Dan Ruth-Nuir		220-220	documented
+4696	EAOA	El-Mada, Official of Order		230-230	documented
+4696	FODA	Forrester Dan Kald		220-220	documented
+4696	GOYZ	Len-Berat		236-236	documented
+4696	JBND	Len-Dukat		234-234	documented
+4696	KDGT	Len-Afat		240-240	documented
+4696	LEUK	Don-Leukos	213108	300-300	game client
+4696	MZKO	Suir-Sian		258-258	documented
+4696	NWYJ	El-Afat		255-255	documented
+4696	PKOF	Kuir-Afat		260-260	documented
+4696	PYEQ	Kuir-Maleth		254-254	documented
+4696	QVFN	Kuir-Oman		252-252	documented
+4696	RETD	El-Moro		250-250	documented
+4696	SIDB	Sipius Dan Bela-Hume		220-220	documented
+4696	SPDA	Sipius Dan Ilad-Enel		220-220	documented
+4696	SUDT	Sipius Dan Thar-Zean		220-220	documented
+4696	TPNM	Len-Dosa	214072	226-226	documented
+4696	TTIB	Or-Mada		220-220	documented
+4696	UFBF	El-Doro		248-248	documented
+4696	UYIJ	Suir-Sian		256-256	documented
+4696	WCDA	Watcher Dan Jha-Aban		220-220	documented
+4696	WCDN	Watcher Dan Cama-Thar		220-220	documented
+4696	YINO	Cur-Afat		250-250	documented
+4696	ZVGM	Or-Afat		235-235	documented
+4697	BVMG	Orad-Or	208645	230-230	documented
+4697	CEOT	Craig-Or of Protection	208640	235-235	capture
+4697	CGOE	Craig-Or of Preservation	208640	235-235	capture
+4697	CGOG	Craig-Or of Gear & Ammo	208640	235-235	capture
+4697	CLKM	Celeth-Len	208653	240-240	capture
+4697	CMON	Craig-Or of Flaming Barrels	208640	235-235	capture
+4697	CSOP	Craig-Or of the Furious Fists	208640	235-235	capture
+4697	EERE	Meerek-Suir	208849	254-254	capture
+4697	FLFS	Follower Fes-Nar Nic	208863	220-220	capture
+4697	FLUR	Follower Urga-Dom Nic	208863	220-220	capture
+4697	FTCH	Fortuitous Chi-Man Nic	208746	220-220	capture
+4697	FTHI	Fortuitous Hes-Ixi Nic	208746	220-220	capture
+4697	FYGQ	Cor-El	247044	248-248	capture
+4697	GORA	Gorath-Suir	208863	258-258	game client
+4697	GORO	Goroth-Suir	208856	256-256	game client
+4697	HNUA	Hypnagogic Urga-Fes Nic	208746	220-220	capture
+4697	HPWO	Hypnagogic Wox-Jorr Nic	208863	220-220	capture
+4697	HYFE	Hypnagogic Fes-Pi Nic	208746	220-220	capture
+4697	IEPP	Greedy Shade	26137	220-220	capture
+4697	JGLG	Rawa-El	247042	244-244	capture
+4697	LGEJ	Aile-Len	208650	232-232	capture
+4697	OEHE	Operator Hes-Chi Nic	208863	220-220	capture
+4697	PXMA	Coma-El	208565	242-242	capture
+4697	RHIM	Ivok-Kuir	208739	250-250	capture
+4697	RQDL	Celeth-El	247048	255-255	capture
+4697	RTXY	Craig-Or	208640	220-220	capture
+4697	RVOX	Felen-Cur	208544	244-244	game client
+4697	RYOO	Eron-Cur	208523	240-240	capture
+4697	SCOI	Son-Len, Official of Chaos	208646	230-230	capture
+4697	TCNZ	Celeth-Cur	208551	250-250	game client
+4697	UBBV	Kurd-Kuir	208760	256-256	game client
+4697	VOEK	Visionist Eckel-Xum Nic	208863	220-220	capture
+4697	VOEL	Visionist Eckel-Man Nic	208746	220-220	capture
+4697	WRDG	Celeth-Or	208646	235-235	game client
+4697	WTHD	Rowa-El	247043	246-246	capture
+4697	XIUI	Barad-Or	208644	228-228	documented
+4697	YFIX	Calun-Cur	208636	236-236	capture
+4698	COOR	Conserver Ocra Ilad-Gil		100-100	documented
+4698	FROC	Forrester Ocra Ulma		100-100	documented
+4698	SPOA	Sipius Ocra Nuir-Thar		100-100	documented
+4699	CTOI	Culuth-Len, Official of Conquering		110-110	documented
+4699	GAXU	Garboil Xum Roch		100-100	documented
+4699	HYMN	Hypnagogic Man-Eckel Roch		100-100	documented
+4699	OEUR	Operator Urga-Chi Roch		100-100	documented
+4805	AWPI	Awakened Pit Demon	205943	90-90	game client
+4805	CETH	Cerubin the Rejected	205946	150-150	game client
+4805	ESRW	Blorrg	205933	70-72	game client
+4872	AILE	Aile-Len	208650	134-138	game client
+4872	ARON	Karon-Kuir, The Custodian	208753	170-170	capture
+4872	BIDR	Brisk Dryad		170-180	documented
+4872	BSXM	Malah-Dor	209245	170-180	capture
+4872	BWEN	Scintillated Spirit		150-155	documented
+4872	CBGL	Crabby Golem		195-195	documented
+4872	CDSP	Cascading Spirit	217022	135-135	capture
+4872	CHPJ	Kuir-Maleth, The Custodian	214087	170-170	capture
+4872	CJYX	Or-Mada	214067	130-130	capture
+4872	CMND	Den-Losa	236640	155-175	capture
+4872	CNGG	Conserver Gil Gala-Hume		175-175	documented
+4872	CYGE	Cranky Golem		195-195	documented
+4872	CYGL	Cranky Golem		195-195	documented
+4872	CYGM	Crabby Golem	214982	195-195	capture
+4872	DIGM	Diviner Gil Ulma-Duna	214078	140-140	capture
+4872	DOGE	Dormant Golem		210-210	documented
+4872	DOGI	Devoted Gil Mara-Shan	214083	140-140	capture
+4872	DRAL	Dr. Aleksander Koumas		175-175	documented
+4872	DRMA	Dr. Marko Steffensen	268104	175-175	capture
+4872	DVGL	Devoted Gil Path-Nuir		140-140	documented
+4872	EJTD	El-Kael	214083	155-175	capture
+4872	ERON	Eron-Cur	208523	135-140	game client
+4872	FDST	Finding Serenity		140-140	documented
+4872	FHZR	Cantankerous  Golem		195-195	documented
+4872	FLNR	Follower Nar-Urga Dal		140-140	documented
+4872	FOGO	Frozen Rafter	212846	138-140	capture
+4872	FOMN	Follower Man-Hes Dal		140-140	documented
+4872	FOWA	Fourth Watch Down	22802	175-175	capture
+4872	FPJP	Len-Wu	214072	134-138	capture
+4872	FRWO	Fortuitous Wox-Pi Dal		140-140	documented
+4872	GDHB	Cantankerous  Golem	214982	195-195	capture
+4872	GHSD	Gashing Soul Dredge		150-150	documented
+4872	HYJO	Hypnagogic Jorr-Thrak Dal		140-140	documented
+4872	ICPR	Icy Predator	209050	140-145	game client
+4872	IFZQ	Cimi-El	208565	155-175	capture
+4872	ILLI	Milliner		140-140	documented
+4872	IQSI	Iniquitous Spirit		155-155	documented
+4872	IRGQ	Len-Dasa	214072	134-138	capture
+4872	IYJH	Amok Baraton	41694	165-170	capture
+4872	JATU	Jackson Turnfloat	268105	175-175	capture
+4872	JEBI	Celeth-Cur, The Custodian		155-155	documented
+4872	JJTU	Calun-Cur	208636	140-145	game client
+4872	JJYF	Scott Free		169-169	documented
+4872	JLTP	El-Korat		144-148	documented
+4872	JRXQ	Creepos	209173	130-140	game client
+4872	JZLK	Molokh	214748	140-140	capture
+4872	KHJM	Irascible  Golem	214982	195-195	capture
+4872	KQPN	Or-Iga	214067	130-133	capture
+4872	KUIR	Kuir-Mare	214087	147-150	capture
+4872	LAAN	Kolaana-Behn	209222	130-140	game client
+4872	LCIU	Baran-Kuir	208725	147-150	game client
+4872	LOKQ	Non-Or	208643	130-131	game client
+4872	LRDY	Lurking Dryad	209068	150-150	capture
+4872	MDDJ	Cur-Beat	214078	140-145	capture
+4872	MICI	Mourning Calamity Five		175-175	documented
+4872	MJKJ	Rawa-El	208579	147-150	game client
+4872	MLOE	Heckler of Elements	214982	210-210	capture
+4872	MODA	Mooching Dryad		150-150	documented
+4872	MODY	Mooching Dryad	209068	160-160	capture
+4872	MORE	Yor-El, The Custodian		160-160	documented
+4872	MSGG	Mist Rafter	212842	136-140	capture
+4872	MSOD	Heckler of Dreams		210-210	documented
+4872	MSOR	Heckler of Harmony	214982	210-210	capture
+4872	MUDY	Muddy Dryad		200-200	documented
+4872	NUER	Numb Eremite	226823	170-180	capture
+4872	NYQR	El-Feret	214083	144-148	capture
+4872	OHWM	One Who Remembers The Past	22802	175-175	capture
+4872	OMOP	Or-Mada of Protection	214067	135-135	capture
+4872	OMPH	Somphos	209075	135-140	game client
+4872	OPXM	Operator Xum-Nar Dal	247042	175-175	capture
+4872	OROE	Or-Mada of Gear & Ammo	214067	135-135	capture
+4872	OROP	Or-Mada of Preservation	214067	135-135	capture
+4872	OTRG	Cur-Afa, The Custodian	214078	155-155	capture
+4872	OWWN	One Who Points The Way		175-175	documented
+4872	OWWV	One Who Gives Warnings		175-175	documented
+4872	PFOB	Cur-Man	214078	140-145	capture
+4872	PQSM	Irascible  Golem	214982	195-195	capture
+4872	QQGX	Boran-Kaar	208725	155-175	capture
+4872	RIGU	Ruins Guardian		190-190	documented
+4872	RPSI	Reprobate Spirit	217019	140-145	capture
+4872	SADR	Snaking Dryad		160-160	documented
+4872	SGSP	Magnanimous Spirit	217019	135-135	capture
+4872	SGSR	Scratching Soul Dredge		150-150	documented
+4872	SIDY	Slinking Dryad		160-160	documented
+4872	SIGL	Sipius Gil Ilad-Ilad	214078	140-140	capture
+4872	SISD	Snatching Soul Dredge		150-150	documented
+4872	SNSD	Sinful Soul Dredge	209215	160-160	capture
+4872	SPGL	Sipius Gil Kald-Hume	214078	140-140	capture
+4872	STDO	Stray dog	209173	160-160	capture
+4872	STDY	Stealing Dryad		150-150	documented
+4872	TESU	Tearing Soul Dredge		150-150	documented
+4872	TFTO	Son-Len	208648	134-138	capture
+4872	TRKE	Tower Keeper Tagnat		210-210	documented
+4872	UOEY	Len-We	214072	134-138	capture
+4872	VILU	Visionist Lum-Bhotaar Dal		140-140	documented
+4872	VMSP	Voluminous Spirit	217007	135-135	capture
+4872	VONI	Len-Dosa	214072	134-138	capture
+4872	VOPQ	Coma-El	208565	144-148	game client
+4872	WAVS	Waining Visitant		130-135	documented
+4872	WBVI	Wobbly Visitant		150-150	documented
+4872	WCSU	Wicked Soul Dredge	209215	160-160	capture
+4872	WEVS	Weary Visitant		150-150	documented
+4872	WHGF	Watcher Gil Fala-Wei		140-140	documented
+4872	WHGH	Watcher Gil Hume-Wei	214078	140-140	capture
+4872	WHRC	Whirling Rocks	214982	190-190	capture
+4872	WIVS	Wilted Visitant		150-150	documented
+4872	WSVI	Whispering Visitant		150-150	documented
+4872	WUDV	El-Moro, The Custodian		160-160	documented
+4872	XYOR	Cur-Men		135-136	documented
+4872	YOCH	Yuttos Chemicals	22802	150-150	documented
+4872	YTMC	Yuttos Machines	22802	150-150	documented
+4872	YTME	Yuttos Metals		150-150	documented
+4872	YTTO	Yuttos Tools	22802	150-150	documented
+4872	YUEE	Yuttos Electronics	22802	150-150	documented
+4872	YUGO	Yuttos Adonis Geosurvey Dog		140-150	documented
+4872	YUMN	Yuttos Manuals	22802	150-150	documented
+4872	YUPA	Yuttos Pharmaceuticals	22802	150-150	documented
+4872	YUVV	Craig-Or	208640	130-130	capture
+4873	BCUB	Trup		155-160	documented
+4873	BMSL	Brumal Slither		195-195	documented
+4873	CCOD	Black		160-160	documented
+4873	CSJR	Ergo, Adonis Guardian of Shadows	236598	220-220	capture
+4873	CYST	Chilly Slither		195-195	documented
+4873	DEDY	Deepwater Dryad		130-150	documented
+4873	DIPA	Disgusting Parasite	95429	180-180	capture
+4873	EMBF	Tiny		160-160	documented
+4873	FOYI	Trap		155-160	documented
+4873	HIWT	Jukes		160-160	documented
+4873	IDSL	Iced Slither		195-195	documented
+4873	ILLP	Bionic Menace	233478	140-151	capture
+4873	IXPX	Abyssal Stalker	209361	130-150	capture
+4873	KYLI	Skylight		160-160	documented
+4873	LESA	Lone Shark	233478	170,175	documented
+4873	LUMS	Turk		160-160	documented
+4873	MXJJ	Cold Slither		195-195	documented
+4873	NPSL	Nippy Slither		195-195	documented
+4873	POER	Pothole Eremite	226823	150-150	capture
+4873	QWXN	Trip		155-160	documented
+4873	SLIT	Slither		190-190	documented
+4873	SZSY	Sizzling Synaptid	205941	160-170	capture
+4873	UNXE	Algid Slither		195-195	documented
+4873	XNRW	Stark		160-160	documented
+4873	YUIZ	Mull		160-160	documented
+4877	CDSP	Cascading Spirit	217008	135-135	documented
+4877	OWWG	One Who Greets Wanderers		175-175	documented
+4880	AGBI	Aggressive Beit		90-110	documented
+4880	ALIR	Valirash		120-130	documented
+4880	ALUN	Calun-Cur	208636	115-115	game client
+4880	AOMA	Acolyte Malah		120-120	documented
+4880	AVOF	Coma-El	208565	98-108	game client
+4880	BFSP	Beefy Spider		130-130	documented
+4880	BIBB	Blind Bob		200-200	documented
+4880	BYGR	Boggy Girder		130-130	documented
+4880	CFMN	Chafed Minx		130-130	documented
+4880	CMWE	Coma-Eltah Wen		130-130	documented
+4880	COOC	Conserver Ocra Jha-Ilad		100-100	documented
+4880	COOD	Croaker of Dawn		120-140	documented
+4880	CRMX	Corroded Minx		130-130	documented
+4880	CRSA	Corrupted Shadowleet		120-140	documented
+4880	CTTU	Clear Thought Three		150-150	documented
+4880	CYSD	Canyon Spider		110-130	documented
+4880	DIOR	Diviner Ocra Jha-Nuir		100-100	documented
+4880	DNMC	Dana McCoy		200-200	documented
+4880	DNOC	Diviner Ocra Path-Yeol		100-100	documented
+4880	DOOC	Devoted Ocra Nuir-Duna		100-100	documented
+4880	DRGR	Dirty Girder		130-130	documented
+4880	DRJO	Dr. Jones - Physical Anthropologist		200-200	documented
+4880	DTOC	Devoted Ocra Ulma-Nuir		100-100	documented
+4880	EBEN	Webensenu		120-120	documented
+4880	EIXT	Or-Igo		90-100	documented
+4880	ELLM	Crusty Eremite		130-130	documented
+4880	FOBH	Follower Bhotaar-Pi Roch		100-100	documented
+4880	FODM	Fortuitous Dom-Fes Roch		100-100	documented
+4880	FOZU	Follower Zul-Nar Roch		100-100	documented
+4880	FRDM	Fortuitous Dom-Nar Roch		100-100	documented
+4880	FTQB	Laki		120-130	documented
+4880	FWEG	Thapt		120-120	documented
+4880	FWKB	Beit		90-110	documented
+4880	GIBA	Gir Bhavina		130-130	documented
+4880	GLCM	Growling Chimera		130-130	documented
+4880	GLUA	Gluarash		100-112	documented
+4880	GRBE	Grazing Beit		110-130	documented
+4880	GSSP	Gross Spider		130-130	documented
+4880	HEFE	Kheferu		120-120	documented
+4880	HESD	Heavy Spider		130-130	documented
+4880	HJOR	Kolaana-Kan		110-130	documented
+4880	HNSR	Highlands Spider		110-130	documented
+4880	HRDU	Harijay Durjand		130-130	documented
+4880	HYEC	Hypnagogic Eckel-Gulu Roch		100-100	documented
+4880	HYNA	Hypnagogic Nar-Wox Roch		100-100	documented
+4880	KABR	Karl Berth		200-200	documented
+4880	KIAG	Kinetic Aggressor		120-120	documented
+4880	KIQI	Kira Quinn		113-113	documented
+4880	LIBT	Limping Beit		90-110	documented
+4880	LKZJ	Halcyon Creed		150-150	documented
+4880	LLSE	Laila Saleem		200-200	documented
+4880	MDVI	Madanda Vishudr		130-130	documented
+4880	MIOK	Miya Okuma		118-118	documented
+4880	MOGI	Mossy Girder		90-110	documented
+4880	OBSR	Obese Spider		130-130	documented
+4880	ODOR	Or-Mada of Preservation		105-105	documented
+4880	OHWO	One Whose Words Are Jumbled		150-150	documented
+4880	OIWL	One Who Is Like The Other		150-150	documented
+4880	OMTK	Or-Moda Torka		130-130	documented
+4880	ONWT	One With Developing Words		150-150	documented
+4880	ONWW	One Who Will Always Listen		150-150	documented
+4880	ORTA	Or-Moda Taka		130-130	documented
+4880	OWWE	One Who Never Stops Looking		150-150	documented
+4880	OWWF	One Who Is Full Of Compassion		150-150	documented
+4880	OWWO	One Who Is The Same		150-150	documented
+4880	PECD	Vinstur		120-130	documented
+4880	QAGI	Quaggy Girder		130-130	documented
+4880	QWXP	Nen-Or	208642	110-110	game client
+4880	RXGY	Sa-en-ankh		120-120	documented
+4880	SGCA	Snarling Chimera		130-130	documented
+4880	SGPR	Scouting Panorama		150-150	documented
+4880	SHEM	Shell Eremite		120-120	documented
+4880	SIOR	Sipius Ocra Mara-Zean		100-100	documented
+4880	SIZP	Nebamun		120-120	documented
+4880	SMCI	Sickly Chimera		100-100	documented
+4880	SPOR	Sipius Ocra Lux-Enel		100-100	documented
+4880	SUGR	Sloughy Girder		130-130	documented
+4880	SURY	Saunik Ray		130-130	documented
+4880	SWEM	Swirling Eremite		130-130	documented
+4880	SWRM	Shawn Ramsey		112-112	documented
+4880	TEFA	Technologist Frank Jobin		200-200	documented
+4880	TESW	Tessa Stewart		200-200	documented
+4880	TMKG	Nabur		120-120	documented
+4880	TWHO	Twisted Horror	214978	200-200	game client
+4880	UOPE	Dr.Hestyia - Archaeologist		200-200	documented
+4880	VSNA	Visionist Nar-Hes Roch		120-130	documented
+4880	WCOC	Watcher Ocra Enel-Path		100-100	documented
+4880	WTOR	Watcher Ocra Lux-Duna		100-100	documented
+4880	WYBS	Keppur		120-130	documented
+4880	YPCH	Yapping Chimera		130-130	documented
+4881	ALYM	Kalymnos		210-210	documented
+4881	BESD	Beefy Spider		130-130	documented
+4881	BHSR	Blah Spirit		130-130	documented
+4881	BTIT	Sebtitis		130-130	documented
+4881	CDSD	Cordial Soul Dredge		130-130	documented
+4881	CKCA	Crocked Casuist		130-130	documented
+4881	CVQB	Naxos		200-200	documented
+4881	DIGE	Disembodied Grief		120-120	documented
+4881	DIRA	Disconsulate Rage		120-120	documented
+4881	DJOT	Atezac		130-130	documented
+4881	DMYS	Apathic Spirit		105-112	documented
+4881	DSSU	Dismal Soul Dredge		130-130	documented
+4881	DZGW	Haxxor		110-110	documented
+4881	EFAL	Kefallonia		220-220	documented
+4881	EHSR	Euphoric Spirit		130-130	documented
+4881	ESHI	Esoteric Hiathlin	209196	110-120	documented
+4881	FEIP	Festering Imp		130-130	documented
+4881	FJSI	Sifnos		200-200	documented
+4881	FMQQ	Dr.Curry - Linguistic Anthropologist		200-200	documented
+4881	GAOS	Ergo, Scheol Guardian of Shadow	236598	220-220	capture
+4881	GESL	Gentle Soul Dredge		130-130	documented
+4881	GIRU	Girder Runt		140-140	documented
+4881	GMST	Gloomy Spirit		130-130	documented
+4881	GRMO	Great Mother		140-140	documented
+4881	GUDP	Benacen		130-130	documented
+4881	HOSD	Harrowing Soul Dredge		120-120	documented
+4881	HVSR	Heavy Spider		130-130	documented
+4881	IBFV	Lesvos		210-210	documented
+4881	IRGI	Ironwood Girder		110-120	documented
+4881	ISDE	Island Demon		160-160	documented
+4881	ISHE	Island Heckler		150-150	documented
+4881	ISHO	Island Horror		170-170	documented
+4881	JESL	Jejune Soul Dredge		130-130	documented
+4881	JHTW	Asatix		130-130	documented
+4881	JISP	Jovial Spirit		130-130	documented
+4881	JQYD	Canine Mongrel		140-140	documented
+4881	LEBL	Leading Blossom		110-110	documented
+4881	LSSP	Listless Spirit		130-130	documented
+4881	MCCV	Moss Covered Altar	265391	140-140	game client
+4881	MEHI	Snaamehiel		130-130	documented
+4881	MPMX	Mephitic Minx		130-130	documented
+4881	MTSP	Mirthful Spirit		130-130	documented
+4881	MUGR	Mutant Granite Spider		130-130	documented
+4881	NBVA	Nab Vangana		130-130	documented
+4881	NUQL	Poros		220-220	documented
+4881	NXMN	Noxious Minx		130-130	documented
+4881	OBSD	Obese Spider		130-130	documented
+4881	OMQC	Penkha		130-130	documented
+4881	OOWF	One Who Fears Corruption		150-150	documented
+4881	OPSU	Oppressing Soul Dredge		120-120	documented
+4881	PAAG	Passive Aggressive Spirit		120-120	documented
+4881	PDSP	Pained Spirit		110-115	documented
+4881	PLDE	Plague Demon		110-115	documented
+4881	PLSI	Plagued Spirit		130-130	documented
+4881	PNSU	Pleasant Soul Dredge		130-130	documented
+4881	PSIM	Pustular Imp		130-130	documented
+4881	PSSU	Prosy Soul Dredge		130-130	documented
+4881	PUOA	Pusu Omankan		130-130	documented
+4881	QSWQ	Neferu		130-130	documented
+4881	RASP	Radiant Spirit		110-115	documented
+4881	RBGI	Robust Girder		130-130	documented
+4881	RIGD	Rigid Girder		130-130	documented
+4881	RIIM	Rancid Imp		130-130	documented
+4881	SABV	Shadowy Bravado		120-120	documented
+4881	SASQ	Caal		130-130	documented
+4881	SDDE	Shadowy Deception		120-120	documented
+4881	SDIL	Shadowy Illusion		120-120	documented
+4881	SDMH	Sisterhood Malah		135-135	documented
+4881	SOGD	Solid Girder		130-130	documented
+4881	TAHM	Ptahmose		130-130	documented
+4881	THOW	The One Who Runs Back		40-40	documented
+4881	THSP	Thieving Spirit		110-110	documented
+4881	TLWE	Dolored Spirit		130-130	documented
+4881	TMSI	Tormented Spirit		130-130	documented
+4881	TOST	Tortured Spirit		130-130	documented
+4881	TWSH	Twisted Shadow		120-120	documented
+4881	TXSH	Toxic Shadow		130-130	documented
+4881	VAFO	Vanward Four		150-150	documented
+4881	VRRA	Viram Ravata		130-130	documented
+4881	WFHW	Tcheser		130-130	documented
+4881	WPPO	Shet		130-130	documented
+4881	WQQR	Coah		130-130	documented
+4881	YFCA	Firekeeper Argoth		150-150	documented
+4881	YKON	Mykonos		210-210	documented
+4881	YOBL	Yotidar Baliddh		130-130	documented
+4881	YUDP	Roxxor		110-110	documented
+6003	MSCA	Masked Commando		250	documented
+6007	PUBG	Punching Bag	297229	300	capture
+6007	UCCO	Unicorn Coordinator Magnum Blaine	40818	220	capture
+6007	YTDS	Tibor 'Rocketman' Nagy	204977	220-220	capture
+6011	AFRA	Alien Barrage Tower		280	documented
+6011	AITY	Kamikaze Duster		260	documented
+6011	ALF2	Brittle Rimah		250-260	documented
+6011	ALF4	Brittle Ilari		250-260	documented
+6011	ANF3	Assembler Leader		275	documented
+6011	ANFP	Combat Medic - Xoch'Uri		250-260	documented
+6011	AOCN	Alien Cocoon		250-260	documented
+6011	ASF3	Brittle Xoch		250-260	documented
+6011	CMAL	Alien Envoy		275	documented
+6011	CMBB	Unicorn Demolitionist Hock		215	documented
+6011	COSQ	Cloaked Squadron Leader		275-280	documented
+6011	DRHG	Dr. Hugo Hernandez	275449	300	game client
+6011	DRHU	Dr. Hugo Hernandez	275449	220	game client
+6011	DTTI	Dr. Torgrim Ness	275514	220	game client
+6011	EMZX	Alien Scoutship	275575	275	game client
+6011	FUGR	Ensign - Jaax'Sinuh		250-260	documented
+6011	HWEU	Alien Dropship		280	documented
+6011	ICWG	Ensign - Rimah'Sinuh		250-260	documented
+6011	LAFN	Alien Spot Tower		280	documented
+6011	LIWR	Lindsay Wriste		210-210	documented
+6011	MUAL	Evolved Alien Entity		275-290	documented
+6011	NUDR	Andrine Richard		220	documented
+6011	PFMG	Professor Morgan Parser		215-215	documented
+6011	PGLX	Assault Force Sergeant - Cha'Nakthi		250-260	documented
+6011	PIVL	Field Operator - Cha'Ra		250-260	documented
+6011	PRRJ	Professor Raji Masoud		220-220	documented
+6011	PTRU	Ensign - Iian		250-260	documented
+6011	QGSQ	Alien Sweep Tower		280	documented
+6011	RQYE	Technician Grade III - Ankari'Ra		250-260	documented
+6011	SHTT	Sheri Tater	275450	215-215	game client
+6011	SKBS	Stockton Bass		210-210	documented
+6011	UCAA	Unicorn Advanced Sentry		210-220	documented
+6011	UITE	Unicorn Technician		220	documented
+6011	UOCM	Unicorn Commander Ryker		220-220	documented
+6011	USSH	Unicorn Commander Stretcher		220	documented
+6011	VLQU	Specialist - Rimah'Khaz		250-260	documented
+6011	WESF	Ensign - Ilari'Ra		210,250-260	documented
+6012	CACM	Chief Commando Halling		270	documented
+6012	CCKY	Dust Brigade Engineer		250-260,250-270,250-275	documented
+6012	CIVI	Chief Virologist		300-300	documented
+6012	CMCD	Chief Commando Leonson		270	documented
+6012	CNCD	Chief Commando Bergmark		270	documented
+6012	DGBB	Dust Brigade Barrier Generator		300	documented
+6012	DLBT	Dust Brigade Exo-Suited Commando		250-260	documented
+6012	DNBI	Dust Brigade Barrier Generator		300	documented
+6012	DOBN	Dust Brigade Drone Embankment		250,250-260,250-275	documented
+6012	DOBT	Dust Brigade Trooper		200-225,250,250-260,250-275	documented
+6012	DTBN	Dust Brigade Barrier Generator		300	documented
+6012	LNCR	Lance Corporal DeGeus		300-300	documented
+6012	MTFL	Mutant Flea		250-275	documented
+6012	MZMA	Chief Xenobiologist Nicholson		275	documented
+6012	NERL	Neretva Relay Station 2		300	documented
+6012	NVRA	Neretva Relay Station 3		300	documented
+6012	SPSG	Supply Sergeant Korkowski		250-250	documented
+6012	WSOF	Chief Commando Baate		270	documented
+6013	AILV	Alien Larva		210-210	documented
+6013	AURL	Outzone Supplier	26092	220	capture
+6013	PAGU	Patrick Gustavel	26092	205	capture
+6013	SPOX	Watchful Spirit	217022	250-250	capture
+6013	UCAA	Unicorn Advance Sentry	278577	220	capture
+6013	UCGU	Unicorn Guard	163003	210-210	capture
+6013	UNHB	Unicorn Coordinator	40818	220	capture
+6013	URCA	Unicorn Commander Labbe	257305	220	capture
+6013	WNSP	Wandering Spirit	217019	130	capture
+6013	YPYN	Julia DeSilva	26076	220	capture
+6015	SRMS	Strange Mist		300	documented
+6015	XRSI	Xan Spirit of Redemption		250	documented
+6020	AURL	Outzone Supplier		220	documented
+6020	UCAA	Unicorn Advance Sentry		220	documented
+6020	UNHB	Unicorn Coordinator		220	documented
+6020	YPYN	Julia DeSilva		220	documented
+6021	AURL	Outzone Supplier		220	documented
+6021	UNHB	Unicorn Coordinator		220	documented
+6021	WNSP	Wandering Spirit		220	documented
+6021	YPYN	Julia DeSilva		220	documented
+6022	DOBT	Dust Brigade Trooper		250-275	documented
+6022	NAIT	North Notum Intake		260	documented
+6022	NBBM	Notum Bomb	279558	300	game client
+6022	NMIA	West Notum Intake		260	documented
+6022	NMIT	East Notum Intake		260	documented
+6022	NUIT	South Notum Intake		260	documented
+6024	AWXA	Awakened Xan	280161	224-277	capture
+6024	SIOX	Xan Devoted	217019	100-130	capture
+6024	XADV	Xan Devotee	217019	109-119	capture
+6028	KCME	Kyr'Ozch Mine		200	documented
+6028	SDEL	Scared Elfleet			documented
+6035	CBCE	Climbing Creeper		180-200	documented
+6035	JOIV	Jobe Investigator George		200-200	documented
+6035	NMSD	Notum Saturated Rafter		200-200	documented
+6041	OLJA	Ole Jacob		220-220	documented
+6050	BDRL	Badgering Rollerrat		100	documented
+6050	ROEX	Rookie Exterminator		100	documented
+6055	GNCE	Ground Chief Aune		300	documented
+6055	MECD	Masked Commando		220-230,250	documented
+6056	AKME	Awakened Mezzorash		250	documented
+6056	CCKY	Dust Brigade Engineer		256-260	documented
+6057	AKME	Awakened Mezzorash		250	documented
+6057	CCKY	Dust Brigade Engineer		256-260	documented
+6071	OHHN	Hostess Alba		300	documented
+6104	RONO	Rogue Notum Miner	26092		capture
+6123	BDXT	Alien Cocoon		210	documented
+6123	CKRG	Ensign - Xoch'Uri		175-200	documented
+6123	CNDO	Control Leech		210	documented
+6123	DFDR	Defense Drone Tower		210	documented
+6123	KCPI	Kyr'Ozch Prison Guard		175-200	documented
+6123	KYMD	Kyr'Ozch Maid		210	documented
+6123	NJOX	Ensign - Ankari'Sinuh		175-200	documented
+6211	AGCG	Augmented Cyborg Ransacker		77-79	documented
+6211	CBRA	Cyborg Ransacker		76-78	documented
+6211	ONCY	One-Eyed Cyborg Operator		87-90	documented
+6300	GAUL	Ganking Uncle Pumpkin-Head		30	documented
+6300	GRUC	Griefing Uncle Pumpkin-Head		10-30	documented
+6300	RONO	Rogue Notum Miner	26092		capture
+6301	GAUL	Ganking Uncle Pumpkin-Head		60	documented
+6301	GRUC	Griefing Uncle Pumpkin-Head		31-60	documented
+6301	RONO	Rogue Notum Miner	26092		capture
+6302	GAUL	Ganking Uncle Pumpkin-Head		100	documented
+6302	GRUC	Griefing Uncle Pumpkin-Head		61-100	documented
+6302	RONO	Rogue Notum Miner	26092		capture
+6303	GAUL	Ganking Uncle Pumpkin-Head		150	documented
+6303	GRUC	Griefing Uncle Pumpkin-Head		101-150	documented
+6303	RONO	Rogue Notum Miner	26092		capture
+6304	GAUL	Ganking Uncle Pumpkin-Head		200	documented
+6304	GRUC	Griefing Uncle Pumpkin-Head		151-200	documented
+6304	RONO	Rogue Notum Miner	26092		capture
+6305	GAUL	Ganking Uncle Pumpkin-Head		250	documented
+6305	GRUC	Griefing Uncle Pumpkin-Head		201-250	documented
+6305	RONO	Rogue Notum Miner	26092		capture
+6306	GAUL	Ganking Uncle Pumpkin-Head		300	documented
+6306	GRUC	Griefing Uncle Pumpkin-Head		225-300	documented
+6306	RONO	Rogue Notum Miner	26092	1	capture
+6553	32DO	32-V Docker	17649	3	capture
+6553	ALGI	Alex Gibbs	263050	20	capture
+6553	ALJA	Bruiser	26088	5	capture
+6553	ANGE	Alien General		1-30	documented
+6553	CAGD	Clan Guard Elina Jones	26123	25	capture
+6553	CEHA	Cedric Harding	165188	6	capture
+6553	CGSA	Neutral Clothing Salesman	26092	10	capture
+6553	DART	Omni-Med Surgeon	26092	20	capture
+6553	DERT	Desert Reet	30365	5,6	capture
+6553	DNCI	Desmond Calitri	295565	20	capture
+6553	FACS	Logistics Manager Fausto	26101	20	capture
+6553	FCTO	Obedience Enforcement	165196	5	capture
+6553	FLNV	Flint Novak	26133	20	capture
+6553	GMUN	Gamma Unit Sentinel	249667	20	capture
+6553	GRDS	Greedy Desert Reet	30365	7	capture
+6553	ICIM	ICC Immigration Officer Bill	26088	25	capture
+6553	ICTA	Shady Guy	26074	20	capture
+6553	ICTE	ICC Immigration Officer Bill	26088	25	capture
+6553	KLHG	Omni-Med Guard	26139	20	capture
+6553	LDSH	Lady Sheila Black	26137	15	capture
+6553	LEMY	Leonora Marty	26125	10	capture
+6553	LRTH	Lorelei the Bartender	26137	10	capture
+6553	LUSN	Omni-Pol Guard	26090	25	capture
+6553	MJUY	Robotic Guard Dog	17720	13	capture
+6553	MLCE	Malfunctioning Cleaning Robot	297023	1	capture
+6553	MUSN	Marcus Stone	258744	15	capture
+6553	OFTP	Patrick Sun	26092	20	capture
+6553	OIMS	Omni-Med Surgeon	26092	20	capture
+6553	OITA	Omni-Trans Equipment Vendor	250380	40	capture
+6553	OIUR	Omni-AF Private	26151	10	capture
+6553	OMCN	Omni-AF Officer Milne	165186	35	capture
+6553	ONGA	Omni-Pol Guard	26097	20	capture
+6553	ONRP	Marco Spida	26092	10	capture
+6553	RAOH	Dr. Mason	26147	20	capture
+6553	RELS	Rex Larsson	26074	15	capture
+6553	RMGL	Remi Gallois	26084	10	capture
+6553	ROTE	Protester	203740	2	capture
+6553	SAGE	Sarah Greene	295889	20	capture
+6553	SAGO	Stanley Goodman	26084	20	capture
+6553	SOPD	Secondhand Peddler	26090	200	capture
+6553	SPAU	Specialist - Cha-Heru			documented
+6553	SPMF	Shipping Manifest Terminal	279184	25	capture
+6553	SRDO	Surveillance Droid	210238	6	capture
+6553	SWOO	Bodyguard Logan Fixx	247041	100	capture
+6553	TAIL	Tailor	26076	49,122	capture
+6553	UNAF	Kneebreaker Alfonzo Rizzolo	165196	4	capture
+6553	VAHE	Vanguard Henri Zure	40810	10	capture
+6553	VJTN	Barry the Food Vendor	26139	10	capture
+6553	VOEQ	Antonio Stacklund	26088	20	capture
+6553	VRTR	Vernon Godfray	295564	15	capture
+6553	VUHO	Vaughn Hammond	281855	25	capture
+6553	WODO	Wounded Dockworker	296008	1	capture
+6553	ZIXI	Alien Spider - Zix	247728	7-10	capture
+7001	ABGU	Arbiter's Guardian	165196	220	capture
+7001	ARVC	Arbiter Vincenzo Palmiero	26092	220	capture
+7001	ASDM	RALPH	96056	200	capture
+7001	FLIC	Adeline Guerra [Freelancers Inc.]	26155	210	capture
+7001	RPPI	Arbitration Drone	260229	100	capture
+7010	JOFE	Scarlett Dalquist		150	documented
+7010	JOIS	Jozef Swia		150	documented
+7011	AEHN	Agency Handler	285023	150	capture
+7011	AGRC	Automated Agency Receptionist	17649	150	capture
+7011	AUAG	Automated Agency Receptionist	17649	150	capture
+7011	JIAN	Alien Agency Handler	283531	150-150	capture
+7011	SOAE	Senior Agency Handler	26090	220	capture
+7012	AEHA	Agency Handler	285023	150	capture
+7012	AGRE	Agency Receptionist		150	documented
+7013	JHSM	John Smith		150	documented
+7013	NXMV	Rydell		200	documented
+7013	PXDL	Tessa		200	documented
+7013	ZMOF	Macro		200	documented
+7015	ABOR	Abyss Orchid Sprout		200	documented
+7015	CLES	Collected Essence		280	documented
+7015	ESFA	Essence Fragment		250	documented
+7015	JJBJ	Sister Botanicus		300	documented
+8020	AZDA	Azdaja the Joyous		300	documented
+8060	LE75	Monsters Spawned			documented
+9041	BYPZ	Tuxedo - Deluxe Edition	283531	1	capture
+9041	MBBA	Bridal Collection - Tropical Beauty	40816	1	capture
+9041	MDBC	Bridal Collection - Blossoming Love	40816	1	capture
+9041	MDWA	Bridal Collection - Ivory	40816	1	capture
+9041	MDWR	Model wearing a Mankini	26097	1	capture
+9041	MEWI	Model wearing a Thong	26097	1	capture
+9041	MLBC	Bridal Collection - Alabaster	40816	1	capture
+9041	MRBC	Bridal Collection - Verdant Grace	40816	1	capture
+9041	MRBD	Bridal Collection - Floral Delight	40816	1	capture
+9041	NJDI	Ninja Droid Outfit	26139	1	capture
+9041	OSPR	Obsidian Personal Mechanized Vehicle	287194	1	capture
+9041	PABH	Phasefront Banshee - Black	270952	1	capture
+9041	PABN	Phasefront Banshee - Red	270972	1	capture
+9041	PAGH	Phasefront Ghost - White	272366	1	capture
+9041	PASC	Phasefront Spectre - Flames	270891	1	capture
+9041	PAWX	Phasefront Wraith - Desert	269462	1	capture
+9041	PCSE	Phasefront Spectre - Green	270812	1	capture
+9041	PELN	Loungemaster - The Executive	288538	1	capture
+9041	PEW2	Phasefront Wraith - Camo	270726	1	capture
+9041	PFBA	Phasefront Banshee - Cream	270962	1	capture
+9041	PFCM	Phasefront Chimera - Violet	284205	1	capture
+9041	PFGH	Phasefront Ghost - Black	272363	1	capture
+9041	PFSC	Phasefront Spectre - Urban Camo	270896	1	capture
+9041	PFSE	Phasefront Spectre - Black	270879	1	capture
+9041	PFWI	Phasefront Wraith - Grey Camo	270733	1	capture
+9041	PFWX	Phasefront Wraith - White	270773	1	capture
+9041	PHBH	Phasefront Banshee - Yellow	270947	1	capture
+9041	PHBN	Phasefront Banshee - White	270957	1	capture
+9041	PHBS	Phasefront Banshee - Flames	270967	1	capture
+9041	PHCE	Phasefront Chimera - Standard	284204	1	capture
+9041	PHGH	Phasefront Ghost - Green	272361	1	capture
+9041	PHGO	Phasefront Ghost - Camo	272364	1	capture
+9041	PHGS	Phasefront Ghost - Blue	272362	1	capture
+9041	PHPA	Phasefront Phantom - Camo	272357	1	capture
+9041	PHPH	Phasefront Phantom - Grey	272355	1	capture
+9041	PHPN	Phasefront Phantom - Beige	272359	1	capture
+9041	PHSA	Phasefront Salesbot H-91	96056	1	capture
+9041	PHSE	Phasefront Spectre - White	270886	1	capture
+9041	PLMN	Personal Mechanized Vehicle	262429	1	capture
+9041	PNES	Phasefront Kananmuna	296043	1	capture
+9041	PNPM	Phasefront Phantom - Yellow	272360	1	capture
+9041	PNWG	Bridal Collection - Pearl	40816	1	capture
+9041	POOK	Pinnetti Orientation Package	26101	1	capture
+9041	POWX	Phasefront Wraith - Red	270754	1	capture
+9041	PPOE	Pinnetti Orientation Package	26137	1	capture
+9041	PSGH	Phasefront Ghost - Yellow	272365	1	capture
+9041	PSPN	Phasefront Phantom - White	272358	1	capture
+9041	PSPT	Phasefront Phantom - Black	272356	1	capture
+9041	PSSC	Phasefront Spectre - Yellow	270901	1	capture
+9041	PWW4	Phasefront Wraith - Black	270703	1	capture
+9041	TOAL	Toni Akseli	280590	220	capture
+9042	BGSA	Burning Shadow		220-220	documented
+9042	BODY	Bodyguard		220-220	documented
+9042	CSOO	Croaker of Solitude		220	documented
+9042	ICSA	Icy Shadow		220-220	documented
+9042	IEVR	Infernal Vortexoid		220-220	documented
+9042	WLST	Wailing Spirit		220-220	documented
+9061	3W6R	Cultist		230-250	documented
+9061	AFOF	Aegis of Tomorrow	305696	300	game client
+9061	AHTM	Aztur the Immortal	159966	300	capture
+9061	AOTM	Hallowed Acolyte		230-250	documented
+9061	BOTF	Binyacht the Faithful		250	documented
+9061	BWOH	Guardian of the Three		300	documented
+9061	DALG	Deathless Legionnaire	42981	250	capture
+9061	EATE	Seraphic Exarch		230-250	documented
+9061	EEGA	Eternal Guardian	45873	250	capture
+9061	ERGU	Eternal Guardian	45873	250	capture
+9061	ETGR	Eternal Guardian	45873	250	capture
+9061	GATG	Gartua the Gate Guardian		300-300	documented
+9061	LTTM	Lien the Memory-Devourer		300	documented
+9061	NATU	Nematet the Subjugator of Time		300-300	documented
+9061	RNSE	Reanimated Shade		230-250,250	documented
+9061	RVTE	Ruinous Reverend		230-250	documented
+9061	TEKP	The Loremaster		300	documented
+9061	THIM	The Immortal Summoner		300	documented
+9061	TMTF	Faithful Cultist		230-250	documented
+9061	WITM	Turbulent Windcaller		230-250	documented
+9070	ELSH	Eliminator Shiro		285-285	documented
+9070	ENID	Eumenides	203726	300	capture
+9070	EYSH	Empty Shell	203731	250-280	capture
+9070	FDSU	Fragmented Soul	203729	250-280	capture
+9070	IFAA	Infected Attendant	96056	240-270	capture
+9070	INRU	Incomplete Rebuild	203728	250-280	capture
+9070	LSTH	Lost Thought	96193	240-270	capture
+9070	MLPN	Melded Pattern		250-280	documented
+9070	PPTN	Premature Pattern	203727	2	capture
+9070	QEOF	Queen of the Slums		285-285	documented
+9070	RASA	Redundant Scan	204178	250-280	capture
+9070	UOAR	Uncontrollable Anger	96195	240-270	capture
+9070	VIVA	Violent Vagabond	203733	240-270	capture
+9070	WMSI	Workman Striker	203854	240-270	capture
