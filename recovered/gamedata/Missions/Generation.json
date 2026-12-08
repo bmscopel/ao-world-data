@@ -1,0 +1,21 @@
+{
+ "LayoutSelection": "seeded-index",
+ "Level": {
+  "Multiplier": 1,
+  "Minimum": 1,
+  "Maximum": 220,
+  "RandomMinimum": -2,
+  "RandomMaximum": 2,
+  "RandomIsPercent": false
+ },
+ "Health": {
+  "Multiplier": 25,
+  "Minimum": 50,
+  "Maximum": 40000,
+  "RandomMinimum": -10,
+  "RandomMaximum": 10,
+  "RandomIsPercent": true
+ },
+ "PositionTolerance": 2.0,
+ "MinimumGeometryPoints": 3
+}

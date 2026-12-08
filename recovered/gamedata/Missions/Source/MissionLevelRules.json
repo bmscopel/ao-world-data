@@ -1,0 +1,8 @@
+{
+ "LevelCount": 220,
+ "MinimumQuality": 1,
+ "MaximumQuality": 250,
+ "MinimumTokens": 1,
+ "MaximumTokens": 9,
+ "NeutralDifficultyIndex": 5
+}

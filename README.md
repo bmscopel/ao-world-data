@@ -32,6 +32,10 @@ All files are UTF-8, tab-separated, with one header line.
 
 See `quests/README.md`: original start-island quests, recorded NPC dialogue, client mission texts, and 87 rebuilt quests that are **drafts**.
 
+## Recovered
+
+See `recovered/README.md`: NPC dialogue packs, recorded NPC behaviour and server tables that a game-server project once held and later removed.
+
 ## Terms
 
 - **playfield**: the zone id as the game uses it. Ids of 1,000,000 and above are dungeon instances.
