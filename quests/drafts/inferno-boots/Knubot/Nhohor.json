@@ -1,0 +1,212 @@
+{
+ "Npcs": [
+  "@@Q_IB_NPC_NHOHOR@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IB_NHOHOR@@"
+   ],
+   "Say": "boots"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HHB_RING@@"
+   ],
+   "Say": "ring_wait"
+  },
+  {
+   "If": [
+    "quest @@Q_HHB_RING@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "ring_offer"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "show_boots": {
+   "Text": "The Milliner sent me. Here are his scribbles and my skin.",
+   "If": [
+    "HasQuest @@Q_IB_NHOHOR@@"
+   ],
+   "Goto": "trade"
+  },
+  "ask_ring": {
+   "Text": "Can you make anything else?",
+   "If": [
+    "quest @@Q_HHB_RING@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "ring_offer"
+  },
+  "accept_ring": {
+   "Text": "I will bring them.",
+   "If": [
+    "quest @@Q_HHB_RING@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "ring_given"
+  },
+  "show_ring": {
+   "Text": "Here are the fang and the whisker.",
+   "If": [
+    "HasQuest @@Q_HHB_RING@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "boots": {
+   "Text": [
+    "{emote}The shaman squats in the ashes where Tchu fell, sorting little bones.{/emote}",
+    "{delay 1}So the old Yutto's scribbles were true after all. Show them to me, and the skin he made you. I will make it stand the fire."
+   ],
+   "Replies": [
+    "show_boots",
+    "ask_ring"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Put them down where I can see them.",
+    "{opentrade}"
+   ]
+  },
+  "boots_made": {
+   "Text": [
+    "{completequest @@Q_IB_NHOHOR@@}",
+    "{emote}Nhohor runs a hot thumb along the seams of the skin, mutters, and hands it back with a pair of blackened boots.{/emote}",
+    "{delay 2}Keep your skin. The boots and the charm on it will keep the Inferno off your feet."
+   ],
+   "Replies": [
+    "ask_ring"
+   ],
+   "Fail": "not_now"
+  },
+  "ring_offer": {
+   "Text": [
+    "The fire down there is not the worst of it. In Pandemonium it burns the soul.",
+    "{delay 2}Bring me Razor's Fang and Xark's Whisker, from the two dragons of Inferno, and I will make you a ring that holds it back. Be quick; I do not stay long in this world."
+   ],
+   "Replies": [
+    "accept_ring",
+    "decline"
+   ]
+  },
+  "ring_given": {
+   "Text": [
+    "{givequest @@Q_HHB_RING@@}",
+    "The fang and the whisker. Both at once."
+   ]
+  },
+  "ring_wait": {
+   "Text": "Do you have the fang and the whisker?",
+   "Replies": [
+    "show_ring"
+   ]
+  },
+  "ring_made": {
+   "Text": [
+    "{take @@Q_HHB_ITEM_FANG@@ 1}{take @@Q_HHB_ITEM_WHISKER@@ 1}{completequest @@Q_HHB_RING@@}",
+    "{emote}Nhohor grinds the fang and the whisker together and presses the paste into a dull ring.{/emote}",
+    "{delay 2}Hold Hell at bay. That is all it does. It is enough."
+   ],
+   "Fail": "not_now"
+  },
+  "not_now": {
+   "Text": "{emote}Nhohor frowns at the items and pushes them back.{/emote}Not like this."
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "idle": {
+   "Text": "{emote}The shaman does not look up from her bones.{/emote}"
+  }
+ },
+ "Trades": {
+  "boots": {
+   "If": [
+    "HasQuest @@Q_IB_NHOHOR@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IB_ITEM_SCRIBBLES@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IB_ITEM_HRG_GEAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "boots_made"
+  },
+  "ring": {
+   "If": [
+    "HasQuest @@Q_HHB_RING@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HHB_ITEM_FANG@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HHB_ITEM_WHISKER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_made"
+  }
+ },
+ "TradeRefused": "refused"
+}

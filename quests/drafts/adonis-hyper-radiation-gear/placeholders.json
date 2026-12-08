@@ -1,0 +1,42 @@
+{
+ "@@Q_HRG_PARTS@@": {
+  "kind": "quest",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@R_HRG_GEAR@@": {
+  "kind": "reward",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@NPC_HRG_MILLINER@@": {
+  "kind": "npc",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@NPC_HRG_PULCINELLA@@": {
+  "kind": "npc",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@ITEM_HRG_LEET_EYEBALL@@": {
+  "kind": "item",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@ITEM_HRG_LATEX_BASE@@": {
+  "kind": "item",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@ITEM_HRG_LATEX_MASK@@": {
+  "kind": "item",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@ITEM_HRG_RESIN@@": {
+  "kind": "item",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@ITEM_HRG_MEMBRANE@@": {
+  "kind": "item",
+  "quest": "adonis-hyper-radiation-gear"
+ },
+ "@@ITEM_HRG_SHARK_BILE@@": {
+  "kind": "item",
+  "quest": "adonis-hyper-radiation-gear"
+ }
+}

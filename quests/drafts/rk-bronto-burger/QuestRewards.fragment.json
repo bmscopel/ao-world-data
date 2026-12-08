@@ -1,0 +1,33 @@
+{
+ "@@Q_BB_R_MARION_FINAL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 274153,
+      "Name": "Prototype Cyborg Token Board",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BB_R_AMANDA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 25811,
+      "Name": "HQ Health Laboratory",
+      "Ql": 150
+     },
+     {
+      "Id": 25811,
+      "Name": "HQ Health Laboratory",
+      "Ql": 150
+     }
+    ]
+   }
+  ]
+ }
+}

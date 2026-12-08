@@ -1,0 +1,181 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_COURSEY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_DB_FINAL@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_COURSEY@@"
+   ],
+   "Say": "card"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_SCOOP@@"
+   ],
+   "Say": "scoop"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_TAG_RET@@"
+   ],
+   "Say": "tags_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_FINAL@@"
+   ],
+   "Say": "final"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_SCOOP@@ done",
+    "!quest @@Q_DB_TAG_5@@ done",
+    "!HasAnyQuest @@Q_DB_TAG_1@@,@@Q_DB_TAG_2@@,@@Q_DB_TAG_3@@,@@Q_DB_TAG_4@@,@@Q_DB_TAG_5@@"
+   ],
+   "Say": "tag_retry"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "Constad's datacard.",
+   "Goto": "trade"
+  },
+  "retry": {
+   "Text": "The towers reset before I tagged them all.",
+   "If": [
+    "!HasAnyQuest @@Q_DB_TAG_1@@,@@Q_DB_TAG_2@@,@@Q_DB_TAG_3@@,@@Q_DB_TAG_4@@,@@Q_DB_TAG_5@@",
+    "!quest @@Q_DB_TAG_5@@ done"
+   ],
+   "Goto": "tag_again"
+  },
+  "lost_card1": {
+   "Text": "I lost Constad's datacard.",
+   "If": [
+    "HasQuest @@Q_DB_COURSEY@@",
+    "!has @@Q_DB_ITEM_DATACARD_1@@"
+   ],
+   "Goto": "new_card1"
+  },
+  "lost_scoop": {
+   "Text": "I lost the scoop.",
+   "If": [
+    "quest @@Q_DB_SCOOP@@ done",
+    "!quest @@Q_DB_TAG_5@@ done",
+    "!has @@Q_DB_ITEM_SCOOP@@"
+   ],
+   "Goto": "new_scoop"
+  }
+ },
+ "Lines": {
+  "card": {
+   "Text": "You have something from Constad?",
+   "Replies": [
+    "give",
+    "lost_card1"
+   ]
+  },
+  "new_card1": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_DATACARD_1@@ 1}",
+    "Constad sent me a copy. Hand me this one."
+   ],
+   "Fail": "no_room"
+  },
+  "new_scoop": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_SCOOP@@ 1}",
+    "My spare. Look after it."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make room first."
+  },
+  "trade": {
+   "Text": [
+    "Let me have it.",
+    "{opentrade}"
+   ]
+  },
+  "card1_taken": {
+   "Text": [
+    "{take @@Q_DB_ITEM_DATACARD_1@@ 1}",
+    "{completequest @@Q_DB_COURSEY@@}",
+    "This is worse than he thinks. Go back and tell Constad what I said."
+   ],
+   "Fail": "take_failed"
+  },
+  "scoop": {
+   "Text": [
+    "{completequest @@Q_DB_SCOOP@@}",
+    "This scoop reads what their towers transmit. Open a channel to each of the five towers and hand it the scoop. Quickly: each one drifts out of reach soon after."
+   ]
+  },
+  "tag_retry": {
+   "Text": "The towers drifted?",
+   "Replies": [
+    "retry",
+    "lost_scoop"
+   ]
+  },
+  "tag_again": {
+   "Text": [
+    "{givequest @@Q_DB_TAG_1@@}",
+    "From the first one, then."
+   ]
+  },
+  "tags_done": {
+   "Text": [
+    "{completequest @@Q_DB_TAG_RET@@}",
+    "All five readings. I have put them on this card. Constad must see it before anyone moves."
+   ]
+  },
+  "final": {
+   "Text": [
+    "{completequest @@Q_DB_FINAL@@}",
+    "Constad agrees, then. Now we know where they are. This is for you. You earned it."
+   ]
+  },
+  "take_failed": {
+   "Text": "Keep it in your pack and hand me just the card."
+  },
+  "refused": {
+   "Text": "That is not the card."
+  },
+  "all_done": {
+   "Text": "Newland City sleeps a little better. Thank you."
+  },
+  "idle": {
+   "Text": "Peacekeeper business. Move along, please.",
+   "Replies": [
+    "lost_scoop"
+   ]
+  }
+ },
+ "Trades": {
+  "card1": {
+   "If": [
+    "HasQuest @@Q_DB_COURSEY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_DATACARD_1@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "card1_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,89 @@
+{
+ "Recipes": [
+  {
+   "Key": "274654>274655",
+   "Name": "Dull Combined Soul Crystal",
+   "Target": [
+    274655
+   ],
+   "Result": {
+    "LowId": 274723,
+    "HighId": 274723
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "274656>274723",
+   "Name": "Dim Combined Soul Crystal",
+   "Target": [
+    274723
+   ],
+   "Result": {
+    "LowId": 274724,
+    "HighId": 274724
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "274651>274724",
+   "Name": "Sparkling Combined Soul Crystal",
+   "Target": [
+    274724
+   ],
+   "Result": {
+    "LowId": 274725,
+    "HighId": 274725
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "274652>274725",
+   "Name": "Shining Combined Soul Crystal",
+   "Target": [
+    274725
+   ],
+   "Result": {
+    "LowId": 274726,
+    "HighId": 274726
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "274653>274726",
+   "Name": "Awakened Soul Crystal",
+   "Target": [
+    274726
+   ],
+   "Result": {
+    "LowId": 274727,
+    "HighId": 274727
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  }
+ ]
+}

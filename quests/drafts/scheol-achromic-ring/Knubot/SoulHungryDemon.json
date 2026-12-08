@@ -1,0 +1,72 @@
+{
+ "Npcs": [
+  "@@Q_ACH_NPC_SOUL_DEMON@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ACH_BOSS@@"
+   ],
+   "Say": "hungry"
+  },
+  {
+   "Say": "ignore"
+  }
+ ],
+ "Replies": {
+  "feed": {
+   "Text": "I brought you a Soul Globe.",
+   "If": [
+    "HasQuest @@Q_ACH_BOSS@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hungry": {
+   "Text": [
+    "{emote}The demon's eyes follow your hands.{/emote}",
+    "{delay 1}Souls. You carry souls. Give me one."
+   ],
+   "Replies": [
+    "feed"
+   ]
+  },
+  "ignore": {
+   "Text": "{emote}The demon looks through you, hungry for something you do not have.{/emote}"
+  },
+  "trade": {
+   "Text": [
+    "Give.",
+    "{opentrade}"
+   ]
+  },
+  "summon": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_GLOBE@@ 1}",
+    "{emote}The demon swallows the globe whole and howls.{/emote}",
+    "{npcevent 1}"
+   ],
+   "Fail": "refused"
+  },
+  "refused": {
+   "Text": "{emote}The demon hisses.{/emote} Not that. A soul."
+  }
+ },
+ "Trades": {
+  "globe": {
+   "If": [
+    "HasQuest @@Q_ACH_BOSS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_GLOBE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "summon"
+  }
+ },
+ "TradeRefused": "refused"
+}

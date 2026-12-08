@@ -1,0 +1,452 @@
+[
+ {
+  "Hash": "@@Q_BMC_REPORT@@",
+  "Name": "Biomare Quests",
+  "Title": "Deliver the report to Rodriguez",
+  "Description": "Deliver the report to Rodriguez<BR><BR>Investigator Ace Starr wants a report delivered inside the Biomare (Foreman's) on The Longest Road. Take it to Maintenance Worker Rodriguez, Biomare 280x365 (past the '+' room, left, the dead-end room). Keep this mission in your journal, or the chain breaks.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_RODRIGUEZ@@",
+   "SpecItem": "@@Q_BMC_ITEM_REPORT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_CAMERAS@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 258756,
+    "Name": "Systems Monthly",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_BMC_CAMERAS@@",
+  "Name": "Biomare Quests",
+  "Title": "Disable 6 security cameras",
+  "Description": "Disable 6 security cameras<BR><BR>Rodriguez wants the security cameras in the Biomare out of action. Disable six of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@Q_BMC_MOB_CAMERA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_FLOATERS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_FLOATERS@@",
+  "Name": "Biomare Quests",
+  "Title": "Kill 8 Toxic Floaters",
+  "Description": "Kill 8 Toxic Floaters<BR><BR>Rodriguez wants the Toxic Floaters cleared. Kill eight of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 8,
+   "Npc": "@@Q_BMC_MOB_FLOATER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_BLOATERS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_BLOATERS@@",
+  "Name": "Biomare Quests",
+  "Title": "Kill 8 Toxic Bloaters",
+  "Description": "Kill 8 Toxic Bloaters<BR><BR>Now the Toxic Bloaters. Kill eight of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 8,
+   "Npc": "@@Q_BMC_MOB_BLOATER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_PLUMBO@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_PLUMBO@@",
+  "Name": "Biomare Quests",
+  "Title": "Kill Tri Plumbo",
+  "Description": "Kill Tri Plumbo<BR><BR>Last of Rodriguez's jobs: kill Tri Plumbo.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_MOB_PLUMBO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_TASKS_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_TASKS_RET@@",
+  "Name": "Biomare Quests",
+  "Title": "Return to Rodriguez",
+  "Description": "Return to Rodriguez<BR><BR>The cameras, the Floaters, the Bloaters and Tri Plumbo are dealt with. Go back to Maintenance Worker Rodriguez, Biomare 280x365 (past the '+' room, left, the dead-end room).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_PROGRESS@@",
+  "Reward": {
+   "Hash": "@@Q_BMC_R_TASKS@@",
+   "Credits": 0,
+   "Xp": 25000
+  }
+ },
+ {
+  "Hash": "@@Q_BMC_PROGRESS@@",
+  "Name": "Biomare Quests",
+  "Title": "Deliver the Weekly Progress Report to Ace Starr",
+  "Description": "Deliver the Weekly Progress Report to Ace Starr<BR><BR>Rodriguez gave you the Weekly Progress Report and a Security Clearance ID Card Blank. Take the report to Investigator Ace Starr, The Longest Road 1855x1215. In retail this delivery is timed.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_PROGRESS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_JOHNSSON@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_JOHNSSON@@",
+  "Name": "Biomare Quests",
+  "Title": "Kill Maintenance Supervisor Johnsson",
+  "Description": "Kill Maintenance Supervisor Johnsson<BR><BR>Ace Starr wants Maintenance Supervisor Johnsson's encoder. Kill Johnsson in the Biomare. He drops the encoder on the ground, and it lasts only a few minutes.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_MOB_JOHNSSON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_ENCODER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_ENCODER@@",
+  "Name": "Biomare Quests",
+  "Title": "Use the blank card on Johnsson's encoder",
+  "Description": "Use the blank card on Johnsson's encoder<BR><BR>Use the Security Clearance ID Card Blank on Johnsson's encoder before it disappears. It writes an Alpha Clearance onto the card. Damaged Beta cards (security guards and officers) and Damaged Gamma cards (Bodyguards) can then be upgraded with it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_BMC_ITEM_BLANK@@",
+   "WorldItem": "@@Q_BMC_ITEM_ENCODER@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BMC_R_ENCODER@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_BMC_DATACUBE@@",
+  "Name": "Biomare Quests",
+  "Title": "Decrypt Theresa Cameron's datacube",
+  "Description": "Decrypt Theresa Cameron's datacube<BR><BR>Ace Starr gave you an Encryption Key. Escort the analyst Theresa Cameron (hangar, 255x35) to the exit. She leaves an Encrypted Datacube on the floor for a few minutes: use the Encryption Key on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_BMC_ITEM_KEY@@",
+   "WorldItem": "@@Q_BMC_ITEM_CUBE_ENCRYPTED@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_DATACUBE_RET@@",
+  "Reward": {
+   "Hash": "@@Q_BMC_R_DATACUBE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 259247,
+    "Name": "Encryption Key",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_BMC_DATACUBE_RET@@",
+  "Name": "Biomare Quests",
+  "Title": "Bring the Decrypted Datacube to Ace Starr",
+  "Description": "Bring the Decrypted Datacube to Ace Starr<BR><BR>Take the Decrypted Datacube to Investigator Ace Starr, The Longest Road 1855x1215.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_CUBE_DECRYPTED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_CARDIAC@@",
+  "Name": "Biomare Quests",
+  "Title": "Bring Ace Starr a Cardiac Tissue Sample",
+  "Description": "Bring Ace Starr a Cardiac Tissue Sample<BR><BR>Shadow Mutants in the Biomare carry Cardiac Tissue Samples. Bring one to Ace Starr.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_CARDIAC@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 0,
+   "Xp": 75000
+  }
+ },
+ {
+  "Hash": "@@Q_BMC_PULMONARY@@",
+  "Name": "Biomare Quests",
+  "Title": "Bring Ace Starr a Pulmonary Tissue Sample",
+  "Description": "Bring Ace Starr a Pulmonary Tissue Sample<BR><BR>Alpha Bio Constructs in the Biomare carry Pulmonary Tissue Samples. Bring one to Ace Starr.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_PULMONARY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 0,
+   "Xp": 75000
+  }
+ },
+ {
+  "Hash": "@@Q_BMC_LIVER@@",
+  "Name": "Biomare Quests",
+  "Title": "Bring Ace Starr a Liver Tissue Sample",
+  "Description": "Bring Ace Starr a Liver Tissue Sample<BR><BR>Chemical Vindicators in the Biomare carry Liver Tissue Samples. Bring one to Ace Starr.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_LIVER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 0,
+   "Xp": 75000
+  }
+ },
+ {
+  "Hash": "@@Q_BMC_HACK@@",
+  "Name": "Biomare Quests",
+  "Title": "Hack a lab terminal",
+  "Description": "Hack a lab terminal<BR><BR>Use the Secure Terminal Hacking Protocols on the lab terminals in the Biomare until you pull out Sensitive Data (green). Purple Routine Data is a decoy.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_BMC_ITEM_PROTOCOLS@@",
+   "WorldItem": "@@Q_BMC_ITEM_TERMINAL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_HACK_RET@@",
+  "Reward": {
+   "Hash": "@@Q_BMC_R_HACK@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 258767,
+    "Name": "Secure Terminal Hacking Protocols",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_BMC_HACK_RET@@",
+  "Name": "Biomare Quests",
+  "Title": "Bring the Sensitive Data to Ace Starr",
+  "Description": "Bring the Sensitive Data to Ace Starr<BR><BR>Take the Sensitive Data to Investigator Ace Starr, The Longest Road 1855x1215.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_SENSITIVE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BMC_DIRECTOR@@",
+  "Name": "Biomare Quests",
+  "Title": "Kill the Director",
+  "Description": "Kill the Director<BR><BR>Ace Starr wants the Biomare's Director. He is level 80 and guarded by Executive Protectors. Bring a team. Each member who holds this mission takes the Director's Identification Card.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_MOB_DIRECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BMC_DIRECTOR_RET@@",
+  "Reward": {
+   "Hash": "@@Q_BMC_R_DIRECTOR@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_BMC_DIRECTOR_RET@@",
+  "Name": "Biomare Quests",
+  "Title": "Bring the Director's Identification Card to Ace Starr",
+  "Description": "Bring the Director's Identification Card to Ace Starr<BR><BR>Take the Director's Identification Card to Investigator Ace Starr, The Longest Road 1855x1215.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BMC_NPC_ACE@@",
+   "SpecItem": "@@Q_BMC_ITEM_DIRECTOR_CARD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BMC_R_DIRECTOR_RET@@",
+   "Credits": 0,
+   "Xp": 125000
+  }
+ }
+]

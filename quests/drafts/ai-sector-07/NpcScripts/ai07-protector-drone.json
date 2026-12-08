@@ -1,0 +1,35 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-protector-drone",
+ "Params": {
+  "Blast": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 10000
+    },
+    {
+     "CastNano": {
+      "Nano": "$Blast",
+      "Target": "Self",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_PROTECTOR_DRONE@@",
+   "Args": {
+    "Blast": "@@Q_AI07_NANO_PROTECTOR_BLAST@@"
+   }
+  }
+ ]
+}

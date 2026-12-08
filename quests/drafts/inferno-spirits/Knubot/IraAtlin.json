@@ -1,0 +1,43 @@
+{
+ "Npcs": [
+  "@@Q_SPI_NPC_IRA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SPI_IRA@@"
+   ],
+   "Say": "brush_off"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "wait": {
+   "Text": "Wait! One Who Asks The Unasked sent me.",
+   "If": [
+    "HasQuest @@Q_SPI_IRA@@"
+   ],
+   "Goto": "talks"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}He doesn't look at you.{/emote}Busy. Move along."
+  },
+  "brush_off": {
+   "Text": "{emote}He turns his back and starts to walk off.{/emote}I don't talk to strangers about courier business.",
+   "Replies": [
+    "wait"
+   ]
+  },
+  "talks": {
+   "Text": [
+    "{completequest @@Q_SPI_IRA@@}",
+    "{emote}He stops and sighs.{/emote}A Yutto? Fine. You want to read the couriers' discs, you need a decryption algorithm.",
+    "{delay 2}Eddie, in Stret West Bank, can get you one. Ask him what he does. Don't tell him I sent you."
+   ]
+  }
+ }
+}

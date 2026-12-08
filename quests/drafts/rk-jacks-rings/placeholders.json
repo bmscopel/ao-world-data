@@ -1,0 +1,182 @@
+{
+ "@@Q_JR_ADV@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_ADV@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_KUZIO@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_AGE@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_AGE@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_FUROR@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_BUR@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_BUR@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_DESLANDES@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_DOC@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_DOC@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_ROMULUS@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ENF@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_ENF@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_BONZO@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ENG@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_ENG@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_GHERON@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_FIX@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_FIX@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_GRIDMAN@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_MAR@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_MAR@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_IBERRA@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_MET@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_MET@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_ELMER@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NAN@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_NAN@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_ROBIN@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_SOL@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_SOL@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_LEWISON@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_TRA@@": {
+  "kind": "quest",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_R_TRA@@": {
+  "kind": "reward",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_NPC_KLEIN@@": {
+  "kind": "npc",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_HEAD@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_JOSLYN@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_BRIEFCASE@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_DNA@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_GLOVES@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_PET@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_LEG@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_NUCLEUS@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ },
+ "@@Q_JR_ITEM_DOGTAG@@": {
+  "kind": "item",
+  "quest": "rk-jacks-rings"
+ }
+}

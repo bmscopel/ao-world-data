@@ -1,0 +1,56 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-gauntlet-azi",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_AZI_TOWER@@",
+      "Count": 4,
+      "Radius": 12,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_AZI_TOWER@@",
+      "Count": 4,
+      "Radius": 12,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_GAU_MOB_AZI@@"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "@@Q_UMB_MOB_UMBRAL_SPECTRE@@": {
+  "kind": "mob",
+  "quest": "inferno-umbral-spectres"
+ },
+ "@@Q_UMB_MOB_UMBRAL_PHANTASM@@": {
+  "kind": "mob",
+  "quest": "inferno-umbral-spectres"
+ },
+ "@@Q_UMB_NANO_PHANTASM_DEBUFF@@": {
+  "kind": "other",
+  "quest": "inferno-umbral-spectres"
+ },
+ "@@Q_UMB_SPECTRES@@": {
+  "kind": "quest",
+  "quest": "inferno-umbral-spectres"
+ },
+ "@@Q_UMB_PHANTASM@@": {
+  "kind": "quest",
+  "quest": "inferno-umbral-spectres"
+ },
+ "@@Q_UMB_R_WRAPS@@": {
+  "kind": "reward",
+  "quest": "inferno-umbral-spectres"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "@@Q_UBZ_R_NODE19_CARD@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 248175,
+      "Name": "Vanguard Node 19 Access Card",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_NODE19_LOGS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 248772,
+      "Name": "Vanguard Node 19 Logs",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_ANALYZER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 247100,
+      "Name": "Kyr'Ozch Structural Analyzer",
+      "Ql": 100
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_OT_NODE_LOGS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 248773,
+      "Name": "Omni-Tek Node Logs",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_LIBRARY@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 256081,
+      "Name": "Bazzit's Alien Library",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_STOLEN_GOODS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 254099,
+      "Name": "Stolen Goods",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_CLUMP@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 247102,
+      "HighId": 247103,
+      "Name": "Solid Clump of Kyr'Ozch Bio-Material",
+      "Ql": 100
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_UBZ_R_BELT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 254372,
+      "Name": "Overclocked Belt Component Platform",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

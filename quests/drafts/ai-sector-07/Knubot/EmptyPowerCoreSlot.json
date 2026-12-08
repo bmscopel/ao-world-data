@@ -1,0 +1,106 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_CORE_SLOT@@"
+ ],
+ "Openers": [
+  {
+   "Say": "slot"
+  }
+ ],
+ "Replies": {
+  "inspect": {
+   "Text": "Look at the empty slot.",
+   "If": [
+    "!HasQuest @@Q_AI07_CORE@@",
+    "!HasQuest @@Q_AI07_TECH@@"
+   ],
+   "Goto": "inspect"
+  },
+  "join": {
+   "Text": "We are fitting a core. Count me in against whatever wakes up.",
+   "If": [
+    "HasQuest @@Q_AI07_CORE@@"
+   ],
+   "Goto": "join"
+  },
+  "offer": {
+   "Text": "Fit a Power Core.",
+   "Goto": "offer"
+  },
+  "leave": {
+   "Text": "Leave it.",
+   "Goto": "close"
+  }
+ },
+ "Trades": {
+  "core_quest": {
+   "If": [
+    "HasQuest @@Q_AI07_CORE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AI07_ITEM_POWER_CORE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "fit_quest"
+  },
+  "core": {
+   "Items": [
+    {
+     "Hash": "@@Q_AI07_ITEM_POWER_CORE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "fit"
+  }
+ },
+ "Lines": {
+  "slot": {
+   "Text": "{emote}A round socket in the hull, empty, its edges scorched. Cables hang loose around it.{/emote}",
+   "Replies": [
+    "inspect",
+    "join",
+    "offer",
+    "leave"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "{emote}The socket waits for a core.{/emote}",
+    "{opentrade}"
+   ]
+  },
+  "inspect": {
+   "Text": [
+    "{givequest @@Q_AI07_CORE@@}",
+    "{emote}Something big used to sit here. The bosses at the north end of the ship are carrying the pieces of it.{/emote}"
+   ]
+  },
+  "join": {
+   "Text": [
+    "{completequest @@Q_AI07_CORE@@}",
+    "{emote}You brace yourself next to the slot.{/emote}"
+   ]
+  },
+  "fit_quest": {
+   "Text": [
+    "{take @@Q_AI07_ITEM_POWER_CORE@@ 1}{completequest @@Q_AI07_CORE@@}{npcevent 1}",
+    "{emote}The core locks in with a deep hum. Somewhere close, something starts working on the ship.{/emote}"
+   ],
+   "Fail": "no_power"
+  },
+  "fit": {
+   "Text": [
+    "{take @@Q_AI07_ITEM_POWER_CORE@@ 1}{npcevent 1}",
+    "{emote}The core locks in with a deep hum. Somewhere close, something starts working on the ship.{/emote}"
+   ],
+   "Fail": "no_power"
+  },
+  "no_power": {
+   "Text": "{emote}The slot is already lit. It does not take another core.{/emote}"
+  }
+ }
+}

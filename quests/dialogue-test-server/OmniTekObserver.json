@@ -1,0 +1,51 @@
+{
+ "Npc": "Omni-Tek Observer",
+ "Nodes": {
+  "n0": "{emote}The Observer lowers a data pad and studies you for a moment.{/emote}\nCitizen. Omni-Tek takes an interest in everything that comes out of Sector 10.\nEverything. If you have been fighting in there, we should talk.",
+  "n1": "{emote}The Observer glances at what you are carrying and returns to the data pad.{/emote}\n50 field caches, citizen, in your pack and not in a bag. Omni-Tek does not open a supply crate for less."
+ },
+ "Edges": {
+  "n0": {
+   "I have 50 field caches for you.": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Omni-Tek Observer",
+   "NpcType": 50000,
+   "NpcInstance": 9455634,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796606737622,
+   "LastLine": 1796606745964,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The Observer lowers a data pad and studies you for a moment."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nCitizen. Omni-Tek takes an interest in everything that comes out of Sector 10.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Everything. If you have been fighting in there, we should talk."
+    },
+    {
+     "Kind": 2,
+     "Text": "I have 50 field caches for you."
+    },
+    {
+     "Kind": 1,
+     "Text": "The Observer glances at what you are carrying and returns to the data pad."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n50 field caches, citizen, in your pack and not in a bag. Omni-Tek does not open a supply crate for less."
+    }
+   ]
+  }
+ ]
+}

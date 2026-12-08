@@ -1,0 +1,56 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-witch",
+ "Params": {
+  "Malah": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "The focus remembers me. I remember my name."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Malah",
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_NPC_WITCH_FILIO@@",
+   "Args": {
+    "Malah": "@@Q_IB_NPC_MALAH_FILIO@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_NPC_WITCH_FRUCTUM@@",
+   "Args": {
+    "Malah": "@@Q_IB_NPC_MALAH_FRUCTUM@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_NPC_WITCH_FECIT@@",
+   "Args": {
+    "Malah": "@@Q_IB_NPC_MALAH_FECIT@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_NPC_WITCH_FUISSE@@",
+   "Args": {
+    "Malah": "@@Q_IB_NPC_MALAH_FUISSE@@"
+   }
+  }
+ ]
+}

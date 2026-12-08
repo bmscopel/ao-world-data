@@ -1,0 +1,832 @@
+[
+ {
+  "Hash": "@@Q_IND_YUTTO_1@@",
+  "Name": "Meet the Yuttos",
+  "Title": "Find Scouting Panorama",
+  "Description": "Find Scouting Panorama<BR><BR>Laila Saleem, near the Court Temple in Upper Scheol, wants you to meet the Yuttos of Scheol, in the order she gave you. Find Scouting Panorama and target the Yutto.<BR><BR><font color=\"#FFFFFF\">Find Scouting Panorama</font><BR><font color=\"#006699\">Find One Whose Words are Jumbled</font><BR><font color=\"#006699\">Find One Who Will Always Listen</font><BR><font color=\"#006699\">Find Halcyon Creed</font><BR><font color=\"#006699\">Find One Who Fears Corruption</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_SCOUTING_PANORAMA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_YUTTO_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_YUTTO_2@@",
+  "Name": "Meet the Yuttos",
+  "Title": "Find One Whose Words are Jumbled",
+  "Description": "Find One Whose Words are Jumbled<BR><BR>Laila Saleem, near the Court Temple in Upper Scheol, wants you to meet the Yuttos of Scheol, in the order she gave you. Find One Whose Words are Jumbled and target the Yutto.<BR><BR><font color=\"#909090\">Find Scouting Panorama</font><BR><font color=\"#FFFFFF\">Find One Whose Words are Jumbled</font><BR><font color=\"#006699\">Find One Who Will Always Listen</font><BR><font color=\"#006699\">Find Halcyon Creed</font><BR><font color=\"#006699\">Find One Who Fears Corruption</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_JUMBLED@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_YUTTO_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_YUTTO_3@@",
+  "Name": "Meet the Yuttos",
+  "Title": "Find One Who Will Always Listen",
+  "Description": "Find One Who Will Always Listen<BR><BR>Laila Saleem, near the Court Temple in Upper Scheol, wants you to meet the Yuttos of Scheol, in the order she gave you. Find One Who Will Always Listen and target the Yutto.<BR><BR><font color=\"#909090\">Find Scouting Panorama</font><BR><font color=\"#909090\">Find One Whose Words are Jumbled</font><BR><font color=\"#FFFFFF\">Find One Who Will Always Listen</font><BR><font color=\"#006699\">Find Halcyon Creed</font><BR><font color=\"#006699\">Find One Who Fears Corruption</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_ALWAYS_LISTEN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_YUTTO_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_YUTTO_4@@",
+  "Name": "Meet the Yuttos",
+  "Title": "Find Halcyon Creed",
+  "Description": "Find Halcyon Creed<BR><BR>Laila Saleem, near the Court Temple in Upper Scheol, wants you to meet the Yuttos of Scheol, in the order she gave you. Find Halcyon Creed and target the Yutto.<BR><BR><font color=\"#909090\">Find Scouting Panorama</font><BR><font color=\"#909090\">Find One Whose Words are Jumbled</font><BR><font color=\"#909090\">Find One Who Will Always Listen</font><BR><font color=\"#FFFFFF\">Find Halcyon Creed</font><BR><font color=\"#006699\">Find One Who Fears Corruption</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_HALCYON_CREED@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_YUTTO_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_YUTTO_5@@",
+  "Name": "Meet the Yuttos",
+  "Title": "Find One Who Fears Corruption",
+  "Description": "Find One Who Fears Corruption<BR><BR>Laila Saleem, near the Court Temple in Upper Scheol, wants you to meet the Yuttos of Scheol, in the order she gave you. Find One Who Fears Corruption and target the Yutto.<BR><BR><font color=\"#909090\">Find Scouting Panorama</font><BR><font color=\"#909090\">Find One Whose Words are Jumbled</font><BR><font color=\"#909090\">Find One Who Will Always Listen</font><BR><font color=\"#909090\">Find Halcyon Creed</font><BR><font color=\"#FFFFFF\">Find One Who Fears Corruption</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_FEARS_CORRUPTION@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_YUTTO_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_YUTTO_RET@@",
+  "Name": "Meet the Yuttos",
+  "Title": "Return to Laila Saleem",
+  "Description": "Return to Laila Saleem<BR><BR>You have met all five Yuttos. Go back to Laila Saleem near the Court Temple and tell her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_JOBE_1@@",
+  "Name": "Meet the Jobe scientists",
+  "Title": "Find Frank Jobin",
+  "Description": "Find Frank Jobin<BR><BR>Laila Saleem wants you to look in on the Jobe scientists working in Scheol, in the order she gave you. Find Frank Jobin and target the scientist.<BR><BR><font color=\"#FFFFFF\">Find Frank Jobin</font><BR><font color=\"#006699\">Find Dr. Jones</font><BR><font color=\"#006699\">Find Dr. Darnell</font><BR><font color=\"#006699\">Find Dr. Curry</font><BR><font color=\"#006699\">Find Dr. Hestiya</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_FRANK_JOBIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_JOBE_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_JOBE_2@@",
+  "Name": "Meet the Jobe scientists",
+  "Title": "Find Dr. Jones",
+  "Description": "Find Dr. Jones<BR><BR>Laila Saleem wants you to look in on the Jobe scientists working in Scheol, in the order she gave you. Find Dr. Jones and target the scientist.<BR><BR><font color=\"#909090\">Find Frank Jobin</font><BR><font color=\"#FFFFFF\">Find Dr. Jones</font><BR><font color=\"#006699\">Find Dr. Darnell</font><BR><font color=\"#006699\">Find Dr. Curry</font><BR><font color=\"#006699\">Find Dr. Hestiya</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_JONES@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_JOBE_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_JOBE_3@@",
+  "Name": "Meet the Jobe scientists",
+  "Title": "Find Dr. Darnell",
+  "Description": "Find Dr. Darnell<BR><BR>Laila Saleem wants you to look in on the Jobe scientists working in Scheol, in the order she gave you. Find Dr. Darnell and target the scientist.<BR><BR><font color=\"#909090\">Find Frank Jobin</font><BR><font color=\"#909090\">Find Dr. Jones</font><BR><font color=\"#FFFFFF\">Find Dr. Darnell</font><BR><font color=\"#006699\">Find Dr. Curry</font><BR><font color=\"#006699\">Find Dr. Hestiya</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_JOBE_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_JOBE_4@@",
+  "Name": "Meet the Jobe scientists",
+  "Title": "Find Dr. Curry",
+  "Description": "Find Dr. Curry<BR><BR>Laila Saleem wants you to look in on the Jobe scientists working in Scheol, in the order she gave you. Find Dr. Curry and target the scientist.<BR><BR><font color=\"#909090\">Find Frank Jobin</font><BR><font color=\"#909090\">Find Dr. Jones</font><BR><font color=\"#909090\">Find Dr. Darnell</font><BR><font color=\"#FFFFFF\">Find Dr. Curry</font><BR><font color=\"#006699\">Find Dr. Hestiya</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_CURRY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_JOBE_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_JOBE_5@@",
+  "Name": "Meet the Jobe scientists",
+  "Title": "Find Dr. Hestiya",
+  "Description": "Find Dr. Hestiya<BR><BR>Laila Saleem wants you to look in on the Jobe scientists working in Scheol, in the order she gave you. Find Dr. Hestiya and target the scientist. Dr. Hestiya works at 803x616 in Upper Scheol.<BR><BR><font color=\"#909090\">Find Frank Jobin</font><BR><font color=\"#909090\">Find Dr. Jones</font><BR><font color=\"#909090\">Find Dr. Darnell</font><BR><font color=\"#909090\">Find Dr. Curry</font><BR><font color=\"#FFFFFF\">Find Dr. Hestiya</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_JOBE_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_JOBE_RET@@",
+  "Name": "Meet the Jobe scientists",
+  "Title": "Return to Laila Saleem",
+  "Description": "Return to Laila Saleem<BR><BR>You have found all five Jobe scientists. Go back to Laila Saleem near the Court Temple and tell her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_LEET@@",
+  "Name": "Corrupted Shadowleets",
+  "Title": "Kill 9 Corrupted Shadowleets",
+  "Description": "Kill 9 Corrupted Shadowleets<BR><BR>Laila Saleem will write Tessa's receipt once the Corrupted Shadowleets of Scheol are thinned out. They hide until something angers them. Kill nine of them within 3 days.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 9,
+   "Npc": "@@MOB_IND_CORRUPTED_SHADOWLEET@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_LEET_RET@@",
+  "ExpiresAfterHours": 72,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_LEET_RET@@",
+  "Name": "Corrupted Shadowleets",
+  "Title": "Return to Laila Saleem",
+  "Description": "Return to Laila Saleem<BR><BR>You killed nine Corrupted Shadowleets. Go back to Laila Saleem near the Court Temple.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 10000
+  }
+ },
+ {
+  "Hash": "@@Q_IND_RECEIPT@@",
+  "Name": "Courier Letter Receipt",
+  "Title": "Take the receipt to Tessa Stewart",
+  "Description": "Take the receipt to Tessa Stewart<BR><BR>Laila Saleem gave you a receipt for the courier letter. Take it to Tessa Stewart near Giant's Hoof (Upper Scheol 1180x1240) within 10 hours and hand it over.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_TESSA@@",
+   "SpecItem": "@@ITEM_IND_RECEIPT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 10,
+  "Reward": {
+   "Credits": 40000,
+   "Xp": 40000
+  },
+  "StartItems": [
+   {
+    "Id": 263820,
+    "Name": "Courier Letter Receipt",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_LETTER@@",
+  "Name": "Courier Letter",
+  "Title": "Take the letter to Laila Saleem",
+  "Description": "Take the letter to Laila Saleem<BR><BR>Tessa Stewart gave you a letter for Laila Saleem, near the Court Temple (Upper Scheol 830x385). Hand it to her. Tessa also wants Laila's receipt for it.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_LAILA@@",
+   "SpecItem": "@@ITEM_IND_LETTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263819,
+    "Name": "Courier Letter",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_WEB_MOOR@@",
+  "Name": "Weave a web",
+  "Title": "Kill 3 Moor Spiders",
+  "Description": "Kill 3 Moor Spiders<BR><BR>Tessa Stewart wants spider egg sacs, one from each kind of spider, in order. Kill three Moor Spiders.<BR><BR><font color=\"#FFFFFF\">Kill 3 Moor Spiders</font><BR><font color=\"#006699\">Kill 3 Highlands Spiders</font><BR><font color=\"#006699\">Kill 3 Canyon Spiders</font><BR><font color=\"#006699\">Bring the egg sacs to Tessa Stewart</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_IND_MOOR_SPIDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_WEB_HIGHLANDS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_WEB_HIGHLANDS@@",
+  "Name": "Weave a web",
+  "Title": "Kill 3 Highlands Spiders",
+  "Description": "Kill 3 Highlands Spiders<BR><BR>You found a Moor Spider Egg Sac. Now kill three Highlands Spiders.<BR><BR><font color=\"#909090\">Kill 3 Moor Spiders</font><BR><font color=\"#FFFFFF\">Kill 3 Highlands Spiders</font><BR><font color=\"#006699\">Kill 3 Canyon Spiders</font><BR><font color=\"#006699\">Bring the egg sacs to Tessa Stewart</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_IND_HIGHLANDS_SPIDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_WEB_CANYON@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263816,
+    "Name": "Moor Spider Egg Sac",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_WEB_CANYON@@",
+  "Name": "Weave a web",
+  "Title": "Kill 3 Canyon Spiders",
+  "Description": "Kill 3 Canyon Spiders<BR><BR>You found a Highlands Spider Egg Sac. Now kill three Canyon Spiders.<BR><BR><font color=\"#909090\">Kill 3 Moor Spiders</font><BR><font color=\"#909090\">Kill 3 Highlands Spiders</font><BR><font color=\"#FFFFFF\">Kill 3 Canyon Spiders</font><BR><font color=\"#006699\">Bring the egg sacs to Tessa Stewart</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_IND_CANYON_SPIDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_WEB_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263817,
+    "Name": "Highlands Spider Egg Sac",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_WEB_RET@@",
+  "Name": "Weave a web",
+  "Title": "Bring the egg sacs to Tessa Stewart",
+  "Description": "Bring the egg sacs to Tessa Stewart<BR><BR>You have all three egg sacs. Take them to Tessa Stewart near Giant's Hoof and hand them over.<BR><BR><font color=\"#909090\">Kill 3 Moor Spiders</font><BR><font color=\"#909090\">Kill 3 Highlands Spiders</font><BR><font color=\"#909090\">Kill 3 Canyon Spiders</font><BR><font color=\"#FFFFFF\">Bring the egg sacs to Tessa Stewart</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_TESSA@@",
+   "SpecItem": "@@ITEM_IND_EGG_CANYON@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 50000,
+   "Xp": 50000
+  },
+  "StartItems": [
+   {
+    "Id": 263818,
+    "Name": "Canyon Spider Egg Sac",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_WILD_HECKLER@@",
+  "Name": "Locate Wildlife",
+  "Title": "Find a Heckler in the Brink",
+  "Description": "Find a Heckler in the Brink<BR><BR>Dana McCoy, near the Elysium portal (Upper Scheol 1220x110), is mapping the wildlife of the Brink. Find a Heckler there and target it within 7 hours.<BR><BR><font color=\"#FFFFFF\">Find the Heckler</font><BR><font color=\"#006699\">Find the Horror</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_IND_BRINK_HECKLER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_WILD_HORROR@@",
+  "ExpiresAfterHours": 7,
+  "Reward": {
+   "Credits": 5000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_IND_WILD_HORROR@@",
+  "Name": "Locate Wildlife",
+  "Title": "Find a Horror in the Brink",
+  "Description": "Find a Horror in the Brink<BR><BR>Dana McCoy has the Heckler on her map. Last one: find a Horror in the Brink and target it within 7 hours.<BR><BR><font color=\"#909090\">Find the Heckler</font><BR><font color=\"#FFFFFF\">Find the Horror</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_IND_BRINK_HORROR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 7,
+  "Reward": {
+   "Credits": 5000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_IND_CRITTER_BEIT@@",
+  "Name": "Kill them critters",
+  "Title": "Kill 5 Grazing Beits",
+  "Description": "Kill 5 Grazing Beits<BR><BR>Dana McCoy wants some critters culled, one kind at a time. Kill five Grazing Beits within 3 days.<BR><BR><font color=\"#FFFFFF\">Kill 5 Grazing Beits</font><BR><font color=\"#006699\">Kill 5 Boulder Rafters</font><BR><font color=\"#006699\">Kill 5 Kolaana-Kans</font><BR><font color=\"#006699\">Return to Dana McCoy</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_IND_GRAZING_BEIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_CRITTER_RAFTER@@",
+  "ExpiresAfterHours": 72,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_CRITTER_RAFTER@@",
+  "Name": "Kill them critters",
+  "Title": "Kill 5 Boulder Rafters",
+  "Description": "Kill 5 Boulder Rafters<BR><BR>Now kill five Boulder Rafters within 3 days.<BR><BR><font color=\"#909090\">Kill 5 Grazing Beits</font><BR><font color=\"#FFFFFF\">Kill 5 Boulder Rafters</font><BR><font color=\"#006699\">Kill 5 Kolaana-Kans</font><BR><font color=\"#006699\">Return to Dana McCoy</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_IND_BOULDER_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_CRITTER_KAN@@",
+  "ExpiresAfterHours": 72,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_CRITTER_KAN@@",
+  "Name": "Kill them critters",
+  "Title": "Kill 5 Kolaana-Kans",
+  "Description": "Kill 5 Kolaana-Kans<BR><BR>Last kind: kill five Kolaana-Kans within 3 days.<BR><BR><font color=\"#909090\">Kill 5 Grazing Beits</font><BR><font color=\"#909090\">Kill 5 Boulder Rafters</font><BR><font color=\"#FFFFFF\">Kill 5 Kolaana-Kans</font><BR><font color=\"#006699\">Return to Dana McCoy</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_IND_KOLAANA_KAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_CRITTER_RET@@",
+  "ExpiresAfterHours": 72,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_CRITTER_RET@@",
+  "Name": "Kill them critters",
+  "Title": "Return to Dana McCoy",
+  "Description": "Return to Dana McCoy<BR><BR>The critters are culled. Go back to Dana McCoy near the Elysium portal.<BR><BR><font color=\"#909090\">Kill 5 Grazing Beits</font><BR><font color=\"#909090\">Kill 5 Boulder Rafters</font><BR><font color=\"#909090\">Kill 5 Kolaana-Kans</font><BR><font color=\"#FFFFFF\">Return to Dana McCoy</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 15000,
+   "Xp": 15000
+  }
+ },
+ {
+  "Hash": "@@Q_IND_GIFT@@",
+  "Name": "Birthday Gift",
+  "Title": "Bring Karl Berth a necklace set with two gems",
+  "Description": "Bring Karl Berth a necklace set with two gems<BR><BR>Karl Berth, near the portal to Upper Scheol, needs a birthday gift. He gave you an Empty Necklace Fitting. Set a Jet and an Amber of quality 100 or more into it, one after the other, and bring him the finished Necklace Set With Two Gems.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_KARL@@",
+   "SpecItem": "@@ITEM_IND_NECKLACE_TWO_GEMS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263812,
+    "Name": "Empty Necklace Fitting",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_ROCK@@",
+  "Name": "Find Mineral Rich Rock",
+  "Title": "Take a sample of the Mineral Rich Rock",
+  "Description": "Take a sample of the Mineral Rich Rock<BR><BR>Karl Berth gave you a Rock Sampler. Find the Mineral Rich Rock and use the sampler on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_IND_ROCK_SAMPLER@@",
+   "WorldItem": "@@ITEM_IND_MINERAL_ROCK@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_ROCK_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263794,
+    "Name": "Rock Sampler",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_ROCK_RET@@",
+  "Name": "Find Mineral Rich Rock",
+  "Title": "Bring the samples to Karl Berth",
+  "Description": "Bring the samples to Karl Berth<BR><BR>The sampler gave you four Mineral Samples. Take them and the Rock Sampler back to Karl Berth and hand them over.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_KARL@@",
+   "SpecItem": "@@ITEM_IND_MINERAL_SAMPLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 40000,
+   "Xp": 40000
+  },
+  "StartItems": [
+   {
+    "Id": 265478,
+    "Name": "Mineral Sample",
+    "Quality": 1
+   },
+   {
+    "Id": 265478,
+    "Name": "Mineral Sample",
+    "Quality": 1
+   },
+   {
+    "Id": 265478,
+    "Name": "Mineral Sample",
+    "Quality": 1
+   },
+   {
+    "Id": 265478,
+    "Name": "Mineral Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IND_HORROR@@",
+  "Name": "The Stuff of Nightmares",
+  "Title": "Kill 2 Voracious Horrors",
+  "Description": "Kill 2 Voracious Horrors<BR><BR>Blind Bob, at the Incarnator at Upper Scheol 1500x1270, cannot sleep for the Voracious Horrors. Kill two of them within 3 days. Bring friends.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 2,
+   "Npc": "@@MOB_IND_VORACIOUS_HORROR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_HORROR_RET@@",
+  "ExpiresAfterHours": 72,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_HORROR_RET@@",
+  "Name": "The Stuff of Nightmares",
+  "Title": "Return to Blind Bob",
+  "Description": "Return to Blind Bob<BR><BR>Both Voracious Horrors are dead. Tell Blind Bob within 10 hours.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 10,
+  "Reward": {
+   "Credits": 75000,
+   "Xp": 75000
+  }
+ },
+ {
+  "Hash": "@@Q_IND_HAUNTED@@",
+  "Name": "Haunted",
+  "Title": "Kill 7 Pained Spirits",
+  "Description": "Kill 7 Pained Spirits<BR><BR>Blind Bob hears the Pained Spirits around Ergo's cave every night. Kill seven of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 7,
+   "Npc": "@@MOB_IND_PAINED_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IND_HAUNTED_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IND_HAUNTED_RET@@",
+  "Name": "Haunted",
+  "Title": "Return to Blind Bob",
+  "Description": "Return to Blind Bob<BR><BR>Seven Pained Spirits are at rest. Go back to Blind Bob at the Incarnator.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ }
+]

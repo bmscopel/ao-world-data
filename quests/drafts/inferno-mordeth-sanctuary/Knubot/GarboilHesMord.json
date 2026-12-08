@@ -1,0 +1,168 @@
+{
+ "Npcs": [
+  "@@NPC_MSA_GARBOIL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_MSA_ECCL@@,@@Q_MSA_FEED@@,@@Q_MSA_GAWAIN@@,@@Q_MSA_GALAHAD@@"
+   ],
+   "Say": "ritual_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_MSA_GALAHAD@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_MSA_KILL_1@@ done",
+    "quest @@Q_MSA_KILL_2@@ done",
+    "quest @@Q_MSA_KILL_3@@ done",
+    "quest @@Q_MSA_KILL_4@@ done",
+    "quest @@Q_MSA_KILL_5@@ done",
+    "quest @@Q_MSA_KILL_6@@ done",
+    "!quest @@Q_MSA_ECCL@@ done",
+    "!HasQuest @@Q_MSA_ECCL@@"
+   ],
+   "Say": "kills_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_MSA_KILL_1@@,@@Q_MSA_KILL_2@@,@@Q_MSA_KILL_3@@,@@Q_MSA_KILL_4@@,@@Q_MSA_KILL_5@@,@@Q_MSA_KILL_6@@"
+   ],
+   "Say": "kills_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "clan"
+  },
+  {
+   "If": [
+    "has @@ITEM_MSA_GARDEN_KEY@@",
+    "quest @@Q_MSA_KILL_1@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "If": [
+    "!has @@ITEM_MSA_GARDEN_KEY@@"
+   ],
+   "Say": "no_key"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What does the Sanctuary ask of me?",
+   "Goto": "explain"
+  },
+  "accept_targets": {
+   "Text": "Name them.",
+   "If": [
+    "quest @@Q_MSA_KILL_1@@ none"
+   ],
+   "Goto": "targets_given"
+  },
+  "accept_ritual": {
+   "Text": "Tell me about the temple.",
+   "If": [
+    "!quest @@Q_MSA_ECCL@@ done",
+    "!HasQuest @@Q_MSA_ECCL@@"
+   ],
+   "Goto": "ritual_given"
+  },
+  "decline": {
+   "Text": "Not yet.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Garboil Hes Mord looks at the key at your belt.{/emote}",
+    "{delay 2}The garden let you in. The Sanctuary will not, not yet. Galahad's servants stand in the way."
+   ],
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "explain": {
+   "Text": [
+    "Six of them. Three Custodians in the Frontier and two more in Sorrow, and the Acolyte and the Sipius who walk near the Yutto camp.",
+    "{delay 2}Kill all six, in whatever order suits you. Then come back."
+   ],
+   "Replies": [
+    "accept_targets",
+    "decline"
+   ]
+  },
+  "targets_given": {
+   "Text": [
+    "{givequest @@Q_MSA_KILL_1@@}{givequest @@Q_MSA_KILL_2@@}{givequest @@Q_MSA_KILL_3@@}{givequest @@Q_MSA_KILL_4@@}{givequest @@Q_MSA_KILL_5@@}{givequest @@Q_MSA_KILL_6@@}",
+    "Their names are in your journal. Go."
+   ]
+  },
+  "kills_busy": {
+   "Text": "Some of Galahad's servants still breathe. Your journal says which."
+  },
+  "kills_done": {
+   "Text": "All six. Galahad will have felt that. Now he will have to answer himself.",
+   "Replies": [
+    "accept_ritual",
+    "decline"
+   ]
+  },
+  "ritual_given": {
+   "Text": [
+    "{givequest @@Q_MSA_ECCL@@}",
+    "In the north-west Redeemed temple, second floor, the northern room, Venerable Ecclesiast Gal Gil keeps watch. Kill him.",
+    "{delay 2}Ardent Nar Mord will come to his body. Give the Ardent six Insignias of Lord Galahad. He speaks only to the Omni, so a neutral needs a friend, and must stand close.",
+    "{delay 2}Gawain comes at once, but his servants keep coming for a while. Wait until they stop before you strike. Galahad comes after."
+   ]
+  },
+  "ritual_busy": {
+   "Text": "The temple first. Your journal knows the way."
+  },
+  "all_done": {
+   "Text": "You carry the key to Lord Mordeth's Sanctuary. Few have."
+  },
+  "later": {
+   "Text": "Galahad is patient. So am I."
+  },
+  "clan": {
+   "Text": "{emote}Garboil Hes Mord turns away.{/emote}Lord Mordeth's door is not for the Clans."
+  },
+  "no_key": {
+   "Text": "Lord Mordeth's garden key first. Then we will talk about his Sanctuary."
+  },
+  "not_now": {
+   "Text": "Come back when you are stronger. Galahad's servants would only laugh at you."
+  }
+ }
+}

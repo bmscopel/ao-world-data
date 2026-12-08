@@ -1,0 +1,133 @@
+{
+ "Npcs": [
+  "@@Q_BB_NPC_AMANDA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BB_AMANDA_RETURN@@"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BB_TAG_GUNBEETLE@@,@@Q_BB_TAG_PENPOD@@,@@Q_BB_TAG_GOUGER@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BB_AMANDA_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "accept": {
+   "Text": "I'll tag them for you.",
+   "If": [
+    "!quest @@Q_BB_AMANDA_RETURN@@ done",
+    "!HasAnyQuest @@Q_BB_TAG_GUNBEETLE@@,@@Q_BB_TAG_PENPOD@@,@@Q_BB_TAG_GOUGER@@,@@Q_BB_AMANDA_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_marker": {
+   "Text": "I lost the Location Marker.",
+   "If": [
+    "HasAnyQuest @@Q_BB_TAG_GUNBEETLE@@,@@Q_BB_TAG_PENPOD@@,@@Q_BB_TAG_GOUGER@@",
+    "!has @@Q_BB_ITEM_LOCATION_MARKER@@"
+   ],
+   "Goto": "new_marker"
+  }
+ },
+ "Lines": {
+  "not_now": {
+   "Text": "I'm in the middle of my lunch break. Sorry."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Dr. Leon pushes a datapad across the table.{/emote}",
+    "I'm tracking predator movement in Pleasant Meadows. Could you tag three animals for me? In a specific order."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BB_TAG_GUNBEETLE@@}",
+    "Use this Location Marker on a Lacerator Gunbeetle first, then a Penpod Trapper, then a Gouger Scorpoid."
+   ]
+  },
+  "busy": {
+   "Text": "Remember the order: Gunbeetle, Penpod Trapper, Gouger Scorpoid.",
+   "Replies": [
+    "lost_marker"
+   ]
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_BB_AMANDA_RETURN@@}",
+    "The signals are coming in. Wonderful data!",
+    "{delay 2}This is for your trouble."
+   ]
+  },
+  "all_done": {
+   "Text": "Your tags are still transmitting. Thank you."
+  },
+  "later": {
+   "Text": "Of course. Science is patient."
+  },
+  "new_marker": {
+   "Text": [
+    "{spawn @@Q_BB_ITEM_LOCATION_MARKER@@ 1}",
+    "Here's a spare marker. Same order as before."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room first."
+  }
+ }
+}

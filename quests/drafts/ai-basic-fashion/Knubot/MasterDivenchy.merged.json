@@ -1,0 +1,304 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_MASTER_DIVENCHY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_NSU_LICENSE_DIVENCHY@@"
+   ],
+   "Say": "license_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_ANALYZER@@"
+   ],
+   "Say": "analyzer_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_LIGHT_RETURN@@"
+   ],
+   "Say": "bfq_light_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_HEAVY_RETURN@@"
+   ],
+   "Say": "bfq_heavy_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_LIGHT_1@@,@@Q_BFQ_LIGHT_2@@,@@Q_BFQ_LIGHT_3@@,@@Q_BFQ_HEAVY_1@@,@@Q_BFQ_HEAVY_2@@,@@Q_BFQ_HEAVY_3@@,@@Q_BFQ_HEAVY_4@@,@@Q_BFQ_HEAVY_5@@,@@Q_BFQ_HEAVY_6@@"
+   ],
+   "Say": "bfq_scan_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_PAD_RETURN@@"
+   ],
+   "Say": "bfq_pad_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_PAD_EXTRACT@@"
+   ],
+   "Say": "bfq_pad_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_analyzer": {
+   "Text": "I lost the analyzer.",
+   "If": [
+    "HasQuest @@Q_NSU_ANALYZER@@",
+    "!has @@Q_NSU_ITEM_SONIC_ANALYZER@@"
+   ],
+   "Goto": "new_analyzer"
+  },
+  "bfq_ask": {
+   "Text": "I hear you make Basic Fashion.",
+   "Goto": "bfq_menu"
+  },
+  "bfq_light": {
+   "Text": "Light Bio Mesh, please.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_LIGHT_1@@,@@Q_BFQ_LIGHT_2@@,@@Q_BFQ_LIGHT_3@@,@@Q_BFQ_LIGHT_RETURN@@,@@Q_BFQ_HEAVY_1@@,@@Q_BFQ_HEAVY_2@@,@@Q_BFQ_HEAVY_3@@,@@Q_BFQ_HEAVY_4@@,@@Q_BFQ_HEAVY_5@@,@@Q_BFQ_HEAVY_6@@,@@Q_BFQ_HEAVY_RETURN@@",
+    "!has @@Q_BFQ_ITEM_META_SCANNER@@"
+   ],
+   "Goto": "bfq_light_given"
+  },
+  "bfq_light_have": {
+   "Text": "Light Bio Mesh, please. I have a scanner.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_LIGHT_1@@,@@Q_BFQ_LIGHT_2@@,@@Q_BFQ_LIGHT_3@@,@@Q_BFQ_LIGHT_RETURN@@,@@Q_BFQ_HEAVY_1@@,@@Q_BFQ_HEAVY_2@@,@@Q_BFQ_HEAVY_3@@,@@Q_BFQ_HEAVY_4@@,@@Q_BFQ_HEAVY_5@@,@@Q_BFQ_HEAVY_6@@,@@Q_BFQ_HEAVY_RETURN@@",
+    "has @@Q_BFQ_ITEM_META_SCANNER@@"
+   ],
+   "Goto": "bfq_light_given_have"
+  },
+  "bfq_heavy": {
+   "Text": "Heavy Bio Mesh, please.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_LIGHT_1@@,@@Q_BFQ_LIGHT_2@@,@@Q_BFQ_LIGHT_3@@,@@Q_BFQ_LIGHT_RETURN@@,@@Q_BFQ_HEAVY_1@@,@@Q_BFQ_HEAVY_2@@,@@Q_BFQ_HEAVY_3@@,@@Q_BFQ_HEAVY_4@@,@@Q_BFQ_HEAVY_5@@,@@Q_BFQ_HEAVY_6@@,@@Q_BFQ_HEAVY_RETURN@@",
+    "!has @@Q_BFQ_ITEM_META_SCANNER@@"
+   ],
+   "Goto": "bfq_heavy_given"
+  },
+  "bfq_heavy_have": {
+   "Text": "Heavy Bio Mesh, please. I have a scanner.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_LIGHT_1@@,@@Q_BFQ_LIGHT_2@@,@@Q_BFQ_LIGHT_3@@,@@Q_BFQ_LIGHT_RETURN@@,@@Q_BFQ_HEAVY_1@@,@@Q_BFQ_HEAVY_2@@,@@Q_BFQ_HEAVY_3@@,@@Q_BFQ_HEAVY_4@@,@@Q_BFQ_HEAVY_5@@,@@Q_BFQ_HEAVY_6@@,@@Q_BFQ_HEAVY_RETURN@@",
+    "has @@Q_BFQ_ITEM_META_SCANNER@@"
+   ],
+   "Goto": "bfq_heavy_given_have"
+  },
+  "bfq_padding": {
+   "Text": "What about Anti-Perspiring Padding?",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_PAD_EXTRACT@@,@@Q_BFQ_PAD_RETURN@@",
+    "!has @@Q_BFQ_ITEM_EXTRACT@@"
+   ],
+   "Goto": "bfq_pad_given"
+  },
+  "bfq_stale": {
+   "Text": "I have some old extract.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_PAD_EXTRACT@@,@@Q_BFQ_PAD_RETURN@@",
+    "has @@Q_BFQ_ITEM_EXTRACT@@"
+   ],
+   "Goto": "bfq_stale_taken"
+  },
+  "bfq_decline": {
+   "Text": "Maybe later.",
+   "Goto": "bfq_later"
+  },
+  "bfq_lost_scanner": {
+   "Text": "I lost the scanner.",
+   "If": [
+    "HasAnyQuest @@Q_BFQ_LIGHT_1@@,@@Q_BFQ_LIGHT_2@@,@@Q_BFQ_LIGHT_3@@,@@Q_BFQ_HEAVY_1@@,@@Q_BFQ_HEAVY_2@@,@@Q_BFQ_HEAVY_3@@,@@Q_BFQ_HEAVY_4@@,@@Q_BFQ_HEAVY_5@@,@@Q_BFQ_HEAVY_6@@",
+    "!has @@Q_BFQ_ITEM_META_SCANNER@@"
+   ],
+   "Goto": "bfq_new_scanner"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Divenchy bows slightly.{/emote}Welcome, welcome.",
+   "Replies": [
+    "bfq_ask"
+   ]
+  },
+  "license_expected": {
+   "Text": [
+    "My license? And did you bring a burger?",
+    "{opentrade}"
+   ]
+  },
+  "taken": {
+   "Text": [
+    "{completequest @@Q_NSU_LICENSE_DIVENCHY@@}",
+    "Paperwork and lunch, in one trip. Take this torch.",
+    "{delay 2}And this Sonic Analyzer belongs to the Good Time Party Mixer in the city. Return it for me."
+   ]
+  },
+  "analyzer_busy": {
+   "Text": "The analyzer goes to the Good Time Party Mixer, Newland City.",
+   "Replies": [
+    "lost_analyzer"
+   ]
+  },
+  "refused": {
+   "Text": "The license and a Bronto Burger, both, please."
+  },
+  "new_analyzer": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_SONIC_ANALYZER@@ 1}",
+    "Lost? The Mixer lends me two, he'll never notice. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "bfq_menu": {
+   "Text": [
+    "{emote}Divenchy brightens.{/emote}My own process! It starts with Bio Mesh, which I make from the lizards here.",
+    "{delay 2}Light or Heavy? And the padding needs an extract from Herbalist Gerard."
+   ],
+   "Replies": [
+    "bfq_light",
+    "bfq_light_have",
+    "bfq_heavy",
+    "bfq_heavy_have",
+    "bfq_padding",
+    "bfq_stale",
+    "bfq_decline"
+   ]
+  },
+  "bfq_light_given": {
+   "Text": [
+    "{givequest @@Q_BFQ_LIGHT_1@@}",
+    "{spawn @@Q_BFQ_ITEM_META_SCANNER@@ 1}",
+    "Scan an Igruana, then a Mornitor, then an Igruana. In turn, or it won't count. They're south of here."
+   ],
+   "Fail": "no_room"
+  },
+  "bfq_light_given_have": {
+   "Text": [
+    "{givequest @@Q_BFQ_LIGHT_1@@}",
+    "Igruana, Mornitor, Igruana. In turn."
+   ]
+  },
+  "bfq_heavy_given": {
+   "Text": [
+    "{givequest @@Q_BFQ_HEAVY_1@@}",
+    "{spawn @@Q_BFQ_ITEM_META_SCANNER@@ 1}",
+    "Three of each: Igruana, Mornitor, and again, and again. In turn, mind."
+   ],
+   "Fail": "no_room"
+  },
+  "bfq_heavy_given_have": {
+   "Text": [
+    "{givequest @@Q_BFQ_HEAVY_1@@}",
+    "Igruana, Mornitor, three times over. In turn."
+   ]
+  },
+  "bfq_pad_given": {
+   "Text": [
+    "{givequest @@Q_BFQ_PAD_EXTRACT@@}",
+    "Herbalist Gerard, at the Rhino camps, sells Extract of Bodum-Minor. Bring it back to me fast, it spoils."
+   ]
+  },
+  "bfq_stale_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_EXTRACT@@ 1}",
+    "{emote}Divenchy sniffs the jar and winces.{/emote}",
+    "{delay 1}Spoiled. I'll dispose of it. Ask me again for a fresh errand."
+   ],
+   "Fail": "take_failed"
+  },
+  "bfq_later": {
+   "Text": "Fashion waits for no one, but I will."
+  },
+  "bfq_scan_busy": {
+   "Text": "Igruana, then Mornitor, in turn. The scanner does the rest.",
+   "Replies": [
+    "bfq_lost_scanner"
+   ]
+  },
+  "bfq_new_scanner": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_META_SCANNER@@ 1}",
+    "Here's another. They're cheap, the lizards aren't."
+   ],
+   "Fail": "no_room"
+  },
+  "bfq_light_done": {
+   "Text": [
+    "{completequest @@Q_BFQ_LIGHT_RETURN@@}",
+    "Lovely readings. Your Light Bio Mesh."
+   ]
+  },
+  "bfq_heavy_done": {
+   "Text": [
+    "{completequest @@Q_BFQ_HEAVY_RETURN@@}",
+    "Lovely readings. Your Heavy Bio Mesh."
+   ]
+  },
+  "bfq_pad_expected": {
+   "Text": [
+    "The extract? Quickly, quickly.",
+    "{opentrade}"
+   ]
+  },
+  "bfq_pad_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_EXTRACT@@ 1}",
+    "{completequest @@Q_BFQ_PAD_RETURN@@}",
+    "{emote}Divenchy works the extract into a soft pad.{/emote}",
+    "{delay 2}Anti-Perspiring Padding. And your jar back; Gerard charges less if you bring one."
+   ],
+   "Fail": "take_failed"
+  },
+  "bfq_pad_busy": {
+   "Text": "Gerard, at the Rhino camps. Extract of Bodum-Minor."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "license_and_burger": {
+   "If": [
+    "HasQuest @@Q_NSU_LICENSE_DIVENCHY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_VENDOR_LICENSE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_NSU_ITEM_BRONTO_BURGER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "taken"
+  },
+  "bfq_extract": {
+   "If": [
+    "HasQuest @@Q_BFQ_PAD_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_EXTRACT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bfq_pad_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

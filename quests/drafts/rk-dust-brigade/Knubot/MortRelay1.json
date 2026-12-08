@@ -1,0 +1,27 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_RELAY_1@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_CHECK_1@@"
+   ],
+   "Say": "check"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Lines": {
+  "check": {
+   "Text": [
+    "{completequest @@Q_DB_CHECK_1@@}",
+    "{emote}The relay logs your visit: checkpoint 1 of 5.{/emote}"
+   ]
+  },
+  "idle": {
+   "Text": "{emote}The relay blinks, waiting.{/emote}"
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_HERNANDEZ@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_MISSING_HERNANDEZ@@"
+   ],
+   "Say": "missing"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_TALK_HERNANDEZ@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CAGES_RET@@"
+   ],
+   "Say": "cages_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CAGES@@"
+   ],
+   "Say": "cages_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_SOCKET_TOP@@ done",
+    "quest @@Q_LAR_SOCKET_BOTTOM@@ done",
+    "quest @@Q_LAR_CAGES@@ none"
+   ],
+   "Say": "contact"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_ABDUCTEE@@,@@Q_LAR_PLANT_1@@,@@Q_LAR_PLANT_2@@,@@Q_LAR_PLANT_3@@,@@Q_LAR_PLANT_4@@,@@Q_LAR_PLANT_5@@,@@Q_LAR_BASS_TOOL@@,@@Q_LAR_DIPLOMACY_TALK@@,@@Q_LAR_DIPLOMACY_KILL@@,@@Q_LAR_BASS_RET@@"
+   ],
+   "Say": "bass"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_TALK_TATER@@"
+   ],
+   "Say": "tater"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_socket": {
+   "Text": "Here they are.",
+   "Goto": "show_trade"
+  }
+ },
+ "Lines": {
+  "missing": {
+   "Text": [
+    "{completequest @@Q_LAR_MISSING_HERNANDEZ@@}",
+    "Moss? He never checked in with me. I am sorry. Tell his friend I will keep an eye out."
+   ],
+   "Fail": "fail"
+  },
+  "contact": {
+   "Text": "Lindsay said you would come. You have Charlie's notebook and the socket? Trade them to me.",
+   "Replies": [
+    "show_socket"
+   ]
+  },
+  "show_trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "socket_take": {
+   "Text": [
+    "{take @@ITEM_LAR_NOTEBOOK@@ 1}",
+    "{take @@ITEM_LAR_SOCKET_TOP@@ 1}",
+    "{take @@ITEM_LAR_SOCKET_BOTTOM@@ 1}",
+    "{givequest @@Q_LAR_CAGES@@}",
+    "A rejuvenation socket. They grow their soldiers in these.",
+    "{delay 2}I need data from the Ensign - Iian to understand it. Ten of them, each of you. Most stand near the camp, the rest by the Alien Plants."
+   ],
+   "Fail": "fail"
+  },
+  "cages_busy": {
+   "Text": "Ten Ensign - Iian. Near the camp and by the plants."
+  },
+  "cages_done": {
+   "Text": [
+    "{completequest @@Q_LAR_CAGES_RET@@}",
+    "Ten. That is enough to build a trap.",
+    "{delay 2}My assistant, Stockton Bass, has a theory about how they choose who to take. He is on the rock over there."
+   ],
+   "Fail": "fail"
+  },
+  "bass": {
+   "Text": "Stockton is on the rock over there."
+  },
+  "talk": {
+   "Text": [
+    "{completequest @@Q_LAR_TALK_HERNANDEZ@@}",
+    "He will not talk to you? He has always been soft on them.",
+    "{delay 2}Sheri has a plan for their towers. Speak to her again."
+   ],
+   "Fail": "fail"
+  },
+  "tater": {
+   "Text": "Sheri is waiting for you."
+  },
+  "hello": {
+   "Text": "Dr. Hernandez. If you are hurt, the medics are that way. If you are curious, stay."
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "socket": {
+   "If": [
+    "quest @@Q_LAR_SOCKET_TOP@@ done",
+    "quest @@Q_LAR_SOCKET_BOTTOM@@ done",
+    "quest @@Q_LAR_CAGES@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_NOTEBOOK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_LAR_SOCKET_TOP@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_LAR_SOCKET_BOTTOM@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "socket_take"
+  }
+ },
+ "TradeRefused": "refused"
+}

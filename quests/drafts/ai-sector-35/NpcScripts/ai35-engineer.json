@@ -1,0 +1,179 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai35-engineer",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 1800000,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 0
+     }
+    },
+    {
+     "Say": "Towers up!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_NPC_UNICORN_TOWER@@",
+      "Count": 3,
+      "Radius": 12,
+      "Tag": "tower",
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Wait": 20000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_WAVE_ALIEN@@",
+      "Count": 4,
+      "Radius": 30,
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Wait": 30000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_WAVE_ALIEN@@",
+      "Count": 4,
+      "Radius": 30,
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Wait": 30000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_WAVE_ALIEN@@",
+      "Count": 4,
+      "Radius": 30,
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "wave",
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Lt": 12,
+      "Goto": "end"
+     }
+    },
+    {
+     "Say": "That is the last of them. Here come their generals!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_MARSHAL@@",
+      "Offset": [
+       0,
+       0,
+       30
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_SUPPORT@@",
+      "Offset": [
+       6,
+       0,
+       30
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "tower",
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "Say": "Tower down! They are all coming! Get out!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_RUSH_ALIEN@@",
+      "Count": 12,
+      "Radius": 30,
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI35_NPC_FIELD_ENGINEER@@",
+   "Playfield": 4367
+  }
+ ]
+}

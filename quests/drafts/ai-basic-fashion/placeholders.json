@@ -1,0 +1,370 @@
+{
+ "@@Q_BFQ_NPC_PENELOPE@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_GILBERT@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_BARTENDER@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_FRITZ@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_IMELDA@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_MARYANN@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_MAUD@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_BRB@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_SIMON@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_ETHEL@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_MARCIELLO@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_MISA@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_NPC_SUSPECT@@": {
+  "kind": "npc",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MOB_IGRUANA@@": {
+  "kind": "mob",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MOB_MORNITOR@@": {
+  "kind": "mob",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MOB_PINNER@@": {
+  "kind": "mob",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MOB_TINGLER@@": {
+  "kind": "mob",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MOB_TWINGER@@": {
+  "kind": "mob",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MOB_FILTHY_LUCA@@": {
+  "kind": "mob",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_META_SCANNER@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_EXTRACT@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_LETTER@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_GILBERTS_BOOK@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_GILBERTS_NOTE@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_GILBERTS_BOTTLE@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_BLUE_BOOTS@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_ID_FRITZ@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_GIOVANNI_DRINK@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_ID_CHIP@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_SCORPIOD_SCENT@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_MYOFORTIS@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_MARCIELLO_SCANNER@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_SIGNED_CONTRACT@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_ITEM_ID_DISK@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_WORLD_FINGERTIPS_MACHINE@@": {
+  "kind": "item",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_LIGHT_MESH@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_HEAVY_MESH@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_LIGHT_1@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_LIGHT_2@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_LIGHT_3@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_LIGHT_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_1@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_2@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_3@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_4@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_5@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_6@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_HEAVY_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_EXTRACT@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_PADDING@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_PAD_EXTRACT@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_PAD_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_SOLES@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_PEN_LETTER@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_PEN_BOOTS@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_FINGERTIPS@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_GIL_BOOK@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_GIL_BOTTLE@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_GIL_CODE_PEN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_GIL_CODE_MAR@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_GIL_READY@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_GIL_MACHINE@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_CONTRAPTION_FEMALE@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_CONTRAPTION@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_FRITZ_BOOTS@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_FRITZ_ASK@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_FRITZ_DRINK@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_FRITZ_IMELDA@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_FRITZ_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_ID_CHIP@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_VEST@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_CHIP@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_SCAN_1@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_SCAN_2@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_SCAN_3@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_SCAN_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_BRB@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MARY_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_CAPSULES@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_PROTECTOR@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_SIM_ASK@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_SIM_LUCA@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_SIM_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_R_ANALYZER@@": {
+  "kind": "reward",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_CONTRACT@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_START@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_BAR@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_MISA@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_MIXER@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_TAG@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ },
+ "@@Q_BFQ_MAR_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-basic-fashion"
+ }
+}

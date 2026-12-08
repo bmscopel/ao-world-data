@@ -1,0 +1,36 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_AncientContainer_Prophet",
+ "Params": {
+  "Acolyte": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Acolyte",
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@MOB_ANC_PROPHET_UNREDEEMED@@",
+   "Args": {
+    "Acolyte": "@@NPC_ANC_ACOLYTE_UNREDEEMED@@"
+   }
+  },
+  {
+   "Hash": "@@MOB_ANC_PROPHET_REDEEMED@@",
+   "Args": {
+    "Acolyte": "@@NPC_ANC_ACOLYTE_REDEEMED@@"
+   }
+  }
+ ]
+}

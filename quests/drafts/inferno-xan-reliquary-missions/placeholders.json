@@ -1,0 +1,170 @@
+{
+ "@@Q_XRM_NPC_RETAINER@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_PF_INFERNO@@": {
+  "kind": "other",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_ENTRANCE@@": {
+  "kind": "other",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_GUARDIAN_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_WANDER_VORTEXOID@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_WANDER_BURNING_SHADOW@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_WANDER_WAILING_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_WANDER_BOUND_DRYAD@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_WANDER_ICY_SHADOW@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_REDEEMED_EASY@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_REDEEMED_MEDIUM@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_REDEEMED_HARD@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_REDEEMED_A@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_REDEEMED_B@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_REDEEMED_BOSS_A@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_REDEEMED_BOSS_B@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_EASY@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_MEDIUM@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_HARD@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_UNREDEEMED_A@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_UNREDEEMED_B@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_UNREDEEMED_BOSS_A@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_UNREDEEMED_BOSS_B@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_BRINK_EASY@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_BRINK_MEDIUM@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_NPC_PRECEPTS_BRINK_HARD@@": {
+  "kind": "npc",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_BRINK_A@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_BRINK_B@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_BRINK_BOSS_A@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_MOB_BRINK_BOSS_B@@": {
+  "kind": "mob",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_REDEEMED_EASY@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_REDEEMED_MEDIUM@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_REDEEMED_HARD@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_UNREDEEMED_EASY@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_UNREDEEMED_HARD@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_BRINK_EASY@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_BRINK_MEDIUM@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RUN_BRINK_HARD@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RITUAL_EASY@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RITUAL_MEDIUM@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ },
+ "@@Q_XRM_RITUAL_HARD@@": {
+  "kind": "quest",
+  "quest": "inferno-xan-reliquary-missions"
+ }
+}

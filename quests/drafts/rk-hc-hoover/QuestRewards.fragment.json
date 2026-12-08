@@ -1,0 +1,28 @@
+{
+ "@@Q_HCH_R_RECEIPT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 96350,
+      "Name": "Clan Mission Token",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCH_R_NOTE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 202785,
+      "Name": "Augias X-11 Ejector",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

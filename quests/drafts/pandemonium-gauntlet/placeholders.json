@@ -1,0 +1,98 @@
+{
+ "@@Q_GAU_RUN@@": {
+  "kind": "quest",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_AZI@@": {
+  "kind": "quest",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_R_STRAND@@": {
+  "kind": "reward",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NPC_PRESENCE@@": {
+  "kind": "npc",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_VIZARESH@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NPC_WARP@@": {
+  "kind": "npc",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NPC_CONTROLLER@@": {
+  "kind": "npc",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_SRAOSHA@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_GANNAG@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_RASHNU@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_XESHM@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_VAHMAN@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_RASHK@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_ORMAZD@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_ORMAZD_TOWER@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NANO_ORMAZD_STUN@@": {
+  "kind": "other",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_AZI@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_MOB_AZI_TOWER@@": {
+  "kind": "mob",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NPC_STELLA@@": {
+  "kind": "npc",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NPC_ELLIOT@@": {
+  "kind": "npc",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_ITEM_STRAND@@": {
+  "kind": "item",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_NANO_CASCADE@@": {
+  "kind": "other",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_PF_CAINA@@": {
+  "kind": "other",
+  "quest": "pandemonium-gauntlet"
+ },
+ "@@Q_GAU_ENTRANCE_WARP@@": {
+  "kind": "other",
+  "quest": "pandemonium-gauntlet"
+ }
+}

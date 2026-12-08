@@ -1,0 +1,230 @@
+{
+ "@@Q_BS_R_STAR@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244690,
+      "Name": "Star of Fidelity",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244691,
+      "Name": "Star of Equanimity",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244692,
+      "Name": "Star of Ingenuity",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244693,
+      "Name": "Star of Enterprice",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244694,
+      "Name": "Star of Stealth",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244695,
+      "Name": "Star of Freedom",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244696,
+      "Name": "Star of Interchange",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244697,
+      "Name": "Star of Management",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244698,
+      "Name": "Star of Fortitude",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244699,
+      "Name": "Star of Recovery",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244700,
+      "Name": "Star of Ardency",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244701,
+      "Name": "Star of Moral",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244702,
+      "Name": "Star of Faith",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 244703,
+      "Name": "Star of Enticement",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

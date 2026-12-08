@@ -1,0 +1,291 @@
+{
+ "Npcs": [
+  "@@NPC_IND_DR_JONES@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_OLD_BONES@@"
+   ],
+   "Say": "bones"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_SCAN@@"
+   ],
+   "Say": "scan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_NUCLEUS@@"
+   ],
+   "Say": "nucleus"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_BEIT_LIMP@@,@@Q_JS_BEIT@@,@@Q_JS_BEIT_KILL@@"
+   ],
+   "Say": "busy1"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_NUCLEUS_KILL@@"
+   ],
+   "Say": "busy13"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_SCAN@@ done",
+    "!quest @@Q_JS_NUCLEUS_KILL@@ done",
+    "!HasQuest @@Q_JS_NUCLEUS_KILL@@"
+   ],
+   "Say": "nucleus_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_NUCLEUS@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_OLD_BONES@@ done"
+   ],
+   "Say": "elsewhere"
+  },
+  {
+   "If": [
+    "!quest @@Q_JS_BEIT_LIMP@@ done",
+    "!HasQuest @@Q_JS_BEIT_LIMP@@"
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_bones": {
+   "Text": "Here are the Old Beit Bones.",
+   "If": [
+    "HasQuest @@Q_JS_OLD_BONES@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_scan": {
+   "Text": "Dr. Hestiya sent this scan.",
+   "If": [
+    "HasQuest @@Q_JS_SCAN@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_nucleus": {
+   "Text": "Here is the Nucleus of Crusty Eremite.",
+   "If": [
+    "HasQuest @@Q_JS_NUCLEUS@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_nucleus": {
+   "Text": "I'll bring you one.",
+   "If": [
+    "!quest @@Q_JS_NUCLEUS_KILL@@ done",
+    "!HasQuest @@Q_JS_NUCLEUS_KILL@@"
+   ],
+   "Goto": "nucleus_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "what_work": {
+   "Text": "What do you need?",
+   "Goto": "beits"
+  },
+  "accept_beits": {
+   "Text": "I'll find them.",
+   "If": [
+    "!quest @@Q_JS_BEIT_LIMP@@ done",
+    "!HasQuest @@Q_JS_BEIT_LIMP@@"
+   ],
+   "Goto": "beits_given"
+  },
+  "lost_nucleus": {
+   "Text": "I lost the Nucleus of Crusty Eremite.",
+   "If": [
+    "HasQuest @@Q_JS_NUCLEUS@@",
+    "!has @@Q_JS_ITEM_NUCLEUS@@"
+   ],
+   "Goto": "reissue_nucleus"
+  }
+ },
+ "Lines": {
+  "bones": {
+   "Text": "Did you find the old bones in The Plunge?",
+   "Replies": [
+    "give_bones"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "bones_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_OLD_BEIT_BONES@@ 1}",
+    "{completequest @@Q_JS_OLD_BONES@@}",
+    "{emote}Dr. Jones turns the bones under the light.{/emote}",
+    "{delay 2}Older than anything walking out there. Good work. Frank Jobin, in the south, could use someone like you."
+   ],
+   "Fail": "take_failed"
+  },
+  "scan": {
+   "Text": "Is that from Hestiya?",
+   "Replies": [
+    "give_scan"
+   ]
+  },
+  "scan_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_WALL_SCAN@@ 1}",
+    "{completequest @@Q_JS_SCAN@@}",
+    "Wall carvings... so the Yuttos did write it down.",
+    "{delay 2}One more thing, while you are here."
+   ],
+   "Replies": [
+    "accept_nucleus"
+   ],
+   "Fail": "take_failed"
+  },
+  "nucleus": {
+   "Text": "The nucleus?",
+   "Replies": [
+    "give_nucleus",
+    "lost_nucleus"
+   ]
+  },
+  "nucleus_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_NUCLEUS@@ 1}",
+    "{completequest @@Q_JS_NUCLEUS@@}",
+    "Perfect. Frank Jobin has been asking for you again."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy1": {
+   "Text": "The Beits are around here. Find them, then the aggressive ones."
+  },
+  "busy13": {
+   "Text": "The Crusty Eremites are near The Court."
+  },
+  "nucleus_offer": {
+   "Text": "I need a Nucleus of Crusty Eremite. The ones near The Court should do.",
+   "Replies": [
+    "accept_nucleus",
+    "decline"
+   ]
+  },
+  "nucleus_given": {
+   "Text": [
+    "{givequest @@Q_JS_NUCLEUS_KILL@@}",
+    "Thank you."
+   ]
+  },
+  "later": {
+   "Text": "I'll be here, with my bones."
+  },
+  "all_done": {
+   "Text": "Frank Jobin is waiting on you, if he is not already thanking you."
+  },
+  "elsewhere": {
+   "Text": "The others will keep you busy. Come back when Hestiya has news."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Dr. Jones looks up from a tray of bones.{/emote}",
+    "{delay 1}Jobe research. Scheol is full of things nobody has catalogued. Want to help?"
+   ],
+   "Replies": [
+    "what_work",
+    "decline"
+   ]
+  },
+  "beits": {
+   "Text": "Start small. Find me a Limping Beit, then a healthy one, then I will need bones.",
+   "Replies": [
+    "accept_beits",
+    "decline"
+   ]
+  },
+  "beits_given": {
+   "Text": [
+    "{givequest @@Q_JS_BEIT_LIMP@@}",
+    "Target them, don't kill them. Not yet."
+   ]
+  },
+  "fallback": {
+   "Text": "Busy, busy."
+  },
+  "take_failed": {
+   "Text": "{emote}Dr. Jones does not take it.{/emote}Not like that. Keep it in your pack, not in your hands, and try again."
+  },
+  "reissue_nucleus": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_NUCLEUS@@ 1}",
+    "{emote}Dr. Jones finds you another Nucleus of Crusty Eremite.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Make some room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "bones": {
+   "If": [
+    "HasQuest @@Q_JS_OLD_BONES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_OLD_BEIT_BONES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bones_done"
+  },
+  "scan": {
+   "If": [
+    "HasQuest @@Q_JS_SCAN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_WALL_SCAN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "scan_done"
+  },
+  "nucleus": {
+   "If": [
+    "HasQuest @@Q_JS_NUCLEUS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_NUCLEUS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "nucleus_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

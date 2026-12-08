@@ -1,0 +1,251 @@
+[
+ {
+  "Hash": "@@Q_GL_SUMMERS_KILL@@",
+  "Name": "Seasons of the Mind",
+  "Title": "Kill 4 Fissure Hiathlins",
+  "Description": "Kill 4 Fissure Hiathlins<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. Kill 4 Fissure Hiathlins west of the Melting Pot camp, near the large dark machine (about 500 x 1500).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_GL_MOB_FISSURE_HIATHLIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": "@@Q_GL_SUMMERS_NAMED@@",
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_GL_SUMMERS_NAMED@@",
+  "Name": "Seasons of the Mind",
+  "Title": "Kill Hiathlin Ossuz",
+  "Description": "Kill Hiathlin Ossuz<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. The Hiathlin Ossuz guards the essence. It is found west of the Melting Pot camp, near the large dark machine (about 500 x 1500).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GL_MOB_OSSUZ@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": "@@Q_GL_SUMMERS_ESSENCE@@",
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_GL_SUMMERS_ESSENCE@@",
+  "Name": "Seasons of the Mind",
+  "Title": "Give the essence of summers lost to One Who Gives Light",
+  "Description": "Give the essence of summers lost to One Who Gives Light<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. You took the essence of summers lost from the Hiathlin Ossuz. Give it to One Who Gives Light at the Melting Pot.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GL_NPC_GIVES_LIGHT@@",
+   "SpecItem": "@@Q_GL_ITEM_ESSENCE_SUMMERS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_GL_REWARD_SUMMERS@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 259765,
+    "Name": "Essence of summers lost",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GL_WINTERS_KILL@@",
+  "Name": "Winters Past",
+  "Title": "Kill 4 Hiathlins",
+  "Description": "Kill 4 Hiathlins<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. Kill 4 Hiathlins west of the Melting Pot camp, near the large dark machine (about 500 x 1500).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_GL_MOB_HIATHLIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": "@@Q_GL_WINTERS_NAMED@@",
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_GL_WINTERS_NAMED@@",
+  "Name": "Winters Past",
+  "Title": "Kill Athlar",
+  "Description": "Kill Athlar<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. The Athlar guards the essence. It is found west of the Melting Pot camp, near the large dark machine (about 500 x 1500).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GL_MOB_ATHLAR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": "@@Q_GL_WINTERS_ESSENCE@@",
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_GL_WINTERS_ESSENCE@@",
+  "Name": "Winters Past",
+  "Title": "Give the essence of winters past to One Who Gives Light",
+  "Description": "Give the essence of winters past to One Who Gives Light<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. You took the essence of winters past from the Athlar. Give it to One Who Gives Light at the Melting Pot.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GL_NPC_GIVES_LIGHT@@",
+   "SpecItem": "@@Q_GL_ITEM_ESSENCE_WINTERS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_GL_REWARD_WINTERS@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 259766,
+    "Name": "Essence of winters past",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GL_AUTUMNS_KILL@@",
+  "Name": "Autumns Drowned",
+  "Title": "Kill 4 Drowsy Arcorash",
+  "Description": "Kill 4 Drowsy Arcorash<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. Kill 4 Drowsy Arcorash west of the Melting Pot camp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_GL_MOB_DROWSY_ARCORASH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": "@@Q_GL_AUTUMNS_NAMED@@",
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_GL_AUTUMNS_NAMED@@",
+  "Name": "Autumns Drowned",
+  "Title": "Kill Tdecin",
+  "Description": "Kill Tdecin<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. The Tdecin guards the essence. It is found west of the Melting Pot camp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GL_MOB_TDECIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": "@@Q_GL_AUTUMNS_ESSENCE@@",
+  "Reward": {
+   "Credits": 10000,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_GL_AUTUMNS_ESSENCE@@",
+  "Name": "Autumns Drowned",
+  "Title": "Give the essence of autumns drowned to One Who Gives Light",
+  "Description": "Give the essence of autumns drowned to One Who Gives Light<BR><BR>One Who Gives Light, at the Melting Pot, offered to trade a memory for an essence. You took the essence of autumns drowned from the Tdecin. Give it to One Who Gives Light at the Melting Pot.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GL_NPC_GIVES_LIGHT@@",
+   "SpecItem": "@@Q_GL_ITEM_ESSENCE_AUTUMNS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_GL_REWARD_AUTUMNS@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 259768,
+    "Name": "Essence of autumns drowned",
+    "Quality": 1
+   }
+  ]
+ }
+]

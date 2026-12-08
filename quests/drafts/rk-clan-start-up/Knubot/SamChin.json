@@ -1,0 +1,84 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_SAM_CHIN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_CRATE@@"
+   ],
+   "Say": "crate_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_YUMMIES@@"
+   ],
+   "Say": "yummies_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_yummies": {
+   "Text": "I lost the yummies.",
+   "If": [
+    "HasQuest @@Q_CSU_YUMMIES@@",
+    "!has @@Q_CSU_ITEM_LEET_YUMMIES@@"
+   ],
+   "Goto": "new_yummies"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Quiet out here. I like it that way."
+  },
+  "crate_expected": {
+   "Text": [
+    "Ghengis's crate? About time.",
+    "{opentrade}"
+   ]
+  },
+  "crate_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_CRATE@@}",
+    "Still cold. Take this crystal, you earned it.",
+    "{delay 2}And Inventor Bobic ordered these Leet Yummies. He lives west of here."
+   ]
+  },
+  "yummies_busy": {
+   "Text": "The yummies go to Inventor Bobic, west of here.",
+   "Replies": [
+    "lost_yummies"
+   ]
+  },
+  "refused": {
+   "Text": "That's not my crate."
+  },
+  "new_yummies": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_LEET_YUMMIES@@ 1}",
+    "{emote}Sam opens the freezer again.{/emote}I ordered extra. Bobic, west of here."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "crate": {
+   "If": [
+    "HasQuest @@Q_CSU_CRATE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_SUPPLY_CRATE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "crate_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

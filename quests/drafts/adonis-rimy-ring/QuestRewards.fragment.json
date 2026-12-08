@@ -1,0 +1,580 @@
+{
+ "@@Q_RIM_R_DEVICE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234891,
+      "Name": "Palladium Alloy Calibration Device",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_RIM_R_TRACE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234893,
+      "Name": "Calibrated Palladium Alloy Trace Base",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_RIM_R_MARK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236657,
+      "Name": "Mark of the Watcher",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_RIM_R_CHUNKS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234603,
+      "Name": "Chunk of smoking rock",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_RIM_R_RING@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226188,
+      "Name": "Rimy Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226188,
+      "Name": "Rimy Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226188,
+      "Name": "Rimy Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226189,
+      "Name": "Rimy Ring for the Control Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226189,
+      "Name": "Rimy Ring for the Control Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226190,
+      "Name": "Rimy Ring for the Extermination Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226190,
+      "Name": "Rimy Ring for the Extermination Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226192,
+      "Name": "Rimy Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226192,
+      "Name": "Rimy Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226192,
+      "Name": "Rimy Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_RIM_R_SKIP@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226188,
+      "Name": "Rimy Ring for the Artillery Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226188,
+      "Name": "Rimy Ring for the Artillery Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226188,
+      "Name": "Rimy Ring for the Artillery Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226189,
+      "Name": "Rimy Ring for the Control Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226189,
+      "Name": "Rimy Ring for the Control Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226190,
+      "Name": "Rimy Ring for the Extermination Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226190,
+      "Name": "Rimy Ring for the Extermination Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226191,
+      "Name": "Rimy Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226192,
+      "Name": "Rimy Ring for the Support Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226192,
+      "Name": "Rimy Ring for the Support Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226192,
+      "Name": "Rimy Ring for the Support Unit",
+      "Ql": 1
+     },
+     {
+      "Id": 231236,
+      "Name": "Hyper-Radiation Protection Skin and Glasses",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

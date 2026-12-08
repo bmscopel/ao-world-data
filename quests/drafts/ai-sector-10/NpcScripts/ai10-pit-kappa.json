@@ -1,0 +1,29 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai10-pit-kappa",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": 600000,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "keep"
+     }
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "keep"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI10_MOB_KAPPA_BOSS@@"
+  }
+ ]
+}

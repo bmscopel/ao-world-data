@@ -1,0 +1,205 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_SCOTT_FREE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_SHARDS_RET@@"
+   ],
+   "Say": "shards"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_XCO_AMOK_RET@@"
+   ],
+   "Say": "amok_ret"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_XCO_SHARD_1@@,@@Q_XCO_SHARD_2@@,@@Q_XCO_SHARD_3@@,@@Q_XCO_AMOK@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "!quest @@Q_XCO_SHARD_1@@ done",
+    "!HasQuest @@Q_XCO_SHARD_1@@"
+   ],
+   "Any": [
+    "quest @@Q_XCO_CUSTODIAN_RET@@ done"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_AMOK_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_shards": {
+   "Text": "Green, peach and purple.",
+   "If": [
+    "HasQuest @@Q_XCO_SHARDS_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_offer": {
+   "Text": "I'll get them.",
+   "If": [
+    "!quest @@Q_XCO_SHARD_1@@ done",
+    "!HasQuest @@Q_XCO_SHARD_1@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_shard_green": {
+   "Text": "I lost the green shard.",
+   "If": [
+    "HasAnyQuest @@Q_XCO_SHARD_2@@,@@Q_XCO_SHARD_3@@,@@Q_XCO_SHARDS_RET@@",
+    "!has @@Q_XCO_ITEM_SHARD_GREEN@@"
+   ],
+   "Goto": "reissue_shard_green"
+  },
+  "lost_shard_peach": {
+   "Text": "I lost the peach shard.",
+   "If": [
+    "HasAnyQuest @@Q_XCO_SHARD_3@@,@@Q_XCO_SHARDS_RET@@",
+    "!has @@Q_XCO_ITEM_SHARD_PEACH@@"
+   ],
+   "Goto": "reissue_shard_peach"
+  },
+  "lost_shard_purple": {
+   "Text": "I lost the purple shard.",
+   "If": [
+    "HasQuest @@Q_XCO_SHARDS_RET@@",
+    "!has @@Q_XCO_ITEM_SHARD_PURPLE@@"
+   ],
+   "Goto": "reissue_shard_purple"
+  }
+ },
+ "Lines": {
+  "shards": {
+   "Text": "Got my shards?",
+   "Replies": [
+    "give_shards",
+    "lost_shard_green",
+    "lost_shard_peach",
+    "lost_shard_purple"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "shards_done": {
+   "Text": [
+    "{take @@Q_XCO_ITEM_SHARD_GREEN@@ 1}",
+    "{take @@Q_XCO_ITEM_SHARD_PEACH@@ 1}",
+    "{take @@Q_XCO_ITEM_SHARD_PURPLE@@ 1}",
+    "{completequest @@Q_XCO_SHARDS_RET@@}",
+    "Perfect. Kanel's third book is yours. Now, Amok Baraton..."
+   ],
+   "Fail": "take_failed"
+  },
+  "amok_ret": {
+   "Text": [
+    "{completequest @@Q_XCO_AMOK_RET@@}",
+    "Baraton's gone? Then here's the fourth book. Dr. Koumas, at The Dig, could use you."
+   ]
+  },
+  "busy": {
+   "Text": "Scintillated Spirits, just north. And then Amok Baraton.",
+   "Replies": [
+    "lost_shard_green",
+    "lost_shard_peach"
+   ]
+  },
+  "offer": {
+   "Text": "Kanel's story, eh? I can help, but the spirits north of here have something of mine. Three shards: green, peach, purple.",
+   "Replies": [
+    "accept_offer",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_XCO_SHARD_1@@}",
+    "Each of you needs your own."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "Koumas is at The Dig. Tell him Scott sent you."
+  },
+  "fallback": {
+   "Text": "Free as a bird. What do you want?"
+  },
+  "take_failed": {
+   "Text": "{emote}It is handed back to you.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_shard_green": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_SHARD_GREEN@@ 1}",
+    "Lucky for you, the spirits shed more than one. Here."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "Make room in your pack first, then ask me again."
+  },
+  "reissue_shard_peach": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_SHARD_PEACH@@ 1}",
+    "Lucky for you, the spirits shed more than one. Here."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_shard_purple": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_SHARD_PURPLE@@ 1}",
+    "Lucky for you, the spirits shed more than one. Here."
+   ],
+   "Fail": "reissue_failed"
+  }
+ },
+ "Trades": {
+  "shards": {
+   "If": [
+    "HasQuest @@Q_XCO_SHARDS_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_XCO_ITEM_SHARD_GREEN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_XCO_ITEM_SHARD_PEACH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_XCO_ITEM_SHARD_PURPLE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "shards_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

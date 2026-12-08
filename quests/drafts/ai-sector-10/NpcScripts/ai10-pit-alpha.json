@@ -1,0 +1,72 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai10-pit-alpha",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": 600000,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "keep"
+     }
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "keep"
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    20000,
+    30000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI10_MOB_DEFENSE_SYSTEM@@",
+         "Count": 2,
+         "Radius": 12,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI10_MOB_PIT_LARVA@@",
+         "Count": 4,
+         "Radius": 6,
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI10_MOB_ALPHA_BOSS@@"
+  }
+ ]
+}

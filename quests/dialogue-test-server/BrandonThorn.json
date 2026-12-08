@@ -1,0 +1,352 @@
+{
+ "Npc": "Brandon Thorn",
+ "Nodes": {
+  "n0": "Welcome ashore, my friend. Lucky thing the shuttle landed in the water, huh?\n\\nAnyway, I'm Brandon Thorn, I'm a paramedic here at the ICC Shuttleport. I can provide you with the standard issue gear for all newcomers to Rubi-Ka. Because I use nanobots to assemble the equipment straight into your inventory.\n{emote}You can open your inventory by pressing 'i' or using the inventory icon on your gui.{/emote}\n\\nI hope you feel good enough to start working, we need all the help we can get here!\n\\nAre you ready?",
+  "n1": "Well, first have a look around, and see whether you can find one of each of the four species living around where we stand now, then return to me.\n\\n\n{emote}You got a new mission. To look at the mission, open the mission window which can be done by either using the menu on the bottom right side of the screen, or by pressing CTRL+4.{/emote}\n{emote}Left click the mission to see the details.{/emote}",
+  "n2": "Hello there, how may I help you?",
+  "n3": "Your skills define what you can do, and how good you are at it. Items require different skills to use or equip. The nano programs you will need have skill requirements for uploading and executing them, and many actions demand a certain amount in a specific skill or two to have any chance of succeeding. As you get more experienced on Rubi-Ka you get more improvement points to spend on your skills.\n\\n\n{emote}Improvement points are granted every time you level. You can access your skill view to learn more from the left hand menu or by pressing 'U'.{/emote}",
+  "n4": "So, how did it go?",
+  "n5": "Great!\n\\nNormally we would use a holo chamber simulation to test your reflexes and get you used to the standard equipment, but since this isn't possible at the moment, I will have to ask you to fight some of the local wildlife to prove your fitness, I hope that's all right.",
+  "n6": "Good.\nWhat you should do is kill one of each of the four creatures you located. Check your equipment and skills before starting out. It will make handling the local wildlife a lot easier.",
+  "n7": "Well done.\n\\nNow, this belt I have here is something I have found, not quite sure if it is of any use, but take it to Equipment Vendor Antonio Stacklund and he'll help identify it for you.\nHe has a few items for sale that you might be interested in too.\n\\nOh, and if you have any sizable monster parts, I would be interested in getting a few...",
+  "n8": "Hello there, are you ready to help me?",
+  "n9": "I can make some simple first aid kits from the blood plasma extracted from those monster parts. Those will help a lot on treating the wounded from the crash.  If you bring me 3 monster parts, I'll give you a stack of first aid kits. I'm sure those will come in handy while you're on this island."
+ },
+ "Edges": {
+  "n0": {
+   "Yes!": "n1"
+  },
+  "n2": {
+   "Can you explain the skill system to me?": "n3"
+  },
+  "n4": {
+   "I found all the creatures.": "n5",
+   "I killed one of each of the animals now.": "n7"
+  },
+  "n5": {
+   "Sure. No problem.": "n6"
+  },
+  "n8": {
+   "Yes!": "n1"
+  },
+  "n7": {
+   "Monster parts?": "n9"
+  }
+ },
+ "Starts": {
+  "n0": 2,
+  "n2": 1,
+  "n4": 4,
+  "n8": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1000059,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795114931664,
+   "LastLine": 1795114969416,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\n\nWelcome ashore, my friend. Lucky thing the shuttle landed in the water, huh?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnyway, I'm Brandon Thorn, I'm a paramedic here at the ICC Shuttleport. I can provide you with the standard issue gear for all newcomers to Rubi-Ka. Because I use nanobots to assemble the equipment straight into your inventory. "
+    },
+    {
+     "Kind": 1,
+     "Text": "You can open your inventory by pressing 'i' or using the inventory icon on your gui."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI hope you feel good enough to start working, we need all the help we can get here!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAre you ready?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWell, first have a look around, and see whether you can find one of each of the four species living around where we stand now, then return to me.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You got a new mission. To look at the mission, open the mission window which can be done by either using the menu on the bottom right side of the screen, or by pressing CTRL+4. "
+    },
+    {
+     "Kind": 1,
+     "Text": "\nLeft click the mission to see the details."
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1000094,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795120647162,
+   "LastLine": 1795120656392,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there, how may I help you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Can you explain the skill system to me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Your skills define what you can do, and how good you are at it. Items require different skills to use or equip. The nano programs you will need have skill requirements for uploading and executing them, and many actions demand a certain amount in a specific skill or two to have any chance of succeeding. As you get more experienced on Rubi-Ka you get more improvement points to spend on your skills.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Improvement points are granted every time you level. You can access your skill view to learn more from the left hand menu or by pressing 'U'."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1000057,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795379083780,
+   "LastLine": 1795379099505,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nSo, how did it go?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I found all the creatures."
+    },
+    {
+     "Kind": 0,
+     "Text": "Great!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNormally we would use a holo chamber simulation to test your reflexes and get you used to the standard equipment, but since this isn't possible at the moment, I will have to ask you to fight some of the local wildlife to prove your fitness, I hope that's all right. "
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure. No problem."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " \n\n What you should do is kill one of each of the four creatures you located. Check your equipment and skills before starting out. It will make handling the local wildlife a lot easier."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1000057,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795379237312,
+   "LastLine": 1795379241892,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nSo, how did it go?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I killed one of each of the animals now."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well done.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nNow, this belt I have here is something I have found, not quite sure if it is of any use, but take it to Equipment Vendor Antonio Stacklund and he'll help identify it for you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " He has a few items for sale that you might be interested in too.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOh, and if you have any sizable monster parts, I would be interested in getting a few..."
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1097798,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795178745509,
+   "LastLine": 1795178750536,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\n\nWelcome ashore, my friend. Lucky thing the shuttle landed in the water, huh?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnyway, I'm Brandon Thorn, I'm a paramedic here at the ICC Shuttleport. I can provide you with the standard issue gear for all newcomers to Rubi-Ka. Because I use nanobots to assemble the equipment straight into your inventory. "
+    },
+    {
+     "Kind": 1,
+     "Text": "You can open your inventory by pressing 'i' or using the inventory icon on your gui."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI hope you feel good enough to start working, we need all the help we can get here!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAre you ready?"
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1097798,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795178929532,
+   "LastLine": 1795178936574,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there, are you ready to help me?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWell, first have a look around, and see whether you can find one of each of the four species living around where we stand now, then return to me.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You got a new mission. To look at the mission, open the mission window which can be done by either using the menu on the bottom right side of the screen, or by pressing CTRL+4. "
+    },
+    {
+     "Kind": 1,
+     "Text": "\nLeft click the mission to see the details."
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1097798,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795179063983,
+   "LastLine": 1795179076931,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nSo, how did it go?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I found all the creatures."
+    },
+    {
+     "Kind": 0,
+     "Text": "Great!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNormally we would use a holo chamber simulation to test your reflexes and get you used to the standard equipment, but since this isn't possible at the moment, I will have to ask you to fight some of the local wildlife to prove your fitness, I hope that's all right. "
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure. No problem."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " \n\n What you should do is kill one of each of the four creatures you located. Check your equipment and skills before starting out. It will make handling the local wildlife a lot easier."
+    }
+   ]
+  },
+  {
+   "Npc": "Brandon Thorn",
+   "NpcType": 50000,
+   "NpcInstance": 1097798,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795179261985,
+   "LastLine": 1795179280133,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nSo, how did it go?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I killed one of each of the animals now."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well done.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nNow, this belt I have here is something I have found, not quite sure if it is of any use, but take it to Equipment Vendor Antonio Stacklund and he'll help identify it for you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " He has a few items for sale that you might be interested in too.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOh, and if you have any sizable monster parts, I would be interested in getting a few..."
+    },
+    {
+     "Kind": 2,
+     "Text": "Monster parts?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I can make some simple first aid kits from the blood plasma extracted from those monster parts. Those will help a lot on treating the wounded from the crash.  If you bring me 3 monster parts, I'll give you a stack of first aid kits. I'm sure those will come in handy while you're on this island."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

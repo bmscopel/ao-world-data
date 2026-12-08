@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai13-chittick",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 1800000,
+   "Do": [
+    {
+     "Say": "Lander, this is Chittick. Crater is yours."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI13_MOB_UNICORN_TROOPER@@",
+      "Offset": [
+       0,
+       -10,
+       60
+      ],
+      "Count": 8,
+      "Radius": 10,
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI13_NPC_CHITTICK@@",
+   "Playfield": 4365
+  }
+ ]
+}

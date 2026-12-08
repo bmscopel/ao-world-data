@@ -1,0 +1,50 @@
+{
+ "@@Q_OGK_PATTERN@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_SIPIUS@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_CRAFT@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_EMPATH@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_CLOTH@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_R_KEY@@": {
+  "kind": "reward",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_NPC_OCRA_LUX@@": {
+  "kind": "npc",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_NPC_SIPIUS@@": {
+  "kind": "npc",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_NPC_EMPATH@@": {
+  "kind": "mob",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_ITEM_PATTERN@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_ITEM_NOVICT_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-garden-key"
+ },
+ "@@Q_OGK_ITEM_CLOTH@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-garden-key"
+ }
+}

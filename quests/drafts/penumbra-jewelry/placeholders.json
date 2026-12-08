@@ -1,0 +1,166 @@
+{
+ "@@Q_PJ_JEWELRY@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MISKA_PRED@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MISKA_RAFT@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MISKA_CLAW@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MISKA_RETURN@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ZAVEN@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_BAXTER_SLITHER@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_BAXTER_MOLOKH@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_BAXTER_SCOURGE@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_BAXTER_RETURN@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_JADEN@@": {
+  "kind": "quest",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_MISKA@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_ZAVEN@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_SAMPLE_SLITHER@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_SAMPLE_MOLOKH@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_SAMPLE_SCOURGE@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_BAXTER@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_R_JADEN@@": {
+  "kind": "reward",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_NPC_KAROLIINA@@": {
+  "kind": "npc",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_NPC_MISKA@@": {
+  "kind": "npc",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_NPC_ZAVEN@@": {
+  "kind": "npc",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_NPC_BAXTER@@": {
+  "kind": "npc",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_NPC_JADEN@@": {
+  "kind": "npc",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MOB_ICY_PREDATOR@@": {
+  "kind": "mob",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MOB_FROZEN_RAFTER@@": {
+  "kind": "mob",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MOB_TAIGAN_RAZORCLAW@@": {
+  "kind": "mob",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MOB_JAGGED_SLITHER@@": {
+  "kind": "mob",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MOB_ANTI_MOLOKH@@": {
+  "kind": "mob",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_MOB_NOTUM_SCOURGE@@": {
+  "kind": "mob",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_DEVICE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_SAMPLE_SLITHER@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_SAMPLE_MOLOKH@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_SAMPLE_SCOURGE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_PLATINUM_ORE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_BLUE_LUMINITE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_PREDATOR_HIDE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_CHIMERA_BONE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_BROOCH@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_EARRINGS@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_RING@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ },
+ "@@Q_PJ_ITEM_NECKLACE@@": {
+  "kind": "item",
+  "quest": "penumbra-jewelry"
+ }
+}

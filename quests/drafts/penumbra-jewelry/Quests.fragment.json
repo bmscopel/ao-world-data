@@ -1,0 +1,324 @@
+[
+ {
+  "Hash": "@@Q_PJ_JEWELRY@@",
+  "Name": "Penumbra Jewelry",
+  "Title": "Bring Karoliina Kaski the four pieces of jewelry",
+  "Description": "Bring Karoliina Kaski the four pieces of jewelry<BR><BR>Karoliina Kaski, Lead Jewelry Designer of Nemo Fashions Incorporated, wants four new pieces for her Penumbra line. Four of her contacts in Penumbra make one piece each, if you help them first:<BR><BR>- Miska Verone, south of The Ravine: the Brooch of Penumbra<BR>- Zaven Areyan, east of the Ruins: the Earrings of Penumbra<BR>- Baxter Graves, in Purity: the Ring of Penumbra<BR>- Jaden Next, in Penumbra Forest: the Necklace of Penumbra<BR><BR>Trade all four to Karoliina, north-east of the portal from Adonis.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_NPC_KAROLIINA@@",
+   "SpecItem": "@@Q_PJ_ITEM_NECKLACE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 1900,
+    "Y": 0,
+    "Z": 170
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 25000,
+   "Xp": 250000
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_MISKA_PRED@@",
+  "Name": "Miska's Hunt",
+  "Title": "Kill 3 Icy Predators",
+  "Description": "Kill 3 Icy Predators<BR><BR>Miska Verone wants proof that you can handle the cold before she makes the brooch.<BR><BR><font color=\"#FFFFFF\">Kill 3 Icy Predators</font><BR><font color=\"#006699\">Kill 3 Frozen Rafters</font><BR><font color=\"#006699\">Kill 3 Taigan Razorclaws</font><BR><font color=\"#006699\">Return to Miska Verone</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_PJ_MOB_ICY_PREDATOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 2087,
+    "Y": 0,
+    "Z": 392
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PJ_MISKA_RAFT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PJ_MISKA_RAFT@@",
+  "Name": "Miska's Hunt",
+  "Title": "Kill 3 Frozen Rafters",
+  "Description": "Kill 3 Frozen Rafters<BR><BR>Miska Verone wants proof that you can handle the cold before she makes the brooch.<BR><BR><font color=\"#909090\">Kill 3 Icy Predators</font><BR><font color=\"#FFFFFF\">Kill 3 Frozen Rafters</font><BR><font color=\"#006699\">Kill 3 Taigan Razorclaws</font><BR><font color=\"#006699\">Return to Miska Verone</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_PJ_MOB_FROZEN_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PJ_MISKA_CLAW@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PJ_MISKA_CLAW@@",
+  "Name": "Miska's Hunt",
+  "Title": "Kill 3 Taigan Razorclaws",
+  "Description": "Kill 3 Taigan Razorclaws<BR><BR>Miska Verone wants proof that you can handle the cold before she makes the brooch.<BR><BR><font color=\"#909090\">Kill 3 Icy Predators</font><BR><font color=\"#909090\">Kill 3 Frozen Rafters</font><BR><font color=\"#FFFFFF\">Kill 3 Taigan Razorclaws</font><BR><font color=\"#006699\">Return to Miska Verone</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_PJ_MOB_TAIGAN_RAZORCLAW@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PJ_MISKA_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PJ_MISKA_RETURN@@",
+  "Name": "Return to Miska Verone",
+  "Title": "Return to Miska Verone",
+  "Description": "Return to Miska Verone<BR><BR>You killed the predators, the rafters and the razorclaws. Go back to Miska Verone, south of The Ravine.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 2087,
+    "Y": 0,
+    "Z": 392
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PJ_R_MISKA@@",
+   "Credits": 50000,
+   "Xp": 500000
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_ZAVEN@@",
+  "Name": "Zaven's Materials",
+  "Title": "Bring Zaven Areyan the ore and the luminite",
+  "Description": "Bring Zaven Areyan the ore and the luminite<BR><BR>Zaven Areyan, east of the Ruins, needs two materials for the earrings. The Splintered Spinetooths on the icy platforms carry Notum-Infused Platinum Ore, and the Malah-Extus carry Blue Luminite. Neither drops every time.<BR><BR><font color=\"#FFFFFF\">Bring 1 Notum-Infused Platinum Ore and 1 Blue Luminite to Zaven Areyan</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_NPC_ZAVEN@@",
+   "SpecItem": "@@Q_PJ_ITEM_PLATINUM_ORE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 2588,
+    "Y": 0,
+    "Z": 1883
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PJ_R_ZAVEN@@",
+   "Credits": 50000,
+   "Xp": 500000
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_BAXTER_SLITHER@@",
+  "Name": "Baxter's Samples",
+  "Title": "Take a tissue sample from a Jagged Slither",
+  "Description": "Take a tissue sample from a Jagged Slither<BR><BR>Baxter Graves gave you a Tissue Sample Collection Device. Use it on the creatures he named.<BR><BR><font color=\"#FFFFFF\">Jagged Slither</font><BR><font color=\"#006699\">Anti-Molokh</font><BR><font color=\"#006699\">Notum Scourge</font><BR><font color=\"#006699\">Return the samples and the device to Baxter Graves</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_MOB_JAGGED_SLITHER@@",
+   "SpecItem": "@@Q_PJ_ITEM_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PJ_BAXTER_MOLOKH@@",
+  "Reward": {
+   "Hash": "@@Q_PJ_R_SAMPLE_SLITHER@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_BAXTER_MOLOKH@@",
+  "Name": "Baxter's Samples",
+  "Title": "Take a tissue sample from an Anti-Molokh",
+  "Description": "Take a tissue sample from an Anti-Molokh<BR><BR>Baxter Graves gave you a Tissue Sample Collection Device. Use it on the creatures he named.<BR><BR><font color=\"#909090\">Jagged Slither</font><BR><font color=\"#FFFFFF\">Anti-Molokh</font><BR><font color=\"#006699\">Notum Scourge</font><BR><font color=\"#006699\">Return the samples and the device to Baxter Graves</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_MOB_ANTI_MOLOKH@@",
+   "SpecItem": "@@Q_PJ_ITEM_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PJ_BAXTER_SCOURGE@@",
+  "Reward": {
+   "Hash": "@@Q_PJ_R_SAMPLE_MOLOKH@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_BAXTER_SCOURGE@@",
+  "Name": "Baxter's Samples",
+  "Title": "Take a tissue sample from a Notum Scourge",
+  "Description": "Take a tissue sample from a Notum Scourge<BR><BR>Baxter Graves gave you a Tissue Sample Collection Device. Use it on the creatures he named. If a Notum Scourge does not register, try the ones around 534x1570.<BR><BR><font color=\"#909090\">Jagged Slither</font><BR><font color=\"#909090\">Anti-Molokh</font><BR><font color=\"#FFFFFF\">Notum Scourge</font><BR><font color=\"#006699\">Return the samples and the device to Baxter Graves</font>",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_MOB_NOTUM_SCOURGE@@",
+   "SpecItem": "@@Q_PJ_ITEM_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 534,
+    "Y": 0,
+    "Z": 1570
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PJ_BAXTER_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_PJ_R_SAMPLE_SCOURGE@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_BAXTER_RETURN@@",
+  "Name": "Return to Baxter Graves",
+  "Title": "Return the samples and the device to Baxter Graves",
+  "Description": "Return the samples and the device to Baxter Graves<BR><BR>You have all three tissue samples. Trade them to Baxter Graves in Purity, with the collection device.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_NPC_BAXTER@@",
+   "SpecItem": "@@Q_PJ_ITEM_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 650,
+    "Y": 0,
+    "Z": 1800
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PJ_R_BAXTER@@",
+   "Credits": 50000,
+   "Xp": 500000
+  }
+ },
+ {
+  "Hash": "@@Q_PJ_JADEN@@",
+  "Name": "Jaden's Order",
+  "Title": "Bring Jaden Next the hides and the bones",
+  "Description": "Bring Jaden Next the hides and the bones<BR><BR>Jaden Next, in Penumbra Forest, makes the necklace from hide and bone. Stalking Predators and Chilled Chimeras carry what he needs, but not every time.<BR><BR><font color=\"#FFFFFF\">Bring 2 Stalking Predator Hides and 4 Chilled Chimera Bones to Jaden Next</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PJ_NPC_JADEN@@",
+   "SpecItem": "@@Q_PJ_ITEM_PREDATOR_HIDE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4321,
+    "X": 1450,
+    "Y": 0,
+    "Z": 746
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PJ_R_JADEN@@",
+   "Credits": 50000,
+   "Xp": 500000
+  }
+ }
+]

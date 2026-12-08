@@ -1,0 +1,82 @@
+{
+ "@@Q_OSA_CLOTH@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_FEED@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_REFEED@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_OMEGA@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_LUX_SHOW@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_MACHINERY@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_DEITY@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_EMPATH_BLESS@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_ESSENCE@@": {
+  "kind": "quest",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_R_KEY@@": {
+  "kind": "reward",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_MOB_DOM_DAL@@": {
+  "kind": "mob",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_NPC_ACOLYTE@@": {
+  "kind": "npc",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_MOB_OMEGA_MILLER@@": {
+  "kind": "mob",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_MOB_MILLER_ADD@@": {
+  "kind": "mob",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_NPC_REDEEMED_OCRA@@": {
+  "kind": "npc",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_NPC_UNREDEEMED_ROCH@@": {
+  "kind": "npc",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_ITEM_DEFILED@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_ITEM_BLESSED@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_ITEM_ESSENCE@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-sanctuary"
+ },
+ "@@Q_OSA_ITEM_ANCIENT_MACHINERY@@": {
+  "kind": "item",
+  "quest": "scheol-ocra-sanctuary"
+ }
+}

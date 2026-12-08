@@ -1,0 +1,54 @@
+[
+ {
+  "Hash": "@@Q_DED_TEMPTERUS@@",
+  "Name": "The Mariner's Father: Tempterus",
+  "Title": "Kill 30 Tempterus",
+  "Description": "Kill 30 Tempterus<BR><BR>Professor Dedlock wants 30 Tempterus killed. Hai-Tempterus do not count. They live at Papageno's Paradise, Nascence Frontier (650x1275). The book appears in your inventory with the 30th kill.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 30,
+   "Npc": "@@MOB_DED_TEMPTERUS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DED_BOOK@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_DED_HAI_TEMPTERUS@@",
+  "Name": "The Mariner's Father: Hai-Tempterus",
+  "Title": "Kill 30 Hai-Tempterus",
+  "Description": "Kill 30 Hai-Tempterus<BR><BR>Professor Dedlock wants 30 Hai-Tempterus killed. Tempterus do not count. They live at Papagena's Paradise, Nascence Frontier (950x1270). The book appears in your inventory with the 30th kill.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 30,
+   "Npc": "@@MOB_DED_HAI_TEMPTERUS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DED_BOOK@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

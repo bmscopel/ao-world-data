@@ -1,0 +1,28 @@
+{
+ "@@R_ELMO_KILL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286991,
+      "Name": "Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_ELMO_DEVICE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286991,
+      "Name": "Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

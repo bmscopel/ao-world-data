@@ -1,0 +1,28 @@
+{
+ "@@Q_AI07_R_75K@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 288548,
+      "Name": "Sector 7 Alien Experience Quest Reward",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_AI07_R_20K@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 288547,
+      "Name": "Sector 7 Repeatable Alien Experience Reward",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

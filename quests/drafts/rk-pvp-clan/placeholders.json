@@ -1,0 +1,110 @@
+{
+ "@@Q_PVC_NPC_ELEANOR@@": {
+  "kind": "npc",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_MOB_OMNI_SF@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_MOB_OMNI_SF_SGT@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_MOB_OMNIPOL_GUARD@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_MOB_OMNIPOL_ELITE@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_MOB_LAMBEER@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_MOB_LEE@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_ITEM_CASE_LAMBEER@@": {
+  "kind": "item",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_ITEM_CASE_LEE@@": {
+  "kind": "item",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_PF_OLD_ATHENS@@": {
+  "kind": "other",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_PF_OMNI_ENT@@": {
+  "kind": "other",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_PF_OMNI_HQ@@": {
+  "kind": "other",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_LOCK_ENT@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_LOCK_HQ@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_ENT_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_ENT_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_HQ_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_HQ_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_P1_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_BOSS_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_BOSS_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_CASE_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_CASE_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_R_P1@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_R_BOSS_LOW@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_R_BOSS_HIGH@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-clan"
+ },
+ "@@Q_PVC_R_FINAL@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-clan"
+ }
+}

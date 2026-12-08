@@ -1,0 +1,98 @@
+{
+ "Npcs": [
+  "@@Q_BMC_NPC_RODRIGUEZ@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BMC_TASKS_RET@@"
+   ],
+   "Say": "tasks_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BMC_REPORT@@"
+   ],
+   "Say": "report_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BMC_CAMERAS@@,@@Q_BMC_FLOATERS@@,@@Q_BMC_BLOATERS@@,@@Q_BMC_PLUMBO@@"
+   ],
+   "Say": "tasks_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BMC_TASKS_RET@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_report": {
+   "Text": "Ace Starr sent this report.",
+   "If": [
+    "HasQuest @@Q_BMC_REPORT@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Rodriguez keeps scrubbing a pipe.{/emote}Nothing to see here. Move along."
+  },
+  "report_expected": {
+   "Text": "{emote}He glances at the door, then at you.{/emote}You're from Starr?",
+   "Replies": [
+    "give_report"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Quick, hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not Starr's report."
+  },
+  "report_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_REPORT@@}",
+    "Right. If you want to get further in, I need some work done first.",
+    "{delay 2}Knock out six security cameras, then eight Toxic Floaters, eight Toxic Bloaters, and Tri Plumbo. In that order. Then come back."
+   ]
+  },
+  "tasks_busy": {
+   "Text": "Cameras, Floaters, Bloaters, Tri Plumbo. Keep going."
+  },
+  "tasks_done": {
+   "Text": [
+    "{completequest @@Q_BMC_TASKS_RET@@}",
+    "Nice work. Here's a blank clearance card, you'll need it.",
+    "{delay 2}And take the weekly progress report to Starr. Don't sit on it."
+   ]
+  },
+  "after": {
+   "Text": "Starr has the rest. Don't hang around here, people talk."
+  }
+ },
+ "Trades": {
+  "report": {
+   "If": [
+    "HasQuest @@Q_BMC_REPORT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_REPORT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "report_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

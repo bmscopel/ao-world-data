@@ -1,0 +1,88 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_POINTS_THE_WAY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_FIND_GREETER@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_FIND_GREETER@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "!quest @@Q_XCO_FIND_GREETER@@ done",
+    "!HasQuest @@Q_XCO_FIND_GREETER@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "accept_hello": {
+   "Text": "Where do I find him?",
+   "If": [
+    "!quest @@Q_XCO_FIND_GREETER@@ done",
+    "!HasQuest @@Q_XCO_FIND_GREETER@@"
+   ],
+   "Goto": "hello_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "busy": {
+   "Text": "One Who Greets Wanderers is at 126x129."
+  },
+  "all_done": {
+   "Text": "The way is shown. Walk it."
+  },
+  "hello": {
+   "Text": [
+    "{emote}The Yutto raises one long arm towards the land.{/emote}",
+    "{delay 1}The Xan built here, long before your kind. If you want to know them, start with One Who Greets Wanderers."
+   ],
+   "Replies": [
+    "accept_hello",
+    "decline"
+   ]
+  },
+  "hello_given": {
+   "Text": [
+    "{givequest @@Q_XCO_FIND_GREETER@@}",
+    "126 by 129. He will be glad of the company."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "not_now": {
+   "Text": "Your path does not lead here yet. Come back when you are stronger."
+  }
+ }
+}

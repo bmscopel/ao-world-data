@@ -1,0 +1,42 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-gauntlet-presence",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    61200000,
+    68400000
+   ],
+   "Do": [
+    {
+     "Say": {
+      "Text": "Vizaresh has appeared in Pandemonium. The Gauntlet will be opened soon!",
+      "Type": "Shout"
+     }
+    },
+    {
+     "Wait": 300000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_VIZARESH@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_GAU_NPC_PRESENCE@@"
+  }
+ ]
+}

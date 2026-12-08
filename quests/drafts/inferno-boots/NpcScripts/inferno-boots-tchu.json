@@ -1,0 +1,48 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-tchu",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Say": "Who calls Tchu out of the fire?"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_TCHU_IMP@@",
+      "Count": 10,
+      "Radius": 12,
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": 1800,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_IB_RAID@@",
+      "Radius": 100
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_NPC_NHOHOR@@",
+      "LifetimeSeconds": 1200,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_MOB_TCHU@@"
+  }
+ ]
+}

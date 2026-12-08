@@ -1,0 +1,219 @@
+{
+ "Npcs": [
+  "@@Q_GM_NPC_GIANNA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_GM_RING@@"
+   ],
+   "Say": "gm_ring_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PM_ENVELOPE@@"
+   ],
+   "Say": "pm_envelope_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_GM_FIND@@"
+   ],
+   "Say": "gm_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PM_RING@@"
+   ],
+   "Say": "pm_ring_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_GM_RING@@ done"
+   ],
+   "Say": "gm_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_husband": {
+   "Text": "You look worried. What is wrong?",
+   "If": [
+    "quest @@Q_GM_FIND@@ none"
+   ],
+   "Goto": "gm_story"
+  },
+  "ask_husband_retry": {
+   "Text": "You look worried. What is wrong?",
+   "If": [
+    "!quest @@Q_GM_FIND@@ none",
+    "!quest @@Q_GM_FIND@@ done",
+    "!HasQuest @@Q_GM_FIND@@"
+   ],
+   "Goto": "gm_story"
+  },
+  "accept_find": {
+   "Text": "I'll find him for you.",
+   "If": [
+    "quest @@Q_GM_FIND@@ none"
+   ],
+   "Goto": "gm_given"
+  },
+  "accept_find_retry": {
+   "Text": "I'll find him for you.",
+   "If": [
+    "!quest @@Q_GM_FIND@@ none",
+    "!quest @@Q_GM_FIND@@ done",
+    "!HasQuest @@Q_GM_FIND@@"
+   ],
+   "Goto": "gm_given"
+  },
+  "lost_pm_ring": {
+   "Text": "I lost the ring you gave me for Pietro.",
+   "If": [
+    "HasQuest @@Q_PM_RING@@",
+    "!has @@Q_PM_ITEM_GIANNA_RING@@"
+   ],
+   "Goto": "pm_new_ring"
+  },
+  "decline": {
+   "Text": "I can't help right now.",
+   "Goto": "later"
+  },
+  "give_ring": {
+   "Text": "I found Pietro. He asked me to give you this.",
+   "If": [
+    "HasQuest @@Q_GM_RING@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_envelope": {
+   "Text": "Pietro sent me with an envelope for you.",
+   "If": [
+    "HasQuest @@Q_PM_ENVELOPE@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The woman keeps glancing towards the whom-pahs, as if she expects someone to step out of one.{/emote}",
+    "{delay 1}Oh. Hello."
+   ],
+   "Replies": [
+    "ask_husband",
+    "ask_husband_retry"
+   ]
+  },
+  "gm_story": {
+   "Text": [
+    "It's my husband, Pietro. He went to Aegean for work and I haven't heard a word from him in weeks.",
+    "{delay 2}The last I knew he was somewhere south-east of Rhinoman Village. Could you look for him? Just tell me he is all right."
+   ],
+   "Replies": [
+    "accept_find",
+    "accept_find_retry",
+    "decline"
+   ]
+  },
+  "gm_given": {
+   "Text": [
+    "{givequest @@Q_GM_FIND@@}",
+    "Thank you! Aegean, south-east of Rhinoman Village. Please, tell him I'm waiting."
+   ]
+  },
+  "later": {
+   "Text": "Of course. If you happen to pass through Aegean, though..."
+  },
+  "gm_busy": {
+   "Text": "Any news? He should be in Aegean, south-east of Rhinoman Village."
+  },
+  "gm_ring_expected": {
+   "Text": "{emote}Her eyes go straight to your hands.{/emote}You found him?",
+   "Replies": [
+    "give_ring",
+    "give_envelope",
+    "lost_pm_ring"
+   ]
+  },
+  "pm_envelope_expected": {
+   "Text": "Is that... something from Pietro?",
+   "Replies": [
+    "give_envelope",
+    "give_ring"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not from Pietro."
+  },
+  "gm_ring_taken": {
+   "Text": [
+    "{completequest @@Q_GM_RING@@}",
+    "{emote}She closes her hand around the ring.{/emote}",
+    "{delay 2}His ring. So he's alive, the fool. Thank you. Take this, it's the least I can do."
+   ]
+  },
+  "pm_envelope_taken": {
+   "Text": [
+    "{completequest @@Q_PM_ENVELOPE@@}",
+    "{emote}She reads the letter twice, then slips a ring off her finger.{/emote}",
+    "{delay 2}Give him this, so he knows I haven't forgotten him. And tell him to write more often."
+   ]
+  },
+  "pm_ring_busy": {
+   "Text": "Please take my ring to Pietro. He is in Aegean, by Rhinoman Village.",
+   "Replies": [
+    "lost_pm_ring"
+   ]
+  },
+  "pm_new_ring": {
+   "Text": [
+    "{spawn @@Q_PM_ITEM_GIANNA_RING@@ 1}",
+    "{emote}She stares at you, then opens a small box.{/emote}The spare. Pietro had it made in case I ever lost mine. Please, don't lose this one too."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask me again."
+  },
+  "gm_done": {
+   "Text": "Thank you again for finding Pietro. I sleep better now."
+  }
+ },
+ "Trades": {
+  "pietro_ring": {
+   "If": [
+    "HasQuest @@Q_GM_RING@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_GM_ITEM_PIETRO_RING@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "gm_ring_taken"
+  },
+  "pietro_envelope": {
+   "If": [
+    "HasQuest @@Q_PM_ENVELOPE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PM_ITEM_ENVELOPE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "pm_envelope_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

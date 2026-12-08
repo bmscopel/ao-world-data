@@ -1,0 +1,506 @@
+{
+ "Npcs": [
+  "@@NPC_SU_ABAN_KALD_NUIR@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DSC_259971_RETURN@@",
+    "has @@ITEM_DSC_TALON@@"
+   ],
+   "Say": "dsc_259971_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DSC_259973_RETURN@@",
+    "has @@ITEM_DSC_TONGUE@@"
+   ],
+   "Say": "dsc_259973_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DSC_259975_RETURN@@",
+    "has @@ITEM_DSC_EGG@@"
+   ],
+   "Say": "dsc_259975_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DSC_259976_RETURN@@",
+    "has @@ITEM_DSC_VENOM_SAC@@"
+   ],
+   "Say": "dsc_259976_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DSC_259977_RETURN@@",
+    "has @@ITEM_DSC_SKIN@@"
+   ],
+   "Say": "dsc_259977_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_ABAN_GLOVES_RETURN@@"
+   ],
+   "Say": "gloves_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_ABAN_C1_RETURN@@"
+   ],
+   "Say": "ch1_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_ABAN_C2_RETURN@@"
+   ],
+   "Say": "ch2_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_ABAN_C3_RETURN@@"
+   ],
+   "Say": "ch3_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_ABAN_C4_RETURN@@"
+   ],
+   "Say": "ch4_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_ch1": {
+   "Text": "Tell me about the Mariner's Father.",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_C1_KILL@@",
+    "!quest @@Q_SU_ABAN_C1_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "ch1"
+  },
+  "accept_ch1": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_C1_KILL@@",
+    "!quest @@Q_SU_ABAN_C1_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "ch1_given"
+  },
+  "ask_ch2": {
+   "Text": "Do you have the next chapter for me?",
+   "If": [
+    "quest @@Q_SU_ABAN_C1_RETURN@@ done",
+    "!HasQuest @@Q_SU_ABAN_C2_KILL@@",
+    "!quest @@Q_SU_ABAN_C2_KILL@@ done"
+   ],
+   "Goto": "ch2"
+  },
+  "accept_ch2": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_C2_KILL@@",
+    "!quest @@Q_SU_ABAN_C2_KILL@@ done"
+   ],
+   "Goto": "ch2_given"
+  },
+  "ask_ch3": {
+   "Text": "Do you have the next chapter for me?",
+   "If": [
+    "quest @@Q_SU_ABAN_C2_RETURN@@ done",
+    "!HasQuest @@Q_SU_ABAN_C3_KILL@@",
+    "!quest @@Q_SU_ABAN_C3_KILL@@ done"
+   ],
+   "Goto": "ch3"
+  },
+  "accept_ch3": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_C3_KILL@@",
+    "!quest @@Q_SU_ABAN_C3_KILL@@ done"
+   ],
+   "Goto": "ch3_given"
+  },
+  "ask_ch4": {
+   "Text": "Do you have the next chapter for me?",
+   "If": [
+    "quest @@Q_SU_ABAN_C3_RETURN@@ done",
+    "!HasQuest @@Q_SU_ABAN_C4_KILL@@",
+    "!quest @@Q_SU_ABAN_C4_KILL@@ done"
+   ],
+   "Goto": "ch4"
+  },
+  "accept_ch4": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_C4_KILL@@",
+    "!quest @@Q_SU_ABAN_C4_KILL@@ done"
+   ],
+   "Goto": "ch4_given"
+  },
+  "ask_work": {
+   "Text": "Is there work for me?",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_HATCH@@",
+    "!quest @@Q_SU_ABAN_HATCH@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "work"
+  },
+  "accept_work": {
+   "Text": "I'll do it.",
+   "If": [
+    "!HasQuest @@Q_SU_ABAN_HATCH@@",
+    "!quest @@Q_SU_ABAN_HATCH@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "work_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "dsc_259971": {
+   "Text": "I found a datadisc that mentions Saliwata.",
+   "If": [
+    "has @@ITEM_DSC_259971@@",
+    "!HasQuest @@Q_DSC_259971_KILL@@",
+    "!quest @@Q_DSC_259971_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "dsc_259971_given"
+  },
+  "dsc_259973": {
+   "Text": "I found a datadisc that mentions Narunkt.",
+   "If": [
+    "has @@ITEM_DSC_259973@@",
+    "!HasQuest @@Q_DSC_259973_KILL@@",
+    "!quest @@Q_DSC_259973_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "dsc_259973_given"
+  },
+  "dsc_259975": {
+   "Text": "I found a datadisc that mentions Kumpari.",
+   "If": [
+    "has @@ITEM_DSC_259975@@",
+    "!HasQuest @@Q_DSC_259975_KILL@@",
+    "!quest @@Q_DSC_259975_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "dsc_259975_given"
+  },
+  "dsc_259976": {
+   "Text": "I found a datadisc that mentions Sashuqa.",
+   "If": [
+    "has @@ITEM_DSC_259976@@",
+    "!HasQuest @@Q_DSC_259976_KILL@@",
+    "!quest @@Q_DSC_259976_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "dsc_259976_given"
+  },
+  "dsc_259977": {
+   "Text": "I found a datadisc that mentions Narunkt.",
+   "If": [
+    "has @@ITEM_DSC_259977@@",
+    "!HasQuest @@Q_DSC_259977_KILL@@",
+    "!quest @@Q_DSC_259977_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "dsc_259977_given"
+  }
+ },
+ "Lines": {
+  "ch1": {
+   "Text": [
+    "An old book, The Mariner's Father. I will give you its pages one at a time, if you prove yourself against the Thrak camp in Brawl, Nascence Wilds.",
+    "{delay 2}\\nKill 5 Craig-Ors, then Follower Gulu-Mav Thrak. You will find them near 211.7x1023.3."
+   ],
+   "Replies": [
+    "accept_ch1",
+    "decline"
+   ]
+  },
+  "ch1_given": {
+   "Text": [
+    "{givequest @@Q_SU_ABAN_C1_KILL@@}",
+    "Go. Come back when Follower Gulu-Mav Thrak is dead."
+   ]
+  },
+  "ch1_done": {
+   "Text": [
+    "{completequest @@Q_SU_ABAN_C1_RETURN@@}",
+    "Follower Gulu-Mav Thrak is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 1 of The Mariner's Father. There are more pages when you are ready."
+   ],
+   "Replies": [
+    "ask_ch2",
+    "decline"
+   ]
+  },
+  "ch2": {
+   "Text": [
+    "Chapter 2, then.",
+    "{delay 2}\\nKill 5 Calan-Curs, then Fortuitous Chi Chi Thrak. You will find them near 204.2x832.8."
+   ],
+   "Replies": [
+    "accept_ch2",
+    "decline"
+   ]
+  },
+  "ch2_given": {
+   "Text": [
+    "{givequest @@Q_SU_ABAN_C2_KILL@@}",
+    "Go. Come back when Fortuitous Chi Chi Thrak is dead."
+   ]
+  },
+  "ch2_done": {
+   "Text": [
+    "{completequest @@Q_SU_ABAN_C2_RETURN@@}",
+    "Fortuitous Chi Chi Thrak is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 2 of The Mariner's Father. There are more pages when you are ready."
+   ],
+   "Replies": [
+    "ask_ch3",
+    "decline"
+   ]
+  },
+  "ch3": {
+   "Text": [
+    "Chapter 3, then.",
+    "{delay 2}\\nKill 5 San-Lens, then Fortuitous Oma-Yutt Thrak. You will find them near 276.5x827.9."
+   ],
+   "Replies": [
+    "accept_ch3",
+    "decline"
+   ]
+  },
+  "ch3_given": {
+   "Text": [
+    "{givequest @@Q_SU_ABAN_C3_KILL@@}",
+    "Go. Come back when Fortuitous Oma-Yutt Thrak is dead."
+   ]
+  },
+  "ch3_done": {
+   "Text": [
+    "{completequest @@Q_SU_ABAN_C3_RETURN@@}",
+    "Fortuitous Oma-Yutt Thrak is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 3 of The Mariner's Father. There are more pages when you are ready."
+   ],
+   "Replies": [
+    "ask_ch4",
+    "decline"
+   ]
+  },
+  "ch4": {
+   "Text": [
+    "Chapter 4, then.",
+    "{delay 2}\\nKill 3 Barad-Ors, then Hypnagogic Man-Dom Thrak. You will find them near 88.2x868.2."
+   ],
+   "Replies": [
+    "accept_ch4",
+    "decline"
+   ]
+  },
+  "ch4_given": {
+   "Text": [
+    "{givequest @@Q_SU_ABAN_C4_KILL@@}",
+    "Go. Come back when Hypnagogic Man-Dom Thrak is dead."
+   ]
+  },
+  "ch4_done": {
+   "Text": [
+    "{completequest @@Q_SU_ABAN_C4_RETURN@@}",
+    "Hypnagogic Man-Dom Thrak is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 4 of The Mariner's Father. That is the whole story. Professor Dedlock in Jobe will want to see it."
+   ]
+  },
+  "hello": {
+   "Text": "{emote}The Redeemed seeker bows his head slightly.{/emote}Aban's light finds even those who wander. What brings you to Silence?",
+   "Replies": [
+    "ask_work",
+    "ask_ch1",
+    "ask_ch2",
+    "ask_ch3",
+    "ask_ch4",
+    "dsc_259971",
+    "dsc_259973",
+    "dsc_259975",
+    "dsc_259976",
+    "dsc_259977",
+    "decline"
+   ]
+  },
+  "work": {
+   "Text": "The swamp is crowded. Kill 10 Spinetooth Hatchlings first, then 10 Malah-Anas at the Core. Come back when both are done.",
+   "Replies": [
+    "accept_work",
+    "decline"
+   ]
+  },
+  "work_given": {
+   "Text": [
+    "{givequest @@Q_SU_ABAN_HATCH@@}",
+    "Go."
+   ]
+  },
+  "later": {
+   "Text": "Then go in peace."
+  },
+  "gloves_done": {
+   "Text": [
+    "{completequest @@Q_SU_ABAN_GLOVES_RETURN@@}",
+    "The swamp breathes easier. Take these gloves. They served a smuggler once; they will serve you better."
+   ],
+   "Replies": [
+    "ask_ch1",
+    "decline"
+   ]
+  },
+  "dsc_259971_given": {
+   "Text": [
+    "{take @@ITEM_DSC_259971@@ 1}",
+    "{givequest @@Q_DSC_259971_KILL@@}",
+    "{emote}Seeker Aban Kald-Nuir reads the disc.{/emote}Saliwata. Kill it, and bring me the Spinetooth Talon as proof."
+   ],
+   "Fail": "dsc_no_disc"
+  },
+  "dsc_259971_done": {
+   "Text": [
+    "{take @@ITEM_DSC_TALON@@ 1}",
+    "{completequest @@Q_DSC_259971_RETURN@@}",
+    "Saliwata is dead, then. Good. Take this for your trouble."
+   ],
+   "Fail": "dsc_no_proof"
+  },
+  "dsc_259973_given": {
+   "Text": [
+    "{take @@ITEM_DSC_259973@@ 1}",
+    "{givequest @@Q_DSC_259973_KILL@@}",
+    "{emote}Seeker Aban Kald-Nuir reads the disc.{/emote}Narunkt. Kill it, and bring me the Spinetooth Tongue as proof."
+   ],
+   "Fail": "dsc_no_disc"
+  },
+  "dsc_259973_done": {
+   "Text": [
+    "{take @@ITEM_DSC_TONGUE@@ 1}",
+    "{completequest @@Q_DSC_259973_RETURN@@}",
+    "Narunkt is dead, then. Good. Take this for your trouble."
+   ],
+   "Fail": "dsc_no_proof"
+  },
+  "dsc_259975_given": {
+   "Text": [
+    "{take @@ITEM_DSC_259975@@ 1}",
+    "{givequest @@Q_DSC_259975_KILL@@}",
+    "{emote}Seeker Aban Kald-Nuir reads the disc.{/emote}Kumpari. Kill it, and bring me the Spinetooth Egg as proof."
+   ],
+   "Fail": "dsc_no_disc"
+  },
+  "dsc_259975_done": {
+   "Text": [
+    "{take @@ITEM_DSC_EGG@@ 1}",
+    "{completequest @@Q_DSC_259975_RETURN@@}",
+    "Kumpari is dead, then. Good. Take this for your trouble."
+   ],
+   "Fail": "dsc_no_proof"
+  },
+  "dsc_259976_given": {
+   "Text": [
+    "{take @@ITEM_DSC_259976@@ 1}",
+    "{givequest @@Q_DSC_259976_KILL@@}",
+    "{emote}Seeker Aban Kald-Nuir reads the disc.{/emote}Sashuqa. Kill it, and bring me the Spinetooth Venom Sac as proof."
+   ],
+   "Fail": "dsc_no_disc"
+  },
+  "dsc_259976_done": {
+   "Text": [
+    "{take @@ITEM_DSC_VENOM_SAC@@ 1}",
+    "{completequest @@Q_DSC_259976_RETURN@@}",
+    "Sashuqa is dead, then. Good. Take this for your trouble."
+   ],
+   "Fail": "dsc_no_proof"
+  },
+  "dsc_259977_given": {
+   "Text": [
+    "{take @@ITEM_DSC_259977@@ 1}",
+    "{givequest @@Q_DSC_259977_KILL@@}",
+    "{emote}Seeker Aban Kald-Nuir reads the disc.{/emote}Narunkt. Kill it, and bring me the Spinetooth Skin as proof."
+   ],
+   "Fail": "dsc_no_disc"
+  },
+  "dsc_259977_done": {
+   "Text": [
+    "{take @@ITEM_DSC_SKIN@@ 1}",
+    "{completequest @@Q_DSC_259977_RETURN@@}",
+    "Narunkt is dead, then. Good. Take this for your trouble."
+   ],
+   "Fail": "dsc_no_proof"
+  },
+  "dsc_no_disc": {
+   "Text": "You do not have the disc any more."
+  },
+  "dsc_no_proof": {
+   "Text": "Where is the proof? Bring it to me, then we talk."
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "@@Q_OSU_R_RECIPE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 36782,
+      "Name": "Belt Component Platform Ti-200X",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_BURGER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 130623,
+      "Name": "Bronto Burger",
+      "Ql": 1
+     },
+     {
+      "Id": 36779,
+      "Name": "2 - 3 NCU Memory",
+      "Ql": 1
+     },
+     {
+      "Id": 36779,
+      "Name": "2 - 3 NCU Memory",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_HELMET@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258474,
+      "Name": "Omni-Armed Forces Training Helmet",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_PACK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 245585,
+      "Name": "Omni-Armed Forces Assault pack",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_TREATMENT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 27312,
+      "Name": "Nano Crystal (Treatment Proficiency)",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_LEATHER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 85601,
+      "Name": "Enhanced Leather Armor Gloves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_MICROPHONE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 156764,
+      "Name": "Microphone",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OSU_R_DOLL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 156599,
+      "Name": "A Leet Doll",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

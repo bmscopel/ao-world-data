@@ -1,0 +1,316 @@
+{
+ "Npc": "Omni Unicorn Squadleader Fixx",
+ "Nodes": {
+  "n0": "What?\n\\nThis better be important!\n{emote}Squadleader Fixx shouts into his wrist-attached intercom.{/emote}\nI don't care if you died...Get your stuff out of reclaim and get back out there, soldier!!\n{emote}Fixx turns back to you.{/emote}\nSpeak up, private!",
+  "n1": "I'm here from the Unicorn Company trying to get these useless soldiers to finish the job we started.\n{emote}Fixx yells into his intercom again.{/emote}\nThere is no such thing as a losing battle. Get back out there, soldier, or I'll rip you a new one!\n\\nAre you just gonna stand there, {name}?",
+  "n2": "Aha! A volunteer!\n{emote}Fixx laughs to himself{/emote}\n\\nOk then...\n\\nI need you to exterminate some aliens.\n\\nThe guys at the northwest perimeter are pathetic...\n\\nEven YOU could do a better job than them!\n{emote}Fixx turns and shouts into his intercom.{/emote}\nYes, I hope you heard that Private Rolko!\n\\nHere, I'll even upload a short mission briefing for you.\n\\nNow get out of here and don't come back until you have completed your assignment!",
+  "n3": "What is it you want this time, private?!",
+  "n4": "Well, who would've thought...\n{emote}Fixx taps your back.{/emote}\nGood job, private!!!\n\\nLet me know if there's anything I can do for you.",
+  "n5": "Sure! We have nothing to hide.\n\\nHere you go!\n\\nAnd you can keep it too.",
+  "n6": "I'm here from the Unicorn Company trying to get these useless soldiers to finish the job we started.\n{emote}Fixx yells into his intercom again.{/emote}\nThere is no such thing as a losing battle. Get back out there, soldier, or I'll rip you a new one!\n\\nAre you just gonna stand there, {name}?",
+  "n7": "Aha! A volunteer!\n{emote}Fixx laughs to himself{/emote}\n\\nOk then...\n\\nI need you to exterminate some aliens.\n\\nThe guys at the northwest perimeter are pathetic...\n\\nEven YOU could do a better job than them!"
+ },
+ "Edges": {
+  "n0": {
+   "What are you doing here?": "n6"
+  },
+  "n1": {
+   "Uhmmm...Travis Molen sent me.": "n2"
+  },
+  "n3": {
+   "I've completed the assignment.": "n4"
+  },
+  "n4": {
+   "Could I possibly see a progress report on the Unicorn operation here?": "n5"
+  },
+  "n6": {
+   "Uhmmm...Travis Molen sent me.": "n7"
+  }
+ },
+ "Starts": {
+  "n0": 2,
+  "n3": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Omni Unicorn Squadleader Fixx",
+   "NpcType": 50000,
+   "NpcInstance": 1095704,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629974488,
+   "LastLine": 1795630016043,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nWhat?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThis better be important!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Squadleader Fixx shouts into his wrist-attached intercom."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI don't care if you died...Get your stuff out of reclaim and get back out there, soldier!!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx turns back to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nSpeak up, private!"
+    },
+    {
+     "Kind": 2,
+     "Text": "What are you doing here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm here from the Unicorn Company trying to get these useless soldiers to finish the job we started.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx yells into his intercom again."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThere is no such thing as a losing battle. Get back out there, soldier, or I'll rip you a new one!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAre you just gonna stand there, {name}?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Uhmmm...Travis Molen sent me."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nAha! A volunteer! \n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx laughs to himself"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nOk then...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI need you to exterminate some aliens.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe guys at the northwest perimeter are pathetic...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nEven YOU could do a better job than them!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx turns and shouts into his intercom."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes, I hope you heard that Private Rolko!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHere, I'll even upload a short mission briefing for you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNow get out of here and don't come back until you have completed your assignment!"
+    }
+   ]
+  },
+  {
+   "Npc": "Omni Unicorn Squadleader Fixx",
+   "NpcType": 50000,
+   "NpcInstance": 1095704,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795630616431,
+   "LastLine": 1795630630602,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nWhat is it you want this time, private?!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I've completed the assignment."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, who would've thought...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx taps your back."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood job, private!!!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nLet me know if there's anything I can do for you."
+    },
+    {
+     "Kind": 2,
+     "Text": "Could I possibly see a progress report on the Unicorn operation here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Sure! We have nothing to hide.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHere you go!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd you can keep it too.\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Omni Unicorn Squadleader Fixx",
+   "NpcType": 50000,
+   "NpcInstance": 1097803,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184358265,
+   "LastLine": 1795184418821,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nWhat?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThis better be important!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Squadleader Fixx shouts into his wrist-attached intercom."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI don't care if you died...Get your stuff out of reclaim and get back out there, soldier!!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx turns back to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nSpeak up, private!"
+    },
+    {
+     "Kind": 2,
+     "Text": "What are you doing here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm here from the Unicorn Company trying to get these useless soldiers to finish the job we started.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx yells into his intercom again."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThere is no such thing as a losing battle. Get back out there, soldier, or I'll rip you a new one!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAre you just gonna stand there, {name}?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Uhmmm...Travis Molen sent me."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nAha! A volunteer! \n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx laughs to himself"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nOk then...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI need you to exterminate some aliens.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe guys at the northwest perimeter are pathetic...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nEven YOU could do a better job than them!\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Omni Unicorn Squadleader Fixx",
+   "NpcType": 50000,
+   "NpcInstance": 1097803,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184706472,
+   "LastLine": 1795184732034,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nWhat is it you want this time, private?!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I've completed the assignment."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, who would've thought...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Fixx taps your back."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood job, private!!!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nLet me know if there's anything I can do for you."
+    },
+    {
+     "Kind": 2,
+     "Text": "Could I possibly see a progress report on the Unicorn operation here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Sure! We have nothing to hide.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHere you go!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd you can keep it too.\n"
+    }
+   ]
+  }
+ ]
+}

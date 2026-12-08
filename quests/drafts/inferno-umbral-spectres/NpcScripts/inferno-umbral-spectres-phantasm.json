@@ -1,0 +1,41 @@
+{
+ "Id": "inferno-umbral-spectres-phantasm",
+ "Params": {
+  "Debuff": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    15000,
+    20000
+   ],
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "CastNano": {
+      "Nano": "$Debuff",
+      "Target": "RandomHostile",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_UMB_MOB_UMBRAL_PHANTASM@@",
+   "Args": {
+    "Debuff": "@@Q_UMB_NANO_PHANTASM_DEBUFF@@"
+   }
+  }
+ ]
+}

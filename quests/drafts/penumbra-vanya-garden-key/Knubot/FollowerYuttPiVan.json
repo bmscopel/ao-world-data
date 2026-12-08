@@ -1,0 +1,367 @@
+{
+ "Npcs": [
+  "@@Q_VGK_NPC_YUTT_PI_VAN@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "clan"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "OTUnredeemed",
+     "Operator": "LessThan",
+     "Value": 0
+    }
+   ],
+   "Say": "hostile"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VGK_RETURN@@"
+   ],
+   "Say": "scans_back"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VGK_SCAN_1@@,@@Q_VGK_SCAN_2@@,@@Q_VGK_SCAN_3@@,@@Q_VGK_SCAN_4@@,@@Q_VGK_SCAN_5@@"
+   ],
+   "Say": "scan_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VGK_TAG_01@@,@@Q_VGK_TAG_02@@,@@Q_VGK_TAG_03@@,@@Q_VGK_TAG_04@@,@@Q_VGK_TAG_05@@,@@Q_VGK_TAG_06@@,@@Q_VGK_TAG_07@@,@@Q_VGK_TAG_08@@,@@Q_VGK_TAG_09@@,@@Q_VGK_TAG_10@@"
+   ],
+   "Say": "tag_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_01@@ expired"
+   ],
+   "Say": "expired_tag_01"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_02@@ expired"
+   ],
+   "Say": "expired_tag_02"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_03@@ expired"
+   ],
+   "Say": "expired_tag_03"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_04@@ expired"
+   ],
+   "Say": "expired_tag_04"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_05@@ expired"
+   ],
+   "Say": "expired_tag_05"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_06@@ expired"
+   ],
+   "Say": "expired_tag_06"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_07@@ expired"
+   ],
+   "Say": "expired_tag_07"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_08@@ expired"
+   ],
+   "Say": "expired_tag_08"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_09@@ expired"
+   ],
+   "Say": "expired_tag_09"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_TAG_10@@ expired"
+   ],
+   "Say": "expired_tag_10"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_SCAN_1@@ expired"
+   ],
+   "Say": "expired_scan_1"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_SCAN_2@@ expired"
+   ],
+   "Say": "expired_scan_2"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_SCAN_3@@ expired"
+   ],
+   "Say": "expired_scan_3"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_SCAN_4@@ expired"
+   ],
+   "Say": "expired_scan_4"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_SCAN_5@@ expired"
+   ],
+   "Say": "expired_scan_5"
+  },
+  {
+   "If": [
+    "quest @@Q_VGK_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_garden": {
+   "Text": "I want to walk in the Garden of Vanya.",
+   "Goto": "garden"
+  },
+  "accept": {
+   "Text": "I will find them.",
+   "If": [
+    "!quest @@Q_VGK_TAG_01@@ done",
+    "!HasQuest @@Q_VGK_TAG_01@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_scanner": {
+   "Text": "I lost the scanner.",
+   "If": [
+    "!has @@Q_VGK_ITEM_SCANNER@@"
+   ],
+   "Goto": "new_scanner"
+  },
+  "hand_over": {
+   "Text": "Here are the five scanners.",
+   "If": [
+    "HasQuest @@Q_VGK_RETURN@@"
+   ],
+   "Goto": "done"
+  }
+ },
+ "Lines": {
+  "clan": {
+   "Text": "{emote}He turns his back on you.{/emote}Cama's servants are not welcome here."
+  },
+  "hostile": {
+   "Text": "Vanya does not trust you. Neither do I. Leave."
+  },
+  "not_now": {
+   "Text": "{emote}He does not look up from his prayers.{/emote}You are not ready for the Garden."
+  },
+  "hello": {
+   "Text": [
+    "{emote}The follower studies you.{/emote}",
+    "{delay 1}You walk Vanya's temple as if you belong here. Do you?"
+   ],
+   "Replies": [
+    "ask_garden",
+    "decline"
+   ]
+  },
+  "garden": {
+   "Text": [
+    "The Garden is earned. First show me you know this land.",
+    "{delay 2}Ten creatures walk Penumbra marked by Cama, or by stranger things. Find each one and look upon it. I will know when you have.",
+    "{delay 2}Then the Source itself: bring its Fragments to a scanner, and fill it five times."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_01@@}",
+    "Start with the Savvy Spinetooth Cama blessed, near 1490 by 1150. The rest will follow.",
+    "{delay 2}No map will show them to you. Use your eyes."
+   ]
+  },
+  "later": {
+   "Text": "The Garden will still be there."
+  },
+  "tag_busy": {
+   "Text": "You have not found them all. Look at your journal, and keep searching."
+  },
+  "scan_busy": {
+   "Text": "Seven Fragments of the Source to a scanner. Fill it five times and bring me every completed scanner.",
+   "Replies": [
+    "lost_scanner"
+   ]
+  },
+  "new_scanner": {
+   "Text": [
+    "{spawn @@Q_VGK_ITEM_SCANNER@@ 1}",
+    "{emote}He hands you another scanner.{/emote}Do not lose this one."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make room first."
+  },
+  "scans_back": {
+   "Text": "The scanners hum. Give them to me.",
+   "Replies": [
+    "hand_over",
+    "lost_scanner"
+   ]
+  },
+  "done": {
+   "Text": [
+    "{take @@Q_VGK_ITEM_SCAN_DONE@@ 5}",
+    "{completequest @@Q_VGK_RETURN@@}",
+    "{emote}He holds each scanner to the light.{/emote}",
+    "{delay 2}Five times the Source answered you. Take the key. Vanya's Garden is open to you."
+   ],
+   "Fail": "short"
+  },
+  "short": {
+   "Text": "I asked for five completed scanners. Come back when you carry all five."
+  },
+  "all_done": {
+   "Text": "You have the key. Go to the Garden, and listen there."
+  },
+  "expired_tag_01": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_01@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_02": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_02@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_03": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_03@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_04": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_04@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_05": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_05@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_06": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_06@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_07": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_07@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_08": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_08@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_09": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_09@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_tag_10": {
+   "Text": [
+    "{givequest @@Q_VGK_TAG_10@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_scan_1": {
+   "Text": [
+    "{givequest @@Q_VGK_SCAN_1@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_scan_2": {
+   "Text": [
+    "{givequest @@Q_VGK_SCAN_2@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_scan_3": {
+   "Text": [
+    "{givequest @@Q_VGK_SCAN_3@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_scan_4": {
+   "Text": [
+    "{givequest @@Q_VGK_SCAN_4@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  },
+  "expired_scan_5": {
+   "Text": [
+    "{givequest @@Q_VGK_SCAN_5@@}",
+    "Your time ran out, but the trail is not cold. Take it up again where you lost it."
+   ]
+  }
+ }
+}

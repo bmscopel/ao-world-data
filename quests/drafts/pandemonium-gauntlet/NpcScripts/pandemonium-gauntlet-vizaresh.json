@@ -1,0 +1,29 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-gauntlet-vizaresh",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_NPC_WARP@@",
+      "Offset": [
+       0,
+       0,
+       3
+      ],
+      "LifetimeSeconds": 300,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_GAU_MOB_VIZARESH@@"
+  }
+ ]
+}

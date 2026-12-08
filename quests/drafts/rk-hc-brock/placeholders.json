@@ -1,0 +1,106 @@
+{
+ "@@Q_HCB_NPC_BROCK@@": {
+  "kind": "npc",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_BAG@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_T1@@": {
+  "kind": "quest",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_R_T1@@": {
+  "kind": "reward",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_TAG_1@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_FULL_1@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_RING_1@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_T2@@": {
+  "kind": "quest",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_R_T2@@": {
+  "kind": "reward",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_TAG_2@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_FULL_2@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_RING_2@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_T3@@": {
+  "kind": "quest",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_R_T3@@": {
+  "kind": "reward",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_TAG_3@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_FULL_3@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_RING_3@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_T4@@": {
+  "kind": "quest",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_R_T4@@": {
+  "kind": "reward",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_TAG_4@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_FULL_4@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_RING_4@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_T5@@": {
+  "kind": "quest",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_R_T5@@": {
+  "kind": "reward",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_TAG_5@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ },
+ "@@Q_HCB_ITEM_FULL_5@@": {
+  "kind": "item",
+  "quest": "rk-hc-brock"
+ }
+}

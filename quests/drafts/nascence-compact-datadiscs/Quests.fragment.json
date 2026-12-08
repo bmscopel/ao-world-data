@@ -1,0 +1,482 @@
+[
+ {
+  "Hash": "@@Q_DSC_259959_KILL@@",
+  "Name": "Datadisc: Remur-Nefer",
+  "Title": "Kill Remur-Nefer",
+  "Description": "Kill Remur-Nefer<BR><BR>A Compact Message Datadisc for Avatar Urga-Pi Thrak asks for Remur-Nefer to be killed. Kill it and bring back the Piece of Wing Membrane.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_REMUR_NEFER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259959_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259959_RETURN@@",
+  "Name": "Datadisc: return to Avatar Urga-Pi Thrak",
+  "Title": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak",
+  "Description": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak<BR><BR>Remur-Nefer is dead. Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259959@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259961_KILL@@",
+  "Name": "Datadisc: Takheperu",
+  "Title": "Kill Takheperu",
+  "Description": "Kill Takheperu<BR><BR>A Compact Message Datadisc for Avatar Urga-Pi Thrak asks for Takheperu to be killed. Kill it and bring back the Piece of Wing Membrane.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_TAKHEPERU@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259961_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259961_RETURN@@",
+  "Name": "Datadisc: return to Avatar Urga-Pi Thrak",
+  "Title": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak",
+  "Description": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak<BR><BR>Takheperu is dead. Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259961@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259962_KILL@@",
+  "Name": "Datadisc: Nesbaneb",
+  "Title": "Kill Nesbaneb",
+  "Description": "Kill Nesbaneb<BR><BR>A Compact Message Datadisc for Avatar Urga-Pi Thrak asks for Nesbaneb to be killed. Kill it and bring back the Piece of Wing Membrane.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_NESBANEB@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259962_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259962_RETURN@@",
+  "Name": "Datadisc: return to Avatar Urga-Pi Thrak",
+  "Title": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak",
+  "Description": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak<BR><BR>Nesbaneb is dead. Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259962@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259963_KILL@@",
+  "Name": "Datadisc: Mesut-Ra",
+  "Title": "Kill Mesut-Ra",
+  "Description": "Kill Mesut-Ra<BR><BR>A Compact Message Datadisc for Avatar Urga-Pi Thrak asks for Mesut-Ra to be killed. Kill it and bring back the Piece of Wing Membrane.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_MESUT_RA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259963_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259963_RETURN@@",
+  "Name": "Datadisc: return to Avatar Urga-Pi Thrak",
+  "Title": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak",
+  "Description": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak<BR><BR>Mesut-Ra is dead. Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259963@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259964_KILL@@",
+  "Name": "Datadisc: Remur-Nefer",
+  "Title": "Kill Remur-Nefer",
+  "Description": "Kill Remur-Nefer<BR><BR>A Compact Message Datadisc for Avatar Urga-Pi Thrak asks for Remur-Nefer to be killed. Kill it and bring back the Piece of Wing Membrane.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_REMUR_NEFER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259964_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259964_RETURN@@",
+  "Name": "Datadisc: return to Avatar Urga-Pi Thrak",
+  "Title": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak",
+  "Description": "Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak<BR><BR>Remur-Nefer is dead. Bring the Piece of Wing Membrane to Avatar Urga-Pi Thrak.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259964@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259971_KILL@@",
+  "Name": "Datadisc: Saliwata",
+  "Title": "Kill Saliwata",
+  "Description": "Kill Saliwata<BR><BR>A Compact Message Datadisc for Seeker Aban Kald-Nuir asks for Saliwata to be killed. Kill it and bring back the Spinetooth Talon.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_SALIWATA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259971_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259971_RETURN@@",
+  "Name": "Datadisc: return to Seeker Aban Kald-Nuir",
+  "Title": "Bring the Spinetooth Talon to Seeker Aban Kald-Nuir",
+  "Description": "Bring the Spinetooth Talon to Seeker Aban Kald-Nuir<BR><BR>Saliwata is dead. Bring the Spinetooth Talon to Seeker Aban Kald-Nuir.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259971@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259973_KILL@@",
+  "Name": "Datadisc: Narunkt",
+  "Title": "Kill Narunkt",
+  "Description": "Kill Narunkt<BR><BR>A Compact Message Datadisc for Seeker Aban Kald-Nuir asks for Narunkt to be killed. Kill it and bring back the Spinetooth Tongue.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_NARUNKT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259973_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259973_RETURN@@",
+  "Name": "Datadisc: return to Seeker Aban Kald-Nuir",
+  "Title": "Bring the Spinetooth Tongue to Seeker Aban Kald-Nuir",
+  "Description": "Bring the Spinetooth Tongue to Seeker Aban Kald-Nuir<BR><BR>Narunkt is dead. Bring the Spinetooth Tongue to Seeker Aban Kald-Nuir.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259973@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259975_KILL@@",
+  "Name": "Datadisc: Kumpari",
+  "Title": "Kill Kumpari",
+  "Description": "Kill Kumpari<BR><BR>A Compact Message Datadisc for Seeker Aban Kald-Nuir asks for Kumpari to be killed. Kill it and bring back the Spinetooth Egg.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_KUMPARI@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259975_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259975_RETURN@@",
+  "Name": "Datadisc: return to Seeker Aban Kald-Nuir",
+  "Title": "Bring the Spinetooth Egg to Seeker Aban Kald-Nuir",
+  "Description": "Bring the Spinetooth Egg to Seeker Aban Kald-Nuir<BR><BR>Kumpari is dead. Bring the Spinetooth Egg to Seeker Aban Kald-Nuir.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259975@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259976_KILL@@",
+  "Name": "Datadisc: Sashuqa",
+  "Title": "Kill Sashuqa",
+  "Description": "Kill Sashuqa<BR><BR>A Compact Message Datadisc for Seeker Aban Kald-Nuir asks for Sashuqa to be killed. Kill it and bring back the Spinetooth Venom Sac.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_SASHUQA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259976_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259976_RETURN@@",
+  "Name": "Datadisc: return to Seeker Aban Kald-Nuir",
+  "Title": "Bring the Spinetooth Venom Sac to Seeker Aban Kald-Nuir",
+  "Description": "Bring the Spinetooth Venom Sac to Seeker Aban Kald-Nuir<BR><BR>Sashuqa is dead. Bring the Spinetooth Venom Sac to Seeker Aban Kald-Nuir.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259976@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ },
+ {
+  "Hash": "@@Q_DSC_259977_KILL@@",
+  "Name": "Datadisc: Narunkt",
+  "Title": "Kill Narunkt",
+  "Description": "Kill Narunkt<BR><BR>A Compact Message Datadisc for Seeker Aban Kald-Nuir asks for Narunkt to be killed. Kill it and bring back the Spinetooth Skin.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSC_NARUNKT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSC_259977_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSC_259977_RETURN@@",
+  "Name": "Datadisc: return to Seeker Aban Kald-Nuir",
+  "Title": "Bring the Spinetooth Skin to Seeker Aban Kald-Nuir",
+  "Description": "Bring the Spinetooth Skin to Seeker Aban Kald-Nuir<BR><BR>Narunkt is dead. Bring the Spinetooth Skin to Seeker Aban Kald-Nuir.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSC_259977@@",
+   "Credits": 1000,
+   "Xp": 5000
+  }
+ }
+]

@@ -1,0 +1,48 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_ENVOY_TALK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_DIPLOMACY_TALK@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_DIPLOMACY_KILL@@"
+   ],
+   "Say": "again"
+  },
+  {
+   "Say": "silent"
+  }
+ ],
+ "Lines": {
+  "talk": {
+   "Text": [
+    "{emote}The Envoy's voice clicks and hums.{/emote}You come from the soft one. He thinks we talk.",
+    "{delay 3}We have talked enough.",
+    "{completequest @@Q_LAR_DIPLOMACY_TALK@@}{npcevent 1}"
+   ],
+   "Fail": "busy"
+  },
+  "again": {
+   "Text": [
+    "{emote}The Envoy hums.{/emote}Again you come.",
+    "{npcevent 1}"
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "{emote}The Envoy ignores you.{/emote}"
+  },
+  "silent": {
+   "Text": "{emote}The Envoy watches you without a sound.{/emote}"
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

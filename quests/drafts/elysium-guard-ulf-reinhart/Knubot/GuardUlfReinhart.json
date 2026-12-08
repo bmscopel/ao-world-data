@@ -1,0 +1,187 @@
+{
+ "Npcs": [
+  "@@Q_ULF_NPC_ULF_REINHART@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ULF_RETURN@@"
+   ],
+   "Say": "scanner_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ULF_SCAN_1@@,@@Q_ULF_SCAN_2@@,@@Q_ULF_SCAN_3@@"
+   ],
+   "Say": "scan_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ULF_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_scan": {
+   "Text": "I can help the scientists.",
+   "If": [
+    "!HasAnyQuest @@Q_ULF_SCAN_1@@,@@Q_ULF_SCAN_2@@,@@Q_ULF_SCAN_3@@,@@Q_ULF_RETURN@@",
+    "!quest @@Q_ULF_RETURN@@ done"
+   ],
+   "Goto": "scan"
+  },
+  "accept_scan_new": {
+   "Text": "Give me the scanner.",
+   "If": [
+    "!HasAnyQuest @@Q_ULF_SCAN_1@@,@@Q_ULF_SCAN_2@@,@@Q_ULF_SCAN_3@@,@@Q_ULF_RETURN@@",
+    "!quest @@Q_ULF_RETURN@@ done",
+    "!has @@Q_ULF_ITEM_SCANNER@@"
+   ],
+   "Goto": "scan_given_new"
+  },
+  "accept_scan_have": {
+   "Text": "I still have your scanner. I'll try again.",
+   "If": [
+    "!HasAnyQuest @@Q_ULF_SCAN_1@@,@@Q_ULF_SCAN_2@@,@@Q_ULF_SCAN_3@@,@@Q_ULF_RETURN@@",
+    "!quest @@Q_ULF_RETURN@@ done",
+    "has @@Q_ULF_ITEM_SCANNER@@"
+   ],
+   "Goto": "scan_given"
+  },
+  "give_scanner": {
+   "Text": "Here is your scanner.",
+   "If": [
+    "HasQuest @@Q_ULF_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_scanner": {
+   "Text": "I lost the scanner.",
+   "If": [
+    "HasAnyQuest @@Q_ULF_SCAN_1@@,@@Q_ULF_SCAN_2@@,@@Q_ULF_SCAN_3@@,@@Q_ULF_RETURN@@",
+    "!has @@Q_ULF_ITEM_SCANNER@@"
+   ],
+   "Goto": "scanner_again"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The guard leans on the bridge rail.{/emote}",
+    "{delay 1}The scientists want readings on the Predators out west, and nobody wants to walk out there. You look like you might."
+   ],
+   "Replies": [
+    "ask_scan",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Nothing for you today. Keep moving."
+  },
+  "later": {
+   "Text": "Your call. The Predators aren't going anywhere."
+  },
+  "scan": {
+   "Text": [
+    "Take this scanner to the Predators in Elysium West, around 760 x 950. Use it on each of them, in the order your journal shows.",
+    "{delay 2}The scientists give you seven days. Bring the scanner back to me when it's done."
+   ],
+   "Replies": [
+    "accept_scan_new",
+    "accept_scan_have",
+    "decline"
+   ]
+  },
+  "scan_given_new": {
+   "Text": [
+    "{givequest @@Q_ULF_SCAN_1@@}",
+    "{spawn @@Q_ULF_ITEM_SCANNER@@ 1}",
+    "Here. Don't drop it."
+   ]
+  },
+  "scan_given": {
+   "Text": [
+    "{givequest @@Q_ULF_SCAN_1@@}",
+    "Fine. Start from the first Predator again."
+   ]
+  },
+  "scan_busy": {
+   "Text": "Still some Predators left to scan. West, around 760 x 950.",
+   "Replies": [
+    "lost_scanner"
+   ]
+  },
+  "scanner_again": {
+   "Text": [
+    "{spawn @@Q_ULF_ITEM_SCANNER@@ 1}",
+    "{emote}The guard frowns and digs out a spare.{/emote}The readings are on the network, not in the box. Carry on where you left off."
+   ]
+  },
+  "scanner_ready": {
+   "Text": "Done already? Let's have the scanner.",
+   "Replies": [
+    "give_scanner",
+    "lost_scanner"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "scanner_taken": {
+   "Text": [
+    "{completequest @@Q_ULF_RETURN@@}",
+    "The scientists will be pleased. They left this for whoever did the work."
+   ]
+  },
+  "refused": {
+   "Text": "That's not the scanner."
+  },
+  "all_done": {
+   "Text": "The scientists are still going through your readings. Thanks again."
+  }
+ },
+ "Trades": {
+  "scanner": {
+   "If": [
+    "HasQuest @@Q_ULF_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ULF_ITEM_SCANNER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "scanner_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

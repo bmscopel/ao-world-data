@@ -1,0 +1,15 @@
+{
+ "loxAridRiftRuin": {
+  "Playfields": [
+   6011
+  ],
+  "Entrance": "@@LAR_ENTRANCE_RUIN@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "loxRuin",
+   "Population": "loxRuinGuards",
+   "Chests": "none",
+   "Objective": "slTrialBoss"
+  }
+ }
+}

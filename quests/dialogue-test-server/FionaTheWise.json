@@ -1,0 +1,47 @@
+{
+ "Npc": "Fiona the Wise",
+ "Nodes": {
+  "n0": "I have seen things you colonists couldn't believe...",
+  "n1": "I have something that can keep you busy for a little while. Something new for you to throw your body at.\n{emote}Holds portable display towards player{/emote}\nChoose what seems interesting, if anything is left."
+ },
+ "Edges": {
+  "n0": {
+   "I am here for a contract": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Fiona the Wise",
+   "NpcType": 50000,
+   "NpcInstance": 9439284,
+   "Playfield": "Andromeda",
+   "Started": 1796606460864,
+   "LastLine": 1796606463328,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "I have seen things you colonists couldn't believe..."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am here for a contract"
+    },
+    {
+     "Kind": 0,
+     "Text": "I have something that can keep you busy for a little while. Something new for you to throw your body at. \n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Holds portable display towards player"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n Choose what seems interesting, if anything is left."
+    }
+   ]
+  }
+ ]
+}

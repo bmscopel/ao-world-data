@@ -1,0 +1,506 @@
+[
+ {
+  "Hash": "@@Q_ICC_AI_LOCK@@",
+  "Name": "Alien Invasion",
+  "Title": "Arbiter assignment on cooldown",
+  "Description": "Arbiter assignment on cooldown<BR><BR>The ICC records show you finished this assignment recently. It can be taken again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_PALMIERO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_ICC_AI_HACKERS@@",
+  "Name": "Alien Invasion",
+  "Title": "Kill 10 Hacker'Uri",
+  "Description": "Kill 10 Hacker'Uri<BR><BR>Arbiter Vincenzo Palmiero has an assignment against the alien invasion. Start with 10 Hacker'Uri; they come with the alien raids on player cities.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@Q_ICC_MOB_HACKERURI@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_AI_GENERALS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_AI_GENERALS@@",
+  "Name": "Alien Invasion",
+  "Title": "Kill 2 alien Generals",
+  "Description": "Kill 2 alien Generals<BR><BR>Two of the invasion's Generals must fall. Each city raid ends with its alien General.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 2,
+   "Npc": "@@Q_ICC_MOB_ALIEN_GENERAL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_AI_SHIP@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_AI_SHIP@@",
+  "Name": "Alien Invasion",
+  "Title": "Destroy an invasion ship",
+  "Description": "Destroy an invasion ship<BR><BR>Bring down one of the invasion ships. Defeating a raid's General opens the way on board for the city's boarding team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_INVASION_SHIP@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_AI_LEADER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_AI_LEADER@@",
+  "Name": "Alien Invasion",
+  "Title": "Kill the Mothership Leader",
+  "Description": "Kill the Mothership Leader<BR><BR>Kill the Mothership Leader. The alien mothership missions come from the Unicorn Recruiter in the Unicorn Outpost.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_MOTHERSHIP_LEADER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_AI_SINUH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_AI_SINUH@@",
+  "Name": "Alien Invasion",
+  "Title": "Kill Technomaster Sinuh",
+  "Description": "Kill Technomaster Sinuh<BR><BR>Kill Technomaster Sinuh, at the Mitaar Hero portal in the Central Hub, at the bottom of the ramp to Arid Rift. Then report at the Holo Deck.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_SINUH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_AI_RALPH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_AI_RALPH@@",
+  "Name": "Alien Invasion",
+  "Title": "Report to Ralph at the Holo Deck",
+  "Description": "Report to Ralph at the Holo Deck<BR><BR>The Arbiter's assignment is done. Go to the Holo Deck, the tower outside the ICC grid exit, and target Ralph to report.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_RALPH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ICC_R_AI@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ICC_DUST_LOCK@@",
+  "Name": "Dust It Off",
+  "Title": "Arbiter assignment on cooldown",
+  "Description": "Arbiter assignment on cooldown<BR><BR>The ICC records show you finished this assignment recently. It can be taken again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_PALMIERO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_ICC_DUST_GENERAL@@",
+  "Name": "Dust It Off",
+  "Title": "Kill the DustBrigade General",
+  "Description": "Kill the DustBrigade General<BR><BR>Arbiter Vincenzo Palmiero wants the Dust Brigade's leadership removed. Start with a DustBrigade General in the Perpetual Wastelands.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_DB_GENERAL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DUST_MIKKELSEN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DUST_MIKKELSEN@@",
+  "Name": "Dust It Off",
+  "Title": "Kill Ground Chief Mikkelsen",
+  "Description": "Kill Ground Chief Mikkelsen<BR><BR>Kill Ground Chief Mikkelsen of the Dust Brigade, inside the Outpost: the middle cave at the Dust Brigade Dig Site in the Perpetual Wastelands.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_MIKKELSEN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DUST_AUNE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DUST_AUNE@@",
+  "Name": "Dust It Off",
+  "Title": "Kill Ground Chief Aune",
+  "Description": "Kill Ground Chief Aune<BR><BR>Kill Ground Chief Aune of the Dust Brigade, Inside the Machine: the left cave at the Dust Brigade Dig Site in the Perpetual Wastelands.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_AUNE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DUST_VORTEXX@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DUST_VORTEXX@@",
+  "Name": "Dust It Off",
+  "Title": "Kill Ground Chief Vortexx",
+  "Description": "Kill Ground Chief Vortexx<BR><BR>Kill Ground Chief Vortexx of the Dust Brigade. His portal is in the Central Hub, near the Mitaar Hero entrance.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_VORTEXX@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DUST_RALPH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DUST_RALPH@@",
+  "Name": "Dust It Off",
+  "Title": "Report to Ralph at the Holo Deck",
+  "Description": "Report to Ralph at the Holo Deck<BR><BR>The Arbiter's assignment is done. Go to the Holo Deck, the tower outside the ICC grid exit, and target Ralph to report.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_RALPH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ICC_R_DUST@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ICC_DR_LOCK@@",
+  "Name": "Arbitration Drone Mission",
+  "Title": "Drone assignment on cooldown",
+  "Description": "Drone assignment on cooldown<BR><BR>The ICC records show you finished this assignment recently. It can be taken again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_DRONE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_ICC_DR_EUMENIDES@@",
+  "Name": "Arbitration Drone Mission",
+  "Title": "Kill Eumenides",
+  "Description": "Kill Eumenides<BR><BR>The Arbitration Drone has logged a threat in the Condemned Subway: Eumenides, deep in the sewers past the Slum Runners. Remove it, then report to the Drone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_EUMENIDES@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DR_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DR_CULTISTS@@",
+  "Name": "Arbitration Drone Mission",
+  "Title": "Kill 30 Cultists",
+  "Description": "Kill 30 Cultists<BR><BR>The Arbitration Drone wants the cult in the Temple of Three Winds thinned out. The portal is behind Windcaller Karrec in the ICC. Kill 30 Cultists, then report to the Drone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 30,
+   "Npc": "@@Q_ICC_MOB_TEMPLE_CULTIST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DR_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DR_FLOATER@@",
+  "Name": "Arbitration Drone Mission",
+  "Title": "Kill the Lingering Soul",
+  "Description": "Kill the Lingering Soul<BR><BR>The Arbitration Drone has a target in the Inner Sanctum: the Lingering Soul, a ghostly cloaked figure floating on the first floor. Killing it opens a portal for a short time.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_SANCTUM_FLOATER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DR_REINCARNATOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DR_REINCARNATOR@@",
+  "Name": "Arbitration Drone Mission",
+  "Title": "Kill the Re-Incarnator",
+  "Description": "Kill the Re-Incarnator<BR><BR>Take the portal the Lingering Soul opened, get past the Reborn Soldiers and kill the level 210 Re-Incarnator on her altar, then report to the Drone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_REINCARNATOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_DR_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_DR_RETURN@@",
+  "Name": "Arbitration Drone Mission",
+  "Title": "Report to the Arbitration Drone",
+  "Description": "Report to the Arbitration Drone<BR><BR>Report the finished assignment to the Arbitration Drone, on the second floor of the Holo Deck.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_HANDBAG_THIEF@@",
+  "Name": "The Stolen Handbag",
+  "Title": "Catch the handbag thief",
+  "Description": "Catch the handbag thief<BR><BR>Natalia Akcora's handbag was snatched. The thief ran to the Subway entrance next to the Arrival Hall. Get it back.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_HANDBAG_THIEF@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ICC_HANDBAG_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_ICC_R_HANDBAG_DROP@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ICC_HANDBAG_RETURN@@",
+  "Name": "The Stolen Handbag",
+  "Title": "Return the handbag to Natalia Akcora",
+  "Description": "Return the handbag to Natalia Akcora<BR><BR>Give the Stolen Handbag back to Natalia Akcora, just outside the Arrival Hall.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_NATALIA@@",
+   "SpecItem": "@@Q_ICC_ITEM_HANDBAG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ICC_MAIL_GIFT@@",
+  "Name": "Read Your Mail",
+  "Title": "Give Fia Lou's gift back to her",
+  "Description": "Give Fia Lou's gift back to her<BR><BR>Fia Lou, behind the bank in the ICC Shopping building, sent you a gift to show how the mail works. Give the Gift from Fia Lou back to her.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_NPC_FIALOU@@",
+   "SpecItem": "@@Q_ICC_ITEM_FIA_GIFT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ICC_R_MAIL@@",
+   "Credits": 1600,
+   "Xp": 1540
+  },
+  "StartItems": [
+   {
+    "Id": 297310,
+    "Name": "Gift from Fia Lou",
+    "Quality": 1
+   }
+  ]
+ }
+]

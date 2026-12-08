@@ -1,0 +1,208 @@
+{
+ "Recipes": [
+  {
+   "Key": "275464>275461",
+   "Name": "Cellular Assembler with Wire Sticking Out",
+   "Target": [
+    275461
+   ],
+   "Result": {
+    "LowId": 275467,
+    "HighId": 275467
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275467>275462",
+   "Name": "A Highly Sustainable Device",
+   "Target": [
+    275462
+   ],
+   "Result": {
+    "LowId": 275466,
+    "HighId": 275466
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275466>275463",
+   "Name": "Ness' Decoy Device",
+   "Target": [
+    275463
+   ],
+   "Result": {
+    "LowId": 275456,
+    "HighId": 275456
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275456>288453",
+   "Name": "Transmographic Dimension Shifter",
+   "Target": [
+    288453
+   ],
+   "Result": {
+    "LowId": 288452,
+    "HighId": 288452
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275886>275512",
+   "Name": "Epithelium Biopsy Mixer (1)",
+   "Target": [
+    275512
+   ],
+   "Result": {
+    "LowId": 275890,
+    "HighId": 275890
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275886>275890",
+   "Name": "Epithelium Biopsy Mixer (2)",
+   "Target": [
+    275890
+   ],
+   "Result": {
+    "LowId": 275891,
+    "HighId": 275891
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275886>275891",
+   "Name": "Epithelium Biopsy Mixer (3)",
+   "Target": [
+    275891
+   ],
+   "Result": {
+    "LowId": 275892,
+    "HighId": 275892
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275886>275892",
+   "Name": "Full Epithelium Biopsy Mixer",
+   "Target": [
+    275892
+   ],
+   "Result": {
+    "LowId": 275893,
+    "HighId": 275893
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275867>275868",
+   "Name": "Basic Jammer",
+   "Target": [
+    275868
+   ],
+   "Result": {
+    "LowId": 275872,
+    "HighId": 275872
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275870>275872",
+   "Name": "Sweep Jammer",
+   "Target": [
+    275872
+   ],
+   "Result": {
+    "LowId": 275677,
+    "HighId": 275677
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275871>275872",
+   "Name": "Barrage Jammer",
+   "Target": [
+    275872
+   ],
+   "Result": {
+    "LowId": 275678,
+    "HighId": 275678
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "275869>275872",
+   "Name": "Spot Jammer",
+   "Target": [
+    275872
+   ],
+   "Result": {
+    "LowId": 275676,
+    "HighId": 275676
+   },
+   "AnyOrder": true,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": []
+  }
+ ]
+}

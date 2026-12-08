@@ -1,0 +1,271 @@
+[
+ {
+  "Hash": "@@Q_NSU_CLOAK@@",
+  "Name": "Peter Roland's Cloak",
+  "Title": "Bring Peter Roland a Vagabond Cloak",
+  "Description": "Bring Peter Roland a Vagabond Cloak<BR><BR>Peter Roland in Borealis (about 690 x 480) wants a Vagabond Cloak. They are found in the Condemned Subway. He will trade a Lock Pick for one.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_PETER_ROLAND@@",
+   "SpecItem": "@@Q_NSU_ITEM_VAGABOND_CLOAK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_NSU_R_LOCK_PICK@@",
+   "Credits": 0,
+   "Xp": 300
+  }
+ },
+ {
+  "Hash": "@@Q_NSU_COMMINUTOR@@",
+  "Name": "Neutral Start-Up: The Comminutor",
+  "Title": "Show the Basic Bio-Comminutor to Ina Charlotta Kern",
+  "Description": "Show the Basic Bio-Comminutor to Ina Charlotta Kern<BR><BR>Aleksei Innokenti gave you a Basic Bio-Comminutor and asked you to show it to Ina Charlotta Kern in Borealis, at about 650 x 650.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_INA_CHARLOTTA_KERN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": "@@Q_NSU_STUDY@@",
+  "Reward": {
+   "Credits": 100,
+   "Xp": 200
+  },
+  "StartItems": [
+   {
+    "Id": 154331,
+    "Name": "Basic Bio-Comminutor",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_NSU_STUDY@@",
+  "Name": "Neutral Start-Up: Population Study",
+  "Title": "Take the Population Study to Sprysi D'Lere",
+  "Description": "Take the Population Study to Sprysi D'Lere<BR><BR>Ina Charlotta Kern wants her Borealis Mutant Population Study delivered to Sprysi D'Lere in Newland City, at about 410 x 320.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_SPRYSI_DLERE@@",
+   "SpecItem": "@@Q_NSU_ITEM_POPULATION_STUDY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_NSU_LICENSE_FOOD@@",
+  "Reward": {
+   "Credits": 200,
+   "Xp": 400
+  },
+  "StartItems": [
+   {
+    "Id": 258267,
+    "Name": "Borealis Mutant Population Study",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_NSU_LICENSE_FOOD@@",
+  "Name": "Neutral Start-Up: License for the Food Provider",
+  "Title": "Take a Vendor License Renewal to the Food Provider",
+  "Description": "Take a Vendor License Renewal to the Food Provider<BR><BR>Sprysi D'Lere gave you a Vendor License Renewal for the Food Provider at the Bronto Burger stand by the lake in Newland, at about 1080 x 430.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_FOOD_PROVIDER@@",
+   "SpecItem": "@@Q_NSU_ITEM_VENDOR_LICENSE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_NSU_EGGS@@",
+  "Reward": {
+   "Credits": 200,
+   "Xp": 300
+  },
+  "StartItems": [
+   {
+    "Id": 258268,
+    "Name": "Vendor License Renewal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_NSU_LICENSE_DIVENCHY@@",
+  "Name": "Neutral Start-Up: License for Master Divenchy",
+  "Title": "Take a Vendor License Renewal and a Bronto Burger to Master Divenchy",
+  "Description": "Take a Vendor License Renewal and a Bronto Burger to Master Divenchy<BR><BR>Sprysi D'Lere gave you a second Vendor License Renewal, for Master Divenchy in Newland at about 900 x 860. He will also want a Bronto Burger from the Food Provider.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_MASTER_DIVENCHY@@",
+   "SpecItem": "@@Q_NSU_ITEM_VENDOR_LICENSE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_NSU_ANALYZER@@",
+  "Reward": {
+   "Hash": "@@Q_NSU_R_TORCH@@",
+   "Credits": 400,
+   "Xp": 600
+  },
+  "StartItems": [
+   {
+    "Id": 258268,
+    "Name": "Vendor License Renewal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_NSU_EGGS@@",
+  "Name": "Neutral Start-Up: Small Chirop Eggs",
+  "Title": "Kill 5 Chirops",
+  "Description": "Kill 5 Chirops<BR><BR>The Food Provider needs five Small Chirop Eggs. The Chirops live south-west of the stand.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_NSU_MOB_CHIROP@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_NSU_EGGS_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_NSU_EGGS_RETURN@@",
+  "Name": "Neutral Start-Up: Small Chirop Eggs",
+  "Title": "Return to the Food Provider",
+  "Description": "Return to the Food Provider<BR><BR>You have the eggs. Take them back to the Food Provider by the lake in Newland.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_NSU_R_BURGER@@",
+   "Credits": 300,
+   "Xp": 600
+  }
+ },
+ {
+  "Hash": "@@Q_NSU_ANALYZER@@",
+  "Name": "Neutral Start-Up: Sonic Analyzer",
+  "Title": "Take the Sonic Analyzer to the Good Time Party Mixer",
+  "Description": "Take the Sonic Analyzer to the Good Time Party Mixer<BR><BR>Master Divenchy has a Sonic Analyzer for the Good Time Party Mixer in Newland City, at about 465 x 340.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_GOOD_TIME_PARTY_MIXER@@",
+   "SpecItem": "@@Q_NSU_ITEM_SONIC_ANALYZER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_NSU_YUMMIES@@",
+  "Reward": {
+   "Hash": "@@Q_NSU_R_MICROPHONE@@",
+   "Credits": 400,
+   "Xp": 600
+  },
+  "StartItems": [
+   {
+    "Id": 258258,
+    "Name": "Sonic Analyzer",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_NSU_YUMMIES@@",
+  "Name": "Neutral Start-Up: Frozen Leet Yummies",
+  "Title": "Take the Frozen Leet Yummies to Aleksei Innokenti",
+  "Description": "Take the Frozen Leet Yummies to Aleksei Innokenti<BR><BR>The Good Time Party Mixer sent Frozen Leet Yummies for Aleksei Innokenti in Borealis, at about 685 x 475.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_ALEKSEI_INNOKENTI@@",
+   "SpecItem": "@@Q_NSU_ITEM_LEET_YUMMIES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_NSU_R_DOLL@@",
+   "Credits": 1000,
+   "Xp": 1500
+  },
+  "StartItems": [
+   {
+    "Id": 258263,
+    "Name": "Frozen Leet Yummies",
+    "Quality": 1
+   }
+  ]
+ }
+]

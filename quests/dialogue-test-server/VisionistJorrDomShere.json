@@ -1,0 +1,301 @@
+{
+ "Npc": "Visionist Jorr-Dom Shere",
+ "Nodes": {
+  "n0": "And as it was written in the sky, he came to us. The one destined to carry out the will of Shere.",
+  "n1": "Your modesty does not become you.\n\\nBask in the glory of Shere.\n{emote}Jorr-Dom leans forward.{/emote}\nWhile it lasts...",
+  "n2": "Perhaps...\n{emote}The Visionist closes his eyes and falls silent. You can't help sensing an uncomfortable void grabbing hold of you - invisible, but still very real according to your remaining senses. He suddenly opens his eyes, and you notice that his pupils are shrouded by a dark cloudy substance. He is staring right through you, his gaze fixed on the horizon far behind you. He then slowly begins to speak.{/emote}",
+  "n3": "It seems you are not the one I was expecting to meet. You may leave now.",
+  "n4": "Perhaps...\n{emote}The Visionist closes his eyes and falls silent. You can't help sensing an uncomfortable void grabbing hold of you - invisible, but still very real according to your remaining senses. He suddenly opens his eyes, and you notice that his pupils are shrouded by a dark cloudy substance. He is staring right through you, his gaze fixed on the horizon far behind you. He then slowly begins to speak.{/emote}\nWe were traveling through space.\n\\nCrossing immeasurable distances.\n\\nPreparing to return one day.\n\\nAnd time passed.\n\\nThen we came back to our home.\n\\nAnd we found...\nyou, {name}.\n\\nAnd you recovered the bond...\n\\nAnd you claimed the seat of power, graced by the favor of the Divine.\n\\nBut not without our help...\n{emote}The Visionist mumbles the last part to himself, not concerned whether you heard it or not. He blinks a couple of times, clearing his vision, and the void or presence you felt earlier gradually releases its grip.{/emote}\nGive me the letter, {name}. I will not stand in the way of Sheres favored ones. You have my approval.",
+  "n5": "Perhaps...\n{emote}The Visionist closes his eyes and falls silent. You can't help sensing an uncomfortable void grabbing hold of you - invisible, but still very real according to your remaining senses. He suddenly opens his eyes, and you notice that his pupils are shrouded by a dark cloudy substance. He is staring right through you, his gaze fixed on the horizon far behind you. He then slowly begins to speak.{/emote}\nWe were traveling through space.\n\\nCrossing immeasurable distances.\n\\nPreparing to return one day.\n\\nAnd time passed.\n\\nThen we came back to our home.\n\\nAnd we found...\nyou, {name}.\n\\nAnd you recovered the bond...\n\\nAnd you claimed the seat of power, graced by the favor of the Divine.\n\\nBut not without our help...\n{emote}The Visionist mumbles the last part to himself, not concerned whether you heard it or not. He blinks a couple of times, clearing his vision, and the void or presence you felt earlier gradually releases its grip.{/emote}\nGive me the letter, {name}. I will not stand in the way of Sheres favored ones. You have my approval.\nRemember my words, {name}.",
+  "n6": "\\nAnd keep your mind sensitive to the signs of Shere."
+ },
+ "Edges": {
+  "n0": {
+   "I am honored, Jorr-Dom.": "n1",
+   "Are you talking to me?": "n3"
+  },
+  "n1": {
+   "Oh, I'll make sure it lasts.": "n5"
+  },
+  "n5": {
+   "Goodbye": "n6"
+  }
+ },
+ "Starts": {
+  "n0": 4
+ },
+ "Conversations": [
+  {
+   "Npc": "Visionist Jorr-Dom Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101583,
+   "Playfield": "North of Elysium",
+   "Started": 1796155679640,
+   "LastLine": 1796155690692,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "And as it was written in the sky, he came to us. The one destined to carry out the will of Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am honored, Jorr-Dom."
+    },
+    {
+     "Kind": 0,
+     "Text": "Your modesty does not become you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBask in the glory of Shere.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Jorr-Dom leans forward."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhile it lasts... "
+    },
+    {
+     "Kind": 2,
+     "Text": "Oh, I'll make sure it lasts."
+    },
+    {
+     "Kind": 0,
+     "Text": "Perhaps...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Visionist closes his eyes and falls silent. You can't help sensing an uncomfortable void grabbing hold of you - invisible, but still very real according to your remaining senses. He suddenly opens his eyes, and you notice that his pupils are shrouded by a dark cloudy substance. He is staring right through you, his gaze fixed on the horizon far behind you. He then slowly begins to speak."
+    }
+   ]
+  },
+  {
+   "Npc": "Visionist Jorr-Dom Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101583,
+   "Playfield": "North of Elysium",
+   "Started": 1796155858296,
+   "LastLine": 1796155862428,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "And as it was written in the sky, he came to us. The one destined to carry out the will of Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "Are you talking to me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "It seems you are not the one I was expecting to meet. You may leave now."
+    }
+   ]
+  },
+  {
+   "Npc": "Visionist Jorr-Dom Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101583,
+   "Playfield": "North of Elysium",
+   "Started": 1796155867790,
+   "LastLine": 1796155997971,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "And as it was written in the sky, he came to us. The one destined to carry out the will of Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am honored, Jorr-Dom."
+    },
+    {
+     "Kind": 0,
+     "Text": "Your modesty does not become you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBask in the glory of Shere.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Jorr-Dom leans forward."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhile it lasts... "
+    },
+    {
+     "Kind": 2,
+     "Text": "Oh, I'll make sure it lasts."
+    },
+    {
+     "Kind": 0,
+     "Text": "Perhaps...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Visionist closes his eyes and falls silent. You can't help sensing an uncomfortable void grabbing hold of you - invisible, but still very real according to your remaining senses. He suddenly opens his eyes, and you notice that his pupils are shrouded by a dark cloudy substance. He is staring right through you, his gaze fixed on the horizon far behind you. He then slowly begins to speak."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWe were traveling through space.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nCrossing immeasurable distances.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nPreparing to return one day.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd time passed.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThen we came back to our home.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd we found...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "you, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd you recovered the bond...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd you claimed the seat of power, graced by the favor of the Divine.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut not without our help...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Visionist mumbles the last part to himself, not concerned whether you heard it or not. He blinks a couple of times, clearing his vision, and the void or presence you felt earlier gradually releases its grip."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGive me the letter, {name}. I will not stand in the way of Sheres favored ones. You have my approval.\n"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Visionist Jorr-Dom Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101583,
+   "Playfield": "North of Elysium",
+   "Started": 1796156019316,
+   "LastLine": 1796156081440,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "And as it was written in the sky, he came to us. The one destined to carry out the will of Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am honored, Jorr-Dom."
+    },
+    {
+     "Kind": 0,
+     "Text": "Your modesty does not become you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBask in the glory of Shere.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Jorr-Dom leans forward."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhile it lasts... "
+    },
+    {
+     "Kind": 2,
+     "Text": "Oh, I'll make sure it lasts."
+    },
+    {
+     "Kind": 0,
+     "Text": "Perhaps...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Visionist closes his eyes and falls silent. You can't help sensing an uncomfortable void grabbing hold of you - invisible, but still very real according to your remaining senses. He suddenly opens his eyes, and you notice that his pupils are shrouded by a dark cloudy substance. He is staring right through you, his gaze fixed on the horizon far behind you. He then slowly begins to speak."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWe were traveling through space.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nCrossing immeasurable distances.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nPreparing to return one day.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd time passed.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThen we came back to our home.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd we found...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "you, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd you recovered the bond...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd you claimed the seat of power, graced by the favor of the Divine.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut not without our help...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Visionist mumbles the last part to himself, not concerned whether you heard it or not. He blinks a couple of times, clearing his vision, and the void or presence you felt earlier gradually releases its grip."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGive me the letter, {name}. I will not stand in the way of Sheres favored ones. You have my approval.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nRemember my words, {name}.\n"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd keep your mind sensitive to the signs of Shere."
+    }
+   ]
+  }
+ ]
+}

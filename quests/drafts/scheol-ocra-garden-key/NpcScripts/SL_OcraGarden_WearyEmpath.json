@@ -1,0 +1,81 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_OcraGarden_WearyEmpath",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    },
+    {
+     "Wait": 600000
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 1,
+      "Goto": "stay"
+     }
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "stay"
+    }
+   ]
+  },
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "Restart": "Spawned"
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "fighting"
+     }
+    },
+    {
+     "Wait": 3000
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "fighting"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_OGK_NPC_EMPATH@@"
+  }
+ ]
+}

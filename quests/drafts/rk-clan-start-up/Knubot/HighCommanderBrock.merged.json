@@ -1,0 +1,714 @@
+{
+ "Npcs": [
+  "@@Q_HCB_NPC_BROCK@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_CSU_ANALYSIS@@,@@Q_CSU_LOCATOR_RETURN@@"
+   ],
+   "Say": "su_delivery"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_HCB_T1@@,@@Q_HCB_T2@@,@@Q_HCB_T3@@,@@Q_HCB_T4@@,@@Q_HCB_T5@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_HCB_T5@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_HCB_T1@@ done"
+   ],
+   "Say": "rank_up"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "compliment": {
+   "Text": "That's a fine ring you're wearing, Commander.",
+   "Goto": "about_ring"
+  },
+  "accept_t1": {
+   "Text": "I'll get you those tags.",
+   "If": [
+    "!HasQuest @@Q_HCB_T1@@",
+    "!quest @@Q_HCB_T1@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "t1_given"
+  },
+  "leave": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "hand_in": {
+   "Text": "Here is the bag.",
+   "If": [
+    "HasAnyQuest @@Q_HCB_T1@@,@@Q_HCB_T2@@,@@Q_HCB_T3@@,@@Q_HCB_T4@@,@@Q_HCB_T5@@"
+   ],
+   "Goto": "hand_in_line"
+  },
+  "lost_bag": {
+   "Text": "I lost the bag.",
+   "If": [
+    "HasAnyQuest @@Q_HCB_T1@@,@@Q_HCB_T2@@,@@Q_HCB_T3@@,@@Q_HCB_T4@@,@@Q_HCB_T5@@",
+    "!has @@Q_HCB_ITEM_BAG@@"
+   ],
+   "Goto": "new_bag"
+  },
+  "show_ring": {
+   "Text": "Here is my ring.",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "show_line"
+  },
+  "no_ring_1": {
+   "Text": "I don't have my ring with me.",
+   "If": [
+    "quest @@Q_HCB_T1@@ done",
+    "!HasQuest @@Q_HCB_T2@@",
+    "!quest @@Q_HCB_T2@@ done",
+    "!has @@Q_HCB_ITEM_RING_1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "t2_given_roster"
+  },
+  "no_ring_2": {
+   "Text": "I don't have my ring with me.",
+   "If": [
+    "quest @@Q_HCB_T2@@ done",
+    "!HasQuest @@Q_HCB_T3@@",
+    "!quest @@Q_HCB_T3@@ done",
+    "!has @@Q_HCB_ITEM_RING_2@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "t3_given_roster"
+  },
+  "no_ring_3": {
+   "Text": "I don't have my ring with me.",
+   "If": [
+    "quest @@Q_HCB_T3@@ done",
+    "!HasQuest @@Q_HCB_T4@@",
+    "!quest @@Q_HCB_T4@@ done",
+    "!has @@Q_HCB_ITEM_RING_3@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "t4_given_roster"
+  },
+  "no_ring_4": {
+   "Text": "I don't have my ring with me.",
+   "If": [
+    "quest @@Q_HCB_T4@@ done",
+    "!HasQuest @@Q_HCB_T5@@",
+    "!quest @@Q_HCB_T5@@ done",
+    "!has @@Q_HCB_ITEM_RING_4@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "t5_given_roster"
+  },
+  "su_job_locator": {
+   "Text": "Anyone missing?",
+   "If": [
+    "quest @@Q_CSU_ANALYSIS@@ done",
+    "quest @@Q_CSU_LOCATOR@@ none"
+   ],
+   "Goto": "su_locator_given"
+  },
+  "su_job_requisition": {
+   "Text": "Need anything fetched?",
+   "If": [
+    "quest @@Q_CSU_ANALYSIS@@ done",
+    "quest @@Q_CSU_REQUISITION@@ none"
+   ],
+   "Goto": "su_requisition_given"
+  },
+  "su_ask_locator": {
+   "Text": "Where was Nodda Gregg again?",
+   "If": [
+    "HasQuest @@Q_CSU_LOCATOR@@"
+   ],
+   "Goto": "su_locator_busy"
+  },
+  "su_ask_requisition": {
+   "Text": "Where does the requisition go?",
+   "If": [
+    "HasQuest @@Q_CSU_REQUISITION@@"
+   ],
+   "Goto": "su_requisition_busy"
+  },
+  "su_lost_locator": {
+   "Text": "I lost the locator.",
+   "If": [
+    "HasAnyQuest @@Q_CSU_LOCATOR@@,@@Q_CSU_LOCATOR_RETURN@@",
+    "!has @@Q_CSU_ITEM_PERSONNEL_LOCATOR@@"
+   ],
+   "Goto": "su_new_locator"
+  },
+  "su_lost_requisition": {
+   "Text": "I lost the requisition order.",
+   "If": [
+    "HasQuest @@Q_CSU_REQUISITION@@",
+    "!has @@Q_CSU_ITEM_REQUISITION_ORDER@@"
+   ],
+   "Goto": "su_new_requisition"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}The commander barely looks up.{/emote}This outpost is Clan business. Move along."
+  },
+  "hello": {
+   "Text": [
+    "{emote}A heavy ring glints on the commander's hand.{/emote}",
+    "Stand easy. What do you want?"
+   ],
+   "Replies": [
+    "compliment",
+    "su_job_locator",
+    "su_job_requisition",
+    "su_ask_locator",
+    "su_ask_requisition",
+    "leave"
+   ]
+  },
+  "about_ring": {
+   "Text": [
+    "This? A Ring of Tir. Every one of them is earned in blood, not bought.",
+    "{delay 2}Bring me ten Grunt dog-tags from Omni-Tek soldiers in this bag, and you earn your first one. Do well, and there are four more ranks after it."
+   ],
+   "Replies": [
+    "accept_t1",
+    "leave"
+   ]
+  },
+  "t1_given": {
+   "Text": [
+    "{givequest @@Q_HCB_T1@@}",
+    "Here is the bag. Ten Grunt tags, from the fresh recruits Omni throws at us. Put each one in the bag and bring it back full."
+   ]
+  },
+  "later": {
+   "Text": "Then don't waste my time, soldier."
+  },
+  "busy": {
+   "Text": "Bag's not full yet. Ten tags, soldier. Show me the full bag when you have it.",
+   "Replies": [
+    "hand_in",
+    "lost_bag",
+    "su_job_locator",
+    "su_job_requisition",
+    "su_ask_locator",
+    "su_ask_requisition",
+    "leave"
+   ]
+  },
+  "hand_in_line": {
+   "Text": [
+    "Let's see it.",
+    "{opentrade}"
+   ]
+  },
+  "new_bag": {
+   "Text": [
+    "{spawn @@Q_HCB_ITEM_BAG@@ 1}",
+    "{emote}He tosses you another bag.{/emote}Don't lose this one."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make room and ask again."
+  },
+  "refused": {
+   "Text": "That's not what I asked for. A full bag of the right tags, or the ring I gave you. Nothing else."
+  },
+  "rank_up": {
+   "Text": "Good to see you again. If you want the next rank, show me the ring you earned.",
+   "Replies": [
+    "show_ring",
+    "no_ring_1",
+    "no_ring_2",
+    "no_ring_3",
+    "no_ring_4",
+    "su_job_locator",
+    "su_job_requisition",
+    "su_ask_locator",
+    "su_ask_requisition",
+    "leave"
+   ]
+  },
+  "show_line": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "all_done": {
+   "Text": "{emote}He nods at your ring.{/emote}High Commander of Tir. There is nothing more I can give you. Keep killing them.",
+   "Replies": [
+    "su_job_locator",
+    "su_job_requisition",
+    "su_ask_locator",
+    "su_ask_requisition"
+   ]
+  },
+  "t1_done": {
+   "Text": [
+    "{completequest @@Q_HCB_T1@@}",
+    "{emote}He weighs the bag in his hand.{/emote}Ten of them. Good work.",
+    "{delay 2}This is yours: the Watcher of Tir Ring. Wear it with pride.",
+    "{delay 2}Come back and show it to me when you are ready for the next rank."
+   ]
+  },
+  "t2_done": {
+   "Text": [
+    "{completequest @@Q_HCB_T2@@}",
+    "{emote}He weighs the bag in his hand.{/emote}Ten of them. Good work.",
+    "{delay 2}This is yours: the Sergeant of Tir Ring. Wear it with pride.",
+    "{delay 2}Come back and show it to me when you are ready for the next rank."
+   ]
+  },
+  "t2_given": {
+   "Text": [
+    "{givequest @@Q_HCB_T2@@}",
+    "{emote}He looks at the ring, then at you.{/emote}You earned that one. Next rank: ten Rookie dog-tags in a new bag. Go."
+   ]
+  },
+  "t3_done": {
+   "Text": [
+    "{completequest @@Q_HCB_T3@@}",
+    "{emote}He weighs the bag in his hand.{/emote}Ten of them. Good work.",
+    "{delay 2}This is yours: the Captain of Tir Ring. Wear it with pride.",
+    "{delay 2}Come back and show it to me when you are ready for the next rank."
+   ]
+  },
+  "t3_given": {
+   "Text": [
+    "{givequest @@Q_HCB_T3@@}",
+    "{emote}He looks at the ring, then at you.{/emote}You earned that one. Next rank: ten Regular dog-tags in a new bag. Go."
+   ]
+  },
+  "t4_done": {
+   "Text": [
+    "{completequest @@Q_HCB_T4@@}",
+    "{emote}He weighs the bag in his hand.{/emote}Ten of them. Good work.",
+    "{delay 2}This is yours: the Commander of Tir Ring. Wear it with pride.",
+    "{delay 2}Come back and show it to me when you are ready for the next rank."
+   ]
+  },
+  "t4_given": {
+   "Text": [
+    "{givequest @@Q_HCB_T4@@}",
+    "{emote}He looks at the ring, then at you.{/emote}You earned that one. Next rank: ten Elite dog-tags in a new bag. Go."
+   ]
+  },
+  "t5_done": {
+   "Text": [
+    "{completequest @@Q_HCB_T5@@}",
+    "{emote}He weighs the bag in his hand.{/emote}Ten of them. Good work.",
+    "{delay 2}This is yours: the High Commander of Tir Ring. Wear it with pride."
+   ]
+  },
+  "t5_given": {
+   "Text": [
+    "{givequest @@Q_HCB_T5@@}",
+    "{emote}He looks at the ring, then at you.{/emote}You earned that one. Next rank: ten Commander dog-tags in a new bag. Go."
+   ]
+  },
+  "t2_given_roster": {
+   "Text": [
+    "{givequest @@Q_HCB_T2@@}",
+    "{emote}He checks a battered roster instead.{/emote}Your name's on the list for that rank. Fine. Next rank: ten Rookie dog-tags in a new bag. Go."
+   ]
+  },
+  "t3_given_roster": {
+   "Text": [
+    "{givequest @@Q_HCB_T3@@}",
+    "{emote}He checks a battered roster instead.{/emote}Your name's on the list for that rank. Fine. Next rank: ten Regular dog-tags in a new bag. Go."
+   ]
+  },
+  "t4_given_roster": {
+   "Text": [
+    "{givequest @@Q_HCB_T4@@}",
+    "{emote}He checks a battered roster instead.{/emote}Your name's on the list for that rank. Fine. Next rank: ten Elite dog-tags in a new bag. Go."
+   ]
+  },
+  "t5_given_roster": {
+   "Text": [
+    "{givequest @@Q_HCB_T5@@}",
+    "{emote}He checks a battered roster instead.{/emote}Your name's on the list for that rank. Fine. Next rank: ten Commander dog-tags in a new bag. Go."
+   ]
+  },
+  "su_delivery": {
+   "Text": [
+    "Report.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "su_lost_locator",
+    "lost_bag"
+   ]
+  },
+  "su_analysis_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_ANALYSIS@@}",
+    "Bobic's analysis. Hm. Bad news for the Omnis, good news for us. Now, two things."
+   ],
+   "Replies": [
+    "su_job_locator",
+    "su_job_requisition"
+   ]
+  },
+  "su_locator_given": {
+   "Text": [
+    "{givequest @@Q_CSU_LOCATOR@@}",
+    "Nodda Gregg hasn't reported in. Take this locator, find him, and bring it back."
+   ]
+  },
+  "su_requisition_given": {
+   "Text": [
+    "{givequest @@Q_CSU_REQUISITION@@}",
+    "The outpost needs supplies. Take this requisition order to the Good Time Party Mixer in Newland City."
+   ]
+  },
+  "su_locator_busy": {
+   "Text": "Find Nodda Gregg. The locator will show you where.",
+   "Replies": [
+    "su_lost_locator"
+   ]
+  },
+  "su_requisition_busy": {
+   "Text": "The requisition goes to the Good Time Party Mixer, Newland City.",
+   "Replies": [
+    "su_lost_requisition"
+   ]
+  },
+  "su_locator_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_LOCATOR_RETURN@@}",
+    "So he's alive and complaining about food. Typical. Good work."
+   ]
+  },
+  "su_new_locator": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_PERSONNEL_LOCATOR@@ 1}",
+    "{emote}He hands you a spare locator.{/emote}Those cost money, soldier."
+   ],
+   "Fail": "full"
+  },
+  "su_new_requisition": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_REQUISITION_ORDER@@ 1}",
+    "{emote}He signs another order.{/emote}Newland City. Don't make me sign a third."
+   ],
+   "Fail": "full"
+  }
+ },
+ "Trades": {
+  "full_bag_1": {
+   "If": [
+    "HasQuest @@Q_HCB_T1@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_FULL_1@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "t1_done"
+  },
+  "loose_tags_1": {
+   "If": [
+    "HasQuest @@Q_HCB_T1@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_BAG@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HCB_ITEM_TAG_1@@",
+     "Count": 10
+    }
+   ],
+   "Goto": "t1_done"
+  },
+  "full_bag_2": {
+   "If": [
+    "HasQuest @@Q_HCB_T2@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_FULL_2@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "t2_done"
+  },
+  "loose_tags_2": {
+   "If": [
+    "HasQuest @@Q_HCB_T2@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_BAG@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HCB_ITEM_TAG_2@@",
+     "Count": 10
+    }
+   ],
+   "Goto": "t2_done"
+  },
+  "full_bag_3": {
+   "If": [
+    "HasQuest @@Q_HCB_T3@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_FULL_3@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "t3_done"
+  },
+  "loose_tags_3": {
+   "If": [
+    "HasQuest @@Q_HCB_T3@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_BAG@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HCB_ITEM_TAG_3@@",
+     "Count": 10
+    }
+   ],
+   "Goto": "t3_done"
+  },
+  "full_bag_4": {
+   "If": [
+    "HasQuest @@Q_HCB_T4@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_FULL_4@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "t4_done"
+  },
+  "loose_tags_4": {
+   "If": [
+    "HasQuest @@Q_HCB_T4@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_BAG@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HCB_ITEM_TAG_4@@",
+     "Count": 10
+    }
+   ],
+   "Goto": "t4_done"
+  },
+  "full_bag_5": {
+   "If": [
+    "HasQuest @@Q_HCB_T5@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_FULL_5@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "t5_done"
+  },
+  "loose_tags_5": {
+   "If": [
+    "HasQuest @@Q_HCB_T5@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_BAG@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HCB_ITEM_TAG_5@@",
+     "Count": 10
+    }
+   ],
+   "Goto": "t5_done"
+  },
+  "show_ring_1": {
+   "If": [
+    "quest @@Q_HCB_T1@@ done",
+    "!HasQuest @@Q_HCB_T2@@",
+    "!quest @@Q_HCB_T2@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_RING_1@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t2_given"
+  },
+  "show_ring_2": {
+   "If": [
+    "quest @@Q_HCB_T2@@ done",
+    "!HasQuest @@Q_HCB_T3@@",
+    "!quest @@Q_HCB_T3@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_RING_2@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t3_given"
+  },
+  "show_ring_3": {
+   "If": [
+    "quest @@Q_HCB_T3@@ done",
+    "!HasQuest @@Q_HCB_T4@@",
+    "!quest @@Q_HCB_T4@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_RING_3@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t4_given"
+  },
+  "show_ring_4": {
+   "If": [
+    "quest @@Q_HCB_T4@@ done",
+    "!HasQuest @@Q_HCB_T5@@",
+    "!quest @@Q_HCB_T5@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCB_ITEM_RING_4@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t5_given"
+  },
+  "su_analysis": {
+   "If": [
+    "HasQuest @@Q_CSU_ANALYSIS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_SUBSTANCE_ANALYSIS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "su_analysis_taken"
+  },
+  "su_locator": {
+   "If": [
+    "HasQuest @@Q_CSU_LOCATOR_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_PERSONNEL_LOCATOR@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "su_locator_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

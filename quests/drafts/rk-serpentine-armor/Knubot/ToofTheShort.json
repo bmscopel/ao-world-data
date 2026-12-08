@@ -1,0 +1,176 @@
+{
+ "Npcs": [
+  "@@Q_SER_NPC_TOOF@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SER_HELMET_RETURN@@"
+   ],
+   "Say": "done_helmet"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SER_SLEEVES_RETURN@@"
+   ],
+   "Say": "done_sleeves"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SER_HELMET_KILL@@,@@Q_SER_SLEEVES_KILL@@"
+   ],
+   "Say": "hunting"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "take_helmet": {
+   "Text": "I'll take on Abmouth Supremus for the helmet.",
+   "If": [
+    "!quest @@Q_SER_HELMET_KILL@@ done",
+    "!HasQuest @@Q_SER_HELMET_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 26
+    }
+   ],
+   "Goto": "given_helmet"
+  },
+  "take_sleeves": {
+   "Text": "I'll take on Aztur the Immortal for the sleeves.",
+   "If": [
+    "!quest @@Q_SER_SLEEVES_KILL@@ done",
+    "!HasQuest @@Q_SER_SLEEVES_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 39
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 61
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given_sleeves"
+  },
+  "leave": {
+   "Text": "Not now.",
+   "Goto": "close"
+  },
+  "ask_helmet_late": {
+   "Text": "What about the helmet?",
+   "If": [
+    "!quest @@Q_SER_HELMET_KILL@@ done",
+    "!HasQuest @@Q_SER_HELMET_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 25
+    }
+   ],
+   "Goto": "helmet_late"
+  },
+  "ask_sleeves_early": {
+   "Text": "What about the sleeves?",
+   "If": [
+    "!quest @@Q_SER_SLEEVES_KILL@@ done",
+    "!HasQuest @@Q_SER_SLEEVES_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 40
+    }
+   ],
+   "Goto": "sleeves_early"
+  },
+  "ask_sleeves_late": {
+   "Text": "What about the sleeves?",
+   "If": [
+    "!quest @@Q_SER_SLEEVES_KILL@@ done",
+    "!HasQuest @@Q_SER_SLEEVES_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 60
+    }
+   ],
+   "Goto": "sleeves_late"
+  }
+ },
+ "Lines": {
+  "given_helmet": {
+   "Text": [
+    "{givequest @@Q_SER_HELMET_KILL@@}",
+    "Good. Abmouth Supremus waits in the Condemned Subway. Come back when it's done and the helmet is yours."
+   ]
+  },
+  "done_helmet": {
+   "Text": [
+    "{completequest @@Q_SER_HELMET_RETURN@@}",
+    "{emote}Toof nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine helmet. It will grow with you."
+   ]
+  },
+  "given_sleeves": {
+   "Text": [
+    "{givequest @@Q_SER_SLEEVES_KILL@@}",
+    "Good. Aztur the Immortal waits in the Temple of Three Winds. Come back when it's done and the sleeves is yours."
+   ]
+  },
+  "done_sleeves": {
+   "Text": [
+    "{completequest @@Q_SER_SLEEVES_RETURN@@}",
+    "{emote}Toof nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine sleeves. It will grow with you."
+   ]
+  },
+  "hello": {
+   "Text": "{emote}Toof the Short squints up at you.{/emote}Small folk start small. I have work for the young ones, if you're quick about it.",
+   "Replies": [
+    "take_helmet",
+    "take_sleeves",
+    "ask_helmet_late",
+    "ask_sleeves_early",
+    "ask_sleeves_late",
+    "leave"
+   ]
+  },
+  "hunting": {
+   "Text": "You still have a hunt to finish. Don't come back empty-handed.",
+   "Replies": [
+    "take_helmet",
+    "take_sleeves",
+    "ask_helmet_late",
+    "ask_sleeves_early",
+    "ask_sleeves_late",
+    "leave"
+   ]
+  },
+  "helmet_late": {
+   "Text": "{emote}Toof looks you over and sighs.{/emote}You have outgrown the helmet. What I make is cut for a smaller fighter, and I can't make it for you any more."
+  },
+  "sleeves_early": {
+   "Text": "{emote}Toof shakes his head.{/emote}Not yet. Come back when you have reached level 40, and we'll talk about the sleeves."
+  },
+  "sleeves_late": {
+   "Text": "{emote}Toof looks you over and sighs.{/emote}You have outgrown the sleeves. What I make is cut for a smaller fighter, and I can't make it for you any more."
+  }
+ }
+}

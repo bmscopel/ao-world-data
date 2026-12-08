@@ -1,0 +1,90 @@
+{
+ "Npcs": [
+  "@@NPC_LAN_ANDRINE@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "coils": {
+   "Text": "Do coils and spindles really work out here?",
+   "Goto": "coils"
+  },
+  "stretcher": {
+   "Text": "What happened to Commander Stretcher?",
+   "Goto": "stretcher"
+  },
+  "why": {
+   "Text": "Why would Shadowlands technology work better here?",
+   "Goto": "why"
+  },
+  "kits": {
+   "Text": "So what should I carry instead?",
+   "Goto": "kits"
+  },
+  "bye": {
+   "Text": "Thanks, doc.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The medic looks up from a tray of instruments.{/emote}",
+    "Andrine Richard, field medic. If you are bleeding, sit down. If you are not, you probably will be soon. Ask me anything about patching yourself up out here."
+   ],
+   "Replies": [
+    "coils",
+    "stretcher",
+    "why",
+    "bye"
+   ]
+  },
+  "coils": {
+   "Text": [
+    "Better than they do at home, oddly enough. The Shadowlands coils and spindles hold their charge here and heal clean.",
+    "{delay 2}Our own kits are another story."
+   ],
+   "Replies": [
+    "stretcher",
+    "why",
+    "kits",
+    "bye"
+   ]
+  },
+  "stretcher": {
+   "Text": [
+    "Commander Stretcher was one of the first sent in to scout. He came back carried, not walking.",
+    "{delay 2}His squad patched him with standard issue, Treatment Laboratories and First-Aid Kits, and nothing took. Nothing at all."
+   ],
+   "Replies": [
+    "why",
+    "kits",
+    "bye"
+   ]
+  },
+  "why": {
+   "Text": [
+    "My team thinks this whole region is tied to the Source, far more tightly than anywhere on Rubi-Ka. Spirit technology is built around the Source, so it feels at home here.",
+    "{delay 2}Why the old kits fail, I honestly cannot tell you yet."
+   ],
+   "Replies": [
+    "kits",
+    "coils",
+    "bye"
+   ]
+  },
+  "kits": {
+   "Text": [
+    "Coils and spindles, for a start. The newer Health and Nano Rechargers and the Stims work as well. They mix Rubi-Ka and Shadowlands technology.",
+    "{delay 2}You can build them if you have the skills, or buy them in any general store."
+   ],
+   "Replies": [
+    "stretcher",
+    "bye"
+   ]
+  }
+ }
+}

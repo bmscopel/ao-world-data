@@ -1,0 +1,76 @@
+[
+ {
+  "Hash": "@@Q_ELMO_KILL@@",
+  "Name": "A Devouring Challenge",
+  "Title": "Kill 3 Devourers of Life",
+  "Description": "Kill 3 Devourers of Life<BR><BR>Guard Elmo Fitz at the foot of the Port 7 ramp wants to see what you are made of. The Devourers of Life roam south of the building and around the back. They are social and come in groups.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_DEVOURER_OF_LIFE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ELMO_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ELMO_RETURN@@",
+  "Name": "Return to Guard Elmo Fitz",
+  "Title": "Return to Guard Elmo Fitz",
+  "Description": "Return to Guard Elmo Fitz<BR><BR>You killed the three Devourers of Life. Go back to Guard Elmo Fitz at the foot of the Port 7 ramp and tell him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_ELMO_KILL@@",
+   "Credits": 50000,
+   "Xp": 50000
+  }
+ },
+ {
+  "Hash": "@@Q_ELMO_DEVICE@@",
+  "Name": "A Bigger Challenge",
+  "Title": "Take the device to One Who Wins Over Mind",
+  "Description": "Take the device to One Who Wins Over Mind<BR><BR>Guard Elmo Fitz gave you a device and asked you to take it north to One Who Wins Over Mind, at the Melting Pot.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_WINS_OVER_MIND@@",
+   "SpecItem": "@@ITEM_ELMO_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_ELMO_DEVICE@@",
+   "Credits": 20000,
+   "Xp": 20000
+  }
+ }
+]

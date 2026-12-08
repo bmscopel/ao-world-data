@@ -1,0 +1,18 @@
+{
+ "@@Q_SB_FONTAIN@@": {
+  "kind": "quest",
+  "quest": "rk-soulbound"
+ },
+ "@@Q_SB_RELICS@@": {
+  "kind": "quest",
+  "quest": "rk-soulbound"
+ },
+ "@@Q_SB_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "rk-soulbound"
+ },
+ "@@Q_SB_ITEM_AWAKENED_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "rk-soulbound"
+ }
+}

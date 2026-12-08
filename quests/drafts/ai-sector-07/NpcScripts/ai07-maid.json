@@ -1,0 +1,641 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-maid",
+ "Handlers": [
+  {
+   "On": "HealthBelow",
+   "Percent": 85,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          4
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          6
+         ],
+         "Count": 2,
+         "Radius": 3,
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 70,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          4
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          6
+         ],
+         "Count": 2,
+         "Radius": 3,
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 55,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          4
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          6
+         ],
+         "Count": 2,
+         "Radius": 3,
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 40,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          4
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          6
+         ],
+         "Count": 2,
+         "Radius": 3,
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 25,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          4
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          6
+         ],
+         "Count": 2,
+         "Radius": 3,
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 10,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          4
+         ],
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NURSE@@",
+         "Offset": [
+          -14,
+          0,
+          0
+         ],
+         "Count": 2,
+         "Radius": 4,
+         "JoinFight": true
+        }
+       },
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+         "Offset": [
+          -14,
+          0,
+          6
+         ],
+         "Count": 2,
+         "Radius": 3,
+         "Tag": "guardian",
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "guardian",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_GUARDIAN@@",
+      "Offset": [
+       -14,
+       0,
+       0
+      ],
+      "Count": 2,
+      "Radius": 3,
+      "Tag": "guardian",
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    30000,
+    60000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Gt": 2,
+      "Goto": "idle"
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_OFFSPRING@@",
+      "Offset": [
+       0,
+       0,
+       -10
+      ],
+      "Tag": "offspring",
+      "JoinFight": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ],
+   "ChancePercent": 40
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_MAID@@"
+  }
+ ]
+}

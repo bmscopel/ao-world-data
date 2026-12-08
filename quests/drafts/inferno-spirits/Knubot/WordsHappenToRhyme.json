@@ -1,0 +1,155 @@
+{
+ "Npcs": [
+  "@@Q_SPI_NPC_RHYME@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SPI_HUNT_RETURN@@"
+   ],
+   "Say": "hunt_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SPI_HUNT_CONTEMPLATING@@,@@Q_SPI_HUNT_UNREPENTANT@@,@@Q_SPI_HUNT_DISRUPTION@@"
+   ],
+   "Say": "hunt_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SPI_NUC_ARGEF@@,@@Q_SPI_NUC_ARGEELE@@,@@Q_SPI_NUC_SORLIVET@@,@@Q_SPI_NUC_DELIVER@@"
+   ],
+   "Say": "nuc_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_HUNT_RETURN@@ done",
+    "!quest @@Q_SPI_NUC_ARGEF@@ done",
+    "!HasQuest @@Q_SPI_NUC_ARGEF@@"
+   ],
+   "Say": "offer_nuclei"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_HUNT_RETURN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_spirits": {
+   "Text": "What troubles the valley?",
+   "Goto": "spirits"
+  },
+  "accept_hunt": {
+   "Text": "I'll put them to rest.",
+   "If": [
+    "!quest @@Q_SPI_HUNT_CONTEMPLATING@@ done",
+    "!HasQuest @@Q_SPI_HUNT_CONTEMPLATING@@"
+   ],
+   "Goto": "hunt_given"
+  },
+  "accept_nuclei": {
+   "Text": "What else do you need?",
+   "If": [
+    "!quest @@Q_SPI_NUC_ARGEF@@ done",
+    "!HasQuest @@Q_SPI_NUC_ARGEF@@"
+   ],
+   "Goto": "nuc_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto bows its head, and speaks in a sing-song voice.{/emote}",
+    "{delay 1}A traveller comes to the Valley of the Dead, where spirits walk and the ground burns red."
+   ],
+   "Replies": [
+    "what_spirits",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Your road is long, but not yet here. Come back when you have grown, my dear."
+  },
+  "spirits": {
+   "Text": [
+    "Some spirits think, and some regret, and none of them have rested yet.",
+    "{delay 2}Five Contemplating, five Unrepentant, then the Spirit of Disruption, the most malevolent."
+   ],
+   "Replies": [
+    "accept_hunt",
+    "decline"
+   ]
+  },
+  "hunt_given": {
+   "Text": [
+    "{givequest @@Q_SPI_HUNT_CONTEMPLATING@@}",
+    "Go now, and do not fear the dark. Return to me when you have made your mark."
+   ]
+  },
+  "hunt_busy": {
+   "Text": "Five that think and five that grieve, then Disruption. Only then may you leave."
+  },
+  "hunt_done": {
+   "Text": [
+    "{completequest @@Q_SPI_HUNT_RETURN@@}",
+    "The valley sighs, the spirits sleep. Take this light, a gift to keep.",
+    "{delay 2}But there is more, if you will stay: a task that leads another way."
+   ],
+   "Replies": [
+    "accept_nuclei",
+    "decline"
+   ]
+  },
+  "offer_nuclei": {
+   "Text": "You have returned, as I foretold. Another task, if you are bold?",
+   "Replies": [
+    "accept_nuclei",
+    "decline"
+   ]
+  },
+  "nuc_given": {
+   "Text": [
+    "{givequest @@Q_SPI_NUC_ARGEF@@}",
+    "The Somphos dwell to the east of here: Argef, Argeele, and Sorlivet near.",
+    "{delay 2}Five, then five, then one; take their Nuclei when you are done.",
+    "{delay 2}Bring all three to One Who Asks The Unasked; that one will tell you what is masked."
+   ]
+  },
+  "nuc_busy": {
+   "Text": "The Nuclei, all three, you see, go to the one who asks, not me."
+  },
+  "after": {
+   "Text": "Your path now lies with the one who asks. May you be equal to your tasks."
+  },
+  "later": {
+   "Text": "Then go in peace, and come again. The dead will wait; they always have, since then."
+  }
+ }
+}

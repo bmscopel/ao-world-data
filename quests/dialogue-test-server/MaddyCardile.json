@@ -1,0 +1,121 @@
+{
+ "Npc": "Maddy Cardile",
+ "Nodes": {
+  "n0": "Hello there, young one.",
+  "n1": "You should not mingle with people like him, child.",
+  "n2": "Well, now. You are one of those. I don't have the time or patience to deal with you. Get lost before I tell one of the peacekeepers what you are up to.",
+  "n3": "I'm disappointed in you, child. I will give you my credit card if you leave me alone. Money is not worth risking anyone's life for. Not even yours.",
+  "n4": "Leave now, before I change my mind."
+ },
+ "Edges": {
+  "n0": {
+   "I heard you have not donated any money to Karrec's cause.": "n1"
+  },
+  "n1": {
+   "I am here to collect your donation. Who I mingle with is not your business.": "n2"
+  },
+  "n2": {
+   "I kick peacekeeper butt for fun. Tell them and I will show you!": "n3"
+  },
+  "n3": {
+   "I knew you would come to your senses, old woman.": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Maddy Cardile",
+   "NpcType": 50000,
+   "NpcInstance": 1091765,
+   "Playfield": "Andromeda",
+   "Started": 1795921327768,
+   "LastLine": 1795921334677,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there, young one."
+    },
+    {
+     "Kind": 2,
+     "Text": "I heard you have not donated any money to Karrec's cause."
+    },
+    {
+     "Kind": 0,
+     "Text": "You should not mingle with people like him, child."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am here to collect your donation. Who I mingle with is not your business."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, now. You are one of those. I don't have the time or patience to deal with you. Get lost before I tell one of the peacekeepers what you are up to."
+    },
+    {
+     "Kind": 2,
+     "Text": "I kick peacekeeper butt for fun. Tell them and I will show you!"
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm disappointed in you, child. I will give you my credit card if you leave me alone. Money is not worth risking anyone's life for. Not even yours."
+    },
+    {
+     "Kind": 2,
+     "Text": "I knew you would come to your senses, old woman."
+    },
+    {
+     "Kind": 0,
+     "Text": "Leave now, before I change my mind."
+    }
+   ]
+  },
+  {
+   "Npc": "Maddy Cardile",
+   "NpcType": 50000,
+   "NpcInstance": 1069883,
+   "Playfield": "Andromeda",
+   "Started": 1795267421403,
+   "LastLine": 1795267429486,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there, young one."
+    },
+    {
+     "Kind": 2,
+     "Text": "I heard you have not donated any money to Karrec's cause."
+    },
+    {
+     "Kind": 0,
+     "Text": "You should not mingle with people like him, child."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am here to collect your donation. Who I mingle with is not your business."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, now. You are one of those. I don't have the time or patience to deal with you. Get lost before I tell one of the peacekeepers what you are up to."
+    },
+    {
+     "Kind": 2,
+     "Text": "I kick peacekeeper butt for fun. Tell them and I will show you!"
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm disappointed in you, child. I will give you my credit card if you leave me alone. Money is not worth risking anyone's life for. Not even yours."
+    },
+    {
+     "Kind": 2,
+     "Text": "I knew you would come to your senses, old woman."
+    },
+    {
+     "Kind": 0,
+     "Text": "Leave now, before I change my mind."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "@@Q_GL_REWARD_SUMMERS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 231389,
+      "HighId": 231390,
+      "Name": "Life Lichen",
+      "Ql": "level"
+     },
+     {
+      "Id": 231389,
+      "HighId": 231390,
+      "Name": "Life Lichen",
+      "Ql": "level"
+     },
+     {
+      "Id": 231389,
+      "HighId": 231390,
+      "Name": "Life Lichen",
+      "Ql": "level"
+     },
+     {
+      "Id": 231389,
+      "HighId": 231390,
+      "Name": "Life Lichen",
+      "Ql": "level"
+     },
+     {
+      "Id": 231389,
+      "HighId": 231390,
+      "Name": "Life Lichen",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_GL_REWARD_WINTERS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 231391,
+      "HighId": 231392,
+      "Name": "Notum Slug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231391,
+      "HighId": 231392,
+      "Name": "Notum Slug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231391,
+      "HighId": 231392,
+      "Name": "Notum Slug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231391,
+      "HighId": 231392,
+      "Name": "Notum Slug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231391,
+      "HighId": 231392,
+      "Name": "Notum Slug",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_GL_REWARD_AUTUMNS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 231394,
+      "HighId": 231395,
+      "Name": "Power Bug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231394,
+      "HighId": 231395,
+      "Name": "Power Bug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231394,
+      "HighId": 231395,
+      "Name": "Power Bug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231394,
+      "HighId": 231395,
+      "Name": "Power Bug",
+      "Ql": "level"
+     },
+     {
+      "Id": 231394,
+      "HighId": 231395,
+      "Name": "Power Bug",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

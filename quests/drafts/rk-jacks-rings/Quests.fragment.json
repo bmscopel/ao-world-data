@@ -1,0 +1,314 @@
+[
+ {
+  "Hash": "@@Q_JR_ADV@@",
+  "Name": "Jack's rings: Adventurer",
+  "Title": "Bring the Jack's Head to Kendric Kuzio",
+  "Description": "Bring the Jack's Head to Kendric Kuzio<BR><BR>Kendric Kuzio (Deep Artery Valley 1550x1000) wants the Jack's Head from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Kendric Kuzio. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_KUZIO@@",
+   "SpecItem": "@@Q_JR_ITEM_HEAD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_ADV@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_AGE@@",
+  "Name": "Jack's rings: Agent",
+  "Title": "Bring the Proof of what happened to Joslyn to Susan Furor",
+  "Description": "Bring the Proof of what happened to Joslyn to Susan Furor<BR><BR>Susan Furor (Galway County 1220x1940) wants the Proof of what happened to Joslyn from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Susan Furor. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_FUROR@@",
+   "SpecItem": "@@Q_JR_ITEM_JOSLYN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_AGE@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_BUR@@",
+  "Name": "Jack's rings: Bureaucrat",
+  "Title": "Bring the Important looking briefcase to Nolan Deslandes",
+  "Description": "Bring the Important looking briefcase to Nolan Deslandes<BR><BR>Nolan Deslandes (Newland City, Neuter'r'us 446x340) wants the Important looking briefcase from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Nolan Deslandes. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_DESLANDES@@",
+   "SpecItem": "@@Q_JR_ITEM_BRIEFCASE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_BUR@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_DOC@@",
+  "Name": "Jack's rings: Doctor",
+  "Title": "Bring the DNA Sample to Quintus Romulus",
+  "Description": "Bring the DNA Sample to Quintus Romulus<BR><BR>Quintus Romulus (The Longest Road 2115x795) wants the DNA Sample from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Quintus Romulus. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_ROMULUS@@",
+   "SpecItem": "@@Q_JR_ITEM_DNA@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_DOC@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_ENF@@",
+  "Name": "Jack's rings: Enforcer",
+  "Title": "Bring the Jack's Reinforced Gloves to Bonzo",
+  "Description": "Bring the Jack's Reinforced Gloves to Bonzo<BR><BR>Bonzo (Mort, Beer and Booze in Hope 2837x1932) wants the Jack's Reinforced Gloves from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Bonzo. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_BONZO@@",
+   "SpecItem": "@@Q_JR_ITEM_GLOVES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_ENF@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_ENG@@",
+  "Name": "Jack's rings: Engineer",
+  "Title": "Bring the Remains of a long lost pet to Janella Gheron",
+  "Description": "Bring the Remains of a long lost pet to Janella Gheron<BR><BR>Janella Gheron (Greater Tir County, Cyborg Barracks 3232x2340) wants the Remains of a long lost pet from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Janella Gheron. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_GHERON@@",
+   "SpecItem": "@@Q_JR_ITEM_PET@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_ENG@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_FIX@@",
+  "Name": "Jack's rings: Fixer",
+  "Title": "Bring the Jack's Head to Ted \"Gridman\" Johnson",
+  "Description": "Bring the Jack's Head to Ted \"Gridman\" Johnson<BR><BR>Ted \"Gridman\" Johnson (Fixer Grid, top floor (coordinates unknown)) wants the Jack's Head from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Ted \"Gridman\" Johnson. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_GRIDMAN@@",
+   "SpecItem": "@@Q_JR_ITEM_HEAD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_FIX@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_MAR@@",
+  "Name": "Jack's rings: Martial Artist",
+  "Title": "Bring the Severed leg of the Grand Master to Daedra Iberra",
+  "Description": "Bring the Severed leg of the Grand Master to Daedra Iberra<BR><BR>Daedra Iberra (Pleasant Meadows, castle top spire 1510x720) wants the Severed leg of the Grand Master from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Daedra Iberra. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_IBERRA@@",
+   "SpecItem": "@@Q_JR_ITEM_LEG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_MAR@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_MET@@",
+  "Name": "Jack's rings: Meta-Physicist",
+  "Title": "Bring the Glowing Amygdaloid Nucleus to Elmer Raag",
+  "Description": "Bring the Glowing Amygdaloid Nucleus to Elmer Raag<BR><BR>Elmer Raag (Mort 1730x940) wants the Glowing Amygdaloid Nucleus from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Elmer Raag. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_ELMER@@",
+   "SpecItem": "@@Q_JR_ITEM_NUCLEUS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_MET@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_NAN@@",
+  "Name": "Jack's rings: Nano-Technician",
+  "Title": "Bring the Glowing Amygdaloid Nucleus to Robin Raag",
+  "Description": "Bring the Glowing Amygdaloid Nucleus to Robin Raag<BR><BR>Robin Raag (Southern Fouls Hills, Smuggler's Den 1740x880) wants the Glowing Amygdaloid Nucleus from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Robin Raag. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_ROBIN@@",
+   "SpecItem": "@@Q_JR_ITEM_NUCLEUS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_NAN@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_SOL@@",
+  "Name": "Jack's rings: Soldier",
+  "Title": "Bring the Bloodstained Dog-tag to Captain Lewison",
+  "Description": "Bring the Bloodstained Dog-tag to Captain Lewison<BR><BR>Captain Lewison (Stret West Bank, Reet's Retreat 1196x2818) wants the Bloodstained Dog-tag from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Captain Lewison. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_LEWISON@@",
+   "SpecItem": "@@Q_JR_ITEM_DOGTAG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_SOL@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JR_TRA@@",
+  "Name": "Jack's rings: Trader",
+  "Title": "Bring the Jack's Head to Monday Klein",
+  "Description": "Bring the Jack's Head to Monday Klein<BR><BR>Monday Klein (Stret East Bank 1300x885) wants the Jack's Head from a Jack \"Leg-Chopper\" Clone. The clones appear at the Soul Swapper camps in Varmint Woods (2830x2720, 2170x1100, 3750x1005, 2515x440 and 4080x350). Kill one, loot the item and hand it to Monday Klein. The real Jack does not carry it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JR_NPC_KLEIN@@",
+   "SpecItem": "@@Q_JR_ITEM_HEAD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JR_R_TRA@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

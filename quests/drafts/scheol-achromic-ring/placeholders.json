@@ -1,0 +1,118 @@
+{
+ "@@Q_ACH_PARTS@@": {
+  "kind": "quest",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_TRIAL@@": {
+  "kind": "quest",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_BOSS@@": {
+  "kind": "quest",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_RING@@": {
+  "kind": "quest",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_SKIP@@": {
+  "kind": "quest",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_R_MARK@@": {
+  "kind": "reward",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_R_SPIKE@@": {
+  "kind": "reward",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_R_RING@@": {
+  "kind": "reward",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_R_SKIP@@": {
+  "kind": "reward",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_NPC_ERGO@@": {
+  "kind": "npc",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_NPC_LEADING_BLOSSOM@@": {
+  "kind": "npc",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_NPC_SOUL_DEMON@@": {
+  "kind": "npc",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_MOB_ARCH_DEMON@@": {
+  "kind": "mob",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_WIDGET@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_RAVIN@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_NAVI@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_SPHERE@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_MONITOR@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_MARK@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_GLOBE@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_SPIKE@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_SCUBA@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_PF_TRIAL@@": {
+  "kind": "other",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ENTRANCE_TRIAL@@": {
+  "kind": "other",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_CALIGINOUS_ARTILLERY@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_CALIGINOUS_CONTROL@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_CALIGINOUS_EXTERMINATION@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_CALIGINOUS_INFANTRY@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ },
+ "@@Q_ACH_ITEM_CALIGINOUS_SUPPORT@@": {
+  "kind": "item",
+  "quest": "scheol-achromic-ring"
+ }
+}

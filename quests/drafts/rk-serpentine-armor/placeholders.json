@@ -1,0 +1,126 @@
+{
+ "@@Q_SER_HELMET_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_HELMET_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_HELMET@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_HELMET@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_SLEEVES_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_SLEEVES_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_SLEEVES@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_SLEEVES@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_BOOTS_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_BOOTS_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_BOOTS@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_BOOTS@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_LEGWEAR_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_LEGWEAR_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_LEGWEAR@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_LEGWEAR@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_SUIT_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_SUIT_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_SUIT@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_SUIT@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_GLOVES_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_GLOVES_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_GLOVES@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_GLOVES@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_SHOULDER_KILL@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_SHOULDER_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_R_SHOULDER@@": {
+  "kind": "reward",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_MOB_SHOULDER@@": {
+  "kind": "mob",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_NPC_TOOF@@": {
+  "kind": "npc",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_NPC_ANTHIX@@": {
+  "kind": "npc",
+  "quest": "rk-serpentine-armor"
+ },
+ "@@Q_SER_NPC_FIONA@@": {
+  "kind": "npc",
+  "quest": "rk-serpentine-armor"
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "@@Q_KY_NPC_CLEAR_THOUGHT@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_DEVELOPING_WORDS@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_THE_SAME@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_LIKE_OTHER@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_KIRA_QUINN@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_SHAWN_RAMSEY@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_MIYA_OKUMA@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_NEVER_STOPS_LOOKING@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_FULL_OF_COMPASSION@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_NPC_VANWARD@@": {
+  "kind": "npc",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_VALIRASH@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_GLUARASH@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_MOSSY_GIRDER@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_LA_CROIX@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_CEMETIERE@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_JUMEAUX@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_MARISSA@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_CAMA_EL@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_CALAN_CUR@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_SUN_LENS@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_EL_KARAT@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_OR_MODA@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_CUR_MAN@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_TRACE_NORTH@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_TRACE_SOUTHEAST@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_TRACE_BETWEEN@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_SICKLY_CHIMERA@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_CYCLADES_LAST@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MOB_FIREKEEPER_ARGOTH@@": {
+  "kind": "mob",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_INTERFEROMETER@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PLATE_WEST@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PLATE_NORTH@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PLATE_EAST@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_REPORT_1@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_REPORT_2@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_REPORT_3@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_TONGUE@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_EYE@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_HEART@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_LIVER@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_FULL_TEMPESTUOUS@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_FULL_REPOSEFUL@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_FULL_UNSHAKABLE@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_KEY_OCRA@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_KEY_ROCH@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PATTERN_ESSENCE@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PATTERN_ABHAN@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PATTERN_BHOTAAR@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PATTERN_CHI@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_PATTERN_DOM@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_CHIMERA_FANG@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_COLLAR@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_STATUS_LIST@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_GLOWING_BARK@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_VALIRASH@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_GLUARASH@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CT_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_GIRDER@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_GIRDER_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_PLATE_W@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_PLATE_N@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_PLATE_E@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_COAT@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_PLATE_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_SAME_LACROIX@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_SAME_CEMETIERE@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_SAME_JUMEAUX@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_SAME_MARISSA@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_EMBRYO_SAME@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_SAME_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LIKE_TEMP@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LIKE_REPO@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LIKE_UNSH@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_EMBRYO_LIKE@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LIKE_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_PACT@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_RITUALS@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_ESSENCE@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_R1@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_R2@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_R3@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_R_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_U1@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_U2@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_U3@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_HC_U_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_BLUEPRINT@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ESSENCE@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_TRACE_N@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_TRACE_SE@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_TRACE_MID@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_TRACE_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LISTEN_KIRA@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LISTEN_SHAWN@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LISTEN_MIYA@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_RING@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_LISTEN_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_MATE@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CHIMERA_1@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CHIMERA_2@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CHIMERA_3@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CHIMERA_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_STATUS@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CYCLADES@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_CYCLADES_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_BARK@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ARGOTH@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_R_VANWARD@@": {
+  "kind": "reward",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_VANWARD_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_EMPTY_TEMPESTUOUS@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_EMPTY_REPOSEFUL@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ },
+ "@@Q_KY_ITEM_EMPTY_UNSHAKABLE@@": {
+  "kind": "item",
+  "quest": "scheol-knowledge-of-yuttos"
+ }
+}

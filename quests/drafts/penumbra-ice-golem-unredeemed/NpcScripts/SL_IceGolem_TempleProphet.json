@@ -1,0 +1,41 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_IceGolem_TempleProphet",
+ "Params": {
+  "Acolyte": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Acolyte",
+      "Offset": [
+       0,
+       0,
+       2
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_VSA_MOB_BELA@@",
+   "Args": {
+    "Acolyte": "@@Q_VSA_NPC_ARDENT_GULU_VAN@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IGR_MOB_NAR_VAN@@",
+   "Args": {
+    "Acolyte": "@@Q_IGR_NPC_CAMA_HUME@@"
+   }
+  }
+ ]
+}

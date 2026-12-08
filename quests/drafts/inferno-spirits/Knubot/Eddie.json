@@ -1,0 +1,95 @@
+{
+ "Npcs": [
+  "@@Q_SPI_NPC_EDDIE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SPI_ALGO@@",
+    "!has @@Q_SPI_ITEM_ALGORITHM@@"
+   ],
+   "Say": "hello_quest"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "what_do": {
+   "Text": "What do you do?",
+   "If": [
+    "HasQuest @@Q_SPI_ALGO@@",
+    "!has @@Q_SPI_ITEM_ALGORITHM@@"
+   ],
+   "Goto": "pitch"
+  },
+  "buy": {
+   "Text": "I'll take it.",
+   "If": [
+    "HasQuest @@Q_SPI_ALGO@@",
+    "!has @@Q_SPI_ITEM_ALGORITHM@@"
+   ],
+   "Goto": "trade"
+  },
+  "no_thanks": {
+   "Text": "No thanks.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}He leans against the wall, chewing on something.{/emote}Nice day for it."
+  },
+  "hello_quest": {
+   "Text": "{emote}He leans against the wall and looks you over.{/emote}You lost, or you looking for something?",
+   "Replies": [
+    "what_do",
+    "no_thanks"
+   ]
+  },
+  "pitch": {
+   "Text": [
+    "Me? A bit of this, a bit of that. Software, mostly.",
+    "{delay 2}Say, you look like someone who needs a Cryptovariable Deduction Algorithm. A thousand credits, and I never saw you.",
+    "{delay 2}Make room in your pack first. Once the credits are in my hand, I don't do refunds."
+   ],
+   "Replies": [
+    "buy",
+    "no_thanks"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Credits in the window. Exactly one thousand.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "One thousand credits. Not more, not less, nothing else."
+  },
+  "sold": {
+   "Text": [
+    "{spawn @@Q_SPI_ITEM_ALGORITHM@@ 1}",
+    "Pleasure doing business. Now get lost."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "No room in your pack. Clear some space and try again."
+  },
+  "later": {
+   "Text": "Your loss."
+  }
+ },
+ "Trades": {
+  "algorithm": {
+   "If": [
+    "HasQuest @@Q_SPI_ALGO@@",
+    "!has @@Q_SPI_ITEM_ALGORITHM@@"
+   ],
+   "Credits": 1000,
+   "Goto": "sold"
+  }
+ },
+ "TradeRefused": "refused"
+}

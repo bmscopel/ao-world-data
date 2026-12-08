@@ -1,0 +1,79 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai13-genesplicer",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    20000,
+    30000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI13_MOB_SUPPORT@@",
+         "Count": 2,
+         "Radius": 8,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI13_MOB_REGULAR@@",
+         "Count": 2,
+         "Radius": 8,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI13_MOB_VECTOR@@",
+         "Offset": [
+          0,
+          0,
+          10
+         ],
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_AI13_AREA13@@",
+      "Radius": 100
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI13_MOB_GENESPLICER@@",
+   "Playfield": 4365
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "@@Q_LEO_R_LANTERN@@": {
+  "PickOne": true,
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 253500,
+      "Name": "Bacchante's Fancy Blue Hanging Lanterns",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253501,
+      "Name": "Bacchante's Fancy Red Hanging Lanterns",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253502,
+      "Name": "Bacchante's Fancy Yellow Hanging Lanterns",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

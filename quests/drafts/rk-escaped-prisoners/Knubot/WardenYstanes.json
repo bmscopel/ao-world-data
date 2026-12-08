@@ -1,0 +1,628 @@
+{
+ "Npcs": [
+  "@@Q_ESP_NPC_WARDEN_WA@@",
+  "@@Q_ESP_NPC_WARDEN_NL@@",
+  "@@Q_ESP_NPC_WARDEN_O1@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Say": "reward"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ESP_COOLDOWN@@"
+   ],
+   "Say": "cooldown"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_ready"
+  }
+ ],
+ "Replies": {
+  "which": {
+   "Text": "Which prisoners are still out there?",
+   "Goto": "list"
+  },
+  "more": {
+   "Text": "And the others?",
+   "Goto": "list2"
+  },
+  "why_choose": {
+   "Text": "Can I hunt a different one?",
+   "Goto": "reroll"
+  },
+  "leave": {
+   "Text": "I'll be going.",
+   "Goto": "close"
+  },
+  "before_i_go": {
+   "Text": "Before I go...",
+   "If": [
+    "quest @@Q_ESP_RETURN@@ done",
+    "quest @@Q_SB_FONTAIN@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 214
+    }
+   ],
+   "Goto": "fontain_story"
+  },
+  "accept_fontain": {
+   "Text": "I'll go and see him.",
+   "If": [
+    "quest @@Q_ESP_RETURN@@ done",
+    "quest @@Q_SB_FONTAIN@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 214
+    }
+   ],
+   "Goto": "fontain_given"
+  },
+  "hunt_acidic": {
+   "Text": "The Acidic one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_acidic"
+  },
+  "hunt_burning": {
+   "Text": "The Burning one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_burning"
+  },
+  "hunt_dangerous": {
+   "Text": "The Dangerous one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_dangerous"
+  },
+  "hunt_deadly": {
+   "Text": "The Deadly one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_deadly"
+  },
+  "hunt_diseased": {
+   "Text": "The Diseased one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_diseased"
+  },
+  "hunt_explosive": {
+   "Text": "The Explosive one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_explosive"
+  },
+  "hunt_murderous": {
+   "Text": "The Murderous one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_murderous"
+  },
+  "hunt_poisonous": {
+   "Text": "The Poisonous one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_poisonous"
+  },
+  "hunt_silenced": {
+   "Text": "The Silenced one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_silenced"
+  },
+  "hunt_spiritual": {
+   "Text": "The Spiritual one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_spiritual"
+  },
+  "hunt_temporal": {
+   "Text": "The Temporal one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_temporal"
+  },
+  "hunt_umbral": {
+   "Text": "The Umbral one.",
+   "If": [
+    "!HasAnyQuest @@Q_ESP_KILL_ACIDIC@@,@@Q_ESP_KILL_BURNING@@,@@Q_ESP_KILL_DANGEROUS@@,@@Q_ESP_KILL_DEADLY@@,@@Q_ESP_KILL_DISEASED@@,@@Q_ESP_KILL_EXPLOSIVE@@,@@Q_ESP_KILL_MURDEROUS@@,@@Q_ESP_KILL_POISONOUS@@,@@Q_ESP_KILL_SILENCED@@,@@Q_ESP_KILL_SPIRITUAL@@,@@Q_ESP_KILL_TEMPORAL@@,@@Q_ESP_KILL_UMBRAL@@,@@Q_ESP_RETURN@@,@@Q_ESP_COOLDOWN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "give_umbral"
+  },
+  "soul_jester": {
+   "Text": "The Soul of the Jester.",
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Goto": "paid_jester"
+  },
+  "soul_ranger": {
+   "Text": "The Soul of the Ranger.",
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Goto": "paid_ranger"
+  },
+  "soul_summoner": {
+   "Text": "The Soul of the Summoner.",
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Goto": "paid_summoner"
+  },
+  "soul_healer": {
+   "Text": "The Soul of the Healer.",
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Goto": "paid_healer"
+  },
+  "soul_gladiator": {
+   "Text": "The Soul of the Gladiator.",
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Goto": "paid_gladiator"
+  },
+  "soul_illusionist": {
+   "Text": "The Soul of the Illusionist.",
+   "If": [
+    "HasQuest @@Q_ESP_RETURN@@"
+   ],
+   "Goto": "paid_illusionist"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The warden looks up from a stack of wanted posters.{/emote}",
+    "{delay 1}Twelve of them broke out and ran for the Milky Way. Every one of them is level two hundred and fifteen and worse than the last. Want one?"
+   ],
+   "Replies": [
+    "which",
+    "before_i_go",
+    "leave"
+   ]
+  },
+  "list": {
+   "Text": "Pick a name off the board.",
+   "Replies": [
+    "hunt_acidic",
+    "hunt_burning",
+    "hunt_dangerous",
+    "hunt_deadly",
+    "hunt_diseased",
+    "hunt_explosive",
+    "more"
+   ]
+  },
+  "list2": {
+   "Text": "The rest of the board.",
+   "Replies": [
+    "hunt_murderous",
+    "hunt_poisonous",
+    "hunt_silenced",
+    "hunt_spiritual",
+    "hunt_temporal",
+    "hunt_umbral"
+   ]
+  },
+  "given": {
+   "Text": "Then it is yours. Bring me proof and I will make it worth your while."
+  },
+  "busy": {
+   "Text": "You already have a prisoner to bring down. If you would rather chase another, drop that mission from your journal and come back.",
+   "Replies": [
+    "why_choose",
+    "before_i_go"
+   ]
+  },
+  "reroll": {
+   "Text": "Delete the mission you hold and ask me again. I do not care which of them you bring in, only that one of them stops running."
+  },
+  "reward": {
+   "Text": [
+    "{emote}The warden crosses a name off the board.{/emote}",
+    "{delay 1}Good work. The prison pays in souls these days. Take your pick."
+   ],
+   "Replies": [
+    "soul_jester",
+    "soul_ranger",
+    "soul_summoner",
+    "soul_healer",
+    "soul_gladiator",
+    "soul_illusionist"
+   ]
+  },
+  "reward_failed": {
+   "Text": [
+    "{emote}The warden pauses, the soul still in his hand.{/emote}",
+    "Either I already paid you for that one, or you have nowhere to put it. If your bags are full, make room and pick again."
+   ]
+  },
+  "cooldown": {
+   "Text": "No new reports today. Come back tomorrow.",
+   "Replies": [
+    "before_i_go"
+   ]
+  },
+  "fontain_story": {
+   "Text": [
+    "The souls? Priest Fontain in the City of Home has been asking about them.",
+    "{delay 2}He says six different souls, bound together the right way, wake up into something. Ask him yourself."
+   ],
+   "Replies": [
+    "accept_fontain",
+    "leave"
+   ]
+  },
+  "fontain_given": {
+   "Text": [
+    "{givequest @@Q_SB_FONTAIN@@}",
+    "Broken Shores, the City of Home. Fontain will want to see what you can make of those souls."
+   ]
+  },
+  "not_ready": {
+   "Text": "These prisoners would eat you alive. Come back when you have more experience."
+  },
+  "give_acidic": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_ACIDIC@@}",
+    "The Acidic Escaped Prisoner. Last seen in the Milky Way near 1460 x 1715."
+   ],
+   "Fail": "busy"
+  },
+  "give_burning": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_BURNING@@}",
+    "The Burning Escaped Prisoner. Last seen in the Milky Way near 375 x 725."
+   ],
+   "Fail": "busy"
+  },
+  "give_dangerous": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_DANGEROUS@@}",
+    "The Dangerous Escaped Prisoner. Last seen in the Milky Way near 4565 x 370."
+   ],
+   "Fail": "busy"
+  },
+  "give_deadly": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_DEADLY@@}",
+    "The Deadly Escaped Prisoner. Last seen in the Milky Way near 765 x 1025."
+   ],
+   "Fail": "busy"
+  },
+  "give_diseased": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_DISEASED@@}",
+    "The Diseased Escaped Prisoner. Last seen in the Milky Way near 3625 x 580."
+   ],
+   "Fail": "busy"
+  },
+  "give_explosive": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_EXPLOSIVE@@}",
+    "The Explosive Escaped Prisoner. Last seen in the Milky Way near 1060 x 925."
+   ],
+   "Fail": "busy"
+  },
+  "give_murderous": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_MURDEROUS@@}",
+    "The Murderous Escaped Prisoner. Last seen in the Milky Way near 1925 x 1875."
+   ],
+   "Fail": "busy"
+  },
+  "give_poisonous": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_POISONOUS@@}",
+    "The Poisonous Escaped Prisoner. Last seen in the Milky Way near 2330 x 2210."
+   ],
+   "Fail": "busy"
+  },
+  "give_silenced": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_SILENCED@@}",
+    "The Silenced Escaped Prisoner. Last seen in the Milky Way near 2915 x 300."
+   ],
+   "Fail": "busy"
+  },
+  "give_spiritual": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_SPIRITUAL@@}",
+    "The Spiritual Escaped Prisoner. Last seen in the Milky Way near 880 x 630."
+   ],
+   "Fail": "busy"
+  },
+  "give_temporal": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_TEMPORAL@@}",
+    "The Temporal Escaped Prisoner. Last seen in the Milky Way near 3150 x 2125."
+   ],
+   "Fail": "busy"
+  },
+  "give_umbral": {
+   "Text": [
+    "{givequest @@Q_ESP_KILL_UMBRAL@@}",
+    "The Umbral Escaped Prisoner. Last seen in the Milky Way near 4950 x 810."
+   ],
+   "Fail": "busy"
+  },
+  "paid_jester": {
+   "Text": [
+    "{completequest @@Q_ESP_RETURN@@}",
+    "{spawn @@Q_ESP_ITEM_SOUL_JESTER@@ level 1}",
+    "The Soul of the Jester. Use it well."
+   ],
+   "Fail": "reward_failed"
+  },
+  "paid_ranger": {
+   "Text": [
+    "{completequest @@Q_ESP_RETURN@@}",
+    "{spawn @@Q_ESP_ITEM_SOUL_RANGER@@ level 1}",
+    "The Soul of the Ranger. Use it well."
+   ],
+   "Fail": "reward_failed"
+  },
+  "paid_summoner": {
+   "Text": [
+    "{completequest @@Q_ESP_RETURN@@}",
+    "{spawn @@Q_ESP_ITEM_SOUL_SUMMONER@@ level 1}",
+    "The Soul of the Summoner. Use it well."
+   ],
+   "Fail": "reward_failed"
+  },
+  "paid_healer": {
+   "Text": [
+    "{completequest @@Q_ESP_RETURN@@}",
+    "{spawn @@Q_ESP_ITEM_SOUL_HEALER@@ level 1}",
+    "The Soul of the Healer. Use it well."
+   ],
+   "Fail": "reward_failed"
+  },
+  "paid_gladiator": {
+   "Text": [
+    "{completequest @@Q_ESP_RETURN@@}",
+    "{spawn @@Q_ESP_ITEM_SOUL_GLADIATOR@@ level 1}",
+    "The Soul of the Gladiator. Use it well."
+   ],
+   "Fail": "reward_failed"
+  },
+  "paid_illusionist": {
+   "Text": [
+    "{completequest @@Q_ESP_RETURN@@}",
+    "{spawn @@Q_ESP_ITEM_SOUL_ILLUSIONIST@@ level 1}",
+    "The Soul of the Illusionist. Use it well."
+   ],
+   "Fail": "reward_failed"
+  }
+ }
+}

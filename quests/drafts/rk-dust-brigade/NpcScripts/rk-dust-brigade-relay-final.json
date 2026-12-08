@@ -1,0 +1,51 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-relay-final",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 300000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_GAMMA@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false,
+      "Tag": "gamma"
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "gamma",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_NPC_AUNE_WARNING@@",
+      "Offset": [
+       0,
+       0,
+       8
+      ],
+      "LifetimeSeconds": 90,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_NPC_RELAY_5@@"
+  }
+ ]
+}

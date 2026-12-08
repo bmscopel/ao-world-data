@@ -1,0 +1,104 @@
+{
+ "Npcs": [
+  "@@Q_ANA_NPC_LEARNS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ANA_A1_RETURN@@"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ANA_ZEALOT@@,@@Q_ANA_DIVINER@@,@@Q_ANA_DREAMKEEPER@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_A1_RETURN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "who_anansi": {
+   "Text": "Who are the Anansi?",
+   "Goto": "anansi"
+  },
+  "accept": {
+   "Text": "I'll find out what they are planning.",
+   "If": [
+    "!quest @@Q_ANA_ZEALOT@@ done",
+    "!HasQuest @@Q_ANA_ZEALOT@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto is tracing old symbols in the ash.{/emote}",
+    "{delay 1}The past is a thread, and the Anansi are pulling at it. Have you heard of them?"
+   ],
+   "Replies": [
+    "who_anansi",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "The past can wait for you a little longer. Return when you are stronger."
+  },
+  "anansi": {
+   "Text": [
+    "Weavers of stories. Their stories are becoming real, and that frightens me.",
+    "{delay 2}Begin with their followers: five Zealots, five Diviners, and then their Dreamkeeper."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_ANA_ZEALOT@@}",
+    "Zealots first, then Diviners, then the Dreamkeeper. When the Dreamkeeper sleeps, go west to One Who talks with the Past. He will know what it means."
+   ]
+  },
+  "busy": {
+   "Text": "Five Zealots, five Diviners, then the Dreamkeeper."
+  },
+  "after": {
+   "Text": "One Who talks with the Past is waiting for you, a little to the west."
+  },
+  "later": {
+   "Text": "The thread will still be here."
+  }
+ }
+}

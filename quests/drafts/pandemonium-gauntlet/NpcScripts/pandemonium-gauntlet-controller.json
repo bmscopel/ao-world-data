@@ -1,0 +1,100 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-gauntlet-controller",
+ "Handlers": [
+  {
+   "On": "Signal",
+   "Event": 1,
+   "Once": true,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_RASHNU@@",
+      "Offset": [
+       0,
+       0,
+       14
+      ],
+      "JoinFight": false,
+      "Tag": "rashnu"
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "rashnu",
+   "Once": true,
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_VAHMAN@@",
+      "Offset": [
+       0,
+       0,
+       14
+      ],
+      "JoinFight": false,
+      "Tag": "vahman"
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "vahman",
+   "Once": true,
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_ORMAZD@@",
+      "Offset": [
+       0,
+       0,
+       14
+      ],
+      "JoinFight": false,
+      "Tag": "ormazd"
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "ormazd",
+   "Once": true,
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_AZI@@",
+      "Offset": [
+       0,
+       0,
+       16
+      ],
+      "JoinFight": false,
+      "Tag": "azi"
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_GAU_NPC_CONTROLLER@@"
+  }
+ ]
+}

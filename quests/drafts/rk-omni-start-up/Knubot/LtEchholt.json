@@ -1,0 +1,145 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_LT_ECHHOLT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSU_GLOVES@@"
+   ],
+   "Say": "gloves_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSU_TRANSCEIVER@@,@@Q_OSU_WHISKEY@@"
+   ],
+   "Say": "delivery_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_OSU_TRANSCEIVER@@ done",
+    "quest @@Q_OSU_WHISKEY@@ done",
+    "quest @@Q_OSU_GLOVES@@ none"
+   ],
+   "Say": "gloves_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_OSU_GLOVES@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "next": {
+   "Text": "Anything else, Lieutenant?",
+   "If": [
+    "quest @@Q_OSU_TRANSCEIVER@@ done",
+    "quest @@Q_OSU_WHISKEY@@ done",
+    "quest @@Q_OSU_GLOVES@@ none"
+   ],
+   "Goto": "gloves_given"
+  },
+  "lost_gloves": {
+   "Text": "I lost the gloves.",
+   "If": [
+    "HasQuest @@Q_OSU_GLOVES@@",
+    "!has @@Q_OSU_ITEM_TATTERED_GLOVES@@"
+   ],
+   "Goto": "new_gloves"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The lieutenant salutes absently.{/emote}Stay on the paths, citizen. The forest bites."
+  },
+  "delivery_expected": {
+   "Text": [
+    "Blake sent you? What have you got for me?",
+    "{opentrade}"
+   ]
+  },
+  "trans_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_TRANSCEIVER@@}",
+    "Finally, a working radio. Take this training helmet; you'll need it out here."
+   ],
+   "Replies": [
+    "next"
+   ]
+  },
+  "whiskey_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_WHISKEY@@}",
+    "{emote}He uncorks the bottle and smiles.{/emote}Blake knows me too well. Here, an assault pack. Carry something useful in it."
+   ],
+   "Replies": [
+    "next"
+   ]
+  },
+  "gloves_offer": {
+   "Text": "One more thing, while you're here.",
+   "Replies": [
+    "next"
+   ]
+  },
+  "gloves_given": {
+   "Text": [
+    "{givequest @@Q_OSU_GLOVES@@}",
+    "These gloves have seen better days. Take them to the OT Tailor in Omni-1 Trade. He owes me."
+   ]
+  },
+  "gloves_busy": {
+   "Text": "The gloves go to the OT Tailor, Omni-1 Trade.",
+   "Replies": [
+    "lost_gloves"
+   ]
+  },
+  "all_done": {
+   "Text": "Good work, citizen. Dismissed."
+  },
+  "refused": {
+   "Text": "That's not what Blake promised me."
+  },
+  "new_gloves": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_TATTERED_GLOVES@@ 1}",
+    "{emote}He digs another tattered pair out of his kit.{/emote}I have plenty of worn-out gloves. The Tailor, Omni-1 Trade."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "transceiver": {
+   "If": [
+    "HasQuest @@Q_OSU_TRANSCEIVER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_RADIO_TRANSCEIVER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "trans_taken"
+  },
+  "whiskey": {
+   "If": [
+    "HasQuest @@Q_OSU_WHISKEY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_WHISKEY@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "whiskey_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,157 @@
+[
+ {
+  "Hash": "@@Q_OTT_FLESH_1@@",
+  "Name": "OT Tailor",
+  "Title": "Bring the OT Tailor a piece of rollerrat flesh",
+  "Description": "Bring the OT Tailor a piece of rollerrat flesh<BR><BR>The OT Tailor at Omni-1 Trade (430x360) is working on Omni Special Issue clothing and needs Undamaged Pieces of Rubbery Rollerrat Flesh. Rollerrats in the Omni Forest and at Harry's carry them. Each piece you hand him buys you one more piece of the outfit made for your breed.<BR><BR><font color=\"#FFFFFF\">First piece of flesh (gloves)</font><BR><font color=\"#006699\">Second piece of flesh (boots)</font><BR><font color=\"#006699\">Third piece of flesh (sleeves)</font><BR><font color=\"#006699\">Fourth piece of flesh (pants or skirt)</font><BR><font color=\"#006699\">Fifth piece of flesh (jacket, shirt or blouse)</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OTT_ITEM_FLESH@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 710,
+    "X": 430,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_OTT_FLESH_2@@",
+  "Reward": {
+   "Hash": "@@Q_OTT_R_PIECE_1@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OTT_FLESH_2@@",
+  "Name": "OT Tailor",
+  "Title": "Bring the OT Tailor a second piece of rollerrat flesh",
+  "Description": "Bring the OT Tailor a second piece of rollerrat flesh<BR><BR>The OT Tailor at Omni-1 Trade (430x360) is working on Omni Special Issue clothing and needs Undamaged Pieces of Rubbery Rollerrat Flesh. Rollerrats in the Omni Forest and at Harry's carry them. Each piece you hand him buys you one more piece of the outfit made for your breed.<BR><BR><font color=\"#909090\">First piece of flesh (gloves)</font><BR><font color=\"#FFFFFF\">Second piece of flesh (boots)</font><BR><font color=\"#006699\">Third piece of flesh (sleeves)</font><BR><font color=\"#006699\">Fourth piece of flesh (pants or skirt)</font><BR><font color=\"#006699\">Fifth piece of flesh (jacket, shirt or blouse)</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OTT_ITEM_FLESH@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 710,
+    "X": 430,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OTT_FLESH_3@@",
+  "Reward": {
+   "Hash": "@@Q_OTT_R_PIECE_2@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OTT_FLESH_3@@",
+  "Name": "OT Tailor",
+  "Title": "Bring the OT Tailor a third piece of rollerrat flesh",
+  "Description": "Bring the OT Tailor a third piece of rollerrat flesh<BR><BR>The OT Tailor at Omni-1 Trade (430x360) is working on Omni Special Issue clothing and needs Undamaged Pieces of Rubbery Rollerrat Flesh. Rollerrats in the Omni Forest and at Harry's carry them. Each piece you hand him buys you one more piece of the outfit made for your breed.<BR><BR><font color=\"#909090\">First piece of flesh (gloves)</font><BR><font color=\"#909090\">Second piece of flesh (boots)</font><BR><font color=\"#FFFFFF\">Third piece of flesh (sleeves)</font><BR><font color=\"#006699\">Fourth piece of flesh (pants or skirt)</font><BR><font color=\"#006699\">Fifth piece of flesh (jacket, shirt or blouse)</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OTT_ITEM_FLESH@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 710,
+    "X": 430,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OTT_FLESH_4@@",
+  "Reward": {
+   "Hash": "@@Q_OTT_R_PIECE_3@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OTT_FLESH_4@@",
+  "Name": "OT Tailor",
+  "Title": "Bring the OT Tailor a fourth piece of rollerrat flesh",
+  "Description": "Bring the OT Tailor a fourth piece of rollerrat flesh<BR><BR>The OT Tailor at Omni-1 Trade (430x360) is working on Omni Special Issue clothing and needs Undamaged Pieces of Rubbery Rollerrat Flesh. Rollerrats in the Omni Forest and at Harry's carry them. Each piece you hand him buys you one more piece of the outfit made for your breed.<BR><BR><font color=\"#909090\">First piece of flesh (gloves)</font><BR><font color=\"#909090\">Second piece of flesh (boots)</font><BR><font color=\"#909090\">Third piece of flesh (sleeves)</font><BR><font color=\"#FFFFFF\">Fourth piece of flesh (pants or skirt)</font><BR><font color=\"#006699\">Fifth piece of flesh (jacket, shirt or blouse)</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OTT_ITEM_FLESH@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 710,
+    "X": 430,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OTT_FLESH_5@@",
+  "Reward": {
+   "Hash": "@@Q_OTT_R_PIECE_4@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OTT_FLESH_5@@",
+  "Name": "OT Tailor",
+  "Title": "Bring the OT Tailor a fifth piece of rollerrat flesh",
+  "Description": "Bring the OT Tailor a fifth piece of rollerrat flesh<BR><BR>The OT Tailor at Omni-1 Trade (430x360) is working on Omni Special Issue clothing and needs Undamaged Pieces of Rubbery Rollerrat Flesh. Rollerrats in the Omni Forest and at Harry's carry them. Each piece you hand him buys you one more piece of the outfit made for your breed.<BR><BR><font color=\"#909090\">First piece of flesh (gloves)</font><BR><font color=\"#909090\">Second piece of flesh (boots)</font><BR><font color=\"#909090\">Third piece of flesh (sleeves)</font><BR><font color=\"#909090\">Fourth piece of flesh (pants or skirt)</font><BR><font color=\"#FFFFFF\">Fifth piece of flesh (jacket, shirt or blouse)</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OTT_ITEM_FLESH@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 710,
+    "X": 430,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OTT_R_PIECE_5@@"
+  }
+ }
+]

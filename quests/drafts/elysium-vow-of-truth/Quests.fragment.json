@@ -1,0 +1,716 @@
+[
+ {
+  "Hash": "@@Q_VOT_TEXT_MEET@@",
+  "Name": "Deliver an Ancient Text",
+  "Title": "Take the Ancient text to Shades of Grey",
+  "Description": "Take the Ancient text to Shades of Grey<BR><BR>One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565), gave you an Ancient text for Shades of Grey. Find him at about 1672 x 624 and speak to him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_SHADES_OF_GREY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_TEXT_SLAYERS@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259864,
+    "Name": "Ancient text",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_TEXT_SLAYERS@@",
+  "Name": "Deliver an Ancient Text",
+  "Title": "Kill 5 Stalking Slayers",
+  "Description": "Kill 5 Stalking Slayers<BR><BR>Shades of Grey will not take the text yet. He wants the hides of 5 Stalking Slayers, north-east of where he stands.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_VOT_MOB_STALKING_SLAYER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_TEXT_HIDES@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_TEXT_HIDES@@",
+  "Name": "Deliver an Ancient Text",
+  "Title": "Give the Stalking Slayer hides to Shades of Grey",
+  "Description": "Give the Stalking Slayer hides to Shades of Grey<BR><BR>You have a stack of Stalking Slayer hides. Give them to Shades of Grey.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_SHADES_OF_GREY@@",
+   "SpecItem": "@@Q_VOT_ITEM_HIDES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_TEXT_RAFTER@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259863,
+    "Name": "Stack of Stalking Slayer hides",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_TEXT_RAFTER@@",
+  "Name": "Deliver an Ancient Text",
+  "Title": "Kill a Rafter below the cliff",
+  "Description": "Kill a Rafter below the cliff<BR><BR>Shades of Grey wants a Rafter tear gland. Jump down the cliff behind him and kill a Rafter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_MOB_CLIFF_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_TEXT_GLAND@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_TEXT_GLAND@@",
+  "Name": "Deliver an Ancient Text",
+  "Title": "Give the Rafter tear gland to Shades of Grey",
+  "Description": "Give the Rafter tear gland to Shades of Grey<BR><BR>You have a Rafter tear gland. Give it to Shades of Grey.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_SHADES_OF_GREY@@",
+   "SpecItem": "@@Q_VOT_ITEM_GLAND@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_TEXT_DELIVER@@",
+  "Reward": {
+   "Hash": "@@Q_VOT_REWARD_TEXT@@",
+   "Credits": 250000,
+   "Xp": 20000
+  },
+  "StartItems": [
+   {
+    "Id": 259861,
+    "Name": "Rafter Tear Gland",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_TEXT_DELIVER@@",
+  "Name": "Deliver an Ancient Text",
+  "Title": "Give the Ancient text to Shades of Grey",
+  "Description": "Give the Ancient text to Shades of Grey<BR><BR>Shades of Grey is ready to accept the Ancient text from One Who Has Taken Vow of Truth. Give it to him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_SHADES_OF_GREY@@",
+   "SpecItem": "@@Q_VOT_ITEM_TEXT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "",
+   "Credits": 20000,
+   "Xp": 25000
+  }
+ },
+ {
+  "Hash": "@@Q_VOT_FROZEN_SPIDERS@@",
+  "Name": "Frozen Artifacts",
+  "Title": "Kill 5 Shiver Spiders",
+  "Description": "Kill 5 Shiver Spiders<BR><BR>One Who Has Taken Vow of Truth wants a Frozen Shiver Spider Bone. Kill 5 Shiver Spiders between Whispervale and Stormshelter (about 440 x 700).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_VOT_MOB_SHIVER_SPIDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_FROZEN_SHADOWS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_FROZEN_SHADOWS@@",
+  "Name": "Frozen Artifacts",
+  "Title": "Kill 5 Icy Shadows",
+  "Description": "Kill 5 Icy Shadows<BR><BR>You have the Frozen Shiver Spider Bone. Now kill 5 Icy Shadows at the river mouth (about 790 x 1200) for a Frozen Goblet of Frost Breath.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_VOT_MOB_ICY_SHADOW@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_FROZEN_RETURN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259876,
+    "Name": "Frozen Shiver Spider Bone",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_FROZEN_RETURN@@",
+  "Name": "Frozen Artifacts",
+  "Title": "Bring the frozen artifacts to One Who Has Taken Vow of Truth",
+  "Description": "Bring the frozen artifacts to One Who Has Taken Vow of Truth<BR><BR>Give the Frozen Shiver Spider Bone and the Frozen Goblet of Frost Breath to One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_VOW_OF_TRUTH@@",
+   "SpecItem": "@@Q_VOT_ITEM_GOBLET@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_VOT_REWARD_FROZEN@@",
+   "Credits": 250000,
+   "Xp": 100000
+  },
+  "StartItems": [
+   {
+    "Id": 259875,
+    "Name": "Frozen Goblet of Frost Breath",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_FLUX_KILL@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Kill 4 Flux Rafters",
+  "Description": "Kill 4 Flux Rafters<BR><BR>One Who Has Taken Vow of Truth wants root samples from four kinds of Rafter. Kill 4 Flux Rafters for a Flux Rafter Root Sample.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_VOT_MOB_FLUX_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_ROOT_FLUX@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_FLUX@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Bring the Flux Rafter Root Sample",
+  "Description": "Bring the Flux Rafter Root Sample<BR><BR>You have a Flux Rafter Root Sample. Bring all four root samples together to One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_VOW_OF_TRUTH@@",
+   "SpecItem": "@@Q_VOT_ITEM_ROOT_FLUX@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_VOT_REWARD_ROOTS@@",
+   "Credits": 200000,
+   "Xp": 80000
+  },
+  "StartItems": [
+   {
+    "Id": 259869,
+    "Name": "Flux Rafter Root Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_CORAL_KILL@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Kill 4 Coral Rafters",
+  "Description": "Kill 4 Coral Rafters<BR><BR>One Who Has Taken Vow of Truth wants root samples from four kinds of Rafter. Kill 4 Coral Rafters for a Coral Rafter Root Sample.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_VOT_MOB_CORAL_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_ROOT_CORAL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_CORAL@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Bring the Coral Rafter Root Sample",
+  "Description": "Bring the Coral Rafter Root Sample<BR><BR>You have a Coral Rafter Root Sample. Bring all four root samples together to One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_VOW_OF_TRUTH@@",
+   "SpecItem": "@@Q_VOT_ITEM_ROOT_CORAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259867,
+    "Name": "Coral Rafter Root Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_MIRE_KILL@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Kill 4 Mire Rafters",
+  "Description": "Kill 4 Mire Rafters<BR><BR>One Who Has Taken Vow of Truth wants root samples from four kinds of Rafter. Kill 4 Mire Rafters for a Mire Rafter Root Sample.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_VOT_MOB_MIRE_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_ROOT_MIRE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_MIRE@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Bring the Mire Rafter Root Sample",
+  "Description": "Bring the Mire Rafter Root Sample<BR><BR>You have a Mire Rafter Root Sample. Bring all four root samples together to One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_VOW_OF_TRUTH@@",
+   "SpecItem": "@@Q_VOT_ITEM_ROOT_MIRE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259866,
+    "Name": "Mire Rafter Root Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_CRYSTAL_KILL@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Kill 4 Crystal Rafters",
+  "Description": "Kill 4 Crystal Rafters<BR><BR>One Who Has Taken Vow of Truth wants root samples from four kinds of Rafter. Kill 4 Crystal Rafters for a Crystal Rafter Root Sample.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_VOT_MOB_CRYSTAL_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_ROOT_CRYSTAL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_ROOT_CRYSTAL@@",
+  "Name": "Rafter Root Samples",
+  "Title": "Bring the Crystal Rafter Root Sample",
+  "Description": "Bring the Crystal Rafter Root Sample<BR><BR>You have a Crystal Rafter Root Sample. Bring all four root samples together to One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_VOW_OF_TRUTH@@",
+   "SpecItem": "@@Q_VOT_ITEM_ROOT_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259868,
+    "Name": "Crystal Rafter Root Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_CAGEY@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill 10 Cagey Hoathlins",
+  "Description": "Kill 10 Cagey Hoathlins<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill 10 Cagey Hoathlins, south of the Melting Pot camp exit.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@Q_VOT_MOB_CAGEY_HOATHLIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_FISSURE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_FISSURE@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill 10 Fissure Hiathlins",
+  "Description": "Kill 10 Fissure Hiathlins<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill 10 Fissure Hiathlins, west of the camp (about 500 x 1500).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@Q_GL_MOB_FISSURE_HIATHLIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_MALAH_BEHN@@",
+  "Reward": {
+   "Hash": "",
+   "Credits": 0,
+   "Xp": 60000
+  }
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_MALAH_BEHN@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill 5 Malah-Behns",
+  "Description": "Kill 5 Malah-Behns<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill 5 Malah-Behns, in the cave entered from about 920 x 870.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_VOT_MOB_MALAH_BEHN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_HOATHLAN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_HOATHLAN@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill 3 Hoathlans",
+  "Description": "Kill 3 Hoathlans<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill 3 Hoathlans, at the Chapel of Chants.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_VOT_MOB_HOATHLAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_BRISK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_BRISK@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill 3 Brisk Hoathlans",
+  "Description": "Kill 3 Brisk Hoathlans<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill 3 Brisk Hoathlans, at the Chapel of Chants.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_VOT_MOB_BRISK_HOATHLAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_MALAH_ANA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_MALAH_ANA@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill 2 Malah-Ana",
+  "Description": "Kill 2 Malah-Ana<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill 2 Malah-Ana, at the Chapel of Chants.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 2,
+   "Npc": "@@Q_VOT_MOB_MALAH_ANA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_MALAH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_MALAH@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill the Malah",
+  "Description": "Kill the Malah<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill the Malah, at the Chapel of Chants.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_MOB_MALAH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_MALAH_DREN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_MALAH_DREN@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill the Malah-Dren",
+  "Description": "Kill the Malah-Dren<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill the Malah-Dren, at the Chapel of Chants.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_MOB_MALAH_DREN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_LOOKOUT@@",
+  "Reward": {
+   "Hash": "",
+   "Credits": 0,
+   "Xp": 60000
+  }
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_LOOKOUT@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Kill the Hiathlin Lookout",
+  "Description": "Kill the Hiathlin Lookout<BR><BR>One Who Has Taken Vow of Truth wants the Hiathlin Soulcatcher. Kill the Hiathlin Lookout, at the Chapel of Chants; it may need time to respawn.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_MOB_HIATHLIN_LOOKOUT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VOT_HIA_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VOT_HIA_RETURN@@",
+  "Name": "Hiathlin Artifact",
+  "Title": "Bring the Hiathlin Soulcatcher to One Who Has Taken Vow of Truth",
+  "Description": "Bring the Hiathlin Soulcatcher to One Who Has Taken Vow of Truth<BR><BR>The Hiathlin Lookout carried the Hiathlin Soulcatcher. Give it to One Who Has Taken Vow of Truth, at the Melting Pot (720 x 1565).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_VOW_OF_TRUTH@@",
+   "SpecItem": "@@Q_VOT_ITEM_SOULCATCHER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_VOT_REWARD_HIATHLIN@@",
+   "Credits": 1000000,
+   "Xp": 380000
+  },
+  "StartItems": [
+   {
+    "Id": 259877,
+    "Name": "Hiathlin Soulcatcher",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VOT_ERGO@@",
+  "Name": "Find Ergo",
+  "Title": "Find Ergo",
+  "Description": "Find Ergo<BR><BR>One Who Has Taken Vow of Truth asked you to find Ergo. The road is dangerous; the creatures on it are up to about level 110. Find Ergo and look upon him.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_ERGO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ }
+]

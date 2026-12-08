@@ -1,0 +1,41 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "lox-arid-rift-aime",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 30000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@MOB_LAR_PROTECTOR@@",
+      "Count": 2,
+      "Radius": 5,
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@MOB_LAR_AIME@@",
+      "Offset": [
+       0,
+       0,
+       2
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@NPC_LAR_AIME_TALK@@"
+  }
+ ]
+}

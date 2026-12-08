@@ -1,0 +1,1176 @@
+[
+ {
+  "Hash": "@@Q_KY_VALIRASH@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 5 Valirash",
+  "Description": "Kill 5 Valirash<BR><BR>Clear Thought Three (Scheol Upper 1172x90) wants to see your strength first. Kill five Valirash below his ledge, then five Gluarash.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_KY_MOB_VALIRASH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_GLUARASH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_GLUARASH@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 5 Gluarash",
+  "Description": "Kill 5 Gluarash<BR><BR>Now five Gluarash.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_KY_MOB_GLUARASH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_CT_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_CT_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to Clear Thought Three",
+  "Description": "Return to Clear Thought Three<BR><BR>Tell Clear Thought Three it is done.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_GIRDER@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 10 Mossy Girders",
+  "Description": "Kill 10 Mossy Girders<BR><BR>One with Developing Words (1413x236) wants the Mossy Girders north of him culled. Kill ten.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@Q_KY_MOB_MOSSY_GIRDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_GIRDER_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_GIRDER_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to One with Developing Words",
+  "Description": "Return to One with Developing Words<BR><BR>Tell One with Developing Words it is done.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_PLATE_W@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Measure the Western Altitude Plates",
+  "Description": "Measure the Western Altitude Plates<BR><BR>Use the Topographic Interferometer Specification Unit on the Western (870x705), Northern (1045x800) and Eastern (1390x690) Altitude Plates, in that order, and bring the three reports to Scouting Panorama (1255x315). A report is only good for an hour.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_KY_ITEM_INTERFEROMETER@@",
+   "WorldItem": "@@Q_KY_ITEM_PLATE_WEST@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_PLATE_N@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263312,
+    "Name": "Topographic Interferometer Specification Unit",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_PLATE_N@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Measure the Northern Altitude Plates",
+  "Description": "Measure the Northern Altitude Plates<BR><BR>Use the Topographic Interferometer Specification Unit on the Western (870x705), Northern (1045x800) and Eastern (1390x690) Altitude Plates, in that order, and bring the three reports to Scouting Panorama (1255x315). A report is only good for an hour.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_KY_ITEM_INTERFEROMETER@@",
+   "WorldItem": "@@Q_KY_ITEM_PLATE_NORTH@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_PLATE_E@@",
+  "ExpiresAfterHours": 1,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265490,
+    "Name": "Altitude Report",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_PLATE_E@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Measure the Eastern Altitude Plates",
+  "Description": "Measure the Eastern Altitude Plates<BR><BR>Use the Topographic Interferometer Specification Unit on the Western (870x705), Northern (1045x800) and Eastern (1390x690) Altitude Plates, in that order, and bring the three reports to Scouting Panorama (1255x315). A report is only good for an hour.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_KY_ITEM_INTERFEROMETER@@",
+   "WorldItem": "@@Q_KY_ITEM_PLATE_EAST@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_PLATE_RET@@",
+  "ExpiresAfterHours": 1,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265491,
+    "Name": "Altitude Report",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_PLATE_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Bring the reports to Scouting Panorama",
+  "Description": "Bring the reports to Scouting Panorama<BR><BR>Hand the three Altitude Reports to Scouting Panorama within the hour.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_SCOUTING_PANORAMA@@",
+   "SpecItem": "@@Q_KY_ITEM_REPORT_3@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 1,
+  "Reward": {
+   "Hash": "@@Q_KY_R_COAT@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 265492,
+    "Name": "Altitude Report",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_SAME_LACROIX@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill La Croix",
+  "Description": "Kill La Croix<BR><BR>One Who is The Same sent you into the Scheol Catacombs under the temples. Kill La Croix, Cemetiere, Jumeaux and Marissa, in that order.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_LA_CROIX@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_SAME_CEMETIERE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_SAME_CEMETIERE@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill Cemetiere",
+  "Description": "Kill Cemetiere<BR><BR>Next: Cemetiere.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_CEMETIERE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_SAME_JUMEAUX@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263316,
+    "Name": "Tongue of LaCroix",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_SAME_JUMEAUX@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill Jumeaux",
+  "Description": "Kill Jumeaux<BR><BR>Next: Jumeaux.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_JUMEAUX@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_SAME_MARISSA@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263317,
+    "Name": "Eye of Cemetiere",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_SAME_MARISSA@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill Marissa",
+  "Description": "Kill Marissa<BR><BR>Last: Marissa.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_MARISSA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_SAME_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263318,
+    "Name": "Heart of Jumeaux",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_SAME_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Bring the four organs to One Who is The Same",
+  "Description": "Bring the four organs to One Who is The Same<BR><BR>Hand the tongue, eye, heart and liver to One Who is The Same.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_THE_SAME@@",
+   "SpecItem": "@@Q_KY_ITEM_LIVER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_EMBRYO_SAME@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 263319,
+    "Name": "Liver of Marissa",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_LIKE_TEMP@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Fill the Tempestuous Visions Container",
+  "Description": "Fill the Tempestuous Visions Container<BR><BR>One Who is Like the Other wants three visions containers filled. Combine each empty container with its two matching visions in the tradeskill window: Tempestuous first, then Reposeful, then Unshakable. The visions drop in the Scheol Catacombs.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_KY_ITEM_FULL_TEMPESTUOUS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_LIKE_REPO@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263269,
+    "Name": "Empty Tempestuous Visions Container",
+    "Quality": 1
+   },
+   {
+    "Id": 263165,
+    "Name": "Empty Reposeful Visions Container",
+    "Quality": 1
+   },
+   {
+    "Id": 263272,
+    "Name": "Empty Unshakable Visions Container",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_LIKE_REPO@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Fill the Reposeful Visions Container",
+  "Description": "Fill the Reposeful Visions Container<BR><BR>One Who is Like the Other wants three visions containers filled. Combine each empty container with its two matching visions in the tradeskill window: Tempestuous first, then Reposeful, then Unshakable. The visions drop in the Scheol Catacombs.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_KY_ITEM_FULL_REPOSEFUL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_LIKE_UNSH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_LIKE_UNSH@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Fill the Unshakable Visions Container",
+  "Description": "Fill the Unshakable Visions Container<BR><BR>One Who is Like the Other wants three visions containers filled. Combine each empty container with its two matching visions in the tradeskill window: Tempestuous first, then Reposeful, then Unshakable. The visions drop in the Scheol Catacombs.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_KY_ITEM_FULL_UNSHAKABLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_LIKE_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_LIKE_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Bring the containers to One Who is Like the Other",
+  "Description": "Bring the containers to One Who is Like the Other<BR><BR>Hand the three full containers to One Who is Like the Other.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_LIKE_OTHER@@",
+   "SpecItem": "@@Q_KY_ITEM_FULL_UNSHAKABLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_EMBRYO_LIKE@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_KY_RITUALS@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Xan rituals",
+  "Description": "Xan rituals<BR><BR>A Yutto of the catacomb stage told you about the three Xan pacts and gave you their tokens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_THE_SAME@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_PACT@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_KY_HC_R1@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 3 Cama-Els",
+  "Description": "Kill 3 Cama-Els<BR><BR>Halcyon Creed (1255x860) wants proof of your side. Kill three Cama-Els outside the Unredeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_KY_MOB_CAMA_EL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_HC_R2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_HC_R2@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 3 Calan-Curs",
+  "Description": "Kill 3 Calan-Curs<BR><BR>Halcyon Creed (1255x860) wants proof of your side. Kill three Calan-Curs outside the Unredeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_KY_MOB_CALAN_CUR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_HC_R3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_HC_R3@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 3 Sun-Lens",
+  "Description": "Kill 3 Sun-Lens<BR><BR>Halcyon Creed (1255x860) wants proof of your side. Kill three Sun-Lens outside the Unredeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_KY_MOB_SUN_LENS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_HC_R_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_HC_R_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Show Halcyon Creed your garden key",
+  "Description": "Show Halcyon Creed your garden key<BR><BR>Return to Halcyon Creed and show The Key to the Garden of Ocra. If you have none yet, earn it first.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_ESSENCE@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_KY_HC_U1@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 3 El-Karats",
+  "Description": "Kill 3 El-Karats<BR><BR>Halcyon Creed (1255x860) wants proof of your side. Kill three El-Karats outside the Redeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_KY_MOB_EL_KARAT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_HC_U2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_HC_U2@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 3 Or-Modas",
+  "Description": "Kill 3 Or-Modas<BR><BR>Halcyon Creed (1255x860) wants proof of your side. Kill three Or-Modas outside the Redeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_KY_MOB_OR_MODA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_HC_U3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_HC_U3@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill 3 Cur-Mans",
+  "Description": "Kill 3 Cur-Mans<BR><BR>Halcyon Creed (1255x860) wants proof of your side. Kill three Cur-Mans outside the Redeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_KY_MOB_CUR_MAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_HC_U_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_HC_U_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Show Halcyon Creed your garden key",
+  "Description": "Show Halcyon Creed your garden key<BR><BR>Return to Halcyon Creed and show The Key to the Garden of Roch. If you have none yet, earn it first.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_ESSENCE@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_KY_ESSENCE@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Bring the Pattern Essence to Clear Thought Three",
+  "Description": "Bring the Pattern Essence to Clear Thought Three<BR><BR>Bring Clear Thought Three the Pattern Essence and three different unassembled pieces of the pattern of 'Weary Empath Min-Ji Liu'.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_CLEAR_THOUGHT@@",
+   "SpecItem": "@@Q_KY_ITEM_PATTERN_ESSENCE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_BLUEPRINT@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_KY_TRACE_N@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Find the northern trace",
+  "Description": "Find the northern trace<BR><BR>One Whose Words are Jumbled (1585x685) senses Xan technology. Target the Scrapped Alien Technology traces in order: north (1530x890), south-east (1770x550), in between (1765x800).",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_TRACE_NORTH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_TRACE_SE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_TRACE_SE@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Find the south-eastern trace",
+  "Description": "Find the south-eastern trace<BR><BR>Next: the south-eastern trace (1770x550).",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_TRACE_SOUTHEAST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_TRACE_MID@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_TRACE_MID@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Find the trace in between",
+  "Description": "Find the trace in between<BR><BR>Last: the trace in between (1765x800).",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_TRACE_BETWEEN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_TRACE_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_TRACE_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to One Whose Words are Jumbled",
+  "Description": "Return to One Whose Words are Jumbled<BR><BR>Tell One Whose Words are Jumbled what you found, and answer the riddle.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_LISTEN_KIRA@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Listen to Kira Quinn",
+  "Description": "Listen to Kira Quinn<BR><BR>One Who will Always Listen (1640x875) wants you to listen to three humans. Start with Kira Quinn (810x1535).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_KIRA_QUINN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_LISTEN_SHAWN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_LISTEN_SHAWN@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Listen to Shawn Ramsey",
+  "Description": "Listen to Shawn Ramsey<BR><BR>Now Shawn Ramsey (1445x1125).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_SHAWN_RAMSEY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_LISTEN_MIYA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_LISTEN_MIYA@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Listen to Miya Okuma",
+  "Description": "Listen to Miya Okuma<BR><BR>Last, Miya Okuma (1970x1325).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_MIYA_OKUMA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_LISTEN_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_LISTEN_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to One Who will Always Listen",
+  "Description": "Return to One Who will Always Listen<BR><BR>Tell One Who will Always Listen what you heard.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_RING@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_KY_MATE@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Find the mate of One Who Never Stops Looking",
+  "Description": "Find the mate of One Who Never Stops Looking<BR><BR>One Who Never Stops Looking (1475x1450) has lost touch with his mate, One Who is Full of Compassion (1360x1915). Show her his Stained Chimera Fang.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_FULL_OF_COMPASSION@@",
+   "SpecItem": "@@Q_KY_ITEM_CHIMERA_FANG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263183,
+    "Name": "Stained Chimera Fang",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_CHIMERA_1@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Collar a Sickly Chimera",
+  "Description": "Collar a Sickly Chimera<BR><BR>One Who is Full of Compassion tends the sick chimeras. Use the Radio Chipped Collar on a Sickly Chimera, three times, then return to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_SICKLY_CHIMERA@@",
+   "SpecItem": "@@Q_KY_ITEM_COLLAR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_CHIMERA_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263571,
+    "Name": "Radio Chipped Collar",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_CHIMERA_2@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Collar a second Sickly Chimera",
+  "Description": "Collar a second Sickly Chimera<BR><BR>One Who is Full of Compassion tends the sick chimeras. Use the Radio Chipped Collar on a Sickly Chimera, three times, then return to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_SICKLY_CHIMERA@@",
+   "SpecItem": "@@Q_KY_ITEM_COLLAR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_CHIMERA_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_CHIMERA_3@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Collar a third Sickly Chimera",
+  "Description": "Collar a third Sickly Chimera<BR><BR>One Who is Full of Compassion tends the sick chimeras. Use the Radio Chipped Collar on a Sickly Chimera, three times, then return to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_SICKLY_CHIMERA@@",
+   "SpecItem": "@@Q_KY_ITEM_COLLAR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_CHIMERA_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_CHIMERA_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to One Who is Full of Compassion",
+  "Description": "Return to One Who is Full of Compassion<BR><BR>Three chimeras collared. Return to One Who is Full of Compassion.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_STATUS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_STATUS@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Take the Animal Status List to One Who Never Stops Looking",
+  "Description": "Take the Animal Status List to One Who Never Stops Looking<BR><BR>Take her Animal Status List to One Who Never Stops Looking.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_NEVER_STOPS_LOOKING@@",
+   "SpecItem": "@@Q_KY_ITEM_STATUS_LIST@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263182,
+    "Name": "Animal Status List",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_CYCLADES@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Face the Cyclades",
+  "Description": "Face the Cyclades<BR><BR>One Who Fears Corruption (Scheol Lower 1180x1170) watches a rocky path where corrupted things named after islands rise one after another. Target the last of them.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_CYCLADES_LAST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_CYCLADES_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_CYCLADES_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to One Who Fears Corruption",
+  "Description": "Return to One Who Fears Corruption<BR><BR>Tell One Who Fears Corruption what you saw.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_BARK@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Give the Glowing Bark to Firekeeper Argoth",
+  "Description": "Give the Glowing Bark to Firekeeper Argoth<BR><BR>Vanward Four (Scheol Lower 1115x1360) gave you a Glowing Bark. Use it on Firekeeper Argoth (840x1150).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_FIREKEEPER_ARGOTH@@",
+   "SpecItem": "@@Q_KY_ITEM_GLOWING_BARK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_ARGOTH@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 264071,
+    "Name": "Glowing Bark",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_KY_ARGOTH@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Kill Firekeeper Argoth",
+  "Description": "Kill Firekeeper Argoth<BR><BR>Argoth took the bark as a challenge. Kill it. It heals itself when near death.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_MOB_FIREKEEPER_ARGOTH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_KY_VANWARD_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_KY_VANWARD_RET@@",
+  "Name": "Knowledge of the Yuttos",
+  "Title": "Return to Vanward Four",
+  "Description": "Return to Vanward Four<BR><BR>Argoth is dead. Return to Vanward Four.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_KY_R_VANWARD@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

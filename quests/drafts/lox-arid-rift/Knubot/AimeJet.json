@@ -1,0 +1,48 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_AIME_TALK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_EXTRACT_TALK@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_EXTRACT_KILL@@"
+   ],
+   "Say": "again"
+  },
+  {
+   "Say": "silent"
+  }
+ ],
+ "Lines": {
+  "talk": {
+   "Text": [
+    "Sheri sent you? Of course she did.",
+    "{delay 2}I am not going back. Not ever.",
+    "{completequest @@Q_LAR_EXTRACT_TALK@@}{npcevent 1}"
+   ],
+   "Fail": "busy"
+  },
+  "again": {
+   "Text": [
+    "I told you to leave me alone!",
+    "{npcevent 1}"
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "{emote}Aime does not look up from her notes.{/emote}"
+  },
+  "silent": {
+   "Text": "{emote}Aime is busy with an insect and does not notice you.{/emote}"
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

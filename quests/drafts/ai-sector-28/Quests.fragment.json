@@ -1,0 +1,26 @@
+[
+ {
+  "Hash": "@@Q_AI28_AREA28@@",
+  "Name": "Sector 28: the rookie",
+  "Title": "Sector 28: protect the Rookie Alien Hunter",
+  "Description": "Sector 28: protect the Rookie Alien Hunter<BR><BR>A rookie hunter found an alien general in Sector 28 and will lead you to it, for a price. Keep him alive through the canyons. Do not attack him and do not heal him. Kill Embalmer Cha'Khaz.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AI28_MOB_EMBALMER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI28_R_CORE28@@"
+  }
+ }
+]

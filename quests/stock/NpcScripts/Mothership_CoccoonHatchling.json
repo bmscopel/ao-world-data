@@ -1,0 +1,55 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "Mothership_CoccoonHatchling",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 250
+    },
+    {
+     "GfxEffect": 43232
+    },
+    {
+     "Wait": 1150
+    },
+    {
+     "SetStat": {
+      "Stat": "Scale",
+      "Value": 31,
+      "Show": true
+     }
+    },
+    {
+     "Wait": 1000
+    },
+    {
+     "SetStat": {
+      "Stat": "Scale",
+      "Value": 61,
+      "Show": true
+     }
+    },
+    {
+     "Wait": 1200
+    },
+    {
+     "SetStat": {
+      "Stat": "Scale",
+      "Value": 81,
+      "Show": true
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "HAQY"
+  },
+  {
+   "Hash": "FG4S"
+  }
+ ]
+}

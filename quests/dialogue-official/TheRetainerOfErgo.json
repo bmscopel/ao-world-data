@@ -1,0 +1,144 @@
+{
+ "Npc": "The Retainer Of Ergo",
+ "Nodes": {
+  "n0": "Greetings traveler. While my master seems to have lost his voice, I have recently found my own.",
+  "n1": "I need nothing from this world, though there is a matter that deserves further investigation. This world is slowly being consumed. The mountains around us and the ground beneath us are slowly crumbling. In this chaos, a previously sealed away and lost Xan temple has been opened up, and is already being lost to the corrupt denizens of this land. Abominations from the brink have been advancing aggressively towards this location. The Redeemed also seem to be preparing to claim this sacred land as their own.\n\nWill you help defend this Xan temple?",
+  "n2": "Hail to you, traveller. We stand at the edge of this crumbling world, adjacent to a land torn to pieces by chaos. Without the wisdom of my master, I can only stand guard.",
+  "n3": "Yes, what about it?"
+ },
+ "Edges": {
+  "n0": {
+   "Is there anything I can help you with?": "n1",
+   "Greetings...": "n2",
+   "Regarding the journey...": "n3"
+  },
+  "n2": {
+   "Regarding the journey...": "n3"
+  }
+ },
+ "Starts": {
+  "n0": 4
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:46:25.289",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings traveler. While my master seems to have lost his voice, I have recently found my own."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Is there anything I can help you with? || 2) Greetings... || 3) Is something wrong with Ergo? || 4) Regarding the journey... || 5) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Is there anything I can help you with?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I need nothing from this world, though there is a matter that deserves further investigation. This world is slowly being consumed. The mountains around us and the ground beneath us are slowly crumbling. In this chaos, a previously sealed away and lost Xan temple has been opened up, and is already being lost to the corrupt denizens of this land. Abominations from the brink have been advancing aggressively towards this location. The Redeemed also seem to be preparing to claim this sacred land as their own."
+    },
+    {
+     "Kind": 0,
+     "Text": "Will you help defend this Xan temple?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I will defend against the Redeemed! || 2) I will defend against the creatures of the brink! || 3) Sorry, this problem isn't any of my concern. || 4) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:46:37.739",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings traveler. While my master seems to have lost his voice, I have recently found my own."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Is there anything I can help you with? || 2) Greetings... || 3) Is something wrong with Ergo? || 4) Regarding the journey... || 5) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Greetings..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Hail to you, traveller. We stand at the edge of this crumbling world, adjacent to a land torn to pieces by chaos. Without the wisdom of my master, I can only stand guard."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Regarding the journey... || 2) Is something wrong with Ergo? || 3) Is there anything I can help you with? || 4) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Regarding the journey..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, what about it?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I am ready to continue to Pandemonium. || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:46:45.364",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings traveler. While my master seems to have lost his voice, I have recently found my own."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Is there anything I can help you with? || 2) Greetings... || 3) Is something wrong with Ergo? || 4) Regarding the journey... || 5) Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-215447",
+   "Time": "2026-12-08 01:04:17.501",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings traveler. While my master seems to have lost his voice, I have recently found my own."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Is there anything I can help you with? || 2) Greetings... || 3) Is something wrong with Ergo? || 4) Regarding the journey... || 5) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Regarding the journey..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, what about it?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I am ready to continue to Pandemonium. || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

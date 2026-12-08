@@ -1,0 +1,134 @@
+{
+ "@@Q_SPC_P1@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_P2_CARD@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_P2_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_P3_CARD@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_P3_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_R_P1@@": {
+  "kind": "reward",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_R_P2@@": {
+  "kind": "reward",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_R_P3@@": {
+  "kind": "reward",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_TK@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_TKL@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_EU@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_NB@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_GJ@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_LM@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_BIB@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_MM@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_BUG_GV@@": {
+  "kind": "quest",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_TK@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_TKL@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_EU@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_NB@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_GJ@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_LM@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_BIB@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_MM@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_MOB_GV@@": {
+  "kind": "mob",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_NPC_DODGA@@": {
+  "kind": "npc",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_ITEM_CASING@@": {
+  "kind": "item",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_ITEM_CARD1@@": {
+  "kind": "item",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_ITEM_DECODER@@": {
+  "kind": "item",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_ITEM_BUG@@": {
+  "kind": "item",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_ITEM_CARD2@@": {
+  "kind": "item",
+  "quest": "rk-shoulderpads-clan"
+ },
+ "@@Q_SPC_ITEM_CCPU@@": {
+  "kind": "item",
+  "quest": "rk-shoulderpads-clan"
+ }
+}

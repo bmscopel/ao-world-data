@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_RUFUS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AI07_RUFUS@@"
+   ],
+   "Say": "free"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Lines": {
+  "free": {
+   "Text": [
+    "{emote}Rufus pulls at a lock of bright green hair.{/emote}",
+    "{delay 1}Look at this. Green. They made my hair green. Do you know how long it takes to grow that out?",
+    "{delay 2}{npcevent 1}Never mind. I know the way out. Stay close and keep their guards off me."
+   ],
+   "Fail": "hello"
+  },
+  "hello": {
+   "Text": "Are you just going to stand there? Get me out of here."
+  }
+ }
+}

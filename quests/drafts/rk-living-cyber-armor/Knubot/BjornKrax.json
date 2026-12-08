@@ -1,0 +1,124 @@
+{
+ "Npcs": [
+  "@@Q_LCA_NPC_KRAX@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LCA_KRAX@@"
+   ],
+   "Say": "expecting"
+  },
+  {
+   "If": [
+    "quest @@Q_LCA_KRAX@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_fragment": {
+   "Text": "I have a Pure Carbon Fragment for you.",
+   "If": [
+    "HasQuest @@Q_LCA_KRAX@@"
+   ],
+   "Goto": "trade"
+  },
+  "not_yet": {
+   "Text": "In a moment.",
+   "Goto": "close"
+  },
+  "lost_fragment": {
+   "Text": "I lost the fragment.",
+   "If": [
+    "HasQuest @@Q_LCA_KRAX@@",
+    "!has @@Q_LCA_ITEM_FRAGMENT@@"
+   ],
+   "Goto": "new_fragment"
+  },
+  "lost_extractor": {
+   "Text": "I lost the ore extractor.",
+   "If": [
+    "HasQuest @@Q_LCA_ORE@@",
+    "!has @@Q_LCA_ITEM_EXTRACTOR@@"
+   ],
+   "Goto": "new_extractor"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Bjorn Krax wipes oil off his hands with a dirtier rag.{/emote}If it's scrap, I've got it. If it's not, I can make it.",
+   "Replies": [
+    "lost_extractor"
+   ]
+  },
+  "expecting": {
+   "Text": "The Mixer said you'd come. Pure carbon, yes? Let's see it.",
+   "Replies": [
+    "give_fragment",
+    "lost_fragment",
+    "not_yet"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Put it here.",
+    "{opentrade}"
+   ]
+  },
+  "body_made": {
+   "Text": [
+    "{take @@Q_LCA_ITEM_FRAGMENT@@ 1}",
+    "{completequest @@Q_LCA_KRAX@@}",
+    "{emote}Krax drops the fragment into a vat. Something inside starts to grow.{/emote}",
+    "{delay 3}There, two of them, one cut for a man and one for a woman. They're alive, more or less, and they'll keep up with you."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Where'd it go? Come back when you've got it on you."
+  },
+  "refused": {
+   "Text": "That's junk, and I know junk."
+  },
+  "done": {
+   "Text": "How's the armour? Still breathing? Good."
+  },
+  "new_fragment": {
+   "Text": [
+    "{spawn @@Q_LCA_ITEM_FRAGMENT@@ level}",
+    "{emote}Krax digs through a bin and comes up with a black lump.{/emote}Pure carbon. Don't ask where from."
+   ],
+   "Fail": "no_room"
+  },
+  "new_extractor": {
+   "Text": [
+    "{spawn @@Q_LCA_ITEM_EXTRACTOR@@ level}",
+    "Hansen extractor. I keep a spare. The ore's still out in Athen Shire."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "No room in your pack. Clear some space."
+  }
+ },
+ "Trades": {
+  "fragment": {
+   "If": [
+    "HasQuest @@Q_LCA_KRAX@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_LCA_ITEM_FRAGMENT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "body_made"
+  }
+ },
+ "TradeRefused": "refused"
+}

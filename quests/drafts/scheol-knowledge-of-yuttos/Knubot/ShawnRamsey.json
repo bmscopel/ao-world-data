@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_SHAWN_RAMSEY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_LISTEN_SHAWN@@"
+   ],
+   "Say": "listen"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "listen": {
+   "Text": [
+    "{completequest @@Q_KY_LISTEN_SHAWN@@}",
+    "Listening tour, huh? Fine.",
+    "{delay 1}I came here for notum. Everyone says the Shadowlands are full of it. So far I've found dust and Malahs."
+   ]
+  },
+  "fallback": {
+   "Text": "Hm? Oh. Hello."
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "Npcs": [
+  "@@Q_SIR_NPC_DEEP_BREATH_NINE@@",
+  "@@Q_SIR_NPC_LONG_STARE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SIR_CANISTER@@"
+   ],
+   "Say": "canister"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SIR_OIL@@"
+   ],
+   "Say": "nest_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_canister": {
+   "Text": "Ergo sent me with this canister.",
+   "If": [
+    "HasQuest @@Q_SIR_CANISTER@@"
+   ],
+   "Goto": "trade"
+  },
+  "retry": {
+   "Text": "I could not finish the nest. Show me again.",
+   "If": [
+    "HasQuest @@Q_SIR_OIL@@",
+    "!HasQuest @@Q_SIR_MOLOKH@@",
+    "!has @@Q_SIR_ITEM_OIL@@"
+   ],
+   "Goto": "retry"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Yutto breathes slowly and deeply, and says nothing.{/emote}"
+  },
+  "canister": {
+   "Text": "Ergo's canister. Yes. I know what it is for.",
+   "Replies": [
+    "give_canister"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "key": {
+   "Text": [
+    "{take @@Q_SIR_ITEM_CANISTER@@ 1}",
+    "{completequest @@Q_SIR_CANISTER@@}",
+    "{givequest @@Q_SIR_OIL@@}",
+    "{givequest @@Q_SIR_YOUNG@@}",
+    "{givequest @@Q_SIR_MOLOKH@@}",
+    "The molokh nest. Here is the way in. When one of them dies, the next one wakes.",
+    "{delay 2}The young one carries the oil Ergo wants."
+   ],
+   "Fail": "busy"
+  },
+  "nest_busy": {
+   "Text": "The young one carries the oil. Ergo waits for it.",
+   "Replies": [
+    "retry"
+   ]
+  },
+  "retry": {
+   "Text": [
+    "{givequest @@Q_SIR_YOUNG@@}",
+    "{givequest @@Q_SIR_MOLOKH@@}",
+    "Again, then. The nest is still there."
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "Not now. The nest is closed. Come back to me."
+  },
+  "refused": {
+   "Text": "That is not Ergo's canister."
+  }
+ },
+ "Trades": {
+  "canister": {
+   "If": [
+    "HasQuest @@Q_SIR_CANISTER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SIR_ITEM_CANISTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "key"
+  }
+ },
+ "TradeRefused": "refused"
+}

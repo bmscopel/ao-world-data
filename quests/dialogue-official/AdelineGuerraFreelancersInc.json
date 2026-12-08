@@ -1,0 +1,125 @@
+{
+ "Npc": "Adeline Guerra [Freelancers Inc.]",
+ "Nodes": {
+  "n0": "Good day, agent. You have completed contracts for us, yes? Let's see...ah yes, you are \"{name}.\" I may be able to help you, if you are looking to get back into action.",
+  "n1": "Anything is possible if you have the right contacts, which I just so happen to have. Mostly with the Freelancer Inc. but I know people all over...you will just need to pass me a special token, as a courtesy.",
+  "n2": "If you have to ask, you probably don't have any. Such a pity. Palmiero will occasionally give them out when you agree to help out our organization, though I am sure there is some other way to happen upon them.",
+  "n3": "I am like you, someone who lends their services to Freelancers Inc. amongst other agencies. I prefer to handle more administrative work, these days...I prefer having the greatest danger of my day being papercuts over a Kyr'Ozch invasion.",
+  "n4": "If the price is right, I can give you more work to do. This notion sounds rather insane to some, myself included, but the Freelancers compensates its agents well, but limits the amount of contracts that someone can field in a day...I can make that restriction fade away, briefly."
+ },
+ "Edges": {
+  "n0": {
+   "Are you able to clear me to do more Freelancer Inc. missions?": "n1"
+  },
+  "n1": {
+   "What kind of special token?": "n2"
+  },
+  "n2": {
+   "Who are you?": "n3"
+  },
+  "n3": {
+   "How can you help me?": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:37:03.903",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Good day, agent. You have completed contracts for us, yes? Let's see...ah yes, you are \"{name}.\" I may be able to help you, if you are looking to get back into action."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Are you able to clear me to do more Freelancer Inc. missions? || 2) Who are you? || 3) How can you help me? || 4) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Are you able to clear me to do more Freelancer Inc. missions?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Anything is possible if you have the right contacts, which I just so happen to have. Mostly with the Freelancer Inc. but I know people all over...you will just need to pass me a special token, as a courtesy."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What kind of special token? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "What kind of special token?"
+    },
+    {
+     "Kind": 0,
+     "Text": "If you have to ask, you probably don't have any. Such a pity. Palmiero will occasionally give them out when you agree to help out our organization, though I am sure there is some other way to happen upon them."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Who are you? || 2) How can you help me? || 3) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I am like you, someone who lends their services to Freelancers Inc. amongst other agencies. I prefer to handle more administrative work, these days...I prefer having the greatest danger of my day being papercuts over a Kyr'Ozch invasion."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) How can you help me? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "How can you help me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "If the price is right, I can give you more work to do. This notion sounds rather insane to some, myself included, but the Freelancers compensates its agents well, but limits the amount of contracts that someone can field in a day...I can make that restriction fade away, briefly."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:37:25.874",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Good day, agent. You have completed contracts for us, yes? Let's see...ah yes, you are \"{name}.\" I may be able to help you, if you are looking to get back into action."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Are you able to clear me to do more Freelancer Inc. missions? || 2) Who are you? || 3) How can you help me? || 4) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Are you able to clear me to do more Freelancer Inc. missions?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Anything is possible if you have the right contacts, which I just so happen to have. Mostly with the Freelancer Inc. but I know people all over...you will just need to pass me a special token, as a courtesy."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What kind of special token? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

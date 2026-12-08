@@ -1,0 +1,210 @@
+{
+ "@@Q_IB_MUKTUK@@": {
+  "kind": "quest",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_AMULET@@": {
+  "kind": "quest",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_BLOOD@@": {
+  "kind": "quest",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_RAID@@": {
+  "kind": "quest",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NHOHOR@@": {
+  "kind": "quest",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_R_SCRIBBLES@@": {
+  "kind": "reward",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_R_BOOTS@@": {
+  "kind": "reward",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_NHOHOR@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_PAIN_FILIO@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_WITCH_FILIO@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_MALAH_FILIO@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_HELLION_IMP_FILIO@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_PHILANDERER_FILIO@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_FOCUS_FILIO@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_PAIN_FRUCTUM@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_WITCH_FRUCTUM@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_MALAH_FRUCTUM@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_HELLION_IMP_FRUCTUM@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_PHILANDERER_FRUCTUM@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_FOCUS_FRUCTUM@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_PAIN_FECIT@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_WITCH_FECIT@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_MALAH_FECIT@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_HELLION_IMP_FECIT@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_PHILANDERER_FECIT@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_FOCUS_FECIT@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_PAIN_FUISSE@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_WITCH_FUISSE@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_NPC_MALAH_FUISSE@@": {
+  "kind": "npc",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_HELLION_IMP_FUISSE@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_PHILANDERER_FUISSE@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_FOCUS_FUISSE@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_FIRE_FLEA@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_FIERY_IMP@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_FANATIC@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_LESSER_IMP@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_TCHU@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_MOB_TCHU_IMP@@": {
+  "kind": "mob",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_MUKTUK@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_AMULET@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_BLOOD_TUBE@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_EMPTY_TUBE@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_SCRIBBLES@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_HRG_GEAR@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_MIRROR@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_TALISMAN@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_TALISMAN_ONCE@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_TALISMAN_TWICE@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_IB_ITEM_TALISMAN_THRICE@@": {
+  "kind": "item",
+  "quest": "inferno-boots"
+ },
+ "@@Q_HHB_ITEM_FANG@@": {
+  "kind": "item",
+  "quest": "inferno-hold-hell-at-bay"
+ },
+ "@@Q_HHB_ITEM_WHISKER@@": {
+  "kind": "item",
+  "quest": "inferno-hold-hell-at-bay"
+ },
+ "@@Q_IB_POS_HELLION_IMPS@@": {
+  "kind": "other",
+  "quest": "inferno-boots"
+ }
+}

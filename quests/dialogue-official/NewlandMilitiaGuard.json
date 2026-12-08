@@ -1,0 +1,40 @@
+{
+ "Npc": "Newland Militia Guard",
+ "Nodes": {
+  "n0": "Greetings, stranger. Welcome to Newland."
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-123215",
+   "Time": "2026-12-07 15:32:58.035",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, stranger. Welcome to Newland."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Who are you? || 2) Why are you here? || 3) Goodbye."
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-123215",
+   "Time": "2026-12-07 15:33:01.123",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, stranger. Welcome to Newland."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Who are you? || 2) Why are you here? || 3) Goodbye."
+    }
+   ]
+  }
+ ]
+}

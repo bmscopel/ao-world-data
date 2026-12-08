@@ -1,0 +1,163 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_NEVER_STOPS_LOOKING@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_STATUS@@"
+   ],
+   "Say": "status"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_MATE@@,@@Q_KY_CHIMERA_1@@,@@Q_KY_CHIMERA_2@@,@@Q_KY_CHIMERA_3@@,@@Q_KY_CHIMERA_RET@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_LISTEN_RET@@ done",
+    "!quest @@Q_KY_MATE@@ done",
+    "!HasQuest @@Q_KY_MATE@@"
+   ],
+   "Say": "mate"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_STATUS@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_status": {
+   "Text": "One Who is Full of Compassion sent this Animal Status List.",
+   "If": [
+    "HasQuest @@Q_KY_STATUS@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_mate": {
+   "Text": "I'll find her.",
+   "If": [
+    "!quest @@Q_KY_MATE@@ done",
+    "!HasQuest @@Q_KY_MATE@@"
+   ],
+   "Goto": "mate_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_fang": {
+   "Text": "I lost the fang.",
+   "If": [
+    "HasQuest @@Q_KY_MATE@@",
+    "!has @@Q_KY_ITEM_CHIMERA_FANG@@"
+   ],
+   "Goto": "reissue_fang"
+  },
+  "lost_status_list": {
+   "Text": "I lost the Animal Status List.",
+   "If": [
+    "HasQuest @@Q_KY_STATUS@@",
+    "!has @@Q_KY_ITEM_STATUS_LIST@@"
+   ],
+   "Goto": "reissue_status_list"
+  }
+ },
+ "Lines": {
+  "status": {
+   "Text": "News of my mate?",
+   "Replies": [
+    "give_status",
+    "lost_status_list"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "status_done": {
+   "Text": [
+    "{take @@Q_KY_ITEM_STATUS_LIST@@ 1}",
+    "{completequest @@Q_KY_STATUS@@}",
+    "She is well, and busy as ever. Thank you. One Who Fears Corruption, below in Lower Scheol, has darker work."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy": {
+   "Text": "She is south, at 1360x1915. Show her the fang.",
+   "Replies": [
+    "lost_fang"
+   ]
+  },
+  "mate": {
+   "Text": "I have not heard from my mate in too long. She is One Who is Full of Compassion. Take my fang to her, so she knows I sent you.",
+   "Replies": [
+    "accept_mate",
+    "decline"
+   ]
+  },
+  "mate_given": {
+   "Text": [
+    "{givequest @@Q_KY_MATE@@}",
+    "South. Look for the chimeras."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "I still look. It is my nature."
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto keeps scanning the horizon.{/emote}"
+  },
+  "take_failed": {
+   "Text": "{emote}The Yutto gives it back.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_fang": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_CHIMERA_FANG@@ 1}",
+    "{emote}The Yutto sighs and gives you another fang.{/emote}She will know it. Go."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "{emote}The Yutto waits.{/emote}Make room in your pack first, then ask me again."
+  },
+  "reissue_status_list": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_STATUS_LIST@@ 1}",
+    "She sent word ahead. Here is a copy of her list."
+   ],
+   "Fail": "reissue_failed"
+  }
+ },
+ "Trades": {
+  "status": {
+   "If": [
+    "HasQuest @@Q_KY_STATUS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_STATUS_LIST@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "status_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

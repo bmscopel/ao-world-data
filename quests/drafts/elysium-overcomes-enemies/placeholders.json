@@ -1,0 +1,86 @@
+{
+ "@@Q_OE_FEARS_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_FEARS_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_BEAN_SIDHE@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_EMISSARY@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_ARAWN@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_MARE@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_HERNE@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_SLAUGH@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_CHALLENGE_BLOOD@@": {
+  "kind": "quest",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_REWARD_FEARS@@": {
+  "kind": "reward",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_REWARD_CHALLENGE@@": {
+  "kind": "reward",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_NPC_OVERCOMES_ENEMIES@@": {
+  "kind": "npc",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_PROPHETESS@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_BEAN_SIDHE@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_EMISSARY@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_ARAWN@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_MARE@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_HERNE@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_SLAUGH@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_MOB_BLOOD@@": {
+  "kind": "mob",
+  "quest": "elysium-overcomes-enemies"
+ },
+ "@@Q_OE_ITEM_EYE@@": {
+  "kind": "item",
+  "quest": "elysium-overcomes-enemies"
+ }
+}

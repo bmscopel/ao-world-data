@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_SURGEON@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AI07_PARASITE@@"
+   ],
+   "Say": "cure"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Lines": {
+  "cure": {
+   "Text": [
+    "{completequest @@Q_AI07_PARASITE@@}",
+    "{givebuff 288067}",
+    "{emote}The surgeon pins you down and works fast.{/emote}",
+    "{delay 2}There. Clean. The treatment will keep them out of you for a couple of hours."
+   ]
+  },
+  "hello": {
+   "Text": "If you go near the gene pool in that ship, come straight to me afterwards. Do not stop on the way."
+  }
+ }
+}

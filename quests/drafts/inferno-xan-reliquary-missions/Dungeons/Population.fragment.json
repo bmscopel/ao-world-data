@@ -1,0 +1,17 @@
+{
+ "slXanReliquary": {
+  "Npcs": [
+   "@@Q_XRM_MOB_WANDER_VORTEXOID@@",
+   "@@Q_XRM_MOB_WANDER_BURNING_SHADOW@@",
+   "@@Q_XRM_MOB_WANDER_WAILING_SPIRIT@@",
+   "@@Q_XRM_MOB_WANDER_BOUND_DRYAD@@",
+   "@@Q_XRM_MOB_WANDER_ICY_SHADOW@@"
+  ],
+  "SpawnChancePercent": 40,
+  "LevelSpreadPercent": 5,
+  "MaxGroup": 2,
+  "Aggressiveness": 60,
+  "Clan": 900362,
+  "AssistanceRadius": 15
+ }
+}

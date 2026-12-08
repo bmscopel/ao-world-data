@@ -1,0 +1,60 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_INA_CHARLOTTA_KERN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_NSU_COMMINUTOR@@"
+   ],
+   "Say": "comm_seen"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_STUDY@@"
+   ],
+   "Say": "study_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_study": {
+   "Text": "I lost the study.",
+   "If": [
+    "HasQuest @@Q_NSU_STUDY@@",
+    "!has @@Q_NSU_ITEM_POPULATION_STUDY@@"
+   ],
+   "Goto": "new_study"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Mind the mutants outside the walls. There are more every month."
+  },
+  "comm_seen": {
+   "Text": [
+    "{completequest @@Q_NSU_COMMINUTOR@@}",
+    "{emote}Ina turns the comminutor over.{/emote}Aleksei's? Keep it, I have three.",
+    "{delay 2}But you can help me. This population study goes to Sprysi D'Lere in Newland City."
+   ]
+  },
+  "study_busy": {
+   "Text": "Sprysi D'Lere, Newland City. She's waiting for that study.",
+   "Replies": [
+    "lost_study"
+   ]
+  },
+  "new_study": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_POPULATION_STUDY@@ 1}",
+    "{emote}Ina sighs and prints another copy.{/emote}Sprysi D'Lere, Newland City."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ }
+}

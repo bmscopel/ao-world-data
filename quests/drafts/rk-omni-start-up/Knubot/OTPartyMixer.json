@@ -1,0 +1,84 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_OT_PARTY_MIXER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSU_ANALYZER@@"
+   ],
+   "Say": "analyzer_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_THERMOS@@"
+   ],
+   "Say": "thermos_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_thermos": {
+   "Text": "I lost Sydney's thermos.",
+   "If": [
+    "HasQuest @@Q_OSU_THERMOS@@",
+    "!has @@Q_OSU_ITEM_THERMOS@@"
+   ],
+   "Goto": "new_thermos"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "What'll it be? Music's free, drinks aren't."
+  },
+  "analyzer_expected": {
+   "Text": [
+    "Is that my analyzer? The Tailor had it?",
+    "{opentrade}"
+   ]
+  },
+  "analyzer_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_ANALYZER@@}",
+    "Now the sound system will work again. Have a microphone, we have plenty.",
+    "{delay 2}Oh, and Sydney Finn left this thermos here. Take it back, would you?"
+   ]
+  },
+  "thermos_busy": {
+   "Text": "The thermos is Sydney Finn's, in Galway Shire.",
+   "Replies": [
+    "lost_thermos"
+   ]
+  },
+  "refused": {
+   "Text": "Not mine, friend."
+  },
+  "new_thermos": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_THERMOS@@ 1}",
+    "Lost it? There's a whole shelf of thermoses behind the bar. Take one, Sydney won't know the difference."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "analyzer": {
+   "If": [
+    "HasQuest @@Q_OSU_ANALYZER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_SONIC_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "analyzer_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

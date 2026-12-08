@@ -1,0 +1,316 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_CLEAR_THOUGHT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_CT_RET@@"
+   ],
+   "Say": "ct_ret"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Say": "essence"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_VALIRASH@@,@@Q_KY_GLUARASH@@"
+   ],
+   "Say": "busy1"
+  },
+  {
+   "If": [
+    "!quest @@Q_KY_ESSENCE@@ done",
+    "!HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Any": [
+    "quest @@Q_KY_HC_R_RET@@ done",
+    "quest @@Q_KY_HC_U_RET@@ done"
+   ],
+   "Say": "essence_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_ESSENCE@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_CT_RET@@ done"
+   ],
+   "Say": "elsewhere"
+  },
+  {
+   "If": [
+    "!quest @@Q_KY_VALIRASH@@ done",
+    "!HasQuest @@Q_KY_VALIRASH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "give_essence": {
+   "Text": "The Pattern Essence and three pattern pieces.",
+   "If": [
+    "HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_essence_offer": {
+   "Text": "I'll bring them.",
+   "If": [
+    "!quest @@Q_KY_ESSENCE@@ done",
+    "!HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Goto": "essence_offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "accept_hello": {
+   "Text": "I'll do it.",
+   "If": [
+    "!quest @@Q_KY_VALIRASH@@ done",
+    "!HasQuest @@Q_KY_VALIRASH@@"
+   ],
+   "Goto": "hello_given"
+  }
+ },
+ "Lines": {
+  "ct_ret": {
+   "Text": [
+    "{completequest @@Q_KY_CT_RET@@}",
+    "{emote}The Yutto inclines its head.{/emote}",
+    "{delay 1}You are strong enough to listen, then. One with Developing Words is east of here."
+   ]
+  },
+  "essence": {
+   "Text": "You carry the essence of a pattern. Do you also carry three of its pieces?",
+   "Replies": [
+    "give_essence"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "busy1": {
+   "Text": "The Valirash and Gluarash are just below us."
+  },
+  "essence_offer": {
+   "Text": "Halcyon Creed gave you a Pattern Essence. Bring it to me with three different pieces of the Empath's pattern.",
+   "Replies": [
+    "accept_essence_offer",
+    "decline"
+   ]
+  },
+  "essence_offer_given": {
+   "Text": [
+    "{givequest @@Q_KY_ESSENCE@@}",
+    "Unassembled pieces, mind."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "Keep listening, traveller. The others still have much to tell."
+  },
+  "elsewhere": {
+   "Text": "My kin are waiting for you, one after another."
+  },
+  "hello": {
+   "Text": [
+    "{emote}The Yutto watches you come through the portal.{/emote}",
+    "{delay 1}You want to know about us. First show me you can survive here: five Valirash and five Gluarash, below."
+   ],
+   "Replies": [
+    "accept_hello",
+    "decline"
+   ]
+  },
+  "hello_given": {
+   "Text": [
+    "{givequest @@Q_KY_VALIRASH@@}",
+    "Come back when it is done."
+   ]
+  },
+  "not_now": {
+   "Text": "You are not ready to hear us yet. Grow stronger."
+  },
+  "essence_done_a": {
+   "Text": [
+    "{take @@Q_KY_ITEM_PATTERN_ESSENCE@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_BHOTAAR@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_CHI@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_DOM@@ 1}",
+    "{completequest @@Q_KY_ESSENCE@@}",
+    "{emote}The pieces fold together in the Yutto's hands.{/emote}",
+    "{delay 2}Whole again. One Whose Words are Jumbled has been asking for you."
+   ],
+   "Fail": "take_failed"
+  },
+  "essence_done_b": {
+   "Text": [
+    "{take @@Q_KY_ITEM_PATTERN_ESSENCE@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_ABHAN@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_CHI@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_DOM@@ 1}",
+    "{completequest @@Q_KY_ESSENCE@@}",
+    "{emote}The pieces fold together in the Yutto's hands.{/emote}",
+    "{delay 2}Whole again. One Whose Words are Jumbled has been asking for you."
+   ],
+   "Fail": "take_failed"
+  },
+  "essence_done_c": {
+   "Text": [
+    "{take @@Q_KY_ITEM_PATTERN_ESSENCE@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_ABHAN@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_BHOTAAR@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_DOM@@ 1}",
+    "{completequest @@Q_KY_ESSENCE@@}",
+    "{emote}The pieces fold together in the Yutto's hands.{/emote}",
+    "{delay 2}Whole again. One Whose Words are Jumbled has been asking for you."
+   ],
+   "Fail": "take_failed"
+  },
+  "essence_done_d": {
+   "Text": [
+    "{take @@Q_KY_ITEM_PATTERN_ESSENCE@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_ABHAN@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_BHOTAAR@@ 1}",
+    "{take @@Q_KY_ITEM_PATTERN_CHI@@ 1}",
+    "{completequest @@Q_KY_ESSENCE@@}",
+    "{emote}The pieces fold together in the Yutto's hands.{/emote}",
+    "{delay 2}Whole again. One Whose Words are Jumbled has been asking for you."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "{emote}The Yutto gives it back.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  }
+ },
+ "Trades": {
+  "essence_a": {
+   "If": [
+    "HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ESSENCE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_BHOTAAR@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_CHI@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_DOM@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "essence_done_a",
+   "InspectItems": true
+  },
+  "essence_b": {
+   "If": [
+    "HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ESSENCE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ABHAN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_CHI@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_DOM@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "essence_done_b",
+   "InspectItems": true
+  },
+  "essence_c": {
+   "If": [
+    "HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ESSENCE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ABHAN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_BHOTAAR@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_DOM@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "essence_done_c",
+   "InspectItems": true
+  },
+  "essence_d": {
+   "If": [
+    "HasQuest @@Q_KY_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ESSENCE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_ABHAN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_BHOTAAR@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_PATTERN_CHI@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "essence_done_d",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

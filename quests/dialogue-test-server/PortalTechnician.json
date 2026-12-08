@@ -1,0 +1,251 @@
+{
+ "Npc": "Portal Technician",
+ "Nodes": {
+  "n0": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time.",
+  "n1": "\\nIt is very simple, first you pay a modest fee and I run a nano on you that will charge your body so the Shadowlands portal will function on you. Then you just walk into the swirling vortex out here on the ramp.\n\\nYou will then materialize in Elysium in the Shadowlands.",
+  "n2": "Omni-Tek, I see. Your company can certainly afford it, and Jobe does not do favours for corporations. 15000 credits and you are on your way.\n\\nThank you. Here you go, the nano will last for hours!",
+  "n3": "\\nYou are in the city of Jobe. Stepping into the bright maelstrom in the circle over there will teleport you into the Shadowlands.\n\\nThank you. Here you go, the nano will last for hours!",
+  "n4": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time.\n\\nThank you. Here you go, the nano will last for hours!"
+ },
+ "Edges": {
+  "n0": {
+   "I'm geared to go! How do I use this portal?": "n1",
+   "What is this place?": "n3"
+  },
+  "n1": {
+   "Let's do this. What do you want for running the nano on me?": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 5,
+  "n4": 4
+ },
+ "Conversations": [
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 1062501,
+   "Playfield": "Jobe Market",
+   "Started": 1795909412219,
+   "LastLine": 1795909425305,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm geared to go! How do I use this portal?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt is very simple, first you pay a modest fee and I run a nano on you that will charge your body so the Shadowlands portal will function on you. Then you just walk into the swirling vortex out here on the ramp. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou will then materialize in Elysium in the Shadowlands."
+    },
+    {
+     "Kind": 2,
+     "Text": "Let's do this. What do you want for running the nano on me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Omni-Tek, I see. Your company can certainly afford it, and Jobe does not do favours for corporations. 15000 credits and you are on your way."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 9393954,
+   "Playfield": "Jobe Market",
+   "Started": 1795984518782,
+   "LastLine": 1795984527820,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 2,
+     "Text": "What is this place?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou are in the city of Jobe. Stepping into the bright maelstrom in the circle over there will teleport you into the Shadowlands."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 9438343,
+   "Playfield": "Jobe Market",
+   "Started": 1796000639656,
+   "LastLine": 1796000639656,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 9516463,
+   "Playfield": "Jobe Market",
+   "Started": 1796049561642,
+   "LastLine": 1796049573054,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 1046597,
+   "Playfield": "Jobe Market",
+   "Started": 1796069213116,
+   "LastLine": 1796069220107,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 1100313,
+   "Playfield": "Jobe Market",
+   "Started": 1796155052652,
+   "LastLine": 1796155060338,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 1332756,
+   "Playfield": "Jobe Market",
+   "Started": 1795453121626,
+   "LastLine": 1795453137177,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm geared to go! How do I use this portal?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt is very simple, first you pay a modest fee and I run a nano on you that will charge your body so the Shadowlands portal will function on you. Then you just walk into the swirling vortex out here on the ramp. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou will then materialize in Elysium in the Shadowlands."
+    },
+    {
+     "Kind": 2,
+     "Text": "Let's do this. What do you want for running the nano on me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Omni-Tek, I see. Your company can certainly afford it, and Jobe does not do favours for corporations. 15000 credits and you are on your way."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 1140729,
+   "Playfield": "Jobe Market",
+   "Started": 1795546800506,
+   "LastLine": 1795546807499,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  },
+  {
+   "Npc": "Portal Technician",
+   "NpcType": 50000,
+   "NpcInstance": 1065843,
+   "Playfield": "Jobe Market",
+   "Started": 1795910685082,
+   "LastLine": 1795910701908,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\\nHello and welcome! Step right this way and you will be on your way to the Shadowlands in no time."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm geared to go! How do I use this portal?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt is very simple, first you pay a modest fee and I run a nano on you that will charge your body so the Shadowlands portal will function on you. Then you just walk into the swirling vortex out here on the ramp. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou will then materialize in Elysium in the Shadowlands."
+    },
+    {
+     "Kind": 2,
+     "Text": "Let's do this. What do you want for running the nano on me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Omni-Tek, I see. Your company can certainly afford it, and Jobe does not do favours for corporations. 15000 credits and you are on your way."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThank you. Here you go, the nano will last for hours!"
+    }
+   ]
+  }
+ ]
+}

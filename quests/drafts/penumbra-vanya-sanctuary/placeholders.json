@@ -1,0 +1,154 @@
+{
+ "@@Q_VSA_CAL_1@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_CAL_2@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_CAL_3@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_CAL_4@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_CAL_5@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_1@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_2@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_3@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_4@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_5@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_6@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_7@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_8@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_LEAD_9@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_KILL_BELA@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_INSIGNIA@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_KILL_CAMA@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_R_KEY@@": {
+  "kind": "reward",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_NPC_GARBOIL_ROCH_VAN@@": {
+  "kind": "npc",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_NPC_ARDENT_GULU_VAN@@": {
+  "kind": "npc",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_WORLD_MACHINE_1@@": {
+  "kind": "other",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_WORLD_MACHINE_2@@": {
+  "kind": "other",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_WORLD_MACHINE_3@@": {
+  "kind": "other",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_WORLD_MACHINE_4@@": {
+  "kind": "other",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_WORLD_MACHINE_5@@": {
+  "kind": "other",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_HIISAN_STEED@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_WATCHER_MARA_THAR@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_CHIMERA_CRANII@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_DEVOTED_GIL_WEI_WEI@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_DEVOTED_MEA_MARA@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_WATCHER_GIL_SHAN@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_LEN_WU@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_SIPIUS_ILAD_LUX@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_WATCHER_HUME_ULMA@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_BELA@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_MOB_CAMA_BOSS@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_ITEM_TUNER@@": {
+  "kind": "item",
+  "quest": "penumbra-vanya-sanctuary"
+ },
+ "@@Q_VSA_ITEM_CAMA_INSIGNIA@@": {
+  "kind": "item",
+  "quest": "penumbra-vanya-sanctuary"
+ }
+}

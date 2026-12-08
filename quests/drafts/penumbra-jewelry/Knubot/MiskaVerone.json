@@ -1,0 +1,118 @@
+{
+ "Npcs": [
+  "@@Q_PJ_NPC_MISKA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_PJ_MISKA_RETURN@@"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PJ_MISKA_PRED@@,@@Q_PJ_MISKA_RAFT@@,@@Q_PJ_MISKA_CLAW@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_PJ_MISKA_RETURN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "stranger"
+  }
+ ],
+ "Replies": {
+  "what_favour": {
+   "Text": "Karoliina says you want a favour first.",
+   "Goto": "favour"
+  },
+  "accept": {
+   "Text": "I'll hunt them.",
+   "If": [
+    "!quest @@Q_PJ_MISKA_PRED@@ done",
+    "!HasQuest @@Q_PJ_MISKA_PRED@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  },
+  "lost_brooch": {
+   "Text": "I lost the brooch.",
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@",
+    "quest @@Q_PJ_MISKA_RETURN@@ done",
+    "!has @@Q_PJ_ITEM_BROOCH@@"
+   ],
+   "Goto": "new_brooch"
+  }
+ },
+ "Lines": {
+  "stranger": {
+   "Text": "{emote}She is sharpening a small carving knife and does not look up.{/emote}Cold out today."
+  },
+  "hello": {
+   "Text": "Karoliina sent you? Then you want the brooch.",
+   "Replies": [
+    "what_favour",
+    "decline"
+   ]
+  },
+  "favour": {
+   "Text": [
+    "The beasts around here keep me from my work. Thin them out, in this order: three Icy Predators, three Frozen Rafters, then three Taigan Razorclaws.",
+    "{delay 2}Do that and I'll finish the brooch while you're gone."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_PJ_MISKA_PRED@@}",
+    "Predators first. Then the rafters, then the razorclaws."
+   ]
+  },
+  "later": {
+   "Text": "The brooch will wait. The beasts won't."
+  },
+  "busy": {
+   "Text": "Predators, rafters, razorclaws, three of each, in that order. Come back when you're through."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_PJ_MISKA_RETURN@@}",
+    "Quiet out there now. Thank you.",
+    "{delay 2}Here is the Brooch of Penumbra. Tell Karoliina it took me longer than she thinks."
+   ]
+  },
+  "after": {
+   "Text": "Give Karoliina my regards. And make her pay you properly.",
+   "Replies": [
+    "lost_brooch"
+   ]
+  },
+  "new_brooch": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_BROOCH@@ 1}",
+    "{emote}She digs through a box of offcuts and finds a second brooch.{/emote}I kept a spare. Don't tell Karoliina."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make some room first."
+  }
+ }
+}

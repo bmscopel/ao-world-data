@@ -1,0 +1,163 @@
+{
+ "Npcs": [
+  "@@Q_PJ_NPC_KAROLIINA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Say": "waiting"
+  },
+  {
+   "If": [
+    "quest @@Q_PJ_JEWELRY@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_line": {
+   "Text": "A new line?",
+   "Goto": "line"
+  },
+  "accept": {
+   "Text": "I'll collect them for you.",
+   "If": [
+    "!quest @@Q_PJ_JEWELRY@@ done",
+    "!HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not interested.",
+   "Goto": "later"
+  },
+  "who_again": {
+   "Text": "Who were the four again?",
+   "Goto": "who"
+  },
+  "hand_over": {
+   "Text": "I have all four pieces.",
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A woman in a spotless white coat looks up from her sketches.{/emote}",
+    "{delay 1}Oh, good, someone who looks capable. Nemo Fashions is launching a new line, and Penumbra is the theme."
+   ],
+   "Replies": [
+    "what_line",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "I'm busy, sorry. Come back when you've seen a bit more of the world."
+  },
+  "line": {
+   "Text": [
+    "Four pieces: a brooch, earrings, a ring and a necklace. Each one is made by a contact of mine out here.",
+    "{delay 2}They all want a favour first, of course. Help them, bring me the four pieces, and I'll pay you well."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_PJ_JEWELRY@@}",
+    "Wonderful. Miska Verone is south of The Ravine, Zaven Areyan east of the Ruins, Baxter Graves in Purity and Jaden Next in the forest.",
+    "{delay 2}Bring me all four together. I don't take them one at a time."
+   ]
+  },
+  "later": {
+   "Text": "Pity. Fashion waits for no one."
+  },
+  "waiting": {
+   "Text": "Do you have my four pieces yet?",
+   "Replies": [
+    "hand_over",
+    "who_again"
+   ]
+  },
+  "who": {
+   "Text": "Miska Verone south of The Ravine, Zaven Areyan east of the Ruins, Baxter Graves in Purity, Jaden Next in Penumbra Forest.",
+   "Replies": [
+    "hand_over"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see them.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "No, no. All four pieces at once: brooch, earrings, ring and necklace."
+  },
+  "paid": {
+   "Text": [
+    "{completequest @@Q_PJ_JEWELRY@@}",
+    "{emote}She holds the necklace to the light, and smiles a little too widely.{/emote}",
+    "{delay 2}Lovely. Here is your payment. Yes, I know it is less than I said. Market conditions. Don't look at me like that."
+   ]
+  },
+  "all_done": {
+   "Text": "The Penumbra line is selling beautifully. I may need you again some day."
+  }
+ },
+ "Trades": {
+  "four_pieces": {
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PJ_ITEM_BROOCH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_EARRINGS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_RING@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_NECKLACE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "paid"
+  }
+ },
+ "TradeRefused": "refused"
+}

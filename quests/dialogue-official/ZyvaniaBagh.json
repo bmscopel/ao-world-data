@@ -1,0 +1,115 @@
+{
+ "Npc": "Zyvania Bagh",
+ "Nodes": {
+  "n0": "What do you want?",
+  "n1": "The nano mage female turns to you and her white eyes bore into you. She looks blind, but somehow you know she isn't, and can actually see much more than an average person.\n\nChild, my Awoken name is Zyvania Bagh. I am the Third of the Nelebai.",
+  "n2": "Yes. We are the Enlightened ones. We have understood the Awareness of Master Neleb, who works from his sanctuary in Omni Forest. I am called the Third because I was the third Sleeper to Awaken.\n\nI expect you are familiar with Master Neleb?",
+  "n3": "Good, then you know about his work, and how his Awakening empowered him.",
+  "n4": "I sense that you are unsure of the powers of Master Neleb. I suggest you visit him. You will be convinced of the right Path, I am sure of it. If you are willing, I can transport you to the entrance of the Sanctuary and you can begin your ascension towards Awareness.",
+  "n5": "Very good. If your heart and mind is open, you can Awaken. I wish you good luck, child.\n\nShe closes her eyes and starts weaving the intricate pattern of a teleporting nano program."
+ },
+ "Edges": {
+  "n0": {
+   "Who are you...?": "n1"
+  },
+  "n1": {
+   "The Nelebai?": "n2"
+  },
+  "n2": {
+   "Yes, I've heard of Neleb.": "n3"
+  },
+  "n3": {
+   "Sure, whatever you say.": "n4"
+  },
+  "n4": {
+   "Riiight. Fine, sure. Send me to the...uh...\"Path of Awareness\".": "n5"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-123215",
+   "Time": "2026-12-07 15:33:10.223",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "What do you want?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Who are you...? || 2) Goodbye."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you...?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The nano mage female turns to you and her white eyes bore into you. She looks blind, but somehow you know she isn't, and can actually see much more than an average person."
+    },
+    {
+     "Kind": 0,
+     "Text": "Child, my Awoken name is Zyvania Bagh. I am the Third of the Nelebai."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) The Nelebai? || 2) Goodbye."
+    },
+    {
+     "Kind": 2,
+     "Text": "The Nelebai?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes. We are the Enlightened ones. We have understood the Awareness of Master Neleb, who works from his sanctuary in Omni Forest. I am called the Third because I was the third Sleeper to Awaken.\n\nI expect you are familiar with Master Neleb?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Yes, I've heard of Neleb. || 2) No, I don't know what you're talking about. || 3) Goodbye."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, I've heard of Neleb."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good, then you know about his work, and how his Awakening empowered him."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Sure, whatever you say. || 2) Goodbye."
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure, whatever you say."
+    },
+    {
+     "Kind": 0,
+     "Text": "I sense that you are unsure of the powers of Master Neleb. I suggest you visit him. You will be convinced of the right Path, I am sure of it. If you are willing, I can transport you to the entrance of the Sanctuary and you can begin your ascension towards Awareness."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Riiight. Fine, sure. Send me to the...uh...\"Path of Awareness\". || 2) You're crazy, woman. I want nothing to do with you. || 3) Goodbye."
+    },
+    {
+     "Kind": 2,
+     "Text": "Riiight. Fine, sure. Send me to the...uh...\"Path of Awareness\"."
+    },
+    {
+     "Kind": 0,
+     "Text": "Very good. If your heart and mind is open, you can Awaken. I wish you good luck, child."
+    },
+    {
+     "Kind": 0,
+     "Text": "She closes her eyes and starts weaving the intricate pattern of a teleporting nano program."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Goodbye."
+    }
+   ]
+  }
+ ]
+}

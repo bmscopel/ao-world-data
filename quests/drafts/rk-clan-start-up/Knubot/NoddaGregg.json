@@ -1,0 +1,209 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_NODDA_GREGG@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_LOCATOR@@"
+   ],
+   "Say": "found"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_DELIVER@@"
+   ],
+   "Say": "food_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_CSU_BRONTO_RIB@@,@@Q_CSU_BRONTO_MEAT@@,@@Q_CSU_BRONTO_COOK@@"
+   ],
+   "Say": "food_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_BRONTO_DELIVER@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_BRONTO_RIB@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Say": "hungry"
+  },
+  {
+   "If": [
+    "!quest @@Q_CSU_BRONTO_RIB@@ none",
+    "!quest @@Q_CSU_BRONTO_RIB@@ done",
+    "!HasQuest @@Q_CSU_BRONTO_RIB@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Say": "hungry"
+  },
+  {
+   "Say": "plain"
+  }
+ ],
+ "Replies": {
+  "ask_food": {
+   "Text": "You look hungry.",
+   "If": [
+    "quest @@Q_CSU_BRONTO_RIB@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "food_explain"
+  },
+  "accept_food": {
+   "Text": "I'll get you some bronto.",
+   "If": [
+    "quest @@Q_CSU_BRONTO_RIB@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "food_given"
+  },
+  "decline": {
+   "Text": "Not my problem.",
+   "Goto": "later"
+  },
+  "ask_food_retry": {
+   "Text": "You look hungry.",
+   "If": [
+    "!quest @@Q_CSU_BRONTO_RIB@@ none",
+    "!quest @@Q_CSU_BRONTO_RIB@@ done",
+    "!HasQuest @@Q_CSU_BRONTO_RIB@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "food_explain"
+  },
+  "accept_food_retry": {
+   "Text": "I'll get you some bronto.",
+   "If": [
+    "!quest @@Q_CSU_BRONTO_RIB@@ none",
+    "!quest @@Q_CSU_BRONTO_RIB@@ done",
+    "!HasQuest @@Q_CSU_BRONTO_RIB@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "food_given"
+  }
+ },
+ "Lines": {
+  "plain": {
+   "Text": "Ration bars again. Always ration bars."
+  },
+  "hungry": {
+   "Text": "{emote}Nodda's stomach growls.{/emote}Ration bars again...",
+   "Replies": [
+    "ask_food",
+    "ask_food_retry"
+   ]
+  },
+  "found": {
+   "Text": [
+    "{completequest @@Q_CSU_LOCATOR@@}",
+    "Brock sent you with a locator? I'm not lost, I'm hungry!",
+    "{delay 2}Tell him I'm fine."
+   ],
+   "Replies": [
+    "ask_food",
+    "ask_food_retry"
+   ]
+  },
+  "food_explain": {
+   "Text": "Starving. Bring me prime rib from a Minibronto and meat from a Young Bronto. Berta in Tir will cook them.",
+   "Replies": [
+    "accept_food",
+    "accept_food_retry",
+    "decline"
+   ]
+  },
+  "food_given": {
+   "Text": [
+    "{givequest @@Q_CSU_BRONTO_RIB@@}",
+    "Minibrontos first, south-west of here. Hurry."
+   ]
+  },
+  "later": {
+   "Text": "{emote}Nodda chews a ration bar sadly.{/emote}"
+  },
+  "food_busy": {
+   "Text": "Rib from a Minibronto, meat from a Young Bronto, Berta cooks. Simple!"
+  },
+  "food_expected": {
+   "Text": [
+    "Is that... stew? Give it here!",
+    "{opentrade}"
+   ]
+  },
+  "food_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_BRONTO_DELIVER@@}",
+    "{emote}Nodda eats like a starving man.{/emote}",
+    "{delay 2}Take this gear. I can't fit in it any more anyway."
+   ]
+  },
+  "all_done": {
+   "Text": "Best meal in months. Thanks again."
+  },
+  "refused": {
+   "Text": "I want the stew and the burger, both."
+  }
+ },
+ "Trades": {
+  "food": {
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_DELIVER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_BRONTO_STEW@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CSU_ITEM_BRONTO_RIB_BURGER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "food_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

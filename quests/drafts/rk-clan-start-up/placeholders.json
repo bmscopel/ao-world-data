@@ -1,0 +1,210 @@
+{
+ "@@Q_CSU_NPC_ANNIE_KINGSGLADE@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_ROBERT_RYAN@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_CALISTA_ZAZZERA@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_IRATIUS_KAISER@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_GHENGIS_PAN@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_BERTA@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_SAM_CHIN@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_INVENTOR_BOBIC@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_NPC_NODDA_GREGG@@": {
+  "kind": "npc",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_MOB_MUTILATED_SHADE@@": {
+  "kind": "mob",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_MOB_MUTILATED_CLAW@@": {
+  "kind": "mob",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_MOB_MUTILATED_EYE@@": {
+  "kind": "mob",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_MOB_MINIBRONTO@@": {
+  "kind": "mob",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_MOB_YOUNG_BRONTO@@": {
+  "kind": "mob",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_SANITATION_STUDY@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_FOOD_LICENSE@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_SUPPLY_CRATE@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_LEET_YUMMIES@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_SUBSTANCE_ANALYSIS@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_ALLOY_LEGS@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_BRAIN_MODULE@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_TRAC_SCANNER@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_PERSONNEL_LOCATOR@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_REQUISITION_ORDER@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_THERMOS@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_BRONTO_PRIME_RIB@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_BRONTO_MEAT@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_BRONTO_STEW@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_BRONTO_RIB_BURGER@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_COMMINUTOR@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_STUDY@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_LICENSE@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_CRATE@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_YUMMIES@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ANALYSIS@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_PARTS_SHADE@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_PARTS_CLAW@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_PARTS_EYE@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_PARTS_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_LOCATOR@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_LOCATOR_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_REQUISITION@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_THERMOS@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_BRONTO_RIB@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_BRONTO_MEAT@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_BRONTO_COOK@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_BRONTO_DELIVER@@": {
+  "kind": "quest",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_R_COMPUTER_LITERACY@@": {
+  "kind": "reward",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_R_HOOD@@": {
+  "kind": "reward",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_R_HYDRAULICS@@": {
+  "kind": "reward",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_R_DOLL@@": {
+  "kind": "reward",
+  "quest": "rk-clan-start-up"
+ },
+ "@@Q_CSU_ITEM_BIO_COMMINUTOR@@": {
+  "kind": "item",
+  "quest": "rk-clan-start-up"
+ }
+}

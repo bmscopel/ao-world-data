@@ -1,0 +1,46 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_BEACON@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AI07_BEACON@@",
+    "has @@Q_AI07_ITEM_BOMB@@"
+   ],
+   "Say": "armed"
+  },
+  {
+   "Say": "hum"
+  }
+ ],
+ "Replies": {
+  "plant": {
+   "Text": "Attach the Unicorn Nanobot Bomb.",
+   "Goto": "plant"
+  },
+  "leave": {
+   "Text": "Leave it.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "armed": {
+   "Text": "{emote}The beacon pulses. Your Unicorn Nanobot Bomb would fit neatly against its casing.{/emote}",
+   "Replies": [
+    "plant",
+    "leave"
+   ]
+  },
+  "plant": {
+   "Text": [
+    "{take @@Q_AI07_ITEM_BOMB@@ 1}{npcevent 1}",
+    "{emote}The nanobots swarm over the beacon. Something in the corners of the room starts to move.{/emote}"
+   ],
+   "Fail": "hum"
+  },
+  "hum": {
+   "Text": "{emote}The beacon hums and pulses with a sickly light.{/emote}"
+  }
+ }
+}

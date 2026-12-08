@@ -1,0 +1,1426 @@
+{
+ "Npc": "Unicorn Recruiter",
+ "Nodes": {
+  "n0": "Hello.",
+  "n1": "And you're sure that's such a good idea?\n{emote}He looks you up and down as if to assess your potential.{/emote}\nFine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n{emote}He runs a scanner over you and waits for it to sound off a loud beep.{/emote}\n\\nWhat kind of assignment is your team up for?",
+  "n2": "Good luck.\nEnter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!",
+  "n3": "I have something special for you suicidal types.\n{emote}You think you can see the Unicorn grinning in his helmet...but it might have been a trick of the light..{/emote}\nEnter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes.\nGood luck!You are going to need it.",
+  "n4": "And you're sure that's such a good idea?\n{emote}He looks you up and down as if to assess your potential.{/emote}\nFine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate."
+ },
+ "Edges": {
+  "n0": {
+   "I want to visit the alien mothership!": "n1"
+  },
+  "n1": {
+   "Take it easy on us.  We want to come back in one piece.": "n2",
+   "I want the mission Unicorns are too chicken to take.": "n3"
+  }
+ },
+ "Starts": {
+  "n0": 29
+ },
+ "Conversations": [
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9442394,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795696176317,
+   "LastLine": 1795696184145,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9472041,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795709983748,
+   "LastLine": 1795709991390,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9478629,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795711877974,
+   "LastLine": 1795711885038,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1162778,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795791810100,
+   "LastLine": 1795791819336,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1168192,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795794005350,
+   "LastLine": 1795794012597,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1068138,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795911578211,
+   "LastLine": 1795911585545,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1071913,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795913631929,
+   "LastLine": 1795913639320,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1071913,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795915695500,
+   "LastLine": 1795915702650,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1084619,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795917931949,
+   "LastLine": 1795917939123,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1020122,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795978590919,
+   "LastLine": 1795978598439,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9435443,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795999561299,
+   "LastLine": 1795999568441,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1011050,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796055061209,
+   "LastLine": 1796055068314,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1022379,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796060580376,
+   "LastLine": 1796060587432,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1004379,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796235378948,
+   "LastLine": 1796235386073,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9398546,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796239050188,
+   "LastLine": 1796239057477,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9404030,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796241132943,
+   "LastLine": 1796241143058,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the mission Unicorns are too chicken to take."
+    },
+    {
+     "Kind": 0,
+     "Text": "I have something special for you suicidal types.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You think you can see the Unicorn grinning in his helmet...but it might have been a trick of the light.."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nEnter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Good luck!You are going to need it."
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9404030,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796241152197,
+   "LastLine": 1796241159561,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1097951,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796303306433,
+   "LastLine": 1796303318389,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1179007,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796474869530,
+   "LastLine": 1796474876975,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1208930,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796484707223,
+   "LastLine": 1796484717848,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1216373,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796487620129,
+   "LastLine": 1796487627517,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1277202,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796503805141,
+   "LastLine": 1796503812466,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9395656,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796507020763,
+   "LastLine": 1796507028053,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9427522,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796515333066,
+   "LastLine": 1796515341436,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9455638,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796606616985,
+   "LastLine": 1796606617555,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 9455924,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1796606747442,
+   "LastLine": 1796606750246,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1120435,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795378174590,
+   "LastLine": 1795378183932,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1191243,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795390153068,
+   "LastLine": 1795390160695,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  },
+  {
+   "Npc": "Unicorn Recruiter",
+   "NpcType": 50000,
+   "NpcInstance": 1191243,
+   "Playfield": "Unicorn Outpost",
+   "Started": 1795392321981,
+   "LastLine": 1795392329932,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want to visit the alien mothership!"
+    },
+    {
+     "Kind": 0,
+     "Text": "And you're sure that's such a good idea?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks you up and down as if to assess your potential."
+    },
+    {
+     "Kind": 0,
+     "Text": "Fine, you can go. Most people come down from these operations alive. Perhaps you and your team will be fortunate.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He runs a scanner over you and waits for it to sound off a loud beep."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat kind of assignment is your team up for?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Take it easy on us.  We want to come back in one piece."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood luck. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Enter the shuttle through the gates there and you'll be knee-deep in green trouble within minutes. Good luck!"
+    }
+   ]
+  }
+ ]
+}

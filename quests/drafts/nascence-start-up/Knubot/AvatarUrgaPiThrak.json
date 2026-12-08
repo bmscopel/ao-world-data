@@ -1,0 +1,300 @@
+{
+ "Npcs": [
+  "@@NPC_SU_URGA_PI_THRAK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SU_THRAK_GLOVES_RETURN@@"
+   ],
+   "Say": "gloves_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_THRAK_C1_RETURN@@"
+   ],
+   "Say": "ch1_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_THRAK_C2_RETURN@@"
+   ],
+   "Say": "ch2_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_THRAK_C3_RETURN@@"
+   ],
+   "Say": "ch3_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_THRAK_C4_RETURN@@"
+   ],
+   "Say": "ch4_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_ch1": {
+   "Text": "Tell me about the Mariner's Father.",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_C1_KILL@@",
+    "!quest @@Q_SU_THRAK_C1_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "ch1"
+  },
+  "accept_ch1": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_C1_KILL@@",
+    "!quest @@Q_SU_THRAK_C1_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "ch1_given"
+  },
+  "ask_ch2": {
+   "Text": "Do you have the next chapter for me?",
+   "If": [
+    "quest @@Q_SU_THRAK_C1_RETURN@@ done",
+    "!HasQuest @@Q_SU_THRAK_C2_KILL@@",
+    "!quest @@Q_SU_THRAK_C2_KILL@@ done"
+   ],
+   "Goto": "ch2"
+  },
+  "accept_ch2": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_C2_KILL@@",
+    "!quest @@Q_SU_THRAK_C2_KILL@@ done"
+   ],
+   "Goto": "ch2_given"
+  },
+  "ask_ch3": {
+   "Text": "Do you have the next chapter for me?",
+   "If": [
+    "quest @@Q_SU_THRAK_C2_RETURN@@ done",
+    "!HasQuest @@Q_SU_THRAK_C3_KILL@@",
+    "!quest @@Q_SU_THRAK_C3_KILL@@ done"
+   ],
+   "Goto": "ch3"
+  },
+  "accept_ch3": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_C3_KILL@@",
+    "!quest @@Q_SU_THRAK_C3_KILL@@ done"
+   ],
+   "Goto": "ch3_given"
+  },
+  "ask_ch4": {
+   "Text": "Do you have the next chapter for me?",
+   "If": [
+    "quest @@Q_SU_THRAK_C3_RETURN@@ done",
+    "!HasQuest @@Q_SU_THRAK_C4_KILL@@",
+    "!quest @@Q_SU_THRAK_C4_KILL@@ done"
+   ],
+   "Goto": "ch4"
+  },
+  "accept_ch4": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_C4_KILL@@",
+    "!quest @@Q_SU_THRAK_C4_KILL@@ done"
+   ],
+   "Goto": "ch4_given"
+  },
+  "ask_work": {
+   "Text": "Is there work for me?",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_CRIPPLER@@",
+    "!quest @@Q_SU_THRAK_CRIPPLER@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "work"
+  },
+  "accept_work": {
+   "Text": "I'll do it.",
+   "If": [
+    "!HasQuest @@Q_SU_THRAK_CRIPPLER@@",
+    "!quest @@Q_SU_THRAK_CRIPPLER@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "work_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "ch1": {
+   "Text": [
+    "An old book, The Mariner's Father. I will give you its pages one at a time, if you prove yourself against the Aban camp in Silence, Nascence Swamp.",
+    "{delay 2}\\nKill 5 Len-Dosas, then Watcher Aban Wei-Nuir. You will find them near 1835.4x699.2."
+   ],
+   "Replies": [
+    "accept_ch1",
+    "decline"
+   ]
+  },
+  "ch1_given": {
+   "Text": [
+    "{givequest @@Q_SU_THRAK_C1_KILL@@}",
+    "Go. Come back when Watcher Aban Wei-Nuir is dead."
+   ]
+  },
+  "ch1_done": {
+   "Text": [
+    "{completequest @@Q_SU_THRAK_C1_RETURN@@}",
+    "Watcher Aban Wei-Nuir is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 1 of The Mariner's Father. There are more pages when you are ready."
+   ],
+   "Replies": [
+    "ask_ch2",
+    "decline"
+   ]
+  },
+  "ch2": {
+   "Text": [
+    "Chapter 2, then.",
+    "{delay 2}\\nKill 5 Cur-Beats, then Devoted Aban Path-Duna. You will find them near 1888.3x692.3."
+   ],
+   "Replies": [
+    "accept_ch2",
+    "decline"
+   ]
+  },
+  "ch2_given": {
+   "Text": [
+    "{givequest @@Q_SU_THRAK_C2_KILL@@}",
+    "Go. Come back when Devoted Aban Path-Duna is dead."
+   ]
+  },
+  "ch2_done": {
+   "Text": [
+    "{completequest @@Q_SU_THRAK_C2_RETURN@@}",
+    "Devoted Aban Path-Duna is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 2 of The Mariner's Father. There are more pages when you are ready."
+   ],
+   "Replies": [
+    "ask_ch3",
+    "decline"
+   ]
+  },
+  "ch3": {
+   "Text": [
+    "Chapter 3, then.",
+    "{delay 2}\\nKill 5 Or-Forants, then Sipius Aban Lux-Nuir. You will find them near 1829.2x700.0."
+   ],
+   "Replies": [
+    "accept_ch3",
+    "decline"
+   ]
+  },
+  "ch3_given": {
+   "Text": [
+    "{givequest @@Q_SU_THRAK_C3_KILL@@}",
+    "Go. Come back when Sipius Aban Lux-Nuir is dead."
+   ]
+  },
+  "ch3_done": {
+   "Text": [
+    "{completequest @@Q_SU_THRAK_C3_RETURN@@}",
+    "Sipius Aban Lux-Nuir is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 3 of The Mariner's Father. There are more pages when you are ready."
+   ],
+   "Replies": [
+    "ask_ch4",
+    "decline"
+   ]
+  },
+  "ch4": {
+   "Text": [
+    "Chapter 4, then.",
+    "{delay 2}\\nKill 3 Or-Jerads, then Diviner Aban Home-Ocra. You will find them near 1891.8x685.9."
+   ],
+   "Replies": [
+    "accept_ch4",
+    "decline"
+   ]
+  },
+  "ch4_given": {
+   "Text": [
+    "{givequest @@Q_SU_THRAK_C4_KILL@@}",
+    "Go. Come back when Diviner Aban Home-Ocra is dead."
+   ]
+  },
+  "ch4_done": {
+   "Text": [
+    "{completequest @@Q_SU_THRAK_C4_RETURN@@}",
+    "Diviner Aban Home-Ocra is gone. You have earned this.",
+    "{delay 2}\\nHere is chapter 4 of The Mariner's Father. That is the whole story. Professor Dedlock in Jobe will want to see it."
+   ]
+  },
+  "hello": {
+   "Text": "{emote}The Unredeemed avatar watches you without blinking.{/emote}Thrak does not waste words. Speak.",
+   "Replies": [
+    "ask_work",
+    "ask_ch1",
+    "ask_ch2",
+    "ask_ch3",
+    "ask_ch4",
+    "decline"
+   ]
+  },
+  "work": {
+   "Text": "Our hunting grounds are overrun. Kill 10 Cripplers of Growth first, then 10 Croakers of Night. Then return.",
+   "Replies": [
+    "accept_work",
+    "decline"
+   ]
+  },
+  "work_given": {
+   "Text": [
+    "{givequest @@Q_SU_THRAK_CRIPPLER@@}",
+    "Go."
+   ]
+  },
+  "later": {
+   "Text": "Then go."
+  },
+  "gloves_done": {
+   "Text": [
+    "{completequest @@Q_SU_THRAK_GLOVES_RETURN@@}",
+    "Good. You are useful. Take these gloves."
+   ],
+   "Replies": [
+    "ask_ch1",
+    "decline"
+   ]
+  }
+ }
+}

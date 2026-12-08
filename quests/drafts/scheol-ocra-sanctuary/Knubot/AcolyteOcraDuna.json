@@ -1,0 +1,93 @@
+{
+ "Npcs": [
+  "@@Q_OSA_NPC_ACOLYTE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSA_FEED@@,@@Q_OSA_REFEED@@"
+   ],
+   "Say": "waiting"
+  },
+  {
+   "Say": "trance"
+  }
+ ],
+ "Replies": {
+  "offer": {
+   "Text": "I bring six insignias of Roch.",
+   "If": [
+    "HasAnyQuest @@Q_OSA_FEED@@,@@Q_OSA_REFEED@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "trance": {
+   "Text": "{emote}The Acolyte rocks back and forth, murmuring a name.{/emote}"
+  },
+  "waiting": {
+   "Text": "{emote}The Acolyte's eyes snap open.{/emote}The Prophet is gone. Who feeds the fire now?",
+   "Replies": [
+    "offer"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Six. No fewer.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "{emote}The Acolyte pushes your hand away.{/emote}Six insignias of Roch. Nothing else."
+  },
+  "busy": {
+   "Text": "{emote}The Acolyte is already deep in his trance and does not notice you.{/emote}"
+  },
+  "ritual": {
+   "Text": [
+    "{take @@Q_JS_ITEM_INSIGNIA_ROCH@@ 6}{completequest @@Q_OSA_FEED@@}",
+    "{emote}The Acolyte clutches the insignias. They begin to smoke in his hands.{/emote}{npcevent 1}",
+    "{delay 2}Miller! Your masters call you!"
+   ],
+   "Fail": "busy"
+  },
+  "ritual_again": {
+   "Text": [
+    "{take @@Q_JS_ITEM_INSIGNIA_ROCH@@ 6}{completequest @@Q_OSA_REFEED@@}",
+    "{emote}The Acolyte clutches the insignias. They begin to smoke in his hands.{/emote}{npcevent 1}",
+    "{delay 2}Miller! Your masters call you again!"
+   ],
+   "Fail": "busy"
+  }
+ },
+ "Trades": {
+  "feed": {
+   "If": [
+    "HasQuest @@Q_OSA_FEED@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_INSIGNIA_ROCH@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual"
+  },
+  "refeed": {
+   "If": [
+    "HasQuest @@Q_OSA_REFEED@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_INSIGNIA_ROCH@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_again"
+  }
+ },
+ "TradeRefused": "refused"
+}

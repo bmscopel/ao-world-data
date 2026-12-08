@@ -1,0 +1,304 @@
+{
+ "Npcs": [
+  "@@Q_LS_NPC_LOVED_BY_SUN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AG_MOSS@@",
+    "has @@Q_AG_ITEM_MOSS@@"
+   ],
+   "Say": "moss_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LS_EREMITES_RETURN@@"
+   ],
+   "Say": "eremites_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LS_EREMITES_KILL@@"
+   ],
+   "Say": "eremites_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LS_PEARL_RETURN@@"
+   ],
+   "Say": "pearl_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LS_PEARL_COILING@@,@@Q_LS_PEARL_BENDING@@,@@Q_LS_PEARL_SWIRLING@@"
+   ],
+   "Say": "pearl_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LS_EREMITES_RETURN@@ done",
+    "quest @@Q_LS_PEARL_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_eremites": {
+   "Text": "What troubles the beach?",
+   "If": [
+    "!HasQuest @@Q_LS_EREMITES_KILL@@",
+    "!quest @@Q_LS_EREMITES_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "eremites"
+  },
+  "ask_pearl": {
+   "Text": "Is there anything under the waves?",
+   "If": [
+    "!HasQuest @@Q_LS_PEARL_COILING@@",
+    "!quest @@Q_LS_PEARL_COILING@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "pearls"
+  },
+  "accept_eremites": {
+   "Text": "I will drive them away.",
+   "If": [
+    "!HasQuest @@Q_LS_EREMITES_KILL@@",
+    "!quest @@Q_LS_EREMITES_KILL@@ done"
+   ],
+   "Goto": "eremites_given"
+  },
+  "accept_pearl": {
+   "Text": "I will find the pearl.",
+   "If": [
+    "!HasQuest @@Q_LS_PEARL_COILING@@",
+    "!quest @@Q_LS_PEARL_COILING@@ done"
+   ],
+   "Goto": "pearl_given"
+  },
+  "give_pearl": {
+   "Text": "Here is the Pearl of the Endless Sea.",
+   "If": [
+    "HasQuest @@Q_LS_PEARL_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_pearl": {
+   "Text": "I lost the pearl.",
+   "If": [
+    "HasQuest @@Q_LS_PEARL_RETURN@@",
+    "!has @@Q_LS_ITEM_PEARL@@"
+   ],
+   "Goto": "pearl_again"
+  },
+  "decline": {
+   "Text": "Perhaps later.",
+   "Goto": "later"
+  },
+  "give_moss": {
+   "Text": "One Who Has Achieved Glory sent you this moss.",
+   "If": [
+    "HasQuest @@Q_AG_MOSS@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto turns its face toward the light from the windows.{/emote}",
+    "{delay 1}Welcome, traveller. The sun is kind today, but the shore is not. There are two things I would ask of you."
+   ],
+   "Replies": [
+    "ask_eremites",
+    "ask_pearl",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}May the sun warm you, traveller."
+  },
+  "eremites": {
+   "Text": [
+    "The Shell Eremites have crowded the beach to the north. No one can walk there in peace.",
+    "{delay 2}Drive five of them away, and I will reward you."
+   ],
+   "Replies": [
+    "accept_eremites",
+    "decline"
+   ]
+  },
+  "eremites_given": {
+   "Text": [
+    "{givequest @@Q_LS_EREMITES_KILL@@}",
+    "Five Shell Eremites, on the beach to the north. Return to me when it is done."
+   ]
+  },
+  "eremites_busy": {
+   "Text": "The Shell Eremites are still on the beach to the north. Five of them, please.",
+   "Replies": [
+    "ask_pearl",
+    "decline"
+   ]
+  },
+  "eremites_done": {
+   "Text": [
+    "{completequest @@Q_LS_EREMITES_RETURN@@}",
+    "The beach is quieter. Thank you.",
+    "{delay 2}If you have not dived for the pearl yet, ask me about it."
+   ],
+   "Replies": [
+    "ask_pearl",
+    "decline"
+   ]
+  },
+  "pearls": {
+   "Text": [
+    "Three great Eremites coil along the shoreline: the Coiling, the Bending and the Swirling one.",
+    "{delay 2}Between them they keep the Pearl of the Endless Sea. Defeat all three and bring the pearl to me."
+   ],
+   "Replies": [
+    "accept_pearl",
+    "decline"
+   ]
+  },
+  "pearl_given": {
+   "Text": [
+    "{givequest @@Q_LS_PEARL_COILING@@}",
+    "Begin with the Coiling Eremite. Be careful near the water."
+   ]
+  },
+  "pearl_busy": {
+   "Text": "The three great Eremites still guard the shoreline. The pearl will be with the last of them.",
+   "Replies": [
+    "ask_eremites",
+    "decline"
+   ]
+  },
+  "pearl_ready": {
+   "Text": "{emote}The Yutto's eyes widen at the soft glow in your pack.{/emote}You found it.",
+   "Replies": [
+    "give_pearl",
+    "lost_pearl"
+   ]
+  },
+  "pearl_again": {
+   "Text": [
+    "{spawn @@Q_LS_ITEM_PEARL@@ 1}",
+    "{emote}The Yutto hums softly, and the pearl's glow returns to your pack.{/emote}The sea gives back what it loves. Do not let it slip again."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I was expecting."
+  },
+  "pearl_taken": {
+   "Text": [
+    "{completequest @@Q_LS_PEARL_RETURN@@}",
+    "{emote}The Yutto holds the pearl up to the sun.{/emote}",
+    "{delay 2}It holds the whole sea. Take these with my thanks."
+   ]
+  },
+  "later": {
+   "Text": "The sun will still be here. So will I."
+  },
+  "all_done": {
+   "Text": "The shore is at peace, and the pearl is safe. Thank you, traveller."
+  },
+  "moss_expected": {
+   "Text": "{emote}The Yutto catches the green scent of what you carry.{/emote}You bring something from Archbile?",
+   "Replies": [
+    "give_moss"
+   ]
+  },
+  "moss_taken": {
+   "Text": [
+    "{completequest @@Q_AG_MOSS@@}",
+    "{emote}The Yutto presses the moss gently between its fingers.{/emote}",
+    "{delay 2}Fresh, and soft. Tell One Who Has Achieved Glory that I am grateful."
+   ]
+  }
+ },
+ "Trades": {
+  "pearl": {
+   "If": [
+    "HasQuest @@Q_LS_PEARL_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_LS_ITEM_PEARL@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "pearl_taken"
+  },
+  "moss": {
+   "If": [
+    "HasQuest @@Q_AG_MOSS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AG_ITEM_MOSS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "moss_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "Mothership_AutomatedDefenseSystem",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 3500
+    },
+    {
+     "CastNano": 262715
+    },
+    {
+     "Wait": 1000
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "ATDE"
+  }
+ ]
+}

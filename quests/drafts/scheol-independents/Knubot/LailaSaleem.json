@@ -1,0 +1,347 @@
+{
+ "Npcs": [
+  "@@NPC_IND_LAILA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IND_YUTTO_RET@@"
+   ],
+   "Say": "yutto_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_JOBE_RET@@"
+   ],
+   "Say": "jobe_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_LEET_RET@@"
+   ],
+   "Say": "leet_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_LETTER@@"
+   ],
+   "Say": "letter_expected"
+  },
+  {
+   "Any": [
+    "quest @@Q_IND_LEET@@ expired",
+    "quest @@Q_IND_LEET@@ abandoned"
+   ],
+   "If": [
+    "!HasQuest @@Q_IND_LEET_RET@@",
+    "!quest @@Q_IND_LEET_RET@@ done"
+   ],
+   "Say": "leet_expired"
+  },
+  {
+   "Any": [
+    "quest @@Q_IND_RECEIPT@@ expired",
+    "quest @@Q_IND_RECEIPT@@ abandoned"
+   ],
+   "Say": "receipt_expired"
+  },
+  {
+   "If": [
+    "quest @@Q_IND_YUTTO_RET@@ done",
+    "quest @@Q_IND_JOBE_RET@@ done",
+    "quest @@Q_IND_RECEIPT@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_yutto": {
+   "Text": "Who are the Yuttos?",
+   "If": [
+    "!quest @@Q_IND_YUTTO_1@@ done",
+    "!HasQuest @@Q_IND_YUTTO_1@@"
+   ],
+   "Goto": "yutto_offer"
+  },
+  "accept_yutto": {
+   "Text": "I'll go and meet them.",
+   "If": [
+    "!quest @@Q_IND_YUTTO_1@@ done",
+    "!HasQuest @@Q_IND_YUTTO_1@@"
+   ],
+   "Goto": "yutto_given"
+  },
+  "ask_jobe": {
+   "Text": "What are the Jobe scientists doing here?",
+   "If": [
+    "!quest @@Q_IND_JOBE_1@@ done",
+    "!HasQuest @@Q_IND_JOBE_1@@"
+   ],
+   "Goto": "jobe_offer"
+  },
+  "accept_jobe": {
+   "Text": "I'll look them up.",
+   "If": [
+    "!quest @@Q_IND_JOBE_1@@ done",
+    "!HasQuest @@Q_IND_JOBE_1@@"
+   ],
+   "Goto": "jobe_given"
+  },
+  "ask_leet": {
+   "Text": "Tessa would like a receipt for her letter.",
+   "If": [
+    "quest @@Q_IND_LETTER@@ done",
+    "!quest @@Q_IND_LEET@@ done",
+    "!HasQuest @@Q_IND_LEET@@"
+   ],
+   "Goto": "leet_offer"
+  },
+  "accept_leet": {
+   "Text": "Nine Shadowleets. Done.",
+   "If": [
+    "quest @@Q_IND_LETTER@@ done",
+    "!quest @@Q_IND_LEET@@ done",
+    "!HasQuest @@Q_IND_LEET@@"
+   ],
+   "Goto": "leet_given"
+  },
+  "retry_leet": {
+   "Text": "Let me try the Shadowleets again.",
+   "If": [
+    "!quest @@Q_IND_LEET@@ none",
+    "!quest @@Q_IND_LEET@@ done",
+    "!HasQuest @@Q_IND_LEET@@",
+    "!HasQuest @@Q_IND_LEET_RET@@",
+    "!quest @@Q_IND_LEET_RET@@ done"
+   ],
+   "Goto": "leet_given"
+  },
+  "ask_receipt": {
+   "Text": "Any more work?",
+   "If": [
+    "quest @@Q_IND_LEET_RET@@ done",
+    "quest @@Q_IND_RECEIPT@@ none"
+   ],
+   "Goto": "receipt_offer"
+  },
+  "accept_receipt": {
+   "Text": "I'll take it to Tessa.",
+   "If": [
+    "quest @@Q_IND_LEET_RET@@ done",
+    "quest @@Q_IND_RECEIPT@@ none"
+   ],
+   "Goto": "receipt_given"
+  },
+  "retry_receipt": {
+   "Text": "Can you write me a new receipt?",
+   "If": [
+    "!quest @@Q_IND_RECEIPT@@ none",
+    "!quest @@Q_IND_RECEIPT@@ done",
+    "!HasQuest @@Q_IND_RECEIPT@@",
+    "!has @@ITEM_IND_RECEIPT@@"
+   ],
+   "Goto": "receipt_given"
+  },
+  "give_letter": {
+   "Text": "Tessa Stewart sent you a letter.",
+   "If": [
+    "HasQuest @@Q_IND_LETTER@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Laila looks up from a notebook full of names.{/emote}",
+    "{delay 1}Another free agent? Good. Scheol has more work than people. What do you want to know?"
+   ],
+   "Replies": [
+    "ask_yutto",
+    "ask_jobe",
+    "ask_leet",
+    "ask_receipt",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "I'll be here, near the temple."
+  },
+  "all_done": {
+   "Text": "You have done everything I asked and more. Thank you, {name}."
+  },
+  "yutto_offer": {
+   "Text": [
+    "The Yuttos are the oldest people here, and the easiest to overlook. If you want to get by in Scheol, you should know them.",
+    "{delay 2}Meet five of them, in this order: Scouting Panorama, One Whose Words are Jumbled, One Who Will Always Listen, Halcyon Creed, and One Who Fears Corruption."
+   ],
+   "Replies": [
+    "accept_yutto",
+    "decline"
+   ]
+  },
+  "yutto_given": {
+   "Text": [
+    "{givequest @@Q_IND_YUTTO_1@@}",
+    "Start with Scouting Panorama. Keep to the order, and come back when you've met all five."
+   ]
+  },
+  "yutto_done": {
+   "Text": [
+    "{completequest @@Q_IND_YUTTO_RET@@}",
+    "All five? Then you know more of Scheol than most who come through that portal."
+   ],
+   "Replies": [
+    "ask_jobe",
+    "ask_leet",
+    "ask_receipt",
+    "decline"
+   ]
+  },
+  "jobe_offer": {
+   "Text": [
+    "Studying everything, as usual. I like to know they're all still alive.",
+    "{delay 2}Look in on Frank Jobin, Dr. Jones, Dr. Darnell, Dr. Curry and Dr. Hestiya, in that order. Dr. Hestiya is at 803 by 616."
+   ],
+   "Replies": [
+    "accept_jobe",
+    "decline"
+   ]
+  },
+  "jobe_given": {
+   "Text": [
+    "{givequest @@Q_IND_JOBE_1@@}",
+    "Frank Jobin first. Then come and tell me they're well."
+   ]
+  },
+  "jobe_done": {
+   "Text": [
+    "{completequest @@Q_IND_JOBE_RET@@}",
+    "All five still working. Good. I'll cross that off."
+   ],
+   "Replies": [
+    "ask_yutto",
+    "ask_leet",
+    "ask_receipt",
+    "decline"
+   ]
+  },
+  "leet_offer": {
+   "Text": [
+    "{emote}Laila snorts.{/emote}Tessa can wait for her receipt. First you do something for me: the Corrupted Shadowleets. You won't see them until they're already angry with you.",
+    "{delay 2}Kill nine of them in the next three days. Then I'll pay you, and Tessa gets her receipt."
+   ],
+   "Replies": [
+    "accept_leet",
+    "decline"
+   ]
+  },
+  "leet_given": {
+   "Text": [
+    "{givequest @@Q_IND_LEET@@}",
+    "Nine. Three days. Watch your back."
+   ]
+  },
+  "leet_expired": {
+   "Text": "The Shadowleets are still out there, and the job is still open. Want another go?",
+   "Replies": [
+    "retry_leet",
+    "ask_yutto",
+    "ask_jobe",
+    "decline"
+   ]
+  },
+  "leet_done": {
+   "Text": [
+    "{completequest @@Q_IND_LEET_RET@@}",
+    "Nine of them. That will keep them quiet for a while. Here's your pay.",
+    "{delay 2}If you want more work, I have a delivery."
+   ],
+   "Replies": [
+    "ask_receipt",
+    "decline"
+   ]
+  },
+  "receipt_offer": {
+   "Text": "Tessa Stewart, near Giant's Hoof, needs a receipt for a letter. Get it to her within ten hours.",
+   "Replies": [
+    "accept_receipt",
+    "decline"
+   ]
+  },
+  "receipt_given": {
+   "Text": [
+    "{givequest @@Q_IND_RECEIPT@@}",
+    "Here's the receipt. Ten hours, and don't lose it."
+   ]
+  },
+  "receipt_expired": {
+   "Text": "Tessa never got that receipt. It's no good now. Throw the old one away first, then I'll write you a new one.",
+   "Replies": [
+    "retry_receipt",
+    "ask_yutto",
+    "ask_jobe",
+    "decline"
+   ]
+  },
+  "letter_expected": {
+   "Text": "You look like you're carrying something for me.",
+   "Replies": [
+    "give_letter",
+    "ask_yutto",
+    "ask_jobe",
+    "ask_leet",
+    "ask_receipt",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let's have it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not Tessa's letter."
+  },
+  "letter_taken": {
+   "Text": [
+    "{take @@ITEM_IND_LETTER@@ 1}",
+    "{completequest @@Q_IND_LETTER@@}",
+    "{emote}Laila reads the letter quickly and tucks it into her notebook.{/emote}",
+    "{delay 1}So Tessa wants a receipt. Ask me about it when you have a moment."
+   ],
+   "Replies": [
+    "ask_leet",
+    "decline"
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Hold on, I can't take that from you right now. Keep it in your pack and try again."
+  }
+ },
+ "Trades": {
+  "tessa_letter": {
+   "If": [
+    "HasQuest @@Q_IND_LETTER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_IND_LETTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "letter_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

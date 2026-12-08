@@ -1,0 +1,129 @@
+[
+ {
+  "Hash": "@@Q_ACH_PARTS@@",
+  "Name": "Achromic Ring: the Local Gravity Monitor",
+  "Title": "Bring Ergo a Local Gravity Monitor",
+  "Description": "Bring Ergo a Local Gravity Monitor<BR><BR>Ergo, in his cave in Scheol north of the path past the Hiathlins and Girders, wants a Local Gravity Monitor. Leading Blossom, in the Yutto encampment in the Twilight Basin, builds one from a Widget to Gadget (Undead Engineers, temple spirit rooms), Ravin's Multi-Gyro Component (Upper Scheol pyramid), Navi's Multi-Gyro Component (Lower Scheol pyramid) and an Antigravitational Metal Sphere (Shadows and Casuists of Rock Bottom).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ACH_NPC_ERGO@@",
+   "SpecItem": "@@Q_ACH_ITEM_MONITOR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ACH_R_MARK@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ACH_TRIAL@@",
+  "Name": "Achromic Ring: the Soul Hungry Demon",
+  "Title": "Find the Soul Hungry Demon",
+  "Description": "Find the Soul Hungry Demon<BR><BR>Enter the trial just north of Ergo and find the Soul Hungry Demon. Do not attack it. It hungers for Soul Globes. Copy the mission key for your team; the trial does not wait forever.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ACH_NPC_SOUL_DEMON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slTrialScheol",
+   "Quality": 120,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_ACH_BOSS@@",
+  "Name": "Achromic Ring: the Arch Demon of Scheol",
+  "Title": "Defeat the Arch Demon of Scheol",
+  "Description": "Defeat the Arch Demon of Scheol<BR><BR>Give the Soul Hungry Demon a Soul Globe. It calls the Arch Demon of Scheol. Defeat it and take a Demonic Spike.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ACH_MOB_ARCH_DEMON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ACH_R_SPIKE@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ACH_RING@@",
+  "Name": "Achromic Ring",
+  "Title": "Bring the spike, the mark and your Caliginous Ring to Ergo",
+  "Description": "Bring the spike, the mark and your Caliginous Ring to Ergo<BR><BR>Give Ergo a Demonic Spike, the Mark of the Lost Souls and your Caliginous Ring. Take the ring off first.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ACH_NPC_ERGO@@",
+   "SpecItem": "@@Q_ACH_ITEM_SPIKE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ACH_R_RING@@",
+   "Credits": 0,
+   "Xp": 470000
+  }
+ },
+ {
+  "Hash": "@@Q_ACH_SKIP@@",
+  "Name": "Achromic Ring: passage",
+  "Title": "Ergo lets you pass",
+  "Description": "Ergo lets you pass<BR><BR>You are strong enough to pass. Ergo took your Caliginous Ring and gave you an Achromic Ring and scuba gear.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ACH_R_SKIP@@"
+  }
+ }
+]

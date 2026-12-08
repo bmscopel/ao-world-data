@@ -1,0 +1,47 @@
+{
+ "Npcs": [
+  "@@Q_IB_NPC_PAIN_FRUCTUM@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A shape of grief and smoke hangs where the Philanderer fell.{/emote}",
+    "{delay 1}Show me my face. Give me a mirror, and I will give you what is left of Fructum."
+   ]
+  },
+  "focus": {
+   "Text": [
+    "{take @@Q_IB_ITEM_MIRROR@@ 1}{spawn @@Q_IB_ITEM_FOCUS_FRUCTUM@@ 1}",
+    "{emote}The Pain stares into the mirror until the glass goes dark, and a cold focus drops into your hand.{/emote}"
+   ],
+   "Fail": "no"
+  },
+  "no": {
+   "Text": "{emote}The Pain turns away from the mirror.{/emote}"
+  },
+  "refused": {
+   "Text": "One mirror. And you already hold my focus, or you hold nothing I want."
+  }
+ },
+ "Trades": {
+  "mirror": {
+   "If": [
+    "!has @@Q_IB_ITEM_FOCUS_FRUCTUM@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IB_ITEM_MIRROR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "focus"
+  }
+ },
+ "TradeRefused": "refused"
+}

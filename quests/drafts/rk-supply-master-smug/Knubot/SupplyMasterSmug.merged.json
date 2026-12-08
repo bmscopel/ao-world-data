@@ -1,0 +1,495 @@
+{
+ "Npcs": [
+  "@@Q_HCF_NPC_SMUG@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Say": "stall"
+  },
+  {
+   "Any": [
+    "HasQuest @@Q_HCF_NOTE_SPRAYER@@",
+    "HasQuest @@Q_HCF_NOTE_AUGIAS@@",
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Say": "expecting"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SMG_BOOK@@"
+   ],
+   "Say": "book_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_note": {
+   "Text": "High Commander Fielding sent a note for you.",
+   "If": [
+    "HasAnyQuest @@Q_HCF_NOTE_SPRAYER@@,@@Q_HCF_NOTE_AUGIAS@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_dcsd": {
+   "Text": "Hoover says this device is for you.",
+   "If": [
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Goto": "trade"
+  },
+  "threaten": {
+   "Text": "Fredrickson might like to hear about your shady business, Smug.",
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Goto": "caved"
+  },
+  "wait": {
+   "Text": "I'll come back later.",
+   "Goto": "close"
+  },
+  "give_note_hoover": {
+   "Text": "Here is the note.",
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Goto": "trade"
+  },
+  "ask_work": {
+   "Text": "Any work that pays in armour?",
+   "If": [
+    "quest @@Q_SMG_BOOK@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "eel_story"
+  },
+  "accept_book": {
+   "Text": "I'll get you that book.",
+   "If": [
+    "quest @@Q_SMG_BOOK@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "book_given"
+  },
+  "give_book": {
+   "Text": "I have Eel's little brown book.",
+   "If": [
+    "HasQuest @@Q_SMG_BOOK@@"
+   ],
+   "Goto": "trade"
+  },
+  "armour_offer": {
+   "Text": "I took some armour off a few Omni soldiers. Interested?",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "armour_explain"
+  },
+  "armour_trade": {
+   "Text": "Have a look.",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "trade"
+  },
+  "ask_work_retry": {
+   "Text": "Any work that pays in armour?",
+   "If": [
+    "!quest @@Q_SMG_BOOK@@ none",
+    "!quest @@Q_SMG_BOOK@@ done",
+    "!HasQuest @@Q_SMG_BOOK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "eel_story"
+  },
+  "accept_book_retry": {
+   "Text": "I'll get you that book.",
+   "If": [
+    "!quest @@Q_SMG_BOOK@@ none",
+    "!quest @@Q_SMG_BOOK@@ done",
+    "!HasQuest @@Q_SMG_BOOK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "book_given"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}Smug pulls a tarp over a crate.{/emote}Nothing here for you. Nothing at all."
+  },
+  "hello": {
+   "Text": "Supplies are tight. Come back when you have paperwork.",
+   "Replies": [
+    "ask_work",
+    "ask_work_retry",
+    "armour_offer"
+   ]
+  },
+  "expecting": {
+   "Text": "{emote}He rubs his hands together.{/emote}Paperwork? Let's see it.",
+   "Replies": [
+    "give_note",
+    "give_dcsd",
+    "give_book",
+    "armour_offer"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what your paperwork says. Take it back."
+  },
+  "note_sprayer": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_NOTE_SPRAYER@@ 1}",
+    "{completequest @@Q_HCF_NOTE_SPRAYER@@}",
+    "{emote}He reads the note twice and sighs.{/emote}",
+    "{delay 2}One Sentient Corrosion Sprayer. Sign here. Don't tell anyone where you got it."
+   ],
+   "Fail": "take_failed"
+  },
+  "note_augias": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_NOTE_AUGIAS@@ 1}",
+    "{completequest @@Q_HCF_NOTE_AUGIAS@@}",
+    "{emote}He reads the note twice and sighs.{/emote}",
+    "{delay 2}One Augias X-11 Ejector. Sign here. Don't tell anyone where you got it."
+   ],
+   "Fail": "take_failed"
+  },
+  "dcsd_taken": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_DCSD_MINAMI_12@@ 1}",
+    "{completequest @@Q_HCH_DCSD@@}",
+    "Twelve Minamis. Hoover's people are getting efficient.",
+    "{delay 2}Here's your cut, and a receipt. Hoover will want to see it."
+   ],
+   "Fail": "take_failed"
+  },
+  "stall": {
+   "Text": [
+    "{emote}Smug barely glances at the note.{/emote}",
+    "An Augias? Those are on back order. Months. Maybe years."
+   ],
+   "Replies": [
+    "threaten",
+    "give_book",
+    "armour_offer",
+    "wait"
+   ]
+  },
+  "caved": {
+   "Text": [
+    "{emote}Smug goes pale.{/emote}",
+    "{delay 2}Now, now, no need for that. Let me look again. Give me the note."
+   ],
+   "Replies": [
+    "give_note_hoover"
+   ]
+  },
+  "hoover_note": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_NOTE_AUGIAS@@ 1}",
+    "{completequest @@Q_HCH_NOTE@@}",
+    "One Augias X-11 Ejector. It just turned up. Funny how that happens.",
+    "{delay 2}And we never had this talk."
+   ],
+   "Fail": "take_failed"
+  },
+  "eel_story": {
+   "Text": [
+    "{emote}Smug looks left, then right.{/emote}",
+    "My opposite number in Avalon, Supply Master Eel, writes down every crate he ever lost. In a little brown book.",
+    "{delay 2}I want that book. It's a, ah, reference work. Eel sits in the Secondary Omni-Tek Base and he never goes anywhere without it.",
+    "{delay 2}Bring it to me and you'll get a helmet the High Commanders can only dream of."
+   ],
+   "Replies": [
+    "accept_book",
+    "accept_book_retry",
+    "wait"
+   ]
+  },
+  "book_given": {
+   "Text": [
+    "{givequest @@Q_SMG_BOOK@@}",
+    "Good. Eel's guards are no joke, so don't go alone. And you never heard about this from me."
+   ]
+  },
+  "book_busy": {
+   "Text": "Well? Did Eel part with his little book?",
+   "Replies": [
+    "give_book",
+    "armour_offer",
+    "wait"
+   ]
+  },
+  "book_taken": {
+   "Text": [
+    "{take @@Q_SMG_ITEM_BOOK@@ 1}",
+    "{completequest @@Q_SMG_BOOK@@}",
+    "{emote}Smug flips through the pages, grinning.{/emote}",
+    "{delay 2}Oh, Eel. You've been busy. Here's your helmet. Superior issue, straight off the top shelf."
+   ],
+   "Fail": "take_failed"
+  },
+  "armour_explain": {
+   "Text": [
+    "Omni-Tek armour? It's no use to you, it's locked to some grunt's DNA.",
+    "{delay 2}But I know people who can strip it down. Sleeves, boots, gloves or pants, one piece at a time, and I'll swap each for the Sentinel version."
+   ],
+   "Replies": [
+    "armour_trade",
+    "wait"
+   ]
+  },
+  "take_failed": {
+   "Text": "Funny, it isn't in your pack any more. Come back when it is."
+  },
+  "made_sleeves": {
+   "Text": [
+    "{take @@Q_SMG_ITEM_OTAF_SLEEVES@@ 1}",
+    "{givequest @@Q_SMG_SLEEVES@@}",
+    "{completequest @@Q_SMG_SLEEVES@@}",
+    "{emote}Smug drops the Omni piece into a crate and pulls out another.{/emote}",
+    "{delay 2}Superior Sentinel sleeves. Pleasure doing business."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_boots": {
+   "Text": [
+    "{take @@Q_SMG_ITEM_OTAF_BOOTS@@ 1}",
+    "{givequest @@Q_SMG_BOOTS@@}",
+    "{completequest @@Q_SMG_BOOTS@@}",
+    "{emote}Smug drops the Omni piece into a crate and pulls out another.{/emote}",
+    "{delay 2}Superior Sentinel boots. Pleasure doing business."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_gloves": {
+   "Text": [
+    "{take @@Q_SMG_ITEM_OTAF_GLOVES@@ 1}",
+    "{givequest @@Q_SMG_GLOVES@@}",
+    "{completequest @@Q_SMG_GLOVES@@}",
+    "{emote}Smug drops the Omni piece into a crate and pulls out another.{/emote}",
+    "{delay 2}Superior Sentinel gloves. Pleasure doing business."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_pants": {
+   "Text": [
+    "{take @@Q_SMG_ITEM_OTAF_PANTS@@ 1}",
+    "{givequest @@Q_SMG_PANTS@@}",
+    "{completequest @@Q_SMG_PANTS@@}",
+    "{emote}Smug drops the Omni piece into a crate and pulls out another.{/emote}",
+    "{delay 2}Superior Sentinel pants. Pleasure doing business."
+   ],
+   "Fail": "take_failed"
+  }
+ },
+ "Trades": {
+  "hoover_note": {
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_NOTE_AUGIAS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "hoover_note"
+  },
+  "note_sprayer": {
+   "If": [
+    "HasQuest @@Q_HCF_NOTE_SPRAYER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_NOTE_SPRAYER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "note_sprayer"
+  },
+  "note_augias": {
+   "If": [
+    "HasQuest @@Q_HCF_NOTE_AUGIAS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_NOTE_AUGIAS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "note_augias"
+  },
+  "hoover_dcsd": {
+   "If": [
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_DCSD_MINAMI_12@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "dcsd_taken"
+  },
+  "book": {
+   "If": [
+    "HasQuest @@Q_SMG_BOOK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SMG_ITEM_BOOK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "book_taken"
+  },
+  "otaf_sleeves": {
+   "If": [
+    "!HasQuest @@Q_SMG_SLEEVES@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SMG_ITEM_OTAF_SLEEVES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_sleeves"
+  },
+  "otaf_boots": {
+   "If": [
+    "!HasQuest @@Q_SMG_BOOTS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SMG_ITEM_OTAF_BOOTS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_boots"
+  },
+  "otaf_gloves": {
+   "If": [
+    "!HasQuest @@Q_SMG_GLOVES@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SMG_ITEM_OTAF_GLOVES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_gloves"
+  },
+  "otaf_pants": {
+   "If": [
+    "!HasQuest @@Q_SMG_PANTS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SMG_ITEM_OTAF_PANTS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_pants"
+  }
+ },
+ "TradeRefused": "refused"
+}

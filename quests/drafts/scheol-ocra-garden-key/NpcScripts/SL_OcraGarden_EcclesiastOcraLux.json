@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_OcraGarden_EcclesiastOcraLux",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 60000,
+   "Do": [
+    {
+     "Say": "Ocra, hear your servant. One of your own brings you a wounded thing."
+    },
+    {
+     "Wait": 2000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_OSA_NPC_REDEEMED_OCRA@@",
+      "Offset": [
+       0,
+       0,
+       3
+      ],
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_OGK_NPC_OCRA_LUX@@"
+  }
+ ]
+}

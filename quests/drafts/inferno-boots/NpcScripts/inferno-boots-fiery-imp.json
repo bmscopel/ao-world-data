@@ -1,0 +1,31 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-fiery-imp",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 20000
+    },
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "stay"
+     }
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "stay"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_MOB_FIERY_IMP@@"
+  }
+ ]
+}

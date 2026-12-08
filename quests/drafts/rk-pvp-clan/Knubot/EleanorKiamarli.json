@@ -1,0 +1,407 @@
+{
+ "Npcs": [
+  "@@Q_PVC_NPC_ELEANOR@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVC_P1_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 0
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 200
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "p1_done_low"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVC_P1_RETURN@@"
+   ],
+   "Say": "p1_done_high"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVC_CASE_LOW@@,@@Q_PVC_CASE_HIGH@@"
+   ],
+   "Say": "case_wait"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVC_BOSS_LOW@@,@@Q_PVC_BOSS_HIGH@@"
+   ],
+   "Say": "boss_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVC_ENT_LOW@@,@@Q_PVC_ENT_HIGH@@,@@Q_PVC_HQ_LOW@@,@@Q_PVC_HQ_HIGH@@"
+   ],
+   "Say": "p1_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVC_LOCK_ENT@@",
+    "HasQuest @@Q_PVC_LOCK_HQ@@"
+   ],
+   "Say": "resting"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_job": {
+   "Text": "What does the resistance need?",
+   "Goto": "job"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  },
+  "ent_low": {
+   "Text": "I'll hit Omni-Ent.",
+   "If": [
+    "!HasQuest @@Q_PVC_LOCK_ENT@@",
+    "!HasAnyQuest @@Q_PVC_ENT_LOW@@,@@Q_PVC_ENT_HIGH@@,@@Q_PVC_HQ_LOW@@,@@Q_PVC_HQ_HIGH@@,@@Q_PVC_P1_RETURN@@,@@Q_PVC_BOSS_LOW@@,@@Q_PVC_BOSS_HIGH@@,@@Q_PVC_CASE_LOW@@,@@Q_PVC_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 200
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "ent_low_given"
+  },
+  "ent_high": {
+   "Text": "I'll hit Omni-Ent.",
+   "If": [
+    "!HasQuest @@Q_PVC_LOCK_ENT@@",
+    "!HasAnyQuest @@Q_PVC_ENT_LOW@@,@@Q_PVC_ENT_HIGH@@,@@Q_PVC_HQ_LOW@@,@@Q_PVC_HQ_HIGH@@,@@Q_PVC_P1_RETURN@@,@@Q_PVC_BOSS_LOW@@,@@Q_PVC_BOSS_HIGH@@,@@Q_PVC_CASE_LOW@@,@@Q_PVC_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "ent_high_given"
+  },
+  "hq_low": {
+   "Text": "I'll hit Omni-HQ.",
+   "If": [
+    "!HasQuest @@Q_PVC_LOCK_HQ@@",
+    "!HasAnyQuest @@Q_PVC_ENT_LOW@@,@@Q_PVC_ENT_HIGH@@,@@Q_PVC_HQ_LOW@@,@@Q_PVC_HQ_HIGH@@,@@Q_PVC_P1_RETURN@@,@@Q_PVC_BOSS_LOW@@,@@Q_PVC_BOSS_HIGH@@,@@Q_PVC_CASE_LOW@@,@@Q_PVC_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 200
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "hq_low_given"
+  },
+  "hq_high": {
+   "Text": "I'll hit Omni-HQ.",
+   "If": [
+    "!HasQuest @@Q_PVC_LOCK_HQ@@",
+    "!HasAnyQuest @@Q_PVC_ENT_LOW@@,@@Q_PVC_ENT_HIGH@@,@@Q_PVC_HQ_LOW@@,@@Q_PVC_HQ_HIGH@@,@@Q_PVC_P1_RETURN@@,@@Q_PVC_BOSS_LOW@@,@@Q_PVC_BOSS_HIGH@@,@@Q_PVC_CASE_LOW@@,@@Q_PVC_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "hq_high_given"
+  },
+  "hand_in": {
+   "Text": "I have the briefcase.",
+   "If": [
+    "HasAnyQuest @@Q_PVC_CASE_LOW@@,@@Q_PVC_CASE_HIGH@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_case_low": {
+   "Text": "I lost the briefcase.",
+   "If": [
+    "HasQuest @@Q_PVC_CASE_LOW@@",
+    "!has @@Q_PVC_ITEM_CASE_LAMBEER@@"
+   ],
+   "Goto": "case_again_low"
+  },
+  "lost_case_high": {
+   "Text": "I lost the briefcase.",
+   "If": [
+    "HasQuest @@Q_PVC_CASE_HIGH@@",
+    "!has @@Q_PVC_ITEM_CASE_LEE@@"
+   ],
+   "Goto": "case_again_high"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}Eleanor keeps her hands where you can see them.{/emote}I don't talk shop with your kind. Walk on."
+  },
+  "not_now": {
+   "Text": "This work is for seasoned fighters, and not for legends either. Nothing for you."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Eleanor leans against the old tree and studies you.{/emote}",
+    "You look like you can take a hit. Want to take the fight to Omni-Tek's front door?"
+   ],
+   "Replies": [
+    "ask_job",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": [
+    "Pick a city. Omni-Ent or Omni-HQ. Thin out their guards, then I'll give you a name.",
+    "{delay 2}Be clear about one thing: the moment you open fire, you're flagged. Anyone can come for you. And once you've done a city, you stay out of it for a while."
+   ],
+   "Replies": [
+    "ent_low",
+    "ent_high",
+    "hq_low",
+    "hq_high",
+    "decline"
+   ]
+  },
+  "ent_low_given": {
+   "Text": [
+    "{givequest @@Q_PVC_LOCK_ENT@@}",
+    "{givequest @@Q_PVC_ENT_LOW@@}",
+    "Five of their Special Forces, on the south-east platform. Then come back."
+   ]
+  },
+  "ent_high_given": {
+   "Text": [
+    "{givequest @@Q_PVC_LOCK_ENT@@}",
+    "{givequest @@Q_PVC_ENT_HIGH@@}",
+    "Five SF Sergeants, in the north-east slums. Then come back."
+   ]
+  },
+  "hq_low_given": {
+   "Text": [
+    "{givequest @@Q_PVC_LOCK_HQ@@}",
+    "{givequest @@Q_PVC_HQ_LOW@@}",
+    "Five Omni-Pol Guards, south side of HQ. Then come back."
+   ]
+  },
+  "hq_high_given": {
+   "Text": [
+    "{givequest @@Q_PVC_LOCK_HQ@@}",
+    "{givequest @@Q_PVC_HQ_HIGH@@}",
+    "Five Elite Guards, in the tower over the grid. Then come back."
+   ]
+  },
+  "later": {
+   "Text": "Then don't waste my time."
+  },
+  "p1_busy": {
+   "Text": "The guards are still standing. Five, then back here."
+  },
+  "p1_done_low": {
+   "Text": [
+    "{completequest @@Q_PVC_P1_RETURN@@}",
+    "{givequest @@Q_PVC_BOSS_LOW@@}",
+    "Good. They'll be scrambling.",
+    "{delay 2}Now the name: Omni-Pol Secretary Lambeer, in Omni-Ent. Kill him and bring me his briefcase."
+   ]
+  },
+  "p1_done_high": {
+   "Text": [
+    "{completequest @@Q_PVC_P1_RETURN@@}",
+    "{givequest @@Q_PVC_BOSS_HIGH@@}",
+    "Good. They'll be scrambling.",
+    "{delay 2}Now the name: Omni-Pol Commissioner Lee, in Omni-HQ. Kill him and bring me his briefcase."
+   ]
+  },
+  "boss_busy": {
+   "Text": "He's still breathing. Fix that, and bring the briefcase."
+  },
+  "case_wait": {
+   "Text": "Well? Where's the briefcase?",
+   "Replies": [
+    "hand_in",
+    "lost_case_low",
+    "lost_case_high",
+    "decline"
+   ]
+  },
+  "case_again_low": {
+   "Text": [
+    "{emote}Eleanor sighs and pulls a case from under the roots of the tree.{/emote}",
+    "{spawn @@Q_PVC_ITEM_CASE_LAMBEER@@ 1}",
+    "One of my runners picked it up after you. Don't lose it twice."
+   ]
+  },
+  "case_again_high": {
+   "Text": [
+    "{emote}Eleanor sighs and pulls a case from under the roots of the tree.{/emote}",
+    "{spawn @@Q_PVC_ITEM_CASE_LEE@@ 1}",
+    "One of my runners picked it up after you. Don't lose it twice."
+   ]
+  },
+  "resting": {
+   "Text": "You've hit both cities already. Lie low for a while; they're looking for you."
+  },
+  "trade": {
+   "Text": [
+    "Hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not the briefcase I asked for."
+  },
+  "case_done_low": {
+   "Text": [
+    "{completequest @@Q_PVC_CASE_LOW@@}",
+    "{emote}Eleanor flips the case open and smiles.{/emote}",
+    "{delay 2}Lambeer's papers. You've earned this."
+   ]
+  },
+  "case_done_high": {
+   "Text": [
+    "{completequest @@Q_PVC_CASE_HIGH@@}",
+    "{emote}Eleanor flips the case open and smiles.{/emote}",
+    "{delay 2}The Commissioner's own files. You've earned this."
+   ]
+  }
+ },
+ "Trades": {
+  "case_low": {
+   "If": [
+    "HasQuest @@Q_PVC_CASE_LOW@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PVC_ITEM_CASE_LAMBEER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "case_done_low"
+  },
+  "case_high": {
+   "If": [
+    "HasQuest @@Q_PVC_CASE_HIGH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PVC_ITEM_CASE_LEE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "case_done_high"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,98 @@
+{
+ "@@Q_LCA_EXTRACTOR@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_ORE@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_KRAX@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_IMPLANT@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_BOOTS@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_RING@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_GLOVES@@": {
+  "kind": "quest",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_EXTRACTOR@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_FRAGMENT@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_BODY@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_IMPLANT@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_BOOTS@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_RING@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_R_GLOVES@@": {
+  "kind": "reward",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_NPC_KRAX@@": {
+  "kind": "npc",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_NPC_SARAH@@": {
+  "kind": "npc",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_NPC_RING@@": {
+  "kind": "npc",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_MOB_IMPLANT@@": {
+  "kind": "mob",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_ITEM_EXTRACTOR@@": {
+  "kind": "item",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_WORLD_CARBON_ORE@@": {
+  "kind": "item",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_ITEM_FRAGMENT@@": {
+  "kind": "item",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_ITEM_IMPLANT@@": {
+  "kind": "item",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_ITEM_RING@@": {
+  "kind": "item",
+  "quest": "rk-living-cyber-armor"
+ },
+ "@@Q_LCA_ITEM_BOOTS_PLAIN@@": {
+  "kind": "item",
+  "quest": "rk-living-cyber-armor"
+ }
+}

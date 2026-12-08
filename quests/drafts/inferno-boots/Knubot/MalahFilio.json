@@ -1,0 +1,71 @@
+{
+ "Npcs": [
+  "@@Q_IB_NPC_MALAH_FILIO@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Where the old witch stood, a tall woman wrapped in red light looks down at you.{/emote}",
+    "{delay 1}I am Filio again. Do you carry the old words? Show them to me."
+   ]
+  },
+  "talisman": {
+   "Text": [
+    "{spawn @@Q_IB_ITEM_TALISMAN@@ 1}",
+    "{emote}Filio reads the scribbles without touching them, then presses a three-sided talisman into your hand.{/emote}",
+    "{delay 2}Take it to my sisters. Fructum first, then Fecit, then Fuisse. When it has their three blessings, bring it back to me, and he will come."
+   ],
+   "Fail": "no"
+  },
+  "summon": {
+   "Text": [
+    "{npcevent 1}{take @@Q_IB_ITEM_TALISMAN_THRICE@@ 1}",
+    "{emote}Filio lifts the talisman over her head. The ground of the crater cracks open.{/emote}"
+   ],
+   "Fail": "busy"
+  },
+  "no": {
+   "Text": "You already carry the talisman. Finish what you started."
+  },
+  "busy": {
+   "Text": "{emote}Filio does not take it. Her eyes are on the crater.{/emote}"
+  },
+  "refused": {
+   "Text": "The old words, or the talisman with three blessings. Nothing else."
+  }
+ },
+ "Trades": {
+  "scribbles": {
+   "If": [
+    "!has @@Q_IB_ITEM_TALISMAN@@",
+    "!has @@Q_IB_ITEM_TALISMAN_ONCE@@",
+    "!has @@Q_IB_ITEM_TALISMAN_TWICE@@",
+    "!has @@Q_IB_ITEM_TALISMAN_THRICE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IB_ITEM_SCRIBBLES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "talisman"
+  },
+  "thrice": {
+   "Items": [
+    {
+     "Hash": "@@Q_IB_ITEM_TALISMAN_THRICE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "summon"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,117 @@
+{
+ "Npc": "Visionist Dom-Xum Shere",
+ "Nodes": {
+  "n0": "{emote}Dom-Xum's mouth stretches slightly, hinting at an attempt to smile. He fails miserably.{/emote}\nOh, what an immense pleasure to finally meet you, {name}.\n\\nThe one spoken of in prophesies.\n\\nThe one I have seen in visions, granted to me by the Divine.\n\\nThe one carrying the banner of Shere proudly across the battlefield.\n\\nHow may I be of service?",
+  "n1": "This is known to me.\n{emote}Dom-Xum glances nervously around then raises his voice somewhat, as if addressing some invisible presence.{/emote}\nAnd who am I to stand in the way of Shere's most trusted one.\n\\nWould you let me take a look at the letter?\nYou have my approval, {name}.\nNo need to thank me, I am honored to be of service."
+ },
+ "Edges": {
+  "n0": {
+   "I am here to give you a letter.": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Visionist Dom-Xum Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9411774,
+   "Playfield": "East of Elysium",
+   "Started": 1796173025431,
+   "LastLine": 1796173036304,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Dom-Xum's mouth stretches slightly, hinting at an attempt to smile. He fails miserably."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOh, what an immense pleasure to finally meet you, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one spoken of in prophesies.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one I have seen in visions, granted to me by the Divine.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one carrying the banner of Shere proudly across the battlefield.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHow may I be of service?"
+    }
+   ]
+  },
+  {
+   "Npc": "Visionist Dom-Xum Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414961,
+   "Playfield": "East of Elysium",
+   "Started": 1796173671604,
+   "LastLine": 1796173703142,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Dom-Xum's mouth stretches slightly, hinting at an attempt to smile. He fails miserably."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOh, what an immense pleasure to finally meet you, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one spoken of in prophesies.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one I have seen in visions, granted to me by the Divine.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one carrying the banner of Shere proudly across the battlefield.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHow may I be of service?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am here to give you a letter."
+    },
+    {
+     "Kind": 0,
+     "Text": "This is known to me.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Dom-Xum glances nervously around then raises his voice somewhat, as if addressing some invisible presence."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nAnd who am I to stand in the way of Shere's most trusted one.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWould you let me take a look at the letter?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nYou have my approval, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "No need to thank me, I am honored to be of service."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

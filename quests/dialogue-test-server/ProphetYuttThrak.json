@@ -1,0 +1,171 @@
+{
+ "Npc": "Prophet Yutt Thrak",
+ "Nodes": {
+  "n0": "Greetings, child of Thrak.\n{emote}You see a gleam of interest in the Prophet's eyes as he notices the ancient device you are carrying.{/emote}",
+  "n1": "Let me have a look.\nYes. I have seen these before.",
+  "n2": "We all have needs, {name}.\n\\nThe question is how much you are willing to sacrifice to have them satisfied.",
+  "n3": "Nothing to lose?\n{emote}Yutt Thrak lowers his voice.{/emote}\nWe will see about that.\n\\nLook around you...\n\\nWe were all chosen by the Sacred One. We now devote our lives to the cause and carry out His hallowed commands - whatever they may be.\nWe are the only ones who can show you the path to grandness. Those most dedicated of His followers may be granted entrance to His Garden and Sanctuary.\n\\nOne may recieve incredible powers.\n\\nOne may even evolve beyond human comprehension.\n\\nBut one may also be destroyed in the blink of an eye, should the Divine decide you are not worthy.",
+  "n4": "Words, nothing but words.\n\\nShow us proof of your devotion - commit yourself to the Sacred One!\n\\nBring before me the mark revealing His existence here in Nascence.\n\\nNow leave!",
+  "n5": "Really?\nWell done, {name}. But you have much to prove before Thrak turns his attention your way.\n\\nTravel to the statue raised in His glory and place the Insignia by its feet.\n\\nYou will be granted passage to His Garden.\n\\nThis is where you must continue your journey.\n\\nSomeone versed in what has once been, may be able to tell you more about the Ancient Device.\n\\nNow leave."
+ },
+ "Edges": {
+  "n0": {
+   "I found this ancient device...": "n1"
+  },
+  "n1": {
+   "I need to know more about this ancient item. Can you help me?": "n2"
+  },
+  "n2": {
+   "I have nothing to lose, what do you require?": "n3"
+  },
+  "n3": {
+   "I am prepared to follow every command and reap the benefits of my hard work.": "n4"
+  },
+  "n4": {
+   "I have proof of Thraks Divine presence here in Nascence.": "n5"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Prophet Yutt Thrak",
+   "NpcType": 50000,
+   "NpcInstance": 9527143,
+   "Playfield": "Nascense Wilds",
+   "Started": 1796230560500,
+   "LastLine": 1796230616874,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, child of Thrak.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You see a gleam of interest in the Prophet's eyes as he notices the ancient device you are carrying."
+    },
+    {
+     "Kind": 2,
+     "Text": "I found this ancient device..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Let me have a look.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes. I have seen these before."
+    },
+    {
+     "Kind": 2,
+     "Text": "I need to know more about this ancient item. Can you help me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "We all have needs, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe question is how much you are willing to sacrifice to have them satisfied."
+    },
+    {
+     "Kind": 2,
+     "Text": "I have nothing to lose, what do you require?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Nothing to lose?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Yutt Thrak lowers his voice."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWe will see about that.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nLook around you...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWe were all chosen by the Sacred One. We now devote our lives to the cause and carry out His hallowed commands - whatever they may be.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "We are the only ones who can show you the path to grandness. Those most dedicated of His followers may be granted entrance to His Garden and Sanctuary.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOne may recieve incredible powers.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOne may even evolve beyond human comprehension.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut one may also be destroyed in the blink of an eye, should the Divine decide you are not worthy."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am prepared to follow every command and reap the benefits of my hard work."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nWords, nothing but words.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShow us proof of your devotion - commit yourself to the Sacred One!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBring before me the mark revealing His existence here in Nascence.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNow leave!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I have proof of Thraks Divine presence here in Nascence."
+    },
+    {
+     "Kind": 0,
+     "Text": "Really?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nWell done, {name}. But you have much to prove before Thrak turns his attention your way.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nTravel to the statue raised in His glory and place the Insignia by its feet.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou will be granted passage to His Garden.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThis is where you must continue your journey.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSomeone versed in what has once been, may be able to tell you more about the Ancient Device.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNow leave."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

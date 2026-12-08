@@ -1,0 +1,63 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-hellion-imp",
+ "Params": {
+  "Philanderer": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Once": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_LESSER_IMP@@",
+      "Count": 3,
+      "Radius": 4,
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": 30
+     }
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Philanderer",
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_MOB_HELLION_IMP_FILIO@@",
+   "Args": {
+    "Philanderer": "@@Q_IB_MOB_PHILANDERER_FILIO@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_MOB_HELLION_IMP_FRUCTUM@@",
+   "Args": {
+    "Philanderer": "@@Q_IB_MOB_PHILANDERER_FRUCTUM@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_MOB_HELLION_IMP_FECIT@@",
+   "Args": {
+    "Philanderer": "@@Q_IB_MOB_PHILANDERER_FECIT@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_MOB_HELLION_IMP_FUISSE@@",
+   "Args": {
+    "Philanderer": "@@Q_IB_MOB_PHILANDERER_FUISSE@@"
+   }
+  }
+ ]
+}

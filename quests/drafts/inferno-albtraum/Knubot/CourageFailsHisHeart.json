@@ -1,0 +1,152 @@
+{
+ "Npcs": [
+  "@@Q_ALB_NPC_COURAGE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ALB_BOMB@@"
+   ],
+   "Say": "bomb_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ALB_PARTS@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_bomb": {
+   "Text": "What does the Keeper fear?",
+   "If": [
+    "quest @@Q_ALB_PARTS@@ done",
+    "!HasQuest @@Q_ALB_BOMB@@"
+   ],
+   "Goto": "bomb_info"
+  },
+  "accept_bomb": {
+   "Text": "I will get the pieces.",
+   "If": [
+    "quest @@Q_ALB_PARTS@@ done",
+    "!HasQuest @@Q_ALB_BOMB@@"
+   ],
+   "Goto": "bomb_given"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  },
+  "lost_casing": {
+   "Text": "I lost the casing.",
+   "If": [
+    "HasQuest @@Q_ALB_BOMB@@",
+    "quest @@Q_ALB_CASING@@ done",
+    "!has @@Q_ALB_ITEM_CASING@@"
+   ],
+   "Goto": "again_casing"
+  },
+  "lost_fuel": {
+   "Text": "I lost the fuel.",
+   "If": [
+    "HasQuest @@Q_ALB_BOMB@@",
+    "quest @@Q_ALB_FUEL@@ done",
+    "!has @@Q_ALB_ITEM_FUEL@@"
+   ],
+   "Goto": "again_fuel"
+  },
+  "lost_detonator": {
+   "Text": "I lost the detonator.",
+   "If": [
+    "HasQuest @@Q_ALB_BOMB@@",
+    "quest @@Q_ALB_DETONATOR@@ done",
+    "!has @@Q_ALB_ITEM_DETONATOR@@"
+   ],
+   "Goto": "again_detonator"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto keeps glancing at the door to Albtraum.{/emote}",
+    "{delay 1}You went in there. And you came back. I would not."
+   ],
+   "Replies": [
+    "ask_bomb",
+    "accept_bomb",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Please, I cannot help you. Talk to the one who sees them first."
+  },
+  "bomb_info": {
+   "Text": [
+    "Three of them guard the deep rooms: a Mutant Shadow Eremite, the Wings of Despair and an Overwhelming Horror.",
+    "{delay 2}Each carries a piece of something that burns. Bring the pieces to the one who sees, and he will make a bomb.",
+    "{delay 2}When the Keeper calls its Soul Stealers, a bomb thrown among them clears a few. Bring more than one.",
+    "{delay 2}Ask the one inside to wake the three. Each of them carries enough for four bombs, no more."
+   ],
+   "Replies": [
+    "accept_bomb",
+    "decline"
+   ]
+  },
+  "bomb_given": {
+   "Text": [
+    "{givequest @@Q_ALB_CASING@@}",
+    "{givequest @@Q_ALB_FUEL@@}",
+    "{givequest @@Q_ALB_DETONATOR@@}",
+    "{givequest @@Q_ALB_BOMB@@}",
+    "I will be here. Far from the door."
+   ]
+  },
+  "bomb_busy": {
+   "Text": "The casing, the fuel and the detonator. The one who sees puts them together.",
+   "Replies": [
+    "lost_casing",
+    "lost_fuel",
+    "lost_detonator"
+   ]
+  },
+  "again_casing": {
+   "Text": [
+    "{givequest @@Q_ALB_CASING@@}",
+    "The Mutant Shadow Eremite carries another. Ask the one inside to wake it."
+   ]
+  },
+  "again_fuel": {
+   "Text": [
+    "{givequest @@Q_ALB_FUEL@@}",
+    "The Wings of Despair carry more. Ask the one inside to wake them."
+   ]
+  },
+  "again_detonator": {
+   "Text": [
+    "{givequest @@Q_ALB_DETONATOR@@}",
+    "The Overwhelming Horror carries another. Ask the one inside to wake it."
+   ]
+  },
+  "later": {
+   "Text": "Yes. Later is better."
+  }
+ }
+}

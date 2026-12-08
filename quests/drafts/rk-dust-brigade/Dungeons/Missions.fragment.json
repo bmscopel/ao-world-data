@@ -1,0 +1,15 @@
+{
+ "rkDustBrigadeDb2": {
+  "Playfields": [
+   "@@Q_DB_PF_DB2@@"
+  ],
+  "Entrance": "@@Q_DB_ENTRANCE_DB2@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "rkDb2",
+   "Population": "rkDb2",
+   "Chests": "none",
+   "Objective": "rkDb2Boss"
+  }
+ }
+}

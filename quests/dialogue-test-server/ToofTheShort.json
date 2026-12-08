@@ -1,0 +1,63 @@
+{
+ "Npc": "Toof the Short",
+ "Nodes": {
+  "n0": "Check us out.\nNot sure why you would come bother us legends! \nWait, what is that slow look on your face? I have no idea which mound of bronto dung you crawled from, but we are the alpha and omega, unstoppable, unbeatable! If you don't know us, somehow, you will soon!\n\\n\\nYou're in luck, little one: We are just so in demand, I may be willing to let you handle some of my excess kill contracts. In return, you can share some of the rewards.",
+  "n1": "Check it out, this is what I have. Maybe something will stand out, if there is anything left.\n{emote}Toof holds out a holopad.{/emote}",
+  "n2": "Aztur? You have outgrown that one. Even I would be embarrassed to send you after him now. Go find something worth your time."
+ },
+ "Edges": {
+  "n0": {
+   "Do you have any contracts available?": "n1"
+  },
+  "n1": {
+   "Aztur the Immortal One": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Toof the Short",
+   "NpcType": 50000,
+   "NpcInstance": 9439282,
+   "Playfield": "Andromeda",
+   "Started": 1796606469657,
+   "LastLine": 1796606484901,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Check us out. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Not sure why you would come bother us legends! \nWait, what is that slow look on your face? I have no idea which mound of bronto dung you crawled from, but we are the alpha and omega, unstoppable, unbeatable! If you don't know us, somehow, you will soon!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\\nYou're in luck, little one: We are just so in demand, I may be willing to let you handle some of my excess kill contracts. In return, you can share some of the rewards."
+    },
+    {
+     "Kind": 2,
+     "Text": "Do you have any contracts available?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Check it out, this is what I have. Maybe something will stand out, if there is anything left.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Toof holds out a holopad."
+    },
+    {
+     "Kind": 2,
+     "Text": "Aztur the Immortal One"
+    },
+    {
+     "Kind": 0,
+     "Text": "Aztur? You have outgrown that one. Even I would be embarrassed to send you after him now. Go find something worth your time."
+    }
+   ]
+  }
+ ]
+}

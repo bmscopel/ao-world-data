@@ -1,0 +1,48 @@
+{
+ "Npcs": [
+  "@@Q_AI13_NPC_CHITTICK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AI13_AREA13@@"
+   ],
+   "Say": "ready"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "call": {
+   "Text": "The Supports are down. Call the lander.",
+   "Goto": "call"
+  },
+  "wait": {
+   "Text": "Not yet.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "ready": {
+   "Text": "{emote}Chittick lowers his binoculars.{/emote}Are the Supports dead? Do not send my troopers into that reflect shield.",
+   "Replies": [
+    "call",
+    "wait"
+   ]
+  },
+  "call": {
+   "Text": [
+    "{npcevent 1}",
+    "Lander inbound. Keep your area attacks to yourself; my troopers shoot back."
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "The lander is already down there. Give it time."
+  },
+  "hello": {
+   "Text": "Keep your head down. They have eyes on this ridge."
+  }
+ }
+}

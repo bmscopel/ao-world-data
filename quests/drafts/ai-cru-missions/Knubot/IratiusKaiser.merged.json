@@ -1,0 +1,216 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_IRATIUS_KAISER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_STUDY@@"
+   ],
+   "Say": "study_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_LICENSE@@"
+   ],
+   "Say": "license_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CRUM_CLAN_RETURN@@"
+   ],
+   "Say": "cru_token_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CRUM_CLAN_KILL@@"
+   ],
+   "Say": "cru_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_license": {
+   "Text": "I lost the license.",
+   "If": [
+    "HasQuest @@Q_CSU_LICENSE@@",
+    "!has @@Q_CSU_ITEM_FOOD_LICENSE@@"
+   ],
+   "Goto": "new_license"
+  },
+  "cru_ask": {
+   "Text": "I hear you track targets for a Controller Recompiler Unit.",
+   "If": [
+    "!HasAnyQuest @@Q_CRUM_CLAN_KILL@@,@@Q_CRUM_CLAN_RETURN@@",
+    "!HasQuest @@Q_CRUM_LOCK@@",
+    "!has @@Q_CRUM_ITEM_CRU@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "cru_offer"
+  },
+  "cru_ask_locked": {
+   "Text": "Any new target for me?",
+   "If": [
+    "HasQuest @@Q_CRUM_LOCK@@",
+    "!HasAnyQuest @@Q_CRUM_CLAN_KILL@@,@@Q_CRUM_CLAN_RETURN@@"
+   ],
+   "Goto": "cru_locked"
+  },
+  "cru_ask_have": {
+   "Text": "Any new target for me?",
+   "If": [
+    "has @@Q_CRUM_ITEM_CRU@@",
+    "!HasAnyQuest @@Q_CRUM_CLAN_KILL@@,@@Q_CRUM_CLAN_RETURN@@"
+   ],
+   "Goto": "cru_have"
+  },
+  "cru_accept": {
+   "Text": "Point me at them.",
+   "If": [
+    "!HasAnyQuest @@Q_CRUM_CLAN_KILL@@,@@Q_CRUM_CLAN_RETURN@@",
+    "!HasQuest @@Q_CRUM_LOCK@@",
+    "!has @@Q_CRUM_ITEM_CRU@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "cru_given"
+  },
+  "cru_decline": {
+   "Text": "Not today.",
+   "Goto": "cru_later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Forms are on the left. Complaints are on the right. Both go in the bin.",
+   "Replies": [
+    "cru_ask",
+    "cru_ask_locked",
+    "cru_ask_have"
+   ]
+  },
+  "study_expected": {
+   "Text": [
+    "Calista's study? Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "study_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_STUDY@@}",
+    "{emote}Iratius stamps a page.{/emote}Fine. Then Ghengis Pan finally gets his food license. Take it to him."
+   ]
+  },
+  "license_busy": {
+   "Text": "Ghengis Pan, here in Tir. Follow the smell of frying.",
+   "Replies": [
+    "lost_license"
+   ]
+  },
+  "refused": {
+   "Text": "That is not a form I accept."
+  },
+  "new_license": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_FOOD_LICENSE@@ 1}",
+    "{emote}Iratius stamps a duplicate, very slowly.{/emote}Ghengis Pan. Here in Tir."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "cru_offer": {
+   "Text": [
+    "{emote}The contact lowers their voice.{/emote}",
+    "{delay 1}The recompilers are rare. I get one now and then, and I give it to people who are useful. A Unicorn Company squad leader has been sniffing around our people. Location changes every time. Kill the leader and leave no witnesses, if you can.",
+    "{delay 2}Bring me a mission token afterwards. I can't promise a unit every time; about one in four."
+   ],
+   "Replies": [
+    "cru_accept",
+    "cru_decline"
+   ]
+  },
+  "cru_given": {
+   "Text": [
+    "{givequest @@Q_CRUM_CLAN_KILL@@}",
+    "{givequest @@Q_CRUM_LOCK@@}",
+    "Here is the key. One target a day, no more, so make it count."
+   ],
+   "Fail": "cru_no_mission"
+  },
+  "cru_no_mission": {
+   "Text": "The lead went cold before I could hand it over. Ask me again in a moment."
+  },
+  "cru_later": {
+   "Text": "The offer stands. The targets don't wait forever, though."
+  },
+  "cru_locked": {
+   "Text": "Nothing yet. I get one lead a day. Come back tomorrow."
+  },
+  "cru_have": {
+   "Text": "You still carry a recompiler. Use it on your city controller first, then we'll talk."
+  },
+  "cru_busy": {
+   "Text": "Your target is still out there. The mission key shows you the way."
+  },
+  "cru_take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "cru_token_expected": {
+   "Text": [
+    "Done? A mission token, then.",
+    "{opentrade}"
+   ]
+  },
+  "cru_token_taken": {
+   "Text": [
+    "{take @@Q_CRUM_ITEM_CLAN_TOKEN@@ 1}",
+    "{completequest @@Q_CRUM_CLAN_RETURN@@}",
+    "{emote}The token disappears into a pocket.{/emote}Good work. Let's see what I can spare."
+   ],
+   "Fail": "cru_take_failed"
+  }
+ },
+ "Trades": {
+  "study": {
+   "If": [
+    "HasQuest @@Q_CSU_STUDY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_SANITATION_STUDY@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "study_taken"
+  },
+  "cru_token": {
+   "If": [
+    "HasQuest @@Q_CRUM_CLAN_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CRUM_ITEM_CLAN_TOKEN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "cru_token_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

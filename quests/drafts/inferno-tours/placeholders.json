@@ -1,0 +1,166 @@
+{
+ "@@Q_IT_SIGN@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_CHIM_WEAK@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_CHIM_CRUSH@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_CHIM_ABERRANT@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_CHIM_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MALAH_DESOLATE@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MALAH_GRIEVING@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MALAH_EMBODIMENT@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MALAH_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_SHADOWS@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_VORTEX_STRIKER@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_VORTEX_SOOTHER@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_VORTEX_MINDBREAKER@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_VORTEX_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_TOOTH@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_HIDES@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_XARK@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_RAZOR@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_DRAGON_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_R_MALAH@@": {
+  "kind": "reward",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_R_VORTEX@@": {
+  "kind": "reward",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_R_HIDES@@": {
+  "kind": "reward",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_R_FINAL@@": {
+  "kind": "reward",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_NPC_STEPHEN@@": {
+  "kind": "npc",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_WEAKENED_CHIMERA@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_CHIMERA_CRUSHER@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_ABERRANT_CHIMERA@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_DESOLATE_MALAHA@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_GRIEVING_MALAHA@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_EMBODIMENT_OF_SORROW@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_VORTEXOID_STRIKER@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_VORTEXOID_SOOTHER@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_VORTEXOID_MINDBREAKER@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_XARK@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_MOB_RAZOR@@": {
+  "kind": "mob",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_ITEM_DISCLAIMER@@": {
+  "kind": "item",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_ITEM_HAIR_STRAND@@": {
+  "kind": "item",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_ITEM_EMBER_TOOTH@@": {
+  "kind": "item",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_ITEM_BROKEN_TOOTH@@": {
+  "kind": "item",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_ITEM_COAL_LIZARD_SKIN@@": {
+  "kind": "item",
+  "quest": "inferno-tours"
+ },
+ "@@Q_IT_ITEM_SMOKY_SALAMANDER_SKIN@@": {
+  "kind": "item",
+  "quest": "inferno-tours"
+ }
+}

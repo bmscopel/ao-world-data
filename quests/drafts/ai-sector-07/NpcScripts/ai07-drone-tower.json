@@ -1,0 +1,103 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-drone-tower",
+ "Params": {
+  "Stun": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    8000,
+    14000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_NANOVOIDER@@",
+         "Count": 2,
+         "Radius": 10,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_DETONATION_DRONE@@",
+         "Offset": [
+          0,
+          0,
+          8
+         ],
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI07_MOB_RIMAH@@",
+         "Offset": [
+          0,
+          0,
+          -8
+         ],
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "Label": "idle"
+    }
+   ],
+   "ChancePercent": 40
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    25000,
+    35000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "CastNano": {
+      "Nano": "$Stun",
+      "Target": "Playfield",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_DRONE_TOWER@@",
+   "Args": {
+    "Stun": "@@Q_AI07_NANO_TOWER_STUN@@"
+   }
+  }
+ ]
+}

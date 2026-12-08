@@ -1,0 +1,129 @@
+[
+ {
+  "Hash": "@@Q_IB_MUKTUK@@",
+  "Name": "Inferno Boots Quest",
+  "Title": "Find a Superior Quality Molock Muktuk",
+  "Description": "Find a Superior Quality Molock Muktuk<BR><BR>The Milliner in south-west Adonis City (1242x476) wants a Superior Quality Molock Muktuk. The Jagged Slithers of north-west Penumbra carry them, and so do the underwater slithers of north-west Adonis. Bring it to him together with the other two parts, in one trade.<BR><BR><font color=\"#FFFFFF\">Bring the Milliner the three parts</font><BR><font color=\"#006699\">Summon and defeat Tchu at Medusa Crater</font><BR><font color=\"#006699\">Trade with Nhohor the Techno Shaman</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_HRG_MILLINER@@",
+   "SpecItem": "@@Q_IB_ITEM_MUKTUK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IB_AMULET@@",
+  "Name": "Inferno Boots Quest",
+  "Title": "Find an Amulet of Algid Amber",
+  "Description": "Find an Amulet of Algid Amber<BR><BR>The Milliner wants an Amulet of Algid Amber. The bosses of the Penumbra catacombs drop it about half the time; Rancid, at the end of the Penumbra dungeon, drops it more rarely. Bring it to him together with the other two parts, in one trade.<BR><BR><font color=\"#FFFFFF\">Bring the Milliner the three parts</font><BR><font color=\"#006699\">Summon and defeat Tchu at Medusa Crater</font><BR><font color=\"#006699\">Trade with Nhohor the Techno Shaman</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_HRG_MILLINER@@",
+   "SpecItem": "@@Q_IB_ITEM_AMULET@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IB_BLOOD@@",
+  "Name": "Inferno Boots Quest",
+  "Title": "Fill the tube with the blood of a Fiery Imp",
+  "Description": "Fill the tube with the blood of a Fiery Imp<BR><BR>The Milliner gave you an Empty Blood Sampling Tube. In Inferno, kill the fire flea that guards a Fiery Imp's spot; the imp appears, and leaves again if nobody attacks it within about 20 seconds. Its Clot of Blood goes into the tube (combine them). Bring the full tube to the Milliner together with the other two parts, in one trade.<BR><BR><font color=\"#FFFFFF\">Bring the Milliner the three parts</font><BR><font color=\"#006699\">Summon and defeat Tchu at Medusa Crater</font><BR><font color=\"#006699\">Trade with Nhohor the Techno Shaman</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_HRG_MILLINER@@",
+   "SpecItem": "@@Q_IB_ITEM_BLOOD_TUBE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IB_RAID@@",
+  "Reward": {
+   "Hash": "@@Q_IB_R_SCRIBBLES@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Hash": "@@Q_IB_ITEM_EMPTY_TUBE@@",
+    "Id": 234902,
+    "Name": "Empty Blood Sampling Tube",
+    "Quality": 1,
+    "Count": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IB_RAID@@",
+  "Name": "Inferno Boots Quest",
+  "Title": "Summon and defeat Tchu",
+  "Description": "Summon and defeat Tchu<BR><BR>The Milliner's scribbles name the demon Tchu. On Rubi-Ka, in the Eastern Fouls Plains, kill the Central Hellion Fanatic (about 1570x3900; he wanders). Four Hellion Imps appear around the crater (770x3500, 1300x3560, 1890x4040 and 2350x3800). Each imp leads to an Orchard Philanderer, and each Philanderer to one of the four Pains; each Pain gives its Focus for a Hellion Mirror (the plague demons, spirits and spirit hunters outside Ergo in Scheol carry the mirrors). At Medusa Crater (490x3800) each Withered Old Witch takes her own Focus and becomes a Malah. Show your scribbles to Malah Filio for the Hellion Trinity Talisman, have Fructum, Fecit and Fuisse enchant it in that order, and give it back to Filio. Tchu comes with his imps. Be within 100 metres when he dies.<BR><BR><font color=\"#909090\">Bring the Milliner the three parts</font><BR><font color=\"#FFFFFF\">Summon and defeat Tchu at Medusa Crater</font><BR><font color=\"#006699\">Trade with Nhohor the Techno Shaman</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IB_MOB_TCHU@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IB_NHOHOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IB_NHOHOR@@",
+  "Name": "Inferno Boots Quest",
+  "Title": "Trade with Nhohor the Techno Shaman",
+  "Description": "Trade with Nhohor the Techno Shaman<BR><BR>Tchu is dead. Nhohor the Techno Shaman appears where he fell, and stays only about 20 minutes. Show her the Milliner's scribbles and your Hyper-Radiation Protection Skin and Glasses in one trade, and she makes the Lava Protection Boots and Skin Galvanizer. If she leaves before you get there, you have to wait for the next Tchu.<BR><BR><font color=\"#909090\">Bring the Milliner the three parts</font><BR><font color=\"#909090\">Summon and defeat Tchu at Medusa Crater</font><BR><font color=\"#FFFFFF\">Trade with Nhohor the Techno Shaman</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IB_NPC_NHOHOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_IB_R_BOOTS@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

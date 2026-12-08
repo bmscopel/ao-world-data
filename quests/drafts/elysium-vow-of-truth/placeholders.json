@@ -1,0 +1,246 @@
+{
+ "@@Q_VOT_TEXT_MEET@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_TEXT_SLAYERS@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_TEXT_HIDES@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_TEXT_RAFTER@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_TEXT_GLAND@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_TEXT_DELIVER@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_FROZEN_SPIDERS@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_FROZEN_SHADOWS@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_FROZEN_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_FLUX_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_FLUX@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_CORAL_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_CORAL@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_MIRE_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_MIRE@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_CRYSTAL_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ROOT_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_CAGEY@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_FISSURE@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_MALAH_BEHN@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_HOATHLAN@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_BRISK@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_MALAH_ANA@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_MALAH@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_MALAH_DREN@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_LOOKOUT@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_HIA_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ERGO@@": {
+  "kind": "quest",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_REWARD_TEXT@@": {
+  "kind": "reward",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_REWARD_FROZEN@@": {
+  "kind": "reward",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_REWARD_ROOTS@@": {
+  "kind": "reward",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_REWARD_HIATHLIN@@": {
+  "kind": "reward",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_NPC_VOW_OF_TRUTH@@": {
+  "kind": "npc",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_NPC_SHADES_OF_GREY@@": {
+  "kind": "npc",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_NPC_ERGO@@": {
+  "kind": "npc",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_STALKING_SLAYER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_CLIFF_RAFTER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_SHIVER_SPIDER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_ICY_SHADOW@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_FLUX_RAFTER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_CORAL_RAFTER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_MIRE_RAFTER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_CRYSTAL_RAFTER@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_CAGEY_HOATHLIN@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_MALAH_BEHN@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_HOATHLAN@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_BRISK_HOATHLAN@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_MALAH_ANA@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_MALAH@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_MALAH_DREN@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_MOB_HIATHLIN_LOOKOUT@@": {
+  "kind": "mob",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_TEXT@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_HIDES@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_GLAND@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_BONE@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_GOBLET@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_ROOT_FLUX@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_ROOT_CORAL@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_ROOT_MIRE@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_ROOT_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ },
+ "@@Q_VOT_ITEM_SOULCATCHER@@": {
+  "kind": "item",
+  "quest": "elysium-vow-of-truth"
+ }
+}

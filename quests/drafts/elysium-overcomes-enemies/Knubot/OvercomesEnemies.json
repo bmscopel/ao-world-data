@@ -1,0 +1,303 @@
+{
+ "Npcs": [
+  "@@Q_OE_NPC_OVERCOMES_ENEMIES@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OE_FEARS_RETURN@@"
+   ],
+   "Say": "eye_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OE_FEARS_KILL@@"
+   ],
+   "Say": "fears_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_fears": {
+   "Text": "How do I overcome my fears?",
+   "If": [
+    "!HasQuest @@Q_OE_FEARS_KILL@@",
+    "!quest @@Q_OE_FEARS_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    }
+   ],
+   "Goto": "fears"
+  },
+  "accept_fears": {
+   "Text": "I will face her.",
+   "If": [
+    "!HasQuest @@Q_OE_FEARS_KILL@@",
+    "!quest @@Q_OE_FEARS_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    }
+   ],
+   "Goto": "fears_given"
+  },
+  "ask_challenge": {
+   "Text": "I want a challenge.",
+   "Goto": "challenge"
+  },
+  "fears_overcome": {
+   "Text": "It is. Give me a real challenge.",
+   "Goto": "challenge"
+  },
+  "give_eye": {
+   "Text": "Here is the Eye of the Prophetess.",
+   "If": [
+    "HasQuest @@Q_OE_FEARS_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_eye": {
+   "Text": "I lost the eye.",
+   "If": [
+    "HasQuest @@Q_OE_FEARS_RETURN@@",
+    "!has @@Q_OE_ITEM_EYE@@"
+   ],
+   "Goto": "eye_again"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "accept_bean_sidhe": {
+   "Text": "Bean Sidhe.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_BEAN_SIDHE@@",
+    "!quest @@Q_OE_CHALLENGE_BEAN_SIDHE@@ done"
+   ],
+   "Goto": "given_bean_sidhe"
+  },
+  "accept_emissary": {
+   "Text": "Emissary.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_EMISSARY@@",
+    "!quest @@Q_OE_CHALLENGE_EMISSARY@@ done"
+   ],
+   "Goto": "given_emissary"
+  },
+  "accept_arawn": {
+   "Text": "Arawn.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_ARAWN@@",
+    "!quest @@Q_OE_CHALLENGE_ARAWN@@ done"
+   ],
+   "Goto": "given_arawn"
+  },
+  "accept_mare": {
+   "Text": "Mare.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_MARE@@",
+    "!quest @@Q_OE_CHALLENGE_MARE@@ done"
+   ],
+   "Goto": "given_mare"
+  },
+  "accept_herne": {
+   "Text": "Herne.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_HERNE@@",
+    "!quest @@Q_OE_CHALLENGE_HERNE@@ done"
+   ],
+   "Goto": "given_herne"
+  },
+  "accept_slaugh": {
+   "Text": "Slaugh.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_SLAUGH@@",
+    "!quest @@Q_OE_CHALLENGE_SLAUGH@@ done"
+   ],
+   "Goto": "given_slaugh"
+  },
+  "accept_blood": {
+   "Text": "Blood.",
+   "If": [
+    "!HasQuest @@Q_OE_CHALLENGE_BLOOD@@",
+    "!quest @@Q_OE_CHALLENGE_BLOOD@@ done"
+   ],
+   "Goto": "given_blood"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto stands very still, like a blade at rest.{/emote}",
+    "{delay 1}Every enemy is first a fear, traveller. Which will you face?"
+   ],
+   "Replies": [
+    "ask_fears",
+    "ask_challenge",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}There is nothing here for you to overcome."
+  },
+  "later": {
+   "Text": "Fear waits. So will I."
+  },
+  "fears": {
+   "Text": [
+    "West along the hill path walks the Malah-Fama Prophetess.",
+    "{delay 2}Slay her and bring me her eye. Beware the Hiathlin patrols there; they are far stronger than you."
+   ],
+   "Replies": [
+    "accept_fears",
+    "decline"
+   ]
+  },
+  "fears_given": {
+   "Text": [
+    "{givequest @@Q_OE_FEARS_KILL@@}",
+    "Go. Return with her eye."
+   ]
+  },
+  "fears_busy": {
+   "Text": "The Prophetess still walks the hill path to the west.",
+   "Replies": [
+    "ask_challenge"
+   ]
+  },
+  "eye_ready": {
+   "Text": "{emote}The Yutto's gaze settles on the eye you carry.{/emote}You faced her.",
+   "Replies": [
+    "give_eye",
+    "lost_eye",
+    "ask_challenge"
+   ]
+  },
+  "eye_again": {
+   "Text": [
+    "{spawn @@Q_OE_ITEM_EYE@@ 1}",
+    "{emote}The Yutto closes one hand, then opens it. The eye rests there.{/emote}What is overcome stays overcome. Do not drop it again."
+   ]
+  },
+  "eye_taken": {
+   "Text": [
+    "{completequest @@Q_OE_FEARS_RETURN@@}",
+    "Fear overcome is strength gained. Wear this ring.",
+    "{delay 2}Now tell me: is the fear truly behind you?"
+   ],
+   "Replies": [
+    "fears_overcome",
+    "decline"
+   ]
+  },
+  "challenge": {
+   "Text": [
+    "Beneath the temples lie the catacombs. Seven spirits hold power there.",
+    "{delay 2}Choose one, and it is yours to slay. Do not wait too long; after some hours the challenge fades."
+   ],
+   "Replies": [
+    "accept_bean_sidhe",
+    "accept_emissary",
+    "accept_arawn",
+    "accept_mare",
+    "accept_herne",
+    "accept_slaugh",
+    "accept_blood",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "given_bean_sidhe": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_BEAN_SIDHE@@}",
+    "Bean Sidhe, then. Go well."
+   ]
+  },
+  "given_emissary": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_EMISSARY@@}",
+    "Emissary, then. Go well."
+   ]
+  },
+  "given_arawn": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_ARAWN@@}",
+    "Arawn, then. Go well."
+   ]
+  },
+  "given_mare": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_MARE@@}",
+    "Mare, then. Go well."
+   ]
+  },
+  "given_herne": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_HERNE@@}",
+    "Herne, then. Go well."
+   ]
+  },
+  "given_slaugh": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_SLAUGH@@}",
+    "Slaugh, then. Go well."
+   ]
+  },
+  "given_blood": {
+   "Text": [
+    "{givequest @@Q_OE_CHALLENGE_BLOOD@@}",
+    "Blood, then. Go well."
+   ]
+  }
+ },
+ "Trades": {
+  "eye": {
+   "If": [
+    "HasQuest @@Q_OE_FEARS_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OE_ITEM_EYE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "eye_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

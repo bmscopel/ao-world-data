@@ -1,0 +1,69 @@
+{
+ "Npcs": [
+  "@@Q_OSA_NPC_UNREDEEMED_ROCH@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_RSA_DEITY@@"
+   ],
+   "Say": "defile_offer"
+  },
+  {
+   "Say": "scorn"
+  }
+ ],
+ "Replies": {
+  "give_blessed": {
+   "Text": "Ocra has touched the Empath's pattern. Undo it.",
+   "If": [
+    "HasQuest @@Q_RSA_DEITY@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "scorn": {
+   "Text": "{emote}The goddess regards you coldly.{/emote}Crawl back to whoever sent you."
+  },
+  "defile_offer": {
+   "Text": "{emote}Roch's gaze falls on what you carry.{/emote}I smell my sister's hand on you.",
+   "Replies": [
+    "give_blessed"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is nothing to me."
+  },
+  "defiled": {
+   "Text": [
+    "{take @@Q_OSA_ITEM_BLESSED@@ 1}{completequest @@Q_RSA_DEITY@@}",
+    "{emote}Roch closes her fist around the pattern. When she opens it, the pattern is dark.{/emote}",
+    "{delay 2}Now it is mine. Let the old machine near Ergo drink it, and finish what is left of her."
+   ],
+   "Fail": "refused"
+  }
+ },
+ "Trades": {
+  "blessed": {
+   "If": [
+    "HasQuest @@Q_RSA_DEITY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSA_ITEM_BLESSED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "defiled"
+  }
+ },
+ "TradeRefused": "refused"
+}

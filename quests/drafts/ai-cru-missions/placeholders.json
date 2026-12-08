@@ -1,0 +1,70 @@
+{
+ "@@Q_CRUM_LOCK@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_CLAN_KILL@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_CLAN_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_OMNI_KILL@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_OMNI_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_NEUT_KILL@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_NEUT_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_R_CRU@@": {
+  "kind": "reward",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_R_CRATE@@": {
+  "kind": "reward",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_NPC_REX_CHAPMAN@@": {
+  "kind": "npc",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_MOB_UNICORN_LEADER@@": {
+  "kind": "mob",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_MOB_REBEL_LEADER@@": {
+  "kind": "mob",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_MOB_CRIMINAL@@": {
+  "kind": "mob",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_ITEM_CLAN_TOKEN@@": {
+  "kind": "item",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_ITEM_OMNI_TOKEN@@": {
+  "kind": "item",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_ITEM_CRATE@@": {
+  "kind": "item",
+  "quest": "ai-cru-missions"
+ },
+ "@@Q_CRUM_ITEM_CRU@@": {
+  "kind": "item",
+  "quest": "ai-cru-missions"
+ }
+}

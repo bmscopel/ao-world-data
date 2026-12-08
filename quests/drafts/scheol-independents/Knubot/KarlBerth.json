@@ -1,0 +1,261 @@
+{
+ "Npcs": [
+  "@@NPC_IND_KARL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IND_ROCK_RET@@"
+   ],
+   "Say": "rock_back"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_GIFT@@"
+   ],
+   "Say": "gift_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_ROCK@@"
+   ],
+   "Say": "rock_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_IND_GIFT@@ done",
+    "quest @@Q_IND_ROCK_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_gift": {
+   "Text": "You look worried.",
+   "If": [
+    "!quest @@Q_IND_GIFT@@ done",
+    "!HasQuest @@Q_IND_GIFT@@"
+   ],
+   "Goto": "gift_offer"
+  },
+  "accept_gift": {
+   "Text": "I'll get the gems set for you.",
+   "If": [
+    "!quest @@Q_IND_GIFT@@ done",
+    "!HasQuest @@Q_IND_GIFT@@"
+   ],
+   "Goto": "gift_given"
+  },
+  "ask_rock": {
+   "Text": "Do you need anything else?",
+   "If": [
+    "!quest @@Q_IND_ROCK@@ done",
+    "!HasQuest @@Q_IND_ROCK@@"
+   ],
+   "Goto": "rock_offer"
+  },
+  "accept_rock": {
+   "Text": "I'll find the rock.",
+   "If": [
+    "!quest @@Q_IND_ROCK@@ done",
+    "!HasQuest @@Q_IND_ROCK@@"
+   ],
+   "Goto": "rock_given"
+  },
+  "give_necklace": {
+   "Text": "Here is your necklace.",
+   "If": [
+    "HasQuest @@Q_IND_GIFT@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_samples": {
+   "Text": "I have the samples.",
+   "If": [
+    "HasQuest @@Q_IND_ROCK_RET@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_sampler": {
+   "Text": "I lost your Rock Sampler.",
+   "If": [
+    "HasAnyQuest @@Q_IND_ROCK@@,@@Q_IND_ROCK_RET@@",
+    "!has @@ITEM_IND_ROCK_SAMPLER@@"
+   ],
+   "Goto": "reissue_sampler"
+  },
+  "lost_samples": {
+   "Text": "I don't have all four samples any more.",
+   "If": [
+    "HasQuest @@Q_IND_ROCK_RET@@",
+    "!has @@ITEM_IND_MINERAL_SAMPLE@@ 4"
+   ],
+   "Goto": "reissue_samples"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Karl keeps glancing at the portal, as if someone might come through it.{/emote}",
+    "{delay 1}Oh. Hello. Sorry, I'm a little distracted."
+   ],
+   "Replies": [
+    "ask_gift",
+    "ask_rock",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "Right. Of course."
+  },
+  "all_done": {
+   "Text": "Thank you for everything. I couldn't have done it on my own."
+  },
+  "gift_offer": {
+   "Text": [
+    "It's a birthday, and I have nothing ready. I have a necklace fitting, but no stones in it.",
+    "{delay 2}It needs a Jet and an Amber, both of quality 100 or better. Could you set them for me and bring me the finished necklace?"
+   ],
+   "Replies": [
+    "accept_gift",
+    "decline"
+   ]
+  },
+  "gift_given": {
+   "Text": [
+    "{givequest @@Q_IND_GIFT@@}",
+    "Here's the fitting. One stone, then the other. Please hurry."
+   ]
+  },
+  "gift_expected": {
+   "Text": "Any luck with the necklace?",
+   "Replies": [
+    "give_necklace",
+    "ask_rock",
+    "decline"
+   ]
+  },
+  "rock_offer": {
+   "Text": [
+    "There is a rock out here that is full of minerals. I would like some samples of it.",
+    "{delay 2}Take my Rock Sampler, find the Mineral Rich Rock and use the sampler on it. Bring the samples and the sampler back."
+   ],
+   "Replies": [
+    "accept_rock",
+    "decline"
+   ]
+  },
+  "rock_given": {
+   "Text": [
+    "{givequest @@Q_IND_ROCK@@}",
+    "Here is the sampler. Be gentle with it."
+   ]
+  },
+  "rock_busy": {
+   "Text": "Have you found the rock yet? Use the sampler on it.",
+   "Replies": [
+    "lost_sampler",
+    "ask_gift",
+    "decline"
+   ]
+  },
+  "rock_back": {
+   "Text": "Back with my samples?",
+   "Replies": [
+    "give_samples",
+    "lost_sampler",
+    "lost_samples",
+    "ask_gift"
+   ]
+  },
+  "reissue_sampler": {
+   "Text": [
+    "{spawn @@ITEM_IND_ROCK_SAMPLER@@ 1}",
+    "{emote}Karl digs an old sampler out of his bag.{/emote}",
+    "{delay 1}My spare. It's the last one I have, so please bring it back."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_samples": {
+   "Text": [
+    "{spawn @@ITEM_IND_MINERAL_SAMPLE@@ 1 4}",
+    "{emote}Karl hands you a few samples from his own collection.{/emote}",
+    "{delay 1}These will do. Bring me four, and the sampler."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room first."
+  },
+  "take_failed": {
+   "Text": "I can't take it from you like that. Keep it in your pack and try again."
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not quite it."
+  },
+  "gift_taken": {
+   "Text": [
+    "{take @@ITEM_IND_NECKLACE_TWO_GEMS@@ 1}",
+    "{completequest @@Q_IND_GIFT@@}",
+    "{emote}Karl turns the necklace in the light and smiles for the first time.{/emote}",
+    "{delay 2}It's beautiful. Thank you. Really."
+   ],
+   "Fail": "take_failed"
+  },
+  "rock_taken": {
+   "Text": [
+    "{take @@ITEM_IND_MINERAL_SAMPLE@@ 4}",
+    "{take @@ITEM_IND_ROCK_SAMPLER@@ 1}",
+    "{completequest @@Q_IND_ROCK_RET@@}",
+    "Four good samples, and the sampler in one piece. Here, you earned this."
+   ],
+   "Fail": "take_failed"
+  }
+ },
+ "Trades": {
+  "necklace": {
+   "If": [
+    "HasQuest @@Q_IND_GIFT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_IND_NECKLACE_TWO_GEMS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "gift_taken"
+  },
+  "samples": {
+   "If": [
+    "HasQuest @@Q_IND_ROCK_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_IND_MINERAL_SAMPLE@@",
+     "Count": 4
+    },
+    {
+     "Hash": "@@ITEM_IND_ROCK_SAMPLER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "rock_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

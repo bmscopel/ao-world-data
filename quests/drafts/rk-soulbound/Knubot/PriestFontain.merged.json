@@ -1,0 +1,397 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_FONTAIN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_FONTAIN@@"
+   ],
+   "Say": "welcome"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_ATALAS_RET@@"
+   ],
+   "Say": "atalas_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_FONTAIN_2@@"
+   ],
+   "Say": "final_word"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_ATALAS@@"
+   ],
+   "Say": "atalas_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Say": "sb_souls"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SB_RELICS@@"
+   ],
+   "Say": "sb_relics"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SB_CRYSTAL@@"
+   ],
+   "Say": "sb_waiting"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_FONTAIN@@ done",
+    "!quest @@Q_DB_ATALAS_RET@@ done"
+   ],
+   "Say": "atalas_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_SB_CRYSTAL@@ done"
+   ],
+   "Say": "sb_done"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "retry": {
+   "Text": "Atalas got away from me. Let me try again.",
+   "If": [
+    "quest @@Q_DB_FONTAIN@@ done",
+    "!HasQuest @@Q_DB_ATALAS@@",
+    "!quest @@Q_DB_ATALAS_RET@@ done"
+   ],
+   "Goto": "atalas_again"
+  },
+  "sb_show_soul": {
+   "Text": "Here is one of the souls.",
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Goto": "sb_soul_trade"
+  },
+  "sb_all_six": {
+   "Text": "That is all six of them.",
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@",
+    "has @@Q_ESP_ITEM_SOUL_RANGER@@",
+    "has @@Q_ESP_ITEM_SOUL_GLADIATOR@@",
+    "has @@Q_ESP_ITEM_SOUL_HEALER@@",
+    "has @@Q_ESP_ITEM_SOUL_SUMMONER@@",
+    "has @@Q_ESP_ITEM_SOUL_ILLUSIONIST@@",
+    "has @@Q_ESP_ITEM_SOUL_JESTER@@"
+   ],
+   "Goto": "sb_souls_done"
+  },
+  "sb_relics_have": {
+   "Text": "I have bound them already. The crystal is here.",
+   "If": [
+    "HasQuest @@Q_SB_RELICS@@",
+    "has @@Q_SB_ITEM_AWAKENED_CRYSTAL@@"
+   ],
+   "Goto": "sb_relics_done"
+  },
+  "sb_show_crystal": {
+   "Text": "I have woken the souls. Here is the crystal.",
+   "If": [
+    "HasQuest @@Q_SB_CRYSTAL@@"
+   ],
+   "Goto": "sb_trade"
+  },
+  "sb_not_yet": {
+   "Text": "Not yet.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "welcome": {
+   "Text": [
+    "{completequest @@Q_DB_FONTAIN@@}",
+    "{givequest @@Q_DB_ATALAS@@}",
+    "Constad sent you? Then hear this first. Priest Atalas has been preaching for the Brigade in the Dead Maze.",
+    "{delay 2}Kill him within the hour, before he moves on. Do not let him see you coming: he pulls people to him."
+   ]
+  },
+  "atalas_busy": {
+   "Text": "Atalas is still in the Dead Maze. The hour is running."
+  },
+  "atalas_retry": {
+   "Text": "He slipped away, did he?",
+   "Replies": [
+    "retry"
+   ]
+  },
+  "atalas_again": {
+   "Text": [
+    "{givequest @@Q_DB_ATALAS@@}",
+    "One more hour. Go."
+   ]
+  },
+  "atalas_done": {
+   "Text": [
+    "{completequest @@Q_DB_ATALAS_RET@@}",
+    "{givequest @@Q_DB_MEYERS@@}",
+    "Atalas is dead. Good.",
+    "{delay 2}I know of only two people outside who help us. One of them, David Meyers, is at the Sea of Home. Start with him."
+   ]
+  },
+  "final_word": {
+   "Text": [
+    "{completequest @@Q_DB_FONTAIN_2@@}",
+    "Coursey is right to worry. Tell Constad I agree, and be careful."
+   ]
+  },
+  "idle": {
+   "Text": "The faithful are few in the City of Home these days."
+  },
+  "sb_souls": {
+   "Text": [
+    "{emote}Fontain's eyes go to your pack.{/emote}",
+    "The Warden sent you. Then show me the souls, one at a time: six of them, each one different."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "retry",
+    "sb_not_yet"
+   ]
+  },
+  "sb_soul_trade": {
+   "Text": [
+    "Give it here. I will hand it back.",
+    "{opentrade}"
+   ]
+  },
+  "sb_souls_done": {
+   "Text": [
+    "{completequest @@Q_SB_FONTAIN@@}",
+    "{emote}Fontain is quiet for a long while.{/emote}",
+    "{delay 3}Six of them, and none of them at rest. Bind them together and they may sleep.",
+    "{delay 2}Start with the Ranger and the Gladiator. Add the Healer to what they make, then the Summoner, then the Illusionist, and the Jester last. Bring me what comes of it."
+   ]
+  },
+  "sb_relics": {
+   "Text": "Ranger and Gladiator, then the Healer, the Summoner, the Illusionist, and the Jester last. Bring me the crystal when it wakes.",
+   "Replies": [
+    "sb_relics_have",
+    "retry",
+    "sb_not_yet"
+   ]
+  },
+  "sb_relics_done": {
+   "Text": [
+    "{completequest @@Q_SB_RELICS@@}",
+    "Already? Then let me see it."
+   ],
+   "Replies": [
+    "sb_show_crystal",
+    "sb_not_yet"
+   ]
+  },
+  "sb_waiting": {
+   "Text": [
+    "{emote}Fontain looks up.{/emote}",
+    "Is it awake? Show me the crystal."
+   ],
+   "Replies": [
+    "sb_show_crystal",
+    "retry",
+    "sb_not_yet"
+   ]
+  },
+  "sb_trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "sb_crystal_shown": {
+   "Text": [
+    "{completequest @@Q_SB_CRYSTAL@@}",
+    "{emote}Fontain turns the crystal in the light and hands it back.{/emote}",
+    "{delay 2}They are at rest in there. The Soul Ripper the prisoners carried only gathers what notum leaves behind; it never cared what it held. Keep the crystal, and take this for your trouble."
+   ]
+  },
+  "sb_refused": {
+   "Text": "That is not what I am waiting for."
+  },
+  "sb_done": {
+   "Text": "The souls are at peace. So should you be."
+  },
+  "sb_explain_ranger": {
+   "Text": [
+    "{emote}Fontain holds the soul close and listens.{/emote}",
+    "The Ranger. Patient, a hunter who waits for the one clean shot. It still remembers the waiting.",
+    "{delay 2}Here, take it back. You will need it."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "sb_not_yet"
+   ]
+  },
+  "sb_explain_gladiator": {
+   "Text": [
+    "{emote}Fontain holds the soul close and listens.{/emote}",
+    "The Gladiator. It fought for a crowd that is long gone, and it has not stopped fighting.",
+    "{delay 2}Here, take it back. You will need it."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "sb_not_yet"
+   ]
+  },
+  "sb_explain_healer": {
+   "Text": [
+    "{emote}Fontain holds the soul close and listens.{/emote}",
+    "The Healer. It mended others and never itself. Gentle, and very tired.",
+    "{delay 2}Here, take it back. You will need it."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "sb_not_yet"
+   ]
+  },
+  "sb_explain_summoner": {
+   "Text": [
+    "{emote}Fontain holds the soul close and listens.{/emote}",
+    "The Summoner. It never stood alone; even now it reaches for something to call.",
+    "{delay 2}Here, take it back. You will need it."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "sb_not_yet"
+   ]
+  },
+  "sb_explain_illusionist": {
+   "Text": [
+    "{emote}Fontain holds the soul close and listens.{/emote}",
+    "The Illusionist. Look too long and you see what it wants you to see. Careful with this one.",
+    "{delay 2}Here, take it back. You will need it."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "sb_not_yet"
+   ]
+  },
+  "sb_explain_jester": {
+   "Text": [
+    "{emote}Fontain holds the soul close and listens.{/emote}",
+    "The Jester. It laughs, but the joke was always on someone else.",
+    "{delay 2}Here, take it back. You will need it."
+   ],
+   "Replies": [
+    "sb_show_soul",
+    "sb_all_six",
+    "sb_not_yet"
+   ]
+  }
+ },
+ "Trades": {
+  "sb_soul_ranger": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ESP_ITEM_SOUL_RANGER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_explain_ranger"
+  },
+  "sb_soul_gladiator": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ESP_ITEM_SOUL_GLADIATOR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_explain_gladiator"
+  },
+  "sb_soul_healer": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ESP_ITEM_SOUL_HEALER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_explain_healer"
+  },
+  "sb_soul_summoner": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ESP_ITEM_SOUL_SUMMONER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_explain_summoner"
+  },
+  "sb_soul_illusionist": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ESP_ITEM_SOUL_ILLUSIONIST@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_explain_illusionist"
+  },
+  "sb_soul_jester": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ESP_ITEM_SOUL_JESTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_explain_jester"
+  },
+  "sb_crystal": {
+   "If": [
+    "HasQuest @@Q_SB_CRYSTAL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SB_ITEM_AWAKENED_CRYSTAL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_crystal_shown"
+  }
+ },
+ "TradeRefused": "sb_refused"
+}

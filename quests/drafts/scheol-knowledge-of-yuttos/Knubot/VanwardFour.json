@@ -1,0 +1,171 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_VANWARD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_URN_VANWARD@@"
+   ],
+   "Say": "urn"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_KY_VANWARD_RET@@"
+   ],
+   "Say": "ret"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_BARK@@,@@Q_KY_ARGOTH@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_CYCLADES_RET@@ done",
+    "quest @@Q_JS_THIEF_RET@@ done",
+    "!quest @@Q_KY_BARK@@ done",
+    "!HasQuest @@Q_KY_BARK@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_CYCLADES_RET@@ done",
+    "!quest @@Q_JS_THIEF_RET@@ done"
+   ],
+   "Say": "not_jobe"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_VANWARD_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_urn": {
+   "Text": "Dr. Hestiya says you can mend this urn.",
+   "If": [
+    "HasQuest @@Q_JS_URN_VANWARD@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_offer": {
+   "Text": "I'll face Argoth.",
+   "If": [
+    "!quest @@Q_KY_BARK@@ done",
+    "!HasQuest @@Q_KY_BARK@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_bark": {
+   "Text": "I lost the Glowing Bark.",
+   "If": [
+    "HasQuest @@Q_KY_BARK@@",
+    "!has @@Q_KY_ITEM_GLOWING_BARK@@"
+   ],
+   "Goto": "reissue_bark"
+  }
+ },
+ "Lines": {
+  "urn": {
+   "Text": "A broken urn? Let me see.",
+   "Replies": [
+    "give_urn"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "urn_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_BROKEN_URN@@ 1}",
+    "{completequest @@Q_JS_URN_VANWARD@@}",
+    "{emote}Vanward Four turns the urn in long fingers until the cracks close.{/emote}",
+    "{delay 2}A funeral urn. Take it back to your scientists."
+   ],
+   "Fail": "take_failed"
+  },
+  "ret": {
+   "Text": [
+    "{completequest @@Q_KY_VANWARD_RET@@}",
+    "The fire is quiet again. Take this, and remember us."
+   ]
+  },
+  "busy": {
+   "Text": "Firekeeper Argoth is at 840x1150. Give it the bark, then finish it.",
+   "Replies": [
+    "lost_bark"
+   ]
+  },
+  "offer": {
+   "Text": "Firekeeper Argoth burns what it should guard. Give it this Glowing Bark; it will understand the challenge.",
+   "Replies": [
+    "accept_offer",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_KY_BARK@@}",
+    "It heals itself. Do not stop."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "not_jobe": {
+   "Text": "You still owe the Jobe scientists your help. Finish that first, then come back."
+  },
+  "all_done": {
+   "Text": "You know the Yuttos now, as much as any human can."
+  },
+  "fallback": {
+   "Text": "{emote}Vanward Four nods to you.{/emote}"
+  },
+  "take_failed": {
+   "Text": "{emote}The Yutto gives it back.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_bark": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_GLOWING_BARK@@ 1}",
+    "{emote}Vanward Four peels another strip from a glowing branch.{/emote}Give it to Argoth, not to the ground."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "{emote}The Yutto waits.{/emote}Make room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "urn": {
+   "If": [
+    "HasQuest @@Q_JS_URN_VANWARD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_BROKEN_URN@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "urn_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,129 @@
+{
+ "Npcs": [
+  "@@Q_VSA_NPC_ARDENT_GULU_VAN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_VSA_INSIGNIA@@"
+   ],
+   "Say": "insignias"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGU_HEART@@"
+   ],
+   "Say": "blueprint"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "Take them.",
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Ardent kneels where the Ecclesiast fell.{/emote}Six insignias of Cama, and the way opens.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "insignias": {
+   "Text": "You came for the Sanctuary. Six Insignias of Cama. Give them to me.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "blueprint": {
+   "Text": "Sealed instructions? Then show me the Sacred Blueprint as well.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "No. Six Insignias of Cama, or the Sacred Blueprint of Cama with its sealed instructions."
+  },
+  "ritual_quest": {
+   "Text": [
+    "{take @@Q_VSA_ITEM_CAMA_INSIGNIA@@ 6}",
+    "{completequest @@Q_VSA_INSIGNIA@@}",
+    "{npcevent 1}",
+    "{emote}The insignias burn in the Ardent's hands.{/emote}"
+   ],
+   "Fail": "too_late"
+  },
+  "ritual_blueprint": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_CAMA_BLUEPRINT@@ 1}",
+    "{take @@Q_IGU_ITEM_INSTR_GULU@@ 1}",
+    "{npcevent 1}",
+    "{emote}The Ardent breaks the seal and reads.{/emote}"
+   ],
+   "Fail": "too_late"
+  },
+  "ritual_free": {
+   "Text": [
+    "{take @@Q_VSA_ITEM_CAMA_INSIGNIA@@ 6}",
+    "{npcevent 1}",
+    "{emote}The insignias burn in the Ardent's hands.{/emote}"
+   ],
+   "Fail": "too_late"
+  },
+  "too_late": {
+   "Text": "The ritual has already begun. Keep your offering."
+  }
+ },
+ "Trades": {
+  "insignias_quest": {
+   "If": [
+    "HasQuest @@Q_VSA_INSIGNIA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VSA_ITEM_CAMA_INSIGNIA@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_quest"
+  },
+  "blueprint": {
+   "If": [
+    "HasQuest @@Q_IGU_HEART@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_CAMA_BLUEPRINT@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_INSTR_GULU@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_blueprint"
+  },
+  "insignias_free": {
+   "Items": [
+    {
+     "Hash": "@@Q_VSA_ITEM_CAMA_INSIGNIA@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_free"
+  }
+ },
+ "TradeRefused": "refused"
+}

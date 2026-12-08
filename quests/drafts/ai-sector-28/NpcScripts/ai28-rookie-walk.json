@@ -1,0 +1,90 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai28-rookie-walk",
+ "Params": {
+  "Path": "Vector3[]"
+ },
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "RunTo": "$Path[0]"
+    },
+    {
+     "RunTo": "$Path[1]"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI28_MOB_AMBUSH@@",
+      "Offset": [
+       0,
+       0,
+       12
+      ],
+      "Count": 4,
+      "Radius": 8,
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "RunTo": "$Path[2]"
+    },
+    {
+     "RunTo": "$Path[3]"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI28_MOB_AMBUSH@@",
+      "Offset": [
+       0,
+       0,
+       12
+      ],
+      "Count": 4,
+      "Radius": 8,
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "RunTo": "$Path[4]"
+    },
+    {
+     "Say": "There it is. Good luck!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI28_MOB_EMBALMER@@",
+      "Offset": [
+       0,
+       0,
+       25
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Wait": 30000
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI28_NPC_ROOKIE_WALKER@@",
+   "Playfield": 4366,
+   "Args": {
+    "Path": "@@Q_AI28_ROOKIE_PATH@@"
+   }
+  }
+ ]
+}

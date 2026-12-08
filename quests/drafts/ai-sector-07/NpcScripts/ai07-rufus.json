@@ -1,0 +1,56 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-rufus",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "This way. And nobody mentions the hair."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRISON_GUARD@@",
+      "Count": 2,
+      "Radius": 8,
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Wait": 20000
+    },
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_AI07_RUFUS@@",
+      "Radius": 100
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRISON_GUARD@@",
+      "Count": 3,
+      "Radius": 10,
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Say": "I am out. Thank you. I am going to find a hat."
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_NPC_RUFUS@@"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "Npcs": [
+  "@@Q_RIM_NPC_DR_FLEISCHMANN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_RIM_FLEISCH@@"
+   ],
+   "Say": "dust"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "I have the device and the metal dust.",
+   "If": [
+    "HasQuest @@Q_RIM_FLEISCH@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Dr. Fleischmann does not look up from his work.{/emote} Busy."
+  },
+  "dust": {
+   "Text": [
+    "Pons sent you with his toy? It needs calibrating. Bring it with three Assorted Metal Dust.",
+    "{delay 2}The Dust Golems are full of it."
+   ],
+   "Replies": [
+    "give"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give.",
+    "{opentrade}"
+   ]
+  },
+  "calibrated": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_DEVICE@@ 1}",
+    "{take @@Q_RIM_ITEM_DUST@@ 3}",
+    "{completequest @@Q_RIM_FLEISCH@@}",
+    "{emote}He works the dust into the device until it hums.{/emote}",
+    "{delay 2}A calibrated trace base. Take it to Ergo."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Not now. Bring the device and the dust again."
+  },
+  "refused": {
+   "Text": "The device and three Assorted Metal Dust. Nothing else."
+  }
+ },
+ "Trades": {
+  "dust": {
+   "If": [
+    "HasQuest @@Q_RIM_FLEISCH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_DEVICE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_DUST@@",
+     "Count": 3
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "calibrated"
+  }
+ },
+ "TradeRefused": "refused"
+}

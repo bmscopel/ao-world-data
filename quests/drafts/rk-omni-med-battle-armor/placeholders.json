@@ -1,0 +1,102 @@
+{
+ "@@Q_OMBA_NPC_STEVENSON@@": {
+  "kind": "npc",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_HELMET@@": {
+  "kind": "quest",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_R_HELMET@@": {
+  "kind": "reward",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_AF_HELMET@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_DISC_HELMET@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_BODY@@": {
+  "kind": "quest",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_R_BODY@@": {
+  "kind": "reward",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_AF_BODY@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_DISC_BODY@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_SLEEVES@@": {
+  "kind": "quest",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_R_SLEEVES@@": {
+  "kind": "reward",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_AF_SLEEVES@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_DISC_SLEEVES@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_GLOVES@@": {
+  "kind": "quest",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_R_GLOVES@@": {
+  "kind": "reward",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_AF_GLOVES@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_DISC_GLOVES@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_PANTS@@": {
+  "kind": "quest",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_R_PANTS@@": {
+  "kind": "reward",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_AF_PANTS@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_DISC_PANTS@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_BOOTS@@": {
+  "kind": "quest",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_R_BOOTS@@": {
+  "kind": "reward",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_AF_BOOTS@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ },
+ "@@Q_OMBA_ITEM_DISC_BOOTS@@": {
+  "kind": "item",
+  "quest": "rk-omni-med-battle-armor"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_RELAY_4@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_CHECK_4@@"
+   ],
+   "Say": "check"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Lines": {
+  "check": {
+   "Text": [
+    "{completequest @@Q_DB_CHECK_4@@}",
+    "{npcevent 1}",
+    "{emote}The relay logs your visit: checkpoint 4 of 5. Somewhere close, an alarm starts.{/emote}"
+   ],
+   "Fail": "check_quiet"
+  },
+  "idle": {
+   "Text": "{emote}The relay blinks, waiting.{/emote}"
+  },
+  "check_quiet": {
+   "Text": [
+    "{completequest @@Q_DB_CHECK_4@@}",
+    "{emote}The relay logs your visit: checkpoint 4 of 5. Its alarm is already ringing.{/emote}"
+   ]
+  }
+ }
+}

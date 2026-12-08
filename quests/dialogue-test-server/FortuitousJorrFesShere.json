@@ -1,0 +1,127 @@
+{
+ "Npc": "Fortuitous Jorr-Fes Shere",
+ "Nodes": {
+  "n0": "{emote}As the Fortuitous turns you find yourself staring at his massive body, surgically augmented by millions of nanobots all serving one simple purpose; turning him into a brutal force of nature.{/emote}\nDid I pass your inspection, stranger?",
+  "n1": "No, but you were.\n\\nEveryone does.\n\\nI expect that.\n\\nSee, I'll be straight with you.\n\\nI'm no Omega, nor Prophet.\n\\nOur esteemed Yutt-Ixi Shere over there...\n...thinks I am a simple thug.\n{emote}Jorr-Fes snickers.{/emote}\nWell, one day I won't be there to save his skin.",
+  "n2": "You know, that's most likely the only way for him to grasp the simple fact that Shere -needs- people like you and me in His ranks!\n{emote}Jorr-Fes calms himself down, then continues.{/emote}\nAnyway, it might be that our interests lie together.\n\\nIf not, a favor done might earn one later. Who knows?",
+  "n3": "Let me have a look then.\nProphet Nar Shere signed this letter? You must be mighty important.\n\\nWell, {name}.\n\\nDon't let me hold you back.\n\\nBut remember, I'll be collecting that favor one day."
+ },
+ "Edges": {
+  "n0": {
+   "I have no right to inspect..": "n1"
+  },
+  "n1": {
+   "But I haven't..": "n2"
+  },
+  "n2": {
+   "Actually, I'm here to show you this letter...": "n3"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Fortuitous Jorr-Fes Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9415761,
+   "Playfield": "North of Elysium",
+   "Started": 1796173820662,
+   "LastLine": 1796173873751,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "As the Fortuitous turns you find yourself staring at his massive body, surgically augmented by millions of nanobots all serving one simple purpose; turning him into a brutal force of nature."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDid I pass your inspection, stranger?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I have no right to inspect.."
+    },
+    {
+     "Kind": 0,
+     "Text": "No, but you were.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nEveryone does.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI expect that.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSee, I'll be straight with you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI'm no Omega, nor Prophet.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOur esteemed Yutt-Ixi Shere over there...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "...thinks I am a simple thug.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Jorr-Fes snickers."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWell, one day I won't be there to save his skin."
+    },
+    {
+     "Kind": 2,
+     "Text": "But I haven't.."
+    },
+    {
+     "Kind": 0,
+     "Text": "You know, that's most likely the only way for him to grasp the simple fact that Shere -needs- people like you and me in His ranks!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Jorr-Fes calms himself down, then continues."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nAnyway, it might be that our interests lie together.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf not, a favor done might earn one later. Who knows?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Actually, I'm here to show you this letter..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Let me have a look then.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nProphet Nar Shere signed this letter? You must be mighty important.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWell, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nDon't let me hold you back.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut remember, I'll be collecting that favor one day.\n"
+    }
+   ]
+  }
+ ]
+}

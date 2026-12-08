@@ -1,0 +1,187 @@
+{
+ "Npcs": [
+  "@@Q_JR_NPC_KLEIN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JR_TRA@@"
+   ],
+   "Say": "expected"
+  },
+  {
+   "If": [
+    "quest @@Q_JR_TRA@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 7
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 7
+    }
+   ],
+   "Say": "not_now"
+  },
+  {
+   "Say": "other"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "Do you have work for me?",
+   "If": [
+    "!quest @@Q_JR_TRA@@ done",
+    "!HasQuest @@Q_JR_TRA@@"
+   ],
+   "Goto": "offer"
+  },
+  "accept": {
+   "Text": "I'll find a clone.",
+   "If": [
+    "!quest @@Q_JR_TRA@@ done",
+    "!HasQuest @@Q_JR_TRA@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 7
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "hand_over": {
+   "Text": "I have the Jack's Head.",
+   "If": [
+    "HasQuest @@Q_JR_TRA@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Monday flashes a salesman's smile.{/emote}Buying or selling?",
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "I have a buyer who wants Jack's head. A clone's will do; nobody can tell the difference. Get me one from Varmint Woods.",
+    "{delay 2}The clones show up at the Soul Swapper camps. Do not bother with the real Jack, he never has it."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_JR_TRA@@}",
+    "Varmint Woods. Come back when you have it."
+   ],
+   "Replies": [
+    "hand_over"
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself."
+  },
+  "not_now": {
+   "Text": "Come back when you are seasoned enough to face Jack's clones."
+  },
+  "other": {
+   "Text": "I only deal with my own kind. Find the trader who wants what you carry."
+  },
+  "expected": {
+   "Text": "Do you have the Jack's Head?",
+   "Replies": [
+    "hand_over",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not it. I want the Jack's Head."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_JR_TRA@@}",
+    "Pleasure doing business. Your cut: the Ring of Magpie Tail Feathers."
+   ]
+  },
+  "after": {
+   "Text": "Still wearing the ring? Good."
+  }
+ },
+ "Trades": {
+  "item": {
+   "If": [
+    "HasQuest @@Q_JR_TRA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JR_ITEM_HEAD@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

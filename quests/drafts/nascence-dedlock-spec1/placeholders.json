@@ -1,0 +1,22 @@
+{
+ "@@Q_DED_TEMPTERUS@@": {
+  "kind": "quest",
+  "quest": "nascence-dedlock-spec1"
+ },
+ "@@Q_DED_HAI_TEMPTERUS@@": {
+  "kind": "quest",
+  "quest": "nascence-dedlock-spec1"
+ },
+ "@@R_DED_BOOK@@": {
+  "kind": "reward",
+  "quest": "nascence-dedlock-spec1"
+ },
+ "@@MOB_DED_TEMPTERUS@@": {
+  "kind": "mob",
+  "quest": "nascence-dedlock-spec1"
+ },
+ "@@MOB_DED_HAI_TEMPTERUS@@": {
+  "kind": "mob",
+  "quest": "nascence-dedlock-spec1"
+ }
+}

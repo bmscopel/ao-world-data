@@ -1,0 +1,29 @@
+{
+ "@@Q_OE_REWARD_FEARS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238910,
+      "HighId": 238911,
+      "Name": "Ring of Computing",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OE_REWARD_CHALLENGE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 285612,
+      "Name": "Daily Mission XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "slXanReliquary": {
+  "Playfields": [
+   "@@Q_XRM_PF_INFERNO@@"
+  ],
+  "Entrance": "@@Q_XRM_ENTRANCE@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "slReliquary",
+   "Population": "slXanReliquary",
+   "Chests": "none",
+   "Objective": "slHost"
+  }
+ }
+}

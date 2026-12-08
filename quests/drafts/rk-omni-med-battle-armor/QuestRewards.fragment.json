@@ -1,0 +1,80 @@
+{
+ "@@Q_OMBA_R_HELMET@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 206970,
+      "Name": "Omni-Med Battle Helmet",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OMBA_R_BODY@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 206972,
+      "Name": "Omni-Med Battle Body Armor",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OMBA_R_SLEEVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 206975,
+      "Name": "Omni-Med Battle Sleeves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OMBA_R_GLOVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 206973,
+      "Name": "Omni-Med Battle Gloves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OMBA_R_PANTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 206974,
+      "Name": "Omni-Med Battle Pants",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OMBA_R_BOOTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 206971,
+      "Name": "Omni-Med Battle Boots",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

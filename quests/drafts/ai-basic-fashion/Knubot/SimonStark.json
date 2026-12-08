@@ -1,0 +1,129 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_SIMON@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_SIM_RETURN@@"
+   ],
+   "Say": "capsules_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_SIM_ASK@@,@@Q_BFQ_SIM_LUCA@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "simon_ask": {
+   "Text": "You look unwell.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_SIM_ASK@@,@@Q_BFQ_SIM_LUCA@@,@@Q_BFQ_SIM_RETURN@@"
+   ],
+   "Goto": "offer"
+  },
+  "simon_accept": {
+   "Text": "I'll get your capsules.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_SIM_ASK@@,@@Q_BFQ_SIM_LUCA@@,@@Q_BFQ_SIM_RETURN@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_capsules": {
+   "Text": "I lost the capsules.",
+   "If": [
+    "HasQuest @@Q_BFQ_SIM_RETURN@@",
+    "!has @@Q_BFQ_ITEM_MYOFORTIS@@"
+   ],
+   "Goto": "new_capsules"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Simon coughs.{/emote}Don't come too close.",
+   "Replies": [
+    "simon_ask"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "Ethel Anthony took my Myofortis Capsules. Over a silly argument!",
+    "{delay 2}Get them back and I'll give you an Antiseptic Protector."
+   ],
+   "Replies": [
+    "simon_accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BFQ_SIM_ASK@@}",
+    "She's behind the Whom-pahs. Good luck."
+   ]
+  },
+  "later": {
+   "Text": "{emote}Simon coughs again.{/emote}"
+  },
+  "busy": {
+   "Text": "Ethel, behind the Whom-pahs. My capsules."
+  },
+  "capsules_expected": {
+   "Text": [
+    "My capsules!",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_capsules"
+   ]
+  },
+  "capsules_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_MYOFORTIS@@ 1}",
+    "{completequest @@Q_BFQ_SIM_RETURN@@}",
+    "{emote}Simon swallows two at once.{/emote}Ahh. Here, the protector, as promised."
+   ],
+   "Fail": "take_failed"
+  },
+  "new_capsules": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_MYOFORTIS@@ 1}",
+    "I had a few left in another bottle. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "capsules": {
+   "If": [
+    "HasQuest @@Q_BFQ_SIM_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_MYOFORTIS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "capsules_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

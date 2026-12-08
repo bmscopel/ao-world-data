@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_MIYA_OKUMA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_LISTEN_MIYA@@"
+   ],
+   "Say": "listen"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "listen": {
+   "Text": [
+    "{completequest @@Q_KY_LISTEN_MIYA@@}",
+    "{emote}Miya hums softly.{/emote}",
+    "{delay 1}The Yuttos sing at dusk, did you know? I write the songs down. Nobody else bothers."
+   ]
+  },
+  "fallback": {
+   "Text": "Hm? Oh. Hello."
+  }
+ }
+}

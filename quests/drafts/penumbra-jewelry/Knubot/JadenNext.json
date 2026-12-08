@@ -1,0 +1,150 @@
+{
+ "Npcs": [
+  "@@Q_PJ_NPC_JADEN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_PJ_JADEN@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_PJ_JADEN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "stranger"
+  }
+ ],
+ "Replies": {
+  "what_need": {
+   "Text": "What do you need for the necklace?",
+   "Goto": "need"
+  },
+  "accept": {
+   "Text": "I'll get them.",
+   "If": [
+    "!quest @@Q_PJ_JADEN@@ done",
+    "!HasQuest @@Q_PJ_JADEN@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "hand_over": {
+   "Text": "I have the hides and the bones.",
+   "If": [
+    "HasQuest @@Q_PJ_JADEN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_necklace": {
+   "Text": "I lost the necklace.",
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@",
+    "quest @@Q_PJ_JADEN@@ done",
+    "!has @@Q_PJ_ITEM_NECKLACE@@"
+   ],
+   "Goto": "new_necklace"
+  }
+ },
+ "Lines": {
+  "stranger": {
+   "Text": "{emote}He is stitching a strip of pale leather.{/emote}The forest is quiet today. Too quiet."
+  },
+  "hello": {
+   "Text": "The necklace? Karoliina wants it wild, she said. Wild needs the right materials.",
+   "Replies": [
+    "what_need",
+    "decline"
+   ]
+  },
+  "need": {
+   "Text": [
+    "Two Stalking Predator Hides and four Chilled Chimera Bones.",
+    "{delay 2}Not every beast gives a usable hide or bone, so be patient."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_PJ_JADEN@@}",
+    "Two hides, four bones. I'll get the cord ready."
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself."
+  },
+  "busy": {
+   "Text": "Two Stalking Predator Hides and four Chilled Chimera Bones. Got them?",
+   "Replies": [
+    "hand_over"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let's see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not it. Two hides and four bones, exactly."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_PJ_JADEN@@}",
+    "{emote}He binds bone to hide with quick, sure knots.{/emote}",
+    "{delay 3}The Necklace of Penumbra. Wild enough for her, I think."
+   ]
+  },
+  "after": {
+   "Text": "Did Karoliina like the necklace? She never tells me.",
+   "Replies": [
+    "lost_necklace"
+   ]
+  },
+  "new_necklace": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_NECKLACE@@ 1}",
+    "{emote}He ties another one from his scraps, muttering.{/emote}Hold on to this one."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make some room first."
+  }
+ },
+ "Trades": {
+  "hides_bones": {
+   "If": [
+    "HasQuest @@Q_PJ_JADEN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PJ_ITEM_PREDATOR_HIDE@@",
+     "Count": 2
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_CHIMERA_BONE@@",
+     "Count": 4
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

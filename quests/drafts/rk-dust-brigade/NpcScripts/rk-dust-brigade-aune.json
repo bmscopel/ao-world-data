@@ -1,0 +1,52 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-aune",
+ "Params": {
+  "Reflect": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "HealthBelow",
+   "Percent": 20,
+   "Once": true,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Say": "Hit me. See what it gets you."
+    },
+    {
+     "CastNano": {
+      "Nano": "$Reflect",
+      "NoNanoCost": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_OMEGA@@",
+      "Offset": [
+       0,
+       0,
+       4
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_MOB_AUNE@@",
+   "Args": {
+    "Reflect": "@@Q_DB_NANO_AUNE_REFLECT@@"
+   }
+  }
+ ]
+}

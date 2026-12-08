@@ -1,0 +1,182 @@
+{
+ "Npcs": [
+  "@@Q_AI10_NPC_DUTY_SERGEANT@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "medics": {
+   "Text": "I will take the medics.",
+   "If": [
+    "!quest @@Q_AI10_MEDICS@@ done",
+    "!HasQuest @@Q_AI10_MEDICS@@"
+   ],
+   "Goto": "medics"
+  },
+  "comms": {
+   "Text": "I will take the communication officers.",
+   "If": [
+    "!quest @@Q_AI10_COMMS@@ done",
+    "!HasQuest @@Q_AI10_COMMS@@"
+   ],
+   "Goto": "comms"
+  },
+  "leaders": {
+   "Text": "I will take the leaders.",
+   "If": [
+    "!quest @@Q_AI10_LEADERS@@ done",
+    "!HasQuest @@Q_AI10_LEADERS@@"
+   ],
+   "Goto": "leaders"
+  },
+  "vectors": {
+   "Text": "I will take the vectors.",
+   "If": [
+    "!quest @@Q_AI10_VECTORS@@ done",
+    "!HasQuest @@Q_AI10_VECTORS@@"
+   ],
+   "Goto": "vectors"
+  },
+  "dna": {
+   "Text": "I will bring you DNA.",
+   "If": [
+    "!quest @@Q_AI10_DNA@@ done",
+    "!HasQuest @@Q_AI10_DNA@@"
+   ],
+   "Goto": "dna"
+  },
+  "lost_cage": {
+   "Text": "I lost the cage.",
+   "If": [
+    "HasQuest @@Q_AI10_DNA@@",
+    "!has @@Q_AI10_ITEM_CAGE@@"
+   ],
+   "Goto": "lost_cage"
+  },
+  "give_dna": {
+   "Text": "I have your DNA samples.",
+   "If": [
+    "HasQuest @@Q_AI10_DNA@@"
+   ],
+   "Goto": "give_dna"
+  },
+  "bye": {
+   "Text": "Later, Sergeant.",
+   "Goto": "close"
+  }
+ },
+ "Trades": {
+  "dna": {
+   "If": [
+    "HasQuest @@Q_AI10_DNA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AI10_ITEM_DNA@@",
+     "Count": 5
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "dna_done"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Sergeant is shouting over the noise from the fence.{/emote}",
+    "{delay 1}Fresh meat! Good. I have five jobs and nobody to do them. Bring backpacks."
+   ],
+   "Replies": [
+    "medics",
+    "comms",
+    "leaders",
+    "vectors",
+    "dna",
+    "lost_cage",
+    "give_dna",
+    "bye"
+   ]
+  },
+  "give_dna": {
+   "Text": [
+    "Hand them over.",
+    "{opentrade}"
+   ]
+  },
+  "not_now": {
+   "Text": "Sector 10 is for soldiers between level 100 and 150."
+  },
+  "medics": {
+   "Text": [
+    "{givequest @@Q_AI10_MEDICS@@}",
+    "Five medics. They keep the rest standing."
+   ]
+  },
+  "comms": {
+   "Text": [
+    "{givequest @@Q_AI10_COMMS@@}",
+    "Five communication officers. No more calls home."
+   ]
+  },
+  "leaders": {
+   "Text": [
+    "{givequest @@Q_AI10_LEADERS@@}",
+    "Five of the small generals. Leave the big ones in the pit alone unless you brought friends."
+   ]
+  },
+  "vectors": {
+   "Text": [
+    "{givequest @@Q_AI10_VECTORS@@}",
+    "Twenty immature vectors. It takes a while. No rush."
+   ]
+  },
+  "dna": {
+   "Text": [
+    "{givequest @@Q_AI10_DNA@@}{spawn @@Q_AI10_ITEM_CAGE@@ 1}",
+    "Use this cage on the larvae. Five samples. Extra ones keep, if you want to come back with them later."
+   ],
+   "Fail": "no_room"
+  },
+  "lost_cage": {
+   "Text": [
+    "{spawn @@Q_AI10_ITEM_CAGE@@ 1}",
+    "Another cage. They are not free, you know."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "dna_done": {
+   "Text": [
+    "{take @@Q_AI10_ITEM_DNA@@ 5}{completequest @@Q_AI10_DNA@@}",
+    "Five samples. Lovely. The lab will be thrilled."
+   ],
+   "Fail": "dna_missing"
+  },
+  "dna_missing": {
+   "Text": "That is not five samples."
+  }
+ }
+}

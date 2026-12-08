@@ -1,0 +1,67 @@
+{
+ "@@Q_HCB_R_T1@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168414,
+      "Name": "Watcher of Tir Ring",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCB_R_T2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168415,
+      "Name": "Sergeant of Tir Ring",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCB_R_T3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168416,
+      "Name": "Captain of Tir Ring",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCB_R_T4@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168417,
+      "Name": "Commander of Tir Ring",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCB_R_T5@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168418,
+      "Name": "High Commander of Tir Ring",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

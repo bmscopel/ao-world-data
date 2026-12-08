@@ -1,0 +1,205 @@
+[
+ {
+  "Hash": "@@Q_DRT_SOLO_DONE@@",
+  "Name": "Dark Ruins: the solo chain",
+  "Title": "Finish the Dark Ruins alone",
+  "Description": "Finish the Dark Ruins alone<BR><BR>Jobe Investigator George has seen you through the Dark Ruins on your own.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_NPC_GEORGE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DRT_RUN@@",
+  "Name": "Dark Ruins (team): the instance",
+  "Title": "Enter the Dark Ruins with your team",
+  "Description": "Enter the Dark Ruins with your team<BR><BR>Jobe Investigator George opened the Dark Ruins for your team. Copy the mission key for everyone and go in together. Talk to George inside only when all of you are there: from then on nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_NPC_GEORGE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slDarkRuinsTeam",
+   "Quality": 175,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_DRT_CULT@@",
+  "Name": "Dark Ruins (team): Bring the Cult To An End",
+  "Title": "Bring the Cult To An End",
+  "Description": "Bring the Cult To An End<BR><BR>Cultists have come back to the Dark Ruins. They sneak near the Joulie Mushrooms. Kill three of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_DRT_MOB_RETURNING_CULTIST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DRT_CULT_LOCK@@",
+  "Reward": {
+   "Xp": 7000000
+  },
+  "ExpiresAfterHours": 18
+ },
+ {
+  "Hash": "@@Q_DRT_SPIRIT@@",
+  "Name": "Dark Ruins (team): Release the Spirit Manifestation",
+  "Title": "Release the Spirit Manifestation",
+  "Description": "Release the Spirit Manifestation<BR><BR>The Spirit Manifestation comes with the Spirit Goddess's last call for help. Select it and use the Energy Focus Disruptor George gave you on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_MOB_SPIRIT_MANIFESTATION@@",
+   "SpecItem": "@@Q_DRT_ITEM_DISRUPTOR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DRT_SPIRIT_LOCK@@",
+  "Reward": {
+   "Xp": 7000000
+  },
+  "ExpiresAfterHours": 18,
+  "StartItems": [
+   {
+    "Id": 282147,
+    "Name": "Energy Focus Disruptor",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_DRT_GODDESS@@",
+  "Name": "Dark Ruins (team): A Goddess Recurring",
+  "Title": "A Goddess Recurring",
+  "Description": "A Goddess Recurring<BR><BR>The Spirit Goddess has returned to the Dark Ruins. She warps and roots, shields herself, calls help three times and never heals. Kill her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_MOB_SPIRIT_GODDESS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DRT_GODDESS_LOCK@@",
+  "Reward": {
+   "Hash": "@@Q_DRT_R_GODDESS@@",
+   "Xp": 7000000
+  },
+  "ExpiresAfterHours": 18
+ },
+ {
+  "Hash": "@@Q_DRT_CULT_LOCK@@",
+  "Name": "Dark Ruins (team): Bring the Cult To An End (lockout)",
+  "Title": "Wait before Bring the Cult To An End again",
+  "Description": "Wait before Bring the Cult To An End again<BR><BR>Jobe Investigator George will not give you Bring the Cult To An End again until this timer runs out.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_NPC_GEORGE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 18
+ },
+ {
+  "Hash": "@@Q_DRT_SPIRIT_LOCK@@",
+  "Name": "Dark Ruins (team): Release the Spirit Manifestation (lockout)",
+  "Title": "Wait before Release the Spirit Manifestation again",
+  "Description": "Wait before Release the Spirit Manifestation again<BR><BR>Jobe Investigator George will not give you Release the Spirit Manifestation again until this timer runs out.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_NPC_GEORGE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 18
+ },
+ {
+  "Hash": "@@Q_DRT_GODDESS_LOCK@@",
+  "Name": "Dark Ruins (team): A Goddess Recurring (lockout)",
+  "Title": "Wait before A Goddess Recurring again",
+  "Description": "Wait before A Goddess Recurring again<BR><BR>Jobe Investigator George will not give you A Goddess Recurring again until this timer runs out.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DRT_NPC_GEORGE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 18
+ }
+]

@@ -1,0 +1,429 @@
+{
+ "Npcs": [
+  "@@NPC_WINS_OVER_MIND@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ELMO_DEVICE@@",
+    "has @@ITEM_ELMO_DEVICE@@"
+   ],
+   "Say": "device_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_WOM_SM_MIXTURE@@"
+   ],
+   "Say": "mixture_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_WOM_BT_RETURN@@"
+   ],
+   "Say": "bluetooth_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_WOM_CHIEF_RETURN@@"
+   ],
+   "Say": "diamond_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_WOM_LOOT_RETURN@@"
+   ],
+   "Say": "loot_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "give_device": {
+   "Text": "Guard Elmo Fitz sent me with this device.",
+   "If": [
+    "HasQuest @@Q_ELMO_DEVICE@@"
+   ],
+   "Goto": "trade"
+  },
+  "ask_bluetooth": {
+   "Text": "You spoke of a harvest?",
+   "If": [
+    "!HasQuest @@Q_WOM_BT_HARVEST_1@@",
+    "!quest @@Q_WOM_BT_HARVEST_1@@ done"
+   ],
+   "Goto": "bluetooth"
+  },
+  "accept_bluetooth": {
+   "Text": "I will gather the samples.",
+   "If": [
+    "!HasQuest @@Q_WOM_BT_HARVEST_1@@",
+    "!quest @@Q_WOM_BT_HARVEST_1@@ done"
+   ],
+   "Goto": "bluetooth_given"
+  },
+  "give_bluetooth": {
+   "Text": "Here are the bag and the samples.",
+   "If": [
+    "HasQuest @@Q_WOM_BT_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_bt_bag": {
+   "Text": "I lost the sample bag.",
+   "If": [
+    "HasAnyQuest @@Q_WOM_BT_HARVEST_1@@,@@Q_WOM_BT_HARVEST_2@@,@@Q_WOM_BT_HARVEST_3@@,@@Q_WOM_BT_HARVEST_4@@,@@Q_WOM_BT_HARVEST_5@@,@@Q_WOM_BT_RETURN@@",
+    "!has @@Q_WOM_ITEM_BAG@@"
+   ],
+   "Goto": "bt_bag_again"
+  },
+  "lost_bt_sample": {
+   "Text": "I lost one of the samples.",
+   "If": [
+    "HasQuest @@Q_WOM_BT_RETURN@@",
+    "!has @@Q_WOM_ITEM_BLUETOOTH_SAMPLE@@ 5"
+   ],
+   "Goto": "bt_sample_again"
+  },
+  "ask_sleeping": {
+   "Text": "You seem tired.",
+   "If": [
+    "!HasAnyQuest @@Q_WOM_SM_NECK@@,@@Q_WOM_SM_REQUEST@@,@@Q_WOM_SM_REDHAT_1@@,@@Q_WOM_SM_REDHAT_2@@,@@Q_WOM_SM_REDHAT_3@@,@@Q_WOM_SM_REDHAT_4@@,@@Q_WOM_SM_REDHAT_5@@,@@Q_WOM_SM_REDHAT_RETURN@@,@@Q_WOM_SM_SPORES@@,@@Q_WOM_SM_MIXTURE@@",
+    "!quest @@Q_WOM_SM_MIXTURE@@ done",
+    "!quest @@Q_WOM_SM_REDHAT_RETURN@@ done"
+   ],
+   "Goto": "sleeping"
+  },
+  "accept_sleeping": {
+   "Text": "I will fetch the medicine.",
+   "If": [
+    "!HasAnyQuest @@Q_WOM_SM_NECK@@,@@Q_WOM_SM_REQUEST@@,@@Q_WOM_SM_REDHAT_1@@,@@Q_WOM_SM_REDHAT_2@@,@@Q_WOM_SM_REDHAT_3@@,@@Q_WOM_SM_REDHAT_4@@,@@Q_WOM_SM_REDHAT_5@@,@@Q_WOM_SM_REDHAT_RETURN@@,@@Q_WOM_SM_SPORES@@,@@Q_WOM_SM_MIXTURE@@",
+    "!quest @@Q_WOM_SM_MIXTURE@@ done",
+    "!quest @@Q_WOM_SM_REDHAT_RETURN@@ done"
+   ],
+   "Goto": "sleeping_given"
+  },
+  "resume_sleeping": {
+   "Text": "The medicine spoiled on the way. Can it be made again?",
+   "If": [
+    "quest @@Q_WOM_SM_REDHAT_RETURN@@ done",
+    "!HasAnyQuest @@Q_WOM_SM_SPORES@@,@@Q_WOM_SM_MIXTURE@@",
+    "!quest @@Q_WOM_SM_MIXTURE@@ done"
+   ],
+   "Goto": "sleeping_resumed"
+  },
+  "give_mixture": {
+   "Text": "Here is the sleeping draught.",
+   "If": [
+    "HasQuest @@Q_WOM_SM_MIXTURE@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_mixture": {
+   "Text": "I lost the mixture.",
+   "If": [
+    "HasQuest @@Q_WOM_SM_MIXTURE@@",
+    "!has @@Q_WOM_ITEM_MIXTURE@@"
+   ],
+   "Goto": "mixture_again"
+  },
+  "ask_barter": {
+   "Text": "What of Barter?",
+   "Goto": "barter"
+  },
+  "accept_loot": {
+   "Text": "I will deal with the Mortiigs.",
+   "If": [
+    "!HasQuest @@Q_WOM_LOOT_KILL@@",
+    "!quest @@Q_WOM_LOOT_KILL@@ done"
+   ],
+   "Goto": "loot_given"
+  },
+  "accept_chief": {
+   "Text": "I will face the Chieftain.",
+   "If": [
+    "!HasQuest @@Q_WOM_CHIEF_KILL@@",
+    "!quest @@Q_WOM_CHIEF_KILL@@ done"
+   ],
+   "Goto": "chief_given"
+  },
+  "give_diamond": {
+   "Text": "Here is the Chieftain's diamond.",
+   "If": [
+    "HasQuest @@Q_WOM_CHIEF_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_diamond": {
+   "Text": "I lost the diamond.",
+   "If": [
+    "HasQuest @@Q_WOM_CHIEF_RETURN@@",
+    "!has @@Q_WOM_ITEM_DIAMOND@@"
+   ],
+   "Goto": "diamond_again"
+  },
+  "ask_challenge": {
+   "Text": "I am looking for a challenge.",
+   "Goto": "challenge"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto regards you calmly.{/emote}",
+    "{delay 1}You are welcome here, traveller. A mind is won over by deeds. I have several to offer."
+   ],
+   "Replies": [
+    "ask_bluetooth",
+    "lost_bt_bag",
+    "ask_sleeping",
+    "resume_sleeping",
+    "ask_barter",
+    "ask_challenge",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}You are welcome here, traveller."
+  },
+  "later": {
+   "Text": "As you wish. I will be here."
+  },
+  "device_expected": {
+   "Text": "{emote}The Yutto's eyes settle on the device you carry.{/emote}You bring something for me?",
+   "Replies": [
+    "give_device"
+   ]
+  },
+  "device_taken": {
+   "Text": [
+    "{completequest @@Q_ELMO_DEVICE@@}",
+    "{emote}The Yutto turns the device over in its hands.{/emote}",
+    "{delay 2}So the guard keeps his word. Thank you, traveller."
+   ]
+  },
+  "bluetooth": {
+   "Text": [
+    "North-east past Ripwell grows the Blue Tooth Fungus. I need five samples.",
+    "{delay 2}Use this bag on the fungus. Handle it with care; it does not like to be disturbed. Bring back the bag and the samples."
+   ],
+   "Replies": [
+    "accept_bluetooth",
+    "ask_barter",
+    "decline"
+   ]
+  },
+  "bluetooth_given": {
+   "Text": [
+    "{givequest @@Q_WOM_BT_HARVEST_1@@}",
+    "Here is the bag. Five samples."
+   ]
+  },
+  "bluetooth_ready": {
+   "Text": "{emote}A faint blue dust clings to your bag.{/emote}You have the samples.",
+   "Replies": [
+    "give_bluetooth",
+    "lost_bt_sample",
+    "lost_bt_bag"
+   ]
+  },
+  "bt_bag_again": {
+   "Text": [
+    "{spawn @@Q_WOM_ITEM_BAG@@ 1}",
+    "{emote}The Yutto hands you another bag.{/emote}Handle this one with the same care as the fungus."
+   ]
+  },
+  "bt_sample_again": {
+   "Text": [
+    "{spawn @@Q_WOM_ITEM_BLUETOOTH_SAMPLE@@ 1}",
+    "{emote}The Yutto takes a blue sample from a jar.{/emote}I kept one from an earlier harvest. Here."
+   ]
+  },
+  "bluetooth_taken": {
+   "Text": [
+    "{completequest @@Q_WOM_BT_RETURN@@}",
+    "Careful work. Take this book; it is the first part of a longer story."
+   ]
+  },
+  "sleeping": {
+   "Text": [
+    "I have not slept in many days. One With a Graceful Neck knows of a medicine.",
+    "{delay 2}Speak to him in the east. The medicine passes through many hands, and it does not keep. You must be quick."
+   ],
+   "Replies": [
+    "accept_sleeping",
+    "decline"
+   ]
+  },
+  "sleeping_given": {
+   "Text": [
+    "{givequest @@Q_WOM_SM_NECK@@}",
+    "Go to One With a Graceful Neck. He will tell you the rest."
+   ]
+  },
+  "sleeping_resumed": {
+   "Text": [
+    "{givequest @@Q_WOM_SM_SPORES@@}",
+    "{emote}The Yutto sighs.{/emote}The Red Hat samples are already gathered. Here are fresh spores from them.",
+    "{delay 2}Take them to One With a Graceful Neck again, and be quicker this time."
+   ]
+  },
+  "mixture_ready": {
+   "Text": "{emote}The Yutto breathes in the scent of the mixture.{/emote}You brought it in time.",
+   "Replies": [
+    "give_mixture",
+    "lost_mixture"
+   ]
+  },
+  "mixture_again": {
+   "Text": [
+    "{spawn @@Q_WOM_ITEM_MIXTURE@@ 1}",
+    "{emote}The Yutto pours a little of a dark draught from a flask.{/emote}One With a Graceful Neck sent a second dose ahead of you. Give it to me now."
+   ]
+  },
+  "mixture_taken": {
+   "Text": [
+    "{completequest @@Q_WOM_SM_MIXTURE@@}",
+    "{emote}The Yutto drinks slowly.{/emote}",
+    "{delay 2}Rest will come tonight. Take this shield, with my thanks."
+   ]
+  },
+  "barter": {
+   "Text": [
+    "West of here lies Barter, where the Mortiigs loot whatever they find.",
+    "{delay 2}Kill five of the Looting Mortiigs. Or, if you are strong, kill their Chieftain and bring me the diamond he carries. Beware: the air around him burns, and he throws attackers away."
+   ],
+   "Replies": [
+    "accept_loot",
+    "accept_chief",
+    "decline"
+   ]
+  },
+  "loot_given": {
+   "Text": [
+    "{givequest @@Q_WOM_LOOT_KILL@@}",
+    "Five Looting Mortiigs. Return when it is done."
+   ]
+  },
+  "loot_done": {
+   "Text": [
+    "{completequest @@Q_WOM_LOOT_RETURN@@}",
+    "Barter is quieter for it. Thank you."
+   ]
+  },
+  "chief_given": {
+   "Text": [
+    "{givequest @@Q_WOM_CHIEF_KILL@@}",
+    "The Chieftain, then. Bring me his diamond."
+   ]
+  },
+  "diamond_ready": {
+   "Text": "{emote}The Yutto sees the diamond glint.{/emote}The Chieftain has fallen.",
+   "Replies": [
+    "give_diamond",
+    "lost_diamond"
+   ]
+  },
+  "diamond_again": {
+   "Text": [
+    "{spawn @@Q_WOM_ITEM_DIAMOND@@ 1}",
+    "{emote}The Yutto holds up a diamond on a stick.{/emote}A Mortiig brought this to the camp after you left it behind. The Chieftain's, without doubt."
+   ]
+  },
+  "diamond_taken": {
+   "Text": [
+    "{completequest @@Q_WOM_CHIEF_RETURN@@}",
+    "A great deed. Take this reward."
+   ]
+  },
+  "challenge": {
+   "Text": "If it is a challenge you seek, go to One Who Overcomes Enemies, near Remnans in the north. He sets harder tasks than I."
+  },
+  "trade": {
+   "Text": [
+    "Show it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  }
+ },
+ "Trades": {
+  "elmo_device": {
+   "If": [
+    "HasQuest @@Q_ELMO_DEVICE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_ELMO_DEVICE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "device_taken"
+  },
+  "bluetooth": {
+   "If": [
+    "HasQuest @@Q_WOM_BT_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_WOM_ITEM_BLUETOOTH_SAMPLE@@",
+     "Count": 5
+    },
+    {
+     "Hash": "@@Q_WOM_ITEM_BAG@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "bluetooth_taken"
+  },
+  "mixture": {
+   "If": [
+    "HasQuest @@Q_WOM_SM_MIXTURE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_WOM_ITEM_MIXTURE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "mixture_taken"
+  },
+  "diamond": {
+   "If": [
+    "HasQuest @@Q_WOM_CHIEF_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_WOM_ITEM_DIAMOND@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "diamond_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

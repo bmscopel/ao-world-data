@@ -1,0 +1,62 @@
+{
+ "Id": "elysium-caliginous-ring-chain-final",
+ "Params": {
+  "Healthy": "NpcHash",
+  "Fragile": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Healthy",
+      "DespawnWithOwner": false,
+      "LifetimeSeconds": 1800,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Fragile",
+      "Count": 3,
+      "Radius": 4,
+      "DespawnWithOwner": false,
+      "LifetimeSeconds": 1800,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_CAL_MOB_MORTIIG_ANOTHER@@",
+   "Args": {
+    "Healthy": "@@Q_CAL_MOB_MORTIIG_HEALTHY@@",
+    "Fragile": "@@Q_CAL_MOB_MORTIIG_FRAGILE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_EREMITE_ANOTHER@@",
+   "Args": {
+    "Healthy": "@@Q_CAL_MOB_EREMITE_HEALTHY@@",
+    "Fragile": "@@Q_CAL_MOB_EREMITE_FRAGILE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_HIATHLIN_ANOTHER@@",
+   "Args": {
+    "Healthy": "@@Q_CAL_MOB_HIATHLIN_HEALTHY@@",
+    "Fragile": "@@Q_CAL_MOB_HIATHLIN_FRAGILE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_IMP_ANOTHER@@",
+   "Args": {
+    "Healthy": "@@Q_CAL_MOB_IMP_HEALTHY@@",
+    "Fragile": "@@Q_CAL_MOB_IMP_FRAGILE@@"
+   }
+  }
+ ]
+}

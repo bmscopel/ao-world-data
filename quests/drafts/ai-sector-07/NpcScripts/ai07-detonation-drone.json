@@ -1,0 +1,29 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-detonation-drone",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 8000
+    },
+    {
+     "CastNano": {
+      "Nano": 288457,
+      "Target": "Self",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_DETONATION_DRONE@@"
+  }
+ ]
+}

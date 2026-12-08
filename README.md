@@ -28,6 +28,10 @@ All files are UTF-8, tab-separated, with one header line.
 | data/monsterdata.tsv | 1470 | Body records (MonsterData) in the game client, with their names. |
 | data/template-looks.tsv | 655 | Look stats per NPC template. |
 
+## Quests
+
+See `quests/README.md`: original start-island quests, recorded NPC dialogue, client mission texts, and 87 rebuilt quests that are **drafts**.
+
 ## Terms
 
 - **playfield**: the zone id as the game uses it. Ids of 1,000,000 and above are dungeon instances.

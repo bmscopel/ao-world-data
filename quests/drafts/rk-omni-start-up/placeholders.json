@@ -1,0 +1,134 @@
+{
+ "@@Q_OSU_NPC_SYDNEY_FINN@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_NPC_OT_BRONTO_CHEF@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_NPC_MR_BLAKE@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_NPC_LT_ECHHOLT@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_NPC_OT_TAILOR@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_NPC_BRONTO_DROVER_APPRENTICE@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_NPC_OT_PARTY_MIXER@@": {
+  "kind": "npc",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_RECIPE@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_BRONTO_BURGER@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_RADIO_TRANSCEIVER@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_WHISKEY@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_TATTERED_GLOVES@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_PURCHASE_ORDER@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_BRONTO_HIDES@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_SONIC_ANALYZER@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ITEM_THERMOS@@": {
+  "kind": "item",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_RECIPE@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_BURGER@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_TRANSCEIVER@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_WHISKEY@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_GLOVES@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ORDER@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_HIDES@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_ANALYZER@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_THERMOS@@": {
+  "kind": "quest",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_RECIPE@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_BURGER@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_HELMET@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_PACK@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_TREATMENT@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_LEATHER@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_MICROPHONE@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ },
+ "@@Q_OSU_R_DOLL@@": {
+  "kind": "reward",
+  "quest": "rk-omni-start-up"
+ }
+}

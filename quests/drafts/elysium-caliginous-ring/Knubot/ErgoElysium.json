@@ -1,0 +1,771 @@
+{
+ "Npcs": [
+  "@@Q_VOT_NPC_ERGO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_CAL_RING@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "quest @@Q_CAL_SKIP@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CAL_RING@@"
+   ],
+   "Say": "trial_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_CAL_PARTS@@ done"
+   ],
+   "Say": "mark_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Say": "parts_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello_skip"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_trial": {
+   "Text": "I ask for the Trial of Passage.",
+   "If": [
+    "quest @@Q_CAL_PARTS@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "quest @@Q_CAL_RING@@ none"
+   ],
+   "Goto": "trial_info"
+  },
+  "accept": {
+   "Text": "I will bring them.",
+   "If": [
+    "quest @@Q_CAL_PARTS@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "quest @@Q_CAL_RING@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "decline": {
+   "Text": "Not yet.",
+   "Goto": "later"
+  },
+  "give_parts": {
+   "Text": "I have the four trophies.",
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_heart": {
+   "Text": "The Mortiig escaped me. I have no Mortiig's Heart.",
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@",
+    "!HasQuest @@Q_CAL_HEART@@",
+    "!has @@Q_CAL_ITEM_HEART@@"
+   ],
+   "Goto": "again_heart"
+  },
+  "lost_vibrissa": {
+   "Text": "The Eremite escaped me. I have no Eremites Vibrissa.",
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@",
+    "!HasQuest @@Q_CAL_VIBRISSA@@",
+    "!has @@Q_CAL_ITEM_VIBRISSA@@"
+   ],
+   "Goto": "again_vibrissa"
+  },
+  "lost_spine": {
+   "Text": "The Hiathlin escaped me. I have no Hiathlin's Spine.",
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@",
+    "!HasQuest @@Q_CAL_SPINE@@",
+    "!has @@Q_CAL_ITEM_SPINE@@"
+   ],
+   "Goto": "again_spine"
+  },
+  "lost_wing": {
+   "Text": "The Imp escaped me. I have no Imp's Wing.",
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@",
+    "!HasQuest @@Q_CAL_WING@@",
+    "!has @@Q_CAL_ITEM_WING@@"
+   ],
+   "Goto": "again_wing"
+  },
+  "show_mark": {
+   "Text": "I carry the Mark of the Challenger. I ask for passage to Scheol.",
+   "If": [
+    "quest @@Q_CAL_PARTS@@ done",
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Goto": "trade"
+  },
+  "hand_in": {
+   "Text": "I have the tooth, the mark and my old ring.",
+   "If": [
+    "HasQuest @@Q_CAL_RING@@"
+   ],
+   "Goto": "trade"
+  },
+  "retry": {
+   "Text": "The Challenger is still standing. Open the way again.",
+   "If": [
+    "HasQuest @@Q_CAL_RING@@",
+    "!HasQuest @@Q_CAL_TRIAL@@",
+    "!has @@Q_CAL_ITEM_TOOTH@@"
+   ],
+   "Goto": "retry"
+  },
+  "how_cross": {
+   "Text": "How do I cross?",
+   "Goto": "crossing"
+  },
+  "lost_mark": {
+   "Text": "I lost the Mark of the Challenger.",
+   "If": [
+    "quest @@Q_CAL_PARTS@@ done",
+    "!quest @@Q_CAL_RING@@ done",
+    "!quest @@Q_CAL_SKIP@@ done",
+    "!has @@Q_CAL_ITEM_MARK@@"
+   ],
+   "Goto": "mark_again"
+  },
+  "skip": {
+   "Text": "The Guardians know me. Let me pass without the trial.",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "If": [
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "!HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Goto": "skip_trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Ergo stands at the mouth of the Cave of Trials.{/emote}",
+    "{delay 1}You came through. Most do not ask what comes next."
+   ],
+   "Replies": [
+    "ask_trial"
+   ]
+  },
+  "hello_skip": {
+   "Text": [
+    "{emote}Ergo inclines his head.{/emote}",
+    "{delay 1}The Guardians speak of you. Will you take the trial, or only pass?"
+   ],
+   "Replies": [
+    "ask_trial",
+    "skip"
+   ]
+  },
+  "trial_info": {
+   "Text": [
+    "The Trial of Passage. Bring me four things: the heart of a mortiig, the vibrissa of an eremite, the spine of a hiathlin, the wing of an imp.",
+    "{delay 2}Each hides behind others of its kind. Kill the lost one and the next will come, and the next, until the healthy one shows itself with its fragile guards.",
+    "{delay 2}The Long One Making Sounds can tell you where they wander."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_CAL_PARTS@@}",
+    "{givequest @@Q_CAL_HEART@@}",
+    "{givequest @@Q_CAL_VIBRISSA@@}",
+    "{givequest @@Q_CAL_SPINE@@}",
+    "{givequest @@Q_CAL_WING@@}",
+    "Four trophies. I will wait."
+   ]
+  },
+  "later": {
+   "Text": "The cave is patient."
+  },
+  "parts_busy": {
+   "Text": "Heart, vibrissa, spine, wing. All four, together.",
+   "Replies": [
+    "give_parts",
+    "lost_heart",
+    "lost_vibrissa",
+    "lost_spine",
+    "lost_wing"
+   ]
+  },
+  "parts_taken": {
+   "Text": [
+    "{take @@Q_CAL_ITEM_HEART@@ 1}",
+    "{take @@Q_CAL_ITEM_VIBRISSA@@ 1}",
+    "{take @@Q_CAL_ITEM_SPINE@@ 1}",
+    "{take @@Q_CAL_ITEM_WING@@ 1}",
+    "{completequest @@Q_CAL_PARTS@@}",
+    "{emote}Ergo takes the four trophies and gives you a mark.{/emote}",
+    "{delay 2}The Mark of the Challenger. Show it to me and ask for passage when you are ready."
+   ],
+   "Fail": "take_failed"
+  },
+  "again_heart": {
+   "Text": [
+    "{givequest @@Q_CAL_HEART@@}",
+    "Then find another. They are not rare, only shy."
+   ]
+  },
+  "again_vibrissa": {
+   "Text": [
+    "{givequest @@Q_CAL_VIBRISSA@@}",
+    "Then find another. They are not rare, only shy."
+   ]
+  },
+  "again_spine": {
+   "Text": [
+    "{givequest @@Q_CAL_SPINE@@}",
+    "Then find another. They are not rare, only shy."
+   ]
+  },
+  "again_wing": {
+   "Text": [
+    "{givequest @@Q_CAL_WING@@}",
+    "Then find another. They are not rare, only shy."
+   ]
+  },
+  "done": {
+   "Text": "You wear the caliginous ring. Scheol is open to you.",
+   "Replies": [
+    "how_cross"
+   ]
+  },
+  "crossing": {
+   "Text": [
+    "Wear the ring on your right hand. Press the white button on the portal at the end of the cave.",
+    "{delay 2}Scheol is not kind. Go anyway."
+   ]
+  },
+  "trial_busy": {
+   "Text": "The Challenger waits beyond the platform north of me. Bring me its tooth, the mark and the ring you wear now.",
+   "Replies": [
+    "hand_in",
+    "retry",
+    "lost_mark",
+    "give_parts",
+    "lost_heart",
+    "lost_vibrissa",
+    "lost_spine",
+    "lost_wing"
+   ]
+  },
+  "mark_ready": {
+   "Text": "You carry the Mark of the Challenger. Ask, and I will open the trial.",
+   "Replies": [
+    "show_mark",
+    "lost_mark"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "trial_given": {
+   "Text": [
+    "{givequest @@Q_CAL_RING@@}",
+    "{givequest @@Q_CAL_BOSS@@}",
+    "{givequest @@Q_CAL_TRIAL@@}",
+    "{emote}Ergo looks at the mark for a long moment, then gives it back.{/emote}",
+    "{delay 2}Step on the platform just north of me. The Challenger is waiting. Use the Bane on it before anything else.",
+    "{delay 2}Bring its tooth, the mark and your Insipid Ring. Take the ring off; I cannot take it from your hand."
+   ],
+   "Fail": "closed"
+  },
+  "retry": {
+   "Text": [
+    "{givequest @@Q_CAL_BOSS@@}",
+    "{givequest @@Q_CAL_TRIAL@@}",
+    "The platform will carry you again."
+   ],
+   "Fail": "closed"
+  },
+  "closed": {
+   "Text": "The way will not open for you just now. Come back to me."
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "take_failed": {
+   "Text": "{emote}Ergo does not take it.{/emote} Not like this. Bring all of it, and keep it in your pack, not on your hands."
+  },
+  "mark_again": {
+   "Text": [
+    "{givequest @@Q_CAL_PARTS@@}",
+    "{givequest @@Q_CAL_HEART@@}",
+    "{givequest @@Q_CAL_VIBRISSA@@}",
+    "{givequest @@Q_CAL_SPINE@@}",
+    "{givequest @@Q_CAL_WING@@}",
+    "{emote}Ergo is silent for a long moment.{/emote}",
+    "{delay 2}A mark is earned, not given. Bring me the four trophies again, and you will have another."
+   ],
+   "Fail": "closed"
+  },
+  "ring_artillery": {
+   "Text": [
+    "{take @@Q_CAL_ITEM_TOOTH@@ 1}",
+    "{take @@Q_CAL_ITEM_MARK@@ 1}",
+    "{take @@Q_RKIR_ITEM_RING_ARTILLERY@@ 1}",
+    "{completequest @@Q_CAL_RING@@}",
+    "{emote}The old ring darkens in Ergo's hands.{/emote}",
+    "{delay 2}Caliginous. Wear it on your right hand when you go to the portal."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_control": {
+   "Text": [
+    "{take @@Q_CAL_ITEM_TOOTH@@ 1}",
+    "{take @@Q_CAL_ITEM_MARK@@ 1}",
+    "{take @@Q_RKIR_ITEM_RING_CONTROL@@ 1}",
+    "{completequest @@Q_CAL_RING@@}",
+    "{emote}The old ring darkens in Ergo's hands.{/emote}",
+    "{delay 2}Caliginous. Wear it on your right hand when you go to the portal."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_extermination": {
+   "Text": [
+    "{take @@Q_CAL_ITEM_TOOTH@@ 1}",
+    "{take @@Q_CAL_ITEM_MARK@@ 1}",
+    "{take @@Q_RKIR_ITEM_RING_EXTERMINATION@@ 1}",
+    "{completequest @@Q_CAL_RING@@}",
+    "{emote}The old ring darkens in Ergo's hands.{/emote}",
+    "{delay 2}Caliginous. Wear it on your right hand when you go to the portal."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_infantry": {
+   "Text": [
+    "{take @@Q_CAL_ITEM_TOOTH@@ 1}",
+    "{take @@Q_CAL_ITEM_MARK@@ 1}",
+    "{take @@Q_RKIR_ITEM_RING_INFANTRY@@ 1}",
+    "{completequest @@Q_CAL_RING@@}",
+    "{emote}The old ring darkens in Ergo's hands.{/emote}",
+    "{delay 2}Caliginous. Wear it on your right hand when you go to the portal."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_support": {
+   "Text": [
+    "{take @@Q_CAL_ITEM_TOOTH@@ 1}",
+    "{take @@Q_CAL_ITEM_MARK@@ 1}",
+    "{take @@Q_RKIR_ITEM_RING_SUPPORT@@ 1}",
+    "{completequest @@Q_CAL_RING@@}",
+    "{emote}The old ring darkens in Ergo's hands.{/emote}",
+    "{delay 2}Caliginous. Wear it on your right hand when you go to the portal."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_trade": {
+   "Text": [
+    "Show me the ring you carry.",
+    "{opentrade}"
+   ]
+  },
+  "skip_artillery": {
+   "Text": [
+    "{take @@Q_RKIR_ITEM_RING_ARTILLERY@@ 1}",
+    "{givequest @@Q_CAL_SKIP@@}",
+    "{completequest @@Q_CAL_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a darker one.{/emote}",
+    "{delay 2}Go. You have shown enough."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_control": {
+   "Text": [
+    "{take @@Q_RKIR_ITEM_RING_CONTROL@@ 1}",
+    "{givequest @@Q_CAL_SKIP@@}",
+    "{completequest @@Q_CAL_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a darker one.{/emote}",
+    "{delay 2}Go. You have shown enough."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_extermination": {
+   "Text": [
+    "{take @@Q_RKIR_ITEM_RING_EXTERMINATION@@ 1}",
+    "{givequest @@Q_CAL_SKIP@@}",
+    "{completequest @@Q_CAL_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a darker one.{/emote}",
+    "{delay 2}Go. You have shown enough."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_infantry": {
+   "Text": [
+    "{take @@Q_RKIR_ITEM_RING_INFANTRY@@ 1}",
+    "{givequest @@Q_CAL_SKIP@@}",
+    "{completequest @@Q_CAL_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a darker one.{/emote}",
+    "{delay 2}Go. You have shown enough."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_support": {
+   "Text": [
+    "{take @@Q_RKIR_ITEM_RING_SUPPORT@@ 1}",
+    "{givequest @@Q_CAL_SKIP@@}",
+    "{completequest @@Q_CAL_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a darker one.{/emote}",
+    "{delay 2}Go. You have shown enough."
+   ],
+   "Fail": "take_failed"
+  }
+ },
+ "Trades": {
+  "parts": {
+   "If": [
+    "HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_HEART@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_VIBRISSA@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_SPINE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_WING@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "parts_taken"
+  },
+  "mark": {
+   "If": [
+    "quest @@Q_CAL_PARTS@@ done",
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_MARK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "trial_given"
+  },
+  "final_artillery": {
+   "If": [
+    "HasQuest @@Q_CAL_RING@@",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_TOOTH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_artillery"
+  },
+  "final_control": {
+   "If": [
+    "HasQuest @@Q_CAL_RING@@",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_TOOTH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_control"
+  },
+  "final_extermination": {
+   "If": [
+    "HasQuest @@Q_CAL_RING@@",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_TOOTH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_extermination"
+  },
+  "final_infantry": {
+   "If": [
+    "HasQuest @@Q_CAL_RING@@",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_TOOTH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_infantry"
+  },
+  "final_support": {
+   "If": [
+    "HasQuest @@Q_CAL_RING@@",
+    "quest @@Q_CAL_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CAL_ITEM_TOOTH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CAL_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_support"
+  },
+  "skip_artillery": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "If": [
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "!HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_artillery"
+  },
+  "skip_control": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "If": [
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "!HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_control"
+  },
+  "skip_extermination": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "If": [
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "!HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_extermination"
+  },
+  "skip_infantry": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "If": [
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "!HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_infantry"
+  },
+  "skip_support": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 79
+    },
+    {
+     "Stat": "GOS",
+     "Operator": "GreaterThan",
+     "Value": 1000
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "If": [
+    "quest @@Q_CAL_RING@@ none",
+    "quest @@Q_CAL_SKIP@@ none",
+    "!HasQuest @@Q_CAL_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_support"
+  }
+ },
+ "TradeRefused": "refused"
+}

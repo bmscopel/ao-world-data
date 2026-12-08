@@ -1,0 +1,82 @@
+{
+ "@@Q_AI10_MEDICS@@": {
+  "kind": "quest",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_COMMS@@": {
+  "kind": "quest",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_LEADERS@@": {
+  "kind": "quest",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_VECTORS@@": {
+  "kind": "quest",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_DNA@@": {
+  "kind": "quest",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_NPC_DUTY_SERGEANT@@": {
+  "kind": "npc",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_MEDIC@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_COMMS_OFFICER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_LEADER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_IMMATURE_VECTOR@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_RHO_BOSS@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_SIGMA_BOSS@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_KAPPA_BOSS@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_ALPHA_BOSS@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_RHO_ADD@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_SIGMA_FLAME@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_DEFENSE_SYSTEM@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_MOB_PIT_LARVA@@": {
+  "kind": "mob",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_ITEM_CAGE@@": {
+  "kind": "item",
+  "quest": "ai-sector-10"
+ },
+ "@@Q_AI10_ITEM_DNA@@": {
+  "kind": "item",
+  "quest": "ai-sector-10"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "Npc": "Anthix the Brave",
+ "Nodes": {
+  "n0": "....\n{emote}The atrox lets out a sullen sigh{/emote}",
+  "n1": "...mission assignment?\n{emote}The Atrox grumbles quietly{/emote}\nHere...\n{emote}A holopad is extended towards you{/emote}"
+ },
+ "Edges": {
+  "n0": {
+   "...do you have any jobs for me?": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Anthix the Brave",
+   "NpcType": 50000,
+   "NpcInstance": 9439283,
+   "Playfield": "Andromeda",
+   "Started": 1796606452487,
+   "LastLine": 1796606459011,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "....\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The atrox lets out a sullen sigh"
+    },
+    {
+     "Kind": 2,
+     "Text": "...do you have any jobs for me?"
+    },
+    {
+     "Kind": 0,
+     "Text": "...mission assignment? \n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Atrox grumbles quietly"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nHere...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "A holopad is extended towards you"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

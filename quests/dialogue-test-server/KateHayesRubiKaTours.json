@@ -1,0 +1,26 @@
+{
+ "Npc": "Kate Hayes - Rubi-Ka Tours",
+ "Nodes": {
+  "n0": "Welcome to Rubi-Ka Tours! Deserts, jungles, cities and ruins, there is a lot of planet out there, and we help you see it."
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Kate Hayes - Rubi-Ka Tours",
+   "NpcType": 50000,
+   "NpcInstance": 1115940,
+   "Playfield": "Andromeda",
+   "Started": 1795186117365,
+   "LastLine": 1795186117365,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Welcome to Rubi-Ka Tours! Deserts, jungles, cities and ruins, there is a lot of planet out there, and we help you see it."
+    }
+   ]
+  }
+ ]
+}

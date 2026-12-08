@@ -1,0 +1,83 @@
+{
+ "Npcs": [
+  "@@NPC_IND_FEARS_CORRUPTION@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_CYCLADES_RET@@"
+   ],
+   "Say": "ret"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_KY_CYCLADES@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_STATUS@@ done",
+    "!quest @@Q_KY_CYCLADES@@ done",
+    "!HasQuest @@Q_KY_CYCLADES@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_CYCLADES_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "accept_offer": {
+   "Text": "I'll face them.",
+   "If": [
+    "!quest @@Q_KY_CYCLADES@@ done",
+    "!HasQuest @@Q_KY_CYCLADES@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "ret": {
+   "Text": [
+    "{completequest @@Q_KY_CYCLADES_RET@@}",
+    "You looked at them and kept your mind. Vanward Four, near here, has the last task."
+   ]
+  },
+  "busy": {
+   "Text": "The path over the drop. They come one after another."
+  },
+  "offer": {
+   "Text": "Corrupted things rise on the rocky path over the drop, one after another. Face them. Bring friends.",
+   "Replies": [
+    "accept_offer",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_KY_CYCLADES@@}",
+    "Do not fall."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "The corruption sleeps, for now."
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto shivers.{/emote}"
+  }
+ }
+}

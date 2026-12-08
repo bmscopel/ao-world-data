@@ -1,0 +1,170 @@
+{
+ "Npcs": [
+  "@@NPC_ELMO_FITZ@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ELMO_RETURN@@"
+   ],
+   "Say": "kill_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ELMO_KILL@@"
+   ],
+   "Say": "kill_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ELMO_DEVICE@@"
+   ],
+   "Say": "device_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ELMO_DEVICE@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_ELMO_RETURN@@ done"
+   ],
+   "Say": "bigger"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_challenge": {
+   "Text": "What kind of challenge?",
+   "Goto": "challenge"
+  },
+  "accept_kill": {
+   "Text": "I'll do it.",
+   "If": [
+    "!HasQuest @@Q_ELMO_KILL@@",
+    "!quest @@Q_ELMO_KILL@@ done"
+   ],
+   "Goto": "kill_given"
+  },
+  "decline": {
+   "Text": "Maybe later.",
+   "Goto": "later"
+  },
+  "accept_device": {
+   "Text": "Tell me about this bigger challenge.",
+   "If": [
+    "!HasQuest @@Q_ELMO_DEVICE@@",
+    "!quest @@Q_ELMO_DEVICE@@ done"
+   ],
+   "Goto": "device_given"
+  },
+  "lost_device": {
+   "Text": "I lost the device.",
+   "If": [
+    "HasQuest @@Q_ELMO_DEVICE@@",
+    "!has @@ITEM_ELMO_DEVICE@@"
+   ],
+   "Goto": "device_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The guard looks you up and down.{/emote}",
+    "{delay 1}Fresh out of Nascence, are you? Elysium will chew you up if you are not careful. Want to prove you can handle yourself?"
+   ],
+   "Replies": [
+    "what_challenge",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Move along. I have nothing for you right now."
+  },
+  "challenge": {
+   "Text": [
+    "The Devourers of Life south of the building and around the back are getting bold.",
+    "{delay 2}Kill three of them and come back. Watch out, they never come alone."
+   ],
+   "Replies": [
+    "accept_kill",
+    "decline"
+   ]
+  },
+  "kill_given": {
+   "Text": [
+    "{givequest @@Q_ELMO_KILL@@}",
+    "Good. Three Devourers of Life. Come back when it is done."
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself. I'll be here."
+  },
+  "kill_busy": {
+   "Text": "Three Devourers of Life, south of the building. They are still out there."
+  },
+  "kill_done": {
+   "Text": [
+    "{completequest @@Q_ELMO_RETURN@@}",
+    "Three of them, and you are still standing. Not bad.",
+    "{delay 2}Here, you earned this. If you want a bigger challenge, I have one heading north."
+   ],
+   "Replies": [
+    "accept_device",
+    "decline"
+   ]
+  },
+  "bigger": {
+   "Text": "Back again? I still have that bigger challenge up north, if you want it.",
+   "Replies": [
+    "accept_device",
+    "decline"
+   ]
+  },
+  "device_given": {
+   "Text": [
+    "{givequest @@Q_ELMO_DEVICE@@}",
+    "{spawn @@ITEM_ELMO_DEVICE@@ 1}",
+    "Take this device north to One Who Wins Over Mind, at the Melting Pot. I've marked the way in your mission window.",
+    "{delay 2}Don't lose it."
+   ]
+  },
+  "device_busy": {
+   "Text": "The device goes to One Who Wins Over Mind, at the Melting Pot up north.",
+   "Replies": [
+    "lost_device"
+   ]
+  },
+  "device_again": {
+   "Text": [
+    "{spawn @@ITEM_ELMO_DEVICE@@ 1}",
+    "{emote}The guard sighs and hands you another one.{/emote}Try to hold on to this one."
+   ]
+  },
+  "all_done": {
+   "Text": "You did well out there. Keep your eyes open in Elysium."
+  }
+ }
+}

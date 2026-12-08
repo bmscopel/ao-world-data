@@ -1,0 +1,38 @@
+{
+ "@@Q_AI35_AREA35@@": {
+  "kind": "quest",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_R_CORE35@@": {
+  "kind": "reward",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_NPC_FIELD_ENGINEER@@": {
+  "kind": "npc",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_NPC_UNICORN_TOWER@@": {
+  "kind": "npc",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_MOB_WAVE_ALIEN@@": {
+  "kind": "mob",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_MOB_RUSH_ALIEN@@": {
+  "kind": "mob",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_MOB_FIELD_MARSHAL@@": {
+  "kind": "mob",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_MOB_FIELD_SUPPORT@@": {
+  "kind": "mob",
+  "quest": "ai-sector-35"
+ },
+ "@@Q_AI35_NANO_MARSHAL_REFLECT@@": {
+  "kind": "other",
+  "quest": "ai-sector-35"
+ }
+}

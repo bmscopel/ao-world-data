@@ -1,0 +1,34 @@
+{
+ "@@Q_RSA_MILLER@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_TARGET@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_DEITY@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_SOULCATCHER@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_KEY@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_R_KEY@@": {
+  "kind": "reward",
+  "quest": "scheol-roch-sanctuary"
+ },
+ "@@Q_RSA_NPC_ERIC_MILLER@@": {
+  "kind": "npc",
+  "quest": "scheol-roch-sanctuary"
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "@@Q_SPI_HUNT_CONTEMPLATING@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_HUNT_UNREPENTANT@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_HUNT_DISRUPTION@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_HUNT_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NUC_ARGEF@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NUC_ARGEELE@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NUC_SORLIVET@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NUC_DELIVER@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_TALE@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ESSENCE@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_TOMBSTONE@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MALICE@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MALICE_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_PERCEPTION@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_VIPER@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_IRA@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ALGO@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_DATADISC@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_SHADES@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_PROTOTYPE@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_VICTOR@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_FINAL_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_R_HUNT@@": {
+  "kind": "reward",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_R_NUC_ARGEF@@": {
+  "kind": "reward",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_R_NUC_ARGEELE@@": {
+  "kind": "reward",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_R_NUC_SORLIVET@@": {
+  "kind": "reward",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_R_ESSENCE@@": {
+  "kind": "reward",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_R_FINAL@@": {
+  "kind": "reward",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NPC_RHYME@@": {
+  "kind": "npc",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NPC_UNASKED@@": {
+  "kind": "npc",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NPC_GOPHER@@": {
+  "kind": "npc",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NPC_IRA@@": {
+  "kind": "npc",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_NPC_EDDIE@@": {
+  "kind": "npc",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_CONTEMPLATING_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_UNREPENTANT_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_SPIRIT_OF_DISRUPTION@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_SOMPHOS_ARGEF@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_SOMPHOS_ARGEELE@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_SOMPHOS_SORLIVET@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_SPIRIT_OF_MALICE@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_ENGINEERED_SHADE@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_VICTOR@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_MOB_SHADE_PROTOTYPE@@": {
+  "kind": "mob",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_WORLD_TOMBSTONE@@": {
+  "kind": "other",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_NUCLEUS_ARGEF@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_NUCLEUS_ARGEELE@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_NUCLEUS_SORLIVET@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_TALE@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_MESH_INSIGHT@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_MESH_PRIMAL@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_CLEAR_THOUGHT@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_BLOOD@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_PERCEPTION@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_VIPER_EYE@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_ALGORITHM@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ },
+ "@@Q_SPI_ITEM_DATADISC@@": {
+  "kind": "item",
+  "quest": "inferno-spirits"
+ }
+}

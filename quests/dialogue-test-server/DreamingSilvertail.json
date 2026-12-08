@@ -1,0 +1,83 @@
+{
+ "Npc": "Dreaming Silvertail",
+ "Nodes": {
+  "n0": "{emote}The creature looks at you with wide eyes.{/emote}",
+  "n1": "{emote}The creature stops and studies you for a couple of seconds as you look through your backpack. You reach out to cover her eyes with the device.{/emote}\n{emote}The Silvertail starts to change shape as soon as you place the device close to her eyes.{/emote}"
+ },
+ "Edges": {
+  "n0": {
+   "'Cover her eyes with the ancient device'": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 3
+ },
+ "Conversations": [
+  {
+   "Npc": "Dreaming Silvertail",
+   "NpcType": 50000,
+   "NpcInstance": 1333556,
+   "Playfield": "Nascense Frontier",
+   "Started": 1795639415306,
+   "LastLine": 1795639415307,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The creature looks at you with wide eyes."
+    }
+   ]
+  },
+  {
+   "Npc": "Dreaming Silvertail",
+   "NpcType": 50000,
+   "NpcInstance": 9524722,
+   "Playfield": "Nascense Frontier",
+   "Started": 1796230778391,
+   "LastLine": 1796230784216,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The creature looks at you with wide eyes."
+    },
+    {
+     "Kind": 2,
+     "Text": "'Cover her eyes with the ancient device'"
+    },
+    {
+     "Kind": 1,
+     "Text": "The creature stops and studies you for a couple of seconds as you look through your backpack. You reach out to cover her eyes with the device."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nThe Silvertail starts to change shape as soon as you place the device close to her eyes."
+    }
+   ]
+  },
+  {
+   "Npc": "Dreaming Silvertail",
+   "NpcType": 50000,
+   "NpcInstance": 9524723,
+   "Playfield": "Nascense Frontier",
+   "Started": 1796230817600,
+   "LastLine": 1796230821191,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The creature looks at you with wide eyes."
+    },
+    {
+     "Kind": 2,
+     "Text": "'Cover her eyes with the ancient device'"
+    },
+    {
+     "Kind": 1,
+     "Text": "The creature stops and studies you for a couple of seconds as you look through your backpack. You reach out to cover her eyes with the device."
+    },
+    {
+     "Kind": 1,
+     "Text": "\n\nThe Silvertail starts to change shape as soon as you place the device close to her eyes."
+    }
+   ]
+  }
+ ]
+}

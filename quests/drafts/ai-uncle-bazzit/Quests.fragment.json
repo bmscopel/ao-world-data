@@ -1,0 +1,908 @@
+[
+ {
+  "Hash": "@@Q_UBZ_DEIDRE@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Show the device to Deidre Lux",
+  "Description": "Show the device to Deidre Lux<BR><BR>Uncle Bazzit found a strange device that looks as if it could change its own shape. He wants Deidre Lux, outside Reet's Retreat in Stret West Bank, to take a look at it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_DEIDRE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_C_GUN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Show the weapon to Ramon Bauer",
+  "Description": "Show the weapon to Ramon Bauer<BR><BR>Deidre wants her weapon returned to the Vanguards, retuned to her frequency. Ramon Bauer stands in Old Athen (502 x 565). He is quick to anger.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_RAMON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_C_TAG@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Tag Commander Kend Ash",
+  "Description": "Tag Commander Kend Ash<BR><BR>Ramon wants an Omni officer tagged first. Target Commander Kend Ash in Omni-1 Trade (436 x 421). Omni guards may flag you, and Omni players may be waiting.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_KEND_ASH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_C_BACK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_C_BACK@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Bring the tracking device back to Ramon Bauer",
+  "Description": "Bring the tracking device back to Ramon Bauer<BR><BR>Trade Ramon Bauer the Modified Tracking Device together with Deidre's weapon, and ask for her frequency.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_RAMON@@",
+   "SpecItem": "@@Q_UBZ_ITEM_TRACKER_CLAN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_O_GUN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Show the weapon to Commander Kend Ash",
+  "Description": "Show the weapon to Commander Kend Ash<BR><BR>Deidre wants her weapon retuned to her frequency. Commander Kend Ash stands in Omni-1 Trade (436 x 421).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_KEND_ASH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_O_TAG@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Tag Ramon Bauer",
+  "Description": "Tag Ramon Bauer<BR><BR>Kend Ash wants a favour first. Target Ramon Bauer in Old Athen (502 x 565). That is Clan ground: guards may flag you, and Clan players may be waiting.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_RAMON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_O_BACK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_O_BACK@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Bring the tracking device back to Kend Ash",
+  "Description": "Bring the tracking device back to Kend Ash<BR><BR>Trade Commander Kend Ash the Modified Tracking Device together with Deidre's weapon, and ask for her frequency.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_KEND_ASH@@",
+   "SpecItem": "@@Q_UBZ_ITEM_TRACKER_OMNI@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_TUNED@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Give Deidre Lux the retuned weapon",
+  "Description": "Give Deidre Lux the retuned weapon<BR><BR>Trade the retuned weapon to Deidre Lux in Stret West Bank.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_DEIDRE@@",
+   "SpecItem": "@@Q_UBZ_ITEM_TUNED_GUN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_T1@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Smokers Lounge: Test of Speed",
+  "Description": "Smokers Lounge: Test of Speed<BR><BR>Deidre's first test for the Smokers Lounge. Within the hour, hack a Cyborg Lieutenant Colonel and a Cyborg Brigadier General in Mort (near the Sentinels grid exit) and Prototype Inferno in the Greater Tir County Cyborg Barracks, using your Advanced Hacker Tool. Then trade Deidre the tool.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_UBZ_T1_COLONEL@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Hack a Cyborg Lieutenant Colonel",
+  "Description": "Hack a Cyborg Lieutenant Colonel<BR><BR>Use the Advanced Hacker Tool on a Cyborg Lieutenant Colonel.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_CYBORG_LT_COLONEL@@",
+   "SpecItem": "@@Q_UBZ_ITEM_ADVANCED_HACKER_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_UBZ_T1_GENERAL@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Hack a Cyborg Brigadier General",
+  "Description": "Hack a Cyborg Brigadier General<BR><BR>Use the Advanced Hacker Tool on a Cyborg Brigadier General.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_CYBORG_BRIG_GENERAL@@",
+   "SpecItem": "@@Q_UBZ_ITEM_ADVANCED_HACKER_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_UBZ_T1_PROTOTYPE@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Hack Prototype Inferno",
+  "Description": "Hack Prototype Inferno<BR><BR>Use the Advanced Hacker Tool on Prototype Inferno.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_PROTOTYPE_INFERNO@@",
+   "SpecItem": "@@Q_UBZ_ITEM_ADVANCED_HACKER_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_UBZ_T2_CARD@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Smokers Lounge: Access Denied",
+  "Description": "Smokers Lounge: Access Denied<BR><BR>Deidre needs a Vanguard Node 19 Access Card. One lies on the floor of a building sized to your level (up to 250). In and out; you have six hours.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem",
+  "Summary": "find the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@Q_UBZ_WORLD_NODE19_CARD@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_T2_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_NODE19_CARD@@"
+  },
+  "ExpiresAfterHours": 6,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_T2_RETURN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Bring Deidre the card and the Linked Hacker Tool",
+  "Description": "Bring Deidre the card and the Linked Hacker Tool<BR><BR>Trade Deidre Lux the Vanguard Node 19 Access Card and the Linked Hacker Tool together.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_DEIDRE@@",
+   "SpecItem": "@@Q_UBZ_ITEM_NODE19_CARD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_T3_HACK@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Smokers Lounge: The Hack",
+  "Description": "Smokers Lounge: The Hack<BR><BR>Find the access pole of Vanguard Node 19 and use the Hacked Vanguard Node 19 Access Card on it. Purge Uncle Bazzit's account and print the logs.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_UBZ_ITEM_HACKED_NODE19_CARD@@",
+   "WorldItem": "@@Q_UBZ_WORLD_NODE19_POLE@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_T3_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_NODE19_LOGS@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_T3_RETURN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Show Deidre the logs",
+  "Description": "Show Deidre the logs<BR><BR>Trade the Vanguard Node 19 Logs to Deidre Lux.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_DEIDRE@@",
+   "SpecItem": "@@Q_UBZ_ITEM_NODE19_LOGS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_ANALYZE@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Ask Deidre about the device",
+  "Description": "Ask Deidre about the device<BR><BR>Deidre is a member of the club now that you are. Ask her about Bazzit's device and trade it to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_DEIDRE@@",
+   "SpecItem": "@@Q_UBZ_ITEM_UNKNOWN_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_TELL@@",
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_ANALYZER@@"
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_TELL@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Tell Uncle Bazzit about the analyzer",
+  "Description": "Tell Uncle Bazzit about the analyzer<BR><BR>Tell Uncle Bazzit what you learned and show him the analyzer. Ask him about Omni-Tek's part in it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_OFOZ@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Show Ofoz the card and the analyzer",
+  "Description": "Show Ofoz the card and the analyzer<BR><BR>Ofoz, in Newland City (262 x 320), deals with Hacker Club members only. Trade him the Hacker Club Affiliate Card and the Kyr'Ozch Structural Analyzer together; he looks and gives them back.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_OFOZ@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_OT_HACK@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Hack the Omni-Tek Node",
+  "Description": "Hack the Omni-Tek Node<BR><BR>Use the Remote Access Hacker Tool on the Omni-Tek Node pole.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_UBZ_ITEM_REMOTE_ACCESS_TOOL@@",
+   "WorldItem": "@@Q_UBZ_WORLD_OT_NODE_POLE@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_OT_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_OT_NODE_LOGS@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_OT_RETURN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Bring Ofoz the Omni-Tek Node Logs",
+  "Description": "Bring Ofoz the Omni-Tek Node Logs<BR><BR>Trade the Omni-Tek Node Logs to Ofoz.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_OFOZ@@",
+   "SpecItem": "@@Q_UBZ_ITEM_OT_NODE_LOGS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_SIROCCO@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Find Sirocco",
+  "Description": "Find Sirocco<BR><BR>Only one hacker is known to have survived the Unicorn nodes: Sirocco, in Old Athen (282 x 210). Show him your Hacker Club Affiliate Card, answer his questions well, and let him see the analyzer.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_SIROCCO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_REPORT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_REPORT@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Report to Uncle Bazzit",
+  "Description": "Report to Uncle Bazzit<BR><BR>Bring Uncle Bazzit everything you learned about the analyzer and let him see it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_LIBRARY@@"
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_V_ASK@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Ask where the device came from",
+  "Description": "Ask where the device came from<BR><BR>Uncle Bazzit wants to know where his device came from. Ramon Bauer in Old Athen knows, but won't tell for free. Omni agents ask Commander Kend Ash in Omni-1 Trade instead. Talk to them about luck.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_GOODS@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Recover the stolen goods",
+  "Description": "Recover the stolen goods<BR><BR>Find the stolen goods in a building sized to your level.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem",
+  "Summary": "find the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@Q_UBZ_WORLD_STOLEN_GOODS@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_GOODS_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_STOLEN_GOODS@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_V_GOODS_RETURN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Return the stolen goods",
+  "Description": "Return the stolen goods<BR><BR>Trade the Stolen Goods to Ramon Bauer (Omni: Commander Kend Ash).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_UBZ_ITEM_STOLEN_GOODS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_ECO@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Find Eco Red",
+  "Description": "Find Eco Red<BR><BR>Ramon bought the device from Eco Red, in the Aegean (626 x 1150). He has gone soft and talks a lot. Get him onto ecosystems and the local wildlife before you ask about the device.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_ECO_RED@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_SCAN_1@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Scan a Hammer Beast for Eco Red",
+  "Description": "Scan a Hammer Beast for Eco Red<BR><BR>Eco Red wants five animals scanned with his Scanning Device, in order: Hammer Beast, Rollerat, Monolith Bluebag, Vulture Feuder, Grass Snake. Next: a Hammer Beast, south Aegean.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_HAMMER_BEAST@@",
+   "SpecItem": "@@Q_UBZ_ITEM_SCANNING_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_SCAN_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_SCAN_2@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Scan a Rollerat for Eco Red",
+  "Description": "Scan a Rollerat for Eco Red<BR><BR>Eco Red wants five animals scanned with his Scanning Device, in order: Hammer Beast, Rollerat, Monolith Bluebag, Vulture Feuder, Grass Snake. Next: a Rollerat, the Clan backyard.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_ROLLERAT@@",
+   "SpecItem": "@@Q_UBZ_ITEM_SCANNING_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_SCAN_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_SCAN_3@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Scan a Monolith Bluebag for Eco Red",
+  "Description": "Scan a Monolith Bluebag for Eco Red<BR><BR>Eco Red wants five animals scanned with his Scanning Device, in order: Hammer Beast, Rollerat, Monolith Bluebag, Vulture Feuder, Grass Snake. Next: a Monolith Bluebag, Varmint Woods, the level 60 dyna west of the Whom-pah.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_MONOLITH_BLUEBAG@@",
+   "SpecItem": "@@Q_UBZ_ITEM_SCANNING_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_SCAN_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_SCAN_4@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Scan a Vulture Feuder for Eco Red",
+  "Description": "Scan a Vulture Feuder for Eco Red<BR><BR>Eco Red wants five animals scanned with his Scanning Device, in order: Hammer Beast, Rollerat, Monolith Bluebag, Vulture Feuder, Grass Snake. Next: a Vulture Feuder, south-west of Hope, Broken Shores.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_VULTURE_FEUDER@@",
+   "SpecItem": "@@Q_UBZ_ITEM_SCANNING_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_SCAN_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_SCAN_5@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Scan a Grass Snake for Eco Red",
+  "Description": "Scan a Grass Snake for Eco Red<BR><BR>Eco Red wants five animals scanned with his Scanning Device, in order: Hammer Beast, Rollerat, Monolith Bluebag, Vulture Feuder, Grass Snake. Next: a Grass Snake, the Omni backyard, or the far north-west desert of Greater Tir County beyond the Wall.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_MOB_GRASS_SNAKE@@",
+   "SpecItem": "@@Q_UBZ_ITEM_SCANNING_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_SCAN_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_SCAN_RETURN@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Return to Eco Red",
+  "Description": "Return to Eco Red<BR><BR>All five are scanned. Talk to Eco Red.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_ZIBELL@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Find Zibell the Wanderer",
+  "Description": "Find Zibell the Wanderer<BR><BR>Eco Red's friend Zibell the Wanderer found the device. He wanders Central Artery Valley (3435 x 2650). Get him talking about Dr. Krank, then ask about the analyzer.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_ZIBELL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_DODGA@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Get Dr. Krank out of the way",
+  "Description": "Get Dr. Krank out of the way<BR><BR>Dr. Krank won't share a thing. Dodga Demercel, on the Clan outpost in the Aegean (600 x 1100), is short of staff for his Council of Truth work. Ask him about it, and tell him it helps Uncle Bazzit.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_NPC_DODGA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_KRANK@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Give Dr. Krank the transfer application",
+  "Description": "Give Dr. Krank the transfer application<BR><BR>Trade the Omni-Tek Personnel Transfer Application to Dr. Krank in Central Artery Valley (3205 x 1766).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_KRANK@@",
+   "SpecItem": "@@Q_UBZ_ITEM_TRANSFER_APPLICATION@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_ZIBELL2@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Return to Zibell the Wanderer",
+  "Description": "Return to Zibell the Wanderer<BR><BR>Dr. Krank is leaving. Talk to Zibell the Wanderer again.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_ZIBELL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_UBZ_V_KRANK2@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Confront Dr. Krank",
+  "Description": "Confront Dr. Krank<BR><BR>Zibell was not the first to find the device. Go back to Dr. Krank and show him the analyzer: he can't refuse now.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UBZ_NPC_KRANK@@",
+   "SpecItem": "@@Q_UBZ_ITEM_ANALYZER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_UBZ_V_BAZZIT@@",
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_CLUMP@@"
+  }
+ },
+ {
+  "Hash": "@@Q_UBZ_V_BAZZIT@@",
+  "Name": "Uncle Bazzit",
+  "Title": "Return to Uncle Bazzit",
+  "Description": "Return to Uncle Bazzit<BR><BR>Tell Uncle Bazzit what Dr. Krank said.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_UBZ_R_BELT@@"
+  }
+ }
+]

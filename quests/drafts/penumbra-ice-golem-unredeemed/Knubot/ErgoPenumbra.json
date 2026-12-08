@@ -1,0 +1,331 @@
+{
+ "Npcs": [
+  "@@Q_IGU_NPC_ERGO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_IGU_ERGO@@,@@Q_IGR_ERGO@@"
+   ],
+   "Say": "molar"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "A molar of the Great Ice Golem, and my Rimy ring.",
+   "If": [
+    "HasAnyQuest @@Q_IGU_ERGO@@,@@Q_IGR_ERGO@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Ergo watches the ice.{/emote}You are not ready to cross. Not yet."
+  },
+  "molar": {
+   "Text": "You woke the Golem, and it left you something. Show me, with the ring you wear.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "One molar, and one Rimy ring. Nothing else."
+  },
+  "ring_artillery_igu": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_ARTILLERY@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGU_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_ARTILLERY@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_control_igu": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_CONTROL@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGU_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_CONTROL@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_extermination_igu": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_EXTERMINATION@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGU_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_EXTERMINATION@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_infantry_igu": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_INFANTRY@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGU_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_INFANTRY@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_support_igu": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_SUPPORT@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGU_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_SUPPORT@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_artillery_igr": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_ARTILLERY@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGR_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_ARTILLERY@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_control_igr": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_CONTROL@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGR_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_CONTROL@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_extermination_igr": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_EXTERMINATION@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGR_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_EXTERMINATION@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_infantry_igr": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_INFANTRY@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGR_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_INFANTRY@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "ring_support_igr": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_RIMY_SUPPORT@@ 1}",
+    "{take @@Q_IGU_ITEM_MOLAR@@ 1}",
+    "{completequest @@Q_IGR_ERGO@@}",
+    "{spawn @@Q_IGU_ITEM_SANGUINE_SUPPORT@@ 1}",
+    "{emote}Ergo grinds the molar against the ring. The frost on it turns red.{/emote}",
+    "{delay 2}Sanguine. Inferno will know you now."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make room, then show me again."
+  }
+ },
+ "Trades": {
+  "ring_artillery_igu": {
+   "If": [
+    "HasQuest @@Q_IGU_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_ARTILLERY@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_artillery_igu"
+  },
+  "ring_control_igu": {
+   "If": [
+    "HasQuest @@Q_IGU_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_CONTROL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_control_igu"
+  },
+  "ring_extermination_igu": {
+   "If": [
+    "HasQuest @@Q_IGU_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_EXTERMINATION@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_extermination_igu"
+  },
+  "ring_infantry_igu": {
+   "If": [
+    "HasQuest @@Q_IGU_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_INFANTRY@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_infantry_igu"
+  },
+  "ring_support_igu": {
+   "If": [
+    "HasQuest @@Q_IGU_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_SUPPORT@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_support_igu"
+  },
+  "ring_artillery_igr": {
+   "If": [
+    "HasQuest @@Q_IGR_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_ARTILLERY@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_artillery_igr"
+  },
+  "ring_control_igr": {
+   "If": [
+    "HasQuest @@Q_IGR_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_CONTROL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_control_igr"
+  },
+  "ring_extermination_igr": {
+   "If": [
+    "HasQuest @@Q_IGR_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_EXTERMINATION@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_extermination_igr"
+  },
+  "ring_infantry_igr": {
+   "If": [
+    "HasQuest @@Q_IGR_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_INFANTRY@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_infantry_igr"
+  },
+  "ring_support_igr": {
+   "If": [
+    "HasQuest @@Q_IGR_ERGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_RIMY_SUPPORT@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGU_ITEM_MOLAR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_support_igr"
+  }
+ },
+ "TradeRefused": "refused"
+}

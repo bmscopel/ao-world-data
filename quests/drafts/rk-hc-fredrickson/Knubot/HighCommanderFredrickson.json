@@ -1,0 +1,153 @@
+{
+ "Npcs": [
+  "@@Q_HCR_NPC_FREDRICKSON@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCR_HEAD@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_HCR_HEAD@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_HCR_HEAD@@ expired"
+   ],
+   "Say": "expired"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "what_job": {
+   "Text": "Do you have orders for me, Commander?",
+   "Goto": "job"
+  },
+  "accept": {
+   "Text": "I'll bring you his head.",
+   "If": [
+    "!HasQuest @@Q_HCR_HEAD@@",
+    "!quest @@Q_HCR_HEAD@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  },
+  "hand_in": {
+   "Text": "Kaehler's head, on a platter, as ordered.",
+   "If": [
+    "HasQuest @@Q_HCR_HEAD@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}Fredrickson's guards close in.{/emote}You have five seconds to explain yourself. Or just leave."
+  },
+  "hello": {
+   "Text": [
+    "{emote}The commander is studying a map of Avalon.{/emote}",
+    "You. Are you as good as they say?"
+   ],
+   "Replies": [
+    "what_job",
+    "decline"
+   ]
+  },
+  "expired": {
+   "Text": "Kaehler still breathes, and your time ran out. Do you want another try?",
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": [
+    "Omni-Pol is massing for a strike on this tower, and we are short of hands. Better to hit them first.",
+    "{delay 2}Their General Kaehler Jr. sits in the Secondary Omni-Tek Base in Avalon. He is the man who killed my sister.",
+    "{delay 2}I want his head. Their Supply Master Eel keeps a silver platter there; serve it to me on that. You have nine hours. Take a team; that base has teeth."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_HCR_HEAD@@}",
+    "Nine hours. Don't come back empty-handed."
+   ]
+  },
+  "later": {
+   "Text": "Then stay out of my way."
+  },
+  "busy": {
+   "Text": "Well? Where is my head?",
+   "Replies": [
+    "hand_in",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "I said on a silver platter. Nothing else will do."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_HCR_HEAD@@}",
+    "{emote}Fredrickson smiles for the first time.{/emote}",
+    "{delay 2}Kaehler Jr. Magnificent. Take this armour; you have earned the Sentinels' best."
+   ]
+  },
+  "all_done": {
+   "Text": "Kaehler's head still decorates my office. Thank you again, soldier."
+  }
+ },
+ "Trades": {
+  "head": {
+   "If": [
+    "HasQuest @@Q_HCR_HEAD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCR_ITEM_HEAD_PLATTER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

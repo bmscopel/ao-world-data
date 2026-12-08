@@ -1,0 +1,324 @@
+[
+ {
+  "Hash": "@@Q_SER_HELMET_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill Abmouth Supremus",
+  "Description": "Kill Abmouth Supremus<BR><BR>Toof the Short on the central platform in ICC will have a Serpentine Sneaking Helmet made for you if you prove yourself against Abmouth Supremus in the Condemned Subway. The Subway is entered from ICC HQ (Andromeda 3302.7x838.4); you cannot enter it after level 25.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_HELMET@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_HELMET_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_HELMET_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Toof the Short",
+  "Description": "Return to Toof the Short<BR><BR>You killed Abmouth Supremus. Go back to Toof the Short on the central platform in ICC for your Serpentine Sneaking Helmet.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_HELMET@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SER_SLEEVES_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill Aztur the Immortal",
+  "Description": "Kill Aztur the Immortal<BR><BR>Toof the Short on the central platform in ICC will have a Serpentine Sneaking Sleeves made for you if you prove yourself against Aztur the Immortal in the Temple of Three Winds. The temple is in Greater Tir County at 1803.6x2695.5; it is closed above level 60.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_SLEEVES@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_SLEEVES_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_SLEEVES_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Toof the Short",
+  "Description": "Return to Toof the Short<BR><BR>You killed Aztur the Immortal. Go back to Toof the Short on the central platform in ICC for your Serpentine Sneaking Sleeves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_SLEEVES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SER_BOOTS_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill T.I.M.",
+  "Description": "Kill T.I.M.<BR><BR>Anthix the Brave on the central platform in ICC will have a Serpentine Sneaking Boots made for you if you prove yourself against T.I.M. in the Biomare (Foremans). The Foreman's Office is on The Longest Road.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_BOOTS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_BOOTS_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_BOOTS_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Anthix the Brave",
+  "Description": "Return to Anthix the Brave<BR><BR>You killed T.I.M.. Go back to Anthix the Brave on the central platform in ICC for your Serpentine Sneaking Boots.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_BOOTS@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SER_LEGWEAR_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill Cerubin the Rejected",
+  "Description": "Kill Cerubin the Rejected<BR><BR>Anthix the Brave on the central platform in ICC will have a Serpentine Sneaking Legwear made for you if you prove yourself against Cerubin the Rejected in the Crypt of Home. The crypt entrance is in Broken Shores at 355x2215, north-west of the City of Home; it is closed above level 110.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_LEGWEAR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_LEGWEAR_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_LEGWEAR_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Anthix the Brave",
+  "Description": "Return to Anthix the Brave<BR><BR>You killed Cerubin the Rejected. Go back to Anthix the Brave on the central platform in ICC for your Serpentine Sneaking Legwear.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_LEGWEAR@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SER_SUIT_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill Hezak the Immortal",
+  "Description": "Kill Hezak the Immortal<BR><BR>Fiona the Wise on the central platform in ICC will have a Serpentine Sneaking Suit made for you if you prove yourself against Hezak the Immortal in the Inner Sanctum. The portal is in Greater Tir County at 1803.6x2695.5, outside the Temple of Three Winds; Hezak waits on the third floor. Bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_SUIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_SUIT_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_SUIT_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Fiona the Wise",
+  "Description": "Return to Fiona the Wise<BR><BR>You killed Hezak the Immortal. Go back to Fiona the Wise on the central platform in ICC for your Serpentine Sneaking Suit.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_SUIT@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SER_GLOVES_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill the Den Mantis Queen",
+  "Description": "Kill the Den Mantis Queen<BR><BR>Fiona the Wise on the central platform in ICC will have a Serpentine Sneaking Gloves made for you if you prove yourself against the Den Mantis Queen in the Mantis and Smuggler's Den. The den is entered in Southern Fouls Hills at 1740x880, or through the door in Borealis at 720x702.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_GLOVES@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_GLOVES_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_GLOVES_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Fiona the Wise",
+  "Description": "Return to Fiona the Wise<BR><BR>You killed the Den Mantis Queen. Go back to Fiona the Wise on the central platform in ICC for your Serpentine Sneaking Gloves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_GLOVES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SER_SHOULDER_KILL@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Kill Ian Warr",
+  "Description": "Kill Ian Warr<BR><BR>Fiona the Wise on the central platform in ICC will have a Serpentine Sneaking Shoulderplate made for you if you prove yourself against Ian Warr with the Mercenaries at the Primus camp in Eastern Fouls Plains. The Mercenaries come after you hand Otacustes the letter. Bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SER_MOB_SHOULDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SER_SHOULDER_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SER_SHOULDER_RETURN@@",
+  "Name": "Serpentine Sneaking Armor",
+  "Title": "Return to Fiona the Wise",
+  "Description": "Return to Fiona the Wise<BR><BR>You killed Ian Warr. Go back to Fiona the Wise on the central platform in ICC for your Serpentine Sneaking Shoulderplate.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SER_R_SHOULDER@@"
+  }
+ }
+]

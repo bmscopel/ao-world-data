@@ -1,0 +1,182 @@
+{
+ "@@Q_CAL_PARTS@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_TRIAL@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_BOSS@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_RING@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_SKIP@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_MARK@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_TOOTH@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_RING@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ITEM_MARK@@": {
+  "kind": "item",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ITEM_TOOTH@@": {
+  "kind": "item",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_CHALLENGER@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_PF_TRIAL@@": {
+  "kind": "other",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ENTRANCE_TRIAL@@": {
+  "kind": "other",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_HEART@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_HEART@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ITEM_HEART@@": {
+  "kind": "item",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_MORTIIG_LOST@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_MORTIIG_NOWHERE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_MORTIIG_ANOTHER@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_MORTIIG_HEALTHY@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_MORTIIG_FRAGILE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_VIBRISSA@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_VIBRISSA@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ITEM_VIBRISSA@@": {
+  "kind": "item",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_EREMITE_LOST@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_EREMITE_NOWHERE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_EREMITE_ANOTHER@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_EREMITE_HEALTHY@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_EREMITE_FRAGILE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_SPINE@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_SPINE@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ITEM_SPINE@@": {
+  "kind": "item",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_HIATHLIN_LOST@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_HIATHLIN_NOWHERE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_HIATHLIN_ANOTHER@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_HIATHLIN_HEALTHY@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_HIATHLIN_FRAGILE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_WING@@": {
+  "kind": "quest",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_R_WING@@": {
+  "kind": "reward",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_ITEM_WING@@": {
+  "kind": "item",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_IMP_LOST@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_IMP_NOWHERE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_IMP_ANOTHER@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_IMP_HEALTHY@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ },
+ "@@Q_CAL_MOB_IMP_FRAGILE@@": {
+  "kind": "mob",
+  "quest": "elysium-caliginous-ring"
+ }
+}

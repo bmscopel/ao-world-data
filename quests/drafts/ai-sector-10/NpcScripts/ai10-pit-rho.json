@@ -1,0 +1,61 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai10-pit-rho",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": 600000,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "keep"
+     }
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "keep"
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    15000,
+    25000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI10_MOB_RHO_ADD@@",
+      "Offset": [
+       0,
+       0,
+       -10
+      ],
+      "Count": 2,
+      "Radius": 4,
+      "JoinFight": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI10_MOB_RHO_BOSS@@"
+  }
+ ]
+}

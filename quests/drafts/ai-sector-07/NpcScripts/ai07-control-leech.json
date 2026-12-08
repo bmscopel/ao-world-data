@@ -1,0 +1,52 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-control-leech",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    12000,
+    20000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Random": [
+      [
+       {
+        "CastNano": {
+         "Nano": 288048,
+         "Target": "RandomHostile",
+         "NoNanoCost": true
+        }
+       }
+      ],
+      [
+       {
+        "CastNano": {
+         "Nano": 288049,
+         "Target": "Target",
+         "NoNanoCost": true
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_CONTROL_LEECH@@"
+  }
+ ]
+}

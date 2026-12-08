@@ -1,0 +1,796 @@
+[
+ {
+  "Hash": "@@Q_SU_SALINA_KILL@@",
+  "Name": "Salina Florenta: Predator Blood Samples",
+  "Title": "Kill 6 Predator Strikers",
+  "Description": "Kill 6 Predator Strikers<BR><BR>Salina Florenta needs six Predator Blood Samples. Each Predator Striker you kill gives one. The Strikers roam west of the Nascence Frontier path.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@MOB_SU_PREDATOR_STRIKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_SALINA_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_SALINA_RETURN@@",
+  "Name": "Return to Salina Florenta",
+  "Title": "Return to Salina Florenta",
+  "Description": "Return to Salina Florenta<BR><BR>You did what Salina Florenta asked. Go back and tell her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 1000,
+   "Xp": 10000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_LIBBIE_KILL@@",
+  "Name": "Libbie Hynan: Weavers of Malice",
+  "Title": "Kill 7 Weavers of Malice",
+  "Description": "Kill 7 Weavers of Malice<BR><BR>Libbie Hynan wants seven Weavers of Malice dead. They roam west of the Nascence Frontier path, near the Predator Strikers.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 7,
+   "Npc": "@@MOB_SU_WEAVER_OF_MALICE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_LIBBIE_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_LIBBIE_RETURN@@",
+  "Name": "Return to Libbie Hynan",
+  "Title": "Return to Libbie Hynan",
+  "Description": "Return to Libbie Hynan<BR><BR>You did what Libbie Hynan asked. Go back and tell her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 1000,
+   "Xp": 10000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_HATCH@@",
+  "Name": "Seeker Aban Kald-Nuir: Spinetooth Hatchlings",
+  "Title": "Kill 10 Spinetooth Hatchlings",
+  "Description": "Kill 10 Spinetooth Hatchlings<BR><BR>Seeker Aban Kald-Nuir wants 10 Spinetooth Hatchlings killed first. They are the Nascence Swamp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@MOB_SU_SPINETOOTH_HATCHLING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_MALAH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_MALAH@@",
+  "Name": "Seeker Aban Kald-Nuir: Malah-Anas",
+  "Title": "Kill 10 Malah-Anas",
+  "Description": "Kill 10 Malah-Anas<BR><BR>Now kill 10 Malah-Anas, found at the Core.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@MOB_SU_MALAH_ANA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_GLOVES_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_GLOVES_RETURN@@",
+  "Name": "Return to Seeker Aban Kald-Nuir",
+  "Title": "Return to Seeker Aban Kald-Nuir",
+  "Description": "Return to Seeker Aban Kald-Nuir<BR><BR>Both hunts are done. Go back to Seeker Aban Kald-Nuir at Silence, Nascence Swamp, 1865x695.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_ABAN_GLOVES@@",
+   "Credits": 2000,
+   "Xp": 15000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C1_KILL@@",
+  "Name": "The Mariner's Father, chapter 1: Craig-Ors",
+  "Title": "Kill 5 Craig-Ors",
+  "Description": "Kill 5 Craig-Ors<BR><BR>Seeker Aban Kald-Nuir sent you to the Thrak camp in Brawl, Nascence Wilds. Kill 5 Craig-Ors near 211.7x1023.3.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_SU_CRAIG_OR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C1_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C1_NAMED@@",
+  "Name": "The Mariner's Father, chapter 1: Follower Gulu-Mav Thrak",
+  "Title": "Kill Follower Gulu-Mav Thrak",
+  "Description": "Kill Follower Gulu-Mav Thrak<BR><BR>Now kill Follower Gulu-Mav Thrak, at 211.7x1023.3 in Brawl, Nascence Wilds.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_GULU_MAV_THRAK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C1_RETURN@@",
+  "Name": "The Mariner's Father, chapter 1: return",
+  "Title": "Return to Seeker Aban Kald-Nuir",
+  "Description": "Return to Seeker Aban Kald-Nuir<BR><BR>Go back to Seeker Aban Kald-Nuir for chapter 1 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_ABAN_C1@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C2_KILL@@",
+  "Name": "The Mariner's Father, chapter 2: Calan-Curs",
+  "Title": "Kill 5 Calan-Curs",
+  "Description": "Kill 5 Calan-Curs<BR><BR>Seeker Aban Kald-Nuir sent you to the Thrak camp in Brawl, Nascence Wilds. Kill 5 Calan-Curs near 204.2x832.8.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_SU_CALAN_CUR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C2_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C2_NAMED@@",
+  "Name": "The Mariner's Father, chapter 2: Fortuitous Chi Chi Thrak",
+  "Title": "Kill Fortuitous Chi Chi Thrak",
+  "Description": "Kill Fortuitous Chi Chi Thrak<BR><BR>Now kill Fortuitous Chi Chi Thrak, at 204.2x832.8 in Brawl, Nascence Wilds.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_CHI_CHI_THRAK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C2_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C2_RETURN@@",
+  "Name": "The Mariner's Father, chapter 2: return",
+  "Title": "Return to Seeker Aban Kald-Nuir",
+  "Description": "Return to Seeker Aban Kald-Nuir<BR><BR>Go back to Seeker Aban Kald-Nuir for chapter 2 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_ABAN_C2@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C3_KILL@@",
+  "Name": "The Mariner's Father, chapter 3: San-Lens",
+  "Title": "Kill 5 San-Lens",
+  "Description": "Kill 5 San-Lens<BR><BR>Seeker Aban Kald-Nuir sent you to the Thrak camp in Brawl, Nascence Wilds. Kill 5 San-Lens near 276.5x827.9.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_SU_SAN_LEN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C3_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C3_NAMED@@",
+  "Name": "The Mariner's Father, chapter 3: Fortuitous Oma-Yutt Thrak",
+  "Title": "Kill Fortuitous Oma-Yutt Thrak",
+  "Description": "Kill Fortuitous Oma-Yutt Thrak<BR><BR>Now kill Fortuitous Oma-Yutt Thrak, at 276.5x827.9 in Brawl, Nascence Wilds.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_OMA_YUTT_THRAK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C3_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C3_RETURN@@",
+  "Name": "The Mariner's Father, chapter 3: return",
+  "Title": "Return to Seeker Aban Kald-Nuir",
+  "Description": "Return to Seeker Aban Kald-Nuir<BR><BR>Go back to Seeker Aban Kald-Nuir for chapter 3 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_ABAN_C3@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C4_KILL@@",
+  "Name": "The Mariner's Father, chapter 4: Barad-Ors",
+  "Title": "Kill 3 Barad-Ors",
+  "Description": "Kill 3 Barad-Ors<BR><BR>Seeker Aban Kald-Nuir sent you to the Thrak camp in Brawl, Nascence Wilds. Kill 3 Barad-Ors near 88.2x868.2.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_SU_BARAD_OR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C4_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C4_NAMED@@",
+  "Name": "The Mariner's Father, chapter 4: Hypnagogic Man-Dom Thrak",
+  "Title": "Kill Hypnagogic Man-Dom Thrak",
+  "Description": "Kill Hypnagogic Man-Dom Thrak<BR><BR>Now kill Hypnagogic Man-Dom Thrak, at 88.2x868.2 in Brawl, Nascence Wilds.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_MAN_DOM_THRAK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_ABAN_C4_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_ABAN_C4_RETURN@@",
+  "Name": "The Mariner's Father, chapter 4: return",
+  "Title": "Return to Seeker Aban Kald-Nuir",
+  "Description": "Return to Seeker Aban Kald-Nuir<BR><BR>Go back to Seeker Aban Kald-Nuir for chapter 4 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_ABAN_C4@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_CRIPPLER@@",
+  "Name": "Avatar Urga-Pi Thrak: Cripplers of Growth",
+  "Title": "Kill 10 Cripplers of Growth",
+  "Description": "Kill 10 Cripplers of Growth<BR><BR>Avatar Urga-Pi Thrak wants 10 Cripplers of Growth killed first. They are in the Nascence Wilds and Crippler Cave.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@MOB_SU_CRIPPLER_OF_GROWTH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_CROAKER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_CROAKER@@",
+  "Name": "Avatar Urga-Pi Thrak: Croakers of Night",
+  "Title": "Kill 10 Croakers of Night",
+  "Description": "Kill 10 Croakers of Night<BR><BR>Now kill 10 Croakers of Night, found toward Two Mountains.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@MOB_SU_CROAKER_OF_NIGHT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_GLOVES_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_GLOVES_RETURN@@",
+  "Name": "Return to Avatar Urga-Pi Thrak",
+  "Title": "Return to Avatar Urga-Pi Thrak",
+  "Description": "Return to Avatar Urga-Pi Thrak<BR><BR>Both hunts are done. Go back to Avatar Urga-Pi Thrak at Brawl, Nascence Wilds, 165x1060.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_THRAK_GLOVES@@",
+   "Credits": 2000,
+   "Xp": 15000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C1_KILL@@",
+  "Name": "The Mariner's Father, chapter 1: Len-Dosas",
+  "Title": "Kill 5 Len-Dosas",
+  "Description": "Kill 5 Len-Dosas<BR><BR>Avatar Urga-Pi Thrak sent you to the Aban camp in Silence, Nascence Swamp. Kill 5 Len-Dosas near 1835.4x699.2.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_SU_LEN_DOSA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C1_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C1_NAMED@@",
+  "Name": "The Mariner's Father, chapter 1: Watcher Aban Wei-Nuir",
+  "Title": "Kill Watcher Aban Wei-Nuir",
+  "Description": "Kill Watcher Aban Wei-Nuir<BR><BR>Now kill Watcher Aban Wei-Nuir, at 1835.4x699.2 in Silence, Nascence Swamp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_WEI_NUIR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C1_RETURN@@",
+  "Name": "The Mariner's Father, chapter 1: return",
+  "Title": "Return to Avatar Urga-Pi Thrak",
+  "Description": "Return to Avatar Urga-Pi Thrak<BR><BR>Go back to Avatar Urga-Pi Thrak for chapter 1 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_THRAK_C1@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C2_KILL@@",
+  "Name": "The Mariner's Father, chapter 2: Cur-Beats",
+  "Title": "Kill 5 Cur-Beats",
+  "Description": "Kill 5 Cur-Beats<BR><BR>Avatar Urga-Pi Thrak sent you to the Aban camp in Silence, Nascence Swamp. Kill 5 Cur-Beats near 1888.3x692.3.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_SU_CUR_BEAT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C2_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C2_NAMED@@",
+  "Name": "The Mariner's Father, chapter 2: Devoted Aban Path-Duna",
+  "Title": "Kill Devoted Aban Path-Duna",
+  "Description": "Kill Devoted Aban Path-Duna<BR><BR>Now kill Devoted Aban Path-Duna, at 1888.3x692.3 in Silence, Nascence Swamp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_PATH_DUNA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C2_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C2_RETURN@@",
+  "Name": "The Mariner's Father, chapter 2: return",
+  "Title": "Return to Avatar Urga-Pi Thrak",
+  "Description": "Return to Avatar Urga-Pi Thrak<BR><BR>Go back to Avatar Urga-Pi Thrak for chapter 2 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_THRAK_C2@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C3_KILL@@",
+  "Name": "The Mariner's Father, chapter 3: Or-Forants",
+  "Title": "Kill 5 Or-Forants",
+  "Description": "Kill 5 Or-Forants<BR><BR>Avatar Urga-Pi Thrak sent you to the Aban camp in Silence, Nascence Swamp. Kill 5 Or-Forants near 1829.2x700.0.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_SU_OR_FORANT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C3_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C3_NAMED@@",
+  "Name": "The Mariner's Father, chapter 3: Sipius Aban Lux-Nuir",
+  "Title": "Kill Sipius Aban Lux-Nuir",
+  "Description": "Kill Sipius Aban Lux-Nuir<BR><BR>Now kill Sipius Aban Lux-Nuir, at 1829.2x700.0 in Silence, Nascence Swamp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_LUX_NUIR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C3_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C3_RETURN@@",
+  "Name": "The Mariner's Father, chapter 3: return",
+  "Title": "Return to Avatar Urga-Pi Thrak",
+  "Description": "Return to Avatar Urga-Pi Thrak<BR><BR>Go back to Avatar Urga-Pi Thrak for chapter 3 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_THRAK_C3@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C4_KILL@@",
+  "Name": "The Mariner's Father, chapter 4: Or-Jerads",
+  "Title": "Kill 3 Or-Jerads",
+  "Description": "Kill 3 Or-Jerads<BR><BR>Avatar Urga-Pi Thrak sent you to the Aban camp in Silence, Nascence Swamp. Kill 3 Or-Jerads near 1891.8x685.9.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_SU_OR_JERAD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C4_NAMED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C4_NAMED@@",
+  "Name": "The Mariner's Father, chapter 4: Diviner Aban Home-Ocra",
+  "Title": "Kill Diviner Aban Home-Ocra",
+  "Description": "Kill Diviner Aban Home-Ocra<BR><BR>Now kill Diviner Aban Home-Ocra, at 1891.8x685.9 in Silence, Nascence Swamp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_SU_HOME_OCRA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SU_THRAK_C4_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SU_THRAK_C4_RETURN@@",
+  "Name": "The Mariner's Father, chapter 4: return",
+  "Title": "Return to Avatar Urga-Pi Thrak",
+  "Description": "Return to Avatar Urga-Pi Thrak<BR><BR>Go back to Avatar Urga-Pi Thrak for chapter 4 of The Mariner's Father.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_SU_THRAK_C4@@",
+   "Credits": 1000,
+   "Xp": 8000
+  }
+ }
+]

@@ -1,0 +1,426 @@
+{
+ "Npc": "Hypnagogic Xum-Ixi Shere",
+ "Nodes": {
+  "n0": "{emote}Xum-Ixi ignores your attempts to converse.{/emote}",
+  "n1": "{emote}Still not completely convinced you are worth the time nor effort, he reluctantly replies.{/emote}\nYes. You should be.",
+  "n2": "That depends.\n\\nWho are you?",
+  "n3": "Is that so?\n{emote}Xum-Ixi ignores you.{/emote}",
+  "n4": "Who sent you?",
+  "n5": "This is the way of the Gifted.\n\\nYou need the approval of the one versed in the past.\n\\nGo ahead then, {name}.\n\\nSpeak your mind. I will listen.",
+  "n6": "Return when you are ready to pay attention.\n{emote}Xum-Ixi ignores you.{/emote}",
+  "n7": "Don't we all?\n{emote}Xum-Ixi ignores you.{/emote}",
+  "n8": "Time is not of essence.\n\\nIt is an illusion created by the feebleminded.\n\\nShere is infinite, correct? Then why would we need to keep track of what has passed and what has yet to come?",
+  "n9": "Please continue.",
+  "n10": "For what?",
+  "n11": "Excellent.\n\\nShere has shared with us a fraction of His wisdom. We must never let His word go to waste.\n\\n{name}, follower of Shere, you have my approval.\n{emote}Xum-Ixi glances at your hand - the one holding the letter.{/emote}\n{emote}He returns the letter.{/emote}\n\\nObey the word of Shere.\n\\nAnd all your needs will be fulfilled."
+ },
+ "Edges": {
+  "n0": {
+   "I apologize for disturbing you, Xum-Ixi.": "n1"
+  },
+  "n1": {
+   "May I speak with you?": "n2",
+   "I have some questions, Xum-Ixi.": "n7"
+  },
+  "n2": {
+   "I was sent here by Nar to give you this letter.": "n3",
+   "I am {name}.": "n4"
+  },
+  "n4": {
+   "Prophet Nar Shere sent me.": "n5"
+  },
+  "n5": {
+   "Uhmm...": "n3",
+   "Speak my mind?.": "n6",
+   "You know what I need, why are we wasting time?": "n8"
+  },
+  "n8": {
+   "There is still a need to learn from the past...": "n9"
+  },
+  "n9": {
+   "...to make sure we do not fail in our search...": "n10"
+  },
+  "n10": {
+   "Divinity.": "n11"
+  }
+ },
+ "Starts": {
+  "n0": 5
+ },
+ "Conversations": [
+  {
+   "Npc": "Hypnagogic Xum-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414171,
+   "Playfield": "North of Elysium",
+   "Started": 1796173431316,
+   "LastLine": 1796173442403,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores your attempts to converse."
+    },
+    {
+     "Kind": 2,
+     "Text": "I apologize for disturbing you, Xum-Ixi."
+    },
+    {
+     "Kind": 1,
+     "Text": "Still not completely convinced you are worth the time nor effort, he reluctantly replies."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes. You should be."
+    },
+    {
+     "Kind": 2,
+     "Text": "May I speak with you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "That depends.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWho are you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I was sent here by Nar to give you this letter."
+    },
+    {
+     "Kind": 0,
+     "Text": "Is that so?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores you."
+    }
+   ]
+  },
+  {
+   "Npc": "Hypnagogic Xum-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414171,
+   "Playfield": "North of Elysium",
+   "Started": 1796173446318,
+   "LastLine": 1796173473213,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores your attempts to converse."
+    },
+    {
+     "Kind": 2,
+     "Text": "I apologize for disturbing you, Xum-Ixi."
+    },
+    {
+     "Kind": 1,
+     "Text": "Still not completely convinced you are worth the time nor effort, he reluctantly replies."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes. You should be."
+    },
+    {
+     "Kind": 2,
+     "Text": "May I speak with you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "That depends.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWho are you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am {name}."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who sent you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Prophet Nar Shere sent me."
+    },
+    {
+     "Kind": 0,
+     "Text": "This is the way of the Gifted.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou need the approval of the one versed in the past.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGo ahead then, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSpeak your mind. I will listen."
+    },
+    {
+     "Kind": 2,
+     "Text": "Uhmm..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Is that so?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores you."
+    }
+   ]
+  },
+  {
+   "Npc": "Hypnagogic Xum-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414171,
+   "Playfield": "North of Elysium",
+   "Started": 1796173475458,
+   "LastLine": 1796173493305,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores your attempts to converse."
+    },
+    {
+     "Kind": 2,
+     "Text": "I apologize for disturbing you, Xum-Ixi."
+    },
+    {
+     "Kind": 1,
+     "Text": "Still not completely convinced you are worth the time nor effort, he reluctantly replies."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes. You should be."
+    },
+    {
+     "Kind": 2,
+     "Text": "May I speak with you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "That depends.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWho are you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am {name}."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who sent you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Prophet Nar Shere sent me."
+    },
+    {
+     "Kind": 0,
+     "Text": "This is the way of the Gifted.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou need the approval of the one versed in the past.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGo ahead then, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSpeak your mind. I will listen."
+    },
+    {
+     "Kind": 2,
+     "Text": "Speak my mind?."
+    },
+    {
+     "Kind": 0,
+     "Text": "Return when you are ready to pay attention.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores you."
+    }
+   ]
+  },
+  {
+   "Npc": "Hypnagogic Xum-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414171,
+   "Playfield": "North of Elysium",
+   "Started": 1796173495215,
+   "LastLine": 1796173501022,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores your attempts to converse."
+    },
+    {
+     "Kind": 2,
+     "Text": "I apologize for disturbing you, Xum-Ixi."
+    },
+    {
+     "Kind": 1,
+     "Text": "Still not completely convinced you are worth the time nor effort, he reluctantly replies."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes. You should be."
+    },
+    {
+     "Kind": 2,
+     "Text": "I have some questions, Xum-Ixi."
+    },
+    {
+     "Kind": 0,
+     "Text": "Don't we all?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores you."
+    }
+   ]
+  },
+  {
+   "Npc": "Hypnagogic Xum-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414171,
+   "Playfield": "North of Elysium",
+   "Started": 1796173502932,
+   "LastLine": 1796173541983,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi ignores your attempts to converse."
+    },
+    {
+     "Kind": 2,
+     "Text": "I apologize for disturbing you, Xum-Ixi."
+    },
+    {
+     "Kind": 1,
+     "Text": "Still not completely convinced you are worth the time nor effort, he reluctantly replies."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes. You should be."
+    },
+    {
+     "Kind": 2,
+     "Text": "May I speak with you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "That depends.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWho are you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am {name}."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who sent you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Prophet Nar Shere sent me."
+    },
+    {
+     "Kind": 0,
+     "Text": "This is the way of the Gifted.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou need the approval of the one versed in the past.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGo ahead then, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSpeak your mind. I will listen."
+    },
+    {
+     "Kind": 2,
+     "Text": "You know what I need, why are we wasting time?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Time is not of essence.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt is an illusion created by the feebleminded.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShere is infinite, correct? Then why would we need to keep track of what has passed and what has yet to come?"
+    },
+    {
+     "Kind": 2,
+     "Text": "There is still a need to learn from the past..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Please continue."
+    },
+    {
+     "Kind": 2,
+     "Text": "...to make sure we do not fail in our search..."
+    },
+    {
+     "Kind": 0,
+     "Text": "For what?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Divinity."
+    },
+    {
+     "Kind": 0,
+     "Text": "Excellent. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShere has shared with us a fraction of His wisdom. We must never let His word go to waste.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n{name}, follower of Shere, you have my approval.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Xum-Ixi glances at your hand - the one holding the letter."
+    },
+    {
+     "Kind": 1,
+     "Text": "\n\nHe returns the letter."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nObey the word of Shere.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd all your needs will be fulfilled.\n"
+    }
+   ]
+  }
+ ]
+}

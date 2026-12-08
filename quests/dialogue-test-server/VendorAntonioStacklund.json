@@ -1,0 +1,239 @@
+{
+ "Npc": "Vendor Antonio Stacklund",
+ "Nodes": {
+  "n0": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?",
+  "n1": "A belt? Let me have a look at it then!\n\\n\n{emote}To give Antonio Stacklund the belt, click the Give Items button (the one with a hand holding a box), put the belt into the slot that appears, and confirm the trade by clicking the check (v) button.{/emote}\nOh, you have one of those new belts.\nWe call them Belt Component Platforms. They fit around your waist, but they're actually more like computers. People usually categorize them with devices like weapons rather than as a piece of clothing.\n\\nYou put them on and they allow you to equip NCU Memory Chips, which will increase the amount of beneficial nano formulae that you can have running on you at once.\nHere is your belt back! Come to think of it, I'll throw in an NCU Memory Chip for you as well! Oh, and this nano-compressed vehicle to make getting around a bit easier.\n\\n\\nI upgraded your belt to hold up to two memory chips, but your Computer Literacy skill needs to be from 20 to equip it.",
+  "n2": "I've been tinkering with a new piece of equipment.  It will take some of the things from around the port and adapt them.  You can buy them from my sale stock.\n\\n\n{emote}To shop - press the button below marked with the symbol of a Shopping Cart.  It will give you an overview of the current stock.{/emote}\n\\nEach weapon requires you to provide different materials for the Adaptation Factory.  I can give you an idea of what materials it needs for a specific weapon.  What type of weapon were you looking for?",
+  "n3": "First you equip the belt, then you equip the NCU Chip. As soon as you install the chip, you should see your nano capacity increase.\n{emote}To equip the belt, right click on it in your inventory window (Press I to open). It will then show up in your 'Wear' window. (CTRL+1 to open). When the belt is equipped, equip the NCU Chip by right clicking it. This will also show up in your 'Wear' window.{/emote}\n{emote}Your free and total numbers of NCU are listed in the bottom left corner of the screen.{/emote}\n{emote}You start with eight total NCU. When you install the chip you will see the maximum available NCU rise.{/emote}",
+  "n4": "Yes, of course!\\n\n{emote}Press the button below marked with the symbol of a Shopping Cart.  It will give you an overview of the current stock.{/emote}"
+ },
+ "Edges": {
+  "n0": {
+   "Brandon Thorn said I should see you regarding this belt.": "n1",
+   "What was that you said about your weapons?": "n2"
+  },
+  "n1": {
+   "How do I use it?": "n3"
+  },
+  "n3": {
+   "May I see what you are selling?": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 6
+ },
+ "Conversations": [
+  {
+   "Npc": "Vendor Antonio Stacklund",
+   "NpcType": 50000,
+   "NpcInstance": 1037354,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629159169,
+   "LastLine": 1795629178897,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Brandon Thorn said I should see you regarding this belt."
+    },
+    {
+     "Kind": 0,
+     "Text": "A belt? Let me have a look at it then!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "To give Antonio Stacklund the belt, click the Give Items button (the one with a hand holding a box), put the belt into the slot that appears, and confirm the trade by clicking the check (v) button."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOh, you have one of those new belts.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " We call them Belt Component Platforms. They fit around your waist, but they're actually more like computers. People usually categorize them with devices like weapons rather than as a piece of clothing.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou put them on and they allow you to equip NCU Memory Chips, which will increase the amount of beneficial nano formulae that you can have running on you at once.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Here is your belt back! Come to think of it, I'll throw in an NCU Memory Chip for you as well! Oh, and this nano-compressed vehicle to make getting around a bit easier. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\\nI upgraded your belt to hold up to two memory chips, but your Computer Literacy skill needs to be from 20 to equip it."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Vendor Antonio Stacklund",
+   "NpcType": 50000,
+   "NpcInstance": 1037354,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629303039,
+   "LastLine": 1795629309957,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?"
+    },
+    {
+     "Kind": 2,
+     "Text": "What was that you said about your weapons?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I've been tinkering with a new piece of equipment.  It will take some of the things from around the port and adapt them.  You can buy them from my sale stock.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "To shop - press the button below marked with the symbol of a Shopping Cart.  It will give you an overview of the current stock."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nEach weapon requires you to provide different materials for the Adaptation Factory.  I can give you an idea of what materials it needs for a specific weapon.  What type of weapon were you looking for?"
+    }
+   ]
+  },
+  {
+   "Npc": "Vendor Antonio Stacklund",
+   "NpcType": 50000,
+   "NpcInstance": 1097813,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795179804459,
+   "LastLine": 1795179825716,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Brandon Thorn said I should see you regarding this belt."
+    },
+    {
+     "Kind": 0,
+     "Text": "A belt? Let me have a look at it then!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "To give Antonio Stacklund the belt, click the Give Items button (the one with a hand holding a box), put the belt into the slot that appears, and confirm the trade by clicking the check (v) button."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOh, you have one of those new belts.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " We call them Belt Component Platforms. They fit around your waist, but they're actually more like computers. People usually categorize them with devices like weapons rather than as a piece of clothing.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou put them on and they allow you to equip NCU Memory Chips, which will increase the amount of beneficial nano formulae that you can have running on you at once.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Here is your belt back! Come to think of it, I'll throw in an NCU Memory Chip for you as well! Oh, and this nano-compressed vehicle to make getting around a bit easier. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\\nI upgraded your belt to hold up to two memory chips, but your Computer Literacy skill needs to be from 20 to equip it."
+    },
+    {
+     "Kind": 2,
+     "Text": "How do I use it?"
+    },
+    {
+     "Kind": 0,
+     "Text": "First you equip the belt, then you equip the NCU Chip. As soon as you install the chip, you should see your nano capacity increase.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "To equip the belt, right click on it in your inventory window (Press I to open). It will then show up in your 'Wear' window. (CTRL+1 to open). When the belt is equipped, equip the NCU Chip by right clicking it. This will also show up in your 'Wear' window."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nYour free and total numbers of NCU are listed in the bottom left corner of the screen."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nYou start with eight total NCU. When you install the chip you will see the maximum available NCU rise."
+    },
+    {
+     "Kind": 2,
+     "Text": "May I see what you are selling?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes, of course!\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Press the button below marked with the symbol of a Shopping Cart.  It will give you an overview of the current stock."
+    }
+   ]
+  },
+  {
+   "Npc": "Vendor Antonio Stacklund",
+   "NpcType": 50000,
+   "NpcInstance": 1097813,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795180002512,
+   "LastLine": 1795180002513,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?"
+    }
+   ]
+  },
+  {
+   "Npc": "Vendor Antonio Stacklund",
+   "NpcType": 50000,
+   "NpcInstance": 1097813,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795182317057,
+   "LastLine": 1795182317057,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?"
+    }
+   ]
+  },
+  {
+   "Npc": "Vendor Antonio Stacklund",
+   "NpcType": 50000,
+   "NpcInstance": 1097813,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184113306,
+   "LastLine": 1795184113307,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there my friend.  Perhaps I can interest you in some of my weapons, armor, or other wares?"
+    }
+   ]
+  }
+ ]
+}

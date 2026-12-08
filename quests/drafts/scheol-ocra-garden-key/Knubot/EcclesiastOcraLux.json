@@ -1,0 +1,339 @@
+{
+ "Npcs": [
+  "@@Q_OGK_NPC_OCRA_LUX@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "omni"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OGK_PATTERN@@"
+   ],
+   "Say": "pattern_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OGK_SIPIUS@@,@@Q_OGK_CRAFT@@,@@Q_OGK_EMPATH@@,@@Q_OGK_CLOTH@@"
+   ],
+   "Say": "go_garden"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_LUX_SHOW@@"
+   ],
+   "Say": "defiled_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_MACHINERY@@"
+   ],
+   "Say": "go_machinery"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_DEITY@@"
+   ],
+   "Say": "deity_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_EMPATH_BLESS@@"
+   ],
+   "Say": "go_empath_bless"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_ESSENCE@@"
+   ],
+   "Say": "essence_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_OSA_ESSENCE@@ done"
+   ],
+   "Say": "sanctuary_done"
+  },
+  {
+   "If": [
+    "quest @@Q_OGK_CLOTH@@ done"
+   ],
+   "Say": "garden_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_garden": {
+   "Text": "How does one enter Ocra's garden?",
+   "If": [
+    "!quest @@Q_OGK_PATTERN@@ done",
+    "!HasQuest @@Q_OGK_PATTERN@@"
+   ],
+   "Goto": "garden"
+  },
+  "accept": {
+   "Text": "I will bring you the pattern.",
+   "If": [
+    "!quest @@Q_OGK_PATTERN@@ done",
+    "!HasQuest @@Q_OGK_PATTERN@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "show_pattern": {
+   "Text": "I have the Empath's pattern.",
+   "If": [
+    "HasQuest @@Q_OGK_PATTERN@@"
+   ],
+   "Goto": "trade"
+  },
+  "show_defiled": {
+   "Text": "Miller is dead. He carried this.",
+   "If": [
+    "HasQuest @@Q_OSA_LUX_SHOW@@"
+   ],
+   "Goto": "trade"
+  },
+  "summon": {
+   "Text": "The machinery has seen the pattern. Call Ocra.",
+   "If": [
+    "HasQuest @@Q_OSA_DEITY@@",
+    "has @@Q_OSA_ITEM_DEFILED@@"
+   ],
+   "Goto": "summon"
+  },
+  "lost_defiled": {
+   "Text": "I lost the Defiled Pattern.",
+   "If": [
+    "HasAnyQuest @@Q_OSA_LUX_SHOW@@,@@Q_OSA_MACHINERY@@,@@Q_OSA_DEITY@@",
+    "!has @@Q_OSA_ITEM_DEFILED@@"
+   ],
+   "Goto": "reissue_defiled"
+  },
+  "lost_blessed": {
+   "Text": "I lost the Blessed Pattern.",
+   "If": [
+    "HasQuest @@Q_OSA_EMPATH_BLESS@@",
+    "!has @@Q_OSA_ITEM_BLESSED@@"
+   ],
+   "Goto": "reissue_blessed"
+  },
+  "lost_essence": {
+   "Text": "I lost the Essence of Patience.",
+   "If": [
+    "HasQuest @@Q_OSA_ESSENCE@@",
+    "!has @@Q_OSA_ITEM_ESSENCE@@"
+   ],
+   "Goto": "reissue_essence"
+  },
+  "give_essence": {
+   "Text": "The Empath gave me her patience.",
+   "If": [
+    "HasQuest @@Q_OSA_ESSENCE@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Ecclesiast lowers his hands.{/emote}",
+    "{delay 1}You climbed a long way. Ocra notices those who climb."
+   ],
+   "Replies": [
+    "ask_garden",
+    "decline"
+   ]
+  },
+  "omni": {
+   "Text": "{emote}The Ecclesiast turns his back on you.{/emote}You serve a company, not a goddess. Leave."
+  },
+  "garden": {
+   "Text": [
+    "A weary soul, Min-Ji Liu, is caught between the worlds. Her pattern was torn into four pieces, and the Unredeemed carry them.",
+    "{delay 2}Take the pieces from them and join them into one blueprint. Do not bind it in novictum yet. Bring it to me first."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_OGK_PATTERN@@}",
+    "Go. Bring me the whole pattern."
+   ]
+  },
+  "later": {
+   "Text": "Ocra is patient. So am I."
+  },
+  "pattern_expected": {
+   "Text": "Have you joined the four pieces of her pattern?",
+   "Replies": [
+    "show_pattern"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "pattern_seen": {
+   "Text": [
+    "{completequest @@Q_OGK_PATTERN@@}",
+    "{emote}The Ecclesiast traces the pattern and hands it back with an insignia.{/emote}",
+    "{delay 2}It is whole. Keep it as it is. Carry Ocra's insignia to the garden, south of the temple, and speak with Sipius Ocra Nuir-Cama. He will tell you what comes next."
+   ],
+   "Fail": "refused"
+  },
+  "go_garden": {
+   "Text": "Sipius Ocra Nuir-Cama waits in the garden. Do what he asks, in the order he asks it."
+  },
+  "garden_done": {
+   "Text": "You carry Ocra's key. Sipius may have more to ask of you."
+  },
+  "defiled_expected": {
+   "Text": "{emote}The Ecclesiast's eyes narrow.{/emote}Something dark clings to you.",
+   "Replies": [
+    "show_defiled",
+    "lost_defiled"
+   ]
+  },
+  "defiled_seen": {
+   "Text": [
+    "{completequest @@Q_OSA_LUX_SHOW@@}",
+    "{emote}He recoils from the pattern.{/emote}",
+    "{delay 2}Roch has fouled it. Before Ocra will touch it, the old machine must see it: the Small Part of Ancient Machinery, south of Ergo's cave in Lower Scheol. Hold the pattern to it, then return."
+   ],
+   "Fail": "refused"
+  },
+  "go_machinery": {
+   "Text": "The machine south of Ergo's cave must see the pattern first.",
+   "Replies": [
+    "lost_defiled"
+   ]
+  },
+  "deity_ready": {
+   "Text": "The machine has seen it. Are you ready to stand before Ocra?",
+   "Replies": [
+    "summon",
+    "lost_defiled"
+   ]
+  },
+  "summon": {
+   "Text": [
+    "{emote}The Ecclesiast raises his arms and begins to chant.{/emote}{npcevent 1}",
+    "{delay 3}Give her the pattern. If she does not come, ask me again in a moment."
+   ]
+  },
+  "essence_expected": {
+   "Text": "Min-Ji Liu has found her rest?",
+   "Replies": [
+    "give_essence",
+    "lost_essence"
+   ]
+  },
+  "essence_taken": {
+   "Text": [
+    "{take @@Q_OSA_ITEM_ESSENCE@@ 1}{completequest @@Q_OSA_ESSENCE@@}",
+    "{emote}The Ecclesiast closes his hand around the essence and gives you a key.{/emote}",
+    "{delay 2}The sanctuary is open to you. Walk softly there."
+   ],
+   "Fail": "refused"
+  },
+  "go_empath_bless": {
+   "Text": "Ocra has blessed the pattern. Call Min-Ji Liu at an Incarnator and give it to her.",
+   "Replies": [
+    "lost_blessed"
+   ]
+  },
+  "reissue_defiled": {
+   "Text": [
+    "{spawn @@Q_OSA_ITEM_DEFILED@@ 1}",
+    "{emote}The Ecclesiast draws the stain out of the air and presses it into a new pattern.{/emote}",
+    "{delay 2}Roch's mark does not leave this world so easily. Here. Keep it closer this time."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "reissue_blessed": {
+   "Text": [
+    "{spawn @@Q_OSA_ITEM_BLESSED@@ 1}",
+    "{emote}The Ecclesiast whispers a prayer, and a pale pattern forms in his hands.{/emote}",
+    "{delay 2}Ocra's blessing was not lost, only the thing that held it. Take it to her."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "reissue_essence": {
+   "Text": [
+    "{spawn @@Q_OSA_ITEM_ESSENCE@@ 1}",
+    "{emote}The Ecclesiast closes his eyes. When he opens his hand, the essence lies in it.{/emote}",
+    "{delay 2}Her patience lingers where she rested. Bring it back to me."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "cannot_reissue": {
+   "Text": "Not now. Make room in your pack and ask me again."
+  },
+  "sanctuary_done": {
+   "Text": "Ocra's sanctuary knows you now."
+  }
+ },
+ "Trades": {
+  "pattern": {
+   "If": [
+    "HasQuest @@Q_OGK_PATTERN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OGK_ITEM_PATTERN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pattern_seen"
+  },
+  "defiled": {
+   "If": [
+    "HasQuest @@Q_OSA_LUX_SHOW@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSA_ITEM_DEFILED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "defiled_seen"
+  },
+  "essence": {
+   "If": [
+    "HasQuest @@Q_OSA_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSA_ITEM_ESSENCE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "essence_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

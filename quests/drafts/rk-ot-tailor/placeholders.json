@@ -1,0 +1,46 @@
+{
+ "@@Q_OTT_FLESH_1@@": {
+  "kind": "quest",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_FLESH_2@@": {
+  "kind": "quest",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_FLESH_3@@": {
+  "kind": "quest",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_FLESH_4@@": {
+  "kind": "quest",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_FLESH_5@@": {
+  "kind": "quest",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_R_PIECE_1@@": {
+  "kind": "reward",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_R_PIECE_2@@": {
+  "kind": "reward",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_R_PIECE_3@@": {
+  "kind": "reward",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_R_PIECE_4@@": {
+  "kind": "reward",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_R_PIECE_5@@": {
+  "kind": "reward",
+  "quest": "rk-ot-tailor"
+ },
+ "@@Q_OTT_ITEM_FLESH@@": {
+  "kind": "item",
+  "quest": "rk-ot-tailor"
+ }
+}

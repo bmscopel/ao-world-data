@@ -1,0 +1,129 @@
+{
+ "Npcs": [
+  "@@NPC_IND_JUMBLED@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_TRACE_RET@@"
+   ],
+   "Say": "riddle"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_TRACE_N@@,@@Q_KY_TRACE_SE@@,@@Q_KY_TRACE_MID@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_ESSENCE@@ done",
+    "!quest @@Q_KY_TRACE_N@@ done",
+    "!HasQuest @@Q_KY_TRACE_N@@"
+   ],
+   "Say": "traces"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_TRACE_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "r_wrong1": {
+   "Text": "Himself.",
+   "If": [
+    "HasQuest @@Q_KY_TRACE_RET@@"
+   ],
+   "Goto": "r_bad"
+  },
+  "r_right": {
+   "Text": "His son.",
+   "If": [
+    "HasQuest @@Q_KY_TRACE_RET@@"
+   ],
+   "Goto": "r_good"
+  },
+  "r_wrong2": {
+   "Text": "His father.",
+   "If": [
+    "HasQuest @@Q_KY_TRACE_RET@@"
+   ],
+   "Goto": "r_bad"
+  },
+  "r_again": {
+   "Text": "Let me hear it again.",
+   "If": [
+    "HasQuest @@Q_KY_TRACE_RET@@"
+   ],
+   "Goto": "riddle"
+  },
+  "accept_traces": {
+   "Text": "I'll find them.",
+   "If": [
+    "!quest @@Q_KY_TRACE_N@@ done",
+    "!HasQuest @@Q_KY_TRACE_N@@"
+   ],
+   "Goto": "traces_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "riddle": {
+   "Text": [
+    "Traces... found? Good. Now... think.",
+    "{delay 2}A Yutto holds a picture. No brother, no sister... has he. He says: the father of the one in this picture... is my father's only son. Whose face... does he hold?"
+   ],
+   "Replies": [
+    "r_wrong1",
+    "r_right",
+    "r_wrong2"
+   ]
+  },
+  "r_bad": {
+   "Text": "No... no. Think again.",
+   "Replies": [
+    "r_again"
+   ]
+  },
+  "r_good": {
+   "Text": [
+    "{completequest @@Q_KY_TRACE_RET@@}",
+    "Yes! His son. One line... from father to son. Like the Xan... and us.",
+    "{delay 2}One Who will Always Listen... wants to see you."
+   ]
+  },
+  "busy": {
+   "Text": "North... then south-east... then between. In that order."
+  },
+  "traces": {
+   "Text": "Pieces of the old ones... lie in the hills. Scrapped. Find three traces... in order. North, south-east, between.",
+   "Replies": [
+    "accept_traces",
+    "decline"
+   ]
+  },
+  "traces_given": {
+   "Text": [
+    "{givequest @@Q_KY_TRACE_N@@}",
+    "Order... matters."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "Words... less jumbled now. Thank you."
+  },
+  "fallback": {
+   "Text": "Words... later."
+  }
+ }
+}

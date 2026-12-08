@@ -1,0 +1,220 @@
+{
+ "Npcs": [
+  "@@Q_IGR_NPC_CAMA_THAR@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "refused_side"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "ClanRedeemed",
+     "Operator": "LessThan",
+     "Value": 0
+    }
+   ],
+   "Say": "hostile"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@"
+   ],
+   "Say": "heart_wanted"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGR_PRIEST@@"
+   ],
+   "Say": "book_wanted"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IGR_DEITY_BOOK@@,@@Q_IGR_LIFELESS@@"
+   ],
+   "Say": "deity_waits"
+  },
+  {
+   "If": [
+    "quest @@Q_IGR_HEART@@ expired"
+   ],
+   "Say": "heart_expired"
+  },
+  {
+   "If": [
+    "quest @@Q_IGR_LIFELESS@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_book": {
+   "Text": "Sipius Cama Path-Ilad sent me with this book.",
+   "If": [
+    "HasQuest @@Q_IGR_PRIEST@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_heart": {
+   "Text": "I have Vanya's Beating Heart.",
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@"
+   ],
+   "Goto": "trade"
+  },
+  "call_again": {
+   "Text": "Cama is not there.",
+   "If": [
+    "HasAnyQuest @@Q_IGR_DEITY_BOOK@@,@@Q_IGR_LIFELESS@@"
+   ],
+   "Goto": "recall"
+  },
+  "lost_instructions": {
+   "Text": "I lost the sealed instructions.",
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@",
+    "!has @@Q_IGR_ITEM_INSTR_HUME@@"
+   ],
+   "Goto": "new_instructions"
+  },
+  "lost_lifeless": {
+   "Text": "I lost the grey heart.",
+   "If": [
+    "HasQuest @@Q_IGR_LIFELESS@@",
+    "!has @@Q_IGR_ITEM_VANYA_LIFELESS@@"
+   ],
+   "Goto": "new_lifeless"
+  }
+ },
+ "Lines": {
+  "refused_side": {
+   "Text": "{emote}A cold stare.{/emote}Your kind serves the other temple. Leave."
+  },
+  "hostile": {
+   "Text": "Cama does not trust you. Go."
+  },
+  "hello": {
+   "Text": "{emote}Ecclesiast does not look at you.{/emote}Pray, or leave."
+  },
+  "book_wanted": {
+   "Text": "You carry something. Show me.",
+   "Replies": [
+    "show_book"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "I have no use for that."
+  },
+  "send": {
+   "Text": [
+    "{completequest @@Q_IGR_PRIEST@@}",
+    "{npcevent 2}",
+    "{emote}He reads one line from the book and hands it back.{/emote}",
+    "Redeemed Cama will hear you. Go to the northern 75% suppression room, now."
+   ],
+   "Fail": "hello"
+  },
+  "deity_waits": {
+   "Text": "Redeemed Cama waits in the northern 75% suppression room. Go.",
+   "Replies": [
+    "call_again",
+    "lost_lifeless"
+   ]
+  },
+  "recall": {
+   "Text": [
+    "{npcevent 2}",
+    "{emote}He whispers a name.{/emote}",
+    "If she does not come, ask me again in a minute."
+   ]
+  },
+  "heart_wanted": {
+   "Text": "Vanya's Beating Heart. Bring it to me.",
+   "Replies": [
+    "give_heart",
+    "lost_instructions"
+   ]
+  },
+  "heart_taken": {
+   "Text": [
+    "{take @@Q_IGR_ITEM_VANYA_HEART@@ 1}",
+    "{completequest @@Q_IGR_HEART@@}",
+    "{npcevent 2}",
+    "{emote}The heart stops beating in his hand. It goes grey.{/emote}",
+    "{delay 2}Take it to Redeemed Cama, in the northern 75% suppression room."
+   ],
+   "Fail": "hello"
+  },
+  "heart_expired": {
+   "Text": [
+    "{givequest @@Q_IGR_HEART@@}",
+    "You were too slow. Redeemed Cama gives you another ten hours. Do not waste them."
+   ]
+  },
+  "after": {
+   "Text": "Redeemed Cama has spoken to you. That is more than most get."
+  },
+  "new_instructions": {
+   "Text": [
+    "{spawn @@Q_IGR_ITEM_INSTR_HUME@@ 1}",
+    "{emote}He seals a new letter.{/emote}For Acolyte Cama Hume. Do not lose this one."
+   ],
+   "Fail": "full"
+  },
+  "new_lifeless": {
+   "Text": [
+    "{spawn @@Q_IGR_ITEM_VANYA_LIFELESS@@ 1}",
+    "{emote}He opens his hand. The grey heart lies in it again.{/emote}Redeemed Cama waits for it. Go."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make room first."
+  }
+ },
+ "Trades": {
+  "heart": {
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGR_ITEM_VANYA_HEART@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "heart_taken"
+  },
+  "book": {
+   "If": [
+    "HasQuest @@Q_IGR_PRIEST@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_BOOK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "send"
+  }
+ },
+ "TradeRefused": "refused"
+}

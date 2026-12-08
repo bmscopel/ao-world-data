@@ -1,0 +1,279 @@
+{
+ "Npc": "Adri Afeli",
+ "Nodes": {
+  "n0": "Hey there.",
+  "n1": "Freelancer you too, eh? Glad to hear it. Now, Stacklund is on top of the compound. Head back a little, then up the ramp. Go past the soldiers and the Unicorn Commander and you'll soon run into him.\n\\nSay, you free to help me out a bit before you go running off to greener pastures?",
+  "n2": "I dabble a little in amateur weapon technology and I've found a way to overclock the weapon stocks here on the island. And no, I'm not gonna tell you how. That's for me to know and you to wonder about.\n\\nBut you could help me. I use biological components to increase the output of the weapons slightly. It's a chemical and structural process. I already have some good weapons in stock, but I need some components to build more.",
+  "n3": "Funny you should say that. It's exactly what I have in mind. You scratch my back, I'll scratch yours.\nHere, I'll upload a list of things I need. Bring me the items, and I'll issue you with a better boomstick. Or just stick. Or bow or whatever you want to use. All the details you need to know are in the briefing. Return to me, and I'll pay you for the work and give you a new weapon.\\n\\n\n{emote}(To find out what Adri needs, open your mission window by pressing CTRL-4 or by clicking the appropriate button in your gui. Examine the mission he just gave you for details on the items he wants and where to find them.){/emote}",
+  "n4": "That's awesome! Hand them over to me along with your old weapon, and I'll give you an improved version in return.\nGood choice of weapon, friend.\n{emote}He looks over the weapon you handed him then reaches into a crate nearby and pulls out a similar type which he hands to you.{/emote}\nThere you go. That should give you better results.",
+  "n5": "Sure. See the docks down there? A shipment of cargo droids and waste collectors went nuts after the fuses in their transport crates blew. Must've short circuited their chip brains or something.\nAnyway, I have some..business..down there, but they go postal on me if I go near the crates I need to get to. Go clear out some of the robots, would you?",
+  "n6": "Well, would you look at that. The docks are quiet for the first time since the crates blew. Nice work, kid. Here's your pay, as promised.\nThat was the last job I had for you, I'm afraid. If you want to keep busy, head up to Travis Molen, the shuttleport manager. He always needs an extra pair of hands.",
+  "n7": "Go through the snippet of tunnel behind me and up the ramp. Continue past the soldiers and up on top. You'll see him. Bald fella, big moustache.",
+  "n8": "Name's Adri. You one of the people on the shuttle that just hammered down on the beach?",
+  "n9": "A shuttle crash will have that effect on you. So, I take it you've found your way around a little. Suppose you'd like something to do?",
+  "n10": "Good idea. Well, there's a number of people on the island you could help out. Usually, they'll compensate you for your time. Why do you think I've stayed behind even after the aliens landed?",
+  "n11": "Sure. See the docks down there? A shipment of cargo droids and waste collectors went nuts after the fuses in their transport crates blew. Must've short circuited their chip brains or something.\nAnyway, I have some..business..down there, but they go postal on me if I go near the crates I need to get to.",
+  "n12": "Just clear out a few of the droids, waste buckets and the two larger droids that guard the piers, will you? Here, I've uploaded the details to your NCU. Come back when you've decommissioned a few of them and I'll pay you for the trouble. I'll even throw in a backpack for you since I'm such a nice guy."
+ },
+ "Edges": {
+  "n0": {
+   "Where can I find Mr. Stacklund?": "n1",
+   "I have the items you wanted.": "n4",
+   "Who are you?": "n8"
+  },
+  "n1": {
+   "Sure, what do you need?": "n2"
+  },
+  "n2": {
+   "I could get you some, maybe?": "n3"
+  },
+  "n4": {
+   "Anything else I can do for you?": "n5"
+  },
+  "n6": {
+   "Where can I find Travis Molen?": "n7"
+  },
+  "n8": {
+   "Yes. We were lucky to survive. I'm still shaken up.": "n9"
+  },
+  "n9": {
+   "Yeah, I think I need to learn my way around if I'm to survive this planet.": "n10"
+  },
+  "n10": {
+   "Maybe I could help you out?": "n11"
+  },
+  "n11": {
+   "Ok, what do you want me to do, then?": "n12"
+  }
+ },
+ "Starts": {
+  "n0": 4,
+  "n6": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Adri Afeli",
+   "NpcType": 50000,
+   "NpcInstance": 1037367,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795628562683,
+   "LastLine": 1795628575178,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nHey there."
+    },
+    {
+     "Kind": 2,
+     "Text": "Where can I find Mr. Stacklund?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Freelancer you too, eh? Glad to hear it. Now, Stacklund is on top of the compound. Head back a little, then up the ramp. Go past the soldiers and the Unicorn Commander and you'll soon run into him.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSay, you free to help me out a bit before you go running off to greener pastures?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure, what do you need?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I dabble a little in amateur weapon technology and I've found a way to overclock the weapon stocks here on the island. And no, I'm not gonna tell you how. That's for me to know and you to wonder about.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut you could help me. I use biological components to increase the output of the weapons slightly. It's a chemical and structural process. I already have some good weapons in stock, but I need some components to build more."
+    },
+    {
+     "Kind": 2,
+     "Text": "I could get you some, maybe?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nFunny you should say that. It's exactly what I have in mind. You scratch my back, I'll scratch yours. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Here, I'll upload a list of things I need. Bring me the items, and I'll issue you with a better boomstick. Or just stick. Or bow or whatever you want to use. All the details you need to know are in the briefing. Return to me, and I'll pay you for the work and give you a new weapon.\\n\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "(To find out what Adri needs, open your mission window by pressing CTRL-4 or by clicking the appropriate button in your gui. Examine the mission he just gave you for details on the items he wants and where to find them.)"
+    }
+   ]
+  },
+  {
+   "Npc": "Adri Afeli",
+   "NpcType": 50000,
+   "NpcInstance": 1037367,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629884714,
+   "LastLine": 1795629939758,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hey there."
+    },
+    {
+     "Kind": 2,
+     "Text": "I have the items you wanted."
+    },
+    {
+     "Kind": 0,
+     "Text": "That's awesome! Hand them over to me along with your old weapon, and I'll give you an improved version in return."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood choice of weapon, friend.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He looks over the weapon you handed him then reaches into a crate nearby and pulls out a similar type which he hands to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThere you go. That should give you better results."
+    },
+    {
+     "Kind": 2,
+     "Text": "Anything else I can do for you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nSure. See the docks down there? A shipment of cargo droids and waste collectors went nuts after the fuses in their transport crates blew. Must've short circuited their chip brains or something.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Anyway, I have some..business..down there, but they go postal on me if I go near the crates I need to get to. Go clear out some of the robots, would you?"
+    }
+   ]
+  },
+  {
+   "Npc": "Adri Afeli",
+   "NpcType": 50000,
+   "NpcInstance": 1037367,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795630526278,
+   "LastLine": 1795630530119,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nWell, would you look at that. The docks are quiet for the first time since the crates blew. Nice work, kid. Here's your pay, as promised.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThat was the last job I had for you, I'm afraid. If you want to keep busy, head up to Travis Molen, the shuttleport manager. He always needs an extra pair of hands."
+    },
+    {
+     "Kind": 2,
+     "Text": "Where can I find Travis Molen?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGo through the snippet of tunnel behind me and up the ramp. Continue past the soldiers and up on top. You'll see him. Bald fella, big moustache."
+    }
+   ]
+  },
+  {
+   "Npc": "Adri Afeli",
+   "NpcType": 50000,
+   "NpcInstance": 1097818,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795183523184,
+   "LastLine": 1795183537802,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nHey there."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Name's Adri. You one of the people on the shuttle that just hammered down on the beach?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes. We were lucky to survive. I'm still shaken up."
+    },
+    {
+     "Kind": 0,
+     "Text": "A shuttle crash will have that effect on you. So, I take it you've found your way around a little. Suppose you'd like something to do?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yeah, I think I need to learn my way around if I'm to survive this planet."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good idea. Well, there's a number of people on the island you could help out. Usually, they'll compensate you for your time. Why do you think I've stayed behind even after the aliens landed?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Maybe I could help you out?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Sure. See the docks down there? A shipment of cargo droids and waste collectors went nuts after the fuses in their transport crates blew. Must've short circuited their chip brains or something.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Anyway, I have some..business..down there, but they go postal on me if I go near the crates I need to get to."
+    },
+    {
+     "Kind": 2,
+     "Text": "Ok, what do you want me to do, then?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nJust clear out a few of the droids, waste buckets and the two larger droids that guard the piers, will you? Here, I've uploaded the details to your NCU. Come back when you've decommissioned a few of them and I'll pay you for the trouble. I'll even throw in a backpack for you since I'm such a nice guy."
+    }
+   ]
+  },
+  {
+   "Npc": "Adri Afeli",
+   "NpcType": 50000,
+   "NpcInstance": 1097818,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795183703461,
+   "LastLine": 1795183703462,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hey there."
+    }
+   ]
+  },
+  {
+   "Npc": "Adri Afeli",
+   "NpcType": 50000,
+   "NpcInstance": 1097818,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184016829,
+   "LastLine": 1795184020458,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nWell, would you look at that. The docks are quiet for the first time since the crates blew. Nice work, kid. Here's your pay, as promised.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThat was the last job I had for you, I'm afraid. If you want to keep busy, head up to Travis Molen, the shuttleport manager. He always needs an extra pair of hands."
+    },
+    {
+     "Kind": 2,
+     "Text": "Where can I find Travis Molen?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGo through the snippet of tunnel behind me and up the ramp. Continue past the soldiers and up on top. You'll see him. Bald fella, big moustache."
+    }
+   ]
+  }
+ ]
+}

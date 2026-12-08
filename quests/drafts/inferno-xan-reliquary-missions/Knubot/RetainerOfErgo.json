@@ -1,0 +1,629 @@
+{
+ "Npcs": [
+  "@@Q_XRM_NPC_RETAINER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What is the Reliquary?",
+   "Goto": "info"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "side_redeemed": {
+   "Text": "I will stand against the Redeemed.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@"
+   ],
+   "Goto": "pick_redeemed",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ]
+  },
+  "go_redeemed_easy": {
+   "Text": "Easy.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_redeemed_easy"
+  },
+  "go_redeemed_medium": {
+   "Text": "Medium.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_redeemed_medium"
+  },
+  "go_redeemed_hard": {
+   "Text": "Hard.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_redeemed_hard"
+  },
+  "side_unredeemed": {
+   "Text": "I will stand against the Unredeemed.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@"
+   ],
+   "Goto": "pick_unredeemed",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ]
+  },
+  "go_unredeemed_easy": {
+   "Text": "Easy.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_unredeemed_easy"
+  },
+  "go_unredeemed_medium": {
+   "Text": "Medium.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_unredeemed_medium"
+  },
+  "go_unredeemed_hard": {
+   "Text": "Hard.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_unredeemed_hard"
+  },
+  "side_brink": {
+   "Text": "I will stand against the creatures of the Brink.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@"
+   ],
+   "Goto": "pick_brink"
+  },
+  "go_brink_easy": {
+   "Text": "Easy.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_brink_easy"
+  },
+  "go_brink_medium": {
+   "Text": "Medium.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_brink_medium"
+  },
+  "go_brink_hard": {
+   "Text": "Hard.",
+   "If": [
+    "!HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_EASY@@,@@Q_XRM_RUN_BRINK_MEDIUM@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "go_brink_hard"
+  },
+  "join_easy": {
+   "Text": "My team carries a Easy ritual. Count me in.",
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_BRINK_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "join_easy"
+  },
+  "rejoin_easy": {
+   "Text": "My team carries a Easy ritual again. Count me in.",
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_EASY@@,@@Q_XRM_RUN_UNREDEEMED_EASY@@,@@Q_XRM_RUN_BRINK_EASY@@",
+    "HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_UMB_SPECTRES@@",
+    "!HasQuest @@Q_UMB_PHANTASM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "join_easy"
+  },
+  "join_medium": {
+   "Text": "My team carries a Medium ritual. Count me in.",
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_BRINK_MEDIUM@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "join_medium"
+  },
+  "rejoin_medium": {
+   "Text": "My team carries a Medium ritual again. Count me in.",
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_MEDIUM@@,@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@,@@Q_XRM_RUN_BRINK_MEDIUM@@",
+    "HasQuest @@Q_XRM_RITUAL_MEDIUM@@",
+    "!HasQuest @@Q_UMB_SPECTRES@@",
+    "!HasQuest @@Q_UMB_PHANTASM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "join_medium"
+  },
+  "join_hard": {
+   "Text": "My team carries a Hard ritual. Count me in.",
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_HARD@@",
+    "!HasQuest @@Q_XRM_RITUAL_EASY@@",
+    "!HasQuest @@Q_XRM_RITUAL_MEDIUM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "join_hard"
+  },
+  "rejoin_hard": {
+   "Text": "My team carries a Hard ritual again. Count me in.",
+   "If": [
+    "HasAnyQuest @@Q_XRM_RUN_REDEEMED_HARD@@,@@Q_XRM_RUN_UNREDEEMED_HARD@@,@@Q_XRM_RUN_BRINK_HARD@@",
+    "HasQuest @@Q_XRM_RITUAL_HARD@@",
+    "!HasQuest @@Q_UMB_SPECTRES@@",
+    "!HasQuest @@Q_UMB_PHANTASM@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 169
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "join_hard"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto bows without taking its eyes off the cave.{/emote}",
+    "{delay 1}The Reliquary must be guarded. Will you guard it?"
+   ],
+   "Replies": [
+    "ask",
+    "side_redeemed",
+    "side_unredeemed",
+    "side_brink",
+    "join_easy",
+    "join_medium",
+    "join_hard",
+    "rejoin_easy",
+    "rejoin_medium",
+    "rejoin_hard",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "The Reliquary is no place for you yet."
+  },
+  "busy": {
+   "Text": "Your ritual waits inside. Go to One Who Obeys Precepts, at the monument.",
+   "Replies": [
+    "join_easy",
+    "join_medium",
+    "join_hard",
+    "rejoin_easy",
+    "rejoin_medium",
+    "rejoin_hard",
+    "decline"
+   ]
+  },
+  "info": {
+   "Text": [
+    "One Who Obeys Precepts keeps the monument. When the ritual starts, three Guardian Spirits rise, and they are hunted.",
+    "{delay 2}Choose whom you stand against, and how hard. Your whole team goes in on the same ritual; I give one key, you copy it.",
+    "{delay 2}If the Guardians all fall... then run, or fight what comes."
+   ],
+   "Replies": [
+    "side_redeemed",
+    "side_unredeemed",
+    "side_brink",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "The Reliquary will wait. It always has."
+  },
+  "failed": {
+   "Text": "The way is not open right now. Ask me again in a moment."
+  },
+  "pick_redeemed": {
+   "Text": "Against the Redeemed, then (Omni and neutral). How hard a ritual?",
+   "Replies": [
+    "go_redeemed_easy",
+    "go_redeemed_medium",
+    "go_redeemed_hard",
+    "decline"
+   ]
+  },
+  "go_redeemed_easy": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_REDEEMED_EASY@@}",
+    "{givequest @@Q_XRM_RITUAL_EASY@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "go_redeemed_medium": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_REDEEMED_MEDIUM@@}",
+    "{givequest @@Q_XRM_RITUAL_MEDIUM@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "go_redeemed_hard": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_REDEEMED_HARD@@}",
+    "{givequest @@Q_XRM_RITUAL_HARD@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "pick_unredeemed": {
+   "Text": "Against the Unredeemed, then (Clan and neutral). How hard a ritual?",
+   "Replies": [
+    "go_unredeemed_easy",
+    "go_unredeemed_medium",
+    "go_unredeemed_hard",
+    "decline"
+   ]
+  },
+  "go_unredeemed_easy": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_UNREDEEMED_EASY@@}",
+    "{givequest @@Q_XRM_RITUAL_EASY@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "go_unredeemed_medium": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_UNREDEEMED_MEDIUM@@}",
+    "{givequest @@Q_XRM_RITUAL_MEDIUM@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "go_unredeemed_hard": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_UNREDEEMED_HARD@@}",
+    "{givequest @@Q_XRM_RITUAL_HARD@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "pick_brink": {
+   "Text": "Against the creatures of the Brink, then (every side). How hard a ritual?",
+   "Replies": [
+    "go_brink_easy",
+    "go_brink_medium",
+    "go_brink_hard",
+    "decline"
+   ]
+  },
+  "go_brink_easy": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_BRINK_EASY@@}",
+    "{givequest @@Q_XRM_RITUAL_EASY@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "go_brink_medium": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_BRINK_MEDIUM@@}",
+    "{givequest @@Q_XRM_RITUAL_MEDIUM@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "go_brink_hard": {
+   "Text": [
+    "{givequest @@Q_XRM_RUN_BRINK_HARD@@}",
+    "{givequest @@Q_XRM_RITUAL_HARD@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then go. Copy the key for your team, and speak to One Who Obeys Precepts when you are all inside."
+   ],
+   "Fail": "failed"
+  },
+  "join_easy": {
+   "Text": [
+    "{givequest @@Q_XRM_RITUAL_EASY@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then you stand with them. Keep the Guardians alive."
+   ]
+  },
+  "join_medium": {
+   "Text": [
+    "{givequest @@Q_XRM_RITUAL_MEDIUM@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then you stand with them. Keep the Guardians alive."
+   ]
+  },
+  "join_hard": {
+   "Text": [
+    "{givequest @@Q_XRM_RITUAL_HARD@@}",
+    "{givequest @@Q_UMB_SPECTRES@@}",
+    "Then you stand with them. Keep the Guardians alive."
+   ]
+  }
+ }
+}

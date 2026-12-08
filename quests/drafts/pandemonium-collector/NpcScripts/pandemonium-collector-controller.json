@@ -1,0 +1,89 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-collector-controller",
+ "Handlers": [
+  {
+   "On": "Signal",
+   "Event": 1,
+   "Once": true,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Wait": 3000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_BOTANICUS@@",
+      "Offset": [
+       0,
+       0,
+       12
+      ],
+      "JoinFight": false,
+      "Tag": "botanicus"
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "botanicus",
+   "Once": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_GUARDIAN@@",
+      "Count": 3,
+      "Radius": 12,
+      "LifetimeSeconds": 240,
+      "JoinFight": false,
+      "Tag": "guardians"
+     }
+    },
+    {
+     "Wait": 240000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_NPC_SECRETARY@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "JoinFight": false,
+      "Tag": "secretary"
+     }
+    }
+   ]
+  },
+  {
+   "On": "Signal",
+   "Event": 2,
+   "Once": true,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_COLLECTOR@@",
+      "Offset": [
+       0,
+       0,
+       14
+      ],
+      "JoinFight": false,
+      "Tag": "collector"
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_COL_NPC_CONTROLLER@@"
+  }
+ ]
+}

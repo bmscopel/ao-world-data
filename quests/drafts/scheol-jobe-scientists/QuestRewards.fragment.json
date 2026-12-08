@@ -1,0 +1,382 @@
+{
+ "@@Q_JS_R_BEIT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_BEIT_KILL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_OLD_BONES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_VOIDLINGS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_CRYSTALS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_WORD_ROCH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_WORD_OCRA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_HADRON@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_PLATTER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_LIBRARY@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263279,
+      "Name": "Nano Crystal (Learning by Doing (Team))",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263242,
+      "Name": "Nano Crystal (Lesser Predator)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263253,
+      "Name": "Nano Crystal (Skilled Gunslinger)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263283,
+      "Name": "Nano Crystal (Simple Viral Agent)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263254,
+      "HighId": 263255,
+      "Name": "Ephemeral Annoyance",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263302,
+      "Name": "Nano Crystal (Lesser Miniaturization)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263260,
+      "Name": "Nano Crystal (Minor NCU Crash)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263285,
+      "Name": "Shield of the Honorable Warrior",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263247,
+      "Name": "Nano Crystal (Kyudo)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263299,
+      "Name": "Mesmerizing Staff of Francois",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263268,
+      "Name": "Nano Crystal (Nanobot Shelter)",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263289,
+      "HighId": 263290,
+      "Name": "Necklace of Alacrity",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263256,
+      "HighId": 263257,
+      "Name": "Deflection Amplifier",
+      "Ql": 120
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263307,
+      "Name": "Nano Crystal (Minor Nanobot Defense)",
+      "Ql": 120
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_EMBRYO@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 239835,
+      "Name": "Consanguineal Embryo of Annwn'Guinee",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JS_R_RING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238910,
+      "HighId": 238911,
+      "Name": "Ring of Computing",
+      "Ql": 150
+     },
+     {
+      "Id": 286989,
+      "Name": "Daily Mission Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

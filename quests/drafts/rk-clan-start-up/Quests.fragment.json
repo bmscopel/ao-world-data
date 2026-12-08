@@ -1,0 +1,551 @@
+[
+ {
+  "Hash": "@@Q_CSU_COMMINUTOR@@",
+  "Name": "Clan Start-Up: Annie's Errand",
+  "Title": "Show the Basic Bio-Comminutor to Robert Ryan",
+  "Description": "Show the Basic Bio-Comminutor to Robert Ryan<BR><BR>Annie Kingsglade in West Athens gave you a Basic Bio-Comminutor for Robert Ryan. He stands outside the Basic Shop, at about 450 x 390.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_ROBERT_RYAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 100,
+   "Xp": 200
+  },
+  "StartItems": [
+   {
+    "Id": 154331,
+    "Name": "Basic Bio-Comminutor",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_STUDY@@",
+  "Name": "Clan Start-Up: Sanitation Study",
+  "Title": "Take the Sanitation Study to Iratius Kaiser",
+  "Description": "Take the Sanitation Study to Iratius Kaiser<BR><BR>Calista Zazzera in Old Athens gave you a Sanitation Study for Iratius Kaiser, the CoT clerk in Tir, at about 615 x 345.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_IRATIUS_KAISER@@",
+   "SpecItem": "@@Q_CSU_ITEM_SANITATION_STUDY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_LICENSE@@",
+  "Reward": {
+   "Credits": 300,
+   "Xp": 400
+  },
+  "StartItems": [
+   {
+    "Id": 258261,
+    "Name": "Sanitation Study",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_LICENSE@@",
+  "Name": "Clan Start-Up: Food License",
+  "Title": "Take the Food Preperation License to Ghengis Pan",
+  "Description": "Take the Food Preperation License to Ghengis Pan<BR><BR>Iratius Kaiser approved Ghengis Pan's food license. Ghengis Pan is in Tir, at about 420 x 450.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_GHENGIS_PAN@@",
+   "SpecItem": "@@Q_CSU_ITEM_FOOD_LICENSE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_CRATE@@",
+  "Reward": {
+   "Credits": 300,
+   "Xp": 400
+  },
+  "StartItems": [
+   {
+    "Id": 258262,
+    "Name": "Food Preperation License",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_CRATE@@",
+  "Name": "Clan Start-Up: Supply Crate",
+  "Title": "Take the Supply Crate to Sam Chin",
+  "Description": "Take the Supply Crate to Sam Chin<BR><BR>Ghengis Pan wants this Supply Crate taken to Sam Chin in Tir County, at about 2720 x 620. Hurry, the food in it will not keep.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_SAM_CHIN@@",
+   "SpecItem": "@@Q_CSU_ITEM_SUPPLY_CRATE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_YUMMIES@@",
+  "Reward": {
+   "Hash": "@@Q_CSU_R_COMPUTER_LITERACY@@",
+   "Credits": 400,
+   "Xp": 600
+  },
+  "StartItems": [
+   {
+    "Id": 165273,
+    "Name": "Supply Crate",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_YUMMIES@@",
+  "Name": "Clan Start-Up: Frozen Leet Yummies",
+  "Title": "Take the Frozen Leet Yummies to Inventor Bobic",
+  "Description": "Take the Frozen Leet Yummies to Inventor Bobic<BR><BR>Sam Chin sent Frozen Leet Yummies for Inventor Bobic in Tir County, at about 1910 x 1400.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_INVENTOR_BOBIC@@",
+   "SpecItem": "@@Q_CSU_ITEM_LEET_YUMMIES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 300,
+   "Xp": 500
+  },
+  "StartItems": [
+   {
+    "Id": 258263,
+    "Name": "Frozen Leet Yummies",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_ANALYSIS@@",
+  "Name": "Clan Start-Up: Substance Analysis",
+  "Title": "Take the Substance Analysis to High Commander Brock",
+  "Description": "Take the Substance Analysis to High Commander Brock<BR><BR>Inventor Bobic finished a Substance Analysis for High Commander Brock. Brock is at the outpost in Tir County, at about 2860 x 740.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_CSU_ITEM_SUBSTANCE_ANALYSIS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 400,
+   "Xp": 600
+  },
+  "StartItems": [
+   {
+    "Id": 258264,
+    "Name": "Substance Analysis RNDY5554651",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_PARTS_SHADE@@",
+  "Name": "Clan Start-Up: Bobic's Parts",
+  "Title": "Kill a Mutilated Shade Y-42",
+  "Description": "Kill a Mutilated Shade Y-42<BR><BR>Inventor Bobic needs three robot parts. First, Flexible Alloy Legs from a Mutilated Shade Y-42. They roam all over Tir County.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_MOB_MUTILATED_SHADE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_PARTS_CLAW@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_CSU_PARTS_CLAW@@",
+  "Name": "Clan Start-Up: Bobic's Parts",
+  "Title": "Kill a Mutilated Claw-C22",
+  "Description": "Kill a Mutilated Claw-C22<BR><BR>You have the legs. Next, a Brain Module X349 from a Mutilated Claw-C22, at the camp east of Bobic.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_MOB_MUTILATED_CLAW@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_PARTS_EYE@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 165279,
+    "Name": "Flexible alloy legs",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_PARTS_EYE@@",
+  "Name": "Clan Start-Up: Bobic's Parts",
+  "Title": "Kill a Mutilated Eye-Q93",
+  "Description": "Kill a Mutilated Eye-Q93<BR><BR>You have the brain module. Last, a Visual T.R.A.C. Scanner from a Mutilated Eye-Q93, in south-west Tir County.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_MOB_MUTILATED_EYE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_PARTS_RETURN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 165280,
+    "Name": "Brain Module X349",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_PARTS_RETURN@@",
+  "Name": "Clan Start-Up: Bobic's Parts",
+  "Title": "Bring the three parts to Inventor Bobic",
+  "Description": "Bring the three parts to Inventor Bobic<BR><BR>You have all three parts. Give the legs, the brain module and the scanner to Inventor Bobic in Tir County.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_INVENTOR_BOBIC@@",
+   "SpecItem": "@@Q_CSU_ITEM_TRAC_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CSU_R_HOOD@@",
+   "Credits": 4000,
+   "Xp": 1000
+  },
+  "StartItems": [
+   {
+    "Id": 165281,
+    "Name": "Visual T.R.A.C Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_LOCATOR@@",
+  "Name": "Clan Start-Up: Missing Person",
+  "Title": "Find Nodda Gregg",
+  "Description": "Find Nodda Gregg<BR><BR>High Commander Brock lost track of Nodda Gregg. Use the Personnel Locator to find him; he was last seen in Tir County, around 1935 x 1500.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_NODDA_GREGG@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_LOCATOR_RETURN@@",
+  "Reward": {
+   "Credits": 200,
+   "Xp": 300
+  },
+  "StartItems": [
+   {
+    "Id": 258266,
+    "Name": "Personnel Locator",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_LOCATOR_RETURN@@",
+  "Name": "Clan Start-Up: Missing Person",
+  "Title": "Return the Personnel Locator to High Commander Brock",
+  "Description": "Return the Personnel Locator to High Commander Brock<BR><BR>You found Nodda Gregg. Take the Personnel Locator back to High Commander Brock.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_CSU_ITEM_PERSONNEL_LOCATOR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 600,
+   "Xp": 800
+  }
+ },
+ {
+  "Hash": "@@Q_CSU_REQUISITION@@",
+  "Name": "Clan Start-Up: Requisition Order",
+  "Title": "Take the Requisition Order to the Good Time Party Mixer",
+  "Description": "Take the Requisition Order to the Good Time Party Mixer<BR><BR>High Commander Brock wants supplies for the outpost. Take his Requisition Order to the Good Time Party Mixer in Newland City, at about 465 x 340.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_GOOD_TIME_PARTY_MIXER@@",
+   "SpecItem": "@@Q_CSU_ITEM_REQUISITION_ORDER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_THERMOS@@",
+  "Reward": {
+   "Credits": 400,
+   "Xp": 600
+  },
+  "StartItems": [
+   {
+    "Id": 258265,
+    "Name": "Requisition Order",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_THERMOS@@",
+  "Name": "Clan Start-Up: The Thermos",
+  "Title": "Take the Thermos back to Annie Kingsglade",
+  "Description": "Take the Thermos back to Annie Kingsglade<BR><BR>The Good Time Party Mixer has Annie Kingsglade's Thermos. Take it back to her in West Athens, at about 390 x 340.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_ANNIE_KINGSGLADE@@",
+   "SpecItem": "@@Q_CSU_ITEM_THERMOS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CSU_R_DOLL@@",
+   "Credits": 1000,
+   "Xp": 1500
+  },
+  "StartItems": [
+   {
+    "Id": 258256,
+    "Name": "Thermos",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_BRONTO_RIB@@",
+  "Name": "Nodda Gregg's Bronto Feast",
+  "Title": "Kill a Minibronto",
+  "Description": "Kill a Minibronto<BR><BR>Nodda Gregg is tired of ration bars. Get him Bronto Prime Rib from a Minibronto, in south-west Tir County or Greater Tir County.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_MOB_MINIBRONTO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_BRONTO_MEAT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_CSU_BRONTO_MEAT@@",
+  "Name": "Nodda Gregg's Bronto Feast",
+  "Title": "Kill a Young Bronto",
+  "Description": "Kill a Young Bronto<BR><BR>You have the prime rib. Now get Bronto Meat from a Young Bronto, in Greater Tir County near Brainy Ant Woods (about 1122 x 1689).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_MOB_YOUNG_BRONTO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_BRONTO_COOK@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 165276,
+    "Name": "Bronto prime rib",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_BRONTO_COOK@@",
+  "Name": "Nodda Gregg's Bronto Feast",
+  "Title": "Take the meat to Berta the Bronto Flipper",
+  "Description": "Take the meat to Berta the Bronto Flipper<BR><BR>Nodda can't cook. Take the prime rib and the meat to Berta the Bronto Flipper in Tir, at about 450 x 370.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_BERTA@@",
+   "SpecItem": "@@Q_CSU_ITEM_BRONTO_MEAT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_CSU_BRONTO_DELIVER@@",
+  "Reward": {
+   "Credits": 200,
+   "Xp": 400
+  },
+  "StartItems": [
+   {
+    "Id": 165275,
+    "Name": "Bronto Meat",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CSU_BRONTO_DELIVER@@",
+  "Name": "Nodda Gregg's Bronto Feast",
+  "Title": "Take the Bronto Stew and Rib Burger to Nodda Gregg",
+  "Description": "Take the Bronto Stew and Rib Burger to Nodda Gregg<BR><BR>Berta cooked a Bronto Stew and a Bronto Rib Burger. Take them to Nodda Gregg in Tir County.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CSU_NPC_NODDA_GREGG@@",
+   "SpecItem": "@@Q_CSU_ITEM_BRONTO_STEW@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CSU_R_HYDRAULICS@@",
+   "Credits": 500,
+   "Xp": 800
+  },
+  "StartItems": [
+   {
+    "Id": 165277,
+    "Name": "Bronto stew",
+    "Quality": 1
+   },
+   {
+    "Id": 165278,
+    "Name": "Bronto rib burger",
+    "Quality": 1
+   }
+  ]
+ }
+]

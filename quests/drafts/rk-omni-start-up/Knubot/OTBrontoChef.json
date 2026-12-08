@@ -1,0 +1,84 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_OT_BRONTO_CHEF@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSU_RECIPE@@"
+   ],
+   "Say": "recipe_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_BURGER@@"
+   ],
+   "Say": "burger_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_burger": {
+   "Text": "I lost the burger.",
+   "If": [
+    "HasQuest @@Q_OSU_BURGER@@",
+    "!has @@Q_OSU_ITEM_BRONTO_BURGER@@"
+   ],
+   "Goto": "new_burger"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The chef wipes his hands on his apron.{/emote}Grill's hot. Come back hungry."
+  },
+  "recipe_expected": {
+   "Text": [
+    "Is that Sydney's sausage recipe? Hand it over, quick!",
+    "{opentrade}"
+   ]
+  },
+  "recipe_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_RECIPE@@}",
+    "{emote}The chef reads it twice.{/emote}At last!",
+    "{delay 2}Here, some belt parts I had lying around. And take this burger to Mr. Blake in Rome Blue. He says my burgers are the worst in Galway. We'll see."
+   ]
+  },
+  "burger_busy": {
+   "Text": "Mr. Blake, Rome Blue, by the Trade Department bar. Before it gets cold!",
+   "Replies": [
+    "lost_burger"
+   ]
+  },
+  "refused": {
+   "Text": "I don't need that. I need the recipe."
+  },
+  "new_burger": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_BRONTO_BURGER@@ 1}",
+    "{emote}The chef slaps another patty on the grill.{/emote}Lost it? Fine, here's another. Blake will hate it just as much."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "recipe": {
+   "If": [
+    "HasQuest @@Q_OSU_RECIPE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_RECIPE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "recipe_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

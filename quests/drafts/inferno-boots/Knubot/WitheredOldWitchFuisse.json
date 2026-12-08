@@ -1,0 +1,41 @@
+{
+ "Npcs": [
+  "@@Q_IB_NPC_WITCH_FUISSE@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The old woman rocks on her heels and mumbles a name over and over. She does not seem to see you.{/emote}"
+  },
+  "change": {
+   "Text": [
+    "{npcevent 1}{take @@Q_IB_ITEM_FOCUS_FUISSE@@ 1}",
+    "{emote}The witch snatches the focus and clutches it to her chest. Her back straightens.{/emote}"
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "{emote}The witch is already changing. She does not take it.{/emote}"
+  },
+  "refused": {
+   "Text": "{emote}The witch mumbles and pushes your hand away.{/emote}"
+  }
+ },
+ "Trades": {
+  "focus": {
+   "Items": [
+    {
+     "Hash": "@@Q_IB_ITEM_FOCUS_FUISSE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "change"
+  }
+ },
+ "TradeRefused": "refused"
+}

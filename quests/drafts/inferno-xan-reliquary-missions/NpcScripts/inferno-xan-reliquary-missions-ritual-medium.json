@@ -1,0 +1,449 @@
+{
+ "Id": "inferno-xan-reliquary-missions-ritual-medium",
+ "Params": {
+  "Guardian": "NpcHash",
+  "MobA": "NpcHash",
+  "MobB": "NpcHash",
+  "BossA": "NpcHash",
+  "BossB": "NpcHash",
+  "Spectre": "NpcHash",
+  "Phantasm": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "Spirits of the Reliquary, rise and be guarded!"
+    },
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Guardian",
+      "Tag": "guardian",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Count": 3,
+      "Radius": 12,
+      "LevelPercent": 100
+     }
+    },
+    {
+     "Wait": 10000
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 2,
+      "Goto": "even"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 4,
+      "Goto": "even"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$MobA",
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Count": 6,
+      "Radius": 25,
+      "LevelPercent": 100
+     }
+    },
+    {
+     "Goto": "spawned"
+    },
+    {
+     "Label": "even"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$MobB",
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Count": 6,
+      "Radius": 25,
+      "LevelPercent": 100
+     }
+    },
+    {
+     "Label": "spawned"
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "wave",
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Ne": 6,
+      "Goto": "end"
+     }
+    },
+    {
+     "Say": "A strong one comes!"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 2,
+      "Goto": "boss_b"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 4,
+      "Goto": "boss_b"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$BossA",
+      "Tag": "boss",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Offset": [
+       0,
+       0,
+       18
+      ],
+      "LevelPercent": 115
+     }
+    },
+    {
+     "Goto": "end"
+    },
+    {
+     "Label": "boss_b"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$BossB",
+      "Tag": "boss",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Offset": [
+       0,
+       0,
+       18
+      ],
+      "LevelPercent": 115
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "boss",
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 4,
+      "Goto": "held"
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 0
+     }
+    },
+    {
+     "Say": "More of them. Hold!"
+    },
+    {
+     "Wait": 8000
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 2,
+      "Goto": "even"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 4,
+      "Goto": "even"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$MobA",
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Count": 6,
+      "Radius": 25,
+      "LevelPercent": 100
+     }
+    },
+    {
+     "Goto": "spawned"
+    },
+    {
+     "Label": "even"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$MobB",
+      "Tag": "wave",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Count": 6,
+      "Radius": 25,
+      "LevelPercent": 100
+     }
+    },
+    {
+     "Label": "spawned"
+    },
+    {
+     "Goto": "end"
+    },
+    {
+     "Label": "held"
+    },
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 2
+     }
+    },
+    {
+     "Say": "The ritual holds. The Reliquary is safe, for now."
+    },
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_XRM_RITUAL_MEDIUM@@",
+      "Radius": 100
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "guardian",
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Lt": 3,
+      "Goto": "end"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 3
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 0
+     }
+    },
+    {
+     "Say": "The Guardians are gone... the ritual is broken. Something answers from the back of the temple!"
+    },
+    {
+     "Wait": 180000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Spectre",
+      "Tag": "spectre",
+      "DespawnWithOwner": true,
+      "JoinFight": false,
+      "Count": 7,
+      "Radius": 20,
+      "Offset": [
+       0,
+       0,
+       -25
+      ],
+      "Level": 255
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "spectre",
+   "Do": [
+    {
+     "AddVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Ne": 5,
+      "Goto": "end"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Phantasm",
+      "Tag": "phantasm",
+      "DespawnWithOwner": true,
+      "JoinFight": true,
+      "Offset": [
+       0,
+       0,
+       -25
+      ],
+      "Level": 255
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_XRM_NPC_PRECEPTS_REDEEMED_MEDIUM@@",
+   "Args": {
+    "Guardian": "@@Q_XRM_MOB_GUARDIAN_SPIRIT@@",
+    "MobA": "@@Q_XRM_MOB_REDEEMED_A@@",
+    "MobB": "@@Q_XRM_MOB_REDEEMED_B@@",
+    "BossA": "@@Q_XRM_MOB_REDEEMED_BOSS_A@@",
+    "BossB": "@@Q_XRM_MOB_REDEEMED_BOSS_B@@",
+    "Spectre": "@@Q_UMB_MOB_UMBRAL_SPECTRE@@",
+    "Phantasm": "@@Q_UMB_MOB_UMBRAL_PHANTASM@@"
+   }
+  },
+  {
+   "Hash": "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_MEDIUM@@",
+   "Args": {
+    "Guardian": "@@Q_XRM_MOB_GUARDIAN_SPIRIT@@",
+    "MobA": "@@Q_XRM_MOB_UNREDEEMED_A@@",
+    "MobB": "@@Q_XRM_MOB_UNREDEEMED_B@@",
+    "BossA": "@@Q_XRM_MOB_UNREDEEMED_BOSS_A@@",
+    "BossB": "@@Q_XRM_MOB_UNREDEEMED_BOSS_B@@",
+    "Spectre": "@@Q_UMB_MOB_UMBRAL_SPECTRE@@",
+    "Phantasm": "@@Q_UMB_MOB_UMBRAL_PHANTASM@@"
+   }
+  },
+  {
+   "Hash": "@@Q_XRM_NPC_PRECEPTS_BRINK_MEDIUM@@",
+   "Args": {
+    "Guardian": "@@Q_XRM_MOB_GUARDIAN_SPIRIT@@",
+    "MobA": "@@Q_XRM_MOB_BRINK_A@@",
+    "MobB": "@@Q_XRM_MOB_BRINK_B@@",
+    "BossA": "@@Q_XRM_MOB_BRINK_BOSS_A@@",
+    "BossB": "@@Q_XRM_MOB_BRINK_BOSS_B@@",
+    "Spectre": "@@Q_UMB_MOB_UMBRAL_SPECTRE@@",
+    "Phantasm": "@@Q_UMB_MOB_UMBRAL_PHANTASM@@"
+   }
+  }
+ ]
+}

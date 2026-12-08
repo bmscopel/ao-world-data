@@ -1,0 +1,103 @@
+{
+ "@@Q_IT_R_MALAH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262348,
+      "Name": "The Song of Sorrow",
+      "Ql": "level"
+     },
+     {
+      "Id": 260691,
+      "Name": "Amplification Unit",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_IT_R_VORTEX@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226271,
+      "Name": "Afirce's World Catalogue of Books - Volume One",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_IT_R_HIDES@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260730,
+      "Name": "Mudurlurgu Acid Spitter",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260731,
+      "Name": "Acid Splash Special",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260766,
+      "Name": "Nano Crystal (Luck's Capricious Consequence)",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_IT_R_FINAL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262907,
+      "Name": "The Raymond Richards III Trophy",
+      "Ql": "level"
+     },
+     {
+      "Id": 260694,
+      "Name": "Component Platform of Stamina",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

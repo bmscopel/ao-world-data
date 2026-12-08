@@ -1,0 +1,67 @@
+{
+ "@@Q_SMG_R_BOOK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 203453,
+      "Name": "Superior Sentinel Armor Helmet",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SMG_R_SLEEVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 203450,
+      "Name": "Superior Sentinel Armor Sleeves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SMG_R_BOOTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 203452,
+      "Name": "Superior Sentinel Armor Boots",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SMG_R_GLOVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 203455,
+      "Name": "Superior Sentinel Armor Gloves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SMG_R_PANTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 203454,
+      "Name": "Superior Sentinel Armor Pants",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_MAUD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Say": "scan_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@"
+   ],
+   "Say": "scan_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_CHIP@@"
+   ],
+   "Say": "chip_offer"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_BRB@@"
+   ],
+   "Say": "brb_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "pay": {
+   "Text": "I'll pay the 15,000.",
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_CHIP@@",
+    "!HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@,@@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Goto": "pay_trade"
+  },
+  "haggle": {
+   "Text": "15,000 for a chip? Come on.",
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_CHIP@@",
+    "!HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@,@@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Goto": "haggled"
+  },
+  "tag": {
+   "Text": "I can't pay. Is there another way?",
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_CHIP@@",
+    "!HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@,@@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Goto": "tag_given"
+  },
+  "lost_scanner": {
+   "Text": "I lost your scanner.",
+   "If": [
+    "HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@,@@Q_BFQ_MARY_SCAN_RETURN@@",
+    "!has @@Q_BFQ_ITEM_META_SCANNER@@"
+   ],
+   "Goto": "new_scanner"
+  },
+  "lost_chip": {
+   "Text": "I lost the ID Chip.",
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_BRB@@",
+    "!has @@Q_BFQ_ITEM_ID_CHIP@@"
+   ],
+   "Goto": "new_chip"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Maud peers at a sample through thick goggles.{/emote}Yes? I'm busy."
+  },
+  "chip_offer": {
+   "Text": "An ID Chip? For a leet? 15,000 credits. Science isn't free.",
+   "Replies": [
+    "pay",
+    "haggle",
+    "tag"
+   ]
+  },
+  "pay_trade": {
+   "Text": [
+    "Put the credits in the window.",
+    "{opentrade}"
+   ]
+  },
+  "haggled": {
+   "Text": [
+    "{emote}Maud sighs.{/emote}Fine. 10,000, and not a credit less.",
+    "{opentrade}"
+   ]
+  },
+  "paid": {
+   "Text": [
+    "{completequest @@Q_BFQ_MARY_CHIP@@}",
+    "Pleasure doing business. Here's your chip."
+   ],
+   "Fail": "pay_failed"
+  },
+  "pay_failed": {
+   "Text": "Something went wrong. Talk to me again."
+  },
+  "tag_given": {
+   "Text": [
+    "{givequest @@Q_BFQ_MARY_SCAN_1@@}",
+    "{spawn @@Q_BFQ_ITEM_META_SCANNER@@ 1}",
+    "{spawn @@Q_BFQ_ITEM_SCORPIOD_SCENT@@ 1}",
+    "Then work for it. Tag a Pinner, a Tingler and a Twinger for me, in that order. Newland Desert has them, and so does the Wailing Wastes Whom-pah exit.",
+    "{delay 2}Take this scanner, and this scent. They come to it."
+   ],
+   "Fail": "no_room"
+  },
+  "scan_busy": {
+   "Text": "Pinner, Tingler, Twinger. In that order.",
+   "Replies": [
+    "lost_scanner"
+   ]
+  },
+  "scan_expected": {
+   "Text": [
+    "All three? My scanner, then.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_scanner"
+   ]
+  },
+  "scan_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_META_SCANNER@@ 1}",
+    "{completequest @@Q_BFQ_MARY_SCAN_RETURN@@}",
+    "{completequest @@Q_BFQ_MARY_CHIP@@}",
+    "Excellent data. Here's your chip, as promised."
+   ],
+   "Fail": "take_failed"
+  },
+  "brb_busy": {
+   "Text": "Trade the chip to the leet. It does the rest.",
+   "Replies": [
+    "lost_chip"
+   ]
+  },
+  "new_scanner": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_META_SCANNER@@ 1}",
+    "I have a spare. Try not to drop this one."
+   ],
+   "Fail": "no_room"
+  },
+  "new_chip": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_ID_CHIP@@ 1}",
+    "{emote}Maud grumbles and hands over another chip.{/emote}Unpaid. Don't tell anyone."
+   ],
+   "Fail": "no_room"
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "pay_full": {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_CHIP@@",
+    "!HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@,@@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Credits": 15000,
+   "Goto": "paid"
+  },
+  "pay_haggled": {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_CHIP@@",
+    "!HasAnyQuest @@Q_BFQ_MARY_SCAN_1@@,@@Q_BFQ_MARY_SCAN_2@@,@@Q_BFQ_MARY_SCAN_3@@,@@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Credits": 10000,
+   "Goto": "paid"
+  },
+  "scanner": {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_SCAN_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_META_SCANNER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "scan_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

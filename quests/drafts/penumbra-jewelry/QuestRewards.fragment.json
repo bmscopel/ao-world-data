@@ -1,0 +1,93 @@
+{
+ "@@Q_PJ_R_MISKA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269388,
+      "Name": "Brooch of Penumbra",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PJ_R_ZAVEN@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269342,
+      "Name": "Earrings of Penumbra",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PJ_R_SAMPLE_SLITHER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269313,
+      "Name": "Jagged Slither Tissue Sample",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PJ_R_SAMPLE_MOLOKH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269314,
+      "Name": "Anti-Molokh Tissue Sample",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PJ_R_SAMPLE_SCOURGE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269315,
+      "Name": "Notum Scourge Tissue Sample",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PJ_R_BAXTER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269396,
+      "Name": "Ring of Penumbra",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PJ_R_JADEN@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 269207,
+      "Name": "Necklace of Penumbra",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

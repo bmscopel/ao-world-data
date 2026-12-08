@@ -1,0 +1,68 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-fanatic",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_HELLION_IMP_FILIO@@",
+      "At": [
+       770,
+       0,
+       3500
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_HELLION_IMP_FRUCTUM@@",
+      "At": [
+       1300,
+       0,
+       3560
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_HELLION_IMP_FECIT@@",
+      "At": [
+       1890,
+       0,
+       4040
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_HELLION_IMP_FUISSE@@",
+      "At": [
+       2350,
+       0,
+       3800
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_MOB_FANATIC@@"
+  }
+ ]
+}

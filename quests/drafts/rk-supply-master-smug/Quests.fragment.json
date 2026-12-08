@@ -1,0 +1,129 @@
+[
+ {
+  "Hash": "@@Q_SMG_BOOK@@",
+  "Name": "Supply Master Smug Quests",
+  "Title": "Bring Supply Master Smug the little brown book",
+  "Description": "Bring Supply Master Smug the little brown book<BR><BR>Supply Master Smug, behind the wire fence in front of the tall silo-like building in the Sentinel's Tower Research Base in the Wailing Wastes, wants the ledger his Omni-Tek counterpart keeps. Supply Master Eel carries it in the Secondary Omni-Tek Base in Avalon (900x1600). The base is well guarded; bring friends. Trade the book to Smug.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_SMG_ITEM_BOOK@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 505,
+    "X": 900,
+    "Y": 0,
+    "Z": 1600
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SMG_R_BOOK@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SMG_SLEEVES@@",
+  "Name": "Supply Master Smug Quests",
+  "Title": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Sleeves",
+  "Description": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Sleeves<BR><BR>Supply Master Smug takes Omni-Armed Forces armour off your hands, no questions asked, and swaps it for Sentinel gear. Give him the DNA-Locked Omni-Armed Forces Sleeves and he hands back the Superior Sentinel Armor Sleeves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_SMG_ITEM_OTAF_SLEEVES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SMG_R_SLEEVES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SMG_BOOTS@@",
+  "Name": "Supply Master Smug Quests",
+  "Title": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Boots",
+  "Description": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Boots<BR><BR>Supply Master Smug takes Omni-Armed Forces armour off your hands, no questions asked, and swaps it for Sentinel gear. Give him the DNA-Locked Omni-Armed Forces Boots and he hands back the Superior Sentinel Armor Boots.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_SMG_ITEM_OTAF_BOOTS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SMG_R_BOOTS@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SMG_GLOVES@@",
+  "Name": "Supply Master Smug Quests",
+  "Title": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Gloves",
+  "Description": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Gloves<BR><BR>Supply Master Smug takes Omni-Armed Forces armour off your hands, no questions asked, and swaps it for Sentinel gear. Give him the DNA-Locked Omni-Armed Forces Gloves and he hands back the Superior Sentinel Armor Gloves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_SMG_ITEM_OTAF_GLOVES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SMG_R_GLOVES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SMG_PANTS@@",
+  "Name": "Supply Master Smug Quests",
+  "Title": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Pants",
+  "Description": "Trade Supply Master Smug the DNA-Locked Omni-Armed Forces Pants<BR><BR>Supply Master Smug takes Omni-Armed Forces armour off your hands, no questions asked, and swaps it for Sentinel gear. Give him the DNA-Locked Omni-Armed Forces Pants and he hands back the Superior Sentinel Armor Pants.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_SMG_ITEM_OTAF_PANTS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SMG_R_PANTS@@"
+  }
+ }
+]

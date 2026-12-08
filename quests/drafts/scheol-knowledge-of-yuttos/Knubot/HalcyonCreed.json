@@ -1,0 +1,176 @@
+{
+ "Npcs": [
+  "@@NPC_IND_HALCYON_CREED@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_HC_R_RET@@"
+   ],
+   "Say": "ret_r"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_KY_HC_U_RET@@"
+   ],
+   "Say": "ret_u"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_HC_R1@@,@@Q_KY_HC_R2@@,@@Q_KY_HC_R3@@,@@Q_KY_HC_U1@@,@@Q_KY_HC_U2@@,@@Q_KY_HC_U3@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "!quest @@Q_KY_HC_R1@@ done",
+    "!HasQuest @@Q_KY_HC_R1@@",
+    "!quest @@Q_KY_HC_U1@@ done",
+    "!HasQuest @@Q_KY_HC_U1@@"
+   ],
+   "Any": [
+    "quest @@Q_KY_SAME_RET@@ done",
+    "quest @@Q_KY_LIKE_RET@@ done"
+   ],
+   "Say": "choose"
+  },
+  {
+   "Any": [
+    "quest @@Q_KY_HC_R_RET@@ done",
+    "quest @@Q_KY_HC_U_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "show_r": {
+   "Text": "I hold the Key to the Garden of Ocra.",
+   "If": [
+    "HasQuest @@Q_KY_HC_R_RET@@",
+    "has @@Q_KY_ITEM_KEY_OCRA@@"
+   ],
+   "Goto": "ret_r_done"
+  },
+  "show_u": {
+   "Text": "I hold the Key to the Garden of Roch.",
+   "If": [
+    "HasQuest @@Q_KY_HC_U_RET@@",
+    "has @@Q_KY_ITEM_KEY_ROCH@@"
+   ],
+   "Goto": "ret_u_done"
+  },
+  "no_key": {
+   "Text": "I have no key yet.",
+   "Goto": "no_key_line"
+  },
+  "serve_ocra": {
+   "Text": "I stand with the Redeemed, with Ocra.",
+   "If": [
+    "!quest @@Q_KY_HC_R1@@ done",
+    "!HasQuest @@Q_KY_HC_R1@@",
+    "!quest @@Q_KY_HC_U1@@ done",
+    "!HasQuest @@Q_KY_HC_U1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "ocra_given"
+  },
+  "serve_roch": {
+   "Text": "I stand with the Unredeemed, with Roch.",
+   "If": [
+    "!quest @@Q_KY_HC_R1@@ done",
+    "!HasQuest @@Q_KY_HC_R1@@",
+    "!quest @@Q_KY_HC_U1@@ done",
+    "!HasQuest @@Q_KY_HC_U1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Goto": "roch_given"
+  },
+  "decline": {
+   "Text": "I need to think.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "ret_r": {
+   "Text": "You have fought for your side. Now show me your place in its garden.",
+   "Replies": [
+    "show_r",
+    "no_key"
+   ]
+  },
+  "ret_r_done": {
+   "Text": [
+    "{completequest @@Q_KY_HC_R_RET@@}",
+    "{emote}Halcyon Creed looks at the key a long time.{/emote}",
+    "{delay 2}Then take this essence to Clear Thought Three."
+   ]
+  },
+  "ret_u": {
+   "Text": "You have fought for your side. Now show me your place in its garden.",
+   "Replies": [
+    "show_u",
+    "no_key"
+   ]
+  },
+  "ret_u_done": {
+   "Text": [
+    "{completequest @@Q_KY_HC_U_RET@@}",
+    "{emote}Halcyon Creed looks at the key a long time.{/emote}",
+    "{delay 2}Then take this essence to Clear Thought Three."
+   ]
+  },
+  "no_key_line": {
+   "Text": "Then earn it from your temple's prophet, and come back."
+  },
+  "busy": {
+   "Text": "Three of each, outside the other temple."
+  },
+  "choose": {
+   "Text": [
+    "{emote}The Yutto speaks without looking at you.{/emote}",
+    "{delay 1}Ocra or Roch. Every human here chooses. Which do you serve?"
+   ],
+   "Replies": [
+    "serve_ocra",
+    "serve_roch",
+    "decline"
+   ]
+  },
+  "ocra_given": {
+   "Text": [
+    "{givequest @@Q_KY_HC_R1@@}",
+    "Then three Cama-Els, three Calan-Curs and three Sun-Lens, outside the Unredeemed Temple."
+   ]
+  },
+  "roch_given": {
+   "Text": [
+    "{givequest @@Q_KY_HC_U1@@}",
+    "Then three El-Karats, three Or-Modas and three Cur-Mans, outside the Redeemed Temple."
+   ]
+  },
+  "later": {
+   "Text": "Think, then."
+  },
+  "all_done": {
+   "Text": "Clear Thought Three has use for that essence."
+  },
+  "fallback": {
+   "Text": "{emote}Halcyon Creed waits.{/emote}"
+  }
+ }
+}

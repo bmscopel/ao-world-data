@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_RochGarden_ProphetEckelRoch",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 60000,
+   "Do": [
+    {
+     "Say": "Roch! One of yours brings you your sister's work!"
+    },
+    {
+     "Wait": 2000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_OSA_NPC_UNREDEEMED_ROCH@@",
+      "Offset": [
+       0,
+       0,
+       3
+      ],
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_RGK_NPC_ECKEL_ROCH@@"
+  }
+ ]
+}

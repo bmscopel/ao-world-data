@@ -1,0 +1,100 @@
+{
+ "Npcs": [
+  "@@Q_OGK_NPC_EMPATH@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OGK_EMPATH@@"
+   ],
+   "Say": "ocra_talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_CLOTH@@",
+    "has @@Q_OGK_ITEM_CLOTH@@"
+   ],
+   "Say": "cloth_talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_EMPATH_BLESS@@"
+   ],
+   "Say": "bless_expected"
+  },
+  {
+   "Say": "silent"
+  }
+ ],
+ "Replies": {
+  "give_blessed": {
+   "Text": "Ocra has blessed your pattern. Take it.",
+   "If": [
+    "HasQuest @@Q_OSA_EMPATH_BLESS@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "silent": {
+   "Text": "{emote}The Empath stares through you, as if you were not there.{/emote}"
+  },
+  "ocra_talk": {
+   "Text": [
+    "{completequest @@Q_OGK_EMPATH@@}",
+    "{emote}The Empath sways, her voice thin as smoke.{/emote}",
+    "{delay 2}So tired... Miller... where did you take me, Miller?",
+    "{delay 3}{emote}A scrap of cloth slips from her fingers as she starts to fade.{/emote}{npcevent 1}"
+   ],
+   "Fail": "silent"
+  },
+  "cloth_talk": {
+   "Text": [
+    "{completequest @@Q_OSA_CLOTH@@}",
+    "{emote}The Empath reaches for the cloth but does not take it.{/emote}",
+    "{delay 2}Eric... Eric Miller. He wore this. He is still with them, in the dark temple. He does not remember me."
+   ],
+   "Fail": "silent"
+  },
+  "bless_expected": {
+   "Text": "{emote}The Empath turns towards you. For once she seems to see you.{/emote}",
+   "Replies": [
+    "give_blessed"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Is it... mine?",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "{emote}The Empath does not react.{/emote}"
+  },
+  "bless_taken": {
+   "Text": [
+    "{take @@Q_OSA_ITEM_BLESSED@@ 1}{completequest @@Q_OSA_EMPATH_BLESS@@}",
+    "{emote}The Empath holds the pattern to her chest and grows still.{/emote}",
+    "{delay 2}I can wait now. Take this. I will not need it any more.",
+    "{delay 2}{emote}Her outline thins, and she is gone.{/emote}{npcevent 1}"
+   ],
+   "Fail": "refused"
+  }
+ },
+ "Trades": {
+  "blessed": {
+   "If": [
+    "HasQuest @@Q_OSA_EMPATH_BLESS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSA_ITEM_BLESSED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bless_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

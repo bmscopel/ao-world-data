@@ -1,0 +1,1109 @@
+[
+ {
+  "Hash": "@@Q_XCO_FIND_GREETER@@",
+  "Name": "Xan Civilization",
+  "Title": "Find One Who Greets Wanderers",
+  "Description": "Find One Who Greets Wanderers<BR><BR>One Who Points the Way (At the Gates, 1972x51) told you of the Xan. One Who Greets Wanderers, at 126x129, will teach you more.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_GREETS_WANDERERS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_STINGER@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 3 Stingers",
+  "Description": "Kill 3 Stingers<BR><BR>One Who Greets Wanderers is hungry. Kill three Stingers in the water to the north. Bring scuba gear.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_XCO_MOB_STINGER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_FISH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_FISH@@",
+  "Name": "Xan Civilization",
+  "Title": "Bring the fish to One Who Greets Wanderers",
+  "Description": "Bring the fish to One Who Greets Wanderers<BR><BR>Hand the Bundle Of Fish to One Who Greets Wanderers.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_GREETS_WANDERERS@@",
+   "SpecItem": "@@Q_XCO_ITEM_BUNDLE_OF_FISH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_INSIGNIAS@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 268374,
+    "Name": "Bundle Of Fish",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_SPIRIT_CASC@@",
+  "Name": "Xan Civilization",
+  "Title": "Locate a Cascading Spirit",
+  "Description": "Locate a Cascading Spirit<BR><BR>Fourth Watch Down (The Pool, 1918x519) wants four spirits located: Cascading, Voluminous, Slinking and Magnanimous. Target each one. The Cascading Spirits stay near the Yutto; look for the others near the Eastern Incarnator.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_CASCADING_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SPIRIT_VOL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SPIRIT_VOL@@",
+  "Name": "Xan Civilization",
+  "Title": "Locate a Voluminous Spirit",
+  "Description": "Locate a Voluminous Spirit<BR><BR>Fourth Watch Down (The Pool, 1918x519) wants four spirits located: Cascading, Voluminous, Slinking and Magnanimous. Target each one. The Cascading Spirits stay near the Yutto; look for the others near the Eastern Incarnator.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_VOLUMINOUS_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SPIRIT_SLINK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SPIRIT_SLINK@@",
+  "Name": "Xan Civilization",
+  "Title": "Locate a Slinking Spirit",
+  "Description": "Locate a Slinking Spirit<BR><BR>Fourth Watch Down (The Pool, 1918x519) wants four spirits located: Cascading, Voluminous, Slinking and Magnanimous. Target each one. The Cascading Spirits stay near the Yutto; look for the others near the Eastern Incarnator.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_SLINKING_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SPIRIT_MAGN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SPIRIT_MAGN@@",
+  "Name": "Xan Civilization",
+  "Title": "Locate a Magnanimous Spirit",
+  "Description": "Locate a Magnanimous Spirit<BR><BR>Fourth Watch Down (The Pool, 1918x519) wants four spirits located: Cascading, Voluminous, Slinking and Magnanimous. Target each one. The Cascading Spirits stay near the Yutto; look for the others near the Eastern Incarnator.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_MAGNANIMOUS_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SPIRITS_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SPIRITS_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to Fourth Watch Down",
+  "Description": "Return to Fourth Watch Down<BR><BR>You found all four spirits. Return to Fourth Watch Down.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_KANEL_1@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_XCO_DEN_LOSA@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 5 Den Losa",
+  "Description": "Kill 5 Den Losa<BR><BR>Operator Xum-Nar Dal (Watcher's Keep, 1324x2392) wants the Den Losa and El Kael around the keep thinned. Kill five of each, then the Custodian Car-Mea.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_XCO_MOB_DEN_LOSA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_EL_KAEL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_EL_KAEL@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 5 El Kael",
+  "Description": "Kill 5 El Kael<BR><BR>Now five El Kael.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_XCO_MOB_EL_KAEL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_CAR_MEA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_CAR_MEA@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill Car-Mea the Custodian",
+  "Description": "Kill Car-Mea the Custodian<BR><BR>Last, Car-Mea the Custodian. Every member of a team must kill one.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_CAR_MEA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_CUSTODIAN_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_CUSTODIAN_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to Operator Xum-Nar Dal",
+  "Description": "Return to Operator Xum-Nar Dal<BR><BR>Car-Mea is dead. Return to Operator Xum-Nar Dal.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_KANEL_2@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_XCO_SHARD_1@@",
+  "Name": "Xan Civilization",
+  "Title": "Collect the Adonis Recollection Shards",
+  "Description": "Collect the Adonis Recollection Shards<BR><BR>Scott Free (Adonis City, 1634x568) wants three recollection shards: green, peach and purple. The Scintillated Spirits just north of him carry them. Kill one.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_SCINTILLATED_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SHARD_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SHARD_2@@",
+  "Name": "Xan Civilization",
+  "Title": "Collect a second shard",
+  "Description": "Collect a second shard<BR><BR>You have the green shard. Kill another Scintillated Spirit.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_SCINTILLATED_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SHARD_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268384,
+    "Name": "Green Adonis Recollection Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_SHARD_3@@",
+  "Name": "Xan Civilization",
+  "Title": "Collect a third shard",
+  "Description": "Collect a third shard<BR><BR>You have the peach shard. One more Scintillated Spirit.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_SCINTILLATED_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SHARDS_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268386,
+    "Name": "Peach Adonis Recollection Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_SHARDS_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Bring the shards to Scott Free",
+  "Description": "Bring the shards to Scott Free<BR><BR>Hand the three shards to Scott Free.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_SCOTT_FREE@@",
+   "SpecItem": "@@Q_XCO_ITEM_SHARD_PURPLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_AMOK@@",
+  "Reward": {
+   "Hash": "@@Q_XCO_R_KANEL_3@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 268387,
+    "Name": "Purple Adonis Recollection Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_AMOK@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill Amok Baraton",
+  "Description": "Kill Amok Baraton<BR><BR>Scott Free wants Amok Baraton dead.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_AMOK_BARATON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_AMOK_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_AMOK_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to Scott Free",
+  "Description": "Return to Scott Free<BR><BR>Amok Baraton is dead. Tell Scott Free.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_KANEL_4@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_XCO_RUINS_GUARDIAN@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill the Ruins Guardian",
+  "Description": "Kill the Ruins Guardian<BR><BR>Dr. Aleksander Koumas (The Dig, 1429x625) cannot dig while the ruin's guards stand. Kill the Ruins Guardian, the Ruins Defender and the Ruins Protector, north-west of him. They hide until someone comes near.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_RUINS_GUARDIAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_RUINS_DEFENDER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_RUINS_DEFENDER@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill the Ruins Defender",
+  "Description": "Kill the Ruins Defender<BR><BR>Dr. Aleksander Koumas (The Dig, 1429x625) cannot dig while the ruin's guards stand. Kill the Ruins Guardian, the Ruins Defender and the Ruins Protector, north-west of him. They hide until someone comes near.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_RUINS_DEFENDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_RUINS_PROTECTOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_RUINS_PROTECTOR@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill the Ruins Protector",
+  "Description": "Kill the Ruins Protector<BR><BR>Dr. Aleksander Koumas (The Dig, 1429x625) cannot dig while the ruin's guards stand. Kill the Ruins Guardian, the Ruins Defender and the Ruins Protector, north-west of him. They hide until someone comes near.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_RUINS_PROTECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_RUINS_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_RUINS_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to Dr. Koumas",
+  "Description": "Return to Dr. Koumas<BR><BR>The ruin is clear. Return to Dr. Koumas.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_EMBRYO@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_XCO_SYNAPTID@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 5 Sizzling Synaptids",
+  "Description": "Kill 5 Sizzling Synaptids<BR><BR>Dr. Marko Steffensen (Sacellum, 1916x2592) studies the sea life. Kill five Sizzling Synaptids around the underwater garden statues.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_XCO_MOB_SIZZLING_SYNAPTID@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_LONE_SHARK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_LONE_SHARK@@",
+  "Name": "Xan Civilization",
+  "Title": "Sight a Lone Shark",
+  "Description": "Sight a Lone Shark<BR><BR>Find a Lone Shark and target it. Do not kill it.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_LONE_SHARK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_BLORRG_1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_BLORRG_1@@",
+  "Name": "Xan Civilization",
+  "Title": "Collect samples from the Aegis Blorrgs",
+  "Description": "Collect samples from the Aegis Blorrgs<BR><BR>Aegis Blorrgs carry the three samples Dr. Steffensen wants. Kill one.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_AEGIS_BLORRG@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_BLORRG_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_BLORRG_2@@",
+  "Name": "Xan Civilization",
+  "Title": "Collect a second sample",
+  "Description": "Collect a second sample<BR><BR>You have a Gelatinous Substance. Kill another Aegis Blorrg.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_AEGIS_BLORRG@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_BLORRG_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268462,
+    "Name": "Gelatinous Substance",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_BLORRG_3@@",
+  "Name": "Xan Civilization",
+  "Title": "Collect a third sample",
+  "Description": "Collect a third sample<BR><BR>You have the Jellyfish Tentacles. One more Aegis Blorrg.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_AEGIS_BLORRG@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_BLORRG_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268463,
+    "Name": "Jellyfish Tentacles",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_BLORRG_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Bring the samples to Dr. Steffensen",
+  "Description": "Bring the samples to Dr. Steffensen<BR><BR>Hand the Gelatinous Substance, the Jellyfish Tentacles and the Jellyfish Rhopalium to Dr. Steffensen.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_STEFFENSEN@@",
+   "SpecItem": "@@Q_XCO_ITEM_RHOPALIUM@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_ADVENTS@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 268464,
+    "Name": "Jellyfish Rhopalium",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_DRYAD@@",
+  "Name": "Xan Civilization",
+  "Title": "Investigate the mysterious creature",
+  "Description": "Investigate the mysterious creature<BR><BR>Dr. Steffensen has heard of a huge creature in the water. Kill the Muddy Dryad on its platform. It pulls attackers into the water.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_MUDDY_DRYAD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_DRYAD_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_DRYAD_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Bring the tissue sample to Dr. Steffensen",
+  "Description": "Bring the tissue sample to Dr. Steffensen<BR><BR>Hand the Dryad Tissue Sample to Dr. Steffensen.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_STEFFENSEN@@",
+   "SpecItem": "@@Q_XCO_ITEM_DRYAD_TISSUE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268460,
+    "Name": "Dryad Tissue Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_LEAVES@@",
+  "Name": "Xan Civilization",
+  "Title": "Ask Jackson Turnfloat for medicine",
+  "Description": "Ask Jackson Turnfloat for medicine<BR><BR>One Who Gives Warnings (The Hourglass, 2544x980) is unwell. Jackson Turnfloat, watching the Golems south-west of the Yutto, knows a remedy.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_JACKSON_TURNFLOAT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_AMBERGRIS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_AMBERGRIS@@",
+  "Name": "Xan Civilization",
+  "Title": "Take Molokh Ambergris",
+  "Description": "Take Molokh Ambergris<BR><BR>Jackson gave you Leaves Of Tanacetum Parthenium. The remedy also needs Molokh Ambergris: kill a Molokh near him.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_MOLOKH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_MIXTURE@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268438,
+    "Name": "Leaves Of Tanacetum Parthenium",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_MIXTURE@@",
+  "Name": "Xan Civilization",
+  "Title": "Make the Soothing Mixture",
+  "Description": "Make the Soothing Mixture<BR><BR>Combine the Leaves Of Tanacetum Parthenium with the Molokh Ambergris.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_XCO_ITEM_SOOTHING_MIXTURE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_MIXTURE_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268458,
+    "Name": "Molokh Ambergris",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_MIXTURE_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Bring the Soothing Mixture to One Who Gives Warnings",
+  "Description": "Bring the Soothing Mixture to One Who Gives Warnings<BR><BR>Hand the Soothing Mixture to One Who Gives Warnings.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_NPC_GIVES_WARNINGS@@",
+   "SpecItem": "@@Q_XCO_ITEM_SOOTHING_MIXTURE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SCAN_ELEMENTS@@",
+  "Reward": {
+   "Hash": "@@Q_XCO_R_NCU@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_XCO_SCAN_ELEMENTS@@",
+  "Name": "Xan Civilization",
+  "Title": "Scan the Heckler of Elements",
+  "Description": "Scan the Heckler of Elements<BR><BR>One Who Gives Warnings gave you a Metamorphic Petrology Scanner. Use it on the Heckler of Elements, of Harmony and of Dreams on the brink to the north, then on the Dormant Golem to the south.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_HECKLER_ELEMENTS@@",
+   "SpecItem": "@@Q_XCO_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SCAN_HARMONY@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 268396,
+    "Name": "Metamorphic Petrology Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_XCO_SCAN_HARMONY@@",
+  "Name": "Xan Civilization",
+  "Title": "Scan the Heckler of Harmony",
+  "Description": "Scan the Heckler of Harmony<BR><BR>One Who Gives Warnings gave you a Metamorphic Petrology Scanner. Use it on the Heckler of Elements, of Harmony and of Dreams on the brink to the north, then on the Dormant Golem to the south.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_HECKLER_HARMONY@@",
+   "SpecItem": "@@Q_XCO_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SCAN_DREAMS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SCAN_DREAMS@@",
+  "Name": "Xan Civilization",
+  "Title": "Scan the Heckler of Dreams",
+  "Description": "Scan the Heckler of Dreams<BR><BR>One Who Gives Warnings gave you a Metamorphic Petrology Scanner. Use it on the Heckler of Elements, of Harmony and of Dreams on the brink to the north, then on the Dormant Golem to the south.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_HECKLER_DREAMS@@",
+   "SpecItem": "@@Q_XCO_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SCAN_GOLEM@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SCAN_GOLEM@@",
+  "Name": "Xan Civilization",
+  "Title": "Scan the Dormant Golem",
+  "Description": "Scan the Dormant Golem<BR><BR>One Who Gives Warnings gave you a Metamorphic Petrology Scanner. Use it on the Heckler of Elements, of Harmony and of Dreams on the brink to the north, then on the Dormant Golem to the south.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_DORMANT_GOLEM@@",
+   "SpecItem": "@@Q_XCO_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_SCAN_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_SCAN_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to One Who Gives Warnings",
+  "Description": "Return to One Who Gives Warnings<BR><BR>All four scans are done. Return to One Who Gives Warnings.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_WILLS@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_XCO_NUMB@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 4 Numb Eremites",
+  "Description": "Kill 4 Numb Eremites<BR><BR>One Who Remembers The Past (Piercing Tundra, 1602x2858) wants the peninsula to the west cleared: four Numb Eremites, four Brisk Dryads, four Malah Dors. The eremites hide under the snow.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_XCO_MOB_NUMB_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_BRISK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_BRISK@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 4 Brisk Dryads",
+  "Description": "Kill 4 Brisk Dryads<BR><BR>Now four Brisk Dryads.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_XCO_MOB_BRISK_DRYAD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_MALAH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_MALAH@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill 4 Malah Dors",
+  "Description": "Kill 4 Malah Dors<BR><BR>Last, four Malah Dors.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_XCO_MOB_MALAH_DOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_REMEMBER_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_REMEMBER_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to One Who Remembers The Past",
+  "Description": "Return to One Who Remembers The Past<BR><BR>The peninsula is clear. Return to One Who Remembers The Past.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_TAGNAT@@",
+  "Name": "Xan Civilization",
+  "Title": "Kill Tower Keeper Tagnat",
+  "Description": "Kill Tower Keeper Tagnat<BR><BR>Mourning Calamity Five (The Vortex, 1925x1108) wants Tower Keeper Tagnat dead, on the bridge high above Adonis. Stay close to him; his fires burn at range.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XCO_MOB_TAGNAT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_XCO_TAGNAT_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_XCO_TAGNAT_RET@@",
+  "Name": "Xan Civilization",
+  "Title": "Return to Mourning Calamity Five",
+  "Description": "Return to Mourning Calamity Five<BR><BR>Tagnat is dead. Jump from the bridge and return to Mourning Calamity Five.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_XCO_R_BRAIN@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

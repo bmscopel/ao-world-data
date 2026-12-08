@@ -1,0 +1,105 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-collector-botanicus",
+ "Params": {
+  "Cocoon": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    15000,
+    20000
+   ],
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_ORCHID@@",
+      "Count": 2,
+      "Radius": 8,
+      "LevelPercent": 60,
+      "JoinFight": false,
+      "Tag": "orchid"
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "orchid",
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "CastNano": {
+      "Nano": "$Cocoon",
+      "Target": "RandomHostile",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_SPROUT@@",
+      "Offset": [
+       0,
+       0,
+       3
+      ],
+      "LifetimeSeconds": 10,
+      "LevelPercent": 60
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_COL_MOB_BOTANICUS@@",
+   "Args": {
+    "Cocoon": "@@Q_COL_NANO_COCOON@@"
+   }
+  }
+ ]
+}

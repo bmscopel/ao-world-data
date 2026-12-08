@@ -1,0 +1,2725 @@
+[
+ {
+  "Hash": "@@Q_LAR_RACKET_FIND@@",
+  "Name": "Making a Racket",
+  "Title": "Find Dr. Torgrim Ness",
+  "Description": "Find Dr. Torgrim Ness<BR><BR>The Alien Agency Handler says a scientist in Arid Rift wants help with a device. Go in through the fence, head west past the Collectors and the crystal shards, then take the unmarked stone ramp sharply to the right.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_NESS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_RACKET_PARTS1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_RACKET_PARTS1@@",
+  "Name": "Making a Racket",
+  "Title": "Gather the decoy parts",
+  "Description": "Gather the decoy parts<BR><BR>Dr. Ness needs four parts that the Assembler aliens carry, near the Assembler Leader. Thin out the Assemblers until you have them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_ASSEMBLER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_RACKET_DECOY1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_RACKET_DECOY1@@",
+  "Name": "Making a Racket",
+  "Title": "Build Ness' Decoy Device",
+  "Description": "Build Ness' Decoy Device<BR><BR>Combine the parts in order: the cellular assembler with the nano wire, that with the carbon fiber tube, and that with the flip-flop. The result is Ness' Decoy Device.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_DECOY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_RACKET_GIVE@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275464,
+    "Name": "Semi Working Cellular Assembler",
+    "Quality": 1
+   },
+   {
+    "Id": 275461,
+    "Name": "Insulated Nano Wire",
+    "Quality": 1
+   },
+   {
+    "Id": 275462,
+    "Name": "Tube of Flexible Carbon Fiber",
+    "Quality": 1
+   },
+   {
+    "Id": 275463,
+    "Name": "Set-and-Reset Flip-Flop",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_RACKET_GIVE@@",
+  "Name": "Making a Racket",
+  "Title": "Give the decoy to Dr. Ness",
+  "Description": "Give the decoy to Dr. Ness<BR><BR>Hand Ness' Decoy Device to Dr. Ness.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_NESS@@",
+   "SpecItem": "@@ITEM_LAR_DECOY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_RACKET_PARTS2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_RACKET_PARTS2@@",
+  "Name": "Making a Racket",
+  "Title": "Gather the parts again",
+  "Description": "Gather the parts again<BR><BR>Dr. Ness wrote you a replotting algorithm. A second decoy built with it will fold space for you. Get the four Assembler parts once more.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_ASSEMBLER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_RACKET_SHIFTER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_RACKET_SHIFTER@@",
+  "Name": "Making a Racket",
+  "Title": "Build the Transmographic Dimension Shifter",
+  "Description": "Build the Transmographic Dimension Shifter<BR><BR>Build a second Ness' Decoy Device the same way, then combine it with the Algorithm: Replotting Matrix. Target yourself and use the Shifter to jump back to the Arid Rift entrance; it only works inside Arid Rift.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_SHIFTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275464,
+    "Name": "Semi Working Cellular Assembler",
+    "Quality": 1
+   },
+   {
+    "Id": 275461,
+    "Name": "Insulated Nano Wire",
+    "Quality": 1
+   },
+   {
+    "Id": 275462,
+    "Name": "Tube of Flexible Carbon Fiber",
+    "Quality": 1
+   },
+   {
+    "Id": 275463,
+    "Name": "Set-and-Reset Flip-Flop",
+    "Quality": 1
+   },
+   {
+    "Id": 288453,
+    "Name": "Algorithm: Replotting Matrix",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_FIND_RYKER@@",
+  "Name": "Arid Rift",
+  "Title": "Find Unicorn Commander Ryker",
+  "Description": "Find Unicorn Commander Ryker<BR><BR>The Unicorn Coordinator sent you to Arid Rift: west and southwest around the ravine to the sign, right, up the ramp past the sentries and onto the portal. Commander Ryker is the first one you meet inside.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_RYKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_FIND_HOCK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_FIND_HOCK@@",
+  "Name": "Arid Rift",
+  "Title": "Find Demolitionist Hock",
+  "Description": "Find Demolitionist Hock<BR><BR>A Unicorn squad went missing beyond the big fence. Their contact is Demolitionist Hock. The fence is safe; there is an insurance terminal next to it. Kill the Regeneration Conduits first, and leave the Scoutships alone unless you want a fight.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_HOCK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_COCOONED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_COCOONED@@",
+  "Name": "Mission: Cocooned",
+  "Title": "Kill three alien cocoons",
+  "Description": "Kill three alien cocoons<BR><BR>Alien cocoons northeast of Hock are jamming his equipment. Destroy three of them within six hours. Ignore the larvae; Hock's men will deal with them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@MOB_LAR_COCOON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_COCOONED_RET@@",
+  "Reward": null,
+  "ExpiresAfterHours": 6
+ },
+ {
+  "Hash": "@@Q_LAR_COCOONED_RET@@",
+  "Name": "Mission: Cocooned",
+  "Title": "Return to Demolitionist Hock",
+  "Description": "Return to Demolitionist Hock<BR><BR>The three cocoons are gone. Tell Hock.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_SHARD_1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_SHARD_1@@",
+  "Name": "Mission: Shiny Shards",
+  "Title": "Cut the Corrupted Crystal",
+  "Description": "Cut the Corrupted Crystal<BR><BR>Hock needs shards of the corrupted crystals to disable the self-destruct of the advanced units. The named crystals are a little greener than the rest. Follow the ridge, use the Crystal Cutter on the Corrupted Crystal first.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_CUTTER@@",
+   "WorldItem": "@@WORLD_LAR_CRYSTAL_PLAIN@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_SHARD_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275465,
+    "Name": "Crystal Cutter",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_SHARD_2@@",
+  "Name": "Mission: Shiny Shards",
+  "Title": "Cut the Pulsating Corrupted Crystal",
+  "Description": "Cut the Pulsating Corrupted Crystal<BR><BR>Next, cut the Pulsating Corrupted Crystal. It blinds you for a few seconds.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_CUTTER@@",
+   "WorldItem": "@@WORLD_LAR_CRYSTAL_PULSATING@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_SHARD_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275474,
+    "Name": "Corrupted Crystal Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_SHARD_3@@",
+  "Name": "Mission: Shiny Shards",
+  "Title": "Cut the Oozing Corrupted Crystal",
+  "Description": "Cut the Oozing Corrupted Crystal<BR><BR>Next, cut the Oozing Corrupted Crystal. It glues your feet to the ground.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_CUTTER@@",
+   "WorldItem": "@@WORLD_LAR_CRYSTAL_OOZING@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_SHARD_4@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275474,
+    "Name": "Corrupted Crystal Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_SHARD_4@@",
+  "Name": "Mission: Shiny Shards",
+  "Title": "Cut the Polluting Corrupted Crystal",
+  "Description": "Cut the Polluting Corrupted Crystal<BR><BR>Last, cut the Polluting Corrupted Crystal. It leaves you with radiation sickness.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_CUTTER@@",
+   "WorldItem": "@@WORLD_LAR_CRYSTAL_POLLUTING@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_SHARD_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275474,
+    "Name": "Corrupted Crystal Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_SHARD_RET@@",
+  "Name": "Mission: Shiny Shards",
+  "Title": "Bring the shards to Hock",
+  "Description": "Bring the shards to Hock<BR><BR>Give Hock the four Corrupted Crystal Shards and his Crystal Cutter. They may all look alike in your bags; that is fine.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_HOCK@@",
+   "SpecItem": "@@ITEM_LAR_SHARD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BACK_RYKER@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275474,
+    "Name": "Corrupted Crystal Shard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_BACK_RYKER@@",
+  "Name": "Arid Rift",
+  "Title": "Report to Commander Ryker",
+  "Description": "Report to Commander Ryker<BR><BR>Hock has what he needs. Go back to Commander Ryker.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_RYKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_EVOLUTION@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_EVOLUTION@@",
+  "Name": "Mission: Evolution",
+  "Title": "Kill the Evolved Alien Entity",
+  "Description": "Kill the Evolved Alien Entity<BR><BR>Ryker wants the Evolved Alien Entity dead, a smaller cousin of the generals in the alien cities. Its location is on your map.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_EVOLVED_ENTITY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_EVOLUTION_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_EVOLUTION_RET@@",
+  "Name": "Mission: Evolution",
+  "Title": "Return to Commander Ryker",
+  "Description": "Return to Commander Ryker<BR><BR>The Evolved Alien Entity is dead. Tell Ryker. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DUSTERS_1@@",
+  "Reward": {
+   "Credits": 40000,
+   "Xp": 150000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_DUSTERS_1@@",
+  "Name": "Mission: Dust Brigade Dusters",
+  "Title": "Interrupt a Kamikaze Duster",
+  "Description": "Interrupt a Kamikaze Duster<BR><BR>Ryker gave you an Interrupter Tool. Target a Kamikaze Duster and use the tool on it; a pop means it worked. Without it, the Duster blows itself up.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_DUSTER@@",
+   "SpecItem": "@@ITEM_LAR_INTERRUPTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DUSTERS_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 276618,
+    "Name": "Interrupter Tool",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_DUSTERS_2@@",
+  "Name": "Mission: Dust Brigade Dusters",
+  "Title": "Interrupt another Kamikaze Duster",
+  "Description": "Interrupt another Kamikaze Duster<BR><BR>You found a PSI-Gamma Receiver. Interrupt another Duster.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_DUSTER@@",
+   "SpecItem": "@@ITEM_LAR_INTERRUPTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DUSTERS_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275508,
+    "Name": "PSI-Gamma Receiver",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_DUSTERS_3@@",
+  "Name": "Mission: Dust Brigade Dusters",
+  "Title": "Interrupt a third Kamikaze Duster",
+  "Description": "Interrupt a third Kamikaze Duster<BR><BR>You found a PSI-Gamma Transmitter. One part is still missing.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_DUSTER@@",
+   "SpecItem": "@@ITEM_LAR_INTERRUPTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DUSTERS_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275506,
+    "Name": "PSI-Gamma Transmitter",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_DUSTERS_RET@@",
+  "Name": "Mission: Dust Brigade Dusters",
+  "Title": "Bring the PSI-Gamma parts to Ryker",
+  "Description": "Bring the PSI-Gamma parts to Ryker<BR><BR>You have the PSI-Gamma Receiver, Transmitter and Converter. Give them to Ryker with his Interrupter Tool. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_RYKER@@",
+   "SpecItem": "@@ITEM_LAR_PSI_CONVERTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_XAN_PARSER@@",
+  "Reward": {
+   "Credits": 40000,
+   "Xp": 150000
+  },
+  "StartItems": [
+   {
+    "Id": 275507,
+    "Name": "PSI-Gamma Converter",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_XAN_PARSER@@",
+  "Name": "Mission: The Xan",
+  "Title": "Find Professor Morgan Parser",
+  "Description": "Find Professor Morgan Parser<BR><BR>Ryker thinks Professor Morgan Parser, back in the start area, will want to hear about what you have seen.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_PARSER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TRACE_1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TRACE_1@@",
+  "Name": "Mission: The Ancient Trace",
+  "Title": "Examine ruin 1",
+  "Description": "Examine ruin 1<BR><BR>Use the Magnifying Glass close to the entrance of the first great ruin (map 530x957). Stand right by the wall if nothing happens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MAGNIFIER@@",
+   "WorldItem": "@@WORLD_LAR_RUIN_1@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TRACE_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275510,
+    "Name": "Magnifying Glass",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_TRACE_2@@",
+  "Name": "Mission: The Ancient Trace",
+  "Title": "Examine ruin 2",
+  "Description": "Examine ruin 2<BR><BR>Use the Magnifying Glass close to the entrance of the second great ruin (map 775x771, a jump is needed). Stand right by the wall if nothing happens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MAGNIFIER@@",
+   "WorldItem": "@@WORLD_LAR_RUIN_2@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TRACE_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TRACE_3@@",
+  "Name": "Mission: The Ancient Trace",
+  "Title": "Examine ruin 3",
+  "Description": "Examine ruin 3<BR><BR>Use the Magnifying Glass close to the entrance of the third great ruin (map 782x388). Stand right by the wall if nothing happens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MAGNIFIER@@",
+   "WorldItem": "@@WORLD_LAR_RUIN_3@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TRACE_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TRACE_4@@",
+  "Name": "Mission: The Ancient Trace",
+  "Title": "Examine ruin 4",
+  "Description": "Examine ruin 4<BR><BR>Use the Magnifying Glass close to the entrance of the fourth great ruin (map 518x565). Stand right by the wall if nothing happens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MAGNIFIER@@",
+   "WorldItem": "@@WORLD_LAR_RUIN_4@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TRACE_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TRACE_RET@@",
+  "Name": "Mission: The Ancient Trace",
+  "Title": "Describe the ruins to Parser",
+  "Description": "Describe the ruins to Parser<BR><BR>You have looked at all four ruins. Tell Parser what you saw.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_CHA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_CHA@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Take a sample from Brittle Cha",
+  "Description": "Take a sample from Brittle Cha<BR><BR>Target Brittle Cha (map 510x841) and use the biopsy mixer on it to take an Epithelium Tissue Sample.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_BRITTLE_CHA@@",
+   "SpecItem": "@@ITEM_LAR_MIXER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_MIX1@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275512,
+    "Name": "Epithelium Biopsy Mixer",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_RIMAH@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Take a sample from Brittle Rimah",
+  "Description": "Take a sample from Brittle Rimah<BR><BR>Target Brittle Rimah (map 443x843) and use the biopsy mixer on it to take an Epithelium Tissue Sample.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_BRITTLE_RIMAH@@",
+   "SpecItem": "@@ITEM_LAR_MIXER_1@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_MIX2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_XOCH@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Take a sample from Brittle Xoch",
+  "Description": "Take a sample from Brittle Xoch<BR><BR>Target Brittle Xoch (map 562x823) and use the biopsy mixer on it to take an Epithelium Tissue Sample.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_BRITTLE_XOCH@@",
+   "SpecItem": "@@ITEM_LAR_MIXER_2@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_MIX3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_ILARI@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Take a sample from Brittle Ilari",
+  "Description": "Take a sample from Brittle Ilari<BR><BR>Target Brittle Ilari (map 593x729) and use the biopsy mixer on it to take an Epithelium Tissue Sample.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_BRITTLE_ILARI@@",
+   "SpecItem": "@@ITEM_LAR_MIXER_3@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_MIX4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_MIX1@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Combine the sample with the mixer",
+  "Description": "Combine the sample with the mixer<BR><BR>Combine the Epithelium Tissue Sample with the biopsy mixer before you take the next sample, or the next try fails.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MIXER_1@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_RIMAH@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275886,
+    "Name": "Epithelium Tissue Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_MIX2@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Combine the sample with the mixer",
+  "Description": "Combine the sample with the mixer<BR><BR>Combine the Epithelium Tissue Sample with the biopsy mixer before you take the next sample, or the next try fails.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MIXER_2@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_XOCH@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275886,
+    "Name": "Epithelium Tissue Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_MIX3@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Combine the sample with the mixer",
+  "Description": "Combine the sample with the mixer<BR><BR>Combine the Epithelium Tissue Sample with the biopsy mixer before you take the next sample, or the next try fails.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MIXER_3@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_ILARI@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275886,
+    "Name": "Epithelium Tissue Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_MIX4@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Combine the sample with the mixer",
+  "Description": "Combine the sample with the mixer<BR><BR>Combine the Epithelium Tissue Sample with the biopsy mixer before you take the next sample, or the next try fails.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_LAR_MIXER_FULL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GENOME_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275886,
+    "Name": "Epithelium Tissue Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_GENOME_RET@@",
+  "Name": "Mission: Genomes and Evidence",
+  "Title": "Bring the full mixer to Parser",
+  "Description": "Bring the full mixer to Parser<BR><BR>The Full Epithelium Biopsy Mixer holds all four samples. Give it to Parser. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_PARSER@@",
+   "SpecItem": "@@ITEM_LAR_MIXER_FULL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_GO_MASOUD@@",
+  "Reward": {
+   "Credits": 50000,
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_GO_MASOUD@@",
+  "Name": "Arid Rift",
+  "Title": "Speak to Professor Raji Masoud",
+  "Description": "Speak to Professor Raji Masoud<BR><BR>Parser wants his colleague Professor Raji Masoud brought in.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_MASOUD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_ARCH_FIND@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_ARCH_FIND@@",
+  "Name": "Mission: Archaeological Business",
+  "Title": "Find Dr. Ness again",
+  "Description": "Find Dr. Ness again<BR><BR>Masoud has lost touch with Dr. Ness. Take the same road as before: through the fence, west past the Collectors and the shards, right up the stone ramp.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_NESS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_FK_SIGNET@@",
+  "Name": "Mission: Finders Keepers 1",
+  "Title": "Find the Signet ring",
+  "Description": "Find the Signet ring<BR><BR>Dr. Ness dropped his finds when the aliens came. The signet ring lies near map 238x251; pick it up.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@WORLD_LAR_FIND_SIGNET@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_LAR_FK_SIGNET@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_FK_OSTRACON@@",
+  "Name": "Mission: Finders Keepers 2",
+  "Title": "Find the Ostracon",
+  "Description": "Find the Ostracon<BR><BR>Dr. Ness dropped his finds when the aliens came. The ostracon lies near map 573x231; pick it up.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@WORLD_LAR_FIND_OSTRACON@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_LAR_FK_OSTRACON@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_FK_ARROWHEAD@@",
+  "Name": "Mission: Finders Keepers 3",
+  "Title": "Find the Arrowhead",
+  "Description": "Find the Arrowhead<BR><BR>Dr. Ness dropped his finds when the aliens came. The arrowhead lies near map 748x336; pick it up.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@WORLD_LAR_FIND_ARROWHEAD@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_LAR_FK_ARROWHEAD@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_ARCH_REPORT@@",
+  "Name": "Mission: Archaeological Business",
+  "Title": "Take Ness's report to Masoud",
+  "Description": "Take Ness's report to Masoud<BR><BR>Ness wrote up his finds. Give Ness's Archaeological Report to Professor Masoud.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_MASOUD@@",
+   "SpecItem": "@@ITEM_LAR_REPORT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TALK_PARSER@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275719,
+    "Name": "Ness's Archaeological Report",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_TALK_PARSER@@",
+  "Name": "Arid Rift",
+  "Title": "Talk to Professor Parser",
+  "Description": "Talk to Professor Parser<BR><BR>Masoud has the report. Parser is next.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_PARSER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DELIVER_NESS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_DELIVER_NESS@@",
+  "Name": "Mission: Deliverance",
+  "Title": "Bring supplies to Dr. Ness",
+  "Description": "Bring supplies to Dr. Ness<BR><BR>Parser packed food and supplies for Ness, who has not eaten in days. Bring him the backpack.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_NESS@@",
+   "SpecItem": "@@ITEM_LAR_SUPPLIES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DELIVER_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275714,
+    "Name": "Backpack of Various Supplies",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_DELIVER_RET@@",
+  "Name": "Mission: Deliverance",
+  "Title": "Bring Ness's samples to Parser",
+  "Description": "Bring Ness's samples to Parser<BR><BR>Ness ate and gave you his sealed samples. Bring them to Parser. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_PARSER@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 40000,
+   "Xp": 150000
+  },
+  "StartItems": [
+   {
+    "Id": 275713,
+    "Name": "Ness's Sealed Samples",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_RUIN@@",
+  "Name": "Mission: A Way In",
+  "Title": "Examine the interior of the ruin",
+  "Description": "Examine the interior of the ruin<BR><BR>Ness wants a well-preserved ruin with a hollow core examined (map 647x530). Walk to its door with your team. Inside, each hallway has a Protector - Jaax'Sinuh and Collectors at the top of the steps. Let one person open each chest. The Curator waits at the end. The portal on the floor where you came in takes you out.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_CURATOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 4,
+  "Dungeon": {
+   "Mission": "loxAridRiftRuin",
+   "Quality": 215,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_CURATOR@@",
+  "Name": "Mission: Examine the Interior",
+  "Title": "Defeat Curator - Rimah'Uri",
+  "Description": "Defeat Curator - Rimah'Uri<BR><BR>The Curator guards the heart of the ruin. Defeat him.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_CURATOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CURATOR_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CURATOR_RET@@",
+  "Name": "Mission: Examine the Interior",
+  "Title": "Tell Parser about the ruin",
+  "Description": "Tell Parser about the ruin<BR><BR>The Curator is dead. Tell Parser what you found inside. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PROVE_1@@",
+  "Reward": {
+   "Credits": 60000,
+   "Xp": 250000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_PROVE_1@@",
+  "Name": "Mission: Prove the Connection",
+  "Title": "Kill an Alien Collector",
+  "Description": "Kill an Alien Collector<BR><BR>Parser believes the Collectors carry runes tied to the Xan. Kill one.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_ALIEN_COLLECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PROVE_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_PROVE_2@@",
+  "Name": "Mission: Prove the Connection",
+  "Title": "Kill another Alien Collector",
+  "Description": "Kill another Alien Collector<BR><BR>It dropped an Indigo Rune. Two more.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_ALIEN_COLLECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PROVE_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275715,
+    "Name": "Indigo Rune",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_PROVE_3@@",
+  "Name": "Mission: Prove the Connection",
+  "Title": "Kill a third Alien Collector",
+  "Description": "Kill a third Alien Collector<BR><BR>It dropped a Carmine Rune. One more.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_ALIEN_COLLECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PROVE_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275717,
+    "Name": "Carmine Rune",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_PROVE_RET@@",
+  "Name": "Mission: Prove the Connection",
+  "Title": "Bring the runes to Parser",
+  "Description": "Bring the runes to Parser<BR><BR>You have the Indigo, Carmine and Viridian Runes. Give all three to Parser.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_PARSER@@",
+   "SpecItem": "@@ITEM_LAR_RUNE_VIRIDIAN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLUE_ARENAE@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275716,
+    "Name": "Viridian rune",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_CLUE_ARENAE@@",
+  "Name": "Mission: The Final Clue",
+  "Title": "Scan the Arenae Leader",
+  "Description": "Scan the Arenae Leader<BR><BR>Target the Arenae Leader (map 353x734) and use the Kyr'Ozch Particle Scanner on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_ARENAE_LEADER@@",
+   "SpecItem": "@@ITEM_LAR_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLUE_COLLECTOR@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275712,
+    "Name": "Kyr'Ozch Particle Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_CLUE_COLLECTOR@@",
+  "Name": "Mission: The Final Clue",
+  "Title": "Scan the Collector Leader",
+  "Description": "Scan the Collector Leader<BR><BR>Target the Collector Leader (map 242x547) and use the Kyr'Ozch Particle Scanner on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_COLLECTOR_LEADER@@",
+   "SpecItem": "@@ITEM_LAR_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLUE_ASSEMBLER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CLUE_ASSEMBLER@@",
+  "Name": "Mission: The Final Clue",
+  "Title": "Scan the Assembler Leader",
+  "Description": "Scan the Assembler Leader<BR><BR>Target the Assembler Leader (map 409x397) and use the Kyr'Ozch Particle Scanner on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_ASSEMBLER_LEADER@@",
+   "SpecItem": "@@ITEM_LAR_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLUE_VICAR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CLUE_VICAR@@",
+  "Name": "Mission: The Final Clue",
+  "Title": "Scan the Vicar Leader",
+  "Description": "Scan the Vicar Leader<BR><BR>Target the Vicar Leader (map 746x215) and use the Kyr'Ozch Particle Scanner on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_VICAR_LEADER@@",
+   "SpecItem": "@@ITEM_LAR_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLUE_SUPERVISOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CLUE_SUPERVISOR@@",
+  "Name": "Mission: The Final Clue",
+  "Title": "Kill the Alien Supervisor",
+  "Description": "Kill the Alien Supervisor<BR><BR>Scanning the Vicar Leader drew out an Alien Supervisor. Kill it.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_SUPERVISOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLUE_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CLUE_RET@@",
+  "Name": "Mission: The Final Clue",
+  "Title": "Report to Parser",
+  "Description": "Report to Parser<BR><BR>Give Parser back his scanner and tell him about the Supervisor. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_PARSER@@",
+   "SpecItem": "@@ITEM_LAR_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_MEET_LINDSAY@@",
+  "Reward": {
+   "Credits": 50000,
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_MEET_LINDSAY@@",
+  "Name": "Arid Rift",
+  "Title": "Meet Lindsay Wriste",
+  "Description": "Meet Lindsay Wriste<BR><BR>Parser mentioned a woman who cannot sit still. Lindsay Wriste is near him in the start area.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_LINDSAY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_ALIENS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_ALIENS@@",
+  "Name": "Mission: The Aliens",
+  "Title": "Ask Sheri Tater about Charlie Moss",
+  "Description": "Ask Sheri Tater about Charlie Moss<BR><BR>Lindsay has not heard from her friend Charlie Moss. Ask Sheri Tater at the Canyon Camp, behind the second guarded Security Fence (it is safe to pass).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_TATER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_MISSING_HERNANDEZ@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_MISSING_HERNANDEZ@@",
+  "Name": "Mission: Missing Friend",
+  "Title": "Ask Dr. Hugo Hernandez",
+  "Description": "Ask Dr. Hugo Hernandez<BR><BR>Sheri knows Charlie came from the Morning Star, but she has not seen him. Ask Dr. Hernandez in the camp.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_HERNANDEZ@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_MISSING_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_MISSING_RET@@",
+  "Name": "Mission: Missing Friend",
+  "Title": "Return to Lindsay Wriste",
+  "Description": "Return to Lindsay Wriste<BR><BR>Nobody at the camp has seen Charlie. Tell Lindsay.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_INSURANCE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_INSURANCE@@",
+  "Name": "Mission: Insurance Policy",
+  "Title": "Get the truth from the Unicorn Coordinator",
+  "Description": "Get the truth from the Unicorn Coordinator<BR><BR>Lindsay thinks the Unicorn Coordinator in the Central Gateway knows more. Persuade him: money talks, and so does the press.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_COORDINATOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TALK_LINDSAY@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TALK_LINDSAY@@",
+  "Name": "Mission: Talk to Lindsay Wriste",
+  "Title": "Tell Lindsay what the Coordinator said",
+  "Description": "Tell Lindsay what the Coordinator said<BR><BR>The Coordinator told you where Charlie's squad went. Go back to Lindsay.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_LINDSAY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_LOST_FRIEND@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_LOST_FRIEND@@",
+  "Name": "Mission: Find the Lost Friend",
+  "Title": "Find Charlie Moss",
+  "Description": "Find Charlie Moss<BR><BR>Search the field around map 315x386 for Charlie Moss.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_CHARLIE_BODY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_NOTEBOOK_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_NOTEBOOK_RET@@",
+  "Name": "Mission: Return the notebook",
+  "Title": "Bring Charlie's notebook to Lindsay",
+  "Description": "Bring Charlie's notebook to Lindsay<BR><BR>Charlie is dead. His notebook was on him. Show it to Lindsay.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275669,
+    "Name": "Charlie Moss' Notebook",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_SOCKET_TOP@@",
+  "Name": "Mission: Alien Technology",
+  "Title": "Find the top of the socket",
+  "Description": "Find the top of the socket<BR><BR>Charlie's notes mention a rejuvenation socket. Its top half lies near map 457x418.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@WORLD_LAR_FIND_SOCKET_TOP@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_LAR_SOCKET_TOP@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_SOCKET_BOTTOM@@",
+  "Name": "Mission: Alien Technology",
+  "Title": "Find the bottom of the socket",
+  "Description": "Find the bottom of the socket<BR><BR>Charlie's notes mention a rejuvenation socket. Its bottom half lies near map 347x397.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@WORLD_LAR_FIND_SOCKET_BOTTOM@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_LAR_SOCKET_BOTTOM@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_CAGES@@",
+  "Name": "Mission: Contact Dr. Hernandez",
+  "Title": "Cage ten Ensign - Iian",
+  "Description": "Cage ten Ensign - Iian<BR><BR>Hernandez wants data from ten Ensign - Iian. Most stand near the camp, the rest around the Alien Plants (map 339x637). Each of you needs your own ten.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 10,
+   "Npc": "@@MOB_LAR_ENSIGN_IIAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CAGES_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CAGES_RET@@",
+  "Name": "Mission: Setting the trap",
+  "Title": "Return to Dr. Hernandez",
+  "Description": "Return to Dr. Hernandez<BR><BR>You have data from ten Ensign - Iian. Go back to Hernandez. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_ABDUCTEE@@",
+  "Reward": {
+   "Credits": 40000,
+   "Xp": 150000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_ABDUCTEE@@",
+  "Name": "Mission: The Abductee - Stockton Bass",
+  "Title": "Speak to Stockton Bass",
+  "Description": "Speak to Stockton Bass<BR><BR>Hernandez's assistant, Stockton Bass, sits on a rock close by (map 634x480).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_BASS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PLANT_1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_PLANT_1@@",
+  "Name": "Mission: Provoke the Abduction",
+  "Title": "Sample Slimy Alien Plant 1",
+  "Description": "Sample Slimy Alien Plant 1<BR><BR>Target the Slimy Alien Plant at map 339x637 and use the Biochemistry Sampling Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_PLANT_1@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PLANT_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275828,
+    "Name": "Biochemistry Sampling Tool",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_PLANT_2@@",
+  "Name": "Mission: Provoke the Abduction",
+  "Title": "Sample Slimy Alien Plant 2",
+  "Description": "Sample Slimy Alien Plant 2<BR><BR>Target the Slimy Alien Plant at map 502x540 and use the Biochemistry Sampling Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_PLANT_2@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PLANT_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_PLANT_3@@",
+  "Name": "Mission: Provoke the Abduction",
+  "Title": "Sample Slimy Alien Plant 3",
+  "Description": "Sample Slimy Alien Plant 3<BR><BR>Target the Slimy Alien Plant at map 429x653 and use the Biochemistry Sampling Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_PLANT_3@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PLANT_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_PLANT_4@@",
+  "Name": "Mission: Provoke the Abduction",
+  "Title": "Sample Slimy Alien Plant 4",
+  "Description": "Sample Slimy Alien Plant 4<BR><BR>Target the Slimy Alien Plant at map 511x723 and use the Biochemistry Sampling Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_PLANT_4@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_PLANT_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_PLANT_5@@",
+  "Name": "Mission: Provoke the Abduction",
+  "Title": "Sample Slimy Alien Plant 5",
+  "Description": "Sample Slimy Alien Plant 5<BR><BR>Target the Slimy Alien Plant at map 567x646 and use the Biochemistry Sampling Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_PLANT_5@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BASS_TOOL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BASS_TOOL@@",
+  "Name": "Mission: Talk to Stockton Bass",
+  "Title": "Return the sampling tool",
+  "Description": "Return the sampling tool<BR><BR>All five plants are sampled. Give Stockton Bass his tool back.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_BASS@@",
+   "SpecItem": "@@ITEM_LAR_SAMPLER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DIPLOMACY_TALK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_DIPLOMACY_TALK@@",
+  "Name": "Mission: Diplomacy",
+  "Title": "Speak to the Alien Envoy",
+  "Description": "Speak to the Alien Envoy<BR><BR>Bass wants you to meet an Alien Envoy by the plants (map 642x637). It has a blue name and will talk. Be ready for it to stop talking.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_ENVOY_TALK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_DIPLOMACY_KILL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_DIPLOMACY_KILL@@",
+  "Name": "Mission: Diplomacy",
+  "Title": "Kill the Alien Envoy",
+  "Description": "Kill the Alien Envoy<BR><BR>The talks are over. The Envoy attacks.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_ENVOY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BASS_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BASS_RET@@",
+  "Name": "Mission: Return to Stockton",
+  "Title": "Tell Stockton Bass what happened",
+  "Description": "Tell Stockton Bass what happened<BR><BR>Tell Bass that the Envoy is dead.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TALK_HERNANDEZ@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TALK_HERNANDEZ@@",
+  "Name": "Mission: Talk to Hernandez",
+  "Title": "Tell Hernandez about Stockton",
+  "Description": "Tell Hernandez about Stockton<BR><BR>Bass will not talk to you any more. Tell Hernandez about him and about your tests.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_HERNANDEZ@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_TALK_TATER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_TALK_TATER@@",
+  "Name": "Mission: Talk to Sheri Tater",
+  "Title": "Ask Sheri Tater about the towers",
+  "Description": "Ask Sheri Tater about the towers<BR><BR>Hernandez sends you to Sheri Tater again.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_TATER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_JAM_PARTS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_JAM_PARTS@@",
+  "Name": "Mission: In a Jam",
+  "Title": "Collect transceivers and algorithms",
+  "Description": "Collect transceivers and algorithms<BR><BR>Sheri gave you three Modular Terminals. The Kyr'Ozch Transceivers and the three algorithms come from the aliens, mostly the Assemblers.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@MOB_LAR_ASSEMBLER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_JAM_BUILD@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275868,
+    "Name": "Modular Terminal",
+    "Quality": 1
+   },
+   {
+    "Id": 275868,
+    "Name": "Modular Terminal",
+    "Quality": 1
+   },
+   {
+    "Id": 275868,
+    "Name": "Modular Terminal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_JAM_BUILD@@",
+  "Name": "Mission: In a Jam",
+  "Title": "Build the three jammers",
+  "Description": "Build the three jammers<BR><BR>Combine each Modular Terminal with a Kyr'Ozch Transceiver into a Basic Jammer. Then: Pseudo-Random Generator for a Sweep Jammer, Intelligent Multi-Repeater for a Barrage Jammer, Optimized Sensor for a Spot Jammer. Show all three to Sheri.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CORRUPT_SPOT@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 275867,
+    "Name": "Kyr'Ozch Transceiver",
+    "Quality": 1
+   },
+   {
+    "Id": 275867,
+    "Name": "Kyr'Ozch Transceiver",
+    "Quality": 1
+   },
+   {
+    "Id": 275867,
+    "Name": "Kyr'Ozch Transceiver",
+    "Quality": 1
+   },
+   {
+    "Id": 275870,
+    "Name": "Algorithm: Pseudo-Random Generator",
+    "Quality": 1
+   },
+   {
+    "Id": 275871,
+    "Name": "Algorithm: Intelligent Multi-Repeater",
+    "Quality": 1
+   },
+   {
+    "Id": 275869,
+    "Name": "Algorithm: Optimized Sensor",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_CORRUPT_SPOT@@",
+  "Name": "Mission: The Corruption",
+  "Title": "Jam a shield tower with the Spot Jammer",
+  "Description": "Jam a shield tower with the Spot Jammer<BR><BR>The drop ship sits at map 341x247 behind its shield towers. Select a tower and use the Spot Jammer on it. One person can do the jamming while the rest keep the ship busy.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_JAM_TOWER@@",
+   "SpecItem": "@@ITEM_LAR_JAM_SPOT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CORRUPT_SWEEP@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 278870,
+    "Name": "Unicorn Edition: Laser Tagging Device",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_CORRUPT_SWEEP@@",
+  "Name": "Mission: The Corruption",
+  "Title": "Jam a shield tower with the Sweep Jammer",
+  "Description": "Jam a shield tower with the Sweep Jammer<BR><BR>The drop ship sits at map 341x247 behind its shield towers. Select a tower and use the Sweep Jammer on it. One person can do the jamming while the rest keep the ship busy.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_JAM_TOWER@@",
+   "SpecItem": "@@ITEM_LAR_JAM_SWEEP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CORRUPT_BARRAGE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CORRUPT_BARRAGE@@",
+  "Name": "Mission: The Corruption",
+  "Title": "Jam a shield tower with the Barrage Jammer",
+  "Description": "Jam a shield tower with the Barrage Jammer<BR><BR>The drop ship sits at map 341x247 behind its shield towers. Select a tower and use the Barrage Jammer on it. One person can do the jamming while the rest keep the ship busy.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_JAM_TOWER@@",
+   "SpecItem": "@@ITEM_LAR_JAM_BARRAGE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CORRUPT_SHIP@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CORRUPT_SHIP@@",
+  "Name": "Mission: The Corruption",
+  "Title": "Bring down the drop ship",
+  "Description": "Bring down the drop ship<BR><BR>The towers are down. When the ship is below half health, one of you calls the orbital strike with the Laser Tagging Device. Finish it.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_DROP_SHIP@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CORRUPT_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CORRUPT_RET@@",
+  "Name": "Mission: Where to go from here",
+  "Title": "Bring the alien technology to Sheri",
+  "Description": "Bring the alien technology to Sheri<BR><BR>The wreck left a Strange Piece of Alien Technology. Take it to Sheri. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_TATER@@",
+   "SpecItem": "@@ITEM_LAR_ALIEN_TECH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CONSULT@@",
+  "Reward": {
+   "Credits": 60000,
+   "Xp": 250000
+  },
+  "StartItems": [
+   {
+    "Hash": "@@ITEM_LAR_ALIEN_TECH@@",
+    "Name": "Strange Piece of Alien Technology (id not known)",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_CONSULT@@",
+  "Name": "Mission: Consultation",
+  "Title": "Find Commander Labbe",
+  "Description": "Find Commander Labbe<BR><BR>Something in the device streamed viral-bots into your NCU, and an Interpretation Program is running there now. Sheri sends you to Commander Labbe at the top of the big structure in the Central Gateway ravine.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_LABBE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_FROM_WITHIN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 279245,
+    "Name": "Unicorn Interpretation Program",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_FROM_WITHIN@@",
+  "Name": "Mission: From Within",
+  "Title": "Speak to the Kyr'Ozch Envoy",
+  "Description": "Speak to the Kyr'Ozch Envoy<BR><BR>You were pulled away in the middle of the talk with Labbe, into a room of the Xan Hub tower. A Kyr'Ozch Envoy is waiting. Ask him how to leave.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_KYROZCH_ENVOY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_ALIEN_THREAT@@",
+  "Reward": {
+   "Hash": "@@R_LAR_FROM_WITHIN@@",
+   "Credits": 0,
+   "Xp": 300000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_ALIEN_THREAT@@",
+  "Name": "The Alien Threat - Mitaar Hero",
+  "Title": "Defeat Technomaster Sinuh",
+  "Description": "Defeat Technomaster Sinuh<BR><BR>The Envoy sent you back to Labbe with a new task: the Mitaar Hero instance at the bottom of the ramp to Arid Rift (Central Gateway 350x410). Technomaster Sinuh waits inside.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ICC_MOB_SINUH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BOUNTY_RIMAH@@",
+  "Name": "Bounty: Specialists",
+  "Title": "Kill five Specialist - Rimah'Khaz",
+  "Description": "Kill five Specialist - Rimah'Khaz<BR><BR>Commander Labbe pays for every specialist the aliens lose. Kill five Specialist - Rimah'Khaz in Arid Rift.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_SPEC_RIMAH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BOUNTY_XOCH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BOUNTY_XOCH@@",
+  "Name": "Bounty: Specialists",
+  "Title": "Kill five Combat Medic - Xoch'Uri",
+  "Description": "Kill five Combat Medic - Xoch'Uri<BR><BR>Commander Labbe pays for every specialist the aliens lose. Kill five Combat Medic - Xoch'Uri in Arid Rift.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_MEDIC_XOCH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BOUNTY_ANKARI@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BOUNTY_ANKARI@@",
+  "Name": "Bounty: Specialists",
+  "Title": "Kill five Technician Grade III - Ankari'Ra",
+  "Description": "Kill five Technician Grade III - Ankari'Ra<BR><BR>Commander Labbe pays for every specialist the aliens lose. Kill five Technician Grade III - Ankari'Ra in Arid Rift.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_TECH_ANKARI@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BOUNTY_SCOUTSHIP@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BOUNTY_SCOUTSHIP@@",
+  "Name": "Bounty: Specialists",
+  "Title": "Kill five Alien Scoutships",
+  "Description": "Kill five Alien Scoutships<BR><BR>Commander Labbe pays for every specialist the aliens lose. Kill five Alien Scoutships in Arid Rift.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_SCOUTSHIP@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BOUNTY_VICAR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BOUNTY_VICAR@@",
+  "Name": "Bounty: Specialists",
+  "Title": "Kill five Vicars",
+  "Description": "Kill five Vicars<BR><BR>Commander Labbe pays for every specialist the aliens lose. Kill five Vicars in Arid Rift.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@MOB_LAR_VICAR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_BOUNTY_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_BOUNTY_RET@@",
+  "Name": "Bounty: Specialists",
+  "Title": "Collect the bounty from Labbe",
+  "Description": "Collect the bounty from Labbe<BR><BR>All twenty-five are dead. Collect from Labbe. He will take the job again any time. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 30000,
+   "Xp": 120000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_LIGHTS_HOCK@@",
+  "Name": "Talk to Unicorn Demolitionist Hock",
+  "Title": "Ask Hock about the lights",
+  "Description": "Ask Hock about the lights<BR><BR>Lindsay saw lights pulsing in the canyon southeast of her usual spot. Tell Hock (map 710x592) you suspect alien technology.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_HOCK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_CLOAKED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_CLOAKED@@",
+  "Name": "Kill Cloaked Leader",
+  "Title": "Find and kill the Cloaked Squadron Leader",
+  "Description": "Find and kill the Cloaked Squadron Leader<BR><BR>Hock thinks a cloaked leader is behind the lights. Search just south of map 768x526; it stays hidden until you are right on it.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_CLOAKED_LEADER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_LIGHTS_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_LIGHTS_RET@@",
+  "Name": "Return to Lindsay Wriste",
+  "Title": "Return to Lindsay Wriste",
+  "Description": "Return to Lindsay Wriste<BR><BR>The Cloaked Squadron Leader is dead. Tell Lindsay. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 50000,
+   "Xp": 150000
+  }
+ },
+ {
+  "Hash": "@@Q_LAR_EXTRACT_TALK@@",
+  "Name": "Mission: Extraction",
+  "Title": "Find Aime Jet",
+  "Description": "Find Aime Jet<BR><BR>Sheri's entomologist, Aime Jet, went into the field alone after an argument. Find her (map 641x750) and talk to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_AIME_TALK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_EXTRACT_KILL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_EXTRACT_KILL@@",
+  "Name": "Mission: Extraction",
+  "Title": "Stop Aime Jet",
+  "Description": "Stop Aime Jet<BR><BR>Aime will not come back, and she has company. Defend yourself.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_LAR_AIME@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_EXTRACT_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_EXTRACT_RET@@",
+  "Name": "Return to Sheri with the Journal",
+  "Title": "Bring Aime's journal to Sheri",
+  "Description": "Bring Aime's journal to Sheri<BR><BR>Aime left the last entry of her journal. Give it to Sheri. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_TATER@@",
+   "SpecItem": "@@ITEM_LAR_JOURNAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 50000,
+   "Xp": 150000
+  },
+  "StartItems": [
+   {
+    "Id": 275486,
+    "Name": "Last Entry of Aime's Journal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_LAR_RUNNER_TALK@@",
+  "Name": "Mission: Locate The Running Man",
+  "Title": "Stop Steven Rogne",
+  "Description": "Stop Steven Rogne<BR><BR>Another of Sheri's people, Steven Rogne, will not stop running. Find him around map 420x700 and talk to him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_ROGNE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LAR_RUNNER_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LAR_RUNNER_RET@@",
+  "Name": "Mission: Locate The Running Man",
+  "Title": "Bring the Dictation Device to Sheri",
+  "Description": "Bring the Dictation Device to Sheri<BR><BR>Rogne gave you his Dictation Device. Take it to Sheri. (XP and credits invented; the guide gives no amounts.)",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_LAR_TATER@@",
+   "SpecItem": "@@ITEM_LAR_DICTATION@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 50000,
+   "Xp": 150000
+  },
+  "StartItems": [
+   {
+    "Id": 275527,
+    "Name": "Dictation Device",
+    "Quality": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,168 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_FONTAIN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_FONTAIN@@"
+   ],
+   "Say": "welcome"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_ATALAS_RET@@"
+   ],
+   "Say": "atalas_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_FONTAIN_2@@"
+   ],
+   "Say": "final_word"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_ATALAS@@"
+   ],
+   "Say": "atalas_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Say": "sb_waiting"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_FONTAIN@@ done",
+    "!quest @@Q_DB_ATALAS_RET@@ done"
+   ],
+   "Say": "atalas_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_SB_FONTAIN@@ done"
+   ],
+   "Say": "sb_done"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "retry": {
+   "Text": "Atalas got away from me. Let me try again.",
+   "If": [
+    "quest @@Q_DB_FONTAIN@@ done",
+    "!HasQuest @@Q_DB_ATALAS@@",
+    "!quest @@Q_DB_ATALAS_RET@@ done"
+   ],
+   "Goto": "atalas_again"
+  },
+  "sb_show_crystal": {
+   "Text": "I have woken the souls. Here is the crystal.",
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Goto": "sb_trade"
+  },
+  "sb_not_yet": {
+   "Text": "Not yet.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "welcome": {
+   "Text": [
+    "{completequest @@Q_DB_FONTAIN@@}",
+    "{givequest @@Q_DB_ATALAS@@}",
+    "Constad sent you? Then hear this first. Priest Atalas has been preaching for the Brigade in the Dead Maze.",
+    "{delay 2}Kill him within the hour, before he moves on. Do not let him see you coming: he pulls people to him."
+   ]
+  },
+  "atalas_busy": {
+   "Text": "Atalas is still in the Dead Maze. The hour is running."
+  },
+  "atalas_retry": {
+   "Text": "He slipped away, did he?",
+   "Replies": [
+    "retry"
+   ]
+  },
+  "atalas_again": {
+   "Text": [
+    "{givequest @@Q_DB_ATALAS@@}",
+    "One more hour. Go."
+   ]
+  },
+  "atalas_done": {
+   "Text": [
+    "{completequest @@Q_DB_ATALAS_RET@@}",
+    "{givequest @@Q_DB_MEYERS@@}",
+    "Atalas is dead. Good.",
+    "{delay 2}I know of only two people outside who help us. One of them, David Meyers, is at the Sea of Home. Start with him."
+   ]
+  },
+  "final_word": {
+   "Text": [
+    "{completequest @@Q_DB_FONTAIN_2@@}",
+    "Coursey is right to worry. Tell Constad I agree, and be careful."
+   ]
+  },
+  "idle": {
+   "Text": "The faithful are few in the City of Home these days."
+  },
+  "sb_waiting": {
+   "Text": [
+    "{emote}Fontain's eyes go to your pack.{/emote}",
+    "The Warden sent you. Six souls, each different, bound in the proper order. Have you done it?"
+   ],
+   "Replies": [
+    "sb_show_crystal",
+    "retry",
+    "sb_not_yet"
+   ]
+  },
+  "sb_trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "sb_crystal_taken": {
+   "Text": [
+    "{take @@Q_SB_ITEM_AWAKENED_CRYSTAL@@ 1}",
+    "{completequest @@Q_SB_FONTAIN@@}",
+    "{emote}The crystal pulses once in Fontain's hands and goes quiet.{/emote}",
+    "{delay 2}They are at rest now. The Ripper that took them will not have them back. Take this, for your trouble."
+   ],
+   "Fail": "sb_take_failed"
+  },
+  "sb_take_failed": {
+   "Text": "The crystal is no longer with you. Come back when it is."
+  },
+  "sb_refused": {
+   "Text": "That is not what I am waiting for."
+  },
+  "sb_done": {
+   "Text": "The souls are at peace. So should you be."
+  }
+ },
+ "Trades": {
+  "sb_crystal": {
+   "If": [
+    "HasQuest @@Q_SB_FONTAIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SB_ITEM_AWAKENED_CRYSTAL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sb_crystal_taken"
+  }
+ },
+ "TradeRefused": "sb_refused"
+}

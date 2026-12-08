@@ -1,0 +1,20 @@
+{
+ "@@Q_PM_R_FURNITURE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 253477,
+      "Name": "Omni-Tek Trash Can",
+      "Ql": 1
+     },
+     {
+      "Id": 253481,
+      "Name": "Cheap Metal Chair",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

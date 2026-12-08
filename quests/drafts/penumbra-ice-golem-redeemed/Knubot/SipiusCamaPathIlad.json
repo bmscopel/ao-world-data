@@ -1,0 +1,202 @@
+{
+ "Npcs": [
+  "@@Q_IGR_NPC_SIPIUS@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "refused_side"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "ClanRedeemed",
+     "Operator": "LessThan",
+     "Value": 0
+    }
+   ],
+   "Say": "hostile"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGR_PAGE@@"
+   ],
+   "Say": "page_wanted"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IGR_PRIEST@@,@@Q_IGR_DEITY_BOOK@@"
+   ],
+   "Say": "book_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_IGR_PAGE@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What are you reading?",
+   "If": [
+    "!quest @@Q_IGR_PAGE@@ done",
+    "!HasQuest @@Q_IGR_PAGE@@"
+   ],
+   "Goto": "grimoire"
+  },
+  "accept": {
+   "Text": "I will find a page.",
+   "If": [
+    "!quest @@Q_IGR_PAGE@@ done",
+    "!HasQuest @@Q_IGR_PAGE@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "give_page": {
+   "Text": "I have a page.",
+   "If": [
+    "HasQuest @@Q_IGR_PAGE@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_book": {
+   "Text": "I lost the book.",
+   "If": [
+    "!has @@Q_IGU_ITEM_BOOK@@"
+   ],
+   "Goto": "new_book"
+  }
+ },
+ "Lines": {
+  "refused_side": {
+   "Text": "{emote}A cold stare.{/emote}Your kind serves the other temple. Leave."
+  },
+  "hostile": {
+   "Text": "Cama does not trust you. Go."
+  },
+  "not_now": {
+   "Text": "Not now. The words will not wait for you."
+  },
+  "hello": {
+   "Text": [
+    "{emote}You wave. The old man finally notices you.{/emote}",
+    "{delay 1}You read? No. Few do, these days."
+   ],
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "grimoire": {
+   "Text": [
+    "The Yomi Grimoire. Its pages were scattered in the catacombs of Adonis, carried by things that should be dead.",
+    "{delay 2}Bring me one page and I will bind it into something useful. A book of small rituals. Small, but they open doors."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_IGR_PAGE@@}",
+    "The catacomb lords of Adonis carry them. Bring me one."
+   ]
+  },
+  "later": {
+   "Text": "The pages will keep."
+  },
+  "page_wanted": {
+   "Text": "Have you found a page of the Yomi Grimoire?",
+   "Replies": [
+    "give_page",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not a page of the Yomi Grimoire."
+  },
+  "bound": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_YOMI_PAGE@@ 1}",
+    "{completequest @@Q_IGR_PAGE@@}",
+    "{emote}He sews the page into a thin, dark book.{/emote}",
+    "{delay 2}The Book of Insignificant Rituals. Show it to Ecclesiast Cama Thar. He will know what to do."
+   ],
+   "Fail": "not_now"
+  },
+  "book_busy": {
+   "Text": "Take the book to Ecclesiast Cama Thar, on the far side of this room. Trade it to him; he is poor company for talk.",
+   "Replies": [
+    "lost_book"
+   ]
+  },
+  "new_book": {
+   "Text": [
+    "{spawn @@Q_IGU_ITEM_BOOK@@ 1}",
+    "{emote}He binds another copy, slowly.{/emote}Do not lose this one."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make room first."
+  },
+  "after": {
+   "Text": "The book served you? Good. Go."
+  }
+ },
+ "Trades": {
+  "page": {
+   "If": [
+    "HasQuest @@Q_IGR_PAGE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_YOMI_PAGE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bound"
+  }
+ },
+ "TradeRefused": "refused"
+}

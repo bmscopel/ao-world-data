@@ -1,0 +1,42 @@
+{
+ "@@Q_DSYN_TOXIN@@": {
+  "kind": "quest",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_HERBS@@": {
+  "kind": "quest",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_R_HERBS@@": {
+  "kind": "reward",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_R_STIMS@@": {
+  "kind": "reward",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_NPC_GERARD@@": {
+  "kind": "npc",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_MOB_RHINOMAN@@": {
+  "kind": "mob",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_ITEM_TOXIN@@": {
+  "kind": "item",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_ITEM_HERBS@@": {
+  "kind": "item",
+  "quest": "ai-daring-syndrome-cure"
+ },
+ "@@Q_DSYN_ITEM_ANTISEPTIC_JAR@@": {
+  "kind": "item",
+  "quest": "ai-daring-syndrome-cure"
+ }
+}

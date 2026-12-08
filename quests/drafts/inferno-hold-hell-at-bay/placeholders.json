@@ -1,0 +1,10 @@
+{
+ "@@Q_HHB_RING@@": {
+  "kind": "quest",
+  "quest": "inferno-hold-hell-at-bay"
+ },
+ "@@Q_HHB_R_RING@@": {
+  "kind": "reward",
+  "quest": "inferno-hold-hell-at-bay"
+ }
+}

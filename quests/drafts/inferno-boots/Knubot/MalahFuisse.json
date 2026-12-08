@@ -1,0 +1,41 @@
+{
+ "Npcs": [
+  "@@Q_IB_NPC_MALAH_FUISSE@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Malah watches the crater and hums.{/emote}I am Fuisse. Bring me Filio's talisman when it is my turn."
+  },
+  "bless": {
+   "Text": [
+    "{take @@Q_IB_ITEM_TALISMAN_TWICE@@ 1}{spawn @@Q_IB_ITEM_TALISMAN_THRICE@@ 1}",
+    "{emote}Fuisse breathes on the talisman. One more side of it starts to glow.{/emote}"
+   ],
+   "Fail": "no"
+  },
+  "no": {
+   "Text": "{emote}The Malah lets the talisman fall back into your hand.{/emote}"
+  },
+  "refused": {
+   "Text": "Not that. Filio's talisman, and only when it is my turn."
+  }
+ },
+ "Trades": {
+  "talisman": {
+   "Items": [
+    {
+     "Hash": "@@Q_IB_ITEM_TALISMAN_TWICE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bless"
+  }
+ },
+ "TradeRefused": "refused"
+}

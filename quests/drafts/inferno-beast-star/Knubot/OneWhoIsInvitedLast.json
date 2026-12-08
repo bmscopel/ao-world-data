@@ -1,0 +1,102 @@
+{
+ "Npcs": [
+  "@@Q_BS_NPC_INVITED_LAST@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_BS_TALK_PAST@@,@@Q_BS_UNIT@@,@@Q_BS_CODE@@,@@Q_BS_BEAST@@,@@Q_BS_NINE@@,@@Q_BS_RETURN@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BS_RETURN@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "!quest @@Q_BS_TALK_PAST@@ done",
+    "!HasQuest @@Q_BS_TALK_PAST@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What is wrong with the Source?",
+   "Goto": "explain"
+  },
+  "accept": {
+   "Text": "I will go to him.",
+   "If": [
+    "!quest @@Q_BS_TALK_PAST@@ done",
+    "!HasQuest @@Q_BS_TALK_PAST@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto stands a little apart from the others, as if waiting to be called.{/emote}",
+    "{delay 1}They always invite me last. So I am the last to hear, and the first to worry. Something is pulling at the Source."
+   ],
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "explain": {
+   "Text": [
+    "Something was lost that should not have been. One Who Talks with the Past keeps watch in the Valley of the Dead. He will know what it was.",
+    "{delay 2}Go to him. If he is right, you will need friends who are not afraid of Pandemonium."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BS_TALK_PAST@@}",
+    "Thank you. Do not tell the others I sent you. They will invite you last, too."
+   ]
+  },
+  "later": {
+   "Text": "Of course. Everyone has something more important."
+  },
+  "busy": {
+   "Text": "Your journal knows the way better than I do. Ergo is the one to help now."
+  },
+  "done": {
+   "Text": "{emote}The Yutto looks at the star you carry.{/emote}They will have to invite you first now."
+  },
+  "not_now": {
+   "Text": "Not you, not yet. What pulls at the Source would swallow you."
+  }
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "Npcs": [
+  "@@Q_OGK_NPC_SIPIUS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OGK_SIPIUS@@",
+    "!has @@Q_OGK_ITEM_PATTERN@@"
+   ],
+   "Say": "pattern_missing"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OGK_SIPIUS@@"
+   ],
+   "Say": "insignia_seen"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OGK_CRAFT@@,@@Q_OGK_EMPATH@@"
+   ],
+   "Say": "go_incarnator"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OGK_CLOTH@@"
+   ],
+   "Say": "cloth_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSA_CLOTH@@"
+   ],
+   "Say": "go_empath"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSA_FEED@@,@@Q_OSA_REFEED@@"
+   ],
+   "Say": "go_temple"
+  },
+  {
+   "If": [
+    "quest @@Q_OSA_OMEGA@@ expired"
+   ],
+   "Say": "retry"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSA_OMEGA@@,@@Q_OSA_LUX_SHOW@@,@@Q_OSA_MACHINERY@@,@@Q_OSA_DEITY@@,@@Q_OSA_EMPATH_BLESS@@,@@Q_OSA_ESSENCE@@"
+   ],
+   "Say": "sanct_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_OSA_ESSENCE@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "has @@Q_KY_ITEM_KEY_OCRA@@",
+    "!quest @@Q_OSA_CLOTH@@ done",
+    "!HasQuest @@Q_OSA_CLOTH@@"
+   ],
+   "Say": "sanct_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_OGK_CLOTH@@ done"
+   ],
+   "Say": "no_key"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lux_sent": {
+   "Text": "Ecclesiast Ocra Lux sent me. Here is the Empath's pattern.",
+   "If": [
+    "HasQuest @@Q_OGK_SIPIUS@@",
+    "has @@Q_OGK_ITEM_PATTERN@@"
+   ],
+   "Goto": "novictalize"
+  },
+  "miller": {
+   "Text": "She spoke of Miller, then left this behind.",
+   "If": [
+    "HasQuest @@Q_OGK_CLOTH@@"
+   ],
+   "Goto": "trade"
+  },
+  "show_key": {
+   "Text": "I carry Ocra's key. What more is there?",
+   "If": [
+    "has @@Q_KY_ITEM_KEY_OCRA@@",
+    "!quest @@Q_OSA_CLOTH@@ done",
+    "!HasQuest @@Q_OSA_CLOTH@@"
+   ],
+   "Goto": "sanct_story"
+  },
+  "accept_sanct": {
+   "Text": "I will call her again.",
+   "If": [
+    "!quest @@Q_OSA_CLOTH@@ done",
+    "!HasQuest @@Q_OSA_CLOTH@@"
+   ],
+   "Goto": "sanct_given"
+  },
+  "ask_retry": {
+   "Text": "Miller escaped me. Can the ritual be done again?",
+   "If": [
+    "quest @@Q_OSA_OMEGA@@ expired",
+    "!HasQuest @@Q_OSA_REFEED@@"
+   ],
+   "Goto": "retry_given"
+  },
+  "lost_cloth": {
+   "Text": "I lost the cloth she let fall.",
+   "If": [
+    "HasQuest @@Q_OGK_CLOTH@@",
+    "!has @@Q_OGK_ITEM_CLOTH@@"
+   ],
+   "Goto": "reissue_cloth"
+  },
+  "lost_cloth_sanct": {
+   "Text": "I lost the cloth you gave me.",
+   "If": [
+    "HasQuest @@Q_OSA_CLOTH@@",
+    "!has @@Q_OGK_ITEM_CLOTH@@"
+   ],
+   "Goto": "reissue_cloth"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Sipius looks up from the flowers.{/emote}The garden is open to Ocra's own. Are you one of them?"
+  },
+  "pattern_missing": {
+   "Text": "{emote}The Sipius notices the insignia you carry.{/emote}Ocra Lux sent you? Then bring me the pattern he saw. I must look at it myself."
+  },
+  "insignia_seen": {
+   "Text": "{emote}The Sipius notices the insignia you carry.{/emote}Who gave you that?",
+   "Replies": [
+    "lux_sent"
+   ]
+  },
+  "novictalize": {
+   "Text": [
+    "{completequest @@Q_OGK_SIPIUS@@}",
+    "{emote}The Sipius studies the pattern and hands it back.{/emote}It is whole, but it is no use to her as it is. Etch it into a Crystal Filled by the Source, and bind the crystal in a subdued flow of novictum. Do the last binding with your own hands.",
+    "{delay 2}A crystal bound before today will not hear her. Then take it to the Incarnator north-east of the temple and call her. Do not raise a hand against her."
+   ]
+  },
+  "go_incarnator": {
+   "Text": "The crystal, bound by your own hands, then the Incarnator. Do not attack her."
+  },
+  "cloth_expected": {
+   "Text": "{emote}The Sipius leans closer.{/emote}You have seen her. What did she say?",
+   "Replies": [
+    "miller",
+    "lost_cloth"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not hers. Keep it."
+  },
+  "key_given": {
+   "Text": [
+    "{take @@Q_OGK_ITEM_CLOTH@@ 1}{completequest @@Q_OGK_CLOTH@@}",
+    "{emote}The Sipius folds the cloth with care and places a key in your hand.{/emote}",
+    "{delay 2}Miller. So the name lives on. This garden is yours to walk now."
+   ],
+   "Fail": "refused"
+  },
+  "reissue_cloth": {
+   "Text": [
+    "{spawn @@Q_OGK_ITEM_CLOTH@@ 1}",
+    "{emote}The Sipius draws a scrap of sparkling cloth from among the flowers.{/emote}",
+    "{delay 2}Her things find their way back to this garden. Do not lose it again."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "cannot_reissue": {
+   "Text": "Not now. Make room in your pack and ask me again."
+  },
+  "no_key": {
+   "Text": "Where is Ocra's key? Come back when you carry it."
+  },
+  "sanct_offer": {
+   "Text": "You walk with Ocra's key. Good. Min-Ji Liu is not at rest yet.",
+   "Replies": [
+    "show_key",
+    "decline"
+   ]
+  },
+  "sanct_story": {
+   "Text": [
+    "She named Miller. I want to know who he is to her.",
+    "{delay 2}Take this cloth. Call her again at an Incarnator with a new crystal and show it to her. Listen to what she says."
+   ],
+   "Replies": [
+    "accept_sanct",
+    "decline"
+   ]
+  },
+  "sanct_given": {
+   "Text": [
+    "{givequest @@Q_OSA_CLOTH@@}",
+    "Go gently. She is tired."
+   ]
+  },
+  "go_empath": {
+   "Text": "Call her with a new crystal and show her the cloth.",
+   "Replies": [
+    "lost_cloth_sanct"
+   ]
+  },
+  "go_temple": {
+   "Text": "Six insignias of Roch. Kill Patriarch Prophet Dom Dal in the Unredeemed Temple, and give them to the Acolyte who comes."
+  },
+  "retry": {
+   "Text": "Miller walks free?",
+   "Replies": [
+    "ask_retry",
+    "decline"
+   ]
+  },
+  "retry_given": {
+   "Text": [
+    "{givequest @@Q_OSA_REFEED@@}",
+    "Then bring the Acolyte six more insignias of Roch. Do not let him go this time."
+   ]
+  },
+  "sanct_busy": {
+   "Text": "Ecclesiast Ocra Lux guides you now. Go to him."
+  },
+  "all_done": {
+   "Text": "Min-Ji Liu rests. Thank you."
+  },
+  "later": {
+   "Text": "The flowers will wait."
+  }
+ },
+ "Trades": {
+  "cloth": {
+   "If": [
+    "HasQuest @@Q_OGK_CLOTH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OGK_ITEM_CLOTH@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "key_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

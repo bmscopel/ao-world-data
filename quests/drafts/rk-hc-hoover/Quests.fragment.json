@@ -1,0 +1,93 @@
+[
+ {
+  "Hash": "@@Q_HCH_DCSD@@",
+  "Name": "High Commander Hoover's Request",
+  "Title": "Bring Supply Master Smug 12 Minamis in the DCSD",
+  "Description": "Bring Supply Master Smug 12 Minamis in the DCSD<BR><BR>High Commander Hoover, at the Sentinel's Tower Research Base in the Wailing Wastes, gave you A Dimension Crushing Storage Device. Take 12 BBI Minami-90 Sticky Love Rains from the Omni-Tek Defense patrols in Avalon, combine them into the device, and give the full device to Supply Master Smug, behind the wire fence in front of the tall silo-like building in the same base.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_HCF_ITEM_DCSD_MINAMI_12@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_HCH_RECEIPT@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 203279,
+    "Name": "A Dimension Crushing Storage Device",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCH_RECEIPT@@",
+  "Name": "High Commander Hoover's Request",
+  "Title": "Bring the receipt to High Commander Hoover",
+  "Description": "Bring the receipt to High Commander Hoover<BR><BR>Supply Master Smug took the Minamis and gave you a receipt. Take it back to High Commander Hoover.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCH_NPC_HOOVER@@",
+   "SpecItem": "@@Q_HCH_ITEM_RECEIPT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_HCH_NOTE@@",
+  "Reward": {
+   "Hash": "@@Q_HCH_R_RECEIPT@@"
+  },
+  "StartItems": [
+   {
+    "Id": 203270,
+    "Name": "Receipt",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCH_NOTE@@",
+  "Name": "High Commander Hoover's Request",
+  "Title": "Take Hoover's note to Supply Master Smug",
+  "Description": "Take Hoover's note to Supply Master Smug<BR><BR>High Commander Hoover wrote Supply Master Smug a note for an Augias X-11 Ejector. Smug will not want to part with it.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_HCF_ITEM_NOTE_AUGIAS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCH_R_NOTE@@"
+  },
+  "StartItems": [
+   {
+    "Id": 203267,
+    "Name": "A Note to Supply Master Smug",
+    "Quality": 1
+   }
+  ]
+ }
+]

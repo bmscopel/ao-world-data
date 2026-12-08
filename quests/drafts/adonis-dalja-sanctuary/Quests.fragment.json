@@ -1,0 +1,152 @@
+[
+ {
+  "Hash": "@@Q_DSA_PATTERN@@",
+  "Name": "Dalja Sanctuary Garden Key Quest",
+  "Title": "Show the Infernal Demon pattern to the Visionist",
+  "Description": "Show the Infernal Demon pattern to the Visionist<BR><BR>Visionist Bhotaar-Hes Dal wants proof that you can find what the Source hides. Assemble the Complete Blueprint Pattern of 'Infernal Demon' from the pieces carried by Soul Dredges, Visitants and the spirits around Adonis City, and show it to him before you do anything else with it.<BR><BR><font color=\"#FFFFFF\">Show the Infernal Demon pattern to the Visionist</font><BR><font color=\"#006699\">Novictalize the Infernal Demon crystal</font><BR><font color=\"#006699\">Speak with the Infernal Demon</font><BR><font color=\"#006699\">Novictalize the Diviner Gil Kald-Thar crystal</font><BR><font color=\"#006699\">Kill Diviner Gil Kald-Thar</font><BR><font color=\"#006699\">Bring the Record of Lost Diviner to the Visionist</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_DAL_VISIONIST@@",
+   "SpecItem": "@@ITEM_DSA_DEMON_PATTERN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSA_DEMON_CRYSTAL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSA_DEMON_CRYSTAL@@",
+  "Name": "Dalja Sanctuary Garden Key Quest",
+  "Title": "Novictalize the Infernal Demon crystal",
+  "Description": "Novictalize the Infernal Demon crystal<BR><BR>The Visionist has seen the pattern. Etch it into a notum crystal and novictalize it yourself. The last combine has to be yours.<BR><BR><font color=\"#909090\">Show the Infernal Demon pattern to the Visionist</font><BR><font color=\"#FFFFFF\">Novictalize the Infernal Demon crystal</font><BR><font color=\"#006699\">Speak with the Infernal Demon</font><BR><font color=\"#006699\">Novictalize the Diviner Gil Kald-Thar crystal</font><BR><font color=\"#006699\">Kill Diviner Gil Kald-Thar</font><BR><font color=\"#006699\">Bring the Record of Lost Diviner to the Visionist</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_DSA_DEMON_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSA_DEMON_TALK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSA_DEMON_TALK@@",
+  "Name": "Dalja Sanctuary Garden Key Quest",
+  "Title": "Speak with the Infernal Demon",
+  "Description": "Speak with the Infernal Demon<BR><BR>Use the Novictalized Notum Crystal with 'Infernal Demon' on an Incarnator: the level 170 one north-east of Adonis City South, or the level 190 one to the north-west. The demon will not fight while it talks, and it does not stay long. Do not let it lead the talk.<BR><BR><font color=\"#909090\">Show the Infernal Demon pattern to the Visionist</font><BR><font color=\"#909090\">Novictalize the Infernal Demon crystal</font><BR><font color=\"#FFFFFF\">Speak with the Infernal Demon</font><BR><font color=\"#006699\">Novictalize the Diviner Gil Kald-Thar crystal</font><BR><font color=\"#006699\">Kill Diviner Gil Kald-Thar</font><BR><font color=\"#006699\">Bring the Record of Lost Diviner to the Visionist</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_DSA_INFERNAL_DEMON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSA_DIVINER_CRYSTAL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSA_DIVINER_CRYSTAL@@",
+  "Name": "Dalja Sanctuary Garden Key Quest",
+  "Title": "Novictalize the Diviner Gil Kald-Thar crystal",
+  "Description": "Novictalize the Diviner Gil Kald-Thar crystal<BR><BR>The demon gave you the Complete Blueprint Pattern of 'Diviner Gil Kald-Thar'. Etch and novictalize it as you did the first.<BR><BR><font color=\"#909090\">Show the Infernal Demon pattern to the Visionist</font><BR><font color=\"#909090\">Novictalize the Infernal Demon crystal</font><BR><font color=\"#909090\">Speak with the Infernal Demon</font><BR><font color=\"#FFFFFF\">Novictalize the Diviner Gil Kald-Thar crystal</font><BR><font color=\"#006699\">Kill Diviner Gil Kald-Thar</font><BR><font color=\"#006699\">Bring the Record of Lost Diviner to the Visionist</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_DSA_DIVINER_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSA_DIVINER_KILL@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 242534,
+    "Name": "Complete Blueprint Pattern of 'Diviner Gil Kald-Thar'",
+    "Quality": 150
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_DSA_DIVINER_KILL@@",
+  "Name": "Dalja Sanctuary Garden Key Quest",
+  "Title": "Kill Diviner Gil Kald-Thar",
+  "Description": "Kill Diviner Gil Kald-Thar<BR><BR>Call Diviner Gil Kald-Thar out of the crystal at an Incarnator and kill him. Bring friends.<BR><BR><font color=\"#909090\">Show the Infernal Demon pattern to the Visionist</font><BR><font color=\"#909090\">Novictalize the Infernal Demon crystal</font><BR><font color=\"#909090\">Speak with the Infernal Demon</font><BR><font color=\"#909090\">Novictalize the Diviner Gil Kald-Thar crystal</font><BR><font color=\"#FFFFFF\">Kill Diviner Gil Kald-Thar</font><BR><font color=\"#006699\">Bring the Record of Lost Diviner to the Visionist</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_DSA_DIVINER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSA_RECORD@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSA_RECORD@@",
+  "Name": "Dalja Sanctuary Garden Key Quest",
+  "Title": "Bring the Record of Lost Diviner to the Visionist",
+  "Description": "Bring the Record of Lost Diviner to the Visionist<BR><BR>The Diviner is dead and his record is yours. Take the Record of Lost Diviner to Visionist Bhotaar-Hes Dal in the Garden of Dalja.<BR><BR><font color=\"#909090\">Show the Infernal Demon pattern to the Visionist</font><BR><font color=\"#909090\">Novictalize the Infernal Demon crystal</font><BR><font color=\"#909090\">Speak with the Infernal Demon</font><BR><font color=\"#909090\">Novictalize the Diviner Gil Kald-Thar crystal</font><BR><font color=\"#909090\">Kill Diviner Gil Kald-Thar</font><BR><font color=\"#FFFFFF\">Bring the Record of Lost Diviner to the Visionist</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_DAL_VISIONIST@@",
+   "SpecItem": "@@ITEM_DSA_RECORD@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DSA_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 214891,
+    "Name": "Record of Lost Diviner",
+    "Quality": 1
+   }
+  ]
+ }
+]

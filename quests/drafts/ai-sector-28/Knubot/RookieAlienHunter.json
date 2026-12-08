@@ -1,0 +1,66 @@
+{
+ "Npcs": [
+  "@@Q_AI28_NPC_ROOKIE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AI28_AREA28@@"
+   ],
+   "Say": "deal"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "pay": {
+   "Text": "Deal. Here is your first million.",
+   "Goto": "pay_window"
+  },
+  "later": {
+   "Text": "Not yet.",
+   "Goto": "close"
+  }
+ },
+ "Trades": {
+  "pay": {
+   "If": [
+    "HasQuest @@Q_AI28_AREA28@@"
+   ],
+   "Credits": 1000000,
+   "Goto": "paid"
+  }
+ },
+ "Lines": {
+  "deal": {
+   "Text": [
+    "{emote}The rookie grins far too widely.{/emote}",
+    "{delay 1}I found one. A big one. I will take you there for two million. One now, and you can keep the other, since you look honest."
+   ],
+   "Replies": [
+    "pay",
+    "later"
+   ]
+  },
+  "pay_window": {
+   "Text": [
+    "One million. In the window.",
+    "{opentrade}"
+   ]
+  },
+  "paid": {
+   "Text": [
+    "{npcevent 1}",
+    "Right. Stay close. Stay behind me at the fences. And do NOT heal me."
+   ],
+   "Fail": "walking"
+  },
+  "walking": {
+   "Text": "We already have a deal. Keep up!"
+  },
+  "hello": {
+   "Text": "Unicorn business only. Get a mission from the Administrator first."
+  }
+ }
+}

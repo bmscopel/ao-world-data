@@ -1,0 +1,119 @@
+{
+ "@@Q_ANA_R_INFO@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262209,
+      "Name": "Concentrated Psychic Information",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ANA_R_A3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260692,
+      "Name": "Flawed Arul Saba Prototype",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ANA_R_DATA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262208,
+      "Name": "Concentrated Psychic Data",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ANA_R_SOULKEY@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262210,
+      "Name": "Damaged Soul Key",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ANA_R_A5@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260772,
+      "Name": "Healing Staff of Alcofribas Nasier",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260759,
+      "Name": "Nano Crystal (Superior Notum Overflow Injector)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260762,
+      "Name": "Nano Crystal (Nanobot Defense)",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ANA_R_FINAL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260764,
+      "Name": "Ethereal Implant of Berserker Rage",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

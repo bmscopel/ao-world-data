@@ -1,0 +1,207 @@
+[
+ {
+  "Hash": "@@Q_AI07_RUN@@",
+  "Name": "Sector 7: the crashed ship",
+  "Title": "Board the crashed alien ship",
+  "Description": "Board the crashed alien ship<BR><BR>Field Marshal Kurth opened the hatch of the crashed ship for your team. Copy the key for everyone, go in together and find the Unicorn salvage trooper inside: once you speak to him, nobody else gets in.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AI07_NPC_SALVAGE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "aiS7Ship",
+   "Quality": 190,
+   "Playfield": 4468,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_AI07_RUFUS@@",
+  "Name": "Sector 7: Commander Rufus",
+  "Title": "Unicorn Commander Rufus is Missing",
+  "Description": "Unicorn Commander Rufus is Missing<BR><BR>Commander Rufus went into the crashed ship and did not come back. Find where the aliens hold him and get him out alive. Take this before your team goes in, or he will not be there.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI07_R_75K@@"
+  }
+ },
+ {
+  "Hash": "@@Q_AI07_BEACON@@",
+  "Name": "Sector 7: the beacon",
+  "Title": "Terminate the Alien Distress Beacon",
+  "Description": "Terminate the Alien Distress Beacon<BR><BR>The aliens are calling for help from inside the ship. Attach the Unicorn Nanobot Bomb to their Distress Beacon. Expect company when it goes.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI07_R_75K@@"
+  },
+  "StartItems": [
+   {
+    "Id": 288082,
+    "Name": "Unicorn Nanobot Bomb",
+    "Quality": 1,
+    "Count": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_AI07_KILL30@@",
+  "Name": "Sector 7: thirty aliens",
+  "Title": "Kill at least 30 aliens in Sector 7",
+  "Description": "Kill at least 30 aliens in Sector 7<BR><BR>Owen wants the ship thinned out. Only the ordinary aliens aboard count, not the guards, the bosses or their helpers.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 30,
+   "Npc": "@@Q_AI07_MOB_SHIP_ALIEN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI07_R_20K@@"
+  }
+ },
+ {
+  "Hash": "@@Q_AI07_PARASITE@@",
+  "Name": "Sector 7: parasites",
+  "Title": "Alien Parasites",
+  "Description": "Alien Parasites<BR><BR>Something from the gene bank got into you. Larvae will keep breaking out until it is removed. Get to the Omni-Med Field Surgeon in the outpost, fast.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_AI07_IMMUNE@@",
+  "Reward": {
+   "Hash": "@@Q_AI07_R_20K@@"
+  },
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_AI07_IMMUNE@@",
+  "Name": "Sector 7: parasite removal",
+  "Title": "Parasite Removal",
+  "Description": "Parasite Removal<BR><BR>The surgeon's treatment keeps the parasites away for a while. The gene bank cannot infect you again until it wears off.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2
+ },
+ {
+  "Hash": "@@Q_AI07_CORE@@",
+  "Name": "Sector 7: missing power core",
+  "Title": "Missing Power Core",
+  "Description": "Missing Power Core<BR><BR>The ship's power core slot is empty. The three bosses at the north end each carry a part. Build a Power Core and fit it in the slot.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_AI07_TECH@@",
+  "Reward": null,
+  "ExpiresAfterHours": 3
+ },
+ {
+  "Hash": "@@Q_AI07_TECH@@",
+  "Name": "Sector 7: the Technician",
+  "Title": "Kill the Kyr'Ozch Technician",
+  "Description": "Kill the Kyr'Ozch Technician<BR><BR>The power core woke a Kyr'Ozch Technician, and it is repairing the ship. Kill it before it finishes. Destroy its towers as they wake.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AI07_MOB_TECHNICIAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI07_R_20K@@"
+  },
+  "ExpiresAfterHours": 3
+ }
+]

@@ -1,0 +1,190 @@
+{
+ "Npcs": [
+  "@@NPC_IND_BLIND_BOB@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IND_HORROR_RET@@"
+   ],
+   "Say": "horror_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_HAUNTED_RET@@"
+   ],
+   "Say": "haunted_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_HORROR@@"
+   ],
+   "Say": "horror_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_HAUNTED@@"
+   ],
+   "Say": "haunted_busy"
+  },
+  {
+   "Any": [
+    "quest @@Q_IND_HORROR@@ expired",
+    "quest @@Q_IND_HORROR_RET@@ expired"
+   ],
+   "If": [
+    "!quest @@Q_IND_HORROR_RET@@ done"
+   ],
+   "Say": "horror_expired"
+  },
+  {
+   "If": [
+    "quest @@Q_IND_HORROR_RET@@ done",
+    "quest @@Q_IND_HAUNTED_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_horror": {
+   "Text": "You look tired.",
+   "If": [
+    "!quest @@Q_IND_HORROR@@ done",
+    "!HasQuest @@Q_IND_HORROR@@"
+   ],
+   "Goto": "horror_offer"
+  },
+  "accept_horror": {
+   "Text": "I'll deal with the Horrors.",
+   "If": [
+    "!quest @@Q_IND_HORROR@@ done",
+    "!HasQuest @@Q_IND_HORROR@@"
+   ],
+   "Goto": "horror_given"
+  },
+  "retry_horror": {
+   "Text": "I'll try the Horrors again.",
+   "If": [
+    "!HasAnyQuest @@Q_IND_HORROR@@,@@Q_IND_HORROR_RET@@",
+    "!quest @@Q_IND_HORROR_RET@@ done"
+   ],
+   "Goto": "horror_given"
+  },
+  "ask_haunted": {
+   "Text": "What are those sounds?",
+   "If": [
+    "!quest @@Q_IND_HAUNTED@@ done",
+    "!HasQuest @@Q_IND_HAUNTED@@"
+   ],
+   "Goto": "haunted_offer"
+  },
+  "accept_haunted": {
+   "Text": "I'll put the spirits to rest.",
+   "If": [
+    "!quest @@Q_IND_HAUNTED@@ done",
+    "!HasQuest @@Q_IND_HAUNTED@@"
+   ],
+   "Goto": "haunted_given"
+  },
+  "decline": {
+   "Text": "Not now, Bob.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The old man turns his clouded eyes towards your footsteps.{/emote}",
+    "{delay 1}Someone's there. I can hear you breathing. Friend, I hope?"
+   ],
+   "Replies": [
+    "ask_horror",
+    "ask_haunted",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "I'll be here. Where else would I go?"
+  },
+  "all_done": {
+   "Text": "It's quiet at night now. I can even sleep. Thank you, friend."
+  },
+  "horror_offer": {
+   "Text": [
+    "I can't sleep. The Voracious Horrors. I can hear them, every night, closer and closer.",
+    "{delay 2}Kill two of them in the next three days, and come and tell me within ten hours. Take friends; they are not small."
+   ],
+   "Replies": [
+    "accept_horror",
+    "decline"
+   ]
+  },
+  "horror_given": {
+   "Text": [
+    "{givequest @@Q_IND_HORROR@@}",
+    "Two of them. I'll be listening for you."
+   ]
+  },
+  "horror_busy": {
+   "Text": "I can still hear the Horrors. Two of them, friend.",
+   "Replies": [
+    "ask_haunted",
+    "decline"
+   ]
+  },
+  "horror_expired": {
+   "Text": "{emote}Bob shakes his head.{/emote}Too long. They're back, I can hear them. Will you try again?",
+   "Replies": [
+    "retry_horror",
+    "ask_haunted",
+    "decline"
+   ]
+  },
+  "horror_done": {
+   "Text": [
+    "{completequest @@Q_IND_HORROR_RET@@}",
+    "They're gone? I heard it go quiet out there. Here, this is all I have, and it's yours."
+   ],
+   "Replies": [
+    "ask_haunted",
+    "decline"
+   ]
+  },
+  "haunted_offer": {
+   "Text": [
+    "Spirits. Pained ones, around Ergo's cave. They cry all night.",
+    "{delay 2}Seven of them, at least. Put them to rest and come back."
+   ],
+   "Replies": [
+    "accept_haunted",
+    "decline"
+   ]
+  },
+  "haunted_given": {
+   "Text": [
+    "{givequest @@Q_IND_HAUNTED@@}",
+    "Seven. Be careful near the cave."
+   ]
+  },
+  "haunted_busy": {
+   "Text": "The spirits are still crying. Seven of them, around Ergo's cave.",
+   "Replies": [
+    "ask_horror",
+    "decline"
+   ]
+  },
+  "haunted_done": {
+   "Text": [
+    "{completequest @@Q_IND_HAUNTED_RET@@}",
+    "Quiet. Finally quiet. Thank you, friend."
+   ],
+   "Replies": [
+    "ask_horror",
+    "decline"
+   ]
+  }
+ }
+}

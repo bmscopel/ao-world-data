@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai35-field-support",
+ "Params": {
+  "Reflect": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    10000,
+    15000
+   ],
+   "Do": [
+    {
+     "CastNano": {
+      "Nano": "$Reflect",
+      "Target": "RandomNearby",
+      "Hashes": [
+       "@@Q_AI35_MOB_FIELD_MARSHAL@@"
+      ],
+      "MaxDistance": 40,
+      "NoNanoCost": true
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI35_MOB_FIELD_SUPPORT@@",
+   "Args": {
+    "Reflect": "@@Q_AI35_NANO_MARSHAL_REFLECT@@"
+   }
+  }
+ ]
+}

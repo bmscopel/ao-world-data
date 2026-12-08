@@ -1,0 +1,25 @@
+{
+ "slAlbtraum": {
+  "Npcs": [
+   "@@Q_ALB_MOB_SHADOW_EREMITE@@",
+   "@@Q_ALB_MOB_SOUL_STEALER@@",
+   "@@Q_ALB_MOB_SOUL_STEALER@@",
+   "@@Q_ALB_MOB_SOUL_STEALER@@",
+   "@@Q_ALB_MOB_SHADOWY_WINGS@@",
+   "@@Q_ALB_MOB_SHADOWY_WINGS@@",
+   "@@Q_ALB_MOB_SHADOWY_WINGS@@",
+   "@@Q_ALB_MOB_SHADOWY_WINGS@@",
+   "@@Q_ALB_MOB_VORACIOUS_HORROR@@",
+   "@@Q_ALB_MOB_VORACIOUS_HORROR@@",
+   "@@Q_ALB_MOB_VORACIOUS_HORROR@@",
+   "@@Q_ALB_MOB_VORACIOUS_HORROR@@",
+   "@@Q_ALB_MOB_VORACIOUS_HORROR@@"
+  ],
+  "SpawnChancePercent": 70,
+  "LevelSpreadPercent": 5,
+  "MaxGroup": 3,
+  "Aggressiveness": 60,
+  "Clan": 900362,
+  "AssistanceRadius": 15
+ }
+}

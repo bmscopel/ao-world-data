@@ -1,0 +1,74 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_FOOD_PROVIDER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_NSU_LICENSE_FOOD@@"
+   ],
+   "Say": "license_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_EGGS_RETURN@@"
+   ],
+   "Say": "eggs_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_EGGS@@"
+   ],
+   "Say": "eggs_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "hello": {
+   "Text": "Burgers! Hot burgers! Well, warm."
+  },
+  "license_expected": {
+   "Text": [
+    "Is that my license renewal?",
+    "{opentrade}"
+   ]
+  },
+  "license_taken": {
+   "Text": [
+    "{completequest @@Q_NSU_LICENSE_FOOD@@}",
+    "Good, now I can stay open. But I'm out of eggs.",
+    "{delay 2}Bring me five Small Chirop Eggs. The Chirops nest south-west of here."
+   ]
+  },
+  "eggs_busy": {
+   "Text": "Five Small Chirop Eggs. South-west, by the Chirops."
+  },
+  "eggs_done": {
+   "Text": [
+    "{completequest @@Q_NSU_EGGS_RETURN@@}",
+    "Five eggs, perfect. Take a burger for Divenchy, he'll ask for one anyway."
+   ]
+  },
+  "refused": {
+   "Text": "I can't cook with that."
+  }
+ },
+ "Trades": {
+  "license": {
+   "If": [
+    "HasQuest @@Q_NSU_LICENSE_FOOD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_VENDOR_LICENSE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "license_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

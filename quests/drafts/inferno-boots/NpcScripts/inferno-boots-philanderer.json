@@ -1,0 +1,48 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-philanderer",
+ "Params": {
+  "Pain": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Pain",
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_MOB_PHILANDERER_FILIO@@",
+   "Args": {
+    "Pain": "@@Q_IB_NPC_PAIN_FILIO@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_MOB_PHILANDERER_FRUCTUM@@",
+   "Args": {
+    "Pain": "@@Q_IB_NPC_PAIN_FRUCTUM@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_MOB_PHILANDERER_FECIT@@",
+   "Args": {
+    "Pain": "@@Q_IB_NPC_PAIN_FECIT@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IB_MOB_PHILANDERER_FUISSE@@",
+   "Args": {
+    "Pain": "@@Q_IB_NPC_PAIN_FUISSE@@"
+   }
+  }
+ ]
+}

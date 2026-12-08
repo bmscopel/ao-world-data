@@ -1,0 +1,771 @@
+{
+ "Npcs": [
+  "@@Q_SPC_NPC_DODGA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_DODGA@@"
+   ],
+   "Say": "ubz_start"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_KRANK@@",
+    "!has @@Q_UBZ_ITEM_TRANSFER_APPLICATION@@"
+   ],
+   "Say": "ubz_lost"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPC_P3_RETURN@@"
+   ],
+   "Say": "unit_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPC_P3_CARD@@"
+   ],
+   "Say": "card2_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPC_P2_RETURN@@"
+   ],
+   "Say": "decoder_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SPC_BUG_TK@@,@@Q_SPC_BUG_TKL@@,@@Q_SPC_BUG_EU@@,@@Q_SPC_BUG_NB@@,@@Q_SPC_BUG_GJ@@,@@Q_SPC_BUG_LM@@,@@Q_SPC_BUG_BIB@@,@@Q_SPC_BUG_MM@@,@@Q_SPC_BUG_GV@@"
+   ],
+   "Say": "bug_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPC_P2_CARD@@"
+   ],
+   "Say": "card1_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPC_P1@@"
+   ],
+   "Say": "casing_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P3_CARD@@ done",
+    "!quest @@Q_SPC_P3_RETURN@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 100
+    }
+   ],
+   "Say": "p3_outgrown"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P3_CARD@@ done",
+    "!quest @@Q_SPC_P3_RETURN@@ done"
+   ],
+   "Say": "p3_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P2_CARD@@ done",
+    "!quest @@Q_SPC_P2_RETURN@@ done"
+   ],
+   "Say": "p2_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P3_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P2_RETURN@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 101
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "offer_p3"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P2_RETURN@@ done"
+   ],
+   "Say": "wait_p3"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P1@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 34
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "offer_p2"
+  },
+  {
+   "If": [
+    "quest @@Q_SPC_P1@@ done"
+   ],
+   "Say": "wait_p2"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 24
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Say": "too_young"
+  },
+  {
+   "Say": "omni"
+  }
+ ],
+ "Replies": {
+  "ask_p1": {
+   "Text": "What are you doing up here?",
+   "If": [
+    "!quest @@Q_SPC_P1@@ done",
+    "!HasQuest @@Q_SPC_P1@@"
+   ],
+   "Goto": "p1_offer"
+  },
+  "accept_p1": {
+   "Text": "I'll build your casing.",
+   "If": [
+    "!quest @@Q_SPC_P1@@ done",
+    "!HasQuest @@Q_SPC_P1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 24
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "p1_given"
+  },
+  "give_casing": {
+   "Text": "Here is the casing.",
+   "If": [
+    "HasQuest @@Q_SPC_P1@@"
+   ],
+   "Goto": "trade"
+  },
+  "accept_p2": {
+   "Text": "I'm listening.",
+   "If": [
+    "!quest @@Q_SPC_P2_CARD@@ done",
+    "!HasQuest @@Q_SPC_P2_CARD@@",
+    "quest @@Q_SPC_P1@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 34
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "p2_given"
+  },
+  "give_card1": {
+   "Text": "Here is your card.",
+   "If": [
+    "HasQuest @@Q_SPC_P2_CARD@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_bug": {
+   "Text": "I lost the Transmission Bug.",
+   "If": [
+    "HasAnyQuest @@Q_SPC_BUG_TK@@,@@Q_SPC_BUG_TKL@@,@@Q_SPC_BUG_EU@@,@@Q_SPC_BUG_NB@@,@@Q_SPC_BUG_GJ@@,@@Q_SPC_BUG_LM@@,@@Q_SPC_BUG_BIB@@,@@Q_SPC_BUG_MM@@,@@Q_SPC_BUG_GV@@",
+    "!has @@Q_SPC_ITEM_BUG@@"
+   ],
+   "Goto": "new_bug"
+  },
+  "lost_decoder": {
+   "Text": "I lost the decoder.",
+   "If": [
+    "HasAnyQuest @@Q_SPC_BUG_TK@@,@@Q_SPC_BUG_TKL@@,@@Q_SPC_BUG_EU@@,@@Q_SPC_BUG_NB@@,@@Q_SPC_BUG_GJ@@,@@Q_SPC_BUG_LM@@,@@Q_SPC_BUG_BIB@@,@@Q_SPC_BUG_MM@@,@@Q_SPC_BUG_GV@@,@@Q_SPC_P2_RETURN@@",
+    "!has @@Q_SPC_ITEM_DECODER@@"
+   ],
+   "Goto": "new_decoder"
+  },
+  "give_decoder": {
+   "Text": "All nine are bugged. Here is the decoder.",
+   "If": [
+    "HasQuest @@Q_SPC_P2_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "accept_p3": {
+   "Text": "Bring it on.",
+   "If": [
+    "!quest @@Q_SPC_P3_CARD@@ done",
+    "!HasQuest @@Q_SPC_P3_CARD@@",
+    "quest @@Q_SPC_P2_RETURN@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 101
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "p3_given"
+  },
+  "give_card2": {
+   "Text": "Here is the second card.",
+   "If": [
+    "HasQuest @@Q_SPC_P3_CARD@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_unit": {
+   "Text": "Here is the processing unit.",
+   "If": [
+    "HasQuest @@Q_SPC_P3_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_card1": {
+   "Text": "I lost your card.",
+   "If": [
+    "HasQuest @@Q_SPC_P2_CARD@@",
+    "!has @@Q_SPC_ITEM_CARD1@@"
+   ],
+   "Goto": "new_card1"
+  },
+  "lost_card2": {
+   "Text": "I lost your second card.",
+   "If": [
+    "HasQuest @@Q_SPC_P3_CARD@@",
+    "!has @@Q_SPC_ITEM_CARD2@@"
+   ],
+   "Goto": "new_card2"
+  },
+  "retry_p2": {
+   "Text": "I ran out of time with the bugs. Can I start over?",
+   "If": [
+    "quest @@Q_SPC_P2_CARD@@ done",
+    "!quest @@Q_SPC_P2_RETURN@@ done",
+    "!HasAnyQuest @@Q_SPC_BUG_TK@@,@@Q_SPC_BUG_TKL@@,@@Q_SPC_BUG_EU@@,@@Q_SPC_BUG_NB@@,@@Q_SPC_BUG_GJ@@,@@Q_SPC_BUG_LM@@,@@Q_SPC_BUG_BIB@@,@@Q_SPC_BUG_MM@@,@@Q_SPC_BUG_GV@@,@@Q_SPC_P2_RETURN@@"
+   ],
+   "Goto": "p2_again",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 34
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ]
+  },
+  "retry_p3": {
+   "Text": "I ran out of time with the rack. Can I have another week?",
+   "If": [
+    "quest @@Q_SPC_P3_CARD@@ done",
+    "!quest @@Q_SPC_P3_RETURN@@ done",
+    "!HasQuest @@Q_SPC_P3_RETURN@@"
+   ],
+   "Goto": "p3_again",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 101
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ]
+  },
+  "ubz_cot": {
+   "Text": "How is your Council of Truth work going?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_DODGA@@"
+   ],
+   "Goto": "ubz_cot"
+  },
+  "ubz_short": {
+   "Text": "Short of people, are you?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_DODGA@@"
+   ],
+   "Goto": "ubz_short"
+  },
+  "ubz_bazzit": {
+   "Text": "I know a man who could use a transfer. It would help Uncle Bazzit.",
+   "If": [
+    "HasQuest @@Q_UBZ_V_DODGA@@",
+    "!has @@Q_UBZ_ITEM_TRANSFER_APPLICATION@@"
+   ],
+   "Goto": "ubz_given"
+  },
+  "ubz_lost_transfer": {
+   "Text": "I lost the transfer application.",
+   "If": [
+    "HasQuest @@Q_UBZ_V_KRANK@@",
+    "!has @@Q_UBZ_ITEM_TRANSFER_APPLICATION@@"
+   ],
+   "Goto": "ubz_new_transfer"
+  }
+ },
+ "Lines": {
+  "omni": {
+   "Text": "{emote}Dodga's hand drifts to his holster.{/emote}You're a long way from Omni-Tek. Turn around."
+  },
+  "too_young": {
+   "Text": "Come back when you've got a few more scars. The robots out there would take you apart."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Dodga is bent over a pile of scrap and wires.{/emote}",
+    "{delay 1}Careful, that's not junk. Well, most of it isn't."
+   ],
+   "Replies": [
+    "ask_p1",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "Fine. The robots aren't going anywhere."
+  },
+  "p1_offer": {
+   "Text": [
+    "The old robots out there carry parts nobody understands. I want to.",
+    "{delay 2}Bring me eight of their parts, put together into one casing. The Junkyard near Rome, the Athen Shire ruins, the Newland crash site, Wartorn Valley, the mine near Tir. Do that, and I'll fit you with something for your shoulders."
+   ],
+   "Replies": [
+    "accept_p1",
+    "decline"
+   ]
+  },
+  "p1_given": {
+   "Text": [
+    "{givequest @@Q_SPC_P1@@}",
+    "Eight parts, one casing. Combine them in order and don't lose any."
+   ],
+   "Replies": [
+    "give_casing"
+   ]
+  },
+  "casing_expected": {
+   "Text": "Got my casing?",
+   "Replies": [
+    "give_casing",
+    "decline"
+   ]
+  },
+  "p1_done": {
+   "Text": [
+    "{completequest @@Q_SPC_P1@@}",
+    "{emote}Dodga holds the casing to his ear and grins.{/emote}",
+    "{delay 2}It's talking. Here, the pads, and keep this card. Show it to me when you're ready for more."
+   ]
+  },
+  "wait_p2": {
+   "Text": "Get a bit tougher first. I'll have more for you then."
+  },
+  "offer_p2": {
+   "Text": [
+    "The casing is talking to someone. Nine of the old robots, I think.",
+    "{delay 2}I want to listen in. Give me back my card and I'll give you the gear."
+   ],
+   "Replies": [
+    "accept_p2",
+    "decline"
+   ]
+  },
+  "p2_given": {
+   "Text": [
+    "{givequest @@Q_SPC_P2_CARD@@}",
+    "The card first."
+   ],
+   "Replies": [
+    "give_card1"
+   ]
+  },
+  "card1_expected": {
+   "Text": "My card, please.",
+   "Replies": [
+    "give_card1",
+    "lost_card1",
+    "decline"
+   ]
+  },
+  "card1_taken": {
+   "Text": [
+    "{completequest @@Q_SPC_P2_CARD@@}",
+    "Good. A decoder and a bug. Start with the Trash King in Athen Shire, then his lackey, then the rest, in order.",
+    "{delay 2}Target each one, don't hit it, wait for the tune, then plant the bug. You have a week for each."
+   ]
+  },
+  "bug_busy": {
+   "Text": "Still bugging robots? Mind the order, and don't hit them.",
+   "Replies": [
+    "lost_bug",
+    "lost_decoder"
+   ]
+  },
+  "new_bug": {
+   "Text": [
+    "{spawn @@Q_SPC_ITEM_BUG@@ 1}",
+    "{emote}Dodga sighs and hands you another bug.{/emote}"
+   ],
+   "Fail": "full"
+  },
+  "new_decoder": {
+   "Text": [
+    "{spawn @@Q_SPC_ITEM_DECODER@@ 1}",
+    "Another decoder. That's the last spare I've got."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make some room."
+  },
+  "decoder_expected": {
+   "Text": "All nine? Give me the decoder.",
+   "Replies": [
+    "give_decoder",
+    "lost_decoder",
+    "decline"
+   ]
+  },
+  "p2_done": {
+   "Text": [
+    "{completequest @@Q_SPC_P2_RETURN@@}",
+    "Let's hear what they've been saying.",
+    "{delay 2}Take this syringe. Use it on your pads and they'll learn a thing or two. And here's another card."
+   ]
+  },
+  "wait_p3": {
+   "Text": "The next job is for a seasoned team. Come back when you're ready, but not once you've outgrown it."
+  },
+  "offer_p3": {
+   "Text": [
+    "I heard enough to know their processing units are the key. Bring a team.",
+    "{delay 2}Hand me the second card and I'll explain."
+   ],
+   "Replies": [
+    "accept_p3",
+    "decline"
+   ]
+  },
+  "p3_given": {
+   "Text": [
+    "{givequest @@Q_SPC_P3_CARD@@}",
+    "The card."
+   ],
+   "Replies": [
+    "give_card2"
+   ]
+  },
+  "card2_expected": {
+   "Text": "My second card?",
+   "Replies": [
+    "give_card2",
+    "lost_card2",
+    "decline"
+   ]
+  },
+  "card2_taken": {
+   "Text": [
+    "{completequest @@Q_SPC_P3_CARD@@}",
+    "Kill the same nine robots. Each carries a communication unit, and the Trash King has the rack.",
+    "{delay 2}Fit every unit into the rack and bring me the whole thing. A week, no more."
+   ]
+  },
+  "unit_expected": {
+   "Text": "Is the rack full?",
+   "Replies": [
+    "give_unit",
+    "decline"
+   ]
+  },
+  "p3_done": {
+   "Text": [
+    "{completequest @@Q_SPC_P3_RETURN@@}",
+    "{emote}Dodga turns the unit over with shaking hands.{/emote}",
+    "{delay 2}This is it. Here, the second syringe. Your pads will never be smarter."
+   ]
+  },
+  "all_done": {
+   "Text": "Those pads suit you. Thanks for everything."
+  },
+  "trade": {
+   "Text": [
+    "Let's see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "new_card1": {
+   "Text": [
+    "{spawn @@Q_SPC_ITEM_CARD1@@ 1}",
+    "{emote}Dodga scribbles out a new card.{/emote}Here. Now give it back to me."
+   ],
+   "Fail": "full"
+  },
+  "new_card2": {
+   "Text": [
+    "{spawn @@Q_SPC_ITEM_CARD2@@ 1}",
+    "{emote}Dodga scribbles out a new card.{/emote}Here. Now give it back to me."
+   ],
+   "Fail": "full"
+  },
+  "p2_retry": {
+   "Text": "The robots changed their tune while you dawdled?",
+   "Replies": [
+    "retry_p2",
+    "decline"
+   ]
+  },
+  "p2_again": {
+   "Text": [
+    "{givequest @@Q_SPC_BUG_TK@@}",
+    "From the Trash King again, then. A fresh bug and decoder. A week for each."
+   ]
+  },
+  "p3_retry": {
+   "Text": "Still no full rack?",
+   "Replies": [
+    "retry_p3",
+    "decline"
+   ]
+  },
+  "p3_again": {
+   "Text": [
+    "{givequest @@Q_SPC_P3_RETURN@@}",
+    "One more week. Fill the rack and bring it to me."
+   ]
+  },
+  "p3_outgrown": {
+   "Text": [
+    "{emote}Dodga looks you up and down.{/emote}",
+    "The rack job was for a fighter still finding their feet. You're past that now, and the syringe would be wasted on you."
+   ]
+  },
+  "ubz_start": {
+   "Text": "{emote}Dodga looks up from his scrap.{/emote}You don't look like you came for robot parts.",
+   "Replies": [
+    "ubz_cot"
+   ]
+  },
+  "ubz_cot": {
+   "Text": "The Council keeps me busy. Too busy. Not enough hands.",
+   "Replies": [
+    "ubz_short"
+   ]
+  },
+  "ubz_short": {
+   "Text": "Always. Omni-Tek even sends me their castoffs, if the paperwork is right.",
+   "Replies": [
+    "ubz_bazzit"
+   ]
+  },
+  "ubz_given": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_DODGA@@}",
+    "{givequest @@Q_UBZ_V_KRANK@@}",
+    "{spawn @@Q_UBZ_ITEM_TRANSFER_APPLICATION@@ 1}",
+    "Bazzit? Why didn't you say so. Here, a Personnel Transfer Application. Have your man hand it in."
+   ],
+   "Fail": "full"
+  },
+  "ubz_lost": {
+   "Text": "Lost the transfer?",
+   "Replies": [
+    "ubz_lost_transfer"
+   ]
+  },
+  "ubz_new_transfer": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_TRANSFER_APPLICATION@@ 1}",
+    "{emote}Dodga fills out another form.{/emote}"
+   ],
+   "Fail": "full"
+  }
+ },
+ "Trades": {
+  "casing": {
+   "If": [
+    "HasQuest @@Q_SPC_P1@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPC_ITEM_CASING@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "p1_done"
+  },
+  "card1": {
+   "If": [
+    "HasQuest @@Q_SPC_P2_CARD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPC_ITEM_CARD1@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "card1_taken"
+  },
+  "decoder": {
+   "If": [
+    "HasQuest @@Q_SPC_P2_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPC_ITEM_DECODER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "p2_done"
+  },
+  "card2": {
+   "If": [
+    "HasQuest @@Q_SPC_P3_CARD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPC_ITEM_CARD2@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "card2_taken"
+  },
+  "unit": {
+   "If": [
+    "HasQuest @@Q_SPC_P3_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPC_ITEM_CCPU@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "p3_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

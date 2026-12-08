@@ -1,0 +1,125 @@
+{
+ "@@Q_PVO_R_BA2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     },
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PVO_R_BA3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     },
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     },
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PVO_R_BOSS_LOW@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262959,
+      "Name": "The briefcase of Unionist Agitator Scarpese",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PVO_R_BOSS_HIGH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262960,
+      "Name": "The briefcase of Sentinel Commander Higgins",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PVO_R_FINAL_LOW@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262955,
+      "Name": "Omni-Tek Award - Triumphant Flags of Glory and Redemption",
+      "Ql": 1
+     },
+     {
+      "Id": 262962,
+      "Name": "The Token T-Shirt",
+      "Ql": 1
+     },
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     },
+     {
+      "Id": 262956,
+      "Name": "Battle Award",
+      "Ql": 1
+     },
+     {
+      "Id": 96349,
+      "Name": "Omni-Tek Mission Token",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_PVO_R_FINAL_HIGH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262962,
+      "Name": "The Token T-Shirt",
+      "Ql": 1
+     },
+     {
+      "Id": 262955,
+      "Name": "Omni-Tek Award - Triumphant Flags of Glory and Redemption",
+      "Ql": 1
+     },
+     {
+      "Id": 96349,
+      "Name": "Omni-Tek Mission Token",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

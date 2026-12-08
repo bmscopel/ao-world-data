@@ -1,0 +1,34 @@
+{
+ "Npc": "Tibor 'Rocketman' Nagy",
+ "Nodes": {
+  "n0": "Have I got a deal for you!\n\nRockets! Rockets! Rockets!\n\nAny kind of Ammo you need I have!"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-222909",
+   "Time": "2026-12-08 01:36:17.919",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Have I got a deal for you!"
+    },
+    {
+     "Kind": 0,
+     "Text": "Rockets! Rockets! Rockets!"
+    },
+    {
+     "Kind": 0,
+     "Text": "Any kind of Ammo you need I have!"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Why are your prices so high?! || 2) Where can I get a rocket launcher? || 3) Goodbye"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-escaped-prisoners-prisoner",
+ "Params": {
+  "Fanatic": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    25000,
+    35000
+   ],
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Fanatic",
+      "Offset": [
+       0,
+       0,
+       2
+      ],
+      "LevelPercent": 90
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_ESP_MOB_ACIDIC@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_BURNING@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_DANGEROUS@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_DEADLY@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_DISEASED@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_EXPLOSIVE@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_MURDEROUS@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_POISONOUS@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_SILENCED@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_SPIRITUAL@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_SPIRITUAL_DESTROYER@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_TEMPORAL@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  },
+  {
+   "Hash": "@@Q_ESP_MOB_UMBRAL@@",
+   "Args": {
+    "Fanatic": "@@Q_ESP_MOB_FANATIC@@"
+   }
+  }
+ ]
+}

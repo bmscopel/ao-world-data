@@ -1,0 +1,232 @@
+[
+ {
+  "Hash": "@@Q_CAL_PARTS@@",
+  "Name": "Caliginous Ring: the Trial of Passage",
+  "Title": "Bring Ergo four trophies",
+  "Description": "Bring Ergo four trophies<BR><BR>Ergo, Elysium Guardian of Shadows (Cave of Trials, North Elysium, 1121 x 1611), wants Mortiig's Heart, an Eremite's Vibrissa, a Hiathlin's Spine and an Imp's Wing. Each comes from a creature that hides behind others: kill the lost one, then the ones that come after it, until the healthy one shows itself with its fragile guards.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_ERGO@@",
+   "SpecItem": "@@Q_CAL_ITEM_HEART@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_MARK@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_HEART@@",
+  "Name": "Caliginous Ring: Mortiig's Heart",
+  "Title": "Kill the healthy looking Mortiig",
+  "Description": "Kill the healthy looking Mortiig<BR><BR>Kill the lost Mortiig specimen, then the Mortiig out of nowhere, then the other one you did not see. The healthy looking Mortiig comes with three fragile guards; it carries Mortiig's Heart.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CAL_MOB_MORTIIG_HEALTHY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_HEART@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_VIBRISSA@@",
+  "Name": "Caliginous Ring: Eremites Vibrissa",
+  "Title": "Kill the healthy looking Eremite",
+  "Description": "Kill the healthy looking Eremite<BR><BR>Kill the lost Eremite specimen, then the Eremite out of nowhere, then the other one you did not see. The healthy looking Eremite comes with three fragile guards; it carries Eremites Vibrissa.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CAL_MOB_EREMITE_HEALTHY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_VIBRISSA@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_SPINE@@",
+  "Name": "Caliginous Ring: Hiathlin's Spine",
+  "Title": "Kill the healthy looking Hiathlin",
+  "Description": "Kill the healthy looking Hiathlin<BR><BR>Kill the lost Hiathlin specimen, then the Hiathlin out of nowhere, then the other one you did not see. The healthy looking Hiathlin comes with three fragile guards; it carries Hiathlin's Spine.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CAL_MOB_HIATHLIN_HEALTHY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_SPINE@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_WING@@",
+  "Name": "Caliginous Ring: Imp's Wing",
+  "Title": "Kill the healthy looking Imp",
+  "Description": "Kill the healthy looking Imp<BR><BR>Kill the lost Imp specimen, then the Imp out of nowhere, then the other one you did not see. The healthy looking Imp comes with three fragile guards; it carries Imp's Wing.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CAL_MOB_IMP_HEALTHY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_WING@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_TRIAL@@",
+  "Name": "Caliginous Ring: the Challenger",
+  "Title": "Defeat the Challenger",
+  "Description": "Defeat the Challenger<BR><BR>Ergo uploaded the trial. Step on the Mission Entrance platform just north of him and defeat the Challenger. Use Bane of the Challenger first. Copy the mission key for your team; the trial does not wait forever.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CAL_MOB_CHALLENGER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slTrialElysium",
+   "Quality": 100,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_BOSS@@",
+  "Name": "Caliginous Ring: the Challengers Tooth",
+  "Title": "Take the Challengers Tooth",
+  "Description": "Take the Challengers Tooth<BR><BR>Defeat the Challenger in the trial and take its tooth.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CAL_MOB_CHALLENGER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_TOOTH@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CAL_RING@@",
+  "Name": "Caliginous Ring",
+  "Title": "Bring the tooth, the mark and your Insipid Ring to Ergo",
+  "Description": "Bring the tooth, the mark and your Insipid Ring to Ergo<BR><BR>Give Ergo the Challengers Tooth, the Mark of the Challenger and your Insipid Ring. Take the ring off first.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VOT_NPC_ERGO@@",
+   "SpecItem": "@@Q_CAL_ITEM_TOOTH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_RING@@",
+   "Credits": 0,
+   "Xp": 50000
+  },
+  "StartItems": [
+   {
+    "Id": 230417,
+    "Name": "Nano Crystal (Bane of the Challenger)",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_CAL_SKIP@@",
+  "Name": "Caliginous Ring: passage",
+  "Title": "Ergo lets you pass",
+  "Description": "Ergo lets you pass<BR><BR>You are strong enough, and the Guardians know you. Ergo took your Insipid Ring and gave you a Caliginous Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CAL_R_RING@@"
+  }
+ }
+]

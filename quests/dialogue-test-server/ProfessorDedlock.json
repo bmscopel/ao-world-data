@@ -1,0 +1,67 @@
+{
+ "Npc": "Professor Dedlock",
+ "Nodes": {
+  "n0": "{emote}This person seems to have been studying you for a while before you entered conversation with him. A large badge on his chest reads: \"Professor Jo Dedlock, JAME\"{/emote}\nYes, yes - you can help me, and I will give you a generous reward.\\nThat is what you want, right?\\nYes, fine - I assure you we will both greatly benefit from this... deal.",
+  "n1": "You have?! For me? Who would have thought...\n\\nLet's have a look.\nThe Mariner's Father! Yes... yes, this is exactly what I needed.\n\\n\n{emote}He leafs through the pages, then fixes you with a long stare. Something in your mind settles into a new shape.{/emote}\n\\nThere. Your first specialization. Bring me the next book when you find it."
+ },
+ "Edges": {
+  "n0": {
+   "I have something to give you.": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Professor Dedlock",
+   "NpcType": 50000,
+   "NpcInstance": 9480850,
+   "Playfield": "IPS Interior - Basic",
+   "Started": 1795965738939,
+   "LastLine": 1795965769555,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "This person seems to have been studying you for a while before you entered conversation with him. A large badge on his chest reads: \"Professor Jo Dedlock, JAME\""
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, yes - you can help me, and I will give you a generous reward.\\nThat is what you want, right?\\nYes, fine - I assure you we will both greatly benefit from this... deal."
+    },
+    {
+     "Kind": 2,
+     "Text": "I have something to give you."
+    },
+    {
+     "Kind": 0,
+     "Text": "You have?! For me? Who would have thought...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nLet's have a look.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThe Mariner's Father! Yes... yes, this is exactly what I needed.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He leafs through the pages, then fixes you with a long stare. Something in your mind settles into a new shape."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nThere. Your first specialization. Bring me the next book when you find it."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1146 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-technician",
+ "Handlers": [
+  {
+   "On": "HealthBelow",
+   "Percent": 84,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 1
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 2
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 3
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 4
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 5
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 1,
+      "Goto": "t1"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 2,
+      "Goto": "t2"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 3,
+      "Goto": "t3"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 4,
+      "Goto": "t4"
+     }
+    },
+    {
+     "Goto": "drones"
+    },
+    {
+     "Label": "t1"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_FUEL_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t2"
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_SHIELD_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t3"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRECISION_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t4"
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_CHARGING_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "drones"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PROTECTOR_DRONE@@",
+      "Count": 4,
+      "Radius": 10,
+      "Tag": "drones",
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 68,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 1
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 2
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 3
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 4
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 5
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 1,
+      "Goto": "t1"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 2,
+      "Goto": "t2"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 3,
+      "Goto": "t3"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 4,
+      "Goto": "t4"
+     }
+    },
+    {
+     "Goto": "drones"
+    },
+    {
+     "Label": "t1"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_FUEL_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t2"
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_SHIELD_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t3"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRECISION_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t4"
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_CHARGING_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "drones"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PROTECTOR_DRONE@@",
+      "Count": 4,
+      "Radius": 10,
+      "Tag": "drones",
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 52,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 1
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 2
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 3
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 4
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 5
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 1,
+      "Goto": "t1"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 2,
+      "Goto": "t2"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 3,
+      "Goto": "t3"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 4,
+      "Goto": "t4"
+     }
+    },
+    {
+     "Goto": "drones"
+    },
+    {
+     "Label": "t1"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_FUEL_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t2"
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_SHIELD_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t3"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRECISION_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t4"
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_CHARGING_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "drones"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PROTECTOR_DRONE@@",
+      "Count": 4,
+      "Radius": 10,
+      "Tag": "drones",
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 36,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 1
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 2
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 3
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 4
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 5
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 1,
+      "Goto": "t1"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 2,
+      "Goto": "t2"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 3,
+      "Goto": "t3"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 4,
+      "Goto": "t4"
+     }
+    },
+    {
+     "Goto": "drones"
+    },
+    {
+     "Label": "t1"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_FUEL_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t2"
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_SHIELD_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t3"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRECISION_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t4"
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_CHARGING_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "drones"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PROTECTOR_DRONE@@",
+      "Count": 4,
+      "Radius": 10,
+      "Tag": "drones",
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 20,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Random": [
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 1
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 2
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 3
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 4
+        }
+       }
+      ],
+      [
+       {
+        "SetVar": {
+         "Var": 7,
+         "Value": 5
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 1,
+      "Goto": "t1"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 2,
+      "Goto": "t2"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 3,
+      "Goto": "t3"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 4,
+      "Goto": "t4"
+     }
+    },
+    {
+     "Goto": "drones"
+    },
+    {
+     "Label": "t1"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_FUEL_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t2"
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_SHIELD_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t3"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRECISION_TOWER@@",
+      "Offset": [
+       12,
+       0,
+       12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "t4"
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Eq": 1,
+      "Goto": "drones"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_CHARGING_TOWER@@",
+      "Offset": [
+       -12,
+       0,
+       -12
+      ],
+      "Tag": "tower",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "drones"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PROTECTOR_DRONE@@",
+      "Count": 4,
+      "Radius": 10,
+      "Tag": "drones",
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 10,
+   "Interrupts": true,
+   "Do": [
+    {
+     "CastNano": {
+      "Nano": 288532,
+      "Target": "Playfield",
+      "NoNanoCost": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_AI07_TECH@@",
+      "Radius": 100
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_TECHNICIAN@@"
+  }
+ ]
+}

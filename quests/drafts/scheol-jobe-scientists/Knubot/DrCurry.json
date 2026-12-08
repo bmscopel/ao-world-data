@@ -1,0 +1,307 @@
+{
+ "Npcs": [
+  "@@NPC_IND_DR_CURRY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_WORD_ROCH@@"
+   ],
+   "Say": "word_roch"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_WORD_OCRA@@"
+   ],
+   "Say": "word_ocra"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_HADRON_RET@@"
+   ],
+   "Say": "hadron"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_WORD_ROCH_KILL@@,@@Q_JS_WORD_OCRA_KILL@@"
+   ],
+   "Say": "busy_word"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_HADRON_1@@,@@Q_JS_HADRON_2@@"
+   ],
+   "Say": "busy_hadron"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_CRYSTALS_RET@@ done",
+    "!quest @@Q_JS_WORD_ROCH_KILL@@ done",
+    "!HasQuest @@Q_JS_WORD_ROCH_KILL@@",
+    "!quest @@Q_JS_WORD_OCRA_KILL@@ done",
+    "!HasQuest @@Q_JS_WORD_OCRA_KILL@@"
+   ],
+   "Say": "word"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_HADRON_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_word_roch": {
+   "Text": "The Word of Roch.",
+   "If": [
+    "HasQuest @@Q_JS_WORD_ROCH@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_word_ocra": {
+   "Text": "The Word of Ocra.",
+   "If": [
+    "HasQuest @@Q_JS_WORD_OCRA@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_hadron": {
+   "Text": "Here is the recording device.",
+   "If": [
+    "HasQuest @@Q_JS_HADRON_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_roch": {
+   "Text": "I'll take The Word of Roch from Coma-Eltah.",
+   "If": [
+    "!quest @@Q_JS_WORD_ROCH_KILL@@ done",
+    "!HasQuest @@Q_JS_WORD_ROCH_KILL@@",
+    "!quest @@Q_JS_WORD_OCRA_KILL@@ done",
+    "!HasQuest @@Q_JS_WORD_OCRA_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "roch_given"
+  },
+  "accept_ocra": {
+   "Text": "I'll take The Word of Ocra from Or-Mada Taka.",
+   "If": [
+    "!quest @@Q_JS_WORD_ROCH_KILL@@ done",
+    "!HasQuest @@Q_JS_WORD_ROCH_KILL@@",
+    "!quest @@Q_JS_WORD_OCRA_KILL@@ done",
+    "!HasQuest @@Q_JS_WORD_OCRA_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Goto": "ocra_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_word_roch": {
+   "Text": "I lost the The Word of Roch.",
+   "If": [
+    "HasQuest @@Q_JS_WORD_ROCH@@",
+    "!has @@Q_JS_ITEM_WORD_OF_ROCH@@"
+   ],
+   "Goto": "reissue_word_roch"
+  },
+  "lost_word_ocra": {
+   "Text": "I lost the The Word of Ocra.",
+   "If": [
+    "HasQuest @@Q_JS_WORD_OCRA@@",
+    "!has @@Q_JS_ITEM_WORD_OF_OCRA@@"
+   ],
+   "Goto": "reissue_word_ocra"
+  },
+  "lost_hadron": {
+   "Text": "I lost the Hadron Recording Device.",
+   "If": [
+    "HasAnyQuest @@Q_JS_HADRON_1@@,@@Q_JS_HADRON_2@@,@@Q_JS_HADRON_RET@@",
+    "!has @@Q_JS_ITEM_HADRON@@"
+   ],
+   "Goto": "reissue_hadron"
+  }
+ },
+ "Lines": {
+  "word_roch": {
+   "Text": "The book?",
+   "Replies": [
+    "give_word_roch",
+    "lost_word_roch"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "word_roch_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_WORD_OF_ROCH@@ 1}",
+    "{completequest @@Q_JS_WORD_ROCH@@}",
+    "Excellent. Now take this Hadron Recording Device and use it on Diviner Ocra Path-Yeol and Fortuitous Dom-Nar Roch."
+   ],
+   "Fail": "take_failed"
+  },
+  "word_ocra": {
+   "Text": "The book?",
+   "Replies": [
+    "give_word_ocra",
+    "lost_word_ocra"
+   ]
+  },
+  "word_ocra_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_WORD_OF_OCRA@@ 1}",
+    "{completequest @@Q_JS_WORD_OCRA@@}",
+    "Excellent. Now take this Hadron Recording Device and use it on Diviner Ocra Path-Yeol and Fortuitous Dom-Nar Roch."
+   ],
+   "Fail": "take_failed"
+  },
+  "hadron": {
+   "Text": "Recordings done?",
+   "Replies": [
+    "give_hadron",
+    "lost_hadron"
+   ]
+  },
+  "hadron_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_HADRON@@ 1}",
+    "{completequest @@Q_JS_HADRON_RET@@}",
+    "Clean recordings. Dr. Darnell, by Leading Blossom, is next."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy_word": {
+   "Text": "The temple guardians carry the books. Bring me one."
+  },
+  "busy_hadron": {
+   "Text": "Path-Yeol at Mirador, Dom-Nar Roch at the Bastion.",
+   "Replies": [
+    "lost_hadron"
+   ]
+  },
+  "word": {
+   "Text": "Hestiya sent you? I study the temple faiths. Bring me one of their holy books.",
+   "Replies": [
+    "accept_roch",
+    "accept_ocra",
+    "decline"
+   ]
+  },
+  "roch_given": {
+   "Text": [
+    "{givequest @@Q_JS_WORD_ROCH_KILL@@}",
+    "Outside the Unredeemed Temple. Good luck."
+   ]
+  },
+  "ocra_given": {
+   "Text": [
+    "{givequest @@Q_JS_WORD_OCRA_KILL@@}",
+    "Outside the Redeemed Temple. Good luck."
+   ]
+  },
+  "later": {
+   "Text": "The books will wait."
+  },
+  "all_done": {
+   "Text": "My recordings are safe. Thank you again."
+  },
+  "fallback": {
+   "Text": "Dr. Curry, Jobe. Mind the equipment."
+  },
+  "take_failed": {
+   "Text": "{emote}Dr. Curry does not take it.{/emote}Not like that. Keep it in your pack, not in your hands, and try again."
+  },
+  "reissue_word_roch": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_WORD_OF_ROCH@@ 1}",
+    "{emote}Dr. Curry finds you another The Word of Roch.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_word_ocra": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_WORD_OF_OCRA@@ 1}",
+    "{emote}Dr. Curry finds you another The Word of Ocra.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_hadron": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_HADRON@@ 1}",
+    "{emote}Dr. Curry finds you another Hadron Recording Device.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Make some room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "word_roch": {
+   "If": [
+    "HasQuest @@Q_JS_WORD_ROCH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_WORD_OF_ROCH@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "word_roch_done"
+  },
+  "word_ocra": {
+   "If": [
+    "HasQuest @@Q_JS_WORD_OCRA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_WORD_OF_OCRA@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "word_ocra_done"
+  },
+  "hadron": {
+   "If": [
+    "HasQuest @@Q_JS_HADRON_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_HADRON@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "hadron_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

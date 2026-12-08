@@ -1,0 +1,49 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_AncientContainer_Acolyte",
+ "Params": {
+  "Boss": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Boss",
+      "Offset": [
+       0,
+       0,
+       4
+      ],
+      "LifetimeSeconds": 2700,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Say": "It is done. Face what you have called."
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@NPC_ANC_ACOLYTE_UNREDEEMED@@",
+   "Args": {
+    "Boss": "@@MOB_ANC_EVA_POURAIS@@"
+   }
+  },
+  {
+   "Hash": "@@NPC_ANC_ACOLYTE_REDEEMED@@",
+   "Args": {
+    "Boss": "@@MOB_ANC_JOSHUA_KHAN@@"
+   }
+  }
+ ]
+}

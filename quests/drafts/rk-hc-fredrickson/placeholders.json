@@ -1,0 +1,18 @@
+{
+ "@@Q_HCR_NPC_FREDRICKSON@@": {
+  "kind": "npc",
+  "quest": "rk-hc-fredrickson"
+ },
+ "@@Q_HCR_ITEM_HEAD_PLATTER@@": {
+  "kind": "item",
+  "quest": "rk-hc-fredrickson"
+ },
+ "@@Q_HCR_HEAD@@": {
+  "kind": "quest",
+  "quest": "rk-hc-fredrickson"
+ },
+ "@@Q_HCR_R_HEAD@@": {
+  "kind": "reward",
+  "quest": "rk-hc-fredrickson"
+ }
+}

@@ -1,0 +1,1037 @@
+{
+ "@@Q_XCO_R_INSIGNIAS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 214880,
+      "Name": "Insignia of Gilthar",
+      "Ql": 1
+     },
+     {
+      "Id": 214881,
+      "Name": "Insignia of Dalja",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_KANEL_1@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226266,
+      "Name": "Kanel's Story - First Edition",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_KANEL_2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226267,
+      "Name": "Kanel's Story - Second Edition",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_KANEL_3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226268,
+      "Name": "Kanel's Story - Third Edition",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_KANEL_4@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226269,
+      "Name": "Kanel's Story - Fourth Edition",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_EMBRYO@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 239836,
+      "Name": "Consanguineal Embryo of Yomi'Arallu",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_ADVENTS@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     },
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     },
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     },
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     },
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     },
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     },
+     {
+      "Id": 239476,
+      "Name": "Advent of the Benign",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239480,
+      "Name": "Advent of the Impetuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239475,
+      "Name": "Advent of the Industrious",
+      "Ql": 1
+     },
+     {
+      "Id": 239475,
+      "Name": "Advent of the Industrious",
+      "Ql": 1
+     },
+     {
+      "Id": 239475,
+      "Name": "Advent of the Industrious",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239475,
+      "Name": "Advent of the Industrious",
+      "Ql": 1
+     },
+     {
+      "Id": 239475,
+      "Name": "Advent of the Industrious",
+      "Ql": 1
+     },
+     {
+      "Id": 239475,
+      "Name": "Advent of the Industrious",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     },
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     },
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     },
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     },
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     },
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     },
+     {
+      "Id": 239479,
+      "Name": "Advent of the Passionate",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     },
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     },
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     },
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     },
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     },
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     },
+     {
+      "Id": 239478,
+      "Name": "Advent of the Prudent",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_NCU@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238920,
+      "HighId": 238921,
+      "Name": "Yuttos Modified NCU",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_WILLS@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     },
+     {
+      "Id": 239469,
+      "Name": "Will of the Reposeful",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     },
+     {
+      "Id": 239470,
+      "Name": "Will of the Tempestuous",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     },
+     {
+      "Id": 239471,
+      "Name": "Will of the Unshakable",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_XCO_R_BRAIN@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268274,
+      "Name": "Syndicate Brain Symbiant of the Explorer",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268275,
+      "Name": "Syndicate Brain Symbiant of the Devious",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268276,
+      "Name": "Syndicate Brain Symbiant of the Leader",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268286,
+      "Name": "Syndicate Brain Symbiant of the Healer",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268277,
+      "Name": "Syndicate Brain Symbiant of the Thug",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268279,
+      "Name": "Syndicate Brain Symbiant of the Constructor",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268278,
+      "Name": "Syndicate Brain Symbiant of the Messenger",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268291,
+      "Name": "Syndicate Brain Symbiant of the Protector",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268287,
+      "Name": "Syndicate Brain Symbiant of the Balanced",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268288,
+      "Name": "Syndicate Brain Symbiant of the Enlightened",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268304,
+      "Name": "Syndicate Brain Symbiant of the Notum Lord",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268357,
+      "Name": "Syndicate Brain Spirit of Guile",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268300,
+      "Name": "Syndicate Brain Symbiant of the Grunt",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 268303,
+      "Name": "Syndicate Brain Symbiant of the Salesman",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

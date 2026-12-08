@@ -1,0 +1,34 @@
+{
+ "@@Q_RGK_PATTERN@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_HYPNA@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_CRAFT@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_CLOTH@@": {
+  "kind": "quest",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_R_KEY@@": {
+  "kind": "reward",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_NPC_ECKEL_ROCH@@": {
+  "kind": "npc",
+  "quest": "scheol-roch-garden-key"
+ },
+ "@@Q_RGK_NPC_HYPNAGOGIC@@": {
+  "kind": "npc",
+  "quest": "scheol-roch-garden-key"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_IMELDA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_IMELDA@@"
+   ],
+   "Say": "drink_expected"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Imelda looks through you.{/emote}"
+  },
+  "drink_expected": {
+   "Text": [
+    "A drink? For me?",
+    "{opentrade}"
+   ]
+  },
+  "drink_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_GIOVANNI_DRINK@@ 1}",
+    "{completequest @@Q_BFQ_FRITZ_IMELDA@@}",
+    "From Fritz? How sweet. Here's something for your trouble.",
+    "{delay 2}{emote}She smiles thinly.{/emote}And tell Fritz that blue boots don't make the man."
+   ],
+   "Fail": "take_failed"
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "drink": {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_IMELDA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_GIOVANNI_DRINK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "drink_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

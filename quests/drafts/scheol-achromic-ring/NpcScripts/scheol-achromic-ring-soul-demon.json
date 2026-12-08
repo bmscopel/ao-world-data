@@ -1,0 +1,31 @@
+{
+ "Id": "scheol-achromic-ring-soul-demon",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Do": [
+    {
+     "Say": "More! The master comes to feed!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_ACH_MOB_ARCH_DEMON@@",
+      "Offset": [
+       0,
+       0,
+       8
+      ],
+      "LifetimeSeconds": 1800,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_ACH_NPC_SOUL_DEMON@@"
+  }
+ ]
+}

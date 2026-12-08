@@ -1,0 +1,76 @@
+[
+ {
+  "Hash": "@@Q_PM_ENVELOPE@@",
+  "Name": "Pietro Molla's Quest",
+  "Title": "Take Pietro's envelope to Gianna Molla",
+  "Description": "Take Pietro's envelope to Gianna Molla<BR><BR>Pietro Molla, working in Aegean next to Rhinoman Village, has not been home in a long time. He gave you an envelope for his wife Gianna. She lives in Stret West Bank, near the whom-pahs by Reet's Retreat. Hand it to her.<BR><BR><font color=\"#FFFFFF\">Take the envelope to Gianna Molla</font><BR><font color=\"#006699\">Bring Gianna's ring to Pietro Molla</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GM_NPC_GIANNA@@",
+   "SpecItem": "@@Q_PM_ITEM_ENVELOPE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 790,
+    "X": 1285,
+    "Y": 0,
+    "Z": 2980
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PM_RING@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 254453,
+    "Name": "Pietro's Envelope",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_PM_RING@@",
+  "Name": "Pietro Molla's Quest",
+  "Title": "Bring Gianna's ring to Pietro Molla",
+  "Description": "Bring Gianna's ring to Pietro Molla<BR><BR>Gianna Molla read the letter and gave you her wedding ring for Pietro. Take it to him in Aegean, next to Rhinoman Village, and hand it over.<BR><BR><font color=\"#909090\">Take the envelope to Gianna Molla</font><BR><font color=\"#FFFFFF\">Bring Gianna's ring to Pietro Molla</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PM_NPC_PIETRO@@",
+   "SpecItem": "@@Q_PM_ITEM_GIANNA_RING@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 585,
+    "X": 535,
+    "Y": 0,
+    "Z": 346
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PM_R_FURNITURE@@"
+  },
+  "StartItems": [
+   {
+    "Id": 253408,
+    "Name": "Gianna's Wedding Ring",
+    "Quality": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,191 @@
+{
+ "Npcs": [
+  "@@Q_PVO_NPC_SERUGUISU@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Say": "not_omni"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_SERU@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 0
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 200
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "brief_low"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_SERU@@"
+   ],
+   "Say": "brief_high"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Say": "case_wait"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVO_BOSS_LOW@@,@@Q_PVO_BOSS_HIGH@@"
+   ],
+   "Say": "boss_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "hand_in": {
+   "Text": "Here's the briefcase.",
+   "If": [
+    "HasAnyQuest @@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Goto": "trade"
+  },
+  "leave": {
+   "Text": "Later.",
+   "Goto": "bye"
+  },
+  "lost_case_low": {
+   "Text": "I lost the briefcase.",
+   "If": [
+    "HasQuest @@Q_PVO_CASE_LOW@@",
+    "!has @@Q_PVO_ITEM_CASE_SCARPESE@@"
+   ],
+   "Goto": "case_again_low"
+  },
+  "lost_case_high": {
+   "Text": "I lost the briefcase.",
+   "If": [
+    "HasQuest @@Q_PVO_CASE_HIGH@@",
+    "!has @@Q_PVO_ITEM_CASE_HIGGINS@@"
+   ],
+   "Goto": "case_again_high"
+  }
+ },
+ "Lines": {
+  "not_omni": {
+   "Text": "{emote}Seruguisu looks straight through you.{/emote}"
+  },
+  "hello": {
+   "Text": "Neal sends me the people I need. You aren't one of them yet."
+  },
+  "brief_low": {
+   "Text": [
+    "{completequest @@Q_PVO_SERU@@}",
+    "{givequest @@Q_PVO_BOSS_LOW@@}",
+    "Unionist Agitator Scarpese. North-west of the 4 Holes grid terminal.",
+    "{delay 2}You have one hour. Bring me his briefcase."
+   ]
+  },
+  "brief_high": {
+   "Text": [
+    "{completequest @@Q_PVO_SERU@@}",
+    "{givequest @@Q_PVO_BOSS_HIGH@@}",
+    "Sentinel Commander Higgins. He carries a briefcase I want.",
+    "{delay 2}Kill him and bring it to me."
+   ]
+  },
+  "boss_busy": {
+   "Text": "The target lives. I don't like that."
+  },
+  "case_wait": {
+   "Text": "You have something for me?",
+   "Replies": [
+    "hand_in",
+    "lost_case_low",
+    "lost_case_high",
+    "leave"
+   ]
+  },
+  "case_again_low": {
+   "Text": [
+    "{emote}Seruguisu's mouth tightens.{/emote}",
+    "{spawn @@Q_PVO_ITEM_CASE_SCARPESE@@ 1}",
+    "Our people recovered it. Do not make them do it again."
+   ]
+  },
+  "case_again_high": {
+   "Text": [
+    "{emote}Seruguisu's mouth tightens.{/emote}",
+    "{spawn @@Q_PVO_ITEM_CASE_HIGGINS@@ 1}",
+    "Our people recovered it. Do not make them do it again."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I sent you for."
+  },
+  "case_done_low": {
+   "Text": [
+    "{completequest @@Q_PVO_CASE_LOW@@}",
+    "{emote}He checks the lock and nods.{/emote}",
+    "{delay 2}Clean work. Omni-Tek remembers its friends."
+   ]
+  },
+  "case_done_high": {
+   "Text": [
+    "{completequest @@Q_PVO_CASE_HIGH@@}",
+    "{emote}He checks the lock and nods.{/emote}",
+    "{delay 2}Higgins's own files. Omni-Tek remembers its friends."
+   ]
+  },
+  "bye": {
+   "Text": "Don't keep me waiting."
+  }
+ },
+ "Trades": {
+  "case_low": {
+   "If": [
+    "HasQuest @@Q_PVO_CASE_LOW@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PVO_ITEM_CASE_SCARPESE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "case_done_low"
+  },
+  "case_high": {
+   "If": [
+    "HasQuest @@Q_PVO_CASE_HIGH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PVO_ITEM_CASE_HIGGINS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "case_done_high"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,15 @@
+{
+ "Npcs": [
+  "@@NPC_MSA_ARDENT_TRANCE@@"
+ ],
+ "Openers": [
+  {
+   "Say": "trance"
+  }
+ ],
+ "Lines": {
+  "trance": {
+   "Text": "{emote}The Ardent chants with his eyes closed. He does not hear you.{/emote}"
+  }
+ }
+}

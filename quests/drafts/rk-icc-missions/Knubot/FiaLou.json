@@ -1,0 +1,139 @@
+{
+ "Npcs": [
+  "@@Q_ICC_NPC_FIALOU@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ICC_MAIL_GIFT@@"
+   ],
+   "Say": "waiting_gift"
+  },
+  {
+   "If": [
+    "quest @@Q_ICC_MAIL_GIFT@@ done"
+   ],
+   "Say": "thanks_again"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_terminal": {
+   "Text": "What is that terminal next to you?",
+   "If": [
+    "!quest @@Q_ICC_MAIL_GIFT@@ done",
+    "!HasQuest @@Q_ICC_MAIL_GIFT@@"
+   ],
+   "Goto": "explain"
+  },
+  "send_it": {
+   "Text": "Show me how it works.",
+   "If": [
+    "!quest @@Q_ICC_MAIL_GIFT@@ done",
+    "!HasQuest @@Q_ICC_MAIL_GIFT@@"
+   ],
+   "Goto": "given"
+  },
+  "hand_in": {
+   "Text": "I've got your gift here.",
+   "If": [
+    "HasQuest @@Q_ICC_MAIL_GIFT@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_gift": {
+   "Text": "I lost the gift.",
+   "If": [
+    "HasQuest @@Q_ICC_MAIL_GIFT@@",
+    "!has @@Q_ICC_ITEM_FIA_GIFT@@"
+   ],
+   "Goto": "gift_again"
+  },
+  "leave": {
+   "Text": "Maybe later.",
+   "Goto": "bye"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Fia Lou smiles and pats the terminal beside her.{/emote}",
+    "New in town? Everyone forgets to check their mail at first."
+   ],
+   "Replies": [
+    "ask_terminal",
+    "leave"
+   ]
+  },
+  "explain": {
+   "Text": [
+    "That's a Mail Terminal. Most of the old reclaim terminals on Rubi-Ka work as mail terminals now.",
+    "{delay 2}Right-click one to open your inbox, open a message, and take what's attached. Mail that sits too long expires, items and all, so don't leave it."
+   ],
+   "Replies": [
+    "send_it",
+    "leave"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_ICC_MAIL_GIFT@@}",
+    "There, I've sent you a little something. Take it and bring it back to me, and you'll see it was worth the walk."
+   ]
+  },
+  "waiting_gift": {
+   "Text": "Did my gift reach you?",
+   "Replies": [
+    "hand_in",
+    "lost_gift",
+    "leave"
+   ]
+  },
+  "gift_again": {
+   "Text": [
+    "{emote}Fia laughs.{/emote}",
+    "{spawn @@Q_ICC_ITEM_FIA_GIFT@@ 1}",
+    "It happens. Here, I sent it again."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me have it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not the gift I sent you."
+  },
+  "gift_done": {
+   "Text": [
+    "{completequest @@Q_ICC_MAIL_GIFT@@}",
+    "{emote}She swaps the gift for a small packet.{/emote}",
+    "Something for your trouble. Now you know where to look when mail comes."
+   ]
+  },
+  "thanks_again": {
+   "Text": "Remember to check your mail now and then!"
+  },
+  "bye": {
+   "Text": "Come back any time."
+  }
+ },
+ "Trades": {
+  "gift": {
+   "If": [
+    "HasQuest @@Q_ICC_MAIL_GIFT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ICC_ITEM_FIA_GIFT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "gift_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

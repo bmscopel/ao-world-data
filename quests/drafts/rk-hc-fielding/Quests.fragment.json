@@ -1,0 +1,95 @@
+[
+ {
+  "Hash": "@@Q_HCF_DCSD@@",
+  "Name": "General Freewheeler's Quest",
+  "Title": "Fill the DCSD with 12 Omni-Tek weapons",
+  "Description": "Fill the DCSD with 12 Omni-Tek weapons<BR><BR>High Commander Fielding, at the Sentinel's Tower Research Base in the Wailing Wastes, gave you A Dimension Crushing Storage Device. Kill Omni-Tek Defense Patrollers, Guards and Scouts in Avalon, take 12 of one kind of their weapons (Fine-Tuned Westinghouse IM-50 Plasma Burner, BBI Minami-90 Sticky Love Rain or M150 N.A. Booster Edition), combine them into the device one by one, and bring Fielding the full device.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_FIELDING@@",
+   "SpecItem": "@@Q_HCF_ITEM_DCSD_MINAMI_12@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCF_R_DCSD@@"
+  },
+  "StartItems": [
+   {
+    "Id": 203279,
+    "Name": "A Dimension Crushing Storage Device",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCF_NOTE_SPRAYER@@",
+  "Name": "General Freewheeler's Quest",
+  "Title": "Take the note to Supply Master Smug",
+  "Description": "Take the note to Supply Master Smug<BR><BR>High Commander Fielding gave you a note for Supply Master Smug, behind the wire fence in front of the tall silo-like building in the Sentinel's Tower Research Base. Give it to him for a Sentient Corrosion Sprayer.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_HCF_ITEM_NOTE_SPRAYER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCF_R_NOTE_SPRAYER@@"
+  },
+  "StartItems": [
+   {
+    "Id": 203266,
+    "Name": "A Note to Supply Master Smug",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCF_NOTE_AUGIAS@@",
+  "Name": "General Freewheeler's Quest",
+  "Title": "Take the note to Supply Master Smug",
+  "Description": "Take the note to Supply Master Smug<BR><BR>High Commander Fielding gave you a note for Supply Master Smug, behind the wire fence in front of the tall silo-like building in the Sentinel's Tower Research Base. Give it to him for an Augias X-11 Ejector.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCF_NPC_SMUG@@",
+   "SpecItem": "@@Q_HCF_ITEM_NOTE_AUGIAS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCF_R_NOTE_AUGIAS@@"
+  },
+  "StartItems": [
+   {
+    "Id": 203267,
+    "Name": "A Note to Supply Master Smug",
+    "Quality": 1
+   }
+  ]
+ }
+]

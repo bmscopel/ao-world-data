@@ -1,0 +1,98 @@
+{
+ "Npcs": [
+  "@@Q_GAU_NPC_ELLIOT@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "wrong_side"
+  }
+ ],
+ "Replies": {
+  "strand": {
+   "Text": "I brought a strand of dark energy from the Gauntlet.",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Goto": "trade"
+  },
+  "what": {
+   "Text": "What do you do with those strands?",
+   "Goto": "what"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "You have the look of someone who climbed the Gauntlet. Did you bring anything back?",
+   "Replies": [
+    "strand",
+    "what"
+   ]
+  },
+  "what": {
+   "Text": [
+    "The dark energy up there is wasted on Azi Dahaka. Woven back into a person, it carries them for most of a day.",
+    "{delay 2}One strand, one weaving. Bring me another when it fades."
+   ],
+   "Replies": [
+    "strand"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "buff": {
+   "Text": [
+    "{take @@Q_GAU_ITEM_STRAND@@ 1}",
+    "{givebuff @@Q_GAU_NANO_CASCADE@@}",
+    "{emote}The strand unravels between Elliot's fingers and sinks into your skin.{/emote}"
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Not like that. Keep the strand in your pack and hand me just the one."
+  },
+  "refused": {
+   "Text": "That is not dark energy. Keep it."
+  },
+  "wrong_side": {
+   "Text": "I only do this for my own people and for those who stand with no one. Try Stella Barnes in Old Athen."
+  }
+ },
+ "Trades": {
+  "strand": {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_GAU_ITEM_STRAND@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "buff"
+  }
+ },
+ "TradeRefused": "refused"
+}

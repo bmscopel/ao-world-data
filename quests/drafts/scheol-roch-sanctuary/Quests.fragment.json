@@ -1,0 +1,152 @@
+[
+ {
+  "Hash": "@@Q_RSA_MILLER@@",
+  "Name": "Roch Sanctuary Garden Key Quest",
+  "Title": "Show a crystal to Omega Eric Miller",
+  "Description": "Show a crystal to Omega Eric Miller<BR><BR>Hypnagogic Urga-Xum Roch sends you to Omega Eric Miller, near the centre of the Garden of Roch. Bring him a Novictalized Notum Crystal with 'Weary Empath Min-Ji Liu' and show it to him.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RSA_NPC_ERIC_MILLER@@",
+   "SpecItem": "@@Q_OGK_ITEM_NOVICT_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_RSA_TARGET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_RSA_TARGET@@",
+  "Name": "Roch Sanctuary Garden Key Quest",
+  "Title": "Find the Weary Empath",
+  "Description": "Find the Weary Empath<BR><BR>Use the crystal on an Incarnator to call Weary Empath Min-Ji Liu. Target her, but do not kill her yet. She fades if she is left idle for 10 minutes; if she is gone before the end, call her again with another crystal.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_EMPATH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RSA_DEITY@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_RSA_DEITY@@",
+  "Name": "Roch Sanctuary Garden Key Quest",
+  "Title": "Have Unredeemed Roch defile the pattern",
+  "Description": "Have Unredeemed Roch defile the pattern<BR><BR>The Empath let fall a Blessed Pattern of Min-Ji Liu. Show it to Prophet Eckel-Roch in the Unredeemed Temple. He will call Unredeemed Roch: give her the pattern.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSA_NPC_UNREDEEMED_ROCH@@",
+   "SpecItem": "@@Q_OSA_ITEM_BLESSED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RSA_SOULCATCHER@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214868,
+    "Name": "Blessed Pattern of Min-Ji Liu",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_RSA_SOULCATCHER@@",
+  "Name": "Roch Sanctuary Garden Key Quest",
+  "Title": "Feed the pattern to the Soul Catcher",
+  "Description": "Feed the pattern to the Soul Catcher<BR><BR>Roch defiled the pattern. Use the Defiled Pattern of Min-Ji Liu on the ancient machinery called the Soul Catcher, just outside Ergo's cave in Lower Scheol. Keep the pattern afterwards: Miller wants it at the end.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_OSA_ITEM_DEFILED@@",
+   "WorldItem": "@@Q_OSA_ITEM_ANCIENT_MACHINERY@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RSA_KILL@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214867,
+    "Name": "Defiled Pattern of Min-Ji Liu",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_RSA_KILL@@",
+  "Name": "Roch Sanctuary Garden Key Quest",
+  "Title": "Kill the Weary Empath",
+  "Description": "Kill the Weary Empath<BR><BR>Nothing holds Min-Ji Liu to this world now. Call her at an Incarnator again if she is gone, and kill her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_EMPATH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RSA_KEY@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_RSA_KEY@@",
+  "Name": "Roch Sanctuary Garden Key Quest",
+  "Title": "Bring the Defiled Pattern to Omega Eric Miller",
+  "Description": "Bring the Defiled Pattern to Omega Eric Miller<BR><BR>The Empath is gone for good. Return to Omega Eric Miller in the Garden of Roch and give him the Defiled Pattern of Min-Ji Liu.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RSA_NPC_ERIC_MILLER@@",
+   "SpecItem": "@@Q_OSA_ITEM_DEFILED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RSA_R_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

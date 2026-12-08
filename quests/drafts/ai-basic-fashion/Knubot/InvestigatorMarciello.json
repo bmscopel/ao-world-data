@@ -1,0 +1,214 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_MARCIELLO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_CODE_MAR@@"
+   ],
+   "Say": "code"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_RETURN@@"
+   ],
+   "Say": "solved"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_START@@"
+   ],
+   "Say": "start_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_CONTRACT@@"
+   ],
+   "Say": "contract_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_MAR_BAR@@,@@Q_BFQ_MAR_MISA@@,@@Q_BFQ_MAR_MIXER@@,@@Q_BFQ_MAR_TAG@@"
+   ],
+   "Say": "case_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "mar_ask": {
+   "Text": "Need an assistant, Investigator?",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_MAR_CONTRACT@@,@@Q_BFQ_MAR_START@@,@@Q_BFQ_MAR_BAR@@,@@Q_BFQ_MAR_MISA@@,@@Q_BFQ_MAR_MIXER@@,@@Q_BFQ_MAR_TAG@@,@@Q_BFQ_MAR_RETURN@@"
+   ],
+   "Goto": "offer"
+  },
+  "mar_accept": {
+   "Text": "Where do I sign?",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_MAR_CONTRACT@@,@@Q_BFQ_MAR_START@@,@@Q_BFQ_MAR_BAR@@,@@Q_BFQ_MAR_MISA@@,@@Q_BFQ_MAR_MIXER@@,@@Q_BFQ_MAR_TAG@@,@@Q_BFQ_MAR_RETURN@@",
+    "!has @@Q_BFQ_ITEM_MARCIELLO_SCANNER@@"
+   ],
+   "Goto": "given"
+  },
+  "mar_accept_have": {
+   "Text": "Where do I sign? I still have your scanner.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_MAR_CONTRACT@@,@@Q_BFQ_MAR_START@@,@@Q_BFQ_MAR_BAR@@,@@Q_BFQ_MAR_MISA@@,@@Q_BFQ_MAR_MIXER@@,@@Q_BFQ_MAR_TAG@@,@@Q_BFQ_MAR_RETURN@@",
+    "has @@Q_BFQ_ITEM_MARCIELLO_SCANNER@@"
+   ],
+   "Goto": "given_have"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_mscanner": {
+   "Text": "I lost your ID Scanner.",
+   "If": [
+    "HasAnyQuest @@Q_BFQ_MAR_CONTRACT@@,@@Q_BFQ_MAR_START@@",
+    "!has @@Q_BFQ_ITEM_MARCIELLO_SCANNER@@"
+   ],
+   "Goto": "new_mscanner"
+  },
+  "lost_disk": {
+   "Text": "I lost the ID Disk.",
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_TAG@@",
+    "!has @@Q_BFQ_ITEM_ID_DISK@@"
+   ],
+   "Goto": "new_disk"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The investigator scribbles in a notebook.{/emote}",
+    "{delay 1}Everyone's a suspect."
+   ],
+   "Replies": [
+    "mar_ask"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "Perhaps. But nobody works a case with me without a signed contract.",
+    "{delay 2}Make ID-data with an ID-extractor and an Expendable Hologram Camera, use it on my ID Scanner, and bring both back."
+   ],
+   "Replies": [
+    "mar_accept",
+    "mar_accept_have",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BFQ_MAR_CONTRACT@@}",
+    "{spawn @@Q_BFQ_ITEM_MARCIELLO_SCANNER@@ 1}",
+    "My scanner. Treat it gently."
+   ],
+   "Fail": "no_room"
+  },
+  "given_have": {
+   "Text": [
+    "{givequest @@Q_BFQ_MAR_CONTRACT@@}",
+    "Keep using that scanner of mine, then."
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself."
+  },
+  "contract_busy": {
+   "Text": "ID-data on my scanner, then the contract and the scanner back to me.",
+   "Replies": [
+    "lost_mscanner"
+   ]
+  },
+  "start_expected": {
+   "Text": [
+    "Signed? Let me have the scanner and the contract.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_mscanner"
+   ]
+  },
+  "briefing": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_MARCIELLO_SCANNER@@ 1}",
+    "{take @@Q_BFQ_ITEM_SIGNED_CONTRACT@@ 1}",
+    "{completequest @@Q_BFQ_MAR_START@@}",
+    "{givequest @@Q_BFQ_MAR_BAR@@}",
+    "{spawn @@Q_BFQ_ITEM_ID_DISK@@ 1}",
+    "Good. A body at Neuters 'R Us. The killer wore red and drank whiskey.",
+    "{delay 2}Ask the bartender who drinks whiskey, ask Misa Ramirez who wore red, and find out from the Good Time Party Mixer which of the last two it was. Then tag them with this ID Disk."
+   ],
+   "Fail": "take_failed"
+  },
+  "case_busy": {
+   "Text": "Whiskey and red. The bartender, Misa Ramirez, the Party Mixer, then the disk on the suspect.",
+   "Replies": [
+    "lost_disk"
+   ]
+  },
+  "solved": {
+   "Text": [
+    "{completequest @@Q_BFQ_MAR_RETURN@@}",
+    "{emote}Marciello snaps his notebook shut.{/emote}",
+    "{delay 2}Case closed. Take this analyzer. It reads body heat, a fine thing for a tailor or a detective."
+   ]
+  },
+  "new_mscanner": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_MARCIELLO_SCANNER@@ 1}",
+    "{emote}Marciello hands over a spare.{/emote}"
+   ],
+   "Fail": "no_room"
+  },
+  "new_disk": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_ID_DISK@@ 1}",
+    "Another disk. Try the right pocket this time."
+   ],
+   "Fail": "no_room"
+  },
+  "code": {
+   "Text": [
+    "{completequest @@Q_BFQ_GIL_CODE_MAR@@}",
+    "{emote}Marciello narrows his eyes.{/emote}",
+    "{delay 1}A colour? Why would you want to know... never mind. I'll remember you asked."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "start": {
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_START@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_MARCIELLO_SCANNER@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_BFQ_ITEM_SIGNED_CONTRACT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "briefing"
+  }
+ },
+ "TradeRefused": "refused"
+}

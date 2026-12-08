@@ -1,0 +1,227 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_HOCK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_FIND_HOCK@@"
+   ],
+   "Say": "found"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_LIGHTS_HOCK@@"
+   ],
+   "Say": "lights"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_COCOONED_RET@@"
+   ],
+   "Say": "cocoon_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_COCOONED@@"
+   ],
+   "Say": "cocoon_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_FIND_HOCK@@ done",
+    "!HasQuest @@Q_LAR_COCOONED_RET@@",
+    "!quest @@Q_LAR_COCOONED_RET@@ done"
+   ],
+   "Say": "cocoon_retry"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_SHARD_1@@,@@Q_LAR_SHARD_2@@,@@Q_LAR_SHARD_3@@,@@Q_LAR_SHARD_4@@"
+   ],
+   "Say": "shards_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_SHARD_RET@@"
+   ],
+   "Say": "shards_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CLOAKED@@"
+   ],
+   "Say": "cloaked"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "cocoon_again": {
+   "Text": "I'll get them this time.",
+   "If": [
+    "!HasQuest @@Q_LAR_COCOONED@@"
+   ],
+   "Goto": "cocoon_again"
+  },
+  "later": {
+   "Text": "Later.",
+   "Goto": "close"
+  },
+  "show_shards": {
+   "Text": "Here.",
+   "Goto": "show_shards"
+  },
+  "lost_cutter": {
+   "Text": "I lost the Crystal Cutter.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_SHARD_1@@,@@Q_LAR_SHARD_2@@,@@Q_LAR_SHARD_3@@,@@Q_LAR_SHARD_4@@,@@Q_LAR_SHARD_RET@@",
+    "!has @@ITEM_LAR_CUTTER@@"
+   ],
+   "Goto": "lost_cutter_give"
+  },
+  "lost_shard": {
+   "Text": "I lost one of the shards.",
+   "If": [
+    "HasQuest @@Q_LAR_SHARD_RET@@",
+    "!has @@ITEM_LAR_SHARD@@ 4"
+   ],
+   "Goto": "lost_shard_give"
+  },
+  "lost_menu": {
+   "Text": "I lost something you gave me.",
+   "Goto": "lost_menu"
+  },
+  "never_mind": {
+   "Text": "Never mind.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "found": {
+   "Text": [
+    "{completequest @@Q_LAR_FIND_HOCK@@}",
+    "Ryker sent you? Then you can help. Alien cocoons northeast of here are jamming everything I own.",
+    "{delay 2}Kill three of them inside six hours. Leave the larvae to my men."
+   ],
+   "Fail": "fail"
+  },
+  "cocoon_done": {
+   "Text": [
+    "{completequest @@Q_LAR_COCOONED_RET@@}",
+    "My gear works again. Next problem: their advanced units carry a self-destruct, and I need crystal shards to disable it.",
+    "{delay 2}Take this Crystal Cutter. Follow the ridge and cut the named crystals, the slightly greener ones, in this order: Corrupted, Pulsating, Oozing, Polluting."
+   ],
+   "Fail": "fail"
+  },
+  "cocoon_busy": {
+   "Text": "Three cocoons, northeast. The clock is running."
+  },
+  "cocoon_retry": {
+   "Text": "The cocoons grew back while you were gone. Try again?",
+   "Replies": [
+    "cocoon_again",
+    "later"
+   ]
+  },
+  "cocoon_again": {
+   "Text": [
+    "{givequest @@Q_LAR_COCOONED@@}",
+    "Three of them. Six hours."
+   ],
+   "Fail": "fail"
+  },
+  "shards_busy": {
+   "Text": "Corrupted, Pulsating, Oozing, Polluting. In that order.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "shards_ready": {
+   "Text": "Four shards and my cutter. Trade them over.",
+   "Replies": [
+    "show_shards",
+    "lost_menu"
+   ]
+  },
+  "show_shards": {
+   "Text": [
+    "Hand them over.",
+    "{opentrade}"
+   ]
+  },
+  "shards_take": {
+   "Text": [
+    "{take @@ITEM_LAR_SHARD@@ 4}",
+    "{take @@ITEM_LAR_CUTTER@@ 1}",
+    "{completequest @@Q_LAR_SHARD_RET@@}",
+    "They all look the same, but I can tell. These will do.",
+    "{delay 2}Go back to Ryker. He will want to know."
+   ],
+   "Fail": "fail"
+  },
+  "lights": {
+   "Text": [
+    "{completequest @@Q_LAR_LIGHTS_HOCK@@}",
+    "Pulsing lights southeast? That is a cloaking field flickering. One of their squad leaders is hiding there.",
+    "{delay 2}Search just south of where she saw them and kill it."
+   ],
+   "Fail": "fail"
+  },
+  "cloaked": {
+   "Text": "The Cloaked Squadron Leader is south of the lights. Walk right up to it, it will show."
+  },
+  "hello": {
+   "Text": "Mind the wires."
+  },
+  "lost_cutter_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_CUTTER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_shard_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SHARD@@ 1}",
+    "I kept a spare from your last cut. One."
+   ],
+   "Fail": "fail"
+  },
+  "lost_menu": {
+   "Text": "What is missing?",
+   "Replies": [
+    "lost_cutter",
+    "lost_shard",
+    "never_mind"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "shards": {
+   "If": [
+    "HasQuest @@Q_LAR_SHARD_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_SHARD@@",
+     "Count": 4
+    },
+    {
+     "Hash": "@@ITEM_LAR_CUTTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "shards_take"
+  }
+ },
+ "TradeRefused": "refused"
+}

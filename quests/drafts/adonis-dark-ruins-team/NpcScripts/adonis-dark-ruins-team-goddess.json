@@ -1,0 +1,125 @@
+{
+ "Id": "adonis-dark-ruins-team-goddess",
+ "Params": {
+  "Add": "NpcHash",
+  "Rafter": "NpcHash",
+  "Creeper": "NpcHash",
+  "Malah": "NpcHash",
+  "Manifest": "NpcHash",
+  "Reflect": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "HealthBelow",
+   "Percent": 75,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Rafter",
+      "Radius": 8,
+      "LevelPercent": 100,
+      "LifetimeSeconds": 600,
+      "JoinFight": true
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Creeper",
+      "Radius": 8,
+      "LevelPercent": 100,
+      "LifetimeSeconds": 600,
+      "JoinFight": true
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Malah",
+      "Radius": 8,
+      "LevelPercent": 100,
+      "LifetimeSeconds": 600,
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 50,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Add",
+      "Count": 5,
+      "Radius": 8,
+      "LevelPercent": 100,
+      "LifetimeSeconds": 600,
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 25,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Add",
+      "Count": 4,
+      "Radius": 8,
+      "LevelPercent": 100,
+      "LifetimeSeconds": 600,
+      "JoinFight": true
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Manifest",
+      "Radius": 8,
+      "LevelPercent": 100,
+      "LifetimeSeconds": 600,
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    25000,
+    35000
+   ],
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "CastNano": {
+      "Nano": "$Reflect",
+      "Target": "Self",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DRT_MOB_SPIRIT_GODDESS@@",
+   "Args": {
+    "Add": "@@Q_DRT_MOB_GODDESS_ADD@@",
+    "Rafter": "@@Q_DRT_MOB_RAFTER_SPIRIT@@",
+    "Creeper": "@@Q_DRT_MOB_CREEPER_SPIRIT@@",
+    "Malah": "@@Q_DRT_MOB_MALAH_SPIRIT@@",
+    "Manifest": "@@Q_DRT_MOB_SPIRIT_MANIFESTATION@@",
+    "Reflect": "@@Q_DRT_NANO_GODDESS_REFLECT@@"
+   }
+  }
+ ]
+}

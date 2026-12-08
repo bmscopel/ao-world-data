@@ -1,0 +1,22 @@
+{
+ "Npc": "Chatty OT Bartender",
+ "Nodes": {
+  "n0": "howdy!"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-222909",
+   "Time": "2026-12-08 01:37:27.615",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "howdy!"
+    }
+   ]
+  }
+ ]
+}

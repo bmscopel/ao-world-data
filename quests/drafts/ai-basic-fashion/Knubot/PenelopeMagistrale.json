@@ -1,0 +1,164 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_PENELOPE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_CODE_PEN@@"
+   ],
+   "Say": "code"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_BOOTS@@"
+   ],
+   "Say": "boots_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_LETTER@@"
+   ],
+   "Say": "letter_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "pen_ask": {
+   "Text": "You look like you need a favour.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_PEN_LETTER@@,@@Q_BFQ_PEN_BOOTS@@"
+   ],
+   "Goto": "offer"
+  },
+  "pen_accept": {
+   "Text": "I'll take it to him.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_PEN_LETTER@@,@@Q_BFQ_PEN_BOOTS@@",
+    "!has @@Q_BFQ_ITEM_LETTER@@"
+   ],
+   "Goto": "given"
+  },
+  "pen_accept_have": {
+   "Text": "I still have your letter. I'll take it to him.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_PEN_LETTER@@,@@Q_BFQ_PEN_BOOTS@@",
+    "has @@Q_BFQ_ITEM_LETTER@@"
+   ],
+   "Goto": "given_have"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_letter": {
+   "Text": "I lost the letter.",
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_LETTER@@",
+    "!has @@Q_BFQ_ITEM_LETTER@@"
+   ],
+   "Goto": "new_letter"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Penelope taps her foot.{/emote}",
+    "{delay 1}Some people are never on time."
+   ],
+   "Replies": [
+    "pen_ask"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "Gilbert Glove, over by the corner, has something of mine. Take him this letter.",
+    "{delay 2}Quickly, please. Half an hour, or he'll have wandered off again."
+   ],
+   "Replies": [
+    "pen_accept",
+    "pen_accept_have",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BFQ_PEN_LETTER@@}",
+    "{spawn @@Q_BFQ_ITEM_LETTER@@ 1}",
+    "Straight to Gilbert. Don't read it."
+   ],
+   "Fail": "no_room"
+  },
+  "given_have": {
+   "Text": [
+    "{givequest @@Q_BFQ_PEN_LETTER@@}",
+    "Then hurry. Straight to Gilbert."
+   ]
+  },
+  "later": {
+   "Text": "Then don't waste my time."
+  },
+  "letter_busy": {
+   "Text": "Why are you still here? Gilbert, the letter.",
+   "Replies": [
+    "lost_letter"
+   ]
+  },
+  "new_letter": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_LETTER@@ 1}",
+    "{emote}Penelope scribbles a second copy.{/emote}Go."
+   ],
+   "Fail": "no_room"
+  },
+  "boots_expected": {
+   "Text": [
+    "My boots! Give them here.",
+    "{opentrade}"
+   ]
+  },
+  "boots_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@ 1}",
+    "{completequest @@Q_BFQ_PEN_BOOTS@@}",
+    "{emote}Penelope pulls the soles off the boots and hands them to you.{/emote}",
+    "{delay 2}I only wanted the boots. You can have these, they grip anything."
+   ],
+   "Fail": "take_failed"
+  },
+  "code": {
+   "Text": [
+    "{completequest @@Q_BFQ_GIL_CODE_PEN@@}",
+    "{emote}Penelope looks at you sideways.{/emote}",
+    "{delay 1}My favourite colour? Odd question. Fine, I'll tell you, but I'm watching you."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "boots": {
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_BOOTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "boots_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

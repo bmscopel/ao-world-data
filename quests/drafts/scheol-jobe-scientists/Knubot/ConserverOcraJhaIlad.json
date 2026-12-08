@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_JS_NPC_JHA_ILAD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_GARDEN_OCRA_3@@"
+   ],
+   "Say": "garden"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "garden": {
+   "Text": [
+    "{completequest @@Q_JS_GARDEN_OCRA_3@@}",
+    "{emote}The keeper studies your insignia.{/emote}",
+    "{delay 2}Darnell's student. The gardens remember the Xan; tell her so."
+   ]
+  },
+  "fallback": {
+   "Text": "Walk quietly in the garden."
+  }
+ }
+}

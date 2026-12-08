@@ -1,0 +1,116 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-collector-essence",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_NPC_CONTROLLER@@",
+      "Offset": [
+       0,
+       0,
+       -10
+      ],
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    20000,
+    25000
+   ],
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_FRAGMENT@@",
+      "Count": 3,
+      "Radius": 8,
+      "LevelPercent": 70,
+      "Tag": "fragment"
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "fragment",
+   "Do": [
+    {
+     "SetStat": {
+      "Stat": "Scale",
+      "Value": 60,
+      "Show": true
+     }
+    },
+    {
+     "Wait": 27000
+    },
+    {
+     "SetStat": {
+      "Stat": "Scale",
+      "Value": 100,
+      "Show": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Interrupts": true,
+   "Do": [
+    {
+     "Signal": {
+      "Hash": "@@Q_COL_NPC_CONTROLLER@@",
+      "Radius": 100,
+      "Event": 1
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_COL_MOB_ESSENCE@@"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-core-slot",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "Power restored. Repair unit activated."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_TECHNICIAN@@",
+      "Offset": [
+       0,
+       0,
+       15
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_NPC_CORE_SLOT@@"
+  }
+ ]
+}

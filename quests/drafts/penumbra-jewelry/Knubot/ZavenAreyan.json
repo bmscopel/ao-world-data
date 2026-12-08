@@ -1,0 +1,150 @@
+{
+ "Npcs": [
+  "@@Q_PJ_NPC_ZAVEN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_PJ_ZAVEN@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_PJ_ZAVEN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "stranger"
+  }
+ ],
+ "Replies": {
+  "what_need": {
+   "Text": "What do you need for the earrings?",
+   "Goto": "need"
+  },
+  "accept": {
+   "Text": "I'll bring them.",
+   "If": [
+    "!quest @@Q_PJ_ZAVEN@@ done",
+    "!HasQuest @@Q_PJ_ZAVEN@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Maybe later.",
+   "Goto": "later"
+  },
+  "hand_over": {
+   "Text": "I have the ore and the luminite.",
+   "If": [
+    "HasQuest @@Q_PJ_ZAVEN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_earrings": {
+   "Text": "I lost the earrings.",
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@",
+    "quest @@Q_PJ_ZAVEN@@ done",
+    "!has @@Q_PJ_ITEM_EARRINGS@@"
+   ],
+   "Goto": "new_earrings"
+  }
+ },
+ "Lines": {
+  "stranger": {
+   "Text": "{emote}He is turning a small grey stone over in his fingers.{/emote}Mind the ice."
+  },
+  "hello": {
+   "Text": "Earrings for Karoliina? I can make them, but I am out of materials.",
+   "Replies": [
+    "what_need",
+    "decline"
+   ]
+  },
+  "need": {
+   "Text": [
+    "Notum-Infused Platinum Ore, from the Splintered Spinetooths on the icy platforms. And Blue Luminite, from the Malah-Extus.",
+    "{delay 2}They don't always carry it. You may have to kill a few of each."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_PJ_ZAVEN@@}",
+    "One of each is enough. Bring them here."
+   ]
+  },
+  "later": {
+   "Text": "I'll be here, staring at empty moulds."
+  },
+  "busy": {
+   "Text": "One platinum ore and one blue luminite. Do you have them?",
+   "Replies": [
+    "hand_over"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "Not quite. I need one Notum-Infused Platinum Ore and one Blue Luminite, nothing else."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_PJ_ZAVEN@@}",
+    "{emote}He works quickly, and the stones shine blue in the metal.{/emote}",
+    "{delay 3}The Earrings of Penumbra. Take them to Karoliina."
+   ]
+  },
+  "after": {
+   "Text": "The earrings came out well, didn't they?",
+   "Replies": [
+    "lost_earrings"
+   ]
+  },
+  "new_earrings": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_EARRINGS@@ 1}",
+    "{emote}He sighs and pulls a second pair from a drawer.{/emote}The first casting. Not my best, but she will not notice."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make some room first."
+  }
+ },
+ "Trades": {
+  "materials": {
+   "If": [
+    "HasQuest @@Q_PJ_ZAVEN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PJ_ITEM_PLATINUM_ORE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_BLUE_LUMINITE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

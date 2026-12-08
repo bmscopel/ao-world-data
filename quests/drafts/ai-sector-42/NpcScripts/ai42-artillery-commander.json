@@ -1,0 +1,95 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai42-artillery-commander",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    25000,
+    35000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SEEKER@@",
+      "Count": 3,
+      "Radius": 10,
+      "JoinFight": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 75,
+   "Interrupts": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SEEKER@@",
+      "Count": 3,
+      "Radius": 10,
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 50,
+   "Interrupts": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SEEKER@@",
+      "Count": 3,
+      "Radius": 10,
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "HealthBelow",
+   "Percent": 25,
+   "Interrupts": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SEEKER@@",
+      "Count": 3,
+      "Radius": 10,
+      "JoinFight": true
+     }
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_AI42_RUN@@",
+      "Radius": 100
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+   "Playfield": 4370
+  }
+ ]
+}

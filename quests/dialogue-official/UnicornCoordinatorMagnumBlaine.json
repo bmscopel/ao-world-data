@@ -1,0 +1,30 @@
+{
+ "Npc": "Unicorn Coordinator Magnum Blaine",
+ "Nodes": {
+  "n0": "The rather grumpy-looking man ahead of you focuses his eyes on your own as you step close.\n\nI'm busy, what do you want?!"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-222909",
+   "Time": "2026-12-08 01:36:09.232",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "The rather grumpy-looking man ahead of you focuses his eyes on your own as you step close."
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm busy, what do you want?!"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What is this place? || 2) Who are you? || 3) I don't like it here... I wanna go somewhere it's safe! || 4) Goodbye"
+    }
+   ]
+  }
+ ]
+}

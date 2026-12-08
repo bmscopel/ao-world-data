@@ -1,0 +1,28 @@
+[
+ {
+  "Hash": "@@Q_HHB_RING@@",
+  "Name": "Hold Hell at Bay Ring Quest",
+  "Title": "Bring Nhohor a fang and a whisker",
+  "Description": "Bring Nhohor a fang and a whisker<BR><BR>Nhohor the Techno Shaman can make a ring that holds back the fires of Pandemonium. She wants Razor's Fang and Xark's Whisker from Razor and Xark, the two dragons of Inferno. Trade both in one go while she is still at Medusa Crater; she leaves about 20 minutes after Tchu dies.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IB_NPC_NHOHOR@@",
+   "SpecItem": "@@Q_HHB_ITEM_WHISKER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HHB_R_RING@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

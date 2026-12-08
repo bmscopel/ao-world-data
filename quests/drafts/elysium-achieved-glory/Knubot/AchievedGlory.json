@@ -1,0 +1,376 @@
+{
+ "Npcs": [
+  "@@Q_AG_NPC_ACHIEVED_GLORY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AG_SWAMP_RETURN@@"
+   ],
+   "Say": "swamp_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_AG_HORN_RETURN@@"
+   ],
+   "Say": "horn_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_AG_MOSS@@,@@Q_AG_SWAMP_SPINETOOTH@@,@@Q_AG_SWAMP_KOLAANA@@,@@Q_AG_HORN_BRUNEE@@,@@Q_AG_HORN_GULEE@@,@@Q_AG_HORN_GRAINEE@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_AG_MOSS@@ done",
+    "quest @@Q_AG_SWAMP_RETURN@@ done",
+    "quest @@Q_AG_HORN_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_moss": {
+   "Text": "Do you have a small errand?",
+   "If": [
+    "!HasQuest @@Q_AG_MOSS@@",
+    "!quest @@Q_AG_MOSS@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "moss"
+  },
+  "ask_swamp": {
+   "Text": "Is there trouble in the swamp?",
+   "If": [
+    "!HasQuest @@Q_AG_SWAMP_SPINETOOTH@@",
+    "!quest @@Q_AG_SWAMP_SPINETOOTH@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "offer_swamp"
+  },
+  "ask_horn": {
+   "Text": "What is the greatest deed you would ask?",
+   "If": [
+    "!HasQuest @@Q_AG_HORN_BRUNEE@@",
+    "!quest @@Q_AG_HORN_BRUNEE@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "offer_horn"
+  },
+  "accept_moss": {
+   "Text": "I will take it to him.",
+   "If": [
+    "!HasQuest @@Q_AG_MOSS@@",
+    "!quest @@Q_AG_MOSS@@ done"
+   ],
+   "Goto": "moss_given"
+  },
+  "accept_swamp": {
+   "Text": "I will clear the swamp.",
+   "If": [
+    "!HasQuest @@Q_AG_SWAMP_SPINETOOTH@@",
+    "!quest @@Q_AG_SWAMP_SPINETOOTH@@ done"
+   ],
+   "Goto": "swamp_given"
+  },
+  "accept_horn": {
+   "Text": "I will bring you the horn.",
+   "If": [
+    "!HasQuest @@Q_AG_HORN_BRUNEE@@",
+    "!quest @@Q_AG_HORN_BRUNEE@@ done"
+   ],
+   "Goto": "horn_given"
+  },
+  "give_swamp": {
+   "Text": "Here are the claw and the fur.",
+   "If": [
+    "HasQuest @@Q_AG_SWAMP_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_horn": {
+   "Text": "Here is the Somphos Horn.",
+   "If": [
+    "HasQuest @@Q_AG_HORN_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_moss": {
+   "Text": "I lost the moss.",
+   "If": [
+    "HasQuest @@Q_AG_MOSS@@",
+    "!has @@Q_AG_ITEM_MOSS@@"
+   ],
+   "Goto": "moss_again"
+  },
+  "lost_claw": {
+   "Text": "I lost the claw.",
+   "If": [
+    "HasAnyQuest @@Q_AG_SWAMP_KOLAANA@@,@@Q_AG_SWAMP_RETURN@@",
+    "!has @@Q_AG_ITEM_CLAW@@"
+   ],
+   "Goto": "claw_again"
+  },
+  "lost_fur": {
+   "Text": "I lost the fur.",
+   "If": [
+    "HasQuest @@Q_AG_SWAMP_RETURN@@",
+    "!has @@Q_AG_ITEM_FUR@@"
+   ],
+   "Goto": "fur_again"
+  },
+  "lost_horn": {
+   "Text": "I lost the horn.",
+   "If": [
+    "HasQuest @@Q_AG_HORN_RETURN@@",
+    "!has @@Q_AG_ITEM_HORN@@"
+   ],
+   "Goto": "horn_again"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto stands tall and still, like one used to being watched.{/emote}",
+    "{delay 1}Glory is earned in deeds small and great, traveller. I have three: an errand to Tinker Tower, a swamp to clear, and a Somphos Horn to win."
+   ],
+   "Replies": [
+    "ask_moss",
+    "ask_swamp",
+    "ask_horn",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}Go well, traveller."
+  },
+  "moss": {
+   "Text": [
+    "I promised this Sphagnum Moss to The One Loved by the Sun.",
+    "{delay 2}He lives on the first level of Tinker Tower, in Elysium North. Take it to him, and give it into his hands."
+   ],
+   "Replies": [
+    "accept_moss",
+    "decline"
+   ]
+  },
+  "moss_given": {
+   "Text": [
+    "{givequest @@Q_AG_MOSS@@}",
+    "Here is the moss. Tinker Tower, in the north."
+   ]
+  },
+  "busy": {
+   "Text": [
+    "{emote}The Yutto nods at you.{/emote}You still carry one of my tasks.",
+    "{delay 1}The moss goes to The One Loved by the Sun in Tinker Tower. Three Bony Spinetooths, then three Kolaana-Behns, for the swamp. Five Brunees, three Gulees, then the Grainee, for the horn."
+   ],
+   "Replies": [
+    "lost_moss",
+    "lost_claw",
+    "ask_moss",
+    "ask_swamp",
+    "ask_horn",
+    "decline"
+   ]
+  },
+  "moss_again": {
+   "Text": [
+    "{spawn @@Q_AG_ITEM_MOSS@@ 1}",
+    "{emote}The Yutto takes another handful of moss from a basket.{/emote}I gathered more than I needed. Tinker Tower, in the north."
+   ]
+  },
+  "offer_swamp": {
+   "Text": [
+    "The swamp to the west is overrun. That is a harder task.",
+    "{delay 2}Kill three Bony Spinetooths in the western swamp and bring me a claw. Then kill three Kolaana-Behns south of Sabre's Cradle and bring me a patch of their fur."
+   ],
+   "Replies": [
+    "accept_swamp",
+    "decline"
+   ]
+  },
+  "swamp_given": {
+   "Text": [
+    "{givequest @@Q_AG_SWAMP_SPINETOOTH@@}",
+    "Three Spinetooths first, then three Kolaana-Behns. Bring me the claw and the fur."
+   ]
+  },
+  "claw_again": {
+   "Text": [
+    "{spawn @@Q_AG_ITEM_CLAW@@ 1}",
+    "{emote}The Yutto hands you a claw from its own trophies.{/emote}I saw the Spinetooths fall. This one will do."
+   ]
+  },
+  "fur_again": {
+   "Text": [
+    "{spawn @@Q_AG_ITEM_FUR@@ 1}",
+    "{emote}The Yutto hands you a patch of fur from its own trophies.{/emote}I saw the Kolaana-Behns fall. This one will do."
+   ]
+  },
+  "swamp_ready": {
+   "Text": "{emote}The Yutto looks at the claw and the fur you carry.{/emote}You have done it.",
+   "Replies": [
+    "give_swamp",
+    "lost_claw",
+    "lost_fur"
+   ]
+  },
+  "offer_horn": {
+   "Text": [
+    "The greatest deed, then. The Somphos roam all over Elysium.",
+    "{delay 2}Kill five Somphos Brunees, three Somphos Gulees on the west coast, and the Somphos Grainee south of them. Bring me the Somphos Horn."
+   ],
+   "Replies": [
+    "accept_horn",
+    "decline"
+   ]
+  },
+  "horn_given": {
+   "Text": [
+    "{givequest @@Q_AG_HORN_BRUNEE@@}",
+    "Five Brunees, three Gulees, then the Grainee. Return with the horn."
+   ]
+  },
+  "horn_ready": {
+   "Text": "{emote}The Yutto's eyes settle on the horn.{/emote}The Somphos Horn. Truly.",
+   "Replies": [
+    "give_horn",
+    "lost_horn"
+   ]
+  },
+  "horn_again": {
+   "Text": [
+    "{spawn @@Q_AG_ITEM_HORN@@ 1}",
+    "{emote}The Yutto lifts a horn from beside its feet.{/emote}You dropped this on the way. The Grainee is dead; I know it."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked of you."
+  },
+  "swamp_taken": {
+   "Text": [
+    "{completequest @@Q_AG_SWAMP_RETURN@@}",
+    "The swamp is safer for it. Take this Eye of the Evening Star; may it watch over you."
+   ]
+  },
+  "horn_taken": {
+   "Text": [
+    "{completequest @@Q_AG_HORN_RETURN@@}",
+    "{emote}The Yutto holds the horn high.{/emote}",
+    "{delay 2}This is glory, traveller, and it is yours as much as mine."
+   ]
+  },
+  "later": {
+   "Text": "Glory is patient. Return when you are ready."
+  },
+  "all_done": {
+   "Text": "You have done all I asked, and more. Walk proudly, traveller."
+  }
+ },
+ "Trades": {
+  "claw_and_fur": {
+   "If": [
+    "HasQuest @@Q_AG_SWAMP_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AG_ITEM_CLAW@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_AG_ITEM_FUR@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "swamp_taken"
+  },
+  "horn": {
+   "If": [
+    "HasQuest @@Q_AG_HORN_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AG_ITEM_HORN@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "horn_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

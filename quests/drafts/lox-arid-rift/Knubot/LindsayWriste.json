@@ -1,0 +1,283 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_LINDSAY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_MEET_LINDSAY@@"
+   ],
+   "Say": "meet"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_MISSING_RET@@"
+   ],
+   "Say": "missing_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_TALK_LINDSAY@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_NOTEBOOK_RET@@",
+    "has @@ITEM_LAR_NOTEBOOK@@"
+   ],
+   "Say": "notebook"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_LIGHTS_RET@@"
+   ],
+   "Say": "lights_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_NOTEBOOK_RET@@"
+   ],
+   "Say": "notebook_lost"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_ALIENS@@,@@Q_LAR_MISSING_HERNANDEZ@@"
+   ],
+   "Say": "busy_aliens"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_INSURANCE@@"
+   ],
+   "Say": "busy_insurance"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_LOST_FRIEND@@"
+   ],
+   "Say": "busy_friend"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_SOCKET_TOP@@,@@Q_LAR_SOCKET_BOTTOM@@"
+   ],
+   "Say": "busy_sockets"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_SOCKET_TOP@@ done",
+    "quest @@Q_LAR_SOCKET_BOTTOM@@ done",
+    "quest @@Q_LAR_CAGES@@ none"
+   ],
+   "Say": "sockets_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_LIGHTS_HOCK@@,@@Q_LAR_CLOAKED@@"
+   ],
+   "Say": "lights_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_LIGHTS_RET@@ done"
+   ],
+   "Say": "lights_all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_FROM_WITHIN@@ done"
+   ],
+   "Say": "lights_offer"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lights_take": {
+   "Text": "I'll ask Hock about it.",
+   "If": [
+    "!HasQuest @@Q_LAR_LIGHTS_HOCK@@",
+    "!quest @@Q_LAR_LIGHTS_HOCK@@ done",
+    "!HasAnyQuest @@Q_LAR_CLOAKED@@,@@Q_LAR_LIGHTS_RET@@",
+    "!quest @@Q_LAR_LIGHTS_RET@@ done"
+   ],
+   "Goto": "lights_take"
+  },
+  "later": {
+   "Text": "Not now.",
+   "Goto": "close"
+  },
+  "lost_notebook": {
+   "Text": "I lost the Charlie Moss' Notebook.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_NOTEBOOK_RET@@,@@Q_LAR_SOCKET_TOP@@,@@Q_LAR_SOCKET_BOTTOM@@",
+    "!has @@ITEM_LAR_NOTEBOOK@@"
+   ],
+   "Goto": "lost_notebook_give"
+  },
+  "lost_notebook_late": {
+   "Text": "I lost Charlie's notebook.",
+   "If": [
+    "quest @@Q_LAR_SOCKET_TOP@@ done",
+    "quest @@Q_LAR_SOCKET_BOTTOM@@ done",
+    "quest @@Q_LAR_CAGES@@ none",
+    "!has @@ITEM_LAR_NOTEBOOK@@"
+   ],
+   "Goto": "lost_notebook_give"
+  },
+  "lost_socket_top": {
+   "Text": "I lost the Broken Rejuvenation Socket - Top.",
+   "If": [
+    "quest @@Q_LAR_SOCKET_TOP@@ done",
+    "quest @@Q_LAR_CAGES@@ none",
+    "!has @@ITEM_LAR_SOCKET_TOP@@"
+   ],
+   "Goto": "lost_socket_top_give"
+  },
+  "lost_socket_bottom": {
+   "Text": "I lost the Broken Rejuvenation Socket - Bottom.",
+   "If": [
+    "quest @@Q_LAR_SOCKET_BOTTOM@@ done",
+    "quest @@Q_LAR_CAGES@@ none",
+    "!has @@ITEM_LAR_SOCKET_BOTTOM@@"
+   ],
+   "Goto": "lost_socket_bottom_give"
+  },
+  "lost_menu": {
+   "Text": "I lost something you gave me.",
+   "Goto": "lost_menu"
+  },
+  "never_mind": {
+   "Text": "Never mind.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "meet": {
+   "Text": [
+    "{completequest @@Q_LAR_MEET_LINDSAY@@}",
+    "Parser sent you? Good, he never listens. My friend Charlie Moss went out with Unicorn and I have heard nothing since.",
+    "{delay 2}Sheri Tater at the Canyon Camp might know. Would you ask her?"
+   ],
+   "Fail": "fail"
+  },
+  "busy_aliens": {
+   "Text": "Sheri at the Canyon Camp, then whoever she sends you to. Please."
+  },
+  "missing_done": {
+   "Text": [
+    "{completequest @@Q_LAR_MISSING_RET@@}",
+    "Nobody has seen him? Then Unicorn is hiding something.",
+    "{delay 2}The Coordinator in the Central Gateway decides who goes where. Make him talk."
+   ],
+   "Fail": "fail"
+  },
+  "busy_insurance": {
+   "Text": "The Unicorn Coordinator, in the Central Gateway. Make him remember."
+  },
+  "talk": {
+   "Text": [
+    "{completequest @@Q_LAR_TALK_LINDSAY@@}",
+    "North of the camp? I cannot go out there. Please, look for him."
+   ],
+   "Fail": "fail"
+  },
+  "busy_friend": {
+   "Text": "Please find Charlie."
+  },
+  "notebook": {
+   "Text": [
+    "{completequest @@Q_LAR_NOTEBOOK_RET@@}",
+    "{givequest @@Q_LAR_SOCKET_TOP@@}",
+    "{givequest @@Q_LAR_SOCKET_BOTTOM@@}",
+    "{emote}She turns the pages slowly.{/emote}He was always writing. Here: a rejuvenation socket, broken in two. He found the halves just before...",
+    "{delay 2}Find them. Then take them and his notebook to the camp researchers. He would have wanted that."
+   ],
+   "Fail": "fail"
+  },
+  "notebook_lost": {
+   "Text": "You found him? Where is his notebook?",
+   "Replies": [
+    "lost_notebook"
+   ]
+  },
+  "busy_sockets": {
+   "Text": "The two halves of the socket. Charlie marked where they are.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "sockets_done": {
+   "Text": "Take the socket and Charlie's notebook to Dr. Hernandez at the camp.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "lights_offer": {
+   "Text": "You are back! I keep seeing lights pulsing in the canyon southeast of here. Is it them?",
+   "Replies": [
+    "lights_take",
+    "later"
+   ]
+  },
+  "lights_take": {
+   "Text": [
+    "{givequest @@Q_LAR_LIGHTS_HOCK@@}",
+    "Hock knows the canyon. Thank you."
+   ],
+   "Fail": "fail"
+  },
+  "lights_all_done": {
+   "Text": "The canyon is quiet now. Thank you for listening to me."
+  },
+  "lights_busy": {
+   "Text": "Hock and the lights. Be careful."
+  },
+  "lights_done": {
+   "Text": [
+    "{completequest @@Q_LAR_LIGHTS_RET@@}",
+    "The lights stopped. Thank you, really."
+   ],
+   "Fail": "fail"
+  },
+  "hello": {
+   "Text": "Have you seen Charlie? No, of course you have not."
+  },
+  "lost_notebook_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_NOTEBOOK@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_socket_top_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SOCKET_TOP@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_socket_bottom_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SOCKET_BOTTOM@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_menu": {
+   "Text": "What is missing?",
+   "Replies": [
+    "lost_notebook_late",
+    "lost_notebook",
+    "lost_socket_top",
+    "lost_socket_bottom",
+    "never_mind"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

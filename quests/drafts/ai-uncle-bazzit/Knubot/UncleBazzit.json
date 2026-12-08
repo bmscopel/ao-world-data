@@ -1,0 +1,256 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_BAZZIT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_BAZZIT@@"
+   ],
+   "Say": "belt"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_REPORT@@"
+   ],
+   "Say": "report_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_TELL@@"
+   ],
+   "Say": "tell"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_UBZ_DEIDRE@@,@@Q_UBZ_C_GUN@@,@@Q_UBZ_C_TAG@@,@@Q_UBZ_C_BACK@@,@@Q_UBZ_O_GUN@@,@@Q_UBZ_O_TAG@@,@@Q_UBZ_O_BACK@@,@@Q_UBZ_TUNED@@,@@Q_UBZ_T1@@,@@Q_UBZ_T1_COLONEL@@,@@Q_UBZ_T1_GENERAL@@,@@Q_UBZ_T1_PROTOTYPE@@,@@Q_UBZ_T2_CARD@@,@@Q_UBZ_T2_RETURN@@,@@Q_UBZ_T3_HACK@@,@@Q_UBZ_T3_RETURN@@,@@Q_UBZ_ANALYZE@@,@@Q_UBZ_TELL@@,@@Q_UBZ_OFOZ@@,@@Q_UBZ_OT_HACK@@,@@Q_UBZ_OT_RETURN@@,@@Q_UBZ_SIROCCO@@,@@Q_UBZ_REPORT@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_UBZ_REPORT@@ done",
+    "!quest @@Q_UBZ_V_BAZZIT@@ done"
+   ],
+   "Say": "after_library"
+  },
+  {
+   "If": [
+    "quest @@Q_UBZ_V_BAZZIT@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "device": {
+   "Text": "What is that thing on your bench?",
+   "If": [
+    "!HasQuest @@Q_UBZ_DEIDRE@@",
+    "!quest @@Q_UBZ_DEIDRE@@ done",
+    "!has @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@"
+   ],
+   "Goto": "device_info"
+  },
+  "device_head": {
+   "Text": "It looks like it could change its own head.",
+   "If": [
+    "!HasQuest @@Q_UBZ_DEIDRE@@",
+    "!quest @@Q_UBZ_DEIDRE@@ done",
+    "!has @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@"
+   ],
+   "Goto": "device_given"
+  },
+  "device_have": {
+   "Text": "I still have your device. I'll take it to Deidre Lux.",
+   "If": [
+    "!HasQuest @@Q_UBZ_DEIDRE@@",
+    "!quest @@Q_UBZ_DEIDRE@@ done",
+    "has @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@"
+   ],
+   "Goto": "device_given_have"
+  },
+  "decline": {
+   "Text": "Never mind.",
+   "Goto": "later"
+  },
+  "lost_device": {
+   "Text": "I lost your device.",
+   "If": [
+    "HasAnyQuest @@Q_UBZ_DEIDRE@@,@@Q_UBZ_C_GUN@@,@@Q_UBZ_C_TAG@@,@@Q_UBZ_C_BACK@@,@@Q_UBZ_O_GUN@@,@@Q_UBZ_O_TAG@@,@@Q_UBZ_O_BACK@@,@@Q_UBZ_TUNED@@,@@Q_UBZ_T1@@,@@Q_UBZ_T1_COLONEL@@,@@Q_UBZ_T1_GENERAL@@,@@Q_UBZ_T1_PROTOTYPE@@,@@Q_UBZ_T2_CARD@@,@@Q_UBZ_T2_RETURN@@,@@Q_UBZ_T3_HACK@@,@@Q_UBZ_T3_RETURN@@,@@Q_UBZ_ANALYZE@@",
+    "!has @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@"
+   ],
+   "Goto": "new_device"
+  },
+  "info": {
+   "Text": "I have news about your device.",
+   "If": [
+    "HasQuest @@Q_UBZ_TELL@@"
+   ],
+   "Goto": "tell_show"
+  },
+  "omni": {
+   "Text": "Is Omni-Tek mixed up in this?",
+   "If": [
+    "HasQuest @@Q_UBZ_TELL@@"
+   ],
+   "Goto": "tell_done"
+  },
+  "v_more": {
+   "Text": "Where did the device come from, anyway?",
+   "If": [
+    "quest @@Q_UBZ_REPORT@@ done",
+    "!HasQuest @@Q_UBZ_V_ASK@@",
+    "!quest @@Q_UBZ_V_ASK@@ done"
+   ],
+   "Goto": "v_given"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Bazzit bends over a workbench covered in alien scrap.{/emote}",
+    "{delay 1}Don't touch anything. Well, touch that. Carefully."
+   ],
+   "Replies": [
+    "device",
+    "device_have",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "Mind the cables on your way out."
+  },
+  "device_info": {
+   "Text": [
+    "This? Found it in a crate from the crash sites. Nobody knows what it does.",
+    "{delay 2}What does it look like to you?"
+   ],
+   "Replies": [
+    "device_head",
+    "decline"
+   ]
+  },
+  "device_given": {
+   "Text": [
+    "{givequest @@Q_UBZ_DEIDRE@@}",
+    "{spawn @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@ 1}",
+    "Ha! That's what I thought. Take it to Deidre Lux, outside Reet's Retreat in Stret West Bank. She knows people who know things."
+   ],
+   "Fail": "no_room"
+  },
+  "device_given_have": {
+   "Text": [
+    "{givequest @@Q_UBZ_DEIDRE@@}",
+    "Then off you go. Deidre Lux, outside Reet's Retreat in Stret West Bank."
+   ]
+  },
+  "busy": {
+   "Text": "Any news about my device?",
+   "Replies": [
+    "lost_device"
+   ]
+  },
+  "new_device": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@ 1}",
+    "{emote}Bazzit digs through a crate and finds another one just like it.{/emote}Funny, that."
+   ],
+   "Fail": "no_room"
+  },
+  "tell": {
+   "Text": "You're back! Well?",
+   "Replies": [
+    "info"
+   ]
+  },
+  "tell_show": {
+   "Text": [
+    "{emote}Bazzit turns the analyzer over in his hands.{/emote}A Kyr'Ozch Structural Analyzer. Well, well.",
+    "{delay 2}Now who would want to hide where this came from?"
+   ],
+   "Replies": [
+    "omni"
+   ]
+  },
+  "tell_done": {
+   "Text": [
+    "{completequest @@Q_UBZ_TELL@@}",
+    "{givequest @@Q_UBZ_OFOZ@@}",
+    "Omni-Tek, of course. Go to Ofoz in Newland City. Show him your club card; he'll know how to dig."
+   ]
+  },
+  "report_expected": {
+   "Text": [
+    "Let me see the analyzer again, and tell me everything.",
+    "{opentrade}"
+   ]
+  },
+  "report_done": {
+   "Text": [
+    "{completequest @@Q_UBZ_REPORT@@}",
+    "{emote}Bazzit listens to the whole story, then copies files from the analyzer.{/emote}",
+    "{delay 2}Here, my library on the alien devices. Keep the analyzer too, you'll want it for armour.",
+    "{delay 2}If you ever want to know where the thing really came from, ask me."
+   ],
+   "Fail": "report_failed"
+  },
+  "report_failed": {
+   "Text": "Hold on, my files are a mess. Show it to me again."
+  },
+  "after_library": {
+   "Text": "My library serving you well?",
+   "Replies": [
+    "v_more",
+    "decline"
+   ]
+  },
+  "v_given": {
+   "Text": [
+    "{givequest @@Q_UBZ_V_ASK@@}",
+    "Ramon Bauer sold it to someone, I'm sure of it. Omni folk would ask Commander Kend Ash. Neither talks for free."
+   ]
+  },
+  "belt": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_BAZZIT@@}",
+    "{emote}Bazzit is quiet for a long moment.{/emote}",
+    "{delay 2}Krank. I knew him, a long time ago, before the workshop. I never told anyone what we found together.",
+    "{delay 2}Take this belt platform. I overclocked it myself. Don't tell the manufacturer."
+   ]
+  },
+  "all_done": {
+   "Text": "Watch the skies, friend."
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ },
+ "Trades": {
+  "analyzer": {
+   "If": [
+    "HasQuest @@Q_UBZ_REPORT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "report_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

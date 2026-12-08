@@ -1,0 +1,165 @@
+{
+ "Npcs": [
+  "@@Q_ICC_NPC_NATALIA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ICC_HANDBAG_RETURN@@"
+   ],
+   "Say": "waiting_bag"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ICC_HANDBAG_THIEF@@"
+   ],
+   "Say": "thief_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ICC_HANDBAG_RETURN@@ done"
+   ],
+   "Say": "thanks_again"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 0
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 26
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "busy_npc"
+  }
+ ],
+ "Replies": {
+  "help": {
+   "Text": "What happened?",
+   "If": [
+    "!quest @@Q_ICC_HANDBAG_RETURN@@ done",
+    "!HasAnyQuest @@Q_ICC_HANDBAG_THIEF@@,@@Q_ICC_HANDBAG_RETURN@@"
+   ],
+   "Goto": "story"
+  },
+  "accept": {
+   "Text": "I'll get it back.",
+   "If": [
+    "!quest @@Q_ICC_HANDBAG_RETURN@@ done",
+    "!HasAnyQuest @@Q_ICC_HANDBAG_THIEF@@,@@Q_ICC_HANDBAG_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 0
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 26
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "hand_in": {
+   "Text": "I found your handbag.",
+   "If": [
+    "HasQuest @@Q_ICC_HANDBAG_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "leave": {
+   "Text": "Sorry, I have to go.",
+   "Goto": "bye"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Natalia keeps glancing towards the subway.{/emote}Oh! Excuse me, could you help me?",
+   "Replies": [
+    "help",
+    "leave"
+   ]
+  },
+  "story": {
+   "Text": [
+    "Someone grabbed my handbag right off my arm and ran for the subway entrance next to the Arrival Hall.",
+    "{delay 2}Everything I own is in it."
+   ],
+   "Replies": [
+    "accept",
+    "leave"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_ICC_HANDBAG_THIEF@@}",
+    "Thank you! Please be careful."
+   ]
+  },
+  "thief_busy": {
+   "Text": "Did you find the thief? He went into the subway entrance."
+  },
+  "waiting_bag": {
+   "Text": "Is that my handbag?",
+   "Replies": [
+    "hand_in",
+    "leave"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Oh, please, let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That isn't my handbag."
+  },
+  "bag_done": {
+   "Text": [
+    "{completequest @@Q_ICC_HANDBAG_RETURN@@}",
+    "{emote}She hugs the handbag.{/emote}",
+    "Thank you so much! Welcome to Rubi-Ka."
+   ]
+  },
+  "thanks_again": {
+   "Text": "I'm holding on to my handbag with both hands now. Thanks again!"
+  },
+  "busy_npc": {
+   "Text": "Sorry, I'm waiting for someone."
+  },
+  "bye": {
+   "Text": "Oh. All right."
+  }
+ },
+ "Trades": {
+  "bag": {
+   "If": [
+    "HasQuest @@Q_ICC_HANDBAG_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ICC_ITEM_HANDBAG@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "bag_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

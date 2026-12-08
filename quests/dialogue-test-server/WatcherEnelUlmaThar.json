@@ -1,0 +1,63 @@
+{
+ "Npc": "Watcher Enel Ulma-Thar",
+ "Nodes": {
+  "n0": "{emote}As the Watcher turns you find yourself staring at his massive body, surgically augmented by millions of nanobots turning him into a brutal force of nature.{/emote}",
+  "n1": "{emote}As the Watcher turns you find yourself staring at his massive body, surgically augmented by millions of nanobots turning him into a brutal force of nature.{/emote}\nDid I pass your inspection, stranger?",
+  "n2": "Right.\n\\nI thought better of you, {name}. Which obviously turned out to be a bad move."
+ },
+ "Edges": {
+  "n1": {
+   "I need nothing from you.": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1,
+  "n1": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Watcher Enel Ulma-Thar",
+   "NpcType": 50000,
+   "NpcInstance": 9501751,
+   "Playfield": "East of Elysium",
+   "Started": 1796217794254,
+   "LastLine": 1796217794256,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "As the Watcher turns you find yourself staring at his massive body, surgically augmented by millions of nanobots turning him into a brutal force of nature."
+    }
+   ]
+  },
+  {
+   "Npc": "Watcher Enel Ulma-Thar",
+   "NpcType": 50000,
+   "NpcInstance": 9512602,
+   "Playfield": "East of Elysium",
+   "Started": 1796224530811,
+   "LastLine": 1796224541226,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "As the Watcher turns you find yourself staring at his massive body, surgically augmented by millions of nanobots turning him into a brutal force of nature."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDid I pass your inspection, stranger?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I need nothing from you."
+    },
+    {
+     "Kind": 0,
+     "Text": "Right.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI thought better of you, {name}. Which obviously turned out to be a bad move."
+    }
+   ]
+  }
+ ]
+}

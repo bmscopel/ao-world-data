@@ -1,0 +1,58 @@
+{
+ "@@Q_LS_EREMITES_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_EREMITES_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_PEARL_COILING@@": {
+  "kind": "quest",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_PEARL_BENDING@@": {
+  "kind": "quest",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_PEARL_SWIRLING@@": {
+  "kind": "quest",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_PEARL_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_REWARD_EREMITES@@": {
+  "kind": "reward",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_REWARD_PEARL@@": {
+  "kind": "reward",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_NPC_LOVED_BY_SUN@@": {
+  "kind": "npc",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_MOB_SHELL_EREMITE@@": {
+  "kind": "mob",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_MOB_COILING@@": {
+  "kind": "mob",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_MOB_BENDING@@": {
+  "kind": "mob",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_MOB_SWIRLING@@": {
+  "kind": "mob",
+  "quest": "elysium-loved-by-the-sun"
+ },
+ "@@Q_LS_ITEM_PEARL@@": {
+  "kind": "item",
+  "quest": "elysium-loved-by-the-sun"
+ }
+}

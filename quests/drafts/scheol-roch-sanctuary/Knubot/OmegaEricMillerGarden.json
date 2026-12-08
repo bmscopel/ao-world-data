@@ -1,0 +1,168 @@
+{
+ "Npcs": [
+  "@@Q_RSA_NPC_ERIC_MILLER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_RSA_MILLER@@"
+   ],
+   "Say": "crystal_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RSA_KEY@@"
+   ],
+   "Say": "key_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_RSA_TARGET@@,@@Q_RSA_DEITY@@,@@Q_RSA_SOULCATCHER@@,@@Q_RSA_KILL@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_RSA_KEY@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_crystal": {
+   "Text": "The Hypnagogic sent me with her crystal.",
+   "If": [
+    "HasQuest @@Q_RSA_MILLER@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_blessed": {
+   "Text": "I lost the Blessed Pattern.",
+   "If": [
+    "HasQuest @@Q_RSA_DEITY@@",
+    "!has @@Q_OSA_ITEM_BLESSED@@"
+   ],
+   "Goto": "reissue_blessed"
+  },
+  "lost_defiled": {
+   "Text": "I lost the Defiled Pattern.",
+   "If": [
+    "HasAnyQuest @@Q_RSA_SOULCATCHER@@,@@Q_RSA_KILL@@,@@Q_RSA_KEY@@",
+    "!has @@Q_OSA_ITEM_DEFILED@@"
+   ],
+   "Goto": "reissue_defiled"
+  },
+  "report": {
+   "Text": "Min-Ji Liu is gone. Here is what Roch made of her pattern.",
+   "If": [
+    "HasQuest @@Q_RSA_KEY@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Omega stands very still, looking at nothing.{/emote}I used to have another name."
+  },
+  "crystal_expected": {
+   "Text": "You have her crystal?",
+   "Replies": [
+    "show_crystal"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not her. Keep it."
+  },
+  "crystal_seen": {
+   "Text": [
+    "{completequest @@Q_RSA_MILLER@@}",
+    "{emote}Miller holds the crystal a long moment, then hands it back.{/emote}",
+    "{delay 2}Min-Ji. Call her at an Incarnator, look at her, but do not strike yet. She will let something fall. Roch must have it before she dies.",
+    "{delay 2}She does not linger. If she fades before the end, you will need another crystal to call her back."
+   ],
+   "Fail": "refused"
+  },
+  "busy": {
+   "Text": "Finish it. Then come back to me. If she has faded, call her with another crystal.",
+   "Replies": [
+    "lost_blessed",
+    "lost_defiled"
+   ]
+  },
+  "reissue_blessed": {
+   "Text": [
+    "{spawn @@Q_OSA_ITEM_BLESSED@@ 1}",
+    "{emote}Miller opens his hand. A pale pattern lies in it, as if it had always been there.{/emote}",
+    "{delay 2}Her things come back to me. Take it to Roch."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "reissue_defiled": {
+   "Text": [
+    "{spawn @@Q_OSA_ITEM_DEFILED@@ 1}",
+    "{emote}Miller looks away as a dark pattern forms in his hand.{/emote}",
+    "{delay 2}Roch's work does not undo itself. Bring it back to me when it is done."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "cannot_reissue": {
+   "Text": "Not now. Make room in your pack and come back."
+  },
+  "key_given": {
+   "Text": [
+    "{take @@Q_OSA_ITEM_DEFILED@@ 1}{completequest @@Q_RSA_KEY@@}",
+    "{emote}Miller takes the dark pattern and closes his eyes.{/emote}",
+    "{delay 2}Then I am free of her. Take this key. Roch's sanctuary will open for you."
+   ],
+   "Fail": "refused"
+  },
+  "key_ready": {
+   "Text": "{emote}Miller turns to you at once.{/emote}Well?",
+   "Replies": [
+    "report",
+    "lost_defiled"
+   ]
+  },
+  "all_done": {
+   "Text": "Walk in Roch's sanctuary. I will stay here."
+  }
+ },
+ "Trades": {
+  "crystal": {
+   "If": [
+    "HasQuest @@Q_RSA_MILLER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OGK_ITEM_NOVICT_CRYSTAL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "crystal_seen"
+  },
+  "defiled": {
+   "If": [
+    "HasQuest @@Q_RSA_KEY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSA_ITEM_DEFILED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "key_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

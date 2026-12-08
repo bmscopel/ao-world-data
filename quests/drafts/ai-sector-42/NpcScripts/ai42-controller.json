@@ -1,0 +1,921 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai42-controller",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 6,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 4,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 5,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "towerE",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "towerN",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "towerW",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "towerE",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Gt": 0,
+      "Goto": "check"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 1
+     }
+    },
+    {
+     "Label": "check"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 5,
+      "Value": 1
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 0
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 2,
+      "Goto": "final"
+     }
+    },
+    {
+     "Say": "Signal lost on all three towers. Generals inbound!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_MARSHAL@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_SUPPORT@@",
+      "Offset": [
+       406,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI13_MOB_GENESPLICER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_PROTO_EMBALMER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "final"
+    },
+    {
+     "Say": "Towers down again. The Artillery Commanders are coming. Rebuff!"
+    },
+    {
+     "Wait": 60000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "towerN",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Gt": 0,
+      "Goto": "check"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 1
+     }
+    },
+    {
+     "Label": "check"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 5,
+      "Value": 1
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 0
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 2,
+      "Goto": "final"
+     }
+    },
+    {
+     "Say": "Signal lost on all three towers. Generals inbound!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_MARSHAL@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_SUPPORT@@",
+      "Offset": [
+       406,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI13_MOB_GENESPLICER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_PROTO_EMBALMER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "final"
+    },
+    {
+     "Say": "Towers down again. The Artillery Commanders are coming. Rebuff!"
+    },
+    {
+     "Wait": 60000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "towerW",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Gt": 0,
+      "Goto": "check"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 1
+     }
+    },
+    {
+     "Label": "check"
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 5,
+      "Value": 1
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 0
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 2,
+      "Goto": "final"
+     }
+    },
+    {
+     "Say": "Signal lost on all three towers. Generals inbound!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_MARSHAL@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI35_MOB_FIELD_SUPPORT@@",
+      "Offset": [
+       406,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI13_MOB_GENESPLICER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_PROTO_EMBALMER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "mini",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "End": true
+    },
+    {
+     "Label": "final"
+    },
+    {
+     "Say": "Towers down again. The Artillery Commanders are coming. Rebuff!"
+    },
+    {
+     "Wait": 60000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "cmd",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": 15000,
+   "Do": [
+    {
+     "If": {
+      "Var": 7,
+      "Eq": 0,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 5,
+      "Eq": 1,
+      "Goto": "end"
+     }
+    },
+    {
+     "If": {
+      "Var": 7,
+      "Gt": 1,
+      "Goto": "shut"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 2
+     }
+    },
+    {
+     "Goto": "end"
+    },
+    {
+     "Label": "shut"
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 0
+     }
+    },
+    {
+     "Say": "Out of sync. The towers are back up."
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Eq": 0,
+      "Goto": "up_towerE"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "towerE",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "up_towerE"
+    },
+    {
+     "If": {
+      "Var": 2,
+      "Eq": 0,
+      "Goto": "up_towerN"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "towerN",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "up_towerN"
+    },
+    {
+     "If": {
+      "Var": 3,
+      "Eq": 0,
+      "Goto": "up_towerW"
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "towerW",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "up_towerW"
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "mini",
+   "Interrupts": true,
+   "Do": [
+    {
+     "AddVar": {
+      "Var": 6,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 6,
+      "Lt": 4,
+      "Goto": "end"
+     }
+    },
+    {
+     "Say": "Generals down. The towers are rebuilding. Again, together!"
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 2,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 3,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 5,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 7,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       400,
+       0,
+       150
+      ],
+      "Tag": "towerE",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       0,
+       0,
+       500
+      ],
+      "Tag": "towerN",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI42_MOB_SIGNAL_TOWER@@",
+      "Offset": [
+       -450,
+       0,
+       150
+      ],
+      "Tag": "towerW",
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "cmd",
+   "Interrupts": true,
+   "Do": [
+    {
+     "AddVar": {
+      "Var": 4,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 4,
+      "Lt": 3,
+      "Goto": "end"
+     }
+    },
+    {
+     "Say": "All three Artillery Commanders are down. Sector 42 is ours, for now."
+    },
+    {
+     "Wait": 600000
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "end"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI42_NPC_RAID_CONTROLLER@@",
+   "Playfield": 4370
+  }
+ ]
+}

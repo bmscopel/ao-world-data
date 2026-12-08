@@ -1,0 +1,631 @@
+{
+ "Npcs": [
+  "@@Q_BMC_NPC_ACE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BMC_DIRECTOR_RET@@"
+   ],
+   "Say": "director_back"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BMC_REPORT@@,@@Q_BMC_CAMERAS@@,@@Q_BMC_FLOATERS@@,@@Q_BMC_BLOATERS@@,@@Q_BMC_PLUMBO@@,@@Q_BMC_TASKS_RET@@"
+   ],
+   "Say": "inside_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BMC_PROGRESS@@"
+   ],
+   "Say": "progress_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BMC_JOHNSSON@@,@@Q_BMC_ENCODER@@"
+   ],
+   "Say": "johnsson_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BMC_DIRECTOR_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_BMC_ENCODER@@ done"
+   ],
+   "Say": "work"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 40
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 101
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Say": "not_now"
+  },
+  {
+   "Say": "omni"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What are you investigating?",
+   "If": [
+    "!quest @@Q_BMC_REPORT@@ done",
+    "!HasQuest @@Q_BMC_REPORT@@"
+   ],
+   "Goto": "offer"
+  },
+  "accept": {
+   "Text": "I'll take the report in.",
+   "If": [
+    "!quest @@Q_BMC_REPORT@@ done",
+    "!HasQuest @@Q_BMC_REPORT@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 40
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 101
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "give_progress": {
+   "Text": "Rodriguez sent the Weekly Progress Report.",
+   "If": [
+    "HasQuest @@Q_BMC_PROGRESS@@"
+   ],
+   "Goto": "trade"
+  },
+  "offer_rescue": {
+   "Text": "What's next?",
+   "If": [
+    "quest @@Q_BMC_PROGRESS@@ done",
+    "!quest @@Q_BMC_DATACUBE_RET@@ done",
+    "!HasAnyQuest @@Q_BMC_DATACUBE@@,@@Q_BMC_DATACUBE_RET@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "rescue_given"
+  },
+  "give_datacube": {
+   "Text": "Here is Theresa's datacube, decrypted.",
+   "If": [
+    "HasQuest @@Q_BMC_DATACUBE_RET@@"
+   ],
+   "Goto": "trade"
+  },
+  "offer_samples": {
+   "Text": "You mentioned tissue samples?",
+   "If": [
+    "quest @@Q_BMC_CARDIAC@@ none",
+    "quest @@Q_BMC_PULMONARY@@ none",
+    "quest @@Q_BMC_LIVER@@ none",
+    "quest @@Q_BMC_ENCODER@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "samples_given"
+  },
+  "retake_cardiac": {
+   "Text": "I need to start over on the cardiac sample.",
+   "If": [
+    "quest @@Q_BMC_ENCODER@@ done",
+    "!quest @@Q_BMC_CARDIAC@@ none",
+    "!quest @@Q_BMC_CARDIAC@@ done",
+    "!HasQuest @@Q_BMC_CARDIAC@@"
+   ],
+   "Goto": "retake_cardiac_given"
+  },
+  "retake_pulmonary": {
+   "Text": "I need to start over on the pulmonary sample.",
+   "If": [
+    "quest @@Q_BMC_ENCODER@@ done",
+    "!quest @@Q_BMC_PULMONARY@@ none",
+    "!quest @@Q_BMC_PULMONARY@@ done",
+    "!HasQuest @@Q_BMC_PULMONARY@@"
+   ],
+   "Goto": "retake_pulmonary_given"
+  },
+  "retake_liver": {
+   "Text": "I need to start over on the liver sample.",
+   "If": [
+    "quest @@Q_BMC_ENCODER@@ done",
+    "!quest @@Q_BMC_LIVER@@ none",
+    "!quest @@Q_BMC_LIVER@@ done",
+    "!HasQuest @@Q_BMC_LIVER@@"
+   ],
+   "Goto": "retake_liver_given"
+  },
+  "give_sample": {
+   "Text": "I have a tissue sample.",
+   "If": [
+    "HasAnyQuest @@Q_BMC_CARDIAC@@,@@Q_BMC_PULMONARY@@,@@Q_BMC_LIVER@@"
+   ],
+   "Goto": "trade"
+  },
+  "offer_hack": {
+   "Text": "Anything in their computers?",
+   "If": [
+    "quest @@Q_BMC_ENCODER@@ done",
+    "!quest @@Q_BMC_HACK_RET@@ done",
+    "!HasAnyQuest @@Q_BMC_HACK@@,@@Q_BMC_HACK_RET@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "hack_given"
+  },
+  "give_data": {
+   "Text": "I pulled the Sensitive Data.",
+   "If": [
+    "HasQuest @@Q_BMC_HACK_RET@@"
+   ],
+   "Goto": "trade"
+  },
+  "offer_director": {
+   "Text": "Who runs that place?",
+   "If": [
+    "quest @@Q_BMC_HACK_RET@@ done",
+    "!quest @@Q_BMC_DIRECTOR_RET@@ done",
+    "!HasAnyQuest @@Q_BMC_DIRECTOR@@,@@Q_BMC_DIRECTOR_RET@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "director_given"
+  },
+  "give_card": {
+   "Text": "The Director is dead. Here is his card.",
+   "If": [
+    "HasQuest @@Q_BMC_DIRECTOR_RET@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_report": {
+   "Text": "I lost the report.",
+   "If": [
+    "HasQuest @@Q_BMC_REPORT@@",
+    "!has @@Q_BMC_ITEM_REPORT@@"
+   ],
+   "Goto": "report_again"
+  },
+  "lost_progress": {
+   "Text": "I lost Rodriguez's progress report.",
+   "If": [
+    "HasQuest @@Q_BMC_PROGRESS@@",
+    "!has @@Q_BMC_ITEM_PROGRESS@@"
+   ],
+   "Goto": "progress_again"
+  },
+  "lost_blank": {
+   "Text": "I lost the blank card.",
+   "If": [
+    "HasAnyQuest @@Q_BMC_JOHNSSON@@,@@Q_BMC_ENCODER@@",
+    "!has @@Q_BMC_ITEM_BLANK@@"
+   ],
+   "Goto": "blank_again"
+  },
+  "lost_key": {
+   "Text": "I lost the encryption key.",
+   "If": [
+    "HasQuest @@Q_BMC_DATACUBE@@",
+    "!has @@Q_BMC_ITEM_KEY@@"
+   ],
+   "Goto": "key_again"
+  },
+  "lost_protocols": {
+   "Text": "I lost the hacking protocols.",
+   "If": [
+    "HasQuest @@Q_BMC_HACK@@",
+    "!has @@Q_BMC_ITEM_PROTOCOLS@@"
+   ],
+   "Goto": "protocols_again"
+  }
+ },
+ "Lines": {
+  "omni": {
+   "Text": "{emote}Ace Starr closes his notebook.{/emote}I don't talk shop with Omni-Tek."
+  },
+  "not_now": {
+   "Text": "This is no job for you right now. Come back another time."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Ace Starr watches the Biomare entrance, notebook in hand.{/emote}",
+    "{delay 1}Something stinks in there, and it's not just the sewage."
+   ],
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "I'll be here, watching."
+  },
+  "offer": {
+   "Text": [
+    "The Foreman's Biomare. Too many trucks go in, too few people come out.",
+    "{delay 2}I have a man inside, Rodriguez, a maintenance worker. Take him this report and do what he asks. Keep it quiet."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BMC_REPORT@@}",
+    "Rodriguez works past the cross-shaped room, on the left, in a dead end. Don't lose the report."
+   ]
+  },
+  "inside_busy": {
+   "Text": "Rodriguez is waiting for you inside. Do what he says.",
+   "Replies": [
+    "lost_report",
+    "decline"
+   ]
+  },
+  "progress_expected": {
+   "Text": "You have something from Rodriguez?",
+   "Replies": [
+    "give_progress",
+    "lost_progress"
+   ]
+  },
+  "progress_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_PROGRESS@@}",
+    "Good. Now, Maintenance Supervisor Johnsson has an encoder that writes clearance cards.",
+    "{delay 2}Kill him and use that blank card on the encoder before it fades. Be quick."
+   ]
+  },
+  "johnsson_busy": {
+   "Text": "Johnsson's encoder doesn't stay on the ground for long. Have the blank card ready.",
+   "Replies": [
+    "lost_blank",
+    "offer_rescue",
+    "give_datacube",
+    "lost_key",
+    "decline"
+   ]
+  },
+  "work": {
+   "Text": "{emote}Ace Starr flips to a fresh page.{/emote}Where are we?",
+   "Replies": [
+    "offer_rescue",
+    "give_datacube",
+    "offer_samples",
+    "retake_cardiac",
+    "retake_pulmonary",
+    "retake_liver",
+    "give_sample",
+    "offer_hack",
+    "give_data",
+    "offer_director",
+    "lost_key",
+    "lost_protocols",
+    "decline"
+   ]
+  },
+  "rescue_given": {
+   "Text": [
+    "{givequest @@Q_BMC_DATACUBE@@}",
+    "One of their analysts, Theresa Cameron, wants out. She's in the hangar. Get her to the exit.",
+    "{delay 2}She'll drop an encrypted datacube for us. Use this key on it, fast."
+   ]
+  },
+  "samples_given": {
+   "Text": [
+    "{givequest @@Q_BMC_CARDIAC@@}",
+    "{givequest @@Q_BMC_PULMONARY@@}",
+    "{givequest @@Q_BMC_LIVER@@}",
+    "I want to know what they're growing. A cardiac sample from a Shadow Mutant, a pulmonary one from an Alpha Bio Construct, a liver one from a Chemical Vindicator.",
+    "{delay 2}Bring them one at a time."
+   ]
+  },
+  "retake_cardiac_given": {
+   "Text": [
+    "{givequest @@Q_BMC_CARDIAC@@}",
+    "A cardiac sample, from a Shadow Mutant. Same as before."
+   ]
+  },
+  "retake_pulmonary_given": {
+   "Text": [
+    "{givequest @@Q_BMC_PULMONARY@@}",
+    "A pulmonary sample, from an Alpha Bio Construct. Same as before."
+   ]
+  },
+  "retake_liver_given": {
+   "Text": [
+    "{givequest @@Q_BMC_LIVER@@}",
+    "A liver sample, from a Chemical Vindicator. Same as before."
+   ]
+  },
+  "hack_given": {
+   "Text": [
+    "{givequest @@Q_BMC_HACK@@}",
+    "These protocols crack their lab terminals. Most of what comes out is routine junk, the purple sheets. I want the green ones."
+   ]
+  },
+  "director_given": {
+   "Text": [
+    "{givequest @@Q_BMC_DIRECTOR@@}",
+    "The Director. He never leaves without his Executive Protectors. Bring friends, and bring me his identification card."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I'm after. One thing at a time."
+  },
+  "datacube_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_DATACUBE_RET@@}",
+    "{emote}He scrolls through the datacube, frowning.{/emote}",
+    "{delay 2}Worse than I thought. I have more work, if you're up for it."
+   ],
+   "Replies": [
+    "offer_samples",
+    "offer_hack",
+    "decline"
+   ]
+  },
+  "cardiac_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_CARDIAC@@}",
+    "A heart. Not quite human."
+   ],
+   "Replies": [
+    "give_sample"
+   ]
+  },
+  "pulmonary_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_PULMONARY@@}",
+    "Lungs that breathe that air. Interesting."
+   ],
+   "Replies": [
+    "give_sample"
+   ]
+  },
+  "liver_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_LIVER@@}",
+    "Full of toxins, as expected."
+   ],
+   "Replies": [
+    "give_sample"
+   ]
+  },
+  "data_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_HACK_RET@@}",
+    "This is the proof. One name keeps coming up: the Director."
+   ],
+   "Replies": [
+    "offer_director",
+    "decline"
+   ]
+  },
+  "director_back": {
+   "Text": "Is it done?",
+   "Replies": [
+    "give_card"
+   ]
+  },
+  "director_taken": {
+   "Text": [
+    "{completequest @@Q_BMC_DIRECTOR_RET@@}",
+    "{emote}Ace Starr closes the notebook for good.{/emote}",
+    "{delay 2}Case closed. Take this collar, you earned it."
+   ]
+  },
+  "all_done": {
+   "Text": "The Biomare is quieter now. Thanks to you.",
+   "Replies": [
+    "offer_samples",
+    "retake_cardiac",
+    "retake_pulmonary",
+    "retake_liver",
+    "give_sample",
+    "decline"
+   ]
+  },
+  "report_again": {
+   "Text": [
+    "{emote}Ace Starr tears a fresh copy out of his notebook.{/emote}",
+    "{spawn @@Q_BMC_ITEM_REPORT@@ 1}",
+    "Rodriguez will know it. Try to hang on to this one."
+   ]
+  },
+  "progress_again": {
+   "Text": [
+    "{emote}Ace Starr mutters something about amateurs.{/emote}",
+    "{spawn @@Q_BMC_ITEM_PROGRESS@@ 1}",
+    "Rodriguez slipped me a spare copy. Hand it back to me when you are ready."
+   ]
+  },
+  "blank_again": {
+   "Text": [
+    "{emote}Ace Starr digs a blank card out of his coat.{/emote}",
+    "{spawn @@Q_BMC_ITEM_BLANK@@ 1}",
+    "My last spare. Use it on the encoder before it fades."
+   ]
+  },
+  "key_again": {
+   "Text": [
+    "{spawn @@Q_BMC_ITEM_KEY@@ 1}",
+    "Here's another key. Theresa's datacube won't wait."
+   ]
+  },
+  "protocols_again": {
+   "Text": [
+    "{spawn @@Q_BMC_ITEM_PROTOCOLS@@ 1}",
+    "Another set of protocols. The green sheets, remember."
+   ]
+  }
+ },
+ "Trades": {
+  "progress": {
+   "If": [
+    "HasQuest @@Q_BMC_PROGRESS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_PROGRESS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "progress_taken"
+  },
+  "datacube": {
+   "If": [
+    "HasQuest @@Q_BMC_DATACUBE_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_CUBE_DECRYPTED@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "datacube_taken"
+  },
+  "cardiac": {
+   "If": [
+    "HasQuest @@Q_BMC_CARDIAC@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_CARDIAC@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "cardiac_taken"
+  },
+  "pulmonary": {
+   "If": [
+    "HasQuest @@Q_BMC_PULMONARY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_PULMONARY@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "pulmonary_taken"
+  },
+  "liver": {
+   "If": [
+    "HasQuest @@Q_BMC_LIVER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_LIVER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "liver_taken"
+  },
+  "data": {
+   "If": [
+    "HasQuest @@Q_BMC_HACK_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_SENSITIVE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "data_taken"
+  },
+  "director": {
+   "If": [
+    "HasQuest @@Q_BMC_DIRECTOR_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BMC_ITEM_DIRECTOR_CARD@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "director_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

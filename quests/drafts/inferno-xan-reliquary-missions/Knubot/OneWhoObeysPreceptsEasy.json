@@ -1,0 +1,65 @@
+{
+ "Npcs": [
+  "@@Q_XRM_NPC_PRECEPTS_REDEEMED_EASY@@",
+  "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_EASY@@",
+  "@@Q_XRM_NPC_PRECEPTS_BRINK_EASY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XRM_RITUAL_EASY@@"
+   ],
+   "Say": "ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_XRM_RITUAL_EASY@@,@@Q_XRM_RITUAL_MEDIUM@@,@@Q_XRM_RITUAL_HARD@@"
+   ],
+   "Say": "wrong_ritual"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "begin": {
+   "Text": "We are ready. Begin the ritual.",
+   "If": [
+    "HasQuest @@Q_XRM_RITUAL_EASY@@"
+   ],
+   "Goto": "begin"
+  },
+  "wait": {
+   "Text": "Not yet.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The old Yutto at the monument does not seem to notice you.{/emote}"
+  },
+  "ready": {
+   "Text": [
+    "{emote}The Yutto rises from the monument steps.{/emote}",
+    "{delay 1}You are all here, then. When I begin, I will not be able to stop."
+   ],
+   "Replies": [
+    "begin",
+    "wait"
+   ]
+  },
+  "wrong_ritual": {
+   "Text": [
+    "{emote}The Yutto looks at you for a long moment.{/emote}",
+    "{delay 1}This is the easy ritual. The one you carry is not. Ask the Retainer for this one, or let your friends begin it."
+   ]
+  },
+  "begin": {
+   "Text": [
+    "{npcevent 1}",
+    "{emote}One Who Obeys Precepts raises both arms over the monument.{/emote}",
+    "{delay 2}Guard them. Whatever comes, guard them."
+   ]
+  }
+ }
+}

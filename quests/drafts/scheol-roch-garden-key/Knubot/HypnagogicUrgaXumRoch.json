@@ -1,0 +1,217 @@
+{
+ "Npcs": [
+  "@@Q_RGK_NPC_HYPNAGOGIC@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_RGK_HYPNA@@",
+    "!has @@Q_OGK_ITEM_PATTERN@@"
+   ],
+   "Say": "pattern_missing"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RGK_HYPNA@@"
+   ],
+   "Say": "insignia_seen"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_RGK_CRAFT@@,@@Q_RGK_KILL@@"
+   ],
+   "Say": "go_incarnator"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RGK_CLOTH@@"
+   ],
+   "Say": "cloth_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_RSA_MILLER@@,@@Q_RSA_TARGET@@,@@Q_RSA_DEITY@@,@@Q_RSA_SOULCATCHER@@,@@Q_RSA_KILL@@,@@Q_RSA_KEY@@"
+   ],
+   "Say": "sanct_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_RSA_KEY@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "has @@Q_KY_ITEM_KEY_ROCH@@",
+    "!quest @@Q_RSA_MILLER@@ done",
+    "!HasQuest @@Q_RSA_MILLER@@"
+   ],
+   "Say": "sanct_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_RGK_CLOTH@@ done"
+   ],
+   "Say": "no_key"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "prophet_sent": {
+   "Text": "Prophet Eckel-Roch sent me. Here is the Empath's pattern.",
+   "If": [
+    "HasQuest @@Q_RGK_HYPNA@@",
+    "has @@Q_OGK_ITEM_PATTERN@@"
+   ],
+   "Goto": "novictalize"
+  },
+  "give_cloth": {
+   "Text": "The Empath is dead. She left this.",
+   "If": [
+    "HasQuest @@Q_RGK_CLOTH@@"
+   ],
+   "Goto": "trade"
+  },
+  "show_key": {
+   "Text": "I carry Roch's key. What more is there?",
+   "If": [
+    "has @@Q_KY_ITEM_KEY_ROCH@@",
+    "!quest @@Q_RSA_MILLER@@ done",
+    "!HasQuest @@Q_RSA_MILLER@@"
+   ],
+   "Goto": "sanct_story"
+  },
+  "accept_sanct": {
+   "Text": "I will take it to him.",
+   "If": [
+    "!quest @@Q_RSA_MILLER@@ done",
+    "!HasQuest @@Q_RSA_MILLER@@"
+   ],
+   "Goto": "sanct_given"
+  },
+  "lost_cloth": {
+   "Text": "I lost the cloth she left.",
+   "If": [
+    "HasQuest @@Q_RGK_CLOTH@@",
+    "!has @@Q_OGK_ITEM_CLOTH@@"
+   ],
+   "Goto": "reissue_cloth"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Hypnagogic sways, half asleep.{/emote}Roch's garden. Few walk here who should not."
+  },
+  "pattern_missing": {
+   "Text": "{emote}The Hypnagogic's eyes fix on the insignia.{/emote}The Prophet sent you empty-handed? Bring me the pattern he saw."
+  },
+  "insignia_seen": {
+   "Text": "{emote}The Hypnagogic's eyes fix on the insignia.{/emote}Who sends you?",
+   "Replies": [
+    "prophet_sent"
+   ]
+  },
+  "novictalize": {
+   "Text": [
+    "{completequest @@Q_RGK_HYPNA@@}",
+    "{emote}The Hypnagogic turns the pattern over and gives it back.{/emote}Her pattern, whole. Etch it into a Crystal Filled by the Source and bind it in a subdued flow of novictum. Make the last binding yourself.",
+    "{delay 2}A crystal bound before today is useless. Take it to the Incarnator, call her up, and kill her."
+   ]
+  },
+  "go_incarnator": {
+   "Text": "The crystal, bound by your own hands. Then the Incarnator. Then she dies."
+  },
+  "cloth_expected": {
+   "Text": "{emote}The Hypnagogic smiles thinly.{/emote}It is done?",
+   "Replies": [
+    "give_cloth",
+    "lost_cloth"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not hers."
+  },
+  "key_given": {
+   "Text": [
+    "{take @@Q_OGK_ITEM_CLOTH@@ 1}{completequest @@Q_RGK_CLOTH@@}",
+    "{emote}The Hypnagogic tucks the cloth away and hands you a key.{/emote}",
+    "{delay 2}Roch's garden is open to you now."
+   ],
+   "Fail": "refused"
+  },
+  "reissue_cloth": {
+   "Text": [
+    "{spawn @@Q_OGK_ITEM_CLOTH@@ 1}",
+    "{emote}The Hypnagogic pulls a sparkling scrap of cloth from her sleeve.{/emote}",
+    "{delay 2}Careless. Her rags drift here in the end. Take it."
+   ],
+   "Fail": "cannot_reissue"
+  },
+  "cannot_reissue": {
+   "Text": "Not now. Make room in your pack first."
+  },
+  "no_key": {
+   "Text": "Where is Roch's key? Come back when you carry it."
+  },
+  "sanct_offer": {
+   "Text": "You carry Roch's key. Her shadow still lingers, though.",
+   "Replies": [
+    "show_key",
+    "decline"
+   ]
+  },
+  "sanct_story": {
+   "Text": [
+    "Omega Eric Miller waits near the centre of this garden. He knew her once.",
+    "{delay 2}Bring him a Novictalized Notum Crystal of the Empath. He will tell you what to do with it."
+   ],
+   "Replies": [
+    "accept_sanct",
+    "decline"
+   ]
+  },
+  "sanct_given": {
+   "Text": [
+    "{givequest @@Q_RSA_MILLER@@}",
+    "Go. Miller is near the centre."
+   ]
+  },
+  "sanct_busy": {
+   "Text": "Eric Miller guides you now. Do as he says."
+  },
+  "all_done": {
+   "Text": "Roch's sanctuary knows you."
+  },
+  "later": {
+   "Text": "Sleep on it, then."
+  }
+ },
+ "Trades": {
+  "cloth": {
+   "If": [
+    "HasQuest @@Q_RGK_CLOTH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OGK_ITEM_CLOTH@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "key_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

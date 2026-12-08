@@ -1,0 +1,586 @@
+{
+ "Npcs": [
+  "@@Q_IT_NPC_STEPHEN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IT_SIGN@@"
+   ],
+   "Say": "sign_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_CHIM_RETURN@@"
+   ],
+   "Say": "chim_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_MALAH_RETURN@@"
+   ],
+   "Say": "malah_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_SHADOWS@@"
+   ],
+   "Say": "shadows_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_VORTEX_RETURN@@"
+   ],
+   "Say": "vortex_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_TOOTH@@"
+   ],
+   "Say": "tooth_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_HIDES@@"
+   ],
+   "Say": "hides_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IT_DRAGON_RETURN@@"
+   ],
+   "Say": "final"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IT_CHIM_WEAK@@,@@Q_IT_CHIM_CRUSH@@,@@Q_IT_CHIM_ABERRANT@@"
+   ],
+   "Say": "chim_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IT_MALAH_DESOLATE@@,@@Q_IT_MALAH_GRIEVING@@,@@Q_IT_MALAH_EMBODIMENT@@"
+   ],
+   "Say": "malah_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IT_VORTEX_STRIKER@@,@@Q_IT_VORTEX_SOOTHER@@,@@Q_IT_VORTEX_MINDBREAKER@@"
+   ],
+   "Say": "vortex_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IT_XARK@@,@@Q_IT_RAZOR@@"
+   ],
+   "Say": "dragon_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_DRAGON_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_HIDES@@ done"
+   ],
+   "Say": "offer_dragons"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_TOOTH@@ done"
+   ],
+   "Say": "offer_hides"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_VORTEX_RETURN@@ done"
+   ],
+   "Say": "offer_tooth"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_SHADOWS@@ done"
+   ],
+   "Say": "offer_vortex"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_MALAH_RETURN@@ done"
+   ],
+   "Say": "offer_shadows"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_CHIM_RETURN@@ done"
+   ],
+   "Say": "offer_malah"
+  },
+  {
+   "If": [
+    "quest @@Q_IT_SIGN@@ done"
+   ],
+   "Say": "offer_chim"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_tours": {
+   "Text": "Rubi-Ka Tours? In Inferno?",
+   "Goto": "tours"
+  },
+  "accept_sign": {
+   "Text": "Sign me up.",
+   "If": [
+    "!quest @@Q_IT_SIGN@@ done",
+    "!HasQuest @@Q_IT_SIGN@@"
+   ],
+   "Goto": "sign_given"
+  },
+  "lost_disclaimer": {
+   "Text": "I lost the disclaimer.",
+   "If": [
+    "HasQuest @@Q_IT_SIGN@@",
+    "!has @@Q_IT_ITEM_DISCLAIMER@@"
+   ],
+   "Goto": "new_disclaimer"
+  },
+  "hand_in": {
+   "Text": "I have what you asked for.",
+   "If": [
+    "HasAnyQuest @@Q_IT_SIGN@@,@@Q_IT_SHADOWS@@,@@Q_IT_TOOTH@@,@@Q_IT_HIDES@@"
+   ],
+   "Goto": "trade"
+  },
+  "accept_chim": {
+   "Text": "Where do we start?",
+   "If": [
+    "!quest @@Q_IT_CHIM_WEAK@@ done",
+    "!HasQuest @@Q_IT_CHIM_WEAK@@"
+   ],
+   "Goto": "chim_given"
+  },
+  "accept_malah": {
+   "Text": "What's next on the tour?",
+   "If": [
+    "!quest @@Q_IT_MALAH_DESOLATE@@ done",
+    "!HasQuest @@Q_IT_MALAH_DESOLATE@@"
+   ],
+   "Goto": "malah_given"
+  },
+  "accept_shadows": {
+   "Text": "What's next on the tour?",
+   "If": [
+    "!quest @@Q_IT_SHADOWS@@ done",
+    "!HasQuest @@Q_IT_SHADOWS@@"
+   ],
+   "Goto": "shadows_given"
+  },
+  "accept_vortex": {
+   "Text": "What's next on the tour?",
+   "If": [
+    "!quest @@Q_IT_VORTEX_STRIKER@@ done",
+    "!HasQuest @@Q_IT_VORTEX_STRIKER@@"
+   ],
+   "Goto": "vortex_given"
+  },
+  "accept_tooth": {
+   "Text": "What's next on the tour?",
+   "If": [
+    "!quest @@Q_IT_TOOTH@@ done",
+    "!HasQuest @@Q_IT_TOOTH@@"
+   ],
+   "Goto": "tooth_given"
+  },
+  "accept_hides": {
+   "Text": "What's next on the tour?",
+   "If": [
+    "!quest @@Q_IT_HIDES@@ done",
+    "!HasQuest @@Q_IT_HIDES@@"
+   ],
+   "Goto": "hides_given"
+  },
+  "accept_dragons": {
+   "Text": "Dragons? Tell me more.",
+   "If": [
+    "!quest @@Q_IT_XARK@@ done",
+    "!HasQuest @@Q_IT_XARK@@"
+   ],
+   "Goto": "dragons_given"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A man in a sweat-soaked safari shirt waves you over.{/emote}",
+    "{delay 1}You there! You look like you've survived a few things. Stephen Richards, Rubi-Ka Tours. Have you got a minute?"
+   ],
+   "Replies": [
+    "what_tours",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Sorry, friend, Rubi-Ka Tours only hires seasoned guides. Come back when you've got more experience."
+  },
+  "tours": {
+   "Text": [
+    "Why not? Lava, demons, dragons. The rich folks back home will pay a fortune to see it. Safely, of course.",
+    "{delay 2}That's where you come in. I need someone to scout the route and clear it. Standard paperwork first, though."
+   ],
+   "Replies": [
+    "accept_sign",
+    "decline"
+   ]
+  },
+  "sign_given": {
+   "Text": [
+    "{givequest @@Q_IT_SIGN@@}",
+    "{spawn @@Q_IT_ITEM_DISCLAIMER@@ 1}",
+    "Here's the Standard Expedition Disclaimer. Bring it back to me with a 10,000 credit deposit.",
+    "{delay 2}Don't worry, you get the deposit back when the tour is done. Company policy."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full, friend. Make some room first."
+  },
+  "sign_wait": {
+   "Text": "The disclaimer and the 10,000 credit deposit, please. Both at once.",
+   "Replies": [
+    "hand_in",
+    "lost_disclaimer"
+   ]
+  },
+  "new_disclaimer": {
+   "Text": [
+    "{spawn @@Q_IT_ITEM_DISCLAIMER@@ 1}",
+    "{emote}He pulls another copy from a thick stack.{/emote}We print plenty of these."
+   ],
+   "Fail": "full"
+  },
+  "trade": {
+   "Text": [
+    "Let's have a look.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for, friend. Check your journal."
+  },
+  "signed": {
+   "Text": [
+    "{completequest @@Q_IT_SIGN@@}",
+    "All signed and paid. Welcome to Rubi-Ka Tours!"
+   ],
+   "Replies": [
+    "accept_chim",
+    "decline"
+   ]
+  },
+  "offer_chim": {
+   "Text": "Ready to start scouting?",
+   "Replies": [
+    "accept_chim",
+    "decline"
+   ]
+  },
+  "chim_given": {
+   "Text": [
+    "{givequest @@Q_IT_CHIM_WEAK@@}",
+    "First stop, a chimera hunt around 1080x360. Five Weakened Chimeras, five Chimera Crushers, then the Aberrant Chimera.",
+    "{delay 2}A word of warning: the Aberrant one can't be calmed. Don't even try."
+   ]
+  },
+  "chim_busy": {
+   "Text": "Five Weakened Chimeras, five Crushers and the Aberrant Chimera, in that order. Around 1080x360."
+  },
+  "chim_done": {
+   "Text": [
+    "{completequest @@Q_IT_CHIM_RETURN@@}",
+    "The chimera hunt is safe! The tourists will love it. Here's your pay.",
+    "{delay 2}I've got the next stop lined up already."
+   ],
+   "Replies": [
+    "accept_malah",
+    "decline"
+   ]
+  },
+  "offer_malah": {
+   "Text": "Back for the next stop?",
+   "Replies": [
+    "accept_malah",
+    "decline"
+   ]
+  },
+  "malah_given": {
+   "Text": [
+    "{givequest @@Q_IT_MALAH_DESOLATE@@}",
+    "The Lament of Malah, around 2150x750. Very moving. Also very dangerous.",
+    "{delay 2}Five Desolate Malahas, five Grieving Malahas, then the Embodiment of Sorrow."
+   ]
+  },
+  "malah_busy": {
+   "Text": "Five Desolate Malahas, five Grieving Malahas and the Embodiment of Sorrow, around 2150x750."
+  },
+  "malah_done": {
+   "Text": [
+    "{completequest @@Q_IT_MALAH_RETURN@@}",
+    "Beautiful work. Take these as well; I've no use for them, and you might.",
+    "{delay 2}Next, something a little harder."
+   ],
+   "Replies": [
+    "accept_shadows",
+    "decline"
+   ]
+  },
+  "offer_shadows": {
+   "Text": "Ready for something a little harder?",
+   "Replies": [
+    "accept_shadows",
+    "decline"
+   ]
+  },
+  "shadows_given": {
+   "Text": [
+    "{givequest @@Q_IT_SHADOWS@@}",
+    "The Smouldering Shadows, around 1000x1200. I want a Smoldering Hair Strand for the gift shop.",
+    "{delay 2}There are only three of them, and they come and go. Patience, friend."
+   ]
+  },
+  "shadows_wait": {
+   "Text": "Any luck with the Smouldering Shadows? I need one Smoldering Hair Strand.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "shadows_done": {
+   "Text": [
+    "{completequest @@Q_IT_SHADOWS@@}",
+    "{emote}He holds the strand up with tweezers. It is still warm.{/emote}",
+    "{delay 2}Perfect! The gift shop will sell copies of this for years."
+   ],
+   "Replies": [
+    "accept_vortex",
+    "decline"
+   ]
+  },
+  "offer_vortex": {
+   "Text": "The next stop is waiting. Interested?",
+   "Replies": [
+    "accept_vortex",
+    "decline"
+   ]
+  },
+  "vortex_given": {
+   "Text": [
+    "{givequest @@Q_IT_VORTEX_STRIKER@@}",
+    "The Feral Vortexoids, around 660x750. Five Strikers, five Soothers, then the Mindbreaker.",
+    "{delay 2}I've marked it on your map."
+   ]
+  },
+  "vortex_busy": {
+   "Text": "Five Strikers, five Soothers and the Mindbreaker, around 660x750."
+  },
+  "vortex_done": {
+   "Text": [
+    "{completequest @@Q_IT_VORTEX_RETURN@@}",
+    "The vortexoids are calm, which is to say dead. Excellent. Here, some light reading for the road.",
+    "{delay 2}I have another chimera job for you."
+   ],
+   "Replies": [
+    "accept_tooth",
+    "decline"
+   ]
+  },
+  "offer_tooth": {
+   "Text": "Ready for another chimera job?",
+   "Replies": [
+    "accept_tooth",
+    "decline"
+   ]
+  },
+  "tooth_given": {
+   "Text": [
+    "{givequest @@Q_IT_TOOTH@@}",
+    "Chimeras around 520x750. I need an Ember Chimera Tooth for the trophy case.",
+    "{delay 2}Not a broken one, mind. The tourists can tell."
+   ]
+  },
+  "tooth_wait": {
+   "Text": "Have you got that Ember Chimera Tooth?",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "broken_tooth": {
+   "Text": "{emote}He hands it straight back.{/emote}That's a Broken Chimera Tooth. I need an Ember Chimera Tooth."
+  },
+  "tooth_done": {
+   "Text": [
+    "{completequest @@Q_IT_TOOTH@@}",
+    "Now that's a tooth! Into the case it goes.",
+    "{delay 2}I've got buyers back home who want leather. Interested?"
+   ],
+   "Replies": [
+    "accept_hides",
+    "decline"
+   ]
+  },
+  "offer_hides": {
+   "Text": "Those leather buyers are still waiting. Interested?",
+   "Replies": [
+    "accept_hides",
+    "decline"
+   ]
+  },
+  "hides_given": {
+   "Text": [
+    "{givequest @@Q_IT_HIDES@@}",
+    "A Coal Lizard Skin and a Smoky Salamander Skin, from around the pond.",
+    "{delay 2}Bring both and there's a bonus in it for you."
+   ]
+  },
+  "hides_wait": {
+   "Text": "One Coal Lizard Skin and one Smoky Salamander Skin. Have you got them?",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "hides_done": {
+   "Text": [
+    "{completequest @@Q_IT_HIDES@@}",
+    "Lovely leather. Here's your pay, with the bonus.",
+    "{delay 2}And now, the grand finale. Are you brave enough?"
+   ],
+   "Replies": [
+    "accept_dragons",
+    "decline"
+   ]
+  },
+  "offer_dragons": {
+   "Text": "The grand finale is still waiting. Are you brave enough?",
+   "Replies": [
+    "accept_dragons",
+    "decline"
+   ]
+  },
+  "dragons_given": {
+   "Text": [
+    "{givequest @@Q_IT_XARK@@}",
+    "Two dragons. Xark lives in a volcano crater, and then there's Razor. No tour is safe while they live.",
+    "{delay 2}Kill Xark first, then Razor. Bring friends. Lots of friends."
+   ]
+  },
+  "dragon_busy": {
+   "Text": "Xark first, then Razor. They come back eventually, so if one is gone, wait for it."
+  },
+  "final": {
+   "Text": [
+    "{completequest @@Q_IT_DRAGON_RETURN@@}",
+    "{emote}He shakes your hand with both of his.{/emote}",
+    "{delay 2}Both dragons! Rubi-Ka Tours is open for business. Here's your deposit back, your pay, and something to remember us by."
+   ]
+  },
+  "all_done": {
+   "Text": "Bookings are through the roof, friend. Thanks to you."
+  },
+  "later": {
+   "Text": "Suit yourself. Rubi-Ka Tours will be here."
+  }
+ },
+ "Trades": {
+  "disclaimer": {
+   "If": [
+    "HasQuest @@Q_IT_SIGN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IT_ITEM_DISCLAIMER@@",
+     "Count": 1
+    }
+   ],
+   "Credits": 10000,
+   "Goto": "signed"
+  },
+  "hair_strand": {
+   "If": [
+    "HasQuest @@Q_IT_SHADOWS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IT_ITEM_HAIR_STRAND@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "shadows_done"
+  },
+  "ember_tooth": {
+   "If": [
+    "HasQuest @@Q_IT_TOOTH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IT_ITEM_EMBER_TOOTH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "tooth_done"
+  },
+  "broken_tooth": {
+   "If": [
+    "HasQuest @@Q_IT_TOOTH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IT_ITEM_BROKEN_TOOTH@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "broken_tooth"
+  },
+  "skins": {
+   "If": [
+    "HasQuest @@Q_IT_HIDES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IT_ITEM_COAL_LIZARD_SKIN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IT_ITEM_SMOKY_SALAMANDER_SKIN@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "hides_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

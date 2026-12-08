@@ -1,0 +1,860 @@
+{
+ "Npc": "Ergo, Nascence Guardian of Shadows",
+ "Nodes": {
+  "n0": "{emote}Suspended in mid air in front of you is this mysterious android you have heard so much about.{/emote}\n{emote}Ergo.{/emote}",
+  "n1": "\\nHail Thee my Master!\n\\nIn which way can this humble automation be of service today?",
+  "n2": "\\nShow me the Mark of the Menace I gave you and I will arrange your trial.  You are entering a new phase of your journey and I must make sure you are ready.\n\\nI don't want to send you, my Master, to a certain death.",
+  "n3": "{emote}What you see before you is some sort of large metal ball, hovering in midair. Etched in its surface is a face, ancient, classic, like the Utricarian golden age frescos.{/emote}\n{emote}Stern, lofty, almost Godly.{/emote}\n{emote}And those eyes...So intently watching you, fixing you with their gaze that the rest of the world seems to draw to a halt for a moment or two.{/emote}\n{emote}Eyes are said to be the mirrors of the soul. If that is true, this non carbonic creation possesses the Soul of the Ages.{/emote}\n{emote}But then again someone said that the countenance is the portrait of the soul and the eyes mark its intentions. If that is true, this thing definitely has some intentions, considering the way it is looking at you.{/emote}\n{emote}Buzzing around this airborne android is a group of small, ragged fellows, the mysterious Yuttos. They remind you of a group of termites attending their bloated immobile queen there where they are attending this floating chunk of metal, polishing, scrubbing, screwing screws, tightening bolts, tearing apart and putting together unrecognizable appliances small and large.{/emote}\n{emote}And then it strikes you, you have not seen a single female among the Yuttos. Perhaps there is something to this termite queen idea... At least the Yuttos move around the android as it was some sort of royalty and shoot a nervous gaze at you every now and then.{/emote}\n{emote}Suddenly you hear some faint \"clicking\" sounds from the stern looking spheroid, followed by an ever so slight vibration...And then it speaks!{/emote}\n\\nHail Thee my Master!\n\\nIn which way can this humble automation be of service today?",
+  "n4": "\\nI am Ergo.",
+  "n5": "\\nI am here to serve.",
+  "n6": "\\nYou, the Master of Light!\n{emote}Either this fellow has a loose screw somewhere, or your self image has been majorly underexposed during development...Master of Light, huh?{/emote}\n{emote}Better try another approach...{/emote}",
+  "n7": "\\nErgo am I.\n\\nWhat you see is just a terminal, a user interface for my systems that span all the lands.\n\\nI watch, maintain and serve!",
+  "n8": "\\nI watch the shadows and guard them.",
+  "n9": "\\nWhere the light flows freely, there is little danger, the beasts and people of the land defend those places vigorously.  But it is in the shadows that evil gathers and the Devourers of our existence lurk, waiting for the slightest chance to cut away yet another strand from the fibers of our world.\n\\nI am the Conserver of Light!\n\\nI am the Guardian of Shadows!",
+  "n10": "\\nThe Light, my good Master.\n{emote}As far as a metal ball can show emotion, you notice that this \"Ergo\" displays something that could by androipologists be interpreted as a comforting gesture.{/emote}\n\\nI realize that time has fogged your memory and much ancient wisdom has been lost.\n\\nI suggest a journey!\nA journey of rediscovery!",
+  "n11": "\\nI wish I could, my Master, but I am afraid you need to see more before you can quite comprehend what is involved.\n\\nYou Must Start The Journey!\n{emote}As this metallic creation emits this last phrase, you notice some squeeks and chirps coming from within the metal shell, noises that if they came from your ordinary kitchen appliance would prompt you to start thinking about shopping for a new one.{/emote}\n{emote}You watch the hoovering ball for a second.{/emote}\n{emote}But when nothing seems to be falling off Ergo at the moment, you decide that this was probably some old version of an android vocal sign of urgency.{/emote}",
+  "n12": "I am frightfully sorry Master, but could you please rephrase that?",
+  "n13": "\\n\n{emote}With a hint of theatrical bobbing in mid air, Ergo says with a trembling voice:{/emote}\n\\nI am talking about a journey through the lands of Eternal Light!\n{emote}It is obvious that this Ergo really wants you to take him up on this journey idea...{/emote}\n\\nAnd of shadows dark and creeping!\n{emote}Or is he?...{/emote}\n\\nSo, what do you say Master, are you ready to guard the shadows?",
+  "n14": "\\nOutstanding, my Master!  Let us begin!\n\\nThe journey you are embarking on is long and arduous.  You will tread paths dark and dangerous, you will meet horrors beyond imagination and you will witness sorrows that break the hearts of mortal souls.\n\\nBut don't despair and never falter, in the shadow there is hope, in your journey there is salvation and when you reach your destination, the dust of the ages will fall away and the Light Eternal will once again flow into every corner of the world!\n{emote}Right... This sounds impressive enough, but where is that bit about what I need to do?{/emote}\n\\nEven though mankind has tried in shame and sorrow to bury the memories of the past, the sins of the forefathers are branded into their legacy and have left a mark in the deepest shadows of every persons mind.\n{emote}Android philosophy...?{/emote}\n\\nGreat minds throughout history have in search of the meaning of life, the universe and time itself, on occasion reached deep enough to touch these marks, felt the contours with the tips of their mental acquisitiveness and each in his way recited the history of a paradise lost.\n{emote}This is...deep.{/emote}",
+  "n15": "\\nIt is this history that will be revealed through your efforts and new chapters written as you travel closer to the Source.  On your journey you will meet more people like you, brave souls, set on righting the wrongs of the past and unite worlds divided.\n{emote}Does he mean that you...should save the world? You have done worse career moves than that!{/emote}\nMany have gone this path before you and thousands will follow in your footsteps.  Some will prove to be your friends, other will reveal themselves as adversaries, but know that the more people you join forces with, the more possible the all but impossible will become.\n{emote}Friends...adversaries? Is he talking about the Redeemed and the Unredeemed, or is there something more to it?{/emote}\n{emote}And what was that about the \"Source\"? I need to remember to ask him about that later...{/emote}\n\\nBut you must not tarry, you may not linger!\n{emote}Right!{/emote}\n\\nTime is of importance here!\n{emote}Yes, Get On With It!!{/emote}\n\\nI will give you what you need to get to the green fields of Elysium, but first I need to ask a small favor. The atmosphere here in Nascence is not exactly ideal for some of the machinery my systems are made of and the Yuttos have informed me that what they need to better the situation is a biological lubricant, extracted from a certain type of flukeworm.\nClose to here there are several hives containing these worms. If you manage to bring me some of their oil, I will grant you the trial of passage.\n\\nExcept of course if you have the Insipid ring already.",
+  "n16": "\\nAh!\n\\nThat is excellent!\n\\nYou must forgive me, Master, but the net connection can be a bit choppy between the dimensions.\n\\nIn any case, you are welcome to help me down here with the flukeworms, but as you have the ring, you can simply walk up to the portal behind me and use the ring there to enter Elysium!",
+  "n17": "\\nAround here they can be called flukeworms, further along your journey you will encounter them as gigantic, murderous beasts.  I believe they are called Molokh's\n\\nThere are two places here in Nascence where their hives can be found, both guarded by my Yuttos friends.  Seek them out and they will be happy to help you.",
+  "n18": "\\nYuttos, yes.  Or Yuttocra as they call themselves.  Quite remarkable little mechanics, resourceful and inventive.\n\\nRemember, they are on our side, so be nice to them.\n{emote}You have no idea what Ergo is made of, but it must be some remarkable alloy, this metalface actually is smiling!{/emote}\nThe two you will be looking for are called \"Deep Breath Nine\" and \"Long Stare at Danger\", these courageous twins spend all their time containing the danger from these hives.\n\\nJust give this to either of them and they will know what to do.",
+  "n19": "\\nYou will find Long Stare At Danger in the Swamps, on the island just north of here, the one you come to before you get to the redeemed village.  The hive he is watching is in one of the bogs.\n\\nDeep Stare Nine is in the Wilds and he is much easier to find.  The hive he is guarding is above ground, an evil orange cancerous cluster of cocoons reaching far into the sky.  You can't miss it."
+ },
+ "Edges": {
+  "n0": {
+   "Greetings once more Ergo!": "n1",
+   "Take a closer look at this Ergo...": "n3"
+  },
+  "n1": {
+   "I am ready for the trial of passage": "n2"
+  },
+  "n3": {
+   "Who are you?": "n4"
+  },
+  "n4": {
+   "All right \"Ergo\"... why do you call me \"Master\"?": "n5"
+  },
+  "n5": {
+   "Serve whom?": "n6"
+  },
+  "n6": {
+   "All right, lets say that for the time being.  But tell me, what is an \"Ergo\"?": "n7"
+  },
+  "n7": {
+   "Watch what?": "n8"
+  },
+  "n8": {
+   "Guard the shadows?  Why?": "n9"
+  },
+  "n9": {
+   "What do you mean by \"Conserver of Light\"?": "n10"
+  },
+  "n10": {
+   "Tell me more about \"guarding the shadows\" please.": "n11"
+  },
+  "n11": {
+   "Journey?  Where..?   Err..?  You mean I need to?  What?": "n12",
+   "You mean the journey through the Shadowlands, right?": "n13"
+  },
+  "n12": {
+   "You mean the journey through the Shadowlands, right?": "n13"
+  },
+  "n13": {
+   "Sure, but I really liked the Eternal Light part better...  Any chance I could take care of that, rather?": "n14"
+  },
+  "n14": {
+   "This is getting interesting, better let him continue...": "n15"
+  },
+  "n15": {
+   "But I do have the Insipid ring!  I got it at one of your terminals on Rubi-Ka!": "n16"
+  },
+  "n16": {
+   "What do you mean by \"flukeworm\"?  I have never seen anything like that.": "n17"
+  },
+  "n17": {
+   "Who is the assistant, really?  An Yuttos?": "n18"
+  },
+  "n18": {
+   "Where can I find them?": "n19"
+  }
+ },
+ "Starts": {
+  "n0": 4
+ },
+ "Conversations": [
+  {
+   "Npc": "Ergo, Nascence Guardian of Shadows",
+   "NpcType": 50000,
+   "NpcInstance": 9502290,
+   "Playfield": "Jobe Research",
+   "Started": 1796043785553,
+   "LastLine": 1796043810146,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Suspended in mid air in front of you is this mysterious android you have heard so much about."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nErgo."
+    },
+    {
+     "Kind": 2,
+     "Text": "Greetings once more Ergo!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHail Thee my Master!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIn which way can this humble automation be of service today?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am ready for the trial of passage"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShow me the Mark of the Menace I gave you and I will arrange your trial.  You are entering a new phase of your journey and I must make sure you are ready.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI don't want to send you, my Master, to a certain death.\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Ergo, Nascence Guardian of Shadows",
+   "NpcType": 50000,
+   "NpcInstance": 9502290,
+   "Playfield": "Jobe Research",
+   "Started": 1796043816402,
+   "LastLine": 1796044421494,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Suspended in mid air in front of you is this mysterious android you have heard so much about."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nErgo."
+    },
+    {
+     "Kind": 2,
+     "Text": "Take a closer look at this Ergo..."
+    },
+    {
+     "Kind": 1,
+     "Text": "What you see before you is some sort of large metal ball, hovering in midair. Etched in its surface is a face, ancient, classic, like the Utricarian golden age frescos."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nStern, lofty, almost Godly."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd those eyes...So intently watching you, fixing you with their gaze that the rest of the world seems to draw to a halt for a moment or two."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nEyes are said to be the mirrors of the soul. If that is true, this non carbonic creation possesses the Soul of the Ages."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBut then again someone said that the countenance is the portrait of the soul and the eyes mark its intentions. If that is true, this thing definitely has some intentions, considering the way it is looking at you."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBuzzing around this airborne android is a group of small, ragged fellows, the mysterious Yuttos. They remind you of a group of termites attending their bloated immobile queen there where they are attending this floating chunk of metal, polishing, scrubbing, screwing screws, tightening bolts, tearing apart and putting together unrecognizable appliances small and large."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd then it strikes you, you have not seen a single female among the Yuttos. Perhaps there is something to this termite queen idea... At least the Yuttos move around the android as it was some sort of royalty and shoot a nervous gaze at you every now and then."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nSuddenly you hear some faint \"clicking\" sounds from the stern looking spheroid, followed by an ever so slight vibration...And then it speaks!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nHail Thee my Master!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIn which way can this humble automation be of service today?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am Ergo."
+    },
+    {
+     "Kind": 2,
+     "Text": "All right \"Ergo\"... why do you call me \"Master\"?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am here to serve."
+    },
+    {
+     "Kind": 2,
+     "Text": "Serve whom?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou, the Master of Light!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Either this fellow has a loose screw somewhere, or your self image has been majorly underexposed during development...Master of Light, huh?"
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBetter try another approach..."
+    },
+    {
+     "Kind": 2,
+     "Text": "All right, lets say that for the time being.  But tell me, what is an \"Ergo\"?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nErgo am I.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat you see is just a terminal, a user interface for my systems that span all the lands.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI watch, maintain and serve!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Watch what?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI watch the shadows and guard them."
+    },
+    {
+     "Kind": 2,
+     "Text": "Guard the shadows?  Why?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhere the light flows freely, there is little danger, the beasts and people of the land defend those places vigorously.  But it is in the shadows that evil gathers and the Devourers of our existence lurk, waiting for the slightest chance to cut away yet another strand from the fibers of our world.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am the Conserver of Light!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am the Guardian of Shadows!"
+    },
+    {
+     "Kind": 2,
+     "Text": "What do you mean by \"Conserver of Light\"?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe Light, my good Master.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "As far as a metal ball can show emotion, you notice that this \"Ergo\" displays something that could by androipologists be interpreted as a comforting gesture."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI realize that time has fogged your memory and much ancient wisdom has been lost.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI suggest a journey!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "  A journey of rediscovery!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Tell me more about \"guarding the shadows\" please."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI wish I could, my Master, but I am afraid you need to see more before you can quite comprehend what is involved.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou Must Start The Journey!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "As this metallic creation emits this last phrase, you notice some squeeks and chirps coming from within the metal shell, noises that if they came from your ordinary kitchen appliance would prompt you to start thinking about shopping for a new one."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nYou watch the hoovering ball for a second."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBut when nothing seems to be falling off Ergo at the moment, you decide that this was probably some old version of an android vocal sign of urgency."
+    },
+    {
+     "Kind": 2,
+     "Text": "Journey?  Where..?   Err..?  You mean I need to?  What?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I am frightfully sorry Master, but could you please rephrase that?"
+    },
+    {
+     "Kind": 2,
+     "Text": "You mean the journey through the Shadowlands, right?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "With a hint of theatrical bobbing in mid air, Ergo says with a trembling voice:"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI am talking about a journey through the lands of Eternal Light!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "It is obvious that this Ergo really wants you to take him up on this journey idea..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nAnd of shadows dark and creeping!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Or is he?..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nSo, what do you say Master, are you ready to guard the shadows?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure, but I really liked the Eternal Light part better...  Any chance I could take care of that, rather?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOutstanding, my Master!  Let us begin!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe journey you are embarking on is long and arduous.  You will tread paths dark and dangerous, you will meet horrors beyond imagination and you will witness sorrows that break the hearts of mortal souls.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut don't despair and never falter, in the shadow there is hope, in your journey there is salvation and when you reach your destination, the dust of the ages will fall away and the Light Eternal will once again flow into every corner of the world!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Right... This sounds impressive enough, but where is that bit about what I need to do?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nEven though mankind has tried in shame and sorrow to bury the memories of the past, the sins of the forefathers are branded into their legacy and have left a mark in the deepest shadows of every persons mind.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Android philosophy...?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nGreat minds throughout history have in search of the meaning of life, the universe and time itself, on occasion reached deep enough to touch these marks, felt the contours with the tips of their mental acquisitiveness and each in his way recited the history of a paradise lost.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "This is...deep."
+    },
+    {
+     "Kind": 2,
+     "Text": "This is getting interesting, better let him continue..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt is this history that will be revealed through your efforts and new chapters written as you travel closer to the Source.  On your journey you will meet more people like you, brave souls, set on righting the wrongs of the past and unite worlds divided.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Does he mean that you...should save the world? You have done worse career moves than that!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nMany have gone this path before you and thousands will follow in your footsteps.  Some will prove to be your friends, other will reveal themselves as adversaries, but know that the more people you join forces with, the more possible the all but impossible will become.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Friends...adversaries? Is he talking about the Redeemed and the Unredeemed, or is there something more to it?"
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd what was that about the \"Source\"? I need to remember to ask him about that later..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nBut you must not tarry, you may not linger!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Right!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nTime is of importance here!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Yes, Get On With It!!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI will give you what you need to get to the green fields of Elysium, but first I need to ask a small favor. The atmosphere here in Nascence is not exactly ideal for some of the machinery my systems are made of and the Yuttos have informed me that what they need to better the situation is a biological lubricant, extracted from a certain type of flukeworm.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Close to here there are several hives containing these worms. If you manage to bring me some of their oil, I will grant you the trial of passage.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nExcept of course if you have the Insipid ring already."
+    },
+    {
+     "Kind": 2,
+     "Text": "But I do have the Insipid ring!  I got it at one of your terminals on Rubi-Ka!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAh!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThat is excellent!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou must forgive me, Master, but the net connection can be a bit choppy between the dimensions.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIn any case, you are welcome to help me down here with the flukeworms, but as you have the ring, you can simply walk up to the portal behind me and use the ring there to enter Elysium!"
+    },
+    {
+     "Kind": 2,
+     "Text": "What do you mean by \"flukeworm\"?  I have never seen anything like that."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAround here they can be called flukeworms, further along your journey you will encounter them as gigantic, murderous beasts.  I believe they are called Molokh's\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThere are two places here in Nascence where their hives can be found, both guarded by my Yuttos friends.  Seek them out and they will be happy to help you."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who is the assistant, really?  An Yuttos?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYuttos, yes.  Or Yuttocra as they call themselves.  Quite remarkable little mechanics, resourceful and inventive.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nRemember, they are on our side, so be nice to them.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You have no idea what Ergo is made of, but it must be some remarkable alloy, this metalface actually is smiling!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThe two you will be looking for are called \"Deep Breath Nine\" and \"Long Stare at Danger\", these courageous twins spend all their time containing the danger from these hives.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nJust give this to either of them and they will know what to do."
+    },
+    {
+     "Kind": 2,
+     "Text": "Where can I find them?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou will find Long Stare At Danger in the Swamps, on the island just north of here, the one you come to before you get to the redeemed village.  The hive he is watching is in one of the bogs.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nDeep Stare Nine is in the Wilds and he is much easier to find.  The hive he is guarding is above ground, an evil orange cancerous cluster of cocoons reaching far into the sky.  You can't miss it. "
+    }
+   ]
+  },
+  {
+   "Npc": "Ergo, Nascence Guardian of Shadows",
+   "NpcType": 50000,
+   "NpcInstance": 9502290,
+   "Playfield": "Jobe Research",
+   "Started": 1796044452744,
+   "LastLine": 1796045053119,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Suspended in mid air in front of you is this mysterious android you have heard so much about."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nErgo."
+    },
+    {
+     "Kind": 2,
+     "Text": "Take a closer look at this Ergo..."
+    },
+    {
+     "Kind": 1,
+     "Text": "What you see before you is some sort of large metal ball, hovering in midair. Etched in its surface is a face, ancient, classic, like the Utricarian golden age frescos."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nStern, lofty, almost Godly."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd those eyes...So intently watching you, fixing you with their gaze that the rest of the world seems to draw to a halt for a moment or two."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nEyes are said to be the mirrors of the soul. If that is true, this non carbonic creation possesses the Soul of the Ages."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBut then again someone said that the countenance is the portrait of the soul and the eyes mark its intentions. If that is true, this thing definitely has some intentions, considering the way it is looking at you."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBuzzing around this airborne android is a group of small, ragged fellows, the mysterious Yuttos. They remind you of a group of termites attending their bloated immobile queen there where they are attending this floating chunk of metal, polishing, scrubbing, screwing screws, tightening bolts, tearing apart and putting together unrecognizable appliances small and large."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd then it strikes you, you have not seen a single female among the Yuttos. Perhaps there is something to this termite queen idea... At least the Yuttos move around the android as it was some sort of royalty and shoot a nervous gaze at you every now and then."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nSuddenly you hear some faint \"clicking\" sounds from the stern looking spheroid, followed by an ever so slight vibration...And then it speaks!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nHail Thee my Master!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIn which way can this humble automation be of service today?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am Ergo."
+    },
+    {
+     "Kind": 2,
+     "Text": "All right \"Ergo\"... why do you call me \"Master\"?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am here to serve."
+    },
+    {
+     "Kind": 2,
+     "Text": "Serve whom?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou, the Master of Light!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Either this fellow has a loose screw somewhere, or your self image has been majorly underexposed during development...Master of Light, huh?"
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBetter try another approach..."
+    },
+    {
+     "Kind": 2,
+     "Text": "All right, lets say that for the time being.  But tell me, what is an \"Ergo\"?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nErgo am I.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat you see is just a terminal, a user interface for my systems that span all the lands.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI watch, maintain and serve!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Watch what?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI watch the shadows and guard them."
+    },
+    {
+     "Kind": 2,
+     "Text": "Guard the shadows?  Why?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhere the light flows freely, there is little danger, the beasts and people of the land defend those places vigorously.  But it is in the shadows that evil gathers and the Devourers of our existence lurk, waiting for the slightest chance to cut away yet another strand from the fibers of our world.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am the Conserver of Light!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am the Guardian of Shadows!"
+    },
+    {
+     "Kind": 2,
+     "Text": "What do you mean by \"Conserver of Light\"?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe Light, my good Master.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "As far as a metal ball can show emotion, you notice that this \"Ergo\" displays something that could by androipologists be interpreted as a comforting gesture."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI realize that time has fogged your memory and much ancient wisdom has been lost.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI suggest a journey!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "  A journey of rediscovery!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Tell me more about \"guarding the shadows\" please."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI wish I could, my Master, but I am afraid you need to see more before you can quite comprehend what is involved.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou Must Start The Journey!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "As this metallic creation emits this last phrase, you notice some squeeks and chirps coming from within the metal shell, noises that if they came from your ordinary kitchen appliance would prompt you to start thinking about shopping for a new one."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nYou watch the hoovering ball for a second."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nBut when nothing seems to be falling off Ergo at the moment, you decide that this was probably some old version of an android vocal sign of urgency."
+    },
+    {
+     "Kind": 2,
+     "Text": "You mean the journey through the Shadowlands, right?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "With a hint of theatrical bobbing in mid air, Ergo says with a trembling voice:"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI am talking about a journey through the lands of Eternal Light!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "It is obvious that this Ergo really wants you to take him up on this journey idea..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nAnd of shadows dark and creeping!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Or is he?..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nSo, what do you say Master, are you ready to guard the shadows?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure, but I really liked the Eternal Light part better...  Any chance I could take care of that, rather?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOutstanding, my Master!  Let us begin!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe journey you are embarking on is long and arduous.  You will tread paths dark and dangerous, you will meet horrors beyond imagination and you will witness sorrows that break the hearts of mortal souls.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut don't despair and never falter, in the shadow there is hope, in your journey there is salvation and when you reach your destination, the dust of the ages will fall away and the Light Eternal will once again flow into every corner of the world!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Right... This sounds impressive enough, but where is that bit about what I need to do?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nEven though mankind has tried in shame and sorrow to bury the memories of the past, the sins of the forefathers are branded into their legacy and have left a mark in the deepest shadows of every persons mind.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Android philosophy...?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nGreat minds throughout history have in search of the meaning of life, the universe and time itself, on occasion reached deep enough to touch these marks, felt the contours with the tips of their mental acquisitiveness and each in his way recited the history of a paradise lost.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "This is...deep."
+    },
+    {
+     "Kind": 2,
+     "Text": "This is getting interesting, better let him continue..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt is this history that will be revealed through your efforts and new chapters written as you travel closer to the Source.  On your journey you will meet more people like you, brave souls, set on righting the wrongs of the past and unite worlds divided.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Does he mean that you...should save the world? You have done worse career moves than that!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nMany have gone this path before you and thousands will follow in your footsteps.  Some will prove to be your friends, other will reveal themselves as adversaries, but know that the more people you join forces with, the more possible the all but impossible will become.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Friends...adversaries? Is he talking about the Redeemed and the Unredeemed, or is there something more to it?"
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd what was that about the \"Source\"? I need to remember to ask him about that later..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nBut you must not tarry, you may not linger!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Right!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nTime is of importance here!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Yes, Get On With It!!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI will give you what you need to get to the green fields of Elysium, but first I need to ask a small favor. The atmosphere here in Nascence is not exactly ideal for some of the machinery my systems are made of and the Yuttos have informed me that what they need to better the situation is a biological lubricant, extracted from a certain type of flukeworm.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Close to here there are several hives containing these worms. If you manage to bring me some of their oil, I will grant you the trial of passage.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nExcept of course if you have the Insipid ring already."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Ergo, Nascence Guardian of Shadows",
+   "NpcType": 50000,
+   "NpcInstance": 9502290,
+   "Playfield": "Jobe Research",
+   "Started": 1796045056185,
+   "LastLine": 1796045398807,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Suspended in mid air in front of you is this mysterious android you have heard so much about."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nErgo."
+    },
+    {
+     "Kind": 2,
+     "Text": "Greetings once more Ergo!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nHail Thee my Master!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIn which way can this humble automation be of service today?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am ready for the trial of passage"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShow me the Mark of the Menace I gave you and I will arrange your trial.  You are entering a new phase of your journey and I must make sure you are ready.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI don't want to send you, my Master, to a certain death.\n"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

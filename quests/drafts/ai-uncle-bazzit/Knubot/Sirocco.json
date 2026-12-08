@@ -1,0 +1,139 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_SIROCCO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Say": "who"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "told": {
+   "Text": "Ofoz told me to come.",
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Goto": "what"
+  },
+  "learn": {
+   "Text": "I want to learn about this analyzer.",
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Goto": "test"
+  },
+  "a_organised": {
+   "Text": "The Smokers Lounge is organised. We look after our own.",
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Goto": "trusted"
+  },
+  "a_party": {
+   "Text": "The Smokers Lounge? It's a party.",
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Goto": "wrong"
+  },
+  "a_money": {
+   "Text": "I'm in it for the money.",
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Goto": "wrong"
+  },
+  "decline": {
+   "Text": "Never mind.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}A thin man in the shadows.{/emote}Wrong alley, friend."
+  },
+  "later": {
+   "Text": "Then go."
+  },
+  "who": {
+   "Text": [
+    "{emote}Sirocco eyes your club card.{/emote}A member. Who sent you?"
+   ],
+   "Replies": [
+    "told",
+    "decline"
+   ]
+  },
+  "what": {
+   "Text": "Ofoz. Hm. What do you want?",
+   "Replies": [
+    "learn",
+    "decline"
+   ]
+  },
+  "test": {
+   "Text": "First tell me what the Smokers Lounge is to you.",
+   "Replies": [
+    "a_party",
+    "a_organised",
+    "a_money"
+   ]
+  },
+  "wrong": {
+   "Text": "{emote}Sirocco turns away.{/emote}Wrong answer. Come back when you understand."
+  },
+  "trusted": {
+   "Text": [
+    "Good answer. Show me the card and the analyzer.",
+    "{opentrade}"
+   ]
+  },
+  "told_all": {
+   "Text": [
+    "{completequest @@Q_UBZ_SIROCCO@@}",
+    "{emote}Sirocco hands both back.{/emote}",
+    "{delay 2}Dr. Krank. He studied the first crash site. Central Artery Valley, last I heard.",
+    "{delay 2}The aliens came long before the invasion, you know. There was an autopsy. Some people never forgot it.",
+    "{delay 2}Tell Bazzit. He'll want to know."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ },
+ "Trades": {
+  "card": {
+   "If": [
+    "HasQuest @@Q_UBZ_SIROCCO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_HACKER_CLUB_CARD@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_UBZ_ITEM_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "told_all"
+  }
+ },
+ "TradeRefused": "refused"
+}

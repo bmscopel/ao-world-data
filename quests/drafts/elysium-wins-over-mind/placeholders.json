@@ -1,0 +1,138 @@
+{
+ "@@Q_WOM_BT_HARVEST_1@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_BT_HARVEST_2@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_BT_HARVEST_3@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_BT_HARVEST_4@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_BT_HARVEST_5@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_BT_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_NECK@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REQUEST@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REDHAT_1@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REDHAT_2@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REDHAT_3@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REDHAT_4@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REDHAT_5@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_REDHAT_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_SPORES@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_SM_MIXTURE@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_LOOT_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_LOOT_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_CHIEF_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_CHIEF_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_REWARD_BLUETOOTH@@": {
+  "kind": "reward",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_REWARD_SLEEPING@@": {
+  "kind": "reward",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_REWARD_CHIEFTAIN@@": {
+  "kind": "reward",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_MOB_MORTIIG@@": {
+  "kind": "mob",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_MOB_MORTIIG_CHIEFTAIN@@": {
+  "kind": "mob",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_BAG@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_BLUETOOTH_SAMPLE@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_BLUETOOTH_STATEL@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_REDHAT_SAMPLE@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_REDHAT_STATEL@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_REQUEST@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_SPORES@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_MIXTURE@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ },
+ "@@Q_WOM_ITEM_DIAMOND@@": {
+  "kind": "item",
+  "quest": "elysium-wins-over-mind"
+ }
+}

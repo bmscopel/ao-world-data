@@ -1,0 +1,579 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_PARSER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_XAN_PARSER@@"
+   ],
+   "Say": "xan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_TRACE_RET@@"
+   ],
+   "Say": "trace_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_TALK_PARSER@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CURATOR_RET@@"
+   ],
+   "Say": "curator_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_TRACE_1@@,@@Q_LAR_TRACE_2@@,@@Q_LAR_TRACE_3@@,@@Q_LAR_TRACE_4@@"
+   ],
+   "Say": "trace_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_GENOME_CHA@@,@@Q_LAR_GENOME_MIX1@@,@@Q_LAR_GENOME_RIMAH@@,@@Q_LAR_GENOME_MIX2@@,@@Q_LAR_GENOME_XOCH@@,@@Q_LAR_GENOME_MIX3@@,@@Q_LAR_GENOME_ILARI@@,@@Q_LAR_GENOME_MIX4@@"
+   ],
+   "Say": "genome_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_GENOME_RET@@"
+   ],
+   "Say": "genome_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_DELIVER_NESS@@"
+   ],
+   "Say": "deliver_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_DELIVER_RET@@"
+   ],
+   "Say": "deliver_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CURATOR@@"
+   ],
+   "Say": "ruin_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_DELIVER_RET@@ done",
+    "!quest @@Q_LAR_CURATOR@@ done"
+   ],
+   "Say": "ruin_offer"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_PROVE_1@@,@@Q_LAR_PROVE_2@@,@@Q_LAR_PROVE_3@@"
+   ],
+   "Say": "prove_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_PROVE_RET@@"
+   ],
+   "Say": "prove_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_CLUE_ARENAE@@,@@Q_LAR_CLUE_COLLECTOR@@,@@Q_LAR_CLUE_ASSEMBLER@@,@@Q_LAR_CLUE_VICAR@@,@@Q_LAR_CLUE_SUPERVISOR@@"
+   ],
+   "Say": "clue_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CLUE_RET@@"
+   ],
+   "Say": "clue_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_GO_MASOUD@@,@@Q_LAR_ARCH_FIND@@,@@Q_LAR_FK_SIGNET@@,@@Q_LAR_FK_OSTRACON@@,@@Q_LAR_FK_ARROWHEAD@@,@@Q_LAR_ARCH_REPORT@@"
+   ],
+   "Say": "masoud"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_CLUE_RET@@ done"
+   ],
+   "Say": "lindsay"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_mixer": {
+   "Text": "Here it is.",
+   "Goto": "show_trade"
+  },
+  "show_samples": {
+   "Text": "Here they are.",
+   "Goto": "show_trade"
+  },
+  "go_ruin": {
+   "Text": "I'll go.",
+   "If": [
+    "!HasQuest @@Q_LAR_CURATOR@@",
+    "!quest @@Q_LAR_CURATOR@@ done"
+   ],
+   "Goto": "go_ruin"
+  },
+  "later": {
+   "Text": "Later.",
+   "Goto": "close"
+  },
+  "ruin_again": {
+   "Text": "The way in closed on me.",
+   "If": [
+    "HasQuest @@Q_LAR_CURATOR@@",
+    "!HasQuest @@Q_LAR_RUIN@@"
+   ],
+   "Goto": "ruin_again"
+  },
+  "show_runes": {
+   "Text": "Here are the runes.",
+   "Goto": "show_trade"
+  },
+  "show_scanner": {
+   "Text": "Here is the scanner.",
+   "Goto": "show_trade"
+  },
+  "lost_magnifier": {
+   "Text": "I lost the Magnifying Glass.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_TRACE_1@@,@@Q_LAR_TRACE_2@@,@@Q_LAR_TRACE_3@@,@@Q_LAR_TRACE_4@@",
+    "!has @@ITEM_LAR_MAGNIFIER@@"
+   ],
+   "Goto": "lost_magnifier_give"
+  },
+  "lost_mixer": {
+   "Text": "I lost the Epithelium Biopsy Mixer.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_GENOME_CHA@@,@@Q_LAR_GENOME_MIX1@@",
+    "!has @@ITEM_LAR_MIXER@@"
+   ],
+   "Goto": "lost_mixer_give"
+  },
+  "lost_mixer_1": {
+   "Text": "I lost the Epithelium Biopsy Mixer (1).",
+   "If": [
+    "HasAnyQuest @@Q_LAR_GENOME_RIMAH@@,@@Q_LAR_GENOME_MIX2@@",
+    "!has @@ITEM_LAR_MIXER_1@@"
+   ],
+   "Goto": "lost_mixer_1_give"
+  },
+  "lost_mixer_2": {
+   "Text": "I lost the Epithelium Biopsy Mixer (2).",
+   "If": [
+    "HasAnyQuest @@Q_LAR_GENOME_XOCH@@,@@Q_LAR_GENOME_MIX3@@",
+    "!has @@ITEM_LAR_MIXER_2@@"
+   ],
+   "Goto": "lost_mixer_2_give"
+  },
+  "lost_mixer_3": {
+   "Text": "I lost the Epithelium Biopsy Mixer (3).",
+   "If": [
+    "HasAnyQuest @@Q_LAR_GENOME_ILARI@@,@@Q_LAR_GENOME_MIX4@@",
+    "!has @@ITEM_LAR_MIXER_3@@"
+   ],
+   "Goto": "lost_mixer_3_give"
+  },
+  "lost_sample": {
+   "Text": "I lost the Epithelium Tissue Sample.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_GENOME_MIX1@@,@@Q_LAR_GENOME_MIX2@@,@@Q_LAR_GENOME_MIX3@@,@@Q_LAR_GENOME_MIX4@@",
+    "!has @@ITEM_LAR_SAMPLE@@"
+   ],
+   "Goto": "lost_sample_give"
+  },
+  "lost_mixer_full": {
+   "Text": "I lost the Full Epithelium Biopsy Mixer.",
+   "If": [
+    "HasQuest @@Q_LAR_GENOME_RET@@",
+    "!has @@ITEM_LAR_MIXER_FULL@@"
+   ],
+   "Goto": "lost_mixer_full_give"
+  },
+  "lost_rune_indigo": {
+   "Text": "I lost the Indigo Rune.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_PROVE_2@@,@@Q_LAR_PROVE_3@@,@@Q_LAR_PROVE_RET@@",
+    "!has @@ITEM_LAR_RUNE_INDIGO@@"
+   ],
+   "Goto": "lost_rune_indigo_give"
+  },
+  "lost_rune_carmine": {
+   "Text": "I lost the Carmine Rune.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_PROVE_3@@,@@Q_LAR_PROVE_RET@@",
+    "!has @@ITEM_LAR_RUNE_CARMINE@@"
+   ],
+   "Goto": "lost_rune_carmine_give"
+  },
+  "lost_rune_viridian": {
+   "Text": "I lost the Viridian rune.",
+   "If": [
+    "HasQuest @@Q_LAR_PROVE_RET@@",
+    "!has @@ITEM_LAR_RUNE_VIRIDIAN@@"
+   ],
+   "Goto": "lost_rune_viridian_give"
+  },
+  "lost_scanner": {
+   "Text": "I lost the Kyr'Ozch Particle Scanner.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_CLUE_ARENAE@@,@@Q_LAR_CLUE_COLLECTOR@@,@@Q_LAR_CLUE_ASSEMBLER@@,@@Q_LAR_CLUE_VICAR@@,@@Q_LAR_CLUE_SUPERVISOR@@,@@Q_LAR_CLUE_RET@@",
+    "!has @@ITEM_LAR_SCANNER@@"
+   ],
+   "Goto": "lost_scanner_give"
+  },
+  "lost_menu": {
+   "Text": "I lost something you gave me.",
+   "Goto": "lost_menu"
+  },
+  "never_mind": {
+   "Text": "Never mind.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "xan": {
+   "Text": [
+    "{completequest @@Q_LAR_XAN_PARSER@@}",
+    "Ryker sent you? Wonderful. Everyone here argues about aliens; I am interested in who built the ruins.",
+    "{delay 2}Take my Magnifying Glass to the four great ruins, in order, and use it by each entrance. Tell me what you see."
+   ],
+   "Fail": "fail"
+  },
+  "trace_busy": {
+   "Text": "Four ruins, in order. Use the glass close to the wall.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "trace_done": {
+   "Text": [
+    "{completequest @@Q_LAR_TRACE_RET@@}",
+    "Just as I hoped. The carvings match the Xan.",
+    "{delay 2}Now evidence. Four brittle aliens, Cha, Rimah, Xoch and Ilari, carry tissue I must compare. Use this biopsy mixer on each, and combine every sample with the mixer before you take the next. Each sampling will draw a few of their friends."
+   ],
+   "Fail": "fail"
+  },
+  "genome_busy": {
+   "Text": "Cha, Rimah, Xoch, Ilari. Combine each sample before you take the next.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "genome_ready": {
+   "Text": "The mixer is full? Trade it to me.",
+   "Replies": [
+    "show_mixer"
+   ]
+  },
+  "show_trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "mixer_take": {
+   "Text": [
+    "{take @@ITEM_LAR_MIXER_FULL@@ 1}",
+    "{completequest @@Q_LAR_GENOME_RET@@}",
+    "Remarkable. Their tissue carries a Xan signature.",
+    "{delay 2}I need my colleague Professor Raji Masoud on this. He is just over there."
+   ],
+   "Fail": "fail"
+  },
+  "talk": {
+   "Text": [
+    "{completequest @@Q_LAR_TALK_PARSER@@}",
+    "Ness has been out there for days without food, the stubborn man. Bring him this backpack."
+   ],
+   "Fail": "fail"
+  },
+  "deliver_busy": {
+   "Text": "The backpack goes to Dr. Ness, up the stone ramp.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "deliver_ready": {
+   "Text": "His samples? Trade them to me.",
+   "Replies": [
+    "show_samples"
+   ]
+  },
+  "samples_take": {
+   "Text": [
+    "{take @@ITEM_LAR_SAMPLES@@ 1}",
+    "{completequest @@Q_LAR_DELIVER_RET@@}",
+    "Sealed properly, for once.",
+    "{delay 2}Ness found a well-preserved ruin with a hollow core and wants it examined. I want it too."
+   ],
+   "Fail": "fail"
+  },
+  "ruin_offer": {
+   "Text": "The ruin with the hollow core, at the spot on your map. Will you go inside?",
+   "Replies": [
+    "go_ruin",
+    "later"
+   ]
+  },
+  "go_ruin": {
+   "Text": [
+    "{givequest @@Q_LAR_CURATOR@@}",
+    "{givequest @@Q_LAR_RUIN@@}",
+    "Walk to the door. If you bring friends, you will all end up in the same place. Something guards the centre; I would like it not to guard it any more."
+   ],
+   "Fail": "fail"
+  },
+  "ruin_busy": {
+   "Text": "Something guards the centre of the ruin.",
+   "Replies": [
+    "ruin_again"
+   ]
+  },
+  "ruin_again": {
+   "Text": [
+    "{givequest @@Q_LAR_RUIN@@}",
+    "Then try the door again."
+   ],
+   "Fail": "fail"
+  },
+  "curator_done": {
+   "Text": [
+    "{completequest @@Q_LAR_CURATOR_RET@@}",
+    "A Curator. Keeping what, I wonder.",
+    "{delay 2}The Collectors outside carry runes. Kill three of them and bring me what they drop."
+   ],
+   "Fail": "fail"
+  },
+  "prove_busy": {
+   "Text": "Three Collectors, three runes.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "prove_ready": {
+   "Text": "Indigo, Carmine, Viridian? Trade them to me.",
+   "Replies": [
+    "show_runes",
+    "lost_menu"
+   ]
+  },
+  "runes_take": {
+   "Text": [
+    "{take @@ITEM_LAR_RUNE_INDIGO@@ 1}",
+    "{take @@ITEM_LAR_RUNE_CARMINE@@ 1}",
+    "{take @@ITEM_LAR_RUNE_VIRIDIAN@@ 1}",
+    "{completequest @@Q_LAR_PROVE_RET@@}",
+    "The connection is real.",
+    "{delay 2}One last clue. This Kyr'Ozch Particle Scanner reads what they carry. Scan the Arenae, Collector, Assembler and Vicar Leaders."
+   ],
+   "Fail": "fail"
+  },
+  "clue_busy": {
+   "Text": "Arenae, Collector, Assembler, Vicar. Target each leader and use the scanner.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "clue_ready": {
+   "Text": "Done? Give me back the scanner.",
+   "Replies": [
+    "show_scanner"
+   ]
+  },
+  "scanner_take": {
+   "Text": [
+    "{take @@ITEM_LAR_SCANNER@@ 1}",
+    "{completequest @@Q_LAR_CLUE_RET@@}",
+    "A Supervisor came out of hiding? Then the aliens are guarding something of the Xan, not their own.",
+    "{delay 2}The Xan were here long before us, and they are not quite gone. Speak to Lindsay Wriste nearby. She will not sit still, and she has a problem I cannot solve."
+   ],
+   "Fail": "fail"
+  },
+  "masoud": {
+   "Text": "Professor Masoud and Dr. Ness first. Then come back to me."
+  },
+  "lindsay": {
+   "Text": "Lindsay Wriste is just over there."
+  },
+  "hello": {
+   "Text": "Ah, a visitor. Unless Ryker sent you, I am rather busy."
+  },
+  "lost_magnifier_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MAGNIFIER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_mixer_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MIXER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_mixer_1_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MIXER_1@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_mixer_2_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MIXER_2@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_mixer_3_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MIXER_3@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_sample_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SAMPLE@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_mixer_full_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MIXER_FULL@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_rune_indigo_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_RUNE_INDIGO@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_rune_carmine_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_RUNE_CARMINE@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_rune_viridian_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_RUNE_VIRIDIAN@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_scanner_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SCANNER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_menu": {
+   "Text": "What is missing?",
+   "Replies": [
+    "lost_magnifier",
+    "lost_mixer",
+    "lost_mixer_1",
+    "lost_mixer_2",
+    "lost_mixer_3",
+    "lost_sample",
+    "lost_mixer_full",
+    "lost_rune_indigo",
+    "lost_rune_carmine",
+    "lost_rune_viridian",
+    "lost_scanner",
+    "never_mind"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "mixer": {
+   "If": [
+    "HasQuest @@Q_LAR_GENOME_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_MIXER_FULL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "mixer_take"
+  },
+  "samples": {
+   "If": [
+    "HasQuest @@Q_LAR_DELIVER_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_SAMPLES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "samples_take"
+  },
+  "runes": {
+   "If": [
+    "HasQuest @@Q_LAR_PROVE_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_RUNE_INDIGO@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_LAR_RUNE_CARMINE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_LAR_RUNE_VIRIDIAN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "runes_take"
+  },
+  "scanner": {
+   "If": [
+    "HasQuest @@Q_LAR_CLUE_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_SCANNER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "scanner_take"
+  }
+ },
+ "TradeRefused": "refused"
+}

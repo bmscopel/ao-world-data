@@ -1,0 +1,82 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-tower-hostile",
+ "Params": {
+  "Aoe": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_SECURITY_DRONE@@",
+      "Count": 3,
+      "Radius": 8,
+      "LevelPercent": 80,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    30000,
+    40000
+   ],
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Say": {
+      "Text": "PURGE IN THREE",
+      "Type": "Shout"
+     }
+    },
+    {
+     "Wait": 1000
+    },
+    {
+     "Say": {
+      "Text": "TWO",
+      "Type": "Shout"
+     }
+    },
+    {
+     "Wait": 1000
+    },
+    {
+     "Say": {
+      "Text": "ONE",
+      "Type": "Shout"
+     }
+    },
+    {
+     "Wait": 1000
+    },
+    {
+     "CastNano": {
+      "Nano": "$Aoe",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_MOB_TOWER_HOSTILE@@",
+   "Args": {
+    "Aoe": "@@Q_DB_NANO_TOWER_AOE@@"
+   }
+  }
+ ]
+}

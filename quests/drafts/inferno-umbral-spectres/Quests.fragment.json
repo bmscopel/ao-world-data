@@ -1,0 +1,50 @@
+[
+ {
+  "Hash": "@@Q_UMB_SPECTRES@@",
+  "Name": "Xan Reliquary: if the Guardians fall",
+  "Title": "Survive what answers a broken ritual",
+  "Description": "Survive what answers a broken ritual<BR><BR>If every Guardian Spirit dies, the ritual breaks and something else answers it from the back of the temple. Kill five of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_UMB_MOB_UMBRAL_SPECTRE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_UMB_PHANTASM@@",
+  "Reward": null,
+  "ExpiresAfterHours": 3
+ },
+ {
+  "Hash": "@@Q_UMB_PHANTASM@@",
+  "Name": "Xan Reliquary: the Umbral Phantasm",
+  "Title": "Kill the Umbral Phantasm",
+  "Description": "Kill the Umbral Phantasm<BR><BR>The Umbral Phantasm leads the Spectres. She weakens everyone near her. Kill her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_UMB_MOB_UMBRAL_PHANTASM@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_UMB_R_WRAPS@@"
+  },
+  "ExpiresAfterHours": 3
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "Hash": "@@Q_LEO_PETER@@",
+  "Name": "Leona's Quest",
+  "Title": "Find Rotten Peter",
+  "Description": "Find Rotten Peter<BR><BR>Leona, the little girl at the Bronto Burger stand by Newland Lake, says Rotten Peter took her doll. Find him and get it back.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LEO_MOB_PETER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LEO_DOLL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LEO_DOLL@@",
+  "Name": "Leona's Quest",
+  "Title": "Bring Leona her doll",
+  "Description": "Bring Leona her doll<BR><BR>Rotten Peter is dead and you have Leona's Doll. Take it back to her at the Bronto Burger stand by Newland Lake (Newland 1080x445).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LEO_NPC_LEONA@@",
+   "SpecItem": "@@Q_LEO_ITEM_DOLL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_LEO_R_LANTERN@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 254461,
+    "Name": "Leona's Doll",
+    "Quality": 1
+   }
+  ]
+ }
+]

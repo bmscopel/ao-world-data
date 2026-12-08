@@ -1,0 +1,81 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_SALVAGE@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "leech": {
+   "Text": "Take us to the Control Leech.",
+   "Goto": "leech"
+  },
+  "maid": {
+   "Text": "Take us to the Kyr'Ozch Maid.",
+   "Goto": "maid"
+  },
+  "tower": {
+   "Text": "Take us to the Defense Drone Tower.",
+   "Goto": "tower"
+  },
+  "rufus": {
+   "Text": "Where are they holding Commander Rufus?",
+   "If": [
+    "HasQuest @@Q_AI07_RUFUS@@"
+   ],
+   "Goto": "rufus"
+  },
+  "leave": {
+   "Text": "We will look around.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A Unicorn trooper crouches behind a slab of broken hull.{/emote}",
+    "{delay 1}Hatch is sealed now. It is just us and them. Where do you want to go?"
+   ],
+   "Replies": [
+    "leech",
+    "maid",
+    "tower",
+    "rufus",
+    "leave"
+   ]
+  },
+  "leech": {
+   "Text": [
+    "{npcevent 1}",
+    "East end. It gets into your head. Do not all stand where it can see you."
+   ],
+   "Fail": "done_already"
+  },
+  "maid": {
+   "Text": [
+    "{npcevent 2}",
+    "The middle. Whatever you do, do not kill the big guards she calls. Calm them or tie them down."
+   ],
+   "Fail": "done_already"
+  },
+  "tower": {
+   "Text": [
+    "{npcevent 3}",
+    "West end. When it lights up, everyone on this ship sits down. Everyone."
+   ],
+   "Fail": "done_already"
+  },
+  "rufus": {
+   "Text": [
+    "{npcevent 4}",
+    "Prison block. Two guards with him. Get him talking and he will walk out on his own."
+   ],
+   "Fail": "done_already"
+  },
+  "done_already": {
+   "Text": "We have been there already. Nothing more comes out of that part of the ship."
+  }
+ }
+}

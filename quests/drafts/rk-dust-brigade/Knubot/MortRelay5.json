@@ -1,0 +1,66 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_RELAY_5@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_CHECK_5@@"
+   ],
+   "Say": "check"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_GAMMA@@"
+   ],
+   "Say": "gamma_wait"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "call": {
+   "Text": "Trip the alarm again.",
+   "If": [
+    "HasQuest @@Q_DB_GAMMA@@"
+   ],
+   "Goto": "call"
+  }
+ },
+ "Lines": {
+  "check": {
+   "Text": [
+    "{completequest @@Q_DB_CHECK_5@@}",
+    "{npcevent 1}",
+    "{emote}The relay logs your visit: checkpoint 5 of 5. Somewhere close, an alarm starts.{/emote}"
+   ],
+   "Fail": "check_quiet"
+  },
+  "idle": {
+   "Text": "{emote}The relay blinks, waiting.{/emote}"
+  },
+  "check_quiet": {
+   "Text": [
+    "{completequest @@Q_DB_CHECK_5@@}",
+    "{emote}The relay logs your visit: checkpoint 5 of 5. Its alarm is already ringing.{/emote}"
+   ]
+  },
+  "gamma_wait": {
+   "Text": "{emote}The relay is quiet now.{/emote}",
+   "Replies": [
+    "call"
+   ]
+  },
+  "call": {
+   "Text": [
+    "{npcevent 1}",
+    "{emote}The alarm howls again.{/emote}"
+   ],
+   "Fail": "already"
+  },
+  "already": {
+   "Text": "{emote}The alarm is already ringing.{/emote}"
+  }
+ }
+}

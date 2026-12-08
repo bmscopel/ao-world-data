@@ -1,0 +1,602 @@
+{
+ "Npcs": [
+  "@@Q_ACH_NPC_ERGO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_ACH_RING@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "quest @@Q_ACH_SKIP@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ACH_RING@@"
+   ],
+   "Say": "trial_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ACH_PARTS@@ done"
+   ],
+   "Say": "mark_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ACH_PARTS@@"
+   ],
+   "Say": "parts_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "Say": "hello_skip"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_trial": {
+   "Text": "How do I go further?",
+   "If": [
+    "!quest @@Q_ACH_PARTS@@ done",
+    "!HasQuest @@Q_ACH_PARTS@@",
+    "quest @@Q_ACH_SKIP@@ none",
+    "quest @@Q_ACH_RING@@ none"
+   ],
+   "Goto": "trial_info"
+  },
+  "accept": {
+   "Text": "I will bring one.",
+   "If": [
+    "!quest @@Q_ACH_PARTS@@ done",
+    "!HasQuest @@Q_ACH_PARTS@@",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "decline": {
+   "Text": "Not yet.",
+   "Goto": "later"
+  },
+  "give_monitor": {
+   "Text": "I have a Local Gravity Monitor.",
+   "If": [
+    "!quest @@Q_ACH_PARTS@@ done",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Goto": "trade"
+  },
+  "show_mark": {
+   "Text": "I carry the Mark of the Lost Souls.",
+   "If": [
+    "quest @@Q_ACH_PARTS@@ done",
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Goto": "trade"
+  },
+  "hand_in": {
+   "Text": "I have the spike, the mark and my old ring.",
+   "If": [
+    "HasQuest @@Q_ACH_RING@@"
+   ],
+   "Goto": "trade"
+  },
+  "retry": {
+   "Text": "The trial closed before I was done. Open it again.",
+   "If": [
+    "HasQuest @@Q_ACH_RING@@",
+    "!HasQuest @@Q_ACH_TRIAL@@",
+    "!has @@Q_ACH_ITEM_SPIKE@@"
+   ],
+   "Goto": "retry"
+  },
+  "how_cross": {
+   "Text": "How do I cross?",
+   "Goto": "crossing"
+  },
+  "skip": {
+   "Text": "I have outgrown this trial. Let me pass.",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "If": [
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Goto": "skip_trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Ergo waits in the dark of his cave.{/emote}",
+    "{delay 1}Scheol has tested you. It has not finished."
+   ],
+   "Replies": [
+    "ask_trial",
+    "give_monitor"
+   ]
+  },
+  "hello_skip": {
+   "Text": [
+    "{emote}Ergo studies you.{/emote}",
+    "{delay 1}You have outgrown much of this place. Trial, or passage?"
+   ],
+   "Replies": [
+    "ask_trial",
+    "give_monitor",
+    "skip"
+   ]
+  },
+  "trial_info": {
+   "Text": [
+    "Gravity lies in Scheol. Bring me a Local Gravity Monitor and I will mark you.",
+    "{delay 2}Leading Blossom, in the Twilight Basin, builds them. He needs a Widget to Gadget, Ravin's and Navi's Multi-Gyro Components, and an Antigravitational Metal Sphere."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_ACH_PARTS@@}",
+    "Leading Blossom will know what to do with the parts."
+   ]
+  },
+  "later": {
+   "Text": "Scheol is not going anywhere."
+  },
+  "parts_busy": {
+   "Text": "A Local Gravity Monitor. Leading Blossom builds them.",
+   "Replies": [
+    "give_monitor"
+   ]
+  },
+  "parts_taken": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_MONITOR@@ 1}",
+    "{givequest @@Q_ACH_PARTS@@}",
+    "{completequest @@Q_ACH_PARTS@@}",
+    "{emote}Ergo turns the monitor in his hands and gives you a mark in its place.{/emote}",
+    "{delay 2}The Mark of the Lost Souls. Collect Soul Globes from the spirits and the Soul Dredges. Six should do. Then show me the mark."
+   ],
+   "Fail": "take_failed"
+  },
+  "done": {
+   "Text": "The achromic ring is yours. Adonis lies beyond.",
+   "Replies": [
+    "how_cross"
+   ]
+  },
+  "crossing": {
+   "Text": [
+    "Wear the ring. The portal at the back of my cave will know it.",
+    "{delay 2}Take something to breathe with. Adonis is mostly water."
+   ]
+  },
+  "trial_busy": {
+   "Text": "The Soul Hungry Demon waits north of me. Feed it, face what it calls, and bring me a spike, the mark and the ring you wear now.",
+   "Replies": [
+    "hand_in",
+    "retry"
+   ]
+  },
+  "mark_ready": {
+   "Text": "You carry the Mark of the Lost Souls. Show it to me when you are ready.",
+   "Replies": [
+    "show_mark"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "trial_given": {
+   "Text": [
+    "{givequest @@Q_ACH_RING@@}",
+    "{givequest @@Q_ACH_BOSS@@}",
+    "{givequest @@Q_ACH_TRIAL@@}",
+    "{emote}Ergo holds the mark up to the dim light, then returns it.{/emote}",
+    "{delay 2}North of me is the way in. The Soul Hungry Demon waits there. Do not strike it. Feed it a Soul Globe.",
+    "{delay 2}What comes then is yours to fight. Bring me a Demonic Spike, the mark and your Caliginous Ring."
+   ],
+   "Fail": "closed"
+  },
+  "retry": {
+   "Text": [
+    "{givequest @@Q_ACH_BOSS@@}",
+    "{givequest @@Q_ACH_TRIAL@@}",
+    "The way north is open again."
+   ],
+   "Fail": "closed"
+  },
+  "closed": {
+   "Text": "The way will not open for you just now. Come back to me."
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "take_failed": {
+   "Text": "{emote}Ergo does not take it.{/emote} Not like this. Bring all of it, and keep it in your pack, not on your hands."
+  },
+  "ring_artillery": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_SPIKE@@ 1}",
+    "{take @@Q_ACH_ITEM_MARK@@ 1}",
+    "{take @@Q_ACH_ITEM_CALIGINOUS_ARTILLERY@@ 1}",
+    "{completequest @@Q_ACH_RING@@}",
+    "{emote}Ergo presses the spike into your old ring. The colour leaves it.{/emote}",
+    "{delay 2}Achromic. Wear it, and go."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_control": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_SPIKE@@ 1}",
+    "{take @@Q_ACH_ITEM_MARK@@ 1}",
+    "{take @@Q_ACH_ITEM_CALIGINOUS_CONTROL@@ 1}",
+    "{completequest @@Q_ACH_RING@@}",
+    "{emote}Ergo presses the spike into your old ring. The colour leaves it.{/emote}",
+    "{delay 2}Achromic. Wear it, and go."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_extermination": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_SPIKE@@ 1}",
+    "{take @@Q_ACH_ITEM_MARK@@ 1}",
+    "{take @@Q_ACH_ITEM_CALIGINOUS_EXTERMINATION@@ 1}",
+    "{completequest @@Q_ACH_RING@@}",
+    "{emote}Ergo presses the spike into your old ring. The colour leaves it.{/emote}",
+    "{delay 2}Achromic. Wear it, and go."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_infantry": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_SPIKE@@ 1}",
+    "{take @@Q_ACH_ITEM_MARK@@ 1}",
+    "{take @@Q_ACH_ITEM_CALIGINOUS_INFANTRY@@ 1}",
+    "{completequest @@Q_ACH_RING@@}",
+    "{emote}Ergo presses the spike into your old ring. The colour leaves it.{/emote}",
+    "{delay 2}Achromic. Wear it, and go."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_support": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_SPIKE@@ 1}",
+    "{take @@Q_ACH_ITEM_MARK@@ 1}",
+    "{take @@Q_ACH_ITEM_CALIGINOUS_SUPPORT@@ 1}",
+    "{completequest @@Q_ACH_RING@@}",
+    "{emote}Ergo presses the spike into your old ring. The colour leaves it.{/emote}",
+    "{delay 2}Achromic. Wear it, and go."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_trade": {
+   "Text": [
+    "Show me the ring you carry.",
+    "{opentrade}"
+   ]
+  },
+  "skip_artillery": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_CALIGINOUS_ARTILLERY@@ 1}",
+    "{givequest @@Q_ACH_SKIP@@}",
+    "{completequest @@Q_ACH_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a pale one, and a breathing mask.{/emote}",
+    "{delay 2}You will need both."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_control": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_CALIGINOUS_CONTROL@@ 1}",
+    "{givequest @@Q_ACH_SKIP@@}",
+    "{completequest @@Q_ACH_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a pale one, and a breathing mask.{/emote}",
+    "{delay 2}You will need both."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_extermination": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_CALIGINOUS_EXTERMINATION@@ 1}",
+    "{givequest @@Q_ACH_SKIP@@}",
+    "{completequest @@Q_ACH_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a pale one, and a breathing mask.{/emote}",
+    "{delay 2}You will need both."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_infantry": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_CALIGINOUS_INFANTRY@@ 1}",
+    "{givequest @@Q_ACH_SKIP@@}",
+    "{completequest @@Q_ACH_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a pale one, and a breathing mask.{/emote}",
+    "{delay 2}You will need both."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_support": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_CALIGINOUS_SUPPORT@@ 1}",
+    "{givequest @@Q_ACH_SKIP@@}",
+    "{completequest @@Q_ACH_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a pale one, and a breathing mask.{/emote}",
+    "{delay 2}You will need both."
+   ],
+   "Fail": "take_failed"
+  }
+ },
+ "Trades": {
+  "monitor": {
+   "If": [
+    "!quest @@Q_ACH_PARTS@@ done",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_MONITOR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "parts_taken"
+  },
+  "mark": {
+   "If": [
+    "quest @@Q_ACH_PARTS@@ done",
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_MARK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "trial_given"
+  },
+  "final_artillery": {
+   "If": [
+    "HasQuest @@Q_ACH_RING@@",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_SPIKE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_artillery"
+  },
+  "final_control": {
+   "If": [
+    "HasQuest @@Q_ACH_RING@@",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_SPIKE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_control"
+  },
+  "final_extermination": {
+   "If": [
+    "HasQuest @@Q_ACH_RING@@",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_SPIKE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_extermination"
+  },
+  "final_infantry": {
+   "If": [
+    "HasQuest @@Q_ACH_RING@@",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_SPIKE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_infantry"
+  },
+  "final_support": {
+   "If": [
+    "HasQuest @@Q_ACH_RING@@",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_SPIKE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_support"
+  },
+  "skip_artillery": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "If": [
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_artillery"
+  },
+  "skip_control": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "If": [
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_control"
+  },
+  "skip_extermination": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "If": [
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_extermination"
+  },
+  "skip_infantry": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "If": [
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_infantry"
+  },
+  "skip_support": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "If": [
+    "quest @@Q_ACH_RING@@ none",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_CALIGINOUS_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_support"
+  }
+ },
+ "TradeRefused": "refused"
+}

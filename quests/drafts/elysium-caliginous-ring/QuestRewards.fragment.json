@@ -1,0 +1,308 @@
+{
+ "@@Q_CAL_R_MARK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236655,
+      "Name": "Mark of the Challenger",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CAL_R_TOOTH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234601,
+      "Name": "Challengers Tooth",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CAL_R_RING@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226005,
+      "Name": "Caliginous Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226005,
+      "Name": "Caliginous Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226005,
+      "Name": "Caliginous Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226023,
+      "Name": "Caliginous Ring for the Control Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226023,
+      "Name": "Caliginous Ring for the Control Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226127,
+      "Name": "Caliginous Ring for the Extermination Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226127,
+      "Name": "Caliginous Ring for the Extermination Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226126,
+      "Name": "Caliginous Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226126,
+      "Name": "Caliginous Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226126,
+      "Name": "Caliginous Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226126,
+      "Name": "Caliginous Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226125,
+      "Name": "Caliginous Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226125,
+      "Name": "Caliginous Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226125,
+      "Name": "Caliginous Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CAL_R_HEART@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234880,
+      "Name": "Mortiig's Heart",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CAL_R_VIBRISSA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234881,
+      "Name": "Eremites Vibrissa",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CAL_R_SPINE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234882,
+      "Name": "Hiathlin's Spine",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CAL_R_WING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234883,
+      "Name": "Imp's Wing",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

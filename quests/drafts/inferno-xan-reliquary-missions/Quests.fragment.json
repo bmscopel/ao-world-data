@@ -1,0 +1,338 @@
+[
+ {
+  "Hash": "@@Q_XRM_RUN_REDEEMED_EASY@@",
+  "Name": "Xan Reliquary: Easy ritual against the Redeemed",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Easy, against the Redeemed). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_REDEEMED_EASY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 180,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_REDEEMED_MEDIUM@@",
+  "Name": "Xan Reliquary: Medium ritual against the Redeemed",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Medium, against the Redeemed). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_REDEEMED_MEDIUM@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 200,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_REDEEMED_HARD@@",
+  "Name": "Xan Reliquary: Hard ritual against the Redeemed",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Hard, against the Redeemed). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_REDEEMED_HARD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 220,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_UNREDEEMED_EASY@@",
+  "Name": "Xan Reliquary: Easy ritual against the Unredeemed",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Easy, against the Unredeemed). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_EASY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 180,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_UNREDEEMED_MEDIUM@@",
+  "Name": "Xan Reliquary: Medium ritual against the Unredeemed",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Medium, against the Unredeemed). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_MEDIUM@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 200,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_UNREDEEMED_HARD@@",
+  "Name": "Xan Reliquary: Hard ritual against the Unredeemed",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Hard, against the Unredeemed). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_UNREDEEMED_HARD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 220,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_BRINK_EASY@@",
+  "Name": "Xan Reliquary: Easy ritual against the creatures of the Brink",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Easy, against the creatures of the Brink). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_BRINK_EASY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 180,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_BRINK_MEDIUM@@",
+  "Name": "Xan Reliquary: Medium ritual against the creatures of the Brink",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Medium, against the creatures of the Brink). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_BRINK_MEDIUM@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 200,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RUN_BRINK_HARD@@",
+  "Name": "Xan Reliquary: Hard ritual against the creatures of the Brink",
+  "Title": "Enter the Xan Reliquary",
+  "Description": "Enter the Xan Reliquary<BR><BR>The Retainer of Ergo opened the Reliquary for your team (Hard, against the creatures of the Brink). Copy the mission key, go in together, and speak to One Who Obeys Precepts at the central monument only when everyone is inside: after that nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_BRINK_HARD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 3,
+  "Dungeon": {
+   "Mission": "slXanReliquary",
+   "Quality": 220,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_XRM_RITUAL_EASY@@",
+  "Name": "Xan Reliquary: hold the Easy ritual",
+  "Title": "Protect the Guardian Spirits",
+  "Description": "Protect the Guardian Spirits<BR><BR>One Who Obeys Precepts gives himself to the ritual and three Guardian Spirits rise on the platforms. Waves will come, each ending with a strong one. Keep at least one Guardian Spirit alive until the last wave is gone.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_BRINK_EASY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 1500000
+  },
+  "ExpiresAfterHours": 3
+ },
+ {
+  "Hash": "@@Q_XRM_RITUAL_MEDIUM@@",
+  "Name": "Xan Reliquary: hold the Medium ritual",
+  "Title": "Protect the Guardian Spirits",
+  "Description": "Protect the Guardian Spirits<BR><BR>One Who Obeys Precepts gives himself to the ritual and three Guardian Spirits rise on the platforms. Waves will come, each ending with a strong one. Keep at least one Guardian Spirit alive until the last wave is gone.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_BRINK_MEDIUM@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 2500000
+  },
+  "ExpiresAfterHours": 3
+ },
+ {
+  "Hash": "@@Q_XRM_RITUAL_HARD@@",
+  "Name": "Xan Reliquary: hold the Hard ritual",
+  "Title": "Protect the Guardian Spirits",
+  "Description": "Protect the Guardian Spirits<BR><BR>One Who Obeys Precepts gives himself to the ritual and three Guardian Spirits rise on the platforms. Waves will come, each ending with a strong one. Keep at least one Guardian Spirit alive until the last wave is gone.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_XRM_NPC_PRECEPTS_BRINK_HARD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 4000000
+  },
+  "ExpiresAfterHours": 3
+ }
+]

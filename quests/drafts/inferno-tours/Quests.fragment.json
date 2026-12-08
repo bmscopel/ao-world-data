@@ -1,0 +1,557 @@
+[
+ {
+  "Hash": "@@Q_IT_SIGN@@",
+  "Name": "Inferno Tours",
+  "Title": "Return the signed disclaimer to Stephen Richards",
+  "Description": "Return the signed disclaimer to Stephen Richards<BR><BR>Stephen Richards gave you the Rubi-Ka Tours Standard Expedition Disclaimer. Trade it back to him together with a deposit of 10,000 credits. You get the deposit back at the end of the tour.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_NPC_STEPHEN@@",
+   "SpecItem": "@@Q_IT_ITEM_DISCLAIMER@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2482,
+    "Y": 0,
+    "Z": 1185
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_CHIM_WEAK@@",
+  "Name": "Chimera Hunt",
+  "Title": "Kill 5 Weakened Chimeras",
+  "Description": "Kill 5 Weakened Chimeras<BR><BR>Stephen Richards of Rubi-Ka Tours is scouting a chimera hunt, around 1080x360. The Aberrant Chimera cannot be calmed.<BR><BR><font color=\"#FFFFFF\">Kill 5 Weakened Chimeras</font><BR><font color=\"#006699\">Kill 5 Chimera Crushers</font><BR><font color=\"#006699\">Kill the Aberrant Chimera</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_IT_MOB_WEAKENED_CHIMERA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1080,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_CHIM_CRUSH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_CHIM_CRUSH@@",
+  "Name": "Chimera Hunt",
+  "Title": "Kill 5 Chimera Crushers",
+  "Description": "Kill 5 Chimera Crushers<BR><BR>Stephen Richards of Rubi-Ka Tours is scouting a chimera hunt, around 1080x360. The Aberrant Chimera cannot be calmed.<BR><BR><font color=\"#909090\">Kill 5 Weakened Chimeras</font><BR><font color=\"#FFFFFF\">Kill 5 Chimera Crushers</font><BR><font color=\"#006699\">Kill the Aberrant Chimera</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_IT_MOB_CHIMERA_CRUSHER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1080,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_CHIM_ABERRANT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_CHIM_ABERRANT@@",
+  "Name": "Chimera Hunt",
+  "Title": "Kill the Aberrant Chimera",
+  "Description": "Kill the Aberrant Chimera<BR><BR>Stephen Richards of Rubi-Ka Tours is scouting a chimera hunt, around 1080x360. The Aberrant Chimera cannot be calmed.<BR><BR><font color=\"#909090\">Kill 5 Weakened Chimeras</font><BR><font color=\"#909090\">Kill 5 Chimera Crushers</font><BR><font color=\"#FFFFFF\">Kill the Aberrant Chimera</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_MOB_ABERRANT_CHIMERA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1080,
+    "Y": 0,
+    "Z": 360
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_CHIM_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_CHIM_RETURN@@",
+  "Name": "Return to Stephen Richards",
+  "Title": "Return to Stephen Richards",
+  "Description": "Return to Stephen Richards<BR><BR>Stephen Richards of Rubi-Ka Tours is scouting a chimera hunt, around 1080x360. The Aberrant Chimera cannot be calmed.<BR><BR><font color=\"#909090\">Kill 5 Weakened Chimeras</font><BR><font color=\"#909090\">Kill 5 Chimera Crushers</font><BR><font color=\"#909090\">Kill the Aberrant Chimera</font><BR><font color=\"#FFFFFF\">Return to Stephen Richards</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2482,
+    "Y": 0,
+    "Z": 1185
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 1000000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_IT_MALAH_DESOLATE@@",
+  "Name": "Lament of Malah",
+  "Title": "Kill 5 Desolate Malahas",
+  "Description": "Kill 5 Desolate Malahas<BR><BR>Stephen Richards wants the Lament of Malah on the tour: the grieving Malahas around 2150x750.<BR><BR><font color=\"#FFFFFF\">Kill 5 Desolate Malahas</font><BR><font color=\"#006699\">Kill 5 Grieving Malahas</font><BR><font color=\"#006699\">Kill the Embodiment of Sorrow</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_IT_MOB_DESOLATE_MALAHA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2150,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_MALAH_GRIEVING@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_MALAH_GRIEVING@@",
+  "Name": "Lament of Malah",
+  "Title": "Kill 5 Grieving Malahas",
+  "Description": "Kill 5 Grieving Malahas<BR><BR>Stephen Richards wants the Lament of Malah on the tour: the grieving Malahas around 2150x750.<BR><BR><font color=\"#909090\">Kill 5 Desolate Malahas</font><BR><font color=\"#FFFFFF\">Kill 5 Grieving Malahas</font><BR><font color=\"#006699\">Kill the Embodiment of Sorrow</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_IT_MOB_GRIEVING_MALAHA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2150,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_MALAH_EMBODIMENT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_MALAH_EMBODIMENT@@",
+  "Name": "Lament of Malah",
+  "Title": "Kill the Embodiment of Sorrow",
+  "Description": "Kill the Embodiment of Sorrow<BR><BR>Stephen Richards wants the Lament of Malah on the tour: the grieving Malahas around 2150x750.<BR><BR><font color=\"#909090\">Kill 5 Desolate Malahas</font><BR><font color=\"#909090\">Kill 5 Grieving Malahas</font><BR><font color=\"#FFFFFF\">Kill the Embodiment of Sorrow</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_MOB_EMBODIMENT_OF_SORROW@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2150,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_MALAH_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_MALAH_RETURN@@",
+  "Name": "Return to Stephen Richards",
+  "Title": "Return to Stephen Richards",
+  "Description": "Return to Stephen Richards<BR><BR>Stephen Richards wants the Lament of Malah on the tour: the grieving Malahas around 2150x750.<BR><BR><font color=\"#909090\">Kill 5 Desolate Malahas</font><BR><font color=\"#909090\">Kill 5 Grieving Malahas</font><BR><font color=\"#909090\">Kill the Embodiment of Sorrow</font><BR><font color=\"#FFFFFF\">Return to Stephen Richards</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2482,
+    "Y": 0,
+    "Z": 1185
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_IT_R_MALAH@@",
+   "Credits": 1000000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_IT_SHADOWS@@",
+  "Name": "Facing the Shadows",
+  "Title": "Bring Stephen Richards a Smoldering Hair Strand",
+  "Description": "Bring Stephen Richards a Smoldering Hair Strand<BR><BR>Stephen Richards wants a souvenir from the Smouldering Shadows around 1000x1200. Only three of them roam there, they come and go, and not every one carries a hair strand.<BR><BR><font color=\"#FFFFFF\">Bring a Smoldering Hair Strand to Stephen Richards</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_NPC_STEPHEN@@",
+   "SpecItem": "@@Q_IT_ITEM_HAIR_STRAND@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1000,
+    "Y": 0,
+    "Z": 1200
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 1000000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_IT_VORTEX_STRIKER@@",
+  "Name": "Feral Vortexoids",
+  "Title": "Kill 5 Feral Vortexoid Strikers",
+  "Description": "Kill 5 Feral Vortexoid Strikers<BR><BR>Stephen Richards wants to show the tourists the Feral Vortexoids around 660x750, once they are safe.<BR><BR><font color=\"#FFFFFF\">Kill 5 Feral Vortexoid Strikers</font><BR><font color=\"#006699\">Kill 5 Feral Vortexoid Soothers</font><BR><font color=\"#006699\">Kill the Feral Vortexoid Mindbreaker</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_IT_MOB_VORTEXOID_STRIKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 660,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_VORTEX_SOOTHER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_VORTEX_SOOTHER@@",
+  "Name": "Feral Vortexoids",
+  "Title": "Kill 5 Feral Vortexoid Soothers",
+  "Description": "Kill 5 Feral Vortexoid Soothers<BR><BR>Stephen Richards wants to show the tourists the Feral Vortexoids around 660x750, once they are safe.<BR><BR><font color=\"#909090\">Kill 5 Feral Vortexoid Strikers</font><BR><font color=\"#FFFFFF\">Kill 5 Feral Vortexoid Soothers</font><BR><font color=\"#006699\">Kill the Feral Vortexoid Mindbreaker</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_IT_MOB_VORTEXOID_SOOTHER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 660,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_VORTEX_MINDBREAKER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_VORTEX_MINDBREAKER@@",
+  "Name": "Feral Vortexoids",
+  "Title": "Kill the Feral Vortexoid Mindbreaker",
+  "Description": "Kill the Feral Vortexoid Mindbreaker<BR><BR>Stephen Richards wants to show the tourists the Feral Vortexoids around 660x750, once they are safe.<BR><BR><font color=\"#909090\">Kill 5 Feral Vortexoid Strikers</font><BR><font color=\"#909090\">Kill 5 Feral Vortexoid Soothers</font><BR><font color=\"#FFFFFF\">Kill the Feral Vortexoid Mindbreaker</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_MOB_VORTEXOID_MINDBREAKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 660,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_VORTEX_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_VORTEX_RETURN@@",
+  "Name": "Return to Stephen Richards",
+  "Title": "Return to Stephen Richards",
+  "Description": "Return to Stephen Richards<BR><BR>Stephen Richards wants to show the tourists the Feral Vortexoids around 660x750, once they are safe.<BR><BR><font color=\"#909090\">Kill 5 Feral Vortexoid Strikers</font><BR><font color=\"#909090\">Kill 5 Feral Vortexoid Soothers</font><BR><font color=\"#909090\">Kill the Feral Vortexoid Mindbreaker</font><BR><font color=\"#FFFFFF\">Return to Stephen Richards</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2482,
+    "Y": 0,
+    "Z": 1185
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_IT_R_VORTEX@@",
+   "Credits": 1000000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_IT_TOOTH@@",
+  "Name": "Chimera Hunt",
+  "Title": "Bring Stephen Richards an Ember Chimera Tooth",
+  "Description": "Bring Stephen Richards an Ember Chimera Tooth<BR><BR>Stephen Richards wants a chimera tooth for the tour's trophy case, from the chimeras around 520x750. It has to be an Ember Chimera Tooth; a Broken Chimera Tooth will not do.<BR><BR><font color=\"#FFFFFF\">Bring an Ember Chimera Tooth to Stephen Richards</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_NPC_STEPHEN@@",
+   "SpecItem": "@@Q_IT_ITEM_EMBER_TOOTH@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 520,
+    "Y": 0,
+    "Z": 750
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 1000000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_IT_HIDES@@",
+  "Name": "Price Hide Hunt",
+  "Title": "Bring Stephen Richards a Coal Lizard Skin and a Smoky Salamander Skin",
+  "Description": "Bring Stephen Richards a Coal Lizard Skin and a Smoky Salamander Skin<BR><BR>Stephen Richards has buyers for fine Inferno leather. The lizards and salamanders around the pond carry the skins he wants.<BR><BR><font color=\"#FFFFFF\">Bring a Coal Lizard Skin and a Smoky Salamander Skin to Stephen Richards</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_NPC_STEPHEN@@",
+   "SpecItem": "@@Q_IT_ITEM_COAL_LIZARD_SKIN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_IT_R_HIDES@@",
+   "Credits": 1500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_IT_XARK@@",
+  "Name": "Dragon Slaying",
+  "Title": "Kill Xark",
+  "Description": "Kill Xark<BR><BR>The grand finale of the tour: Stephen Richards wants the two dragons of Inferno dead, Xark in its volcano crater and Razor.<BR><BR><font color=\"#FFFFFF\">Kill Xark</font><BR><font color=\"#006699\">Kill Razor</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_MOB_XARK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_RAZOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_RAZOR@@",
+  "Name": "Dragon Slaying",
+  "Title": "Kill Razor",
+  "Description": "Kill Razor<BR><BR>The grand finale of the tour: Stephen Richards wants the two dragons of Inferno dead, Xark in its volcano crater and Razor.<BR><BR><font color=\"#909090\">Kill Xark</font><BR><font color=\"#FFFFFF\">Kill Razor</font><BR><font color=\"#006699\">Return to Stephen Richards</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IT_MOB_RAZOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IT_DRAGON_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IT_DRAGON_RETURN@@",
+  "Name": "Return to Stephen Richards",
+  "Title": "Return to Stephen Richards",
+  "Description": "Return to Stephen Richards<BR><BR>The grand finale of the tour: Stephen Richards wants the two dragons of Inferno dead, Xark in its volcano crater and Razor.<BR><BR><font color=\"#909090\">Kill Xark</font><BR><font color=\"#909090\">Kill Razor</font><BR><font color=\"#FFFFFF\">Return to Stephen Richards</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2482,
+    "Y": 0,
+    "Z": 1185
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_IT_R_FINAL@@",
+   "Credits": 1010000,
+   "Xp": 2000000
+  }
+ }
+]

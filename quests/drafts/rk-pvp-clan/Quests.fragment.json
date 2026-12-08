@@ -1,0 +1,256 @@
+[
+ {
+  "Hash": "@@Q_PVC_LOCK_ENT@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Take a Break (Omni-Ent)",
+  "Description": "Take a Break (Omni-Ent)<BR><BR>Eleanor Kiamarli has sent you away from Omni-Ent for now. You can take her Omni-Ent job again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVC_NPC_ELEANOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 12
+ },
+ {
+  "Hash": "@@Q_PVC_LOCK_HQ@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Take a Break (Omni-HQ)",
+  "Description": "Take a Break (Omni-HQ)<BR><BR>Eleanor Kiamarli has sent you away from Omni-HQ for now. You can take her Omni-HQ job again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVC_NPC_ELEANOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 12
+ },
+ {
+  "Hash": "@@Q_PVC_ENT_LOW@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Kill 5 Omni Special Forces",
+  "Description": "Kill 5 Omni Special Forces<BR><BR>Eleanor Kiamarli wants Omni-Tek to feel the pressure in its own city. Kill 5 Omni Special Forces on the south-east platform of Omni-Ent, then report back to her in Old Athens. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVC_MOB_OMNI_SF@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVC_P1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVC_ENT_HIGH@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Kill 5 Omni SF Sergeants",
+  "Description": "Kill 5 Omni SF Sergeants<BR><BR>Eleanor Kiamarli wants Omni-Tek to feel the pressure in its own city. Kill 5 Omni SF Sergeants in the north-east slums of Omni-Ent, then report back to her in Old Athens. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVC_MOB_OMNI_SF_SGT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVC_P1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVC_HQ_LOW@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Kill 5 Omni-Pol Guards",
+  "Description": "Kill 5 Omni-Pol Guards<BR><BR>Eleanor Kiamarli wants Omni-Tek to feel the pressure in its own city. Kill 5 Omni-Pol Guards in the south of Omni-HQ, then report back to her in Old Athens. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVC_MOB_OMNIPOL_GUARD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVC_P1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVC_HQ_HIGH@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Kill 5 Omni-Pol Elite Guards",
+  "Description": "Kill 5 Omni-Pol Elite Guards<BR><BR>Eleanor Kiamarli wants Omni-Tek to feel the pressure in its own city. Kill 5 Omni-Pol Elite Guards in the tower above the Omni-HQ grid terminal, then report back to her in Old Athens. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVC_MOB_OMNIPOL_ELITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVC_P1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVC_P1_RETURN@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Return to Eleanor Kiamarli",
+  "Description": "Return to Eleanor Kiamarli<BR><BR>The patrol is broken. Go back to Eleanor Kiamarli in Old Athens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVC_R_P1@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVC_BOSS_LOW@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Kill Omni-Pol Secretary Lambeer",
+  "Description": "Kill Omni-Pol Secretary Lambeer<BR><BR>Eleanor Kiamarli wants Omni-Pol Secretary Lambeer dead. He stands near a grid terminal in Omni-Ent, with Omni guards not far off. Take his briefcase from the body. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVC_MOB_LAMBEER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVC_CASE_LOW@@",
+  "Reward": {
+   "Hash": "@@Q_PVC_R_BOSS_LOW@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVC_BOSS_HIGH@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Kill Omni-Pol Commissioner Lee",
+  "Description": "Kill Omni-Pol Commissioner Lee<BR><BR>Eleanor Kiamarli wants Omni-Pol Commissioner Lee dead. He is at the south end of the central clearing in Omni-HQ. Take his briefcase from the body. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVC_MOB_LEE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVC_CASE_HIGH@@",
+  "Reward": {
+   "Hash": "@@Q_PVC_R_BOSS_HIGH@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVC_CASE_LOW@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Bring Lambeer's briefcase to Eleanor",
+  "Description": "Bring Lambeer's briefcase to Eleanor<BR><BR>Bring The briefcase of Omni-Pol Secretary Lambeer to Eleanor Kiamarli in Old Athens.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVC_NPC_ELEANOR@@",
+   "SpecItem": "@@Q_PVC_ITEM_CASE_LAMBEER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVC_R_FINAL@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVC_CASE_HIGH@@",
+  "Name": "PvP Quest (Clan)",
+  "Title": "Bring Lee's briefcase to Eleanor",
+  "Description": "Bring Lee's briefcase to Eleanor<BR><BR>Bring The briefcase of Omni-Pol Commissioner Lee to Eleanor Kiamarli in Old Athens.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVC_NPC_ELEANOR@@",
+   "SpecItem": "@@Q_PVC_ITEM_CASE_LEE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVC_R_FINAL@@"
+  }
+ }
+]

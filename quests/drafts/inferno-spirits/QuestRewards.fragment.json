@@ -1,0 +1,80 @@
+{
+ "@@Q_SPI_R_HUNT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262604,
+      "Name": "A Never-ending Being of Light",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPI_R_NUC_ARGEF@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262179,
+      "Name": "Nucleus of Somphos Argef",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPI_R_NUC_ARGEELE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262199,
+      "Name": "Nucleus of Somphos Argeele",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPI_R_NUC_SORLIVET@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 262200,
+      "Name": "Nucleus of Somphos Sorlivet",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPI_R_ESSENCE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260690,
+      "Name": "Stabilization Unit",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPI_R_FINAL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260693,
+      "Name": "Ring of Plausibility",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

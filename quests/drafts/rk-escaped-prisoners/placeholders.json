@@ -1,0 +1,154 @@
+{
+ "@@Q_ESP_NPC_WARDEN_WA@@": {
+  "kind": "npc",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_NPC_WARDEN_NL@@": {
+  "kind": "npc",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_NPC_WARDEN_O1@@": {
+  "kind": "npc",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_COOLDOWN@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_FANATIC@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_SPIRITUAL_DESTROYER@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_NANO_FANATIC_BLAST@@": {
+  "kind": "other",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_ACIDIC@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_ACIDIC@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_BURNING@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_BURNING@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_DANGEROUS@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_DANGEROUS@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_DEADLY@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_DEADLY@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_DISEASED@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_DISEASED@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_EXPLOSIVE@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_EXPLOSIVE@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_MURDEROUS@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_MURDEROUS@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_POISONOUS@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_POISONOUS@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_SILENCED@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_SILENCED@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_SPIRITUAL@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_SPIRITUAL@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_TEMPORAL@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_TEMPORAL@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_KILL_UMBRAL@@": {
+  "kind": "quest",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_MOB_UMBRAL@@": {
+  "kind": "mob",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_ITEM_SOUL_JESTER@@": {
+  "kind": "item",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_ITEM_SOUL_RANGER@@": {
+  "kind": "item",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_ITEM_SOUL_SUMMONER@@": {
+  "kind": "item",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_ITEM_SOUL_HEALER@@": {
+  "kind": "item",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_ITEM_SOUL_GLADIATOR@@": {
+  "kind": "item",
+  "quest": "rk-escaped-prisoners"
+ },
+ "@@Q_ESP_ITEM_SOUL_ILLUSIONIST@@": {
+  "kind": "item",
+  "quest": "rk-escaped-prisoners"
+ }
+}

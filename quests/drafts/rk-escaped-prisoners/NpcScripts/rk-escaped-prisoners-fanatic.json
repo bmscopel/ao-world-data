@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-escaped-prisoners-fanatic",
+ "Params": {
+  "Blast": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 8000
+    },
+    {
+     "CastNano": {
+      "Nano": "$Blast",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Wait": 500
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_ESP_MOB_FANATIC@@",
+   "Args": {
+    "Blast": "@@Q_ESP_NANO_FANATIC_BLAST@@"
+   }
+  }
+ ]
+}

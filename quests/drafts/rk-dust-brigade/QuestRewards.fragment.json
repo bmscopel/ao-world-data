@@ -1,0 +1,1225 @@
+{
+ "@@Q_DB_R_SET1@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273287,
+      "Name": "Nano Crystal (Improved Seed Life)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270782,
+      "Name": "Nano Crystal (True Profession)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270785,
+      "Name": "Nano Crystal (Motivational Speech: Improved Heroic Measures)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273317,
+      "Name": "Nano Crystal (Improved Team Health Plan)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273630,
+      "Name": "Nano Crystal (Improved Essence of Behemoth)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273342,
+      "Name": "Nano Crystal (Empowered Pre-Nullity Cocoon)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273358,
+      "Name": "Nano Crystal (Luck's Improved Capricious Consequence)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270797,
+      "Name": "Nano Crystal (Improved Enervate Imprisonment)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270799,
+      "Name": "Nano Crystal (Anvil Fists)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273378,
+      "Name": "Nano Crystal (Creation: Shield of Zset)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273387,
+      "Name": "Nano Crystal (Superior Fleeting Immunity)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270805,
+      "Name": "Nano Crystal (Improved Puncture of the Tarasque)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273403,
+      "Name": "Nano Crystal (Improved Soldier Clip Junkie)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273409,
+      "Name": "Nano Crystal (Divest Damage)",
+      "Ql": 215
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_SET2@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273289,
+      "Name": "Nano Crystal (Poisonous bite)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273299,
+      "Name": "Nano Crystal (Improved Dead Cold)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273308,
+      "Name": "Nano Crystal (Pink Slip)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273319,
+      "Name": "Nano Crystal (Bone Eater)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273321,
+      "Name": "Nano Crystal (Superior Fortify)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273347,
+      "Name": "Nano Crystal (Engineer Composite Specialist Tradeskills (8 hours))",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273356,
+      "Name": "Nano Crystal (Improved Frenzy of Shells)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273364,
+      "Name": "Nano Crystal (Adaptive Ambient Renewal)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273371,
+      "Name": "Nano Crystal (Supreme Kyudo)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273380,
+      "Name": "Nano Crystal (Odin's Other Eye)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273385,
+      "Name": "Nano Crystal (Forget Me!)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273396,
+      "Name": "Nano Crystal (Shadow in the Night)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273399,
+      "Name": "Nano Crystal (Total Combat Survival)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273413,
+      "Name": "Nano Crystal (Trader Composite Specialist Tradeskills (8 hours))",
+      "Ql": 215
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_SET3@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273291,
+      "Name": "Nano Crystal (Improved Vengeance of Nature)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273297,
+      "Name": "Nano Crystal (Ruse of Taren - Phase 4)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273302,
+      "Name": "Nano Crystal (CEO Guardian)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273314,
+      "Name": "Nano Crystal (Superior Team Health Plan)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273323,
+      "Name": "Nano Crystal (Mongo's Kraken)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270791,
+      "Name": "Nano Crystal (Improved Shield of the Obedient Servant)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273354,
+      "Name": "Nano Crystal (Superior Insurance Hack)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273366,
+      "Name": "Nano Crystal (Improved Guardian of Might)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273373,
+      "Name": "Nano Crystal (Unnoticed Strike)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273375,
+      "Name": "Nano Crystal (Healthy Manifestation)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273389,
+      "Name": "Nano Crystal (Superior Nanobot Shelter)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273392,
+      "Name": "Nano Crystal (Sneaking Health Drain)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270807,
+      "Name": "Nano Crystal (Improved Total Focus)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273411,
+      "Name": "Nano Crystal (Improved Health Haggler)",
+      "Ql": 215
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_SET4@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270772,
+      "Name": "Nano Crystal (Superior Seed Life)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273295,
+      "Name": "Nano Crystal (Gnat's Wing)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273633,
+      "Name": "Nano Crystal (Workplace Depression)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270748,
+      "Name": "Nano Crystal (Improved Complete Healing)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270789,
+      "Name": "Nano Crystal (Mongo Demolish!)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273345,
+      "Name": "Nano Crystal (Improved Isochronal Sloughing Combat Field)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273351,
+      "Name": "Nano Crystal (Summon Shadowweb Spinner MK XI)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273361,
+      "Name": "Nano Crystal (Improved Vengeance of the Immaculate)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273369,
+      "Name": "Nano Crystal (Team Matrix of Ka)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270801,
+      "Name": "Nano Crystal (Improved Instill With Malign Intent)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270803,
+      "Name": "Nano Crystal (Improved Dark Movement)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273394,
+      "Name": "Nano Crystal (Improved Prowler)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 273401,
+      "Name": "Nano Crystal (Augmented Mirror Shield MK V)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 270809,
+      "Name": "Nano Crystal (Improved Quantum Uncertainty)",
+      "Ql": 215
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_SET5@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275006,
+      "Name": "Nano Crystal (Form of Cerberus)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275008,
+      "Name": "Nano Crystal (Assassin's Aimed Shot)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275010,
+      "Name": "Nano Crystal (The Choir Fantastic)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275013,
+      "Name": "Nano Crystal (Team Improved Life Channeler)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275015,
+      "Name": "Nano Crystal (Improved Element of Malice)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275017,
+      "Name": "Nano Crystal (Formula 22)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275137,
+      "Name": "Nano Crystal (Firewalled Sync Compressor)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275041,
+      "Name": "Nano Crystal (Watch Ward)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275018,
+      "Name": "Touch of Sai Fung",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275019,
+      "Name": "Aggressive Staff of Julian Redfire",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275025,
+      "Name": "Nano Crystal (Izgimmer's Wealth)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275026,
+      "Name": "Wistful Brain Spirit of Computer Skill",
+      "Ql": 300
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275028,
+      "Name": "Nano Crystal (Art of War)",
+      "Ql": 215
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 275033,
+      "Name": "Nano Crystal (Divest Skills (Nanite Improved))",
+      "Ql": 215
+     },
+     {
+      "Id": 301421,
+      "Name": "Nano Crystal (Plunder Skills (Nanite Improved))",
+      "Ql": 215
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_ENCRYPTED@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 273171,
+      "Name": "Encrypted Data Chips",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_HACKED@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 273231,
+      "Name": "Hacked Data Chips",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_IDCARD@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 273578,
+      "Name": "ICC Identity Data Card",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_CODES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 273731,
+      "Name": "Dust Brigade Security Codes",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_SCOOP@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275035,
+      "Name": "Zero-Point Transmission Relay Scoop",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DB_R_DATACARD_2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275034,
+      "Name": "ICC Secure Datacard",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

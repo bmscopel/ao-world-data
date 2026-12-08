@@ -1,0 +1,146 @@
+[
+ {
+  "Hash": "@@Q_OMBA_HELMET@@",
+  "Name": "Omni-Med Battle Armor",
+  "Title": "Trade Dr. Stevenson the Omni-Armed Forces Helmet and the Instruction Disc (Vaccine of Divestiture)",
+  "Description": "Trade Dr. Stevenson the Omni-Armed Forces Helmet and the Instruction Disc (Vaccine of Divestiture)<BR><BR>Dr. Henrik Stevenson, at the Secondary Omni-Tek Base in Avalon, rebuilds Omni-Armed Forces armour for Omni-Med doctors. Give him the Omni-Armed Forces Helmet and the Instruction Disc (Vaccine of Divestiture) together, and he hands back the Omni-Med Battle Helmet.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OMBA_NPC_STEVENSON@@",
+   "SpecItem": "@@Q_OMBA_ITEM_AF_HELMET@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OMBA_R_HELMET@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OMBA_BODY@@",
+  "Name": "Omni-Med Battle Armor",
+  "Title": "Trade Dr. Stevenson the Omni-Armed Forces Armor and the Instruction Disc (Alpha and Omega)",
+  "Description": "Trade Dr. Stevenson the Omni-Armed Forces Armor and the Instruction Disc (Alpha and Omega)<BR><BR>Dr. Henrik Stevenson, at the Secondary Omni-Tek Base in Avalon, rebuilds Omni-Armed Forces armour for Omni-Med doctors. Give him the Omni-Armed Forces Armor and the Instruction Disc (Alpha and Omega) together, and he hands back the Omni-Med Battle Body Armor.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OMBA_NPC_STEVENSON@@",
+   "SpecItem": "@@Q_OMBA_ITEM_AF_BODY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OMBA_R_BODY@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OMBA_SLEEVES@@",
+  "Name": "Omni-Med Battle Armor",
+  "Title": "Trade Dr. Stevenson the Omni-Armed Forces Sleeves and the Instruction Disc (Life Channeler)",
+  "Description": "Trade Dr. Stevenson the Omni-Armed Forces Sleeves and the Instruction Disc (Life Channeler)<BR><BR>Dr. Henrik Stevenson, at the Secondary Omni-Tek Base in Avalon, rebuilds Omni-Armed Forces armour for Omni-Med doctors. Give him the Omni-Armed Forces Sleeves and the Instruction Disc (Life Channeler) together, and he hands back the Omni-Med Battle Sleeves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OMBA_NPC_STEVENSON@@",
+   "SpecItem": "@@Q_OMBA_ITEM_AF_SLEEVES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OMBA_R_SLEEVES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OMBA_GLOVES@@",
+  "Name": "Omni-Med Battle Armor",
+  "Title": "Trade Dr. Stevenson the Omni-Armed Forces Gloves and the Instruction Disc (Sentient Nano Gorger)",
+  "Description": "Trade Dr. Stevenson the Omni-Armed Forces Gloves and the Instruction Disc (Sentient Nano Gorger)<BR><BR>Dr. Henrik Stevenson, at the Secondary Omni-Tek Base in Avalon, rebuilds Omni-Armed Forces armour for Omni-Med doctors. Give him the Omni-Armed Forces Gloves and the Instruction Disc (Sentient Nano Gorger) together, and he hands back the Omni-Med Battle Gloves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OMBA_NPC_STEVENSON@@",
+   "SpecItem": "@@Q_OMBA_ITEM_AF_GLOVES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OMBA_R_GLOVES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OMBA_PANTS@@",
+  "Name": "Omni-Med Battle Armor",
+  "Title": "Trade Dr. Stevenson the Omni-Armed Forces Pants and the Instruction Disc (Uncontrollable Body Tremors)",
+  "Description": "Trade Dr. Stevenson the Omni-Armed Forces Pants and the Instruction Disc (Uncontrollable Body Tremors)<BR><BR>Dr. Henrik Stevenson, at the Secondary Omni-Tek Base in Avalon, rebuilds Omni-Armed Forces armour for Omni-Med doctors. Give him the Omni-Armed Forces Pants and the Instruction Disc (Uncontrollable Body Tremors) together, and he hands back the Omni-Med Battle Pants.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OMBA_NPC_STEVENSON@@",
+   "SpecItem": "@@Q_OMBA_ITEM_AF_PANTS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OMBA_R_PANTS@@"
+  }
+ },
+ {
+  "Hash": "@@Q_OMBA_BOOTS@@",
+  "Name": "Omni-Med Battle Armor",
+  "Title": "Trade Dr. Stevenson the Omni-Armed Forces Boots and the Instruction Disc (Wrack and Ruin)",
+  "Description": "Trade Dr. Stevenson the Omni-Armed Forces Boots and the Instruction Disc (Wrack and Ruin)<BR><BR>Dr. Henrik Stevenson, at the Secondary Omni-Tek Base in Avalon, rebuilds Omni-Armed Forces armour for Omni-Med doctors. Give him the Omni-Armed Forces Boots and the Instruction Disc (Wrack and Ruin) together, and he hands back the Omni-Med Battle Boots.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OMBA_NPC_STEVENSON@@",
+   "SpecItem": "@@Q_OMBA_ITEM_AF_BOOTS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OMBA_R_BOOTS@@"
+  }
+ }
+]

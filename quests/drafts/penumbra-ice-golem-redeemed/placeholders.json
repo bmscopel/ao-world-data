@@ -1,0 +1,98 @@
+{
+ "@@Q_IGR_PAGE@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_PRIEST@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_DEITY_BOOK@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_HEART@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_LIFELESS@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_GOLEM@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_ERGO@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_R_BOOK@@": {
+  "kind": "reward",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_R_LIFELESS@@": {
+  "kind": "reward",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_R_PATTERN@@": {
+  "kind": "reward",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_NPC_SIPIUS@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_NPC_CAMA_THAR@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_NPC_CAMA_TALK@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_ITEM_VANYA_HEART@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_ITEM_VANYA_LIFELESS@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_ITEM_INSTR_HUME@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_ITEM_VANYA_BLUEPRINT@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_NPC_CAMA_HUME@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_MOB_NAR_VAN@@": {
+  "kind": "mob",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_MOB_OMEGA_TRUHILLO@@": {
+  "kind": "mob",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_MOB_VANYA_BOSS@@": {
+  "kind": "mob",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_ITEM_VANYA_INSIGNIA@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-redeemed"
+ },
+ "@@Q_IGR_POS_CAMA_ROOM@@": {
+  "kind": "other",
+  "quest": "penumbra-ice-golem-redeemed"
+ }
+}

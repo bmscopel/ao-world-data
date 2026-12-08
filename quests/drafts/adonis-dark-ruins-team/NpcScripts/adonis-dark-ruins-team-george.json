@@ -1,0 +1,47 @@
+{
+ "Id": "adonis-dark-ruins-team-george",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 600000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DRT_MOB_RETURNING_CULTIST@@",
+      "Count": 6,
+      "Radius": 20,
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 3,
+   "CooldownMs": 900000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DRT_MOB_SPIRIT_GODDESS@@",
+      "Offset": [
+       0,
+       0,
+       20
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DRT_NPC_GEORGE@@"
+  }
+ ]
+}

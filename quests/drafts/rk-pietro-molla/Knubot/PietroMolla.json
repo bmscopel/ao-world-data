@@ -1,0 +1,240 @@
+{
+ "Npcs": [
+  "@@Q_PM_NPC_PIETRO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_GM_FIND@@"
+   ],
+   "Say": "gm_found"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PM_RING@@"
+   ],
+   "Say": "pm_ring_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PM_ENVELOPE@@"
+   ],
+   "Say": "pm_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_GM_RING@@"
+   ],
+   "Say": "gm_ring_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_PM_RING@@ done"
+   ],
+   "Say": "pm_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "gianna_sent_me": {
+   "Text": "Your wife Gianna sent me. She is worried sick about you.",
+   "If": [
+    "HasQuest @@Q_GM_FIND@@"
+   ],
+   "Goto": "gm_ring"
+  },
+  "ask_trouble": {
+   "Text": "You look like a man with something on his mind.",
+   "If": [
+    "quest @@Q_PM_ENVELOPE@@ none"
+   ],
+   "Goto": "pm_story"
+  },
+  "ask_trouble_retry": {
+   "Text": "You look like a man with something on his mind.",
+   "If": [
+    "!quest @@Q_PM_ENVELOPE@@ none",
+    "!quest @@Q_PM_ENVELOPE@@ done",
+    "!HasQuest @@Q_PM_ENVELOPE@@"
+   ],
+   "Goto": "pm_story"
+  },
+  "accept_envelope": {
+   "Text": "I'll take it to her.",
+   "If": [
+    "quest @@Q_PM_ENVELOPE@@ none"
+   ],
+   "Goto": "pm_given"
+  },
+  "accept_envelope_retry": {
+   "Text": "I'll take it to her.",
+   "If": [
+    "!quest @@Q_PM_ENVELOPE@@ none",
+    "!quest @@Q_PM_ENVELOPE@@ done",
+    "!HasQuest @@Q_PM_ENVELOPE@@",
+    "!has @@Q_PM_ITEM_ENVELOPE@@"
+   ],
+   "Goto": "pm_given"
+  },
+  "still_have_letter": {
+   "Text": "I still have your letter.",
+   "If": [
+    "!quest @@Q_PM_ENVELOPE@@ none",
+    "!quest @@Q_PM_ENVELOPE@@ done",
+    "!HasQuest @@Q_PM_ENVELOPE@@",
+    "has @@Q_PM_ITEM_ENVELOPE@@"
+   ],
+   "Goto": "pm_given"
+  },
+  "lost_envelope": {
+   "Text": "I lost your letter.",
+   "If": [
+    "HasQuest @@Q_PM_ENVELOPE@@",
+    "!has @@Q_PM_ITEM_ENVELOPE@@"
+   ],
+   "Goto": "pm_new_envelope"
+  },
+  "lost_gm_ring": {
+   "Text": "I lost the ring you gave me for Gianna.",
+   "If": [
+    "HasQuest @@Q_GM_RING@@",
+    "!has @@Q_GM_ITEM_PIETRO_RING@@"
+   ],
+   "Goto": "gm_new_ring"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  },
+  "give_ring": {
+   "Text": "Gianna asked me to give you this.",
+   "If": [
+    "HasQuest @@Q_PM_RING@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The man wipes his hands on his overalls and squints at you.{/emote}",
+    "{delay 1}Long way from anywhere out here, friend."
+   ],
+   "Replies": [
+    "ask_trouble",
+    "ask_trouble_retry"
+   ]
+  },
+  "gm_found": {
+   "Text": "{emote}The man looks up from his work.{/emote}Can I help you?",
+   "Replies": [
+    "gianna_sent_me"
+   ]
+  },
+  "gm_ring": {
+   "Text": [
+    "{completequest @@Q_GM_FIND@@}",
+    "Gianna? Ah. I meant to write, I really did. The work out here never stops.",
+    "{delay 2}Take her my ring. She'll know it means I'm coming home."
+   ],
+   "Replies": [
+    "ask_trouble",
+    "ask_trouble_retry"
+   ]
+  },
+  "pm_story": {
+   "Text": [
+    "My wife, Gianna. She's in Stret West Bank, near the whom-pahs by Reet's Retreat, and I haven't been home in months.",
+    "{delay 2}I wrote her a letter but I can't leave the site. Would you take it to her?"
+   ],
+   "Replies": [
+    "accept_envelope",
+    "accept_envelope_retry",
+    "still_have_letter",
+    "decline"
+   ]
+  },
+  "pm_given": {
+   "Text": [
+    "{givequest @@Q_PM_ENVELOPE@@}",
+    "Here. Stret West Bank, by Reet's Retreat. Don't read it, eh?"
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself."
+  },
+  "pm_busy": {
+   "Text": "Gianna is in Stret West Bank, near the whom-pahs by Reet's Retreat. Did she get my letter yet?",
+   "Replies": [
+    "lost_envelope",
+    "lost_gm_ring"
+   ]
+  },
+  "gm_ring_busy": {
+   "Text": "Did you give Gianna my ring yet? She's in Stret West Bank.",
+   "Replies": [
+    "lost_gm_ring"
+   ]
+  },
+  "pm_ring_expected": {
+   "Text": "You're back! Did she say anything?",
+   "Replies": [
+    "give_ring",
+    "lost_gm_ring"
+   ]
+  },
+  "pm_new_envelope": {
+   "Text": [
+    "{spawn @@Q_PM_ITEM_ENVELOPE@@ 1}",
+    "{emote}He sighs and writes the letter out again, slower this time.{/emote}Here. Stret West Bank, by Reet's Retreat."
+   ],
+   "Fail": "no_room"
+  },
+  "gm_new_ring": {
+   "Text": [
+    "{spawn @@Q_GM_ITEM_PIETRO_RING@@ 1}",
+    "{emote}He goes quiet, then pulls a second ring from his pocket.{/emote}I had two made. Don't tell her. Take it to her, please."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full, friend. Make some room and ask me again."
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not hers."
+  },
+  "pm_ring_taken": {
+   "Text": [
+    "{completequest @@Q_PM_RING@@}",
+    "{emote}He turns the ring over and laughs quietly.{/emote}",
+    "{delay 2}She kept it all this time. Here, I don't have much, but take these for your trouble."
+   ]
+  },
+  "pm_done": {
+   "Text": "Thanks again, friend. I'm going home as soon as this job is done. Probably."
+  }
+ },
+ "Trades": {
+  "gianna_ring": {
+   "If": [
+    "HasQuest @@Q_PM_RING@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PM_ITEM_GIANNA_RING@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "pm_ring_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

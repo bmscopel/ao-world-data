@@ -1,0 +1,149 @@
+[
+ {
+  "Hash": "@@Q_LS_EREMITES_KILL@@",
+  "Name": "Drive Away the Shell Eremites",
+  "Title": "Kill 5 Shell Eremites",
+  "Description": "Kill 5 Shell Eremites<BR><BR>The One Loved by the Sun, on the first level of Tinker Tower in Elysium North, asked you to drive the Shell Eremites off the beach to the north. Kill 5 of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_LS_MOB_SHELL_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LS_EREMITES_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LS_EREMITES_RETURN@@",
+  "Name": "Drive Away the Shell Eremites",
+  "Title": "Return to The One Loved by the Sun",
+  "Description": "Return to The One Loved by the Sun<BR><BR>You killed five Shell Eremites. Return to The One Loved by the Sun in Tinker Tower.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_LS_REWARD_EREMITES@@",
+   "Credits": 100000,
+   "Xp": 30000
+  }
+ },
+ {
+  "Hash": "@@Q_LS_PEARL_COILING@@",
+  "Name": "Diving for Pearls",
+  "Title": "Kill the Coiling Eremite",
+  "Description": "Kill the Coiling Eremite<BR><BR>The One Loved by the Sun asked you to dive for the Pearl of the Endless Sea. Three great Eremites guard the shoreline north of Tinker Tower: the Coiling, the Bending and the Swirling Eremite. Kill the Coiling Eremite.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LS_MOB_COILING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LS_PEARL_BENDING@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LS_PEARL_BENDING@@",
+  "Name": "Diving for Pearls",
+  "Title": "Kill the Bending Eremite",
+  "Description": "Kill the Bending Eremite<BR><BR>The One Loved by the Sun asked you to dive for the Pearl of the Endless Sea. Three great Eremites guard the shoreline north of Tinker Tower: the Coiling, the Bending and the Swirling Eremite. Kill the Bending Eremite.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LS_MOB_BENDING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LS_PEARL_SWIRLING@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LS_PEARL_SWIRLING@@",
+  "Name": "Diving for Pearls",
+  "Title": "Kill the Swirling Eremite",
+  "Description": "Kill the Swirling Eremite<BR><BR>The One Loved by the Sun asked you to dive for the Pearl of the Endless Sea. Three great Eremites guard the shoreline north of Tinker Tower: the Coiling, the Bending and the Swirling Eremite. Kill the Swirling Eremite.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LS_MOB_SWIRLING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LS_PEARL_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_LS_PEARL_RETURN@@",
+  "Name": "Diving for Pearls",
+  "Title": "Give the Pearl of the Endless Sea to The One Loved by the Sun",
+  "Description": "Give the Pearl of the Endless Sea to The One Loved by the Sun<BR><BR>The last Eremite gave up the Pearl of the Endless Sea. Give it to The One Loved by the Sun in Tinker Tower.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LS_NPC_LOVED_BY_SUN@@",
+   "SpecItem": "@@Q_LS_ITEM_PEARL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_LS_REWARD_PEARL@@",
+   "Credits": 250000,
+   "Xp": 200000
+  },
+  "StartItems": [
+   {
+    "Id": 259807,
+    "Name": "Pearl of the Endless Sea",
+    "Quality": 1
+   }
+  ]
+ }
+]

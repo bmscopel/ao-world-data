@@ -1,0 +1,26 @@
+{
+ "Npc": "Ecclesiast Enel Gil",
+ "Nodes": {
+  "n0": "{emote}Silently the Ecclesiast looks you deep in the eyes. A strange sensation of being read flows through your body. The second he turns his eyes down, you feel a wave of relief.{/emote}"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Ecclesiast Enel Gil",
+   "NpcType": 50000,
+   "NpcInstance": 9503610,
+   "Playfield": "Central Elysium",
+   "Started": 1796219122957,
+   "LastLine": 1796219122958,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Silently the Ecclesiast looks you deep in the eyes. A strange sensation of being read flows through your body. The second he turns his eyes down, you feel a wave of relief."
+    }
+   ]
+  }
+ ]
+}

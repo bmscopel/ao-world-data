@@ -1,0 +1,98 @@
+{
+ "@@Q_AI13_AREA13@@": {
+  "kind": "quest",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_BOUNTY@@": {
+  "kind": "quest",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_EXEMPLAR@@": {
+  "kind": "quest",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_PARAGON@@": {
+  "kind": "quest",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_R_CORE13@@": {
+  "kind": "reward",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_R_EXEMPLAR@@": {
+  "kind": "reward",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_R_PARAGON@@": {
+  "kind": "reward",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_NPC_SECURITY_ADMIN@@": {
+  "kind": "npc",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_NPC_CHITTICK@@": {
+  "kind": "npc",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_NPC_OBSERVER@@": {
+  "kind": "npc",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_NPC_LIAISON@@": {
+  "kind": "npc",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_UNICORN_TROOPER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_SENTRY@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_SUPPORT@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_GENESPLICER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_REGULAR@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_VECTOR@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_MOB_LARVA@@": {
+  "kind": "mob",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_NANO_SUPPORT_REFLECT@@": {
+  "kind": "other",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_ITEM_VIDEO_UNIT@@": {
+  "kind": "item",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_ITEM_AUDIO_PROCESSOR@@": {
+  "kind": "item",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_ITEM_RANK_ID@@": {
+  "kind": "item",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_ITEM_WATER_UNIT@@": {
+  "kind": "item",
+  "quest": "ai-sector-13"
+ },
+ "@@Q_AI13_ITEM_HELMET@@": {
+  "kind": "item",
+  "quest": "ai-sector-13"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "Npcs": [
+  "@@Q_GAU_NPC_WARP@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_GAU_RUN@@",
+    "HasQuest @@Q_GAU_AZI@@"
+   ],
+   "Say": "open"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_ready"
+  }
+ ],
+ "Replies": {
+  "enter": {
+   "Text": "Step into the warp.",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "leave": {
+   "Text": "Not now.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The warp spins open where Vizaresh fell. It will not stay long.{/emote}",
+   "Replies": [
+    "enter",
+    "leave"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_GAU_AZI@@}",
+    "{givequest @@Q_GAU_RUN@@}",
+    "{emote}The warp takes your measure and leaves a key in your hand. Share it with your team before it closes.{/emote}"
+   ],
+   "Fail": "refused"
+  },
+  "open": {
+   "Text": "{emote}The warp already knows you. Use your key.{/emote}"
+  },
+  "not_ready": {
+   "Text": "{emote}The warp flickers and will not take you.{/emote}"
+  },
+  "refused": {
+   "Text": "{emote}The warp shudders. Try again in a moment.{/emote}"
+  }
+ }
+}

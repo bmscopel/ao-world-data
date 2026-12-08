@@ -1,0 +1,198 @@
+[
+ {
+  "Hash": "@@Q_IGU_PAGE@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Trade the Yomi page to Hypnagogic Ixi-Lum Van",
+  "Description": "Trade the Yomi page to Hypnagogic Ixi-Lum Van<BR><BR>Hypnagogic Ixi-Lum Van wants a Page From The Yomi Grimoire. The catacomb bosses of Adonis carry them, and they can be traded. Trade the page to Hypnagogic Ixi-Lum Van in the western 100% suppression gas room just before the core of the Unredeemed temple, Penumbra.<BR><BR><font color=\"#FFFFFF\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#006699\">Give the book to Prophet Urga Van</font><BR><font color=\"#006699\">Show the book to Unredeemed Vanya</font><BR><font color=\"#006699\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#006699\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#006699\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#006699\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_NPC_IXI_LUM_VAN@@",
+   "SpecItem": "@@Q_IGU_ITEM_YOMI_PAGE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_PRIEST@@",
+  "Reward": {
+   "Hash": "@@Q_IGU_R_BOOK@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_IGU_PRIEST@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Give the book to Prophet Urga Van",
+  "Description": "Give the book to Prophet Urga Van<BR><BR>Hypnagogic Ixi-Lum Van turned the page into The Book of Insignificant Rituals. Show it to Prophet Urga Van, in the 100% suppression gas room, a short walk south of its entrance, Unredeemed temple, Penumbra. He keeps nothing; he calls Unredeemed Vanya.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#FFFFFF\">Give the book to Prophet Urga Van</font><BR><font color=\"#006699\">Show the book to Unredeemed Vanya</font><BR><font color=\"#006699\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#006699\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#006699\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#006699\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_NPC_URGA_VAN@@",
+   "SpecItem": "@@Q_IGU_ITEM_BOOK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_DEITY_BOOK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IGU_DEITY_BOOK@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Show the book to Unredeemed Vanya",
+  "Description": "Show the book to Unredeemed Vanya<BR><BR>Unredeemed Vanya waits in the eastern 75% suppression room. Ask him about the Ice Golem, tell him you must meet Ergo, and hand him the book. If he is gone, ask Prophet Urga Van to call him again.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#909090\">Give the book to Prophet Urga Van</font><BR><font color=\"#FFFFFF\">Show the book to Unredeemed Vanya</font><BR><font color=\"#006699\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#006699\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#006699\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#006699\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_NPC_VANYA_TALK@@",
+   "SpecItem": "@@Q_IGU_ITEM_BOOK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_HEART@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IGU_HEART@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Kill Redeemed Cama",
+  "Description": "Kill Redeemed Cama<BR><BR>Unredeemed Vanya wants Redeemed Cama dead, and Cama's Beating Heart as proof. You have 10 hours. If you already carry the heart, bring it. If not, go to the Redeemed temple: kill Venerable Ecclesiast Cama Bela, loot the Sacred Blueprint of Cama, and trade it with the Sealed instructions to Ardent Gulu Van. Kill what the ritual wakes, then Redeemed Cama.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#909090\">Give the book to Prophet Urga Van</font><BR><font color=\"#909090\">Show the book to Unredeemed Vanya</font><BR><font color=\"#FFFFFF\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#006699\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#006699\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#006699\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_NPC_URGA_VAN@@",
+   "SpecItem": "@@Q_IGU_ITEM_CAMA_HEART@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_LIFELESS@@",
+  "ExpiresAfterHours": 10,
+  "Reward": {
+   "Hash": "@@Q_IGU_R_LIFELESS@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 234919,
+    "Name": "Sealed instructions to Ardent Gulu Van",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_IGU_LIFELESS@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Give Cama's Lifeless Heart to Unredeemed Vanya",
+  "Description": "Give Cama's Lifeless Heart to Unredeemed Vanya<BR><BR>Prophet Urga Van drained the heart and called Unredeemed Vanya again. Give Cama's Lifeless Heart to Unredeemed Vanya.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#909090\">Give the book to Prophet Urga Van</font><BR><font color=\"#909090\">Show the book to Unredeemed Vanya</font><BR><font color=\"#909090\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#FFFFFF\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#006699\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#006699\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_NPC_VANYA_TALK@@",
+   "SpecItem": "@@Q_IGU_ITEM_CAMA_LIFELESS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_CRYSTAL@@",
+  "Reward": {
+   "Hash": "@@Q_IGU_R_PATTERN@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_IGU_CRYSTAL@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Novictalize the Great Ice Golem pattern",
+  "Description": "Novictalize the Great Ice Golem pattern<BR><BR>Fill the Complete Blueprint Pattern of 'The Great Ice Golem' with a Crystal Filled by the Source, then refine the etched crystal with Subdued Flow of Novictum. You must make the Novictalized Notum Crystal yourself, while this step is active.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#909090\">Give the book to Prophet Urga Van</font><BR><font color=\"#909090\">Show the book to Unredeemed Vanya</font><BR><font color=\"#909090\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#909090\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#FFFFFF\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#006699\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_IGU_ITEM_GOLEM_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_GOLEM@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IGU_GOLEM@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Kill the Great Ice Golem",
+  "Description": "Kill the Great Ice Golem<BR><BR>Use the Novictalized Notum Crystal on the level 210 Incarnator at Penumbra 2492x1069 and kill the Great Ice Golem. It drops six slightly dented molars. Bring a team: it casts area nukes.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#909090\">Give the book to Prophet Urga Van</font><BR><font color=\"#909090\">Show the book to Unredeemed Vanya</font><BR><font color=\"#909090\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#909090\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#909090\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#FFFFFF\">Kill the Great Ice Golem</font><BR><font color=\"#006699\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_MOB_GOLEM@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_IGU_ERGO@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_IGU_ERGO@@",
+  "Name": "Ice Golem Pattern Quest",
+  "Title": "Trade a molar and your Rimy ring to Ergo",
+  "Description": "Trade a molar and your Rimy ring to Ergo<BR><BR>Ergo waits in northern Penumbra, above the icy area. Trade him one slightly dented molar and the Rimy ring of your unit. He gives back the Sanguine ring of the same unit.<BR><BR><font color=\"#909090\">Trade the Yomi page to Hypnagogic Ixi-Lum Van</font><BR><font color=\"#909090\">Give the book to Prophet Urga Van</font><BR><font color=\"#909090\">Show the book to Unredeemed Vanya</font><BR><font color=\"#909090\">Bring Cama's Beating Heart to Prophet Urga Van</font><BR><font color=\"#909090\">Give Cama's Lifeless Heart to Unredeemed Vanya</font><BR><font color=\"#909090\">Novictalize the Great Ice Golem pattern</font><BR><font color=\"#909090\">Kill the Great Ice Golem</font><BR><font color=\"#FFFFFF\">Trade a molar and your Rimy ring to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_IGU_NPC_ERGO@@",
+   "SpecItem": "@@Q_IGU_ITEM_MOLAR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_JACKSON_TURNFLOAT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_LEAVES@@"
+   ],
+   "Say": "leaves"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "leaves": {
+   "Text": [
+    "{completequest @@Q_XCO_LEAVES@@}",
+    "The Yutto's sick? I've got leaves for that.",
+    "{delay 1}Tanacetum. Mix them with Molokh Ambergris; the Molokhs around here have it."
+   ]
+  },
+  "fallback": {
+   "Text": "Keep it down. I'm watching the Golems."
+  }
+ }
+}

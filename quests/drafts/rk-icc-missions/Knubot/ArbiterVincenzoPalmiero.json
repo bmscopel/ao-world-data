@@ -1,0 +1,132 @@
+{
+ "Npcs": [
+  "@@Q_ICC_NPC_PALMIERO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_ICC_AI_HACKERS@@,@@Q_ICC_AI_GENERALS@@,@@Q_ICC_AI_SHIP@@,@@Q_ICC_AI_LEADER@@,@@Q_ICC_AI_SINUH@@,@@Q_ICC_AI_RALPH@@,@@Q_ICC_DUST_GENERAL@@,@@Q_ICC_DUST_MIKKELSEN@@,@@Q_ICC_DUST_AUNE@@,@@Q_ICC_DUST_VORTEXX@@,@@Q_ICC_DUST_RALPH@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ICC_AI_LOCK@@",
+    "HasQuest @@Q_ICC_DUST_LOCK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    }
+   ],
+   "Say": "resting"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "too_low"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "Does the ICC have an assignment for me?",
+   "Goto": "offer"
+  },
+  "ai": {
+   "Text": "I'll take the Alien Invasion assignment.",
+   "If": [
+    "!HasQuest @@Q_ICC_AI_LOCK@@",
+    "!HasAnyQuest @@Q_ICC_AI_HACKERS@@,@@Q_ICC_AI_GENERALS@@,@@Q_ICC_AI_SHIP@@,@@Q_ICC_AI_LEADER@@,@@Q_ICC_AI_SINUH@@,@@Q_ICC_AI_RALPH@@,@@Q_ICC_DUST_GENERAL@@,@@Q_ICC_DUST_MIKKELSEN@@,@@Q_ICC_DUST_AUNE@@,@@Q_ICC_DUST_VORTEXX@@,@@Q_ICC_DUST_RALPH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    }
+   ],
+   "Goto": "ai_given"
+  },
+  "dust": {
+   "Text": "I'll take the Dust Brigade assignment.",
+   "If": [
+    "!HasQuest @@Q_ICC_DUST_LOCK@@",
+    "!HasAnyQuest @@Q_ICC_AI_HACKERS@@,@@Q_ICC_AI_GENERALS@@,@@Q_ICC_AI_SHIP@@,@@Q_ICC_AI_LEADER@@,@@Q_ICC_AI_SINUH@@,@@Q_ICC_AI_RALPH@@,@@Q_ICC_DUST_GENERAL@@,@@Q_ICC_DUST_MIKKELSEN@@,@@Q_ICC_DUST_AUNE@@,@@Q_ICC_DUST_VORTEXX@@,@@Q_ICC_DUST_RALPH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    }
+   ],
+   "Goto": "dust_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "bye"
+  }
+ },
+ "Lines": {
+  "too_low": {
+   "Text": "The assignments on my desk call for veterans. Come back when you have more experience."
+  },
+  "hello": {
+   "Text": [
+    "{emote}The Arbiter looks up from a stack of reports.{/emote}",
+    "Neutral ground stays neutral because someone does the work. Interested?"
+   ],
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "Two files are open. The alien incursions, from the Hacker'Uri up to Technomaster Sinuh. And the Dust Brigade's commanders.",
+    "{delay 2}Report to Ralph at the Holo Deck when a file is closed. I can only hand you each file once a week."
+   ],
+   "Replies": [
+    "ai",
+    "dust",
+    "decline"
+   ]
+  },
+  "ai_given": {
+   "Text": [
+    "{givequest @@Q_ICC_AI_LOCK@@}",
+    "{givequest @@Q_ICC_AI_HACKERS@@}",
+    "Start with ten Hacker'Uri. Ralph will have the rest of the file."
+   ]
+  },
+  "dust_given": {
+   "Text": [
+    "{givequest @@Q_ICC_DUST_LOCK@@}",
+    "{givequest @@Q_ICC_DUST_GENERAL@@}",
+    "A DustBrigade General first, then the three Ground Chiefs: Mikkelsen, Aune and Vortexx."
+   ]
+  },
+  "busy": {
+   "Text": "You have an open file. Close it and report to Ralph."
+  },
+  "bye": {
+   "Text": "The ICC thanks you for your time."
+  },
+  "resting": {
+   "Text": [
+    "{emote}The Arbiter doesn't look up.{/emote}",
+    "You've had both files this week. The ICC can't hand you more until the week is out."
+   ]
+  }
+ }
+}

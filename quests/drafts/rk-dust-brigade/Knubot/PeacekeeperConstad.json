@@ -1,0 +1,519 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_CONSTAD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_DB_FINAL@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_GAMMA_RET@@"
+   ],
+   "Say": "gamma_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_RECON_RET@@"
+   ],
+   "Say": "recon_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_RELAY_RET@@"
+   ],
+   "Say": "relays_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_COURSEY_RET@@"
+   ],
+   "Say": "coursey_back"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_CONSTAD_2@@"
+   ],
+   "Say": "fontain_word"
+  },
+  {
+   "Any": [
+    "HasQuest @@Q_DB_ENCRYPTED@@",
+    "HasQuest @@Q_DB_HACKED@@",
+    "HasQuest @@Q_DB_CODES@@",
+    "HasQuest @@Q_DB_CARD_2@@"
+   ],
+   "Say": "hand_over"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_RECON_RET@@ done",
+    "!quest @@Q_DB_HACK@@ done",
+    "!HasAnyQuest @@Q_DB_SGT_1@@,@@Q_DB_SGT_2@@,@@Q_DB_SGT_3@@,@@Q_DB_SGT_4@@,@@Q_DB_HACK@@"
+   ],
+   "Say": "sgt_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_HACKED@@ done",
+    "!quest @@Q_DB_RELAY_5@@ done",
+    "!HasAnyQuest @@Q_DB_RELAY_1@@,@@Q_DB_RELAY_2@@,@@Q_DB_RELAY_3@@,@@Q_DB_RELAY_4@@,@@Q_DB_RELAY_5@@"
+   ],
+   "Say": "relay_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_CODES@@ done",
+    "!HasQuest @@Q_DB_DB2@@",
+    "!quest @@Q_DB_DB2@@ done"
+   ],
+   "Say": "db2_retry"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_DB2@@ done",
+    "quest @@Q_DB_COURSEY@@ none"
+   ],
+   "Say": "final_offer"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_HACK@@"
+   ],
+   "Say": "hack_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_DB_RELAY_1@@,@@Q_DB_RELAY_2@@,@@Q_DB_RELAY_3@@,@@Q_DB_RELAY_4@@,@@Q_DB_RELAY_5@@"
+   ],
+   "Say": "relay_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_DB_FONTAIN@@,@@Q_DB_ATALAS@@,@@Q_DB_ATALAS_RET@@,@@Q_DB_MEYERS@@,@@Q_DB_SOLARE@@,@@Q_DB_SOLARE_RET@@,@@Q_DB_TOWER@@,@@Q_DB_TOWER_FIGHT@@,@@Q_DB_ENCRYPTED@@,@@Q_DB_CHECK_1@@,@@Q_DB_CHECK_2@@,@@Q_DB_CHECK_3@@,@@Q_DB_CHECK_4@@,@@Q_DB_CHECK_5@@,@@Q_DB_GAMMA@@,@@Q_DB_GAMMA_RET@@,@@Q_DB_RECON_1@@,@@Q_DB_RECON_2@@,@@Q_DB_RECON_3@@,@@Q_DB_RECON_RET@@,@@Q_DB_SGT_1@@,@@Q_DB_SGT_2@@,@@Q_DB_SGT_3@@,@@Q_DB_SGT_4@@,@@Q_DB_HACK@@,@@Q_DB_HACKED@@,@@Q_DB_RELAY_1@@,@@Q_DB_RELAY_2@@,@@Q_DB_RELAY_3@@,@@Q_DB_RELAY_4@@,@@Q_DB_RELAY_5@@,@@Q_DB_RELAY_RET@@,@@Q_DB_SEAN@@,@@Q_DB_DEFEND@@,@@Q_DB_SEAN_TALK@@,@@Q_DB_CODES@@,@@Q_DB_DB2@@,@@Q_DB_COURSEY@@,@@Q_DB_COURSEY_RET@@,@@Q_DB_FONTAIN_2@@,@@Q_DB_CONSTAD_2@@,@@Q_DB_SCOOP@@,@@Q_DB_TAG_1@@,@@Q_DB_TAG_2@@,@@Q_DB_TAG_3@@,@@Q_DB_TAG_4@@,@@Q_DB_TAG_5@@,@@Q_DB_TAG_RET@@,@@Q_DB_CARD_2@@,@@Q_DB_FINAL@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_FONTAIN@@ done"
+   ],
+   "Say": "lost"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 204
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "accept": {
+   "Text": "I'll go to Fontain.",
+   "If": [
+    "quest @@Q_DB_FONTAIN@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 204
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "start"
+  },
+  "what": {
+   "Text": "What is the Dust Brigade up to?",
+   "Goto": "what"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "close"
+  },
+  "give": {
+   "Text": "Here.",
+   "Goto": "trade"
+  },
+  "retry_sgt": {
+   "Text": "I ran out of time at the camp. Again?",
+   "If": [
+    "!HasAnyQuest @@Q_DB_SGT_1@@,@@Q_DB_SGT_2@@,@@Q_DB_SGT_3@@,@@Q_DB_SGT_4@@,@@Q_DB_HACK@@"
+   ],
+   "Goto": "sgt_again"
+  },
+  "retry_relay": {
+   "Text": "The towers reset before I finished.",
+   "If": [
+    "!HasAnyQuest @@Q_DB_RELAY_1@@,@@Q_DB_RELAY_2@@,@@Q_DB_RELAY_3@@,@@Q_DB_RELAY_4@@,@@Q_DB_RELAY_5@@"
+   ],
+   "Goto": "relay_again"
+  },
+  "retry_db2": {
+   "Text": "I need another way into Deus Ex Machina.",
+   "If": [
+    "!HasQuest @@Q_DB_DB2@@",
+    "!quest @@Q_DB_DB2@@ done"
+   ],
+   "Goto": "db2_again"
+  },
+  "final": {
+   "Text": "I'm ready for the last job.",
+   "If": [
+    "quest @@Q_DB_DB2@@ done",
+    "quest @@Q_DB_COURSEY@@ none"
+   ],
+   "Goto": "final_given"
+  },
+  "lost_encrypted": {
+   "Text": "I lost the chips.",
+   "If": [
+    "HasQuest @@Q_DB_ENCRYPTED@@",
+    "!has @@Q_DB_ITEM_ENCRYPTED@@"
+   ],
+   "Goto": "new_encrypted"
+  },
+  "lost_hacked": {
+   "Text": "I lost the chips.",
+   "If": [
+    "HasQuest @@Q_DB_HACKED@@",
+    "!has @@Q_DB_ITEM_HACKED@@"
+   ],
+   "Goto": "new_hacked"
+  },
+  "lost_codes": {
+   "Text": "I lost the codes.",
+   "If": [
+    "HasQuest @@Q_DB_CODES@@",
+    "!has @@Q_DB_ITEM_CODES@@"
+   ],
+   "Goto": "new_codes"
+  },
+  "lost_card2": {
+   "Text": "I lost Coursey's datacard.",
+   "If": [
+    "HasQuest @@Q_DB_CARD_2@@",
+    "!has @@Q_DB_ITEM_DATACARD_2@@"
+   ],
+   "Goto": "new_card2"
+  },
+  "lost_tool": {
+   "Text": "I lost the hacking tool.",
+   "If": [
+    "HasAnyQuest @@Q_DB_HACK@@,@@Q_DB_RELAY_1@@,@@Q_DB_RELAY_2@@,@@Q_DB_RELAY_3@@,@@Q_DB_RELAY_4@@,@@Q_DB_RELAY_5@@",
+    "!has @@Q_DB_ITEM_TOOL@@"
+   ],
+   "Goto": "new_tool"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Constad keeps one eye on a wall of monitors.{/emote}",
+    "{delay 1}The Dust Brigade is moving again and I am short of people I trust. Priest Fontain in the City of Home has a lead. Will you take it?"
+   ],
+   "Replies": [
+    "what",
+    "accept",
+    "decline"
+   ]
+  },
+  "what": {
+   "Text": [
+    "Relays, encrypted chatter, sergeants drilling new recruits in the Fouls Plain. Someone is putting the Brigade back together.",
+    "{delay 2}Fontain heard something first. Start with him."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "start": {
+   "Text": [
+    "{givequest @@Q_DB_FONTAIN@@}",
+    "Priest Fontain, City of Home, Broken Shores. Tell him I sent you."
+   ]
+  },
+  "hand_over": {
+   "Text": "You have something for me?",
+   "Replies": [
+    "give",
+    "lost_encrypted",
+    "lost_hacked",
+    "lost_codes",
+    "lost_card2"
+   ]
+  },
+  "new_encrypted": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_ENCRYPTED@@ 1}",
+    "Our people pulled a copy off the tower's logs. Do not lose this one."
+   ],
+   "Fail": "no_room"
+  },
+  "new_hacked": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_HACKED@@ 1}",
+    "The terminal mirrored its dump to us. Here is a copy."
+   ],
+   "Fail": "no_room"
+  },
+  "new_codes": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_CODES@@ 1}",
+    "Sean sent a copy of the codes ahead of you. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "new_card2": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_DATACARD_2@@ 1}",
+    "Coursey sent me the same data. Here is a fresh card; hand it back to me."
+   ],
+   "Fail": "no_room"
+  },
+  "hack_busy": {
+   "Text": "The sergeants are down? Then the tool goes into the Primary Terminal. Move, the clock is running.",
+   "Replies": [
+    "lost_tool"
+   ]
+  },
+  "relay_busy": {
+   "Text": "The relay towers will not wait. Use the hacking tool on each one.",
+   "Replies": [
+    "lost_tool"
+   ]
+  },
+  "new_tool": {
+   "Text": [
+    "{spawn @@Q_DB_ITEM_TOOL@@ 1}",
+    "My last spare. Do not lose this one."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make room first."
+  },
+  "trade": {
+   "Text": [
+    "Put it in my hand.",
+    "{opentrade}"
+   ]
+  },
+  "encrypted_taken": {
+   "Text": [
+    "{take @@Q_DB_ITEM_ENCRYPTED@@ 1}",
+    "{completequest @@Q_DB_ENCRYPTED@@}",
+    "{givequest @@Q_DB_CHECK_1@@}",
+    "Encrypted, but it tells me where they talk. Five checkpoint relays in Mort. Visit every one."
+   ],
+   "Fail": "take_failed"
+  },
+  "gamma_done": {
+   "Text": [
+    "{completequest @@Q_DB_GAMMA_RET@@}",
+    "{givequest @@Q_DB_RECON_1@@}",
+    "Aune herself? Then we are close. Take this for your trouble.",
+    "{delay 2}Next, the Secluded Camp in the Eastern Fouls Plain. Look at their terminals. Do not touch anything yet."
+   ]
+  },
+  "recon_done": {
+   "Text": [
+    "{completequest @@Q_DB_RECON_RET@@}",
+    "{givequest @@Q_DB_SGT_1@@}",
+    "The Primary Terminal it is. Their four drill sergeants go first: Nortin, Weston, Estare and Sotoh. You have two hours. When they are down, the hacking tool goes into the Primary Terminal."
+   ]
+  },
+  "hacked_taken": {
+   "Text": [
+    "{take @@Q_DB_ITEM_HACKED@@ 1}",
+    "{completequest @@Q_DB_HACKED@@}",
+    "{givequest @@Q_DB_RELAY_1@@}",
+    "Good. These chips name five relay towers. Hack every one of them with the same tool, and do not dawdle: each one resets quickly."
+   ],
+   "Fail": "take_failed"
+  },
+  "relays_done": {
+   "Text": [
+    "{completequest @@Q_DB_RELAY_RET@@}",
+    "{givequest @@Q_DB_SEAN@@}",
+    "The Brigade knows we are inside their network now. They will go after Sean Powell at the Secluded Base. Get there first."
+   ]
+  },
+  "codes_shown": {
+   "Text": [
+    "{completequest @@Q_DB_CODES@@}",
+    "{givequest @@Q_DB_DB2@@}",
+    "Their own security codes. Keep them; they will get you into the Dust Brigade Dig Site in Perpetual Wastelands.",
+    "{delay 2}One more thing before I trust what we have: Deus Ex Machina. Take your team."
+   ]
+  },
+  "fontain_word": {
+   "Text": [
+    "{completequest @@Q_DB_CONSTAD_2@@}",
+    "So Fontain agrees. Go back to Coursey; she has the equipment for the last part."
+   ]
+  },
+  "coursey_back": {
+   "Text": [
+    "{completequest @@Q_DB_COURSEY_RET@@}",
+    "So she sees it too. Before we act, I want Priest Fontain's view. City of Home again, I am afraid."
+   ]
+  },
+  "card2_taken": {
+   "Text": [
+    "{take @@Q_DB_ITEM_DATACARD_2@@ 1}",
+    "{completequest @@Q_DB_CARD_2@@}",
+    "Five towers, five readings. That is where they are hiding. Go back to Coursey; she has earned the last word, and so have you."
+   ],
+   "Fail": "take_failed"
+  },
+  "sgt_retry": {
+   "Text": "The camp is on alert again, I take it.",
+   "Replies": [
+    "retry_sgt"
+   ]
+  },
+  "sgt_again": {
+   "Text": [
+    "{givequest @@Q_DB_SGT_1@@}",
+    "Start with Nortin again. Two hours."
+   ]
+  },
+  "relay_retry": {
+   "Text": "The towers slipped away from you?",
+   "Replies": [
+    "retry_relay"
+   ]
+  },
+  "relay_again": {
+   "Text": [
+    "{givequest @@Q_DB_RELAY_1@@}",
+    "From the first tower, then. Faster this time."
+   ]
+  },
+  "db2_retry": {
+   "Text": "Deus Ex Machina is still waiting.",
+   "Replies": [
+    "retry_db2"
+   ]
+  },
+  "db2_again": {
+   "Text": [
+    "{givequest @@Q_DB_DB2@@}",
+    "Here is a new way in. Take your team."
+   ]
+  },
+  "final_offer": {
+   "Text": "You came through Deus Ex Machina. Now we find out who is behind all this.",
+   "Replies": [
+    "final",
+    "decline"
+   ]
+  },
+  "final_given": {
+   "Text": [
+    "{givequest @@Q_DB_COURSEY@@}",
+    "Take this datacard to Peacekeeper Heather Coursey in Newland City. She is expecting it."
+   ]
+  },
+  "busy": {
+   "Text": "You have your orders. Check your journal."
+  },
+  "lost": {
+   "Text": "If the trail went cold, go back to whoever gave you your last orders."
+  },
+  "all_done": {
+   "Text": "The Brigade will think twice now. Thank you."
+  },
+  "take_failed": {
+   "Text": "Not like that. Keep it in your pack and hand me just that."
+  },
+  "refused": {
+   "Text": "That is not what I need."
+  },
+  "not_now": {
+   "Text": "Come back when you have a few more years of fighting behind you."
+  }
+ },
+ "Trades": {
+  "encrypted": {
+   "If": [
+    "HasQuest @@Q_DB_ENCRYPTED@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_ENCRYPTED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "encrypted_taken"
+  },
+  "hacked": {
+   "If": [
+    "HasQuest @@Q_DB_HACKED@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_HACKED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "hacked_taken"
+  },
+  "codes": {
+   "If": [
+    "HasQuest @@Q_DB_CODES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_CODES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "codes_shown"
+  },
+  "card2": {
+   "If": [
+    "HasQuest @@Q_DB_CARD_2@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_DATACARD_2@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "card2_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

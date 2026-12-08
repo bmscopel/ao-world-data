@@ -1,0 +1,55 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_MordethGarden_BossIdle",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Label": "idle"
+    },
+    {
+     "Wait": 900000
+    },
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@MOB_MGK_ODQAN@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_CHIMERA@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_AHPTA@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_USHQA@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_HO@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_HAQA@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_BIAP@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_ASASE_YA@@"
+  },
+  {
+   "Hash": "@@MOB_MGK_LOHEL@@"
+  }
+ ]
+}

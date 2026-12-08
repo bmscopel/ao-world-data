@@ -1,0 +1,130 @@
+[
+ {
+  "Hash": "@@Q_RGK_PATTERN@@",
+  "Name": "Roch Garden Key Quest",
+  "Title": "Show the Empath's pattern to Prophet Eckel-Roch",
+  "Description": "Show the Empath's pattern to Prophet Eckel-Roch<BR><BR>Prophet Eckel-Roch, inside the Unredeemed Temple in the Temple Bog of south-east Scheol, wants the Complete Blueprint Pattern of 'Weary Empath Min-Ji Liu'. The four pieces, A to D, drop from Redeemed creatures. Combine them, but do not novictalize the pattern yet. Show it to him.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RGK_NPC_ECKEL_ROCH@@",
+   "SpecItem": "@@Q_OGK_ITEM_PATTERN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_RGK_HYPNA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_RGK_HYPNA@@",
+  "Name": "Roch Garden Key Quest",
+  "Title": "Speak with Hypnagogic Urga-Xum Roch",
+  "Description": "Speak with Hypnagogic Urga-Xum Roch<BR><BR>The Prophet gave you an Insignia of Roch. Enter the Garden of Roch and find Hypnagogic Urga-Xum Roch. Show him the Complete Blueprint Pattern, and keep it as it is until the Hypnagogic has spoken.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RGK_NPC_HYPNAGOGIC@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RGK_CRAFT@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214855,
+    "Name": "Insignia of Roch",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_RGK_CRAFT@@",
+  "Name": "Roch Garden Key Quest",
+  "Title": "Novictalize the Empath's crystal",
+  "Description": "Novictalize the Empath's crystal<BR><BR>The Hypnagogic wants the pattern bound in novictum. Combine a Crystal Filled by the Source with the pattern to etch it. Combine a Disturbed Sequence of Novictum (at least the pattern's QL) with an Ancient Novictum Refiner to get a Subdued Flow of Novictum. Then combine the Subdued Flow with the etched crystal yourself: the last combine must be your own.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_OGK_ITEM_NOVICT_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RGK_KILL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_RGK_KILL@@",
+  "Name": "Roch Garden Key Quest",
+  "Title": "Kill the Weary Empath",
+  "Description": "Kill the Weary Empath<BR><BR>Target the Incarnator at Scheol Upper 899x819 and use the Novictalized Notum Crystal on it (level 95 or more is needed to use it). Weary Empath Min-Ji Liu, level 140, will appear. Kill her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_EMPATH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RGK_CLOTH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_RGK_CLOTH@@",
+  "Name": "Roch Garden Key Quest",
+  "Title": "Bring the cloth to Hypnagogic Urga-Xum Roch",
+  "Description": "Bring the cloth to Hypnagogic Urga-Xum Roch<BR><BR>The Empath left an old piece of cloth sparkling with notum. Give it to Hypnagogic Urga-Xum Roch in the Garden of Roch.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RGK_NPC_HYPNAGOGIC@@",
+   "SpecItem": "@@Q_OGK_ITEM_CLOTH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RGK_R_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 214877,
+    "Name": "Old piece of cloth sparkling with notum",
+    "Quality": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,253 @@
+{
+ "Npcs": [
+  "@@Q_BB_NPC_TUSCANY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BB_ORCHIDS@@"
+   ],
+   "Say": "orchid_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BB_PLANTS@@"
+   ],
+   "Say": "plant_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BB_PLANTS@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_BB_ORCHIDS@@ done"
+   ],
+   "Say": "second"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what": {
+   "Text": "Flowers? Out here?",
+   "Goto": "orchid_job"
+  },
+  "accept_orchid": {
+   "Text": "I'll collect them.",
+   "If": [
+    "!quest @@Q_BB_ORCHIDS@@ done",
+    "!HasQuest @@Q_BB_ORCHIDS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "orchid_given"
+  },
+  "accept_plant": {
+   "Text": "Clondyke? Fine, I'll go.",
+   "If": [
+    "quest @@Q_BB_ORCHIDS@@ done",
+    "!quest @@Q_BB_PLANTS@@ done",
+    "!HasQuest @@Q_BB_PLANTS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "plant_given"
+  },
+  "hand_in": {
+   "Text": "I have your specimens.",
+   "If": [
+    "HasAnyQuest @@Q_BB_ORCHIDS@@,@@Q_BB_PLANTS@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "not_now": {
+   "Text": "Mind the burger grease on my notes. I have nothing for you."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Tuscany is sketching something leafy on a napkin.{/emote}",
+    "Do you have an eye for flowers? Rubi-Ka hides some lovely ones."
+   ],
+   "Replies": [
+    "what",
+    "decline"
+   ]
+  },
+  "orchid_job": {
+   "Text": [
+    "Desert Orchids. Blue, pink and yellow. They grow out in the desert, even up in the north-west corner of Greater Tir County.",
+    "{delay 2}Here's a knife and three containers. Fill each one and bring them back, knife too. Watch for sandworms."
+   ],
+   "Replies": [
+    "accept_orchid",
+    "decline"
+   ]
+  },
+  "orchid_given": {
+   "Text": [
+    "{givequest @@Q_BB_ORCHIDS@@}",
+    "One container per colour. Don't mix them!"
+   ]
+  },
+  "orchid_busy": {
+   "Text": "Three full containers, one of each colour, and my knife back.",
+   "Replies": [
+    "hand_in",
+    "decline"
+   ]
+  },
+  "second": {
+   "Text": [
+    "My orchids are thriving. Now I need something harder to find.",
+    "{delay 2}A Cardboard Palm, a Fly Agaric and an Angel's Trumpet. All in Clondyke."
+   ],
+   "Replies": [
+    "accept_plant",
+    "decline"
+   ]
+  },
+  "plant_given": {
+   "Text": [
+    "{givequest @@Q_BB_PLANTS@@}",
+    "Use the plant and hold still while you take the cutting. Be gentle."
+   ]
+  },
+  "plant_busy": {
+   "Text": "One Cardboard Palm, one Fly Agaric, one Angel's Trumpet.",
+   "Replies": [
+    "hand_in",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Careful with them!",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not everything I asked for. I need the whole set at once."
+  },
+  "orchid_done": {
+   "Text": [
+    "{completequest @@Q_BB_ORCHIDS@@}",
+    "{emote}Tuscany beams.{/emote}",
+    "Perfect specimens! Thank you."
+   ]
+  },
+  "plant_done": {
+   "Text": [
+    "{completequest @@Q_BB_PLANTS@@}",
+    "{emote}Tuscany beams.{/emote}",
+    "You found all three! My collection is complete."
+   ]
+  },
+  "all_done": {
+   "Text": "My collection is complete, thanks to you."
+  },
+  "later": {
+   "Text": "The flowers will wait. They always do."
+  }
+ },
+ "Trades": {
+  "orchids": {
+   "If": [
+    "HasQuest @@Q_BB_ORCHIDS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BB_ITEM_BLUE_FULL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_BB_ITEM_PINK_FULL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_BB_ITEM_YELLOW_FULL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_BB_ITEM_PRUNING_KNIFE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "orchid_done"
+  },
+  "plants": {
+   "If": [
+    "HasQuest @@Q_BB_PLANTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BB_ITEM_CARDBOARD_PALM@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_BB_ITEM_FLY_AGARIC@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_BB_ITEM_ANGELS_TRUMPET@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "plant_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,69 @@
+[
+ {
+  "Hash": "@@Q_GM_FIND@@",
+  "Name": "Gianna Molla's Quest",
+  "Title": "Find Pietro Molla",
+  "Description": "Find Pietro Molla<BR><BR>Gianna Molla, by the whom-pahs near Reet's Retreat in Stret West Bank, has not heard from her husband Pietro in a long time. She thinks he is somewhere in Aegean, south-east of Rhinoman Village. Find him and talk to him.<BR><BR><font color=\"#FFFFFF\">Find Pietro Molla</font><BR><font color=\"#006699\">Bring Pietro's ring to Gianna Molla</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PM_NPC_PIETRO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 585,
+    "X": 535,
+    "Y": 0,
+    "Z": 346
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_GM_RING@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_GM_RING@@",
+  "Name": "Gianna Molla's Quest",
+  "Title": "Bring Pietro's ring to Gianna Molla",
+  "Description": "Bring Pietro's ring to Gianna Molla<BR><BR>You found Pietro Molla. He gave you his wedding ring for Gianna. Take it back to her in Stret West Bank, near Reet's Retreat, and hand it over.<BR><BR><font color=\"#909090\">Find Pietro Molla</font><BR><font color=\"#FFFFFF\">Bring Pietro's ring to Gianna Molla</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GM_NPC_GIANNA@@",
+   "SpecItem": "@@Q_GM_ITEM_PIETRO_RING@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 790,
+    "X": 1285,
+    "Y": 0,
+    "Z": 2980
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_GM_R_FURNITURE@@"
+  },
+  "StartItems": [
+   {
+    "Id": 253407,
+    "Name": "Pietro's Wedding Ring",
+    "Quality": 1
+   }
+  ]
+ }
+]

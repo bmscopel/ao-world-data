@@ -1,0 +1,276 @@
+{
+ "Npcs": [
+  "@@Q_HCF_NPC_FIELDING@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCF_DCSD@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Say": "hoover_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_job": {
+   "Text": "Anything I can do for the Clans, Commander?",
+   "Goto": "job"
+  },
+  "accept": {
+   "Text": "I'll fill your device.",
+   "If": [
+    "!HasQuest @@Q_HCF_DCSD@@",
+    "!HasQuest @@Q_HCH_DCSD@@",
+    "!has @@Q_HCF_ITEM_DCSD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "hand_in": {
+   "Text": "The device is full.",
+   "If": [
+    "HasQuest @@Q_HCF_DCSD@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_note_sprayer": {
+   "Text": "I lost your note for Smug.",
+   "If": [
+    "HasQuest @@Q_HCF_NOTE_SPRAYER@@",
+    "!has @@Q_HCF_ITEM_NOTE_SPRAYER@@"
+   ],
+   "Goto": "new_note_sprayer"
+  },
+  "lost_note_augias": {
+   "Text": "I lost your note for Smug.",
+   "If": [
+    "HasQuest @@Q_HCF_NOTE_AUGIAS@@",
+    "!has @@Q_HCF_ITEM_NOTE_AUGIAS@@"
+   ],
+   "Goto": "new_note_augias"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}The commander's hand drifts to his sidearm.{/emote}You are a long way from friends. Leave."
+  },
+  "not_now": {
+   "Text": "I need seasoned fighters, not tourists or legends. Nothing for you today.",
+   "Replies": [
+    "lost_note_sprayer",
+    "lost_note_augias"
+   ]
+  },
+  "hello": {
+   "Text": [
+    "{emote}Fielding looks up from a supply manifest.{/emote}",
+    "Back from the front? Good. I can use you."
+   ],
+   "Replies": [
+    "what_job",
+    "lost_note_sprayer",
+    "lost_note_augias",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": [
+    "Omni-Tek's patrols in Avalon carry weapons we want to study, and that they will miss.",
+    "{delay 2}Take this storage device. Bring it back with twelve of one kind inside: Westinghouse burners, Minami Love Rains or M150s. The Defense Patrollers, Guards and Scouts carry them."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_HCF_DCSD@@}",
+    "Twelve of one kind, combined into the device. Don't mix them. Dismissed."
+   ]
+  },
+  "later": {
+   "Text": "Then go. I have a base to run."
+  },
+  "busy": {
+   "Text": "Twelve weapons of one kind, in the device. Bring it when it is full.",
+   "Replies": [
+    "hand_in",
+    "lost_note_sprayer",
+    "lost_note_augias",
+    "decline"
+   ]
+  },
+  "hoover_busy": {
+   "Text": "You are carrying a device for Hoover already. Finish his job first.",
+   "Replies": [
+    "lost_note_sprayer",
+    "lost_note_augias"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not a full device. Twelve of one kind, soldier, and finish with Smug before I hand you another note."
+  },
+  "done_west": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_DCSD_WEST_12@@ 1}",
+    "{completequest @@Q_HCF_DCSD@@}",
+    "{givequest @@Q_HCF_NOTE_SPRAYER@@}",
+    "Twelve Westinghouses. Fine work.",
+    "{delay 2}Here is your token. Take this note to Supply Master Smug as well; he owes me a Corrosion Sprayer."
+   ],
+   "Fail": "take_failed"
+  },
+  "done_minami": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_DCSD_MINAMI_12@@ 1}",
+    "{completequest @@Q_HCF_DCSD@@}",
+    "{givequest @@Q_HCF_NOTE_AUGIAS@@}",
+    "Twelve Minamis. Fine work.",
+    "{delay 2}Here is your token. Take this note to Supply Master Smug as well; he owes me an Augias Ejector."
+   ],
+   "Fail": "take_failed"
+  },
+  "done_m150": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_DCSD_M150_12@@ 1}",
+    "{completequest @@Q_HCF_DCSD@@}",
+    "Twelve M150s. Here is your token.",
+    "{delay 2}No note for these. The turrets that would use them never came off the line."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Where did the device go? Come back when you have it on you."
+  },
+  "new_note_sprayer": {
+   "Text": [
+    "{spawn @@Q_HCF_ITEM_NOTE_SPRAYER@@ 1}",
+    "{emote}Fielding writes the note out again.{/emote}One Corrosion Sprayer. Smug knows what it means."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make room and ask again."
+  },
+  "new_note_augias": {
+   "Text": [
+    "{spawn @@Q_HCF_ITEM_NOTE_AUGIAS@@ 1}",
+    "{emote}Fielding writes the note out again.{/emote}One Augias Ejector. Smug knows what it means."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "dcsd_west": {
+   "If": [
+    "HasQuest @@Q_HCF_DCSD@@",
+    "!HasQuest @@Q_HCF_NOTE_SPRAYER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_DCSD_WEST_12@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "done_west"
+  },
+  "dcsd_minami": {
+   "If": [
+    "HasQuest @@Q_HCF_DCSD@@",
+    "!HasQuest @@Q_HCF_NOTE_AUGIAS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_DCSD_MINAMI_12@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "done_minami"
+  },
+  "dcsd_m150": {
+   "If": [
+    "HasQuest @@Q_HCF_DCSD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_DCSD_M150_12@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "done_m150"
+  }
+ },
+ "TradeRefused": "refused"
+}

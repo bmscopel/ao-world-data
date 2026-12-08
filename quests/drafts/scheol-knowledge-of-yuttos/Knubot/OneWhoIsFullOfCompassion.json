@@ -1,0 +1,155 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_FULL_OF_COMPASSION@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_MATE@@"
+   ],
+   "Say": "fang"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_KY_CHIMERA_RET@@"
+   ],
+   "Say": "chimera_ret"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_CHIMERA_1@@,@@Q_KY_CHIMERA_2@@,@@Q_KY_CHIMERA_3@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_MATE@@ done",
+    "!quest @@Q_KY_CHIMERA_1@@ done",
+    "!HasQuest @@Q_KY_CHIMERA_1@@"
+   ],
+   "Say": "chimera"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_CHIMERA_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_fang": {
+   "Text": "One Who Never Stops Looking sent his fang.",
+   "If": [
+    "HasQuest @@Q_KY_MATE@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_chimera": {
+   "Text": "I'll collar them.",
+   "If": [
+    "!quest @@Q_KY_CHIMERA_1@@ done",
+    "!HasQuest @@Q_KY_CHIMERA_1@@"
+   ],
+   "Goto": "chimera_given"
+  },
+  "lost_collar": {
+   "Text": "I lost the collar.",
+   "If": [
+    "HasAnyQuest @@Q_KY_CHIMERA_1@@,@@Q_KY_CHIMERA_2@@,@@Q_KY_CHIMERA_3@@",
+    "!has @@Q_KY_ITEM_COLLAR@@"
+   ],
+   "Goto": "reissue_collar"
+  }
+ },
+ "Lines": {
+  "fang": {
+   "Text": "{emote}She notices the fang you carry.{/emote}Who sent you?",
+   "Replies": [
+    "give_fang"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "fang_done": {
+   "Text": [
+    "{take @@Q_KY_ITEM_CHIMERA_FANG@@ 1}",
+    "{completequest @@Q_KY_MATE@@}",
+    "He worries. Since you are here, help me.",
+    "{delay 2}The chimeras are sick. Put this collar on a Sickly Chimera so I can find it, three times."
+   ],
+   "Replies": [
+    "accept_chimera"
+   ],
+   "Fail": "take_failed"
+  },
+  "chimera_given": {
+   "Text": [
+    "{givequest @@Q_KY_CHIMERA_1@@}",
+    "Gently."
+   ]
+  },
+  "chimera_ret": {
+   "Text": [
+    "{completequest @@Q_KY_CHIMERA_RET@@}",
+    "Three found, three healing. Take this list to my mate, he will want to know."
+   ]
+  },
+  "busy": {
+   "Text": "Three Sickly Chimeras. Use the collar on each.",
+   "Replies": [
+    "lost_collar"
+   ]
+  },
+  "chimera": {
+   "Text": "Will you help the chimeras?",
+   "Replies": [
+    "accept_chimera"
+   ]
+  },
+  "all_done": {
+   "Text": "The chimeras rest. Thank you."
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto tends a sleeping chimera.{/emote}"
+  },
+  "take_failed": {
+   "Text": "{emote}The Yutto gives it back.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_collar": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_COLLAR@@ 1}",
+    "{emote}She hands you another collar.{/emote}The chip is new, but the chimeras will not mind."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "{emote}The Yutto waits.{/emote}Make room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "fang": {
+   "If": [
+    "HasQuest @@Q_KY_MATE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_CHIMERA_FANG@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "fang_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,77 @@
+{
+ "Npcs": [
+  "@@NPC_ANC_ACOLYTE_UNREDEEMED@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ANC_EVA@@"
+   ],
+   "Say": "waiting"
+  },
+  {
+   "Say": "presence"
+  }
+ ],
+ "Lines": {
+  "presence": {
+   "Text": "{emote}The Acolyte kneels where the prophet fell, hands open, waiting for an offering.{/emote}"
+  },
+  "waiting": {
+   "Text": "{emote}The Acolyte does not look at you. Your offering has already been made.{/emote}"
+  },
+  "ritual": {
+   "Text": [
+    "{npcevent 1}{take @@ITEM_ANC_INSIGNIA_DALJA@@ 6}{givequest @@Q_ANC_EVA@@}",
+    "{emote}The Acolyte closes his hands over the insignias. They burn white, and something answers.{/emote}"
+   ],
+   "Fail": "ritual_fail"
+  },
+  "ritual_fail": {
+   "Text": "{emote}The Acolyte's hands stay closed. Nothing is taken.{/emote}"
+  },
+  "refused": {
+   "Text": "{emote}The Acolyte lets the offering fall back into your hands. Six of Dalja's insignias, nothing else, and only once. Those who serve Omni find no answer here.{/emote}"
+  }
+ },
+ "Trades": {
+  "insignias": {
+   "If": [
+    "!HasQuest @@Q_ANC_EVA@@",
+    "!quest @@Q_ANC_EVA@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_ANC_INSIGNIA_DALJA@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual"
+  }
+ },
+ "TradeRefused": "refused"
+}

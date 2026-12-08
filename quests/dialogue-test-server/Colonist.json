@@ -1,0 +1,51 @@
+{
+ "Npc": "Colonist",
+ "Nodes": {
+  "n0": "Hi, there. Sorry I didn't notice you.",
+  "n1": "Not really.",
+  "n2": "Yeah, out one of the gates."
+ },
+ "Edges": {
+  "n0": {
+   "Am I disturbing you?": "n1"
+  },
+  "n1": {
+   "Going somewhere?": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Colonist",
+   "NpcType": 50000,
+   "NpcInstance": 1097910,
+   "Playfield": "Andromeda",
+   "Started": 1795225547380,
+   "LastLine": 1795225550803,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hi, there. Sorry I didn't notice you."
+    },
+    {
+     "Kind": 2,
+     "Text": "Am I disturbing you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Not really."
+    },
+    {
+     "Kind": 2,
+     "Text": "Going somewhere?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yeah, out one of the gates."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "Npcs": [
+  "@@NPC_MSA_ARDENT_NAR_MORD@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "speak"
+  },
+  {
+   "Say": "refuse"
+  }
+ ],
+ "Lines": {
+  "speak": {
+   "Text": [
+    "{emote}The Ardent kneels over the Ecclesiast's body.{/emote}",
+    "{delay 1}Six of Galahad's own insignias. Give them to me, and I will make him come to us."
+   ]
+  },
+  "refuse": {
+   "Text": "{emote}The Ardent will not look at you.{/emote}"
+  },
+  "ritual": {
+   "Text": [
+    "{npcevent 1}{take @@ITEM_MSA_INSIGNIA_GALAHAD@@ 6}",
+    "{emote}The Ardent presses the insignias to the floor and begins to chant.{/emote}"
+   ],
+   "Fail": "ritual_fail"
+  },
+  "ritual_fail": {
+   "Text": "{emote}The Ardent does not take them.{/emote}Not now."
+  },
+  "refused": {
+   "Text": "Six of Galahad's insignias. Nothing else."
+  }
+ },
+ "Trades": {
+  "insignias": {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_MSA_INSIGNIA_GALAHAD@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual"
+  }
+ },
+ "TradeRefused": "refused"
+}

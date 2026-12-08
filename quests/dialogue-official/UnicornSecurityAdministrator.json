@@ -1,0 +1,22 @@
+{
+ "Npc": "Unicorn Security Administrator",
+ "Nodes": {
+  "n0": "Yes?  This better be important!"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:44:09.357",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes?  This better be important!"
+    }
+   ]
+  }
+ ]
+}

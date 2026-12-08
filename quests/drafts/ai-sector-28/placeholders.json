@@ -1,0 +1,38 @@
+{
+ "@@Q_AI28_AREA28@@": {
+  "kind": "quest",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_R_CORE28@@": {
+  "kind": "reward",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_NPC_ROOKIE@@": {
+  "kind": "npc",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_NPC_ROOKIE_WALKER@@": {
+  "kind": "npc",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_MOB_AMBUSH@@": {
+  "kind": "mob",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_MOB_EMBALMER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_MOB_SUPPORT_SENTRY@@": {
+  "kind": "mob",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_MOB_DRONE_HARVESTER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-28"
+ },
+ "@@Q_AI28_ROOKIE_PATH@@": {
+  "kind": "other",
+  "quest": "ai-sector-28"
+ }
+}

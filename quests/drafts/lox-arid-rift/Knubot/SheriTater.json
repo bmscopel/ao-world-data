@@ -1,0 +1,480 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_TATER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_ALIENS@@"
+   ],
+   "Say": "aliens"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_TALK_TATER@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_JAM_BUILD@@",
+    "has @@ITEM_LAR_JAM_SPOT@@",
+    "has @@ITEM_LAR_JAM_SWEEP@@",
+    "has @@ITEM_LAR_JAM_BARRAGE@@"
+   ],
+   "Say": "jam_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_JAM_PARTS@@,@@Q_LAR_JAM_BUILD@@"
+   ],
+   "Say": "jam_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_CORRUPT_SPOT@@,@@Q_LAR_CORRUPT_SWEEP@@,@@Q_LAR_CORRUPT_BARRAGE@@,@@Q_LAR_CORRUPT_SHIP@@"
+   ],
+   "Say": "corrupt_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CORRUPT_RET@@"
+   ],
+   "Say": "corrupt_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_EXTRACT_RET@@"
+   ],
+   "Say": "extract_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_RUNNER_RET@@"
+   ],
+   "Say": "runner_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_EXTRACT_TALK@@,@@Q_LAR_EXTRACT_KILL@@"
+   ],
+   "Say": "extract_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_RUNNER_TALK@@"
+   ],
+   "Say": "runner_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_MISSING_HERNANDEZ@@"
+   ],
+   "Say": "hernandez"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CONSULT@@"
+   ],
+   "Say": "labbe"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_FROM_WITHIN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "answer_barrage": {
+   "Text": "Barrage jamming.",
+   "If": [
+    "HasQuest @@Q_LAR_TALK_TATER@@"
+   ],
+   "Goto": "jam_given"
+  },
+  "answer_spot": {
+   "Text": "Spot jamming.",
+   "Goto": "wrong"
+  },
+  "answer_sweep": {
+   "Text": "Sweep jamming.",
+   "Goto": "wrong"
+  },
+  "show_tech": {
+   "Text": "This was in the wreck.",
+   "Goto": "show_trade"
+  },
+  "extract_take": {
+   "Text": "Who is missing?",
+   "If": [
+    "!HasQuest @@Q_LAR_EXTRACT_TALK@@",
+    "!quest @@Q_LAR_EXTRACT_TALK@@ done",
+    "!HasAnyQuest @@Q_LAR_EXTRACT_KILL@@,@@Q_LAR_EXTRACT_RET@@",
+    "!quest @@Q_LAR_EXTRACT_RET@@ done"
+   ],
+   "Goto": "extract_take"
+  },
+  "runner_take": {
+   "Text": "And the other one?",
+   "If": [
+    "quest @@Q_LAR_EXTRACT_RET@@ done",
+    "!HasQuest @@Q_LAR_RUNNER_TALK@@",
+    "!quest @@Q_LAR_RUNNER_TALK@@ done",
+    "!HasQuest @@Q_LAR_RUNNER_RET@@",
+    "!quest @@Q_LAR_RUNNER_RET@@ done"
+   ],
+   "Goto": "runner_take"
+  },
+  "later": {
+   "Text": "Later.",
+   "Goto": "close"
+  },
+  "show_journal": {
+   "Text": "Her journal.",
+   "Goto": "show_trade"
+  },
+  "journal_lost": {
+   "Text": "She had a journal, but I lost it.",
+   "If": [
+    "HasQuest @@Q_LAR_EXTRACT_RET@@",
+    "!has @@ITEM_LAR_JOURNAL@@"
+   ],
+   "Goto": "journal_word"
+  },
+  "show_dictation": {
+   "Text": "His Dictation Device.",
+   "Goto": "show_trade"
+  },
+  "lost_terminal": {
+   "Text": "I lost the Modular Terminal.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_JAM_PARTS@@,@@Q_LAR_JAM_BUILD@@",
+    "!has @@ITEM_LAR_TERMINAL@@ 3"
+   ],
+   "Goto": "lost_terminal_give"
+  },
+  "lost_transceiver": {
+   "Text": "I lost the Kyr'Ozch Transceiver.",
+   "If": [
+    "HasQuest @@Q_LAR_JAM_BUILD@@",
+    "!has @@ITEM_LAR_TRANSCEIVER@@ 3"
+   ],
+   "Goto": "lost_transceiver_give"
+  },
+  "lost_alg_random": {
+   "Text": "I lost the Algorithm: Pseudo-Random Generator.",
+   "If": [
+    "HasQuest @@Q_LAR_JAM_BUILD@@",
+    "!has @@ITEM_LAR_JAM_SWEEP@@",
+    "!has @@ITEM_LAR_ALG_RANDOM@@"
+   ],
+   "Goto": "lost_alg_random_give"
+  },
+  "lost_alg_repeater": {
+   "Text": "I lost the Algorithm: Intelligent Multi-Repeater.",
+   "If": [
+    "HasQuest @@Q_LAR_JAM_BUILD@@",
+    "!has @@ITEM_LAR_JAM_BARRAGE@@",
+    "!has @@ITEM_LAR_ALG_REPEATER@@"
+   ],
+   "Goto": "lost_alg_repeater_give"
+  },
+  "lost_alg_sensor": {
+   "Text": "I lost the Algorithm: Optimized Sensor.",
+   "If": [
+    "HasQuest @@Q_LAR_JAM_BUILD@@",
+    "!has @@ITEM_LAR_JAM_SPOT@@",
+    "!has @@ITEM_LAR_ALG_SENSOR@@"
+   ],
+   "Goto": "lost_alg_sensor_give"
+  },
+  "lost_laser": {
+   "Text": "I lost the Unicorn Edition: Laser Tagging Device.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_CORRUPT_SPOT@@,@@Q_LAR_CORRUPT_SWEEP@@,@@Q_LAR_CORRUPT_BARRAGE@@,@@Q_LAR_CORRUPT_SHIP@@",
+    "!has @@ITEM_LAR_LASER@@"
+   ],
+   "Goto": "lost_laser_give"
+  },
+  "lost_dictation": {
+   "Text": "I lost the Dictation Device.",
+   "If": [
+    "HasQuest @@Q_LAR_RUNNER_RET@@",
+    "!has @@ITEM_LAR_DICTATION@@"
+   ],
+   "Goto": "lost_dictation_give"
+  },
+  "lost_menu": {
+   "Text": "I lost something you gave me.",
+   "Goto": "lost_menu"
+  },
+  "never_mind": {
+   "Text": "Never mind.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "aliens": {
+   "Text": [
+    "{completequest @@Q_LAR_ALIENS@@}",
+    "Charlie Moss? He came in from the Morning Star, that much I know. I have not seen him since.",
+    "{delay 2}Ask Dr. Hernandez. He sees everyone who comes through."
+   ],
+   "Fail": "fail"
+  },
+  "hernandez": {
+   "Text": "Dr. Hernandez is right here in the camp."
+  },
+  "talk": {
+   "Text": "Hernandez sent you about the shield towers? Then a question first: which kind of jamming hits several frequencies at once, but weaker?",
+   "Replies": [
+    "answer_barrage",
+    "answer_spot",
+    "answer_sweep"
+   ]
+  },
+  "wrong": {
+   "Text": "No. Spot jamming sits on one frequency, sweep jamming keeps changing. Think again.",
+   "Replies": [
+    "answer_barrage",
+    "answer_spot",
+    "answer_sweep"
+   ]
+  },
+  "jam_given": {
+   "Text": [
+    "{completequest @@Q_LAR_TALK_TATER@@}",
+    "Right. We need all three kinds to bring their towers down. Here are three Modular Terminals.",
+    "{delay 2}Add a Kyr'Ozch Transceiver to each to get a Basic Jammer. Then the Pseudo-Random Generator makes a sweep jammer, the Intelligent Multi-Repeater a barrage jammer, and the Optimized Sensor a spot jammer. The aliens carry the rest, the Assemblers most of all."
+   ],
+   "Fail": "fail"
+  },
+  "jam_busy": {
+   "Text": "Three terminals, three transceivers, three algorithms. Show me the three jammers when they are built.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "jam_ready": {
+   "Text": [
+    "{completequest @@Q_LAR_JAM_BUILD@@}",
+    "Spot, sweep and barrage. Good work.",
+    "{delay 2}We are tracking a drop ship northwest. Unicorn is on the way, but we need it pinned down. Jam its towers, and when it is badly hurt, use this Laser Tagging Device to call an orbital strike."
+   ],
+   "Fail": "fail"
+  },
+  "corrupt_busy": {
+   "Text": "Towers first, then the ship. The laser only when it is below half.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "corrupt_ready": {
+   "Text": "You brought something back from the wreck? Trade it to me.",
+   "Replies": [
+    "show_tech"
+   ]
+  },
+  "show_trade": {
+   "Text": [
+    "Let me look.",
+    "{opentrade}"
+   ]
+  },
+  "tech_take": {
+   "Text": [
+    "{take @@ITEM_LAR_ALIEN_TECH@@ 1}",
+    "{completequest @@Q_LAR_CORRUPT_RET@@}",
+    "{emote}She pries it open and swears.{/emote}It is streaming viral-bots. Into you. Something is running in your NCU now.",
+    "{delay 2}Commander Labbe in the Central Gateway has to see this. Go."
+   ],
+   "Fail": "fail"
+  },
+  "labbe": {
+   "Text": "Commander Labbe, at the top of the structure in the Central Gateway ravine."
+  },
+  "after": {
+   "Text": "Thank you for everything. While you are here, there are two of my people I worry about.",
+   "Replies": [
+    "extract_take",
+    "runner_take",
+    "later"
+   ]
+  },
+  "extract_take": {
+   "Text": [
+    "{givequest @@Q_LAR_EXTRACT_TALK@@}",
+    "Aime Jet, my entomologist. We argued, and she went into the field alone. Bring her back."
+   ],
+   "Fail": "fail"
+  },
+  "runner_take": {
+   "Text": [
+    "{givequest @@Q_LAR_RUNNER_TALK@@}",
+    "Steven Rogne. He will not stop running. Stop him and bring me whatever he is carrying."
+   ],
+   "Fail": "fail"
+  },
+  "extract_busy": {
+   "Text": "Aime is out there somewhere. Please."
+  },
+  "runner_busy": {
+   "Text": "Steven Rogne. Stop him."
+  },
+  "extract_ready": {
+   "Text": "Aime is not coming back, is she? Did she leave anything?",
+   "Replies": [
+    "show_journal",
+    "journal_lost"
+   ]
+  },
+  "journal_take": {
+   "Text": [
+    "{take @@ITEM_LAR_JOURNAL@@ 1}",
+    "{completequest @@Q_LAR_EXTRACT_RET@@}",
+    "Why would she...",
+    "{delay 2}Did you read it? No, do not tell me. She wanted to be left alone. I should have let her."
+   ],
+   "Fail": "fail"
+  },
+  "journal_word": {
+   "Text": [
+    "{completequest @@Q_LAR_EXTRACT_RET@@}",
+    "Then tell me what it said.",
+    "{delay 2}{emote}She listens without a word.{/emote}She wanted to be left alone. I should have let her."
+   ],
+   "Fail": "fail"
+  },
+  "runner_ready": {
+   "Text": "Rogne gave you something? Trade it to me.",
+   "Replies": [
+    "show_dictation",
+    "lost_dictation"
+   ]
+  },
+  "dictation_take": {
+   "Text": [
+    "{take @@ITEM_LAR_DICTATION@@ 1}",
+    "{completequest @@Q_LAR_RUNNER_RET@@}",
+    "He recorded everything. Thank you. That is all I needed."
+   ],
+   "Fail": "fail"
+  },
+  "hello": {
+   "Text": "Canyon Camp. Mind the researchers; they bite."
+  },
+  "lost_terminal_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_TERMINAL@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_transceiver_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_TRANSCEIVER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_alg_random_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_ALG_RANDOM@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_alg_repeater_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_ALG_REPEATER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_alg_sensor_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_ALG_SENSOR@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_laser_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_LASER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_dictation_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_DICTATION@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_menu": {
+   "Text": "What is missing?",
+   "Replies": [
+    "lost_terminal",
+    "lost_transceiver",
+    "lost_alg_random",
+    "lost_alg_repeater",
+    "lost_alg_sensor",
+    "lost_laser",
+    "never_mind"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "tech": {
+   "If": [
+    "HasQuest @@Q_LAR_CORRUPT_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_ALIEN_TECH@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "tech_take"
+  },
+  "journal": {
+   "If": [
+    "HasQuest @@Q_LAR_EXTRACT_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_JOURNAL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "journal_take"
+  },
+  "dictation": {
+   "If": [
+    "HasQuest @@Q_LAR_RUNNER_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_DICTATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "dictation_take"
+  }
+ },
+ "TradeRefused": "refused"
+}

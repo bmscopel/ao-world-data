@@ -1,0 +1,104 @@
+{
+ "@@Q_LCA_R_EXTRACTOR@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163837,
+      "Name": "Hansen Personal Ore Extractor",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LCA_R_FRAGMENT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163844,
+      "Name": "Pure Carbon Fragment",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LCA_R_BODY@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163424,
+      "HighId": 163425,
+      "Name": "Living Cyber Armor Male Body",
+      "Ql": "level"
+     },
+     {
+      "Id": 163428,
+      "HighId": 163429,
+      "Name": "Living Cyber Armor Female Body",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LCA_R_IMPLANT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163452,
+      "HighId": 163453,
+      "Name": "A Crashed Implant",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LCA_R_BOOTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163422,
+      "HighId": 163423,
+      "Name": "Living Cyber Armor Boots",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LCA_R_RING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163497,
+      "HighId": 163498,
+      "Name": "Banded Ring of Hope",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LCA_R_GLOVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 163426,
+      "HighId": 163427,
+      "Name": "Living Cyber Armor Gloves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

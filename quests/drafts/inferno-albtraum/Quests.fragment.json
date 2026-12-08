@@ -1,0 +1,294 @@
+[
+ {
+  "Hash": "@@Q_ALB_RUN@@",
+  "Name": "Albtraum: the instance",
+  "Title": "Enter Albtraum",
+  "Description": "Enter Albtraum<BR><BR>The One that Sees Dead People opened Albtraum for your team. Copy the mission key for everyone, go in together, and only then speak to the Yutto inside: once the ritual begins, nobody else can enter.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "TargetNpc",
+  "Summary": "find the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_NPC_HOST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 4,
+  "Dungeon": {
+   "Mission": "slAlbtraum",
+   "Quality": 210,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_EREMITES@@",
+  "Name": "Albtraum: Shadow Eremites",
+  "Title": "Kill 4 Shadow Eremites",
+  "Description": "Kill 4 Shadow Eremites<BR><BR>The dead in Albtraum are kept by Shadow Eremites. Kill four of them; their spinal sections are proof enough.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 4,
+   "Npc": "@@Q_ALB_MOB_SHADOW_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_SPINAL@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_SOULS@@",
+  "Name": "Albtraum: Soul Stealers",
+  "Title": "Kill 12 Soul Stealers",
+  "Description": "Kill 12 Soul Stealers<BR><BR>Soul Stealers drift through Albtraum. Kill twelve of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 12,
+   "Npc": "@@Q_ALB_MOB_SOUL_STEALER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_RESIDUE@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_WINGS@@",
+  "Name": "Albtraum: Shadowy Wings",
+  "Title": "Kill 15 Shadowy Wings",
+  "Description": "Kill 15 Shadowy Wings<BR><BR>Kill fifteen Shadowy Wings inside Albtraum.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 15,
+   "Npc": "@@Q_ALB_MOB_SHADOWY_WINGS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_TOOTH@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_HORRORS@@",
+  "Name": "Albtraum: Voracious Horrors",
+  "Title": "Kill 20 Voracious Horrors",
+  "Description": "Kill 20 Voracious Horrors<BR><BR>Kill twenty Voracious Horrors inside Albtraum.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 20,
+   "Npc": "@@Q_ALB_MOB_VORACIOUS_HORROR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_STRANDS@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_PARTS@@",
+  "Name": "Albtraum: the proof",
+  "Title": "Bring the four parts to The One that Sees Dead People",
+  "Description": "Bring the four parts to The One that Sees Dead People<BR><BR>Bring a Morphing Eremite Spinal Section, Crystallized Residue, a Dark Tooth and Transparent Muscle Strands to The One that Sees Dead People at the Albtraum entrance.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_NPC_SEES_DEAD@@",
+   "SpecItem": "@@Q_ALB_ITEM_SPINAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ALB_CASING@@",
+  "Name": "Albtraum bomb: the casing",
+  "Title": "Kill the Mutant Shadow Eremite",
+  "Description": "Kill the Mutant Shadow Eremite<BR><BR>Ask the Yutto inside Albtraum to wake the three guardians, then kill the Mutant Shadow Eremite for its Perennium Casing.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_MOB_MUTANT_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_CASING@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_FUEL@@",
+  "Name": "Albtraum bomb: the fuel",
+  "Title": "Kill the Wings of Despair",
+  "Description": "Kill the Wings of Despair<BR><BR>Kill the Wings of Despair inside Albtraum for its Novictum Fuel.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_MOB_WINGS_OF_DESPAIR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_FUEL@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_DETONATOR@@",
+  "Name": "Albtraum bomb: the detonator",
+  "Title": "Kill the Overwhelming Horror",
+  "Description": "Kill the Overwhelming Horror<BR><BR>Kill the Overwhelming Horror inside Albtraum for its detonator.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_MOB_OVERWHELMING_HORROR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_DETONATOR@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_BOMB@@",
+  "Name": "Albtraum bomb: the craft",
+  "Title": "Bring the bomb parts to The One that Sees Dead People",
+  "Description": "Bring the bomb parts to The One that Sees Dead People<BR><BR>Bring the Perennium Casing, the Novictum Fuel and the Specialized Detonator to The One that Sees Dead People. He will put the bomb together. Keep it for the Soul Stealers the Keeper calls, and do not open it or work on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_NPC_SEES_DEAD@@",
+   "SpecItem": "@@Q_ALB_ITEM_DETONATOR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_BOMB@@"
+  }
+ },
+ {
+  "Hash": "@@Q_ALB_KEEPER@@",
+  "Name": "Albtraum: the Keeper",
+  "Title": "Kill the Keeper of Tortured Souls",
+  "Description": "Kill the Keeper of Tortured Souls<BR><BR>The Yutto inside called the Keeper of Tortured Souls. It stuns, it hits hard and it calls Soul Stealers. Kill it for a Phobia Bead.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_MOB_KEEPER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_BEADS@@"
+  },
+  "ExpiresAfterHours": 4
+ },
+ {
+  "Hash": "@@Q_ALB_WENWEN@@",
+  "Name": "Albtraum: the necklace",
+  "Title": "Give the Necklace of Phobia to The One that Sees Dead People",
+  "Description": "Give the Necklace of Phobia to The One that Sees Dead People<BR><BR>The One that Sees Dead People takes the Necklace of Phobia in exchange for a Wen-Wen.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ALB_NPC_SEES_DEAD@@",
+   "SpecItem": "@@Q_ALB_ITEM_NECKLACE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ALB_R_WENWEN@@"
+  }
+ }
+]

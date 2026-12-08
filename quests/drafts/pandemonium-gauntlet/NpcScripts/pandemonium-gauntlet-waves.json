@@ -1,0 +1,74 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-gauntlet-waves",
+ "Params": {
+  "Add": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    18000,
+    24000
+   ],
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "$Add",
+      "Count": 2,
+      "Radius": 8,
+      "LevelPercent": 80
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_GAU_MOB_RASHNU@@",
+   "Args": {
+    "Add": "@@Q_GAU_MOB_XESHM@@"
+   }
+  },
+  {
+   "Hash": "@@Q_GAU_MOB_VAHMAN@@",
+   "Args": {
+    "Add": "@@Q_GAU_MOB_RASHK@@"
+   }
+  }
+ ]
+}

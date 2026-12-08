@@ -1,0 +1,91 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_SPRYSI_DLERE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_NSU_STUDY@@"
+   ],
+   "Say": "study_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_NSU_LICENSE_FOOD@@,@@Q_NSU_LICENSE_DIVENCHY@@"
+   ],
+   "Say": "license_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_license": {
+   "Text": "I lost a license.",
+   "If": [
+    "HasAnyQuest @@Q_NSU_LICENSE_FOOD@@,@@Q_NSU_LICENSE_DIVENCHY@@",
+    "!has @@Q_NSU_ITEM_VENDOR_LICENSE@@"
+   ],
+   "Goto": "new_license"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Newland City office. Licenses, permits, complaints. Mostly complaints."
+  },
+  "study_expected": {
+   "Text": [
+    "Is that Ina's study? Finally.",
+    "{opentrade}"
+   ]
+  },
+  "study_taken": {
+   "Text": [
+    "{take @@Q_NSU_ITEM_POPULATION_STUDY@@ 1}",
+    "{completequest @@Q_NSU_STUDY@@}",
+    "Thank you. Since you're running errands anyway, these renewals are overdue.",
+    "{givequest @@Q_NSU_LICENSE_DIVENCHY@@}",
+    "{delay 2}One for the Food Provider by the lake, one for Master Divenchy. He'll want a burger too, he always does."
+   ],
+   "Fail": "take_failed"
+  },
+  "license_busy": {
+   "Text": "One license for the Food Provider by the lake, one for Master Divenchy.",
+   "Replies": [
+    "lost_license"
+   ]
+  },
+  "refused": {
+   "Text": "I don't need that."
+  },
+  "take_failed": {
+   "Text": "Where did the study go? Come back when you have it on you."
+  },
+  "new_license": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_VENDOR_LICENSE@@ 1}",
+    "{emote}Sprysi stamps another renewal.{/emote}This is why we keep carbon copies."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "study": {
+   "If": [
+    "HasQuest @@Q_NSU_STUDY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_POPULATION_STUDY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "study_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

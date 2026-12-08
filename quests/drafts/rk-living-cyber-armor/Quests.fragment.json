@@ -1,0 +1,191 @@
+[
+ {
+  "Hash": "@@Q_LCA_EXTRACTOR@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Find the Hansen Personal Ore Extractor",
+  "Description": "Find the Hansen Personal Ore Extractor<BR><BR>The Party Mixer heard of an armour that grows on you, and its body piece starts with pure carbon. First you need a Hansen Personal Ore Extractor. One was left in a building in Stret West Bank: use the mission key, find the extractor and look at it.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem",
+  "Summary": "find the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@Q_LCA_ITEM_EXTRACTOR@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LCA_ORE@@",
+  "Reward": {
+   "Hash": "@@Q_LCA_R_EXTRACTOR@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 790,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_LCA_ORE@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Extract pure carbon from Carbonrich Ore",
+  "Description": "Extract pure carbon from Carbonrich Ore<BR><BR>Carbonrich Ore lies on the ground in Athen Shire. Use the Hansen Personal Ore Extractor on it to get a Pure Carbon Fragment.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_LCA_ITEM_EXTRACTOR@@",
+   "WorldItem": "@@Q_LCA_WORLD_CARBON_ORE@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_LCA_KRAX@@",
+  "Reward": {
+   "Hash": "@@Q_LCA_R_FRAGMENT@@"
+  }
+ },
+ {
+  "Hash": "@@Q_LCA_KRAX@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Give the Pure Carbon Fragment to Bjorn Krax",
+  "Description": "Give the Pure Carbon Fragment to Bjorn Krax<BR><BR>Bjorn Krax at the junk yard in Wartorn Valley knows how to grow the carbon into armour. Trade him the Pure Carbon Fragment.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LCA_NPC_KRAX@@",
+   "SpecItem": "@@Q_LCA_ITEM_FRAGMENT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_LCA_R_BODY@@"
+  }
+ },
+ {
+  "Hash": "@@Q_LCA_IMPLANT@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Recover the crashed implant",
+  "Description": "Recover the crashed implant<BR><BR>Someone in Varmint Woods is carrying a crashed implant that Sarah Winter can use to wake a pair of Cyber Armor Boots. Use the mission key, find them and kill them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LCA_MOB_IMPLANT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LCA_BOOTS@@",
+  "Reward": {
+   "Hash": "@@Q_LCA_R_IMPLANT@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 600,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_LCA_BOOTS@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Bring Sarah Winter the implant and Cyber Armor Boots",
+  "Description": "Bring Sarah Winter the implant and Cyber Armor Boots<BR><BR>Sarah Winter, north-west of Newland City, can join the crashed implant to an ordinary pair of Cyber Armor Boots from any armour shop. Trade her the implant and the boots together.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LCA_NPC_SARAH@@",
+   "SpecItem": "@@Q_LCA_ITEM_IMPLANT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_LCA_R_BOOTS@@"
+  }
+ },
+ {
+  "Hash": "@@Q_LCA_RING@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Find the keeper of the Banded Ring of Hope",
+  "Description": "Find the keeper of the Banded Ring of Hope<BR><BR>A person in Newland Desert holds the Banded Ring of Hope, which Sarah Winter needs for the gloves. Use the mission key, find them and target them.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LCA_NPC_RING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_LCA_GLOVES@@",
+  "Reward": {
+   "Hash": "@@Q_LCA_R_RING@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 565,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_LCA_GLOVES@@",
+  "Name": "Living Cyber Armor",
+  "Title": "Bring Sarah Winter the Banded Ring of Hope",
+  "Description": "Bring Sarah Winter the Banded Ring of Hope<BR><BR>Trade the Banded Ring of Hope to Sarah Winter, north-west of Newland City, for the Living Cyber Armor Gloves.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_LCA_NPC_SARAH@@",
+   "SpecItem": "@@Q_LCA_ITEM_RING@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_LCA_R_GLOVES@@"
+  }
+ }
+]

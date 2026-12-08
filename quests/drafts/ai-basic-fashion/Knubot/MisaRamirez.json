@@ -1,0 +1,35 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_MISA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_MISA@@"
+   ],
+   "Say": "red"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Misa checks her reflection.{/emote}Do you mind?"
+  },
+  "red": {
+   "Text": [
+    "{completequest @@Q_BFQ_MAR_MISA@@}",
+    "Red? Two people wore red last night. Awful shade, both of them.",
+    "{delay 2}{emote}She names them with a shudder.{/emote}"
+   ]
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ }
+}

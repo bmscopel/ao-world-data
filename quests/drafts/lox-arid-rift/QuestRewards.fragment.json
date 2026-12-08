@@ -1,0 +1,101 @@
+{
+ "@@R_LAR_FK_SIGNET@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275720,
+      "Name": "Signet ring",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_LAR_FK_OSTRACON@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275721,
+      "Name": "Ostracon",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_LAR_FK_ARROWHEAD@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275722,
+      "Name": "Arrowhead",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_LAR_SOCKET_TOP@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275860,
+      "Name": "Broken Rejuvenation Socket - Top",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_LAR_SOCKET_BOTTOM@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 275861,
+      "Name": "Broken Rejuvenation Socket - Bottom",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_LAR_FROM_WITHIN@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 279074,
+      "Name": "Xan Spirit of Strength Whispered - Beta",
+      "Ql": 250
+     },
+     {
+      "Id": 279072,
+      "Name": "Xan Spirit of Essence Whispered - Beta",
+      "Ql": 250
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 278894,
+      "Name": "Xan Ear Symbiant, Artillery Unit Beta",
+      "Ql": 300
+     }
+    ]
+   }
+  ]
+ }
+}

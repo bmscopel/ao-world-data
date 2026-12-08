@@ -1,0 +1,98 @@
+[
+ {
+  "Hash": "@@Q_AI13_AREA13@@",
+  "Name": "Sector 13: the base",
+  "Title": "Sector 13: stop the alien base",
+  "Description": "Sector 13: stop the alien base<BR><BR>The aliens are building a base in Sector 13. Fight through the canyon, clear the crater, let Recon Agent Chittick call the lander, take the transceiver's protection through the fence and kill Master Genesplicer Cha'Khaz.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI13_R_CORE13@@"
+  }
+ },
+ {
+  "Hash": "@@Q_AI13_BOUNTY@@",
+  "Name": "Kyr'Ozch bounty",
+  "Title": "Kyr'Ozch bounty",
+  "Description": "Kyr'Ozch bounty<BR><BR>The Unicorns pay for alien battlesuit parts.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 4000000
+  }
+ },
+ {
+  "Hash": "@@Q_AI13_EXEMPLAR@@",
+  "Name": "Kyr'Ozch Helmet (Omni-Tek)",
+  "Title": "Kyr'Ozch Helmet",
+  "Description": "Kyr'Ozch Helmet<BR><BR>Omni-Tek rewards those who bring back a Kyr'Ozch helmet.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI13_R_EXEMPLAR@@"
+  }
+ },
+ {
+  "Hash": "@@Q_AI13_PARAGON@@",
+  "Name": "Kyr'Ozch Helmet (Clan)",
+  "Title": "Kyr'Ozch Helmet",
+  "Description": "Kyr'Ozch Helmet<BR><BR>The clans reward those who bring back a Kyr'Ozch helmet.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI13_R_PARAGON@@"
+  }
+ }
+]

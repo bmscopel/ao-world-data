@@ -1,0 +1,79 @@
+{
+ "@@Q_GM_R_FURNITURE@@": {
+  "PickOne": true,
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 253472,
+      "Name": "This Means Bar",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253468,
+      "Name": "This Means Cabinet",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253470,
+      "Name": "This Means Chair",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253466,
+      "Name": "This Means Corner Couch",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253467,
+      "Name": "This Means Couch",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253478,
+      "Name": "This Means Endtable",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253469,
+      "Name": "This Means Expensive Couch",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 253471,
+      "Name": "This Means Table",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

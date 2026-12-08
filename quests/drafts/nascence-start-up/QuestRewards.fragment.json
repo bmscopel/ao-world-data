@@ -1,0 +1,134 @@
+{
+ "@@R_SU_ABAN_GLOVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 227024,
+      "HighId": 227025,
+      "Name": "Smuggler's Armor Gloves",
+      "Ql": 25
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_ABAN_C1@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226252,
+      "Name": "The Mariner's Father - Chapter 1",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_ABAN_C2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226253,
+      "Name": "The Mariner's Father - Chapter 2",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_ABAN_C3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226254,
+      "Name": "The Mariner's Father - Chapter 3",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_ABAN_C4@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226255,
+      "Name": "The Mariner's Father - Chapter 4",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_THRAK_GLOVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 227024,
+      "HighId": 227025,
+      "Name": "Smuggler's Armor Gloves",
+      "Ql": 25
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_THRAK_C1@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226252,
+      "Name": "The Mariner's Father - Chapter 1",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_THRAK_C2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226253,
+      "Name": "The Mariner's Father - Chapter 2",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_THRAK_C3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226254,
+      "Name": "The Mariner's Father - Chapter 3",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_SU_THRAK_C4@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226255,
+      "Name": "The Mariner's Father - Chapter 4",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

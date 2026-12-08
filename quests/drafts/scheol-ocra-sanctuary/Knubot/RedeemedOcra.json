@@ -1,0 +1,69 @@
+{
+ "Npcs": [
+  "@@Q_OSA_NPC_REDEEMED_OCRA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSA_DEITY@@"
+   ],
+   "Say": "bless_offer"
+  },
+  {
+   "Say": "silent"
+  }
+ ],
+ "Replies": {
+  "give_defiled": {
+   "Text": "Roch fouled the Empath's pattern. Can you make it clean?",
+   "If": [
+    "HasQuest @@Q_OSA_DEITY@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "silent": {
+   "Text": "{emote}The goddess looks down at you and says nothing.{/emote}"
+  },
+  "bless_offer": {
+   "Text": "{emote}A calm light settles around you.{/emote}You carry something that hurts to look at, child.",
+   "Replies": [
+    "give_defiled"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what troubles you. Keep it."
+  },
+  "blessed": {
+   "Text": [
+    "{take @@Q_OSA_ITEM_DEFILED@@ 1}{completequest @@Q_OSA_DEITY@@}",
+    "{emote}Ocra breathes on the pattern. The stain fades from it.{/emote}",
+    "{delay 2}Take it back to her. She has waited long enough."
+   ],
+   "Fail": "refused"
+  }
+ },
+ "Trades": {
+  "defiled": {
+   "If": [
+    "HasQuest @@Q_OSA_DEITY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSA_ITEM_DEFILED@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "blessed"
+  }
+ },
+ "TradeRefused": "refused"
+}

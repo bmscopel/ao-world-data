@@ -1,0 +1,25 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai13-vector",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": 15000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI13_MOB_LARVA@@",
+      "Count": 3,
+      "Radius": 4,
+      "JoinFight": true
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI13_MOB_VECTOR@@"
+  }
+ ]
+}

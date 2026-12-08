@@ -1,0 +1,337 @@
+[
+ {
+  "Hash": "@@Q_BB_ORCHIDS@@",
+  "Name": "Desert Orchids",
+  "Title": "Collect the Desert Orchids",
+  "Description": "Collect the Desert Orchids<BR><BR>Botanist Tuscany Devereaux at the Bronto Burger wants Blue, Pink and Yellow Desert Orchids from the desert, including the north-west corner of Greater Tir County. Cut them with the Pruning Knife, put each flower into its container (shift+right-click) and bring her the three full containers and the knife. Sandworms and Scavenger Vultures roam there.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BB_NPC_TUSCANY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 200000,
+   "Xp": 200000
+  },
+  "StartItems": [
+   {
+    "Id": 273246,
+    "Name": "Pruning Knife",
+    "Quality": 1
+   },
+   {
+    "Id": 273266,
+    "Name": "Empty Blue Desert Orchid Container",
+    "Quality": 1
+   },
+   {
+    "Id": 273258,
+    "Name": "Empty Pink Desert Orchid Container",
+    "Quality": 1
+   },
+   {
+    "Id": 273273,
+    "Name": "Empty Yellow Desert Orchid Container",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_BB_PLANTS@@",
+  "Name": "Clondyke Specimens",
+  "Title": "Collect three plants in Clondyke",
+  "Description": "Collect three plants in Clondyke<BR><BR>Botanist Tuscany Devereaux wants a Cardboard Palm, a Fly Agaric and an Angel's Trumpet from Clondyke. Use each plant and stand still for a few seconds to take a cutting, then bring her all three.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BB_NPC_TUSCANY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 200000,
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_BB_CONMEN@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Kill 5 Banished Con Men",
+  "Description": "Kill 5 Banished Con Men<BR><BR>Sergeant Marion Sweet at the Bronto Burger wants the Banished Con Men cleared out. They hide in Milky Way, past a cave passage near the Winstead cyborg area. Kill 5, then report to her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_BB_MOB_CON_MAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BB_CONMEN_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BB_CONMEN_RETURN@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Return to Sergeant Marion Sweet",
+  "Description": "Return to Sergeant Marion Sweet<BR><BR>Report the Banished Con Men to Sergeant Marion Sweet at the Bronto Burger.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_BB_GUNMEN@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Kill 5 Derelict Gunmen",
+  "Description": "Kill 5 Derelict Gunmen<BR><BR>Sergeant Marion Sweet at the Bronto Burger wants the Derelict Gunmen cleared out. They hide in Milky Way, past a cave passage near the Winstead cyborg area. Kill 5, then report to her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_BB_MOB_GUNMAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BB_GUNMEN_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BB_GUNMEN_RETURN@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Return to Sergeant Marion Sweet",
+  "Description": "Return to Sergeant Marion Sweet<BR><BR>Report the Derelict Gunmen to Sergeant Marion Sweet at the Bronto Burger.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_BB_RAIDERS@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Kill 5 Exiled Raiders",
+  "Description": "Kill 5 Exiled Raiders<BR><BR>Sergeant Marion Sweet at the Bronto Burger wants the Exiled Raiders cleared out. They hide in Milky Way, past a cave passage near the Winstead cyborg area. Kill 5, then report to her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_BB_MOB_RAIDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BB_RAIDERS_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BB_RAIDERS_RETURN@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Return to Sergeant Marion Sweet",
+  "Description": "Return to Sergeant Marion Sweet<BR><BR>Report the Exiled Raiders to Sergeant Marion Sweet at the Bronto Burger.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_BB_MARION_FINAL@@",
+  "Name": "Sweet's Clean-up",
+  "Title": "Sergeant Marion Sweet's thanks",
+  "Description": "Sergeant Marion Sweet's thanks<BR><BR>All three gangs are dealt with. Sergeant Marion Sweet has a reward for you.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BB_NPC_MARION@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BB_R_MARION_FINAL@@",
+   "Credits": 1050000,
+   "Xp": 1050000
+  }
+ },
+ {
+  "Hash": "@@Q_BB_TAG_GUNBEETLE@@",
+  "Name": "Field Survey",
+  "Title": "Tag a Lacerator Gunbeetle",
+  "Description": "Tag a Lacerator Gunbeetle<BR><BR>Dr. Amanda Leon is mapping the wildlife of Pleasant Meadows. Use the Location Marker on a Lacerator Gunbeetle. The order matters.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BB_MOB_GUNBEETLE@@",
+   "SpecItem": "@@Q_BB_ITEM_LOCATION_MARKER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BB_TAG_PENPOD@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 273240,
+    "Name": "Location Marker",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_BB_TAG_PENPOD@@",
+  "Name": "Field Survey",
+  "Title": "Tag a Penpod Trapper",
+  "Description": "Tag a Penpod Trapper<BR><BR>Dr. Amanda Leon is mapping the wildlife of Pleasant Meadows. Use the Location Marker on a Penpod Trapper. The order matters.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BB_MOB_PENPOD@@",
+   "SpecItem": "@@Q_BB_ITEM_LOCATION_MARKER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BB_TAG_GOUGER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BB_TAG_GOUGER@@",
+  "Name": "Field Survey",
+  "Title": "Tag a Gouger Scorpoid",
+  "Description": "Tag a Gouger Scorpoid<BR><BR>Dr. Amanda Leon is mapping the wildlife of Pleasant Meadows. Use the Location Marker on a Gouger Scorpoid. The order matters.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BB_MOB_GOUGER@@",
+   "SpecItem": "@@Q_BB_ITEM_LOCATION_MARKER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BB_AMANDA_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BB_AMANDA_RETURN@@",
+  "Name": "Field Survey",
+  "Title": "Return to Dr. Amanda Leon",
+  "Description": "Return to Dr. Amanda Leon<BR><BR>All three are tagged. Report to Dr. Amanda Leon at the Bronto Burger.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BB_R_AMANDA@@",
+   "Credits": 200000,
+   "Xp": 850000
+  }
+ }
+]

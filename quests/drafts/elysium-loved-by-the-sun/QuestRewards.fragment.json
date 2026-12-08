@@ -1,0 +1,34 @@
+{
+ "@@Q_LS_REWARD_EREMITES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 286991,
+      "Name": "Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_LS_REWARD_PEARL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238916,
+      "HighId": 238917,
+      "Name": "Silver Spider Knuckledusters",
+      "Ql": 100
+     },
+     {
+      "Id": 286988,
+      "Name": "XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

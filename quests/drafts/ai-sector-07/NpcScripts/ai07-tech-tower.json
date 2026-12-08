@@ -1,0 +1,55 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-tech-tower",
+ "Params": {
+  "Buff": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    8000,
+    12000
+   ],
+   "Do": [
+    {
+     "CastNano": {
+      "Nano": "$Buff",
+      "Target": "RandomNearby",
+      "Hashes": [
+       "@@Q_AI07_MOB_TECHNICIAN@@"
+      ],
+      "MaxDistance": 40,
+      "NoNanoCost": true
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_MOB_FUEL_TOWER@@",
+   "Args": {
+    "Buff": "@@Q_AI07_NANO_FUEL_HEAL@@"
+   }
+  },
+  {
+   "Hash": "@@Q_AI07_MOB_SHIELD_TOWER@@",
+   "Args": {
+    "Buff": "@@Q_AI07_NANO_SHIELD@@"
+   }
+  },
+  {
+   "Hash": "@@Q_AI07_MOB_PRECISION_TOWER@@",
+   "Args": {
+    "Buff": "@@Q_AI07_NANO_PRECISION@@"
+   }
+  },
+  {
+   "Hash": "@@Q_AI07_MOB_CHARGING_TOWER@@",
+   "Args": {
+    "Buff": "@@Q_AI07_NANO_CHARGING@@"
+   }
+  }
+ ]
+}

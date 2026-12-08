@@ -1,0 +1,183 @@
+{
+ "@@Q_BFQ_R_LIGHT_MESH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246925,
+      "Name": "Light Bio Mesh",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_HEAVY_MESH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246926,
+      "Name": "Heavy Bio Mesh",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_EXTRACT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 251930,
+      "Name": "Extract of Bodum-Minor",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_PADDING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246924,
+      "Name": "Anti-Perspiring Padding",
+      "Ql": 1
+     },
+     {
+      "Id": 154329,
+      "Name": "Antiseptic Jar",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_SOLES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246932,
+      "Name": "Multi-Grip Cybernetic Soles",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_FINGERTIPS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246927,
+      "Name": "Sensitive Cybernetic Fingertips",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_CONTRAPTION_FEMALE@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Sex",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 246928,
+      "Name": "Hair Care Contraption",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_CONTRAPTION@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246928,
+      "Name": "Hair Care Contraption",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_ID_CHIP@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 249108,
+      "Name": "ID Chip",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_VEST@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246930,
+      "Name": "Transparent Thermostatic Vest",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_CAPSULES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 252552,
+      "Name": "Myofortis Capsules",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_PROTECTOR@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246931,
+      "Name": "Antiseptic Protector",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BFQ_R_ANALYZER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 246929,
+      "Name": "Body Heat Pattern Analyzer",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

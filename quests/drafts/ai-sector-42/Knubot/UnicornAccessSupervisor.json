@@ -1,0 +1,124 @@
+{
+ "Npcs": [
+  "@@Q_AI42_NPC_ACCESS_SUPERVISOR@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "how": {
+   "Text": "How do I get into Sector 42?",
+   "Goto": "how"
+  },
+  "give_cores": {
+   "Text": "I have the three data cores.",
+   "If": [
+    "!has @@Q_AI42_ITEM_DECRYPTED_CORE@@"
+   ],
+   "Goto": "give_cores"
+  },
+  "enter": {
+   "Text": "I accept the mission into Sector 42.",
+   "If": [
+    "has @@Q_AI42_ITEM_DECRYPTED_CORE@@",
+    "!HasQuest @@Q_AI42_RUN@@"
+   ],
+   "Goto": "brief1"
+  },
+  "understood": {
+   "Text": "Understood.",
+   "Goto": "brief2"
+  },
+  "goodbye": {
+   "Text": "Goodbye.",
+   "Goto": "authorise"
+  },
+  "bye": {
+   "Text": "Goodbye.",
+   "Goto": "close"
+  }
+ },
+ "Trades": {
+  "cores": {
+   "If": [
+    "!has @@Q_AI42_ITEM_DECRYPTED_CORE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AI42_ITEM_CORE13@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_AI42_ITEM_CORE28@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_AI42_ITEM_CORE35@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "decrypt"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Supervisor stands between you and the gates.{/emote}",
+    "{delay 1}Nobody goes through without clearance."
+   ],
+   "Replies": [
+    "how",
+    "give_cores",
+    "enter",
+    "bye"
+   ]
+  },
+  "give_cores": {
+   "Text": [
+    "All three, in the window.",
+    "{opentrade}"
+   ]
+  },
+  "how": {
+   "Text": "Bring me a data core from each of the generals in Sectors 13, 28 and 35. I will decrypt them for you. That is your key.",
+   "Replies": [
+    "bye"
+   ]
+  },
+  "decrypt": {
+   "Text": [
+    "{take @@Q_AI42_ITEM_CORE13@@ 1}{take @@Q_AI42_ITEM_CORE28@@ 1}{take @@Q_AI42_ITEM_CORE35@@ 1}{spawn @@Q_AI42_ITEM_DECRYPTED_CORE@@ 1}",
+    "Decrypted. Keep it safe; it also gets you from ICC to the outpost without waiting for the shuttle."
+   ],
+   "Fail": "decrypt_no"
+  },
+  "decrypt_no": {
+   "Text": "You already carry a decrypted core, or your pack is full. I keep nothing."
+  },
+  "brief1": {
+   "Text": "Three raid forces. East, North and West. The towers at the end of each path go down together, or not at all.",
+   "Replies": [
+    "understood"
+   ]
+  },
+  "brief2": {
+   "Text": "Check your NCU for the bio-transmission encoder before every fence. And listen to your raid leader. Anything else?",
+   "Replies": [
+    "goodbye"
+   ]
+  },
+  "authorise": {
+   "Text": [
+    "{givebuff @@Q_AI42_NANO_AUTHORIZATION@@}{givequest @@Q_AI42_RUN@@}",
+    "Authorised. You can come and go for twenty minutes. Once inside, you have ninety."
+   ],
+   "Fail": "authorise_no"
+  },
+  "authorise_no": {
+   "Text": "The gate is not taking authorisations right now."
+  }
+ }
+}

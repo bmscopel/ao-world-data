@@ -1,0 +1,186 @@
+{
+ "@@Q_AI07_RUN@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_RUFUS@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_BEACON@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_KILL30@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_PARASITE@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_IMMUNE@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_CORE@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_TECH@@": {
+  "kind": "quest",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_R_75K@@": {
+  "kind": "reward",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_R_20K@@": {
+  "kind": "reward",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_KURTH@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_OWEN@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_SURGEON@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_SALVAGE@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_RUFUS@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_BEACON@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_GENE_BANK@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NPC_CORE_SLOT@@": {
+  "kind": "npc",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_SHIP_ALIEN@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_PRISON_GUARD@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_BEACON_ALIEN@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_LARVA@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_CONTROL_LEECH@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_MAID@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_NURSE@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_GUARDIAN@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_OFFSPRING@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_DRONE_TOWER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_NANOVOIDER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_DETONATION_DRONE@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_RIMAH@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_TECHNICIAN@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_FUEL_TOWER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_SHIELD_TOWER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_PRECISION_TOWER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_CHARGING_TOWER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_MOB_PROTECTOR_DRONE@@": {
+  "kind": "mob",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_ITEM_BOMB@@": {
+  "kind": "item",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_ITEM_POWER_CORE@@": {
+  "kind": "item",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_ENTRANCE@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NANO_FUEL_HEAL@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NANO_SHIELD@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NANO_PRECISION@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NANO_CHARGING@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NANO_PROTECTOR_BLAST@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ },
+ "@@Q_AI07_NANO_TOWER_STUN@@": {
+  "kind": "other",
+  "quest": "ai-sector-07"
+ }
+}

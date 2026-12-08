@@ -1,0 +1,345 @@
+[
+ {
+  "Hash": "@@Q_SPC_P1@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bring Dodga the polyhedral casing",
+  "Description": "Bring Dodga the polyhedral casing<BR><BR>Dodga Demercel, in the Clan outpost on the mountain top in Aegean (600x1100), wants a Suspicious looking polyhedral casing. Collect the eight robot parts (Junkyard near Rome, Ruins in Athen Shire, Crash Site in Newland, Wartorn Valley, Mine near Tir), combine them into the casing and hand it to Dodga.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_NPC_DODGA@@",
+   "SpecItem": "@@Q_SPC_ITEM_CASING@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SPC_R_P1@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_SPC_P2_CARD@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Give Dodga's Card I back",
+  "Description": "Give Dodga's Card I back<BR><BR>Dodga wants his card back before he trusts you with his listening gear. Hand him Dodga's Card I.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_NPC_DODGA@@",
+   "SpecItem": "@@Q_SPC_ITEM_CARD1@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_TK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_TK@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Trash King",
+  "Description": "Bug Trash King<BR><BR>Find Trash King (Athen Shire 1600x940). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#FFFFFF\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#006699\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#006699\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#006699\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#006699\">Greasy Joints, Newland 900x950</font><BR><font color=\"#006699\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#006699\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_TK@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_TKL@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168,
+  "StartItems": [
+   {
+    "Id": 156548,
+    "Name": "TK III Decoder",
+    "Quality": 1
+   },
+   {
+    "Id": 156547,
+    "Name": "Transmission Bug",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_TKL@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Trash King Lackey",
+  "Description": "Bug Trash King Lackey<BR><BR>Find Trash King Lackey (Athen Shire, beside Trash King). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#FFFFFF\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#006699\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#006699\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#006699\">Greasy Joints, Newland 900x950</font><BR><font color=\"#006699\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#006699\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_TKL@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_EU@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_EU@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Electro Unique",
+  "Description": "Bug Electro Unique<BR><BR>Find Electro Unique (Wailing Wastes 660x1935). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#FFFFFF\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#006699\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#006699\">Greasy Joints, Newland 900x950</font><BR><font color=\"#006699\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#006699\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_EU@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_NB@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_NB@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Nuts & Bolts",
+  "Description": "Bug Nuts & Bolts<BR><BR>Find Nuts & Bolts (Wartorn Valley 700x650). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#909090\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#FFFFFF\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#006699\">Greasy Joints, Newland 900x950</font><BR><font color=\"#006699\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#006699\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_NB@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_GJ@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_GJ@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Greasy Joints",
+  "Description": "Bug Greasy Joints<BR><BR>Find Greasy Joints (Newland 900x950). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#909090\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#909090\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#FFFFFF\">Greasy Joints, Newland 900x950</font><BR><font color=\"#006699\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#006699\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_GJ@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_LM@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_LM@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Live Metal",
+  "Description": "Bug Live Metal<BR><BR>Find Live Metal (Greater Tir County 1500x2100). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#909090\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#909090\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#909090\">Greasy Joints, Newland 900x950</font><BR><font color=\"#FFFFFF\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#006699\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_LM@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_BIB@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_BIB@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Best in Brass",
+  "Description": "Bug Best in Brass<BR><BR>Find Best in Brass (Galway Shire 400x800). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#909090\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#909090\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#909090\">Greasy Joints, Newland 900x950</font><BR><font color=\"#909090\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#FFFFFF\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#006699\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_BIB@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_MM@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_MM@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Metalomania",
+  "Description": "Bug Metalomania<BR><BR>Find Metalomania (Lush Fields 2949x3032). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#909090\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#909090\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#909090\">Greasy Joints, Newland 900x950</font><BR><font color=\"#909090\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#909090\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#FFFFFF\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#006699\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_MM@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_BUG_GV@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_BUG_GV@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bug Galvano",
+  "Description": "Bug Galvano<BR><BR>Find Galvano (Greater Omni Forest 2000x2300). Target it without attacking, wait for the tune, then use the Transmission Bug on it. Keep the TK III Decoder.<BR><BR><font color=\"#909090\">Trash King, Athen Shire 1600x940</font><BR><font color=\"#909090\">Trash King Lackey, Athen Shire, beside Trash King</font><BR><font color=\"#909090\">Electro Unique, Wailing Wastes 660x1935</font><BR><font color=\"#909090\">Nuts & Bolts, Wartorn Valley 700x650</font><BR><font color=\"#909090\">Greasy Joints, Newland 900x950</font><BR><font color=\"#909090\">Live Metal, Greater Tir County 1500x2100</font><BR><font color=\"#909090\">Best in Brass, Galway Shire 400x800</font><BR><font color=\"#909090\">Metalomania, Lush Fields 2949x3032</font><BR><font color=\"#FFFFFF\">Galvano, Greater Omni Forest 2000x2300</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_MOB_GV@@",
+   "SpecItem": "@@Q_SPC_ITEM_BUG@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_P2_RETURN@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_P2_RETURN@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Return the TK III Decoder to Dodga",
+  "Description": "Return the TK III Decoder to Dodga<BR><BR>All nine robots carry a bug now. Take the TK III Decoder back to Dodga Demercel in Aegean (600x1100).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_NPC_DODGA@@",
+   "SpecItem": "@@Q_SPC_ITEM_DECODER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SPC_R_P2@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_SPC_P3_CARD@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Give Dodga's Card II back",
+  "Description": "Give Dodga's Card II back<BR><BR>Dodga has one more job, for a team. Hand him Dodga's Card II.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_NPC_DODGA@@",
+   "SpecItem": "@@Q_SPC_ITEM_CARD2@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPC_P3_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPC_P3_RETURN@@",
+  "Name": "Shoulderpads Quests",
+  "Title": "Bring Dodga a Complex Communication Processing Unit",
+  "Description": "Bring Dodga a Complex Communication Processing Unit<BR><BR>Kill the same nine robots and take their communication units. Trash King carries the empty rack. Fit each unit into the rack until it becomes a Complex Communication Processing Unit, and bring it to Dodga.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPC_NPC_DODGA@@",
+   "SpecItem": "@@Q_SPC_ITEM_CCPU@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SPC_R_P3@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 168
+ }
+]

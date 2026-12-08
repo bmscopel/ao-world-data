@@ -1,0 +1,595 @@
+{
+ "Npcs": [
+  "@@Q_HB_NPC_BRIDGES@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Say": "pick"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HB_ADVANCED_RETURN@@"
+   ],
+   "Say": "adv_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HB_GUARDBOT_RETURN@@"
+   ],
+   "Say": "gb_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HB_PARTS@@"
+   ],
+   "Say": "parts_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HB_GUARDBOT@@"
+   ],
+   "Say": "gb_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_HB_BASIC@@,@@Q_HB_ADVANCED@@"
+   ],
+   "Say": "rep_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_HB_GUARDBOT_RETURN@@ done"
+   ],
+   "Say": "repeat"
+  },
+  {
+   "If": [
+    "quest @@Q_HB_PARTS@@ done"
+   ],
+   "Say": "guardbot"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "parts_accept": {
+   "Text": "I'll find your parts.",
+   "If": [
+    "!quest @@Q_HB_PARTS@@ done",
+    "!HasQuest @@Q_HB_PARTS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "parts_given"
+  },
+  "gb_accept": {
+   "Text": "I'll test it.",
+   "If": [
+    "quest @@Q_HB_PARTS@@ done",
+    "!quest @@Q_HB_GUARDBOT_RETURN@@ done",
+    "!HasAnyQuest @@Q_HB_GUARDBOT@@,@@Q_HB_GUARDBOT_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "gb_given"
+  },
+  "basic_accept": {
+   "Text": "I'll clear the Stret West Bank facility.",
+   "If": [
+    "quest @@Q_HB_GUARDBOT_RETURN@@ done",
+    "!HasAnyQuest @@Q_HB_BASIC@@,@@Q_HB_BASIC_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "basic_given"
+  },
+  "adv_accept": {
+   "Text": "I'll clear the Mort site.",
+   "If": [
+    "quest @@Q_HB_GUARDBOT_RETURN@@ done",
+    "!HasAnyQuest @@Q_HB_ADVANCED@@,@@Q_HB_ADVANCED_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "adv_given"
+  },
+  "hand_in": {
+   "Text": "I have your parts.",
+   "If": [
+    "HasQuest @@Q_HB_PARTS@@"
+   ],
+   "Goto": "trade"
+  },
+  "melee": {
+   "Text": "A melee kit.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "pick_melee"
+  },
+  "ranged": {
+   "Text": "A ranged kit.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "pick_ranged"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "kit_1hb": {
+   "Text": "One Handed Blunt.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_1hb"
+  },
+  "kit_1he": {
+   "Text": "One Handed Edged.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_1he"
+  },
+  "kit_2hb": {
+   "Text": "Two Handed Blunt.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_2hb"
+  },
+  "kit_2he": {
+   "Text": "Two Handed Edged.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_2he"
+  },
+  "kit_piercing": {
+   "Text": "Piercing.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_piercing"
+  },
+  "kit_melee_energy": {
+   "Text": "Melee Energy.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_melee_energy"
+  },
+  "kit_bow": {
+   "Text": "Bow.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_bow"
+  },
+  "kit_pistol": {
+   "Text": "Pistol.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_pistol"
+  },
+  "kit_assault_rifle": {
+   "Text": "AssaultRifle.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_assault_rifle"
+  },
+  "kit_smg": {
+   "Text": "Submachinegun.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_smg"
+  },
+  "kit_shotgun": {
+   "Text": "Shotgun.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_shotgun"
+  },
+  "kit_rifle": {
+   "Text": "Rifle.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_rifle"
+  },
+  "kit_grenade": {
+   "Text": "Grenade.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_grenade"
+  },
+  "kit_ranged_energy": {
+   "Text": "Ranged Energy.",
+   "If": [
+    "HasQuest @@Q_HB_BASIC_RETURN@@"
+   ],
+   "Goto": "paid_ranged_energy"
+  },
+  "new_controller": {
+   "Text": "The guardbot got away, and the controller is gone.",
+   "If": [
+    "HasQuest @@Q_HB_GUARDBOT@@",
+    "!has @@Q_HB_ITEM_CONTROLLER@@"
+   ],
+   "Goto": "controller_again"
+  }
+ },
+ "Lines": {
+  "not_now": {
+   "Text": "{emote}Bridges is elbow-deep in a servo housing.{/emote}Not now, I'm busy."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Bridges wipes oil off his hands with a burger wrapper.{/emote}",
+    "You look handy. I'm building a guardbot and I'm short on parts."
+   ],
+   "Replies": [
+    "parts_accept",
+    "decline"
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_HB_PARTS@@}",
+    "A Processor Chip from the Hatchet or Pierce Class Slayerdroids, Tail Flaps from the Probelets, and Fluorocarbon Coolant from the Hunter Droids.",
+    "{delay 2}They don't all carry them. Be patient."
+   ]
+  },
+  "parts_busy": {
+   "Text": "Chip, Tail Flaps, Coolant. All three at once.",
+   "Replies": [
+    "hand_in",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not all three. I need the full set."
+  },
+  "parts_done": {
+   "Text": [
+    "{completequest @@Q_HB_PARTS@@}",
+    "These will do nicely. Give me a moment to put it together."
+   ],
+   "Replies": [
+    "gb_accept",
+    "decline"
+   ]
+  },
+  "guardbot": {
+   "Text": "The prototype is out at the test site. Someone has to switch it on.",
+   "Replies": [
+    "gb_accept",
+    "decline"
+   ]
+  },
+  "gb_given": {
+   "Text": [
+    "{givequest @@Q_HB_GUARDBOT@@}",
+    "Here's the controller. Hand it to the guardbot. I've marked the site for you.",
+    "{delay 2}If it tries to kill you, that's a bug. Fix it with a gun."
+   ]
+  },
+  "gb_busy": {
+   "Text": "Give the controller to the guardbot. And bring a weapon.",
+   "Replies": [
+    "new_controller"
+   ]
+  },
+  "gb_done": {
+   "Text": [
+    "{completequest @@Q_HB_GUARDBOT_RETURN@@}",
+    "It turned on you? Of course it did. Back to the drawing board.",
+    "{delay 2}If you want steady work, my sites are crawling with pests."
+   ],
+   "Replies": [
+    "basic_accept",
+    "adv_accept",
+    "decline"
+   ]
+  },
+  "repeat": {
+   "Text": "My sites need clearing again. I pay in weapon upgrades.",
+   "Replies": [
+    "basic_accept",
+    "adv_accept",
+    "decline"
+   ]
+  },
+  "basic_given": {
+   "Text": [
+    "{givequest @@Q_HB_BASIC@@}",
+    "Six Buckethead Alloy Grafters, at the Stret West Bank facility. Then pick your upgrade."
+   ]
+  },
+  "adv_given": {
+   "Text": [
+    "{givequest @@Q_HB_ADVANCED@@}",
+    "Six Buzzsaw Metal Grinders, at the Mort site. The advanced kits are worth it."
+   ]
+  },
+  "rep_busy": {
+   "Text": "Six of them. Then come back. If you want the other site as well, say so.",
+   "Replies": [
+    "basic_accept",
+    "adv_accept",
+    "decline"
+   ]
+  },
+  "pick": {
+   "Text": "Nice work. Melee or ranged?",
+   "Replies": [
+    "melee",
+    "ranged"
+   ]
+  },
+  "pick_melee": {
+   "Text": "Which one?",
+   "Replies": [
+    "kit_1hb",
+    "kit_1he",
+    "kit_2hb",
+    "kit_2he",
+    "kit_piercing",
+    "kit_melee_energy"
+   ]
+  },
+  "pick_ranged": {
+   "Text": "Which one?",
+   "Replies": [
+    "kit_bow",
+    "kit_pistol",
+    "kit_assault_rifle",
+    "kit_smg",
+    "kit_shotgun",
+    "kit_rifle",
+    "kit_grenade",
+    "kit_ranged_energy"
+   ]
+  },
+  "no_room": {
+   "Text": "You've got no room for it. Clear a space and ask again."
+  },
+  "adv_done": {
+   "Text": [
+    "{completequest @@Q_HB_ADVANCED_RETURN@@}",
+    "One advanced upgrade, as promised."
+   ]
+  },
+  "later": {
+   "Text": "I'll be here. Always am."
+  },
+  "paid_1hb": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_1HB@@ 180}",
+    "One One Handed Blunt kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_1he": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_1HE@@ 180}",
+    "One One Handed Edged kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_2hb": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_2HB@@ 180}",
+    "One Two Handed Blunt kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_2he": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_2HE@@ 180}",
+    "One Two Handed Edged kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_piercing": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_PIERCING@@ 180}",
+    "One Piercing kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_melee_energy": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_MELEE_ENERGY@@ 180}",
+    "One Melee Energy kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_bow": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_BOW@@ 180}",
+    "One Bow kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_pistol": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_PISTOL@@ 180}",
+    "One Pistol kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_assault_rifle": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_ASSAULT_RIFLE@@ 180}",
+    "One AssaultRifle kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_smg": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_SMG@@ 180}",
+    "One Submachinegun kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_shotgun": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_SHOTGUN@@ 180}",
+    "One Shotgun kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_rifle": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_RIFLE@@ 180}",
+    "One Rifle kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_grenade": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_GRENADE@@ 180}",
+    "One Grenade kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "paid_ranged_energy": {
+   "Text": [
+    "{completequest @@Q_HB_BASIC_RETURN@@}",
+    "{spawn @@Q_HB_ITEM_KIT_RANGED_ENERGY@@ 180}",
+    "One Ranged Energy kit. Good for weapons up to QL 200."
+   ],
+   "Fail": "no_room"
+  },
+  "controller_again": {
+   "Text": [
+    "{spawn @@Q_HB_ITEM_CONTROLLER@@ 1}",
+    "Typical. I built a spare. The test site will have a fresh prototype on the stand soon."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "parts": {
+   "If": [
+    "HasQuest @@Q_HB_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HB_ITEM_PROCESSOR_CHIP@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HB_ITEM_TAIL_FLAPS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_HB_ITEM_COOLANT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "parts_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

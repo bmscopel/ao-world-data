@@ -1,0 +1,182 @@
+{
+ "Npcs": [
+  "@@Q_VSA_NPC_GARBOIL_ROCH_VAN@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "clan"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "OTUnredeemed",
+     "Operator": "LessThan",
+     "Value": 0
+    }
+   ],
+   "Say": "hostile"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VSA_KILL_CAMA@@"
+   ],
+   "Say": "cama_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VSA_KILL_BELA@@,@@Q_VSA_INSIGNIA@@"
+   ],
+   "Say": "temple_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VSA_LEAD_1@@,@@Q_VSA_LEAD_2@@,@@Q_VSA_LEAD_3@@,@@Q_VSA_LEAD_4@@,@@Q_VSA_LEAD_5@@,@@Q_VSA_LEAD_6@@,@@Q_VSA_LEAD_7@@,@@Q_VSA_LEAD_8@@,@@Q_VSA_LEAD_9@@"
+   ],
+   "Say": "leaders_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VSA_CAL_1@@,@@Q_VSA_CAL_2@@,@@Q_VSA_CAL_3@@,@@Q_VSA_CAL_4@@,@@Q_VSA_CAL_5@@"
+   ],
+   "Say": "cal_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_VSA_KILL_CAMA@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_sanctuary": {
+   "Text": "What lies beyond the Garden?",
+   "If": [
+    "!quest @@Q_VSA_CAL_1@@ done",
+    "!HasQuest @@Q_VSA_CAL_1@@"
+   ],
+   "Goto": "sanctuary"
+  },
+  "accept": {
+   "Text": "Give me the tuner.",
+   "If": [
+    "!quest @@Q_VSA_CAL_1@@ done",
+    "!HasQuest @@Q_VSA_CAL_1@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_tuner": {
+   "Text": "I lost the Calibration Tuner.",
+   "If": [
+    "!has @@Q_VSA_ITEM_TUNER@@"
+   ],
+   "Goto": "new_tuner"
+  }
+ },
+ "Lines": {
+  "clan": {
+   "Text": "{emote}Garboil's hand goes to his weapon.{/emote}You smell of Cama. Get out of Vanya's Garden."
+  },
+  "hostile": {
+   "Text": "The Garden lets you in. I do not. Go."
+  },
+  "not_now": {
+   "Text": "You are not ready for what waits past the Garden."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Garboil looks up from the water.{/emote}",
+    "{delay 1}You found the Garden. Most stop here. Do you want to go further?"
+   ],
+   "Replies": [
+    "ask_sanctuary",
+    "decline"
+   ]
+  },
+  "sanctuary": {
+   "Text": [
+    "Vanya's Sanctuary. The way is closed while Cama's servants pull at the Source.",
+    "{delay 2}First, tune the Source machines. This tuner sets them right. You need not fight the creatures around them.",
+    "{delay 2}Then kill the Redeemed leaders, their Ecclesiast, and Cama herself."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_VSA_CAL_1@@}",
+    "Here. Five machines. Use the tuner on each one."
+   ]
+  },
+  "later": {
+   "Text": "The Source can wait. Cama will not."
+  },
+  "cal_busy": {
+   "Text": "The machines first. Use the tuner on each of the five.",
+   "Replies": [
+    "lost_tuner"
+   ]
+  },
+  "new_tuner": {
+   "Text": [
+    "{spawn @@Q_VSA_ITEM_TUNER@@ 1}",
+    "{emote}He sighs and hands you another tuner.{/emote}"
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make room first."
+  },
+  "leaders_busy": {
+   "Text": "The machines sing true again. Now the Redeemed leaders. Your journal names the next one."
+  },
+  "temple_busy": {
+   "Text": [
+    "Climb to the top of the Redeemed temple and kill Venerable Ecclesiast Cama Bela.",
+    "{delay 2}Ardent Gulu Van comes when she falls. He takes six Insignias of Cama, and his ritual wakes what guards Cama."
+   ]
+  },
+  "cama_busy": {
+   "Text": [
+    "Empath Alyssa first, then Cama herself. Kill Cama and the Sanctuary key is yours.",
+    "{delay 2}If Cama slips away before she falls, kill Cama Bela again and give the Ardent six more insignias. He will not call her for less."
+   ]
+  },
+  "all_done": {
+   "Text": "You carry the Sanctuary key. Vanya will hear you there."
+  }
+ }
+}

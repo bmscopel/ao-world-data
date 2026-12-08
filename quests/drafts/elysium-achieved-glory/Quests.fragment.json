@@ -1,0 +1,218 @@
+[
+ {
+  "Hash": "@@Q_AG_MOSS@@",
+  "Name": "A Gift of Moss",
+  "Title": "Take the Sphagnum Moss to The One Loved by the Sun",
+  "Description": "Take the Sphagnum Moss to The One Loved by the Sun<BR><BR>One Who Has Achieved Glory, at Archbile in Elysium West, gave you Sphagnum Moss for The One Loved by the Sun. You will find him on the first level of Tinker Tower in Elysium North (about 275 x 1010).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AG_NPC_LOVED_BY_SUN@@",
+   "SpecItem": "@@Q_AG_ITEM_MOSS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "",
+   "Credits": 20000,
+   "Xp": 25000
+  },
+  "StartItems": [
+   {
+    "Id": 259784,
+    "Name": "Sphagnum Moss",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_AG_SWAMP_SPINETOOTH@@",
+  "Name": "Swamp Extermination",
+  "Title": "Kill 3 Bony Spinetooths",
+  "Description": "Kill 3 Bony Spinetooths<BR><BR>One Who Has Achieved Glory wants the swamp cleared. Kill 3 Bony Spinetooths in Elysium West (about 355 x 1600) and bring back a claw.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_AG_MOB_BONY_SPINETOOTH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_AG_SWAMP_KOLAANA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_AG_SWAMP_KOLAANA@@",
+  "Name": "Swamp Extermination",
+  "Title": "Kill 3 Kolaana-Behns",
+  "Description": "Kill 3 Kolaana-Behns<BR><BR>You have a Bony Spinetooth Claw. Now kill 3 Kolaana-Behns south of Sabre's Cradle (about 945 x 900) and bring back a patch of fur.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_AG_MOB_KOLAANA_BEHN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_AG_SWAMP_RETURN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259786,
+    "Name": "Bony Spinetooth Claw",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_AG_SWAMP_RETURN@@",
+  "Name": "Swamp Extermination",
+  "Title": "Bring the claw and the fur to One Who Has Achieved Glory",
+  "Description": "Bring the claw and the fur to One Who Has Achieved Glory<BR><BR>Give the Bony Spinetooth Claw and the Patch of Kolaana-Behn Fur to One Who Has Achieved Glory at Archbile.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AG_NPC_ACHIEVED_GLORY@@",
+   "SpecItem": "@@Q_AG_ITEM_FUR@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AG_REWARD_SWAMP@@",
+   "Credits": 250000,
+   "Xp": 100000
+  },
+  "StartItems": [
+   {
+    "Id": 259787,
+    "Name": "Patch of Kolaana-Behn Fur",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_AG_HORN_BRUNEE@@",
+  "Name": "Somphos Horn",
+  "Title": "Kill 5 Somphos Brunees",
+  "Description": "Kill 5 Somphos Brunees<BR><BR>One Who Has Achieved Glory wants a Somphos Horn. Kill 5 Somphos Brunees (clusters at about 800 x 1180, 600 x 775 and 600 x 700).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_AG_MOB_SOMPHOS_BRUNEE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_AG_HORN_GULEE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_AG_HORN_GULEE@@",
+  "Name": "Somphos Horn",
+  "Title": "Kill 3 Somphos Gulees",
+  "Description": "Kill 3 Somphos Gulees<BR><BR>Kill 3 Somphos Gulees on the west coast (about 400 x 1600).",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_AG_MOB_SOMPHOS_GULEE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_AG_HORN_GRAINEE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_AG_HORN_GRAINEE@@",
+  "Name": "Somphos Horn",
+  "Title": "Kill the Somphos Grainee",
+  "Description": "Kill the Somphos Grainee<BR><BR>Kill the Somphos Grainee, a little south of the Gulees.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AG_MOB_SOMPHOS_GRAINEE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_AG_HORN_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_AG_HORN_RETURN@@",
+  "Name": "Somphos Horn",
+  "Title": "Bring the Somphos Horn to One Who Has Achieved Glory",
+  "Description": "Bring the Somphos Horn to One Who Has Achieved Glory<BR><BR>You took the Somphos Horn. Give it to One Who Has Achieved Glory at Archbile.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AG_NPC_ACHIEVED_GLORY@@",
+   "SpecItem": "@@Q_AG_ITEM_HORN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "",
+   "Credits": 500000,
+   "Xp": 300000
+  },
+  "StartItems": [
+   {
+    "Id": 259790,
+    "Name": "Somphos Horn",
+    "Quality": 1
+   }
+  ]
+ }
+]

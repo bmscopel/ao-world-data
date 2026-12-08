@@ -1,0 +1,42 @@
+{
+ "@@Q_DAL_NOTE@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@Q_DAL_ARK1@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@Q_DAL_ARK2@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@Q_DAL_VISIONIST@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@R_DAL_KEY@@": {
+  "kind": "reward",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@NPC_DAL_MAN_DAL@@": {
+  "kind": "npc",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@NPC_DAL_VISIONIST@@": {
+  "kind": "npc",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@ITEM_DAL_NOTE@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@ITEM_DAL_PANEL_DEAD_ENDS@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-garden-key"
+ },
+ "@@ITEM_DAL_PANEL_CORAL_RAFT@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-garden-key"
+ }
+}

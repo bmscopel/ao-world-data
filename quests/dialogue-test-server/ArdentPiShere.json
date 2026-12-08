@@ -1,0 +1,79 @@
+{
+ "Npc": "Ardent Pi Shere",
+ "Nodes": {
+  "n0": "{emote}Ardent Pi Shere gives you a look up and down, lingering on your weapon, then turns back to his intercom.{/emote}\nAnd by your leave, I'll finish my work in peace.",
+  "n1": "Letter?\n\\nThis better be good.\n{emote}He snatches the letter out of your hand, clenches his fist in anger - almost tearing the letter - then throws it on the ground.{/emote}\nI am working on a delicate mission, assigned to me by the Omega.\n\\nNow Nar Shere sends you here to compromise my cover, for this?!!",
+  "n2": "No?? Then leave at once.\n{emote}Pi Shere mumbles something to himself then continues to work with the intercom.{/emote}\nDon't just stand there. You have my approval... Go on, get out of here."
+ },
+ "Edges": {
+  "n0": {
+   "But I'm here to show you this letter...": "n1"
+  },
+  "n1": {
+   "No, of course not.": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Ardent Pi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9416413,
+   "Playfield": "West of Elysium",
+   "Started": 1796174124069,
+   "LastLine": 1796174154042,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Ardent Pi Shere gives you a look up and down, lingering on your weapon, then turns back to his intercom."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nAnd by your leave, I'll finish my work in peace."
+    },
+    {
+     "Kind": 2,
+     "Text": "But I'm here to show you this letter..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Letter?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThis better be good.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He snatches the letter out of your hand, clenches his fist in anger - almost tearing the letter - then throws it on the ground."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI am working on a delicate mission, assigned to me by the Omega.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNow Nar Shere sends you here to compromise my cover, for this?!!"
+    },
+    {
+     "Kind": 2,
+     "Text": "No, of course not."
+    },
+    {
+     "Kind": 0,
+     "Text": "No?? Then leave at once.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Pi Shere mumbles something to himself then continues to work with the intercom."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDon't just stand there. You have my approval... Go on, get out of here.\n"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_KYROZCH_ENVOY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_FROM_WITHIN@@"
+   ],
+   "Say": "within"
+  },
+  {
+   "Say": "out"
+  }
+ ],
+ "Replies": {
+  "leave": {
+   "Text": "How do I leave this place?",
+   "If": [
+    "HasQuest @@Q_LAR_FROM_WITHIN@@"
+   ],
+   "Goto": "leave"
+  }
+ },
+ "Lines": {
+  "within": {
+   "Text": [
+    "{emote}The Envoy's mandibles click.{/emote}The program in you speaks for you. Good. We have watched you in the Rift.",
+    "{delay 2}The Xan sleep, but their hunger does not. The Mitaar Hero will test you."
+   ],
+   "Replies": [
+    "leave"
+   ]
+  },
+  "leave": {
+   "Text": [
+    "{completequest @@Q_LAR_FROM_WITHIN@@}",
+    "Take these, and go.",
+    "{delay 2}{teleport @@LAR_TELE_LABBE@@}"
+   ],
+   "Fail": "fail"
+  },
+  "out": {
+   "Text": [
+    "You do not belong here.",
+    "{teleport @@LAR_TELE_LABBE@@}"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

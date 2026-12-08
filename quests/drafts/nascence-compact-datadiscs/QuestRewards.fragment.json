@@ -1,0 +1,132 @@
+{
+ "@@R_DSC_259959@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 235444,
+      "Name": "Neglectful Right Arm Symbiant, Artillery Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259961@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236302,
+      "Name": "Neglectful Brain Symbiant, Control Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259962@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 235853,
+      "Name": "Neglectful Brain Symbiant, Extermination Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259963@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 235636,
+      "Name": "Neglectful Brain Symbiant, Infantry Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259964@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236077,
+      "Name": "Neglectful Brain Symbiant, Support Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259971@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 235444,
+      "Name": "Neglectful Right Arm Symbiant, Artillery Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259973@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236302,
+      "Name": "Neglectful Brain Symbiant, Control Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259975@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 235853,
+      "Name": "Neglectful Brain Symbiant, Extermination Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259976@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 235636,
+      "Name": "Neglectful Brain Symbiant, Infantry Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_DSC_259977@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236077,
+      "Name": "Neglectful Brain Symbiant, Support Unit Aban",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "Npc": "Manager Travis Molen",
+ "Nodes": {
+  "n0": "Yes, yes, yes?!\n{emote}Travis Molen glances at you briefly, then turns his attention back to the raging battle.{/emote}",
+  "n1": "We all need...\n{emote}Travis suddenly stops and takes a good look at you. He slowly raises one of his eyebrows.{/emote}\nYou're not from around here, are you?",
+  "n2": "At least you're alive...\n\\nThat's more than I can say for the majority of those guys.\n{emote}Travis points towards the intense battle that is taking place on the giant platform.{/emote}",
+  "n3": "Some were employed by me and some were sent here by different factions on Rubi-Ka.",
+  "n4": "{emote}Travis Molen glances quickly in the direction where the Unicorn Commander is located.{/emote}\nI sure am.",
+  "n5": "We sure do! Just look at the soldiers being sent to certain death!\n\\nThe Unicorn Commander has no respect for human life.\n\\nOmni-Tek will never change.",
+  "n6": "Just make sure they have everything they need, and hopefully they'll find the situation here stable enough to leave.\n\\nIf you happen to come across a status report regarding their progress here, it would be much appreciated.",
+  "n7": "Well, I do have some Newcomer's armor left, but to qualify for the armor pieces, you would have to help me out here first.",
+  "n8": "Good. Now, there are various tasks I need you to look into. But, it might be easier if we start the other way around, what armor part would you be interested in?",
+  "n9": "I need some help removing some of the Climbing Salamanders.\nThe environmentalists on Rubi-Ka managed to convince ICC to keep some of the wildlife here on this island when we built the Shuttleport, but we can't have them running wild up here. Better they stay on the beach where they aren't in the way I say.\nUp here, they keep getting landed on... I don't feel bad for them if that's what you think, but it gets all over passenger's boots and then all over the floor in the teleporter tower.\nThe cleaning staff are not going to stop harassing me until I get this fixed. And if I hear about how hard it is to get salamander blood off carbonum tile floors one more time, I might have to shoot someone!",
+  "n10": "We have had a lot more crashes than normal lately. Unfortunately they haven't all been caused by the alien attackers. I have reports of people sabotaging our shuttles...\nplease investigate this report. If you find anyone tampering with our shuttles please terminate them with the utmost prejudice. If you manage to take one of these guys out I'll give you the Newcomer's Sleeves.",
+  "n11": "Ok, I hope you can help us with an issue down at the secondary landing pads. We're looking for some stowaway rollerrats that we believe escaped from one of the shuttles. The rollerrats are constantly harassing the technicians making it impossible to work. They should be easy to kill... it's just that there are so MANY of them...",
+  "n12": "I have received reports that the Giant Snakes have symptoms that could be the start of some disease, and so it is important we take care of the Giant Snakes as a precaution.\nIf you go and eliminate a few of them, I'll give you the Newcomer's Body Armor.",
+  "n13": "I need you to go and pull the plug on the Cross-Wired Junkbots down on the secondary landing pads.\nOne of our staff said he was fixing these... we are now sure he had no idea what he was doing. After the robots tried to kill our technicians twice... we had to admit there was a problem.",
+  "n14": "Excellent! Let me have a look.\nWell, well. It would seem that our Unicorn neighbors are in the final phases of their project.\n\\nI'll have this shuttle port up and running in a couple of weeks!\n\\nThanks a lot, {name}. And as promised here is a small token of appreciation.",
+  "n15": "If it only was that easy... But, if you stay and help me with my problems here...\nI might have some equipment to compensate you for your efforts.\n\\nStill not interested?",
+  "n16": "Alright then, let's get cracking.",
+  "n17": "Thank you. I hope that was the end of it.",
+  "n18": "Thank you for your co-operation.\nHere are a couple of Newcomer's Sleeves for you.",
+  "n19": "That is good news on a day like this!\nAnd for your heroic effort with the salamanders, you get the Newcomer's Pants, just as I said you would!",
+  "n20": "Wonderful! Absolutely wonderful!\nAnd here you have your new gloves!",
+  "n21": "I'm pleased to hear such good news.\nThe Newcomer's Body armor is yours. Hope it will fit!",
+  "n22": "{emote}Travis suddenly stops and takes a good look at you. He slowly raises one of his eyebrows.{/emote}\nYou're not from around here, are you?",
+  "n23": "Yes, there are two main factions fighting for control of the planet.\n\\nOn one side you have Omni-Tek. A huge corporation that'll do anything for profit.\n\\nAnd on the other side you have the rebel Clans fighting for freedom.",
+  "n24": "Excellent! Let me have a look.\nWell, well. It would seem that our Unicorn neighbors are in the final phases of their project.\n\\nI'll have this shuttle port up and running in a couple of weeks!\n\\nThanks a lot, {name}. And as promised here is a small token of appreciation.",
+  "n25": "Just make sure they have everything they need, and hopefully they'll find the situation here stable enough to leave.\n\\nLet me know if you happen to come across any kind of status report regarding their progress here, it would be much appriciated."
+ },
+ "Edges": {
+  "n0": {
+   "I really need some help here...": "n1",
+   "I heard you might help me get some armor?": "n7",
+   "I'm back with the Unicorn status report.": "n24",
+   "I've taken care of the junkbots.": "n17",
+   "The Climbing Salamanders should no longer trouble the cleaning personnel.": "n19",
+   "You're obviously busy...": "n22",
+   "No need to worry about the rollerrats, they are gone!": "n20"
+  },
+  "n1": {
+   "You got that right.  Our shuttle was blown out of the sky by the aliens!": "n2"
+  },
+  "n2": {
+   "Are those soldiers your guys?": "n3"
+  },
+  "n3": {
+   "So you're in charge here?": "n4"
+  },
+  "n4": {
+   "It looks like you need some help here.": "n5",
+   "Factions?": "n23"
+  },
+  "n5": {
+   "Maybe I can help you with the Unicorns?": "n6"
+  },
+  "n7": {
+   "I'll help you out.": "n8"
+  },
+  "n8": {
+   "I want the Newcomer's Pants.": "n9"
+  },
+  "n9": {
+   "I want the Newcomer's Sleeves.": "n10"
+  },
+  "n10": {
+   "I want the Newcomer's Gloves.": "n11"
+  },
+  "n11": {
+   "I want the Newcomer's Body Armor.": "n12"
+  },
+  "n12": {
+   "I want the Newcomer's Boots.": "n13"
+  },
+  "n14": {
+   "Why can't I just help you fix the Whom-Pahs and get out of here?": "n15"
+  },
+  "n15": {
+   "Yes, I'll help you out.": "n16"
+  },
+  "n17": {
+   "I found the Shuttle saboteur - and took good care of him!": "n18"
+  },
+  "n18": {
+   "The Climbing Salamanders should no longer trouble the cleaning personnel.": "n19"
+  },
+  "n19": {
+   "No need to worry about the rollerrats, they are gone!": "n20",
+   "The giant snakes should no longer be a problem, Sir.": "n21"
+  },
+  "n20": {
+   "The giant snakes should no longer be a problem, Sir.": "n21",
+   "I found the Shuttle saboteur - and took good care of him!": "n18"
+  },
+  "n22": {
+   "You got that right.  Our shuttle was blown out of the sky by the aliens!": "n2"
+  },
+  "n23": {
+   "It looks like you need some help here.": "n5"
+  },
+  "n24": {
+   "Why can't I just help you fix the Whom-Pahs and get out of here?": "n15"
+  },
+  "n16": {
+   "Let me see what I can do about the Unicorns.": "n25"
+  }
+ },
+ "Starts": {
+  "n0": 10
+ },
+ "Conversations": [
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1299256,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629317456,
+   "LastLine": 1795629368296,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I really need some help here..."
+    },
+    {
+     "Kind": 0,
+     "Text": "We all need...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis suddenly stops and takes a good look at you. He slowly raises one of his eyebrows."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYou're not from around here, are you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "You got that right.  Our shuttle was blown out of the sky by the aliens!"
+    },
+    {
+     "Kind": 0,
+     "Text": "At least you're alive...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThat's more than I can say for the majority of those guys.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis points towards the intense battle that is taking place on the giant platform."
+    },
+    {
+     "Kind": 2,
+     "Text": "Are those soldiers your guys?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Some were employed by me and some were sent here by different factions on Rubi-Ka."
+    },
+    {
+     "Kind": 2,
+     "Text": "So you're in charge here?"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances quickly in the direction where the Unicorn Commander is located."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI sure am."
+    },
+    {
+     "Kind": 2,
+     "Text": "It looks like you need some help here."
+    },
+    {
+     "Kind": 0,
+     "Text": "We sure do! Just look at the soldiers being sent to certain death!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe Unicorn Commander has no respect for human life.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOmni-Tek will never change."
+    },
+    {
+     "Kind": 2,
+     "Text": "Maybe I can help you with the Unicorns?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nJust make sure they have everything they need, and hopefully they'll find the situation here stable enough to leave.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you happen to come across a status report regarding their progress here, it would be much appreciated."
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1299256,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629375864,
+   "LastLine": 1795629398168,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I heard you might help me get some armor?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, I do have some Newcomer's armor left, but to qualify for the armor pieces, you would have to help me out here first."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll help you out."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good. Now, there are various tasks I need you to look into. But, it might be easier if we start the other way around, what armor part would you be interested in?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Pants."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI need some help removing some of the Climbing Salamanders. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "The environmentalists on Rubi-Ka managed to convince ICC to keep some of the wildlife here on this island when we built the Shuttleport, but we can't have them running wild up here. Better they stay on the beach where they aren't in the way I say. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Up here, they keep getting landed on... I don't feel bad for them if that's what you think, but it gets all over passenger's boots and then all over the floor in the teleporter tower. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "The cleaning staff are not going to stop harassing me until I get this fixed. And if I hear about how hard it is to get salamander blood off carbonum tile floors one more time, I might have to shoot someone!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Sleeves."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWe have had a lot more crashes than normal lately. Unfortunately they haven't all been caused by the alien attackers. I have reports of people sabotaging our shuttles... \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "please investigate this report. If you find anyone tampering with our shuttles please terminate them with the utmost prejudice. If you manage to take one of these guys out I'll give you the Newcomer's Sleeves."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Gloves."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOk, I hope you can help us with an issue down at the secondary landing pads. We're looking for some stowaway rollerrats that we believe escaped from one of the shuttles. The rollerrats are constantly harassing the technicians making it impossible to work. They should be easy to kill... it's just that there are so MANY of them..."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Body Armor."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI have received reports that the Giant Snakes have symptoms that could be the start of some disease, and so it is important we take care of the Giant Snakes as a precaution.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " If you go and eliminate a few of them, I'll give you the Newcomer's Body Armor."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Boots."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI need you to go and pull the plug on the Cross-Wired Junkbots down on the secondary landing pads.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " One of our staff said he was fixing these... we are now sure he had no idea what he was doing. After the robots tried to kill our technicians twice... we had to admit there was a problem."
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1307454,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795631395944,
+   "LastLine": 1795631422002,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nYes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm back with the Unicorn status report."
+    },
+    {
+     "Kind": 0,
+     "Text": "Excellent! Let me have a look.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWell, well. It would seem that our Unicorn neighbors are in the final phases of their project.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI'll have this shuttle port up and running in a couple of weeks!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThanks a lot, {name}. And as promised here is a small token of appreciation."
+    },
+    {
+     "Kind": 2,
+     "Text": "Why can't I just help you fix the Whom-Pahs and get out of here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "If it only was that easy... But, if you stay and help me with my problems here...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "I might have some equipment to compensate you for your efforts.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nStill not interested?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, I'll help you out."
+    },
+    {
+     "Kind": 0,
+     "Text": " Alright then, let's get cracking."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1307454,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795631426922,
+   "LastLine": 1795631442557,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've taken care of the junkbots."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThank you. I hope that was the end of it."
+    },
+    {
+     "Kind": 2,
+     "Text": "I found the Shuttle saboteur - and took good care of him!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThank you for your co-operation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Here are a couple of Newcomer's Sleeves for you."
+    },
+    {
+     "Kind": 2,
+     "Text": "The Climbing Salamanders should no longer trouble the cleaning personnel."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThat is good news on a day like this!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " And for your heroic effort with the salamanders, you get the Newcomer's Pants, just as I said you would!"
+    },
+    {
+     "Kind": 2,
+     "Text": "No need to worry about the rollerrats, they are gone!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWonderful! Absolutely wonderful!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " And here you have your new gloves!"
+    },
+    {
+     "Kind": 2,
+     "Text": "The giant snakes should no longer be a problem, Sir."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI'm pleased to hear such good news.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " The Newcomer's Body armor is yours. Hope it will fit!"
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1129892,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795182350982,
+   "LastLine": 1795182384327,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I heard you might help me get some armor?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, I do have some Newcomer's armor left, but to qualify for the armor pieces, you would have to help me out here first."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll help you out."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good. Now, there are various tasks I need you to look into. But, it might be easier if we start the other way around, what armor part would you be interested in?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Pants."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI need some help removing some of the Climbing Salamanders. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "The environmentalists on Rubi-Ka managed to convince ICC to keep some of the wildlife here on this island when we built the Shuttleport, but we can't have them running wild up here. Better they stay on the beach where they aren't in the way I say. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Up here, they keep getting landed on... I don't feel bad for them if that's what you think, but it gets all over passenger's boots and then all over the floor in the teleporter tower. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "The cleaning staff are not going to stop harassing me until I get this fixed. And if I hear about how hard it is to get salamander blood off carbonum tile floors one more time, I might have to shoot someone!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Sleeves."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWe have had a lot more crashes than normal lately. Unfortunately they haven't all been caused by the alien attackers. I have reports of people sabotaging our shuttles... \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "please investigate this report. If you find anyone tampering with our shuttles please terminate them with the utmost prejudice. If you manage to take one of these guys out I'll give you the Newcomer's Sleeves."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Gloves."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOk, I hope you can help us with an issue down at the secondary landing pads. We're looking for some stowaway rollerrats that we believe escaped from one of the shuttles. The rollerrats are constantly harassing the technicians making it impossible to work. They should be easy to kill... it's just that there are so MANY of them..."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Body Armor."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI have received reports that the Giant Snakes have symptoms that could be the start of some disease, and so it is important we take care of the Giant Snakes as a precaution.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " If you go and eliminate a few of them, I'll give you the Newcomer's Body Armor."
+    },
+    {
+     "Kind": 2,
+     "Text": "I want the Newcomer's Boots."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI need you to go and pull the plug on the Cross-Wired Junkbots down on the secondary landing pads.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " One of our staff said he was fixing these... we are now sure he had no idea what he was doing. After the robots tried to kill our technicians twice... we had to admit there was a problem."
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1129892,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795183195472,
+   "LastLine": 1795183199126,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've taken care of the junkbots."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThank you. I hope that was the end of it."
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1129892,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184224927,
+   "LastLine": 1795184234246,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "\nYes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "The Climbing Salamanders should no longer trouble the cleaning personnel."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThat is good news on a day like this!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " And for your heroic effort with the salamanders, you get the Newcomer's Pants, just as I said you would!"
+    },
+    {
+     "Kind": 2,
+     "Text": "The giant snakes should no longer be a problem, Sir."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI'm pleased to hear such good news.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " The Newcomer's Body armor is yours. Hope it will fit!"
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1129892,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184242412,
+   "LastLine": 1795184279688,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "You're obviously busy..."
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis suddenly stops and takes a good look at you. He slowly raises one of his eyebrows."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYou're not from around here, are you?"
+    },
+    {
+     "Kind": 2,
+     "Text": "You got that right.  Our shuttle was blown out of the sky by the aliens!"
+    },
+    {
+     "Kind": 0,
+     "Text": "At least you're alive...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThat's more than I can say for the majority of those guys.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis points towards the intense battle that is taking place on the giant platform."
+    },
+    {
+     "Kind": 2,
+     "Text": "Are those soldiers your guys?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Some were employed by me and some were sent here by different factions on Rubi-Ka."
+    },
+    {
+     "Kind": 2,
+     "Text": "So you're in charge here?"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances quickly in the direction where the Unicorn Commander is located."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI sure am."
+    },
+    {
+     "Kind": 2,
+     "Text": "Factions?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, there are two main factions fighting for control of the planet.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOn one side you have Omni-Tek. A huge corporation that'll do anything for profit.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd on the other side you have the rebel Clans fighting for freedom."
+    },
+    {
+     "Kind": 2,
+     "Text": "It looks like you need some help here."
+    },
+    {
+     "Kind": 0,
+     "Text": "We sure do! Just look at the soldiers being sent to certain death!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe Unicorn Commander has no respect for human life.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOmni-Tek will never change."
+    },
+    {
+     "Kind": 2,
+     "Text": "Maybe I can help you with the Unicorns?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nJust make sure they have everything they need, and hopefully they'll find the situation here stable enough to leave.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you happen to come across a status report regarding their progress here, it would be much appreciated."
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1129892,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184745086,
+   "LastLine": 1795184769845,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm back with the Unicorn status report."
+    },
+    {
+     "Kind": 0,
+     "Text": "Excellent! Let me have a look.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWell, well. It would seem that our Unicorn neighbors are in the final phases of their project.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI'll have this shuttle port up and running in a couple of weeks!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThanks a lot, {name}. And as promised here is a small token of appreciation."
+    },
+    {
+     "Kind": 2,
+     "Text": "Why can't I just help you fix the Whom-Pahs and get out of here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "If it only was that easy... But, if you stay and help me with my problems here...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "I might have some equipment to compensate you for your efforts.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nStill not interested?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, I'll help you out."
+    },
+    {
+     "Kind": 0,
+     "Text": " Alright then, let's get cracking."
+    },
+    {
+     "Kind": 2,
+     "Text": "Let me see what I can do about the Unicorns."
+    },
+    {
+     "Kind": 0,
+     "Text": "Just make sure they have everything they need, and hopefully they'll find the situation here stable enough to leave.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nLet me know if you happen to come across any kind of status report regarding their progress here, it would be much appriciated."
+    }
+   ]
+  },
+  {
+   "Npc": "Manager Travis Molen",
+   "NpcType": 50000,
+   "NpcInstance": 1129892,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795185000801,
+   "LastLine": 1795185008066,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yes, yes, yes?!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Travis Molen glances at you briefly, then turns his attention back to the raging battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "No need to worry about the rollerrats, they are gone!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWonderful! Absolutely wonderful!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " And here you have your new gloves!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I found the Shuttle saboteur - and took good care of him!"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThank you for your co-operation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Here are a couple of Newcomer's Sleeves for you."
+    }
+   ]
+  }
+ ]
+}

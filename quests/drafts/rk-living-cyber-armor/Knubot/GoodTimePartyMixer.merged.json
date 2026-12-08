@@ -1,0 +1,222 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_GOOD_TIME_PARTY_MIXER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_NSU_ANALYZER@@,@@Q_CSU_REQUISITION@@"
+   ],
+   "Say": "delivery_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_YUMMIES@@"
+   ],
+   "Say": "yummies_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_THERMOS@@"
+   ],
+   "Say": "thermos_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lca_body": {
+   "Text": "Tell me about the body piece.",
+   "If": [
+    "quest @@Q_LCA_EXTRACTOR@@ none"
+   ],
+   "Goto": "lca_body_given"
+  },
+  "lca_body_retry": {
+   "Text": "I lost the extractor job. Give it to me again.",
+   "If": [
+    "!quest @@Q_LCA_EXTRACTOR@@ none",
+    "!quest @@Q_LCA_EXTRACTOR@@ done",
+    "!HasQuest @@Q_LCA_EXTRACTOR@@"
+   ],
+   "Goto": "lca_body_given"
+  },
+  "lca_boots": {
+   "Text": "Tell me about the boots.",
+   "If": [
+    "quest @@Q_LCA_IMPLANT@@ none"
+   ],
+   "Goto": "lca_boots_given"
+  },
+  "lca_boots_retry": {
+   "Text": "I lost the implant job. Give it to me again.",
+   "If": [
+    "!quest @@Q_LCA_IMPLANT@@ none",
+    "!quest @@Q_LCA_IMPLANT@@ done",
+    "!HasQuest @@Q_LCA_IMPLANT@@"
+   ],
+   "Goto": "lca_boots_given"
+  },
+  "lca_gloves": {
+   "Text": "Tell me about the gloves.",
+   "If": [
+    "quest @@Q_LCA_RING@@ none"
+   ],
+   "Goto": "lca_gloves_given"
+  },
+  "lca_gloves_retry": {
+   "Text": "I lost the ring job. Give it to me again.",
+   "If": [
+    "!quest @@Q_LCA_RING@@ none",
+    "!quest @@Q_LCA_RING@@ done",
+    "!HasQuest @@Q_LCA_RING@@"
+   ],
+   "Goto": "lca_gloves_given"
+  },
+  "ask_lca": {
+   "Text": "I heard about armour that's alive. Know anything?",
+   "Goto": "lca_info"
+  },
+  "lca_later": {
+   "Text": "Maybe later.",
+   "Goto": "close"
+  },
+  "lost_yummies": {
+   "Text": "I lost the yummies.",
+   "If": [
+    "HasQuest @@Q_NSU_YUMMIES@@",
+    "!has @@Q_NSU_ITEM_LEET_YUMMIES@@"
+   ],
+   "Goto": "new_yummies"
+  },
+  "lost_thermos": {
+   "Text": "I lost Annie's thermos.",
+   "If": [
+    "HasQuest @@Q_CSU_THERMOS@@",
+    "!has @@Q_CSU_ITEM_THERMOS@@"
+   ],
+   "Goto": "new_thermos"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Welcome to the good times! First song's on the house.",
+   "Replies": [
+    "ask_lca"
+   ]
+  },
+  "delivery_expected": {
+   "Text": [
+    "Got something for me?",
+    "{opentrade}"
+   ]
+  },
+  "analyzer_taken": {
+   "Text": [
+    "{completequest @@Q_NSU_ANALYZER@@}",
+    "My analyzer! Now I can tune this place properly. Have a microphone.",
+    "{delay 2}Take these Leet Yummies to Aleksei in Borealis. He never pays his tab, but he's a friend."
+   ]
+  },
+  "requisition_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_REQUISITION@@}",
+    "Brock wants supplies again? Fine, fine.",
+    "{delay 2}While you're here: Annie Kingsglade left her thermos at the bar. Take it back to West Athens."
+   ]
+  },
+  "yummies_busy": {
+   "Text": "The yummies are for Aleksei Innokenti, Borealis. Before they melt!",
+   "Replies": [
+    "lost_yummies"
+   ]
+  },
+  "thermos_busy": {
+   "Text": "That thermos is Annie Kingsglade's, West Athens.",
+   "Replies": [
+    "lost_thermos"
+   ]
+  },
+  "refused": {
+   "Text": "Not mine, friend."
+  },
+  "lca_body_given": {
+   "Text": [
+    "{givequest @@Q_LCA_EXTRACTOR@@}",
+    "The body grows from pure carbon. You'll need a Hansen ore extractor first; I hear one was left in a building in Stret West Bank. Here's the key."
+   ]
+  },
+  "lca_boots_given": {
+   "Text": [
+    "{givequest @@Q_LCA_IMPLANT@@}",
+    "Sarah Winter makes the boots, but she needs a crashed implant. Somebody in Varmint Woods has one and won't give it up nicely. Pick up a pair of Cyber Armor Boots at any armour shop, too."
+   ]
+  },
+  "lca_gloves_given": {
+   "Text": [
+    "{givequest @@Q_LCA_RING@@}",
+    "For the gloves Sarah Winter wants the Banded Ring of Hope. Someone out in Newland Desert has it. Find them."
+   ]
+  },
+  "lca_info": {
+   "Text": [
+    "{emote}The Mixer leans over the bar.{/emote}",
+    "Living Cyber Armor. Grows with you, they say. I know who makes the body, the boots and the gloves, and what they want for it."
+   ],
+   "Replies": [
+    "lca_body",
+    "lca_body_retry",
+    "lca_boots",
+    "lca_boots_retry",
+    "lca_gloves",
+    "lca_gloves_retry",
+    "lca_later"
+   ]
+  },
+  "new_yummies": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_LEET_YUMMIES@@ 1}",
+    "Melted, eh? There's more in the freezer. Aleksei, Borealis."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "new_thermos": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_THERMOS@@ 1}",
+    "Lost it? There's a whole shelf of thermoses behind the bar. Take one, Annie won't know the difference."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "analyzer": {
+   "If": [
+    "HasQuest @@Q_NSU_ANALYZER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_SONIC_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "analyzer_taken"
+  },
+  "requisition": {
+   "If": [
+    "HasQuest @@Q_CSU_REQUISITION@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_REQUISITION_ORDER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "requisition_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

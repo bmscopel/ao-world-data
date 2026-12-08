@@ -1,0 +1,30 @@
+{
+ "Npc": "Old Lady",
+ "Nodes": {
+  "n0": "Hello my child!\nOh, don't bother about me, I am just watching the colonists arrive. Reminds me of my first meeting with Rubi-Ka. It wasn't the same back then, of course. There's a lot more traffic now, and life's become so much harder. Just yesterday I saw this young couple from Taku. They looked so happy and hopeful. I hope they know what they're getting themselves into. Rubi-Ka can be a very dangerous place."
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Old Lady",
+   "NpcType": 50000,
+   "NpcInstance": 9389230,
+   "Playfield": "Andromeda",
+   "Started": 1796606524718,
+   "LastLine": 1796606526027,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello my child! \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Oh, don't bother about me, I am just watching the colonists arrive. Reminds me of my first meeting with Rubi-Ka. It wasn't the same back then, of course. There's a lot more traffic now, and life's become so much harder. Just yesterday I saw this young couple from Taku. They looked so happy and hopeful. I hope they know what they're getting themselves into. Rubi-Ka can be a very dangerous place."
+    }
+   ]
+  }
+ ]
+}

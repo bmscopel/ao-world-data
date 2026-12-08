@@ -1,0 +1,66 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai28-embalmer",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    20000,
+    30000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI28_MOB_SUPPORT_SENTRY@@",
+         "Count": 2,
+         "Radius": 8,
+         "JoinFight": true
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_AI28_MOB_DRONE_HARVESTER@@",
+         "Count": 2,
+         "Radius": 8,
+         "JoinFight": true
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_AI28_AREA28@@",
+      "Radius": 100
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI28_MOB_EMBALMER@@",
+   "Playfield": 4366
+  }
+ ]
+}

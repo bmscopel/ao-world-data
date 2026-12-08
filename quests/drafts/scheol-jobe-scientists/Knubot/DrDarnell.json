@@ -1,0 +1,829 @@
+{
+ "Npcs": [
+  "@@NPC_IND_DR_DARNELL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_PLATTER@@"
+   ],
+   "Say": "platter"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_DNA_RET@@"
+   ],
+   "Say": "confirm"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_STONE_DARNELL@@"
+   ],
+   "Say": "stone"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_ROCH@@"
+   ],
+   "Say": "aroch"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_OCRA@@"
+   ],
+   "Say": "aocra"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER_DARNELL@@"
+   ],
+   "Say": "ritual"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_MONGREL_RET@@"
+   ],
+   "Say": "corpse"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_URN_DARNELL@@"
+   ],
+   "Say": "funeral"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_GARDEN_RET@@"
+   ],
+   "Say": "garden_ret"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_DNA_SHADOW@@,@@Q_JS_DNA_GIRDER@@,@@Q_JS_DNA_SPIDER@@,@@Q_JS_DNA_ULF@@"
+   ],
+   "Say": "busy_dna"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_ANCIENT_ROCH_KILL@@,@@Q_JS_ANCIENT_OCRA_KILL@@"
+   ],
+   "Say": "busy_ins"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_GARDEN_OCRA_1@@,@@Q_JS_GARDEN_OCRA_2@@,@@Q_JS_GARDEN_OCRA_3@@,@@Q_JS_GARDEN_ROCH_1@@,@@Q_JS_GARDEN_ROCH_2@@,@@Q_JS_GARDEN_ROCH_3@@"
+   ],
+   "Say": "busy_gard"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_MONGREL@@"
+   ],
+   "Say": "busy_mon"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_URN@@,@@Q_JS_URN_HESTIYA@@,@@Q_JS_URN_VANWARD@@"
+   ],
+   "Say": "busy_urn"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_LIBRARY@@"
+   ],
+   "Say": "busy_lib"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_MONGREL_RET@@ done",
+    "!quest @@Q_JS_URN@@ done",
+    "!HasQuest @@Q_JS_URN@@"
+   ],
+   "Say": "urns"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_SCEPTER_DARNELL@@ done",
+    "!quest @@Q_JS_MONGREL@@ done",
+    "!HasQuest @@Q_JS_MONGREL@@"
+   ],
+   "Say": "pets"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_STONE_DARNELL@@ done",
+    "!quest @@Q_JS_ANCIENT_ROCH_KILL@@ done",
+    "!HasQuest @@Q_JS_ANCIENT_ROCH_KILL@@",
+    "!quest @@Q_JS_ANCIENT_OCRA_KILL@@ done",
+    "!HasQuest @@Q_JS_ANCIENT_OCRA_KILL@@"
+   ],
+   "Say": "devoted"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_PLATTER@@ done",
+    "quest @@Q_JS_DNA_RET@@ done",
+    "!quest @@Q_JS_LIBRARY@@ done",
+    "!HasQuest @@Q_JS_LIBRARY@@"
+   ],
+   "Say": "library"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_HADRON_RET@@ done"
+   ],
+   "Any": [
+    "!quest @@Q_JS_PLATTER@@ done",
+    "!quest @@Q_JS_DNA_SHADOW@@ done"
+   ],
+   "Say": "tasks"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_URN_DARNELL@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_platter": {
+   "Text": "A Spun Pygmaeus Platter.",
+   "If": [
+    "HasQuest @@Q_JS_PLATTER@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_confirm": {
+   "Text": "Guard Ulf Reinhart's Delivery Confirmation.",
+   "If": [
+    "HasQuest @@Q_JS_DNA_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_stone": {
+   "Text": "The Cracked Xan Burial Stone.",
+   "If": [
+    "HasQuest @@Q_JS_STONE_DARNELL@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_aroch": {
+   "Text": "An Ancient Insignia of Roch.",
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_ROCH@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_aocra": {
+   "Text": "An Ancient Insignia of Ocra.",
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_OCRA@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_ritual": {
+   "Text": "The Xan Ritual Scepter.",
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER_DARNELL@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_corpse": {
+   "Text": "The Corpse of a Canine Mongrel.",
+   "If": [
+    "HasQuest @@Q_JS_MONGREL_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_funeral": {
+   "Text": "A Xan Funeral Urn, mended by Vanward Four.",
+   "If": [
+    "HasQuest @@Q_JS_URN_DARNELL@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_urns": {
+   "Text": "I'll fetch it.",
+   "If": [
+    "!quest @@Q_JS_URN@@ done",
+    "!HasQuest @@Q_JS_URN@@"
+   ],
+   "Goto": "urns_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "accept_pets": {
+   "Text": "I'll hunt them.",
+   "If": [
+    "!quest @@Q_JS_MONGREL@@ done",
+    "!HasQuest @@Q_JS_MONGREL@@"
+   ],
+   "Goto": "pets_given"
+  },
+  "accept_wens": {
+   "Text": "I'll take one from Cama-Eltah Wens.",
+   "If": [
+    "!quest @@Q_JS_ANCIENT_ROCH_KILL@@ done",
+    "!HasQuest @@Q_JS_ANCIENT_ROCH_KILL@@",
+    "!quest @@Q_JS_ANCIENT_OCRA_KILL@@ done",
+    "!HasQuest @@Q_JS_ANCIENT_OCRA_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "wens_given"
+  },
+  "accept_torka": {
+   "Text": "I'll take one from Or-Moda Torka.",
+   "If": [
+    "!quest @@Q_JS_ANCIENT_ROCH_KILL@@ done",
+    "!HasQuest @@Q_JS_ANCIENT_ROCH_KILL@@",
+    "!quest @@Q_JS_ANCIENT_OCRA_KILL@@ done",
+    "!HasQuest @@Q_JS_ANCIENT_OCRA_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Goto": "torka_given"
+  },
+  "accept_library": {
+   "Text": "I'll take it.",
+   "If": [
+    "!quest @@Q_JS_LIBRARY@@ done",
+    "!HasQuest @@Q_JS_LIBRARY@@"
+   ],
+   "Goto": "library_given"
+  },
+  "accept_platter": {
+   "Text": "The platter.",
+   "If": [
+    "!quest @@Q_JS_PLATTER@@ done",
+    "!HasQuest @@Q_JS_PLATTER@@"
+   ],
+   "Goto": "platter_given"
+  },
+  "accept_dna": {
+   "Text": "The DNA samples.",
+   "If": [
+    "!quest @@Q_JS_DNA_SHADOW@@ done",
+    "!HasQuest @@Q_JS_DNA_SHADOW@@"
+   ],
+   "Goto": "dna_given"
+  },
+  "lost_dna_shadow": {
+   "Text": "I lost the Tagged Shadow DNA sample.",
+   "If": [
+    "HasAnyQuest @@Q_JS_DNA_GIRDER@@,@@Q_JS_DNA_SPIDER@@,@@Q_JS_DNA_ULF@@",
+    "!has @@Q_JS_ITEM_DNA_SHADOW@@"
+   ],
+   "Goto": "reissue_dna_shadow"
+  },
+  "lost_dna_girder": {
+   "Text": "I lost the Tagged Girder DNA sample.",
+   "If": [
+    "HasAnyQuest @@Q_JS_DNA_SPIDER@@,@@Q_JS_DNA_ULF@@",
+    "!has @@Q_JS_ITEM_DNA_GIRDER@@"
+   ],
+   "Goto": "reissue_dna_girder"
+  },
+  "lost_dna_spider": {
+   "Text": "I lost the Tagged Spider DNA sample.",
+   "If": [
+    "HasQuest @@Q_JS_DNA_ULF@@",
+    "!has @@Q_JS_ITEM_DNA_SPIDER@@"
+   ],
+   "Goto": "reissue_dna_spider"
+  },
+  "lost_confirm": {
+   "Text": "I lost the Delivery Confirmation.",
+   "If": [
+    "HasQuest @@Q_JS_DNA_RET@@",
+    "!has @@Q_JS_ITEM_DELIVERY_CONFIRMATION@@"
+   ],
+   "Goto": "reissue_confirm"
+  },
+  "lost_stone": {
+   "Text": "I lost the Cracked Xan Burial Stone.",
+   "If": [
+    "HasAnyQuest @@Q_JS_STONE_HESTIYA@@,@@Q_JS_STONE_DARNELL@@",
+    "!has @@Q_JS_ITEM_BURIAL_STONE@@"
+   ],
+   "Goto": "reissue_stone"
+  },
+  "lost_aroch": {
+   "Text": "I lost the Ancient Insignia of Roch.",
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_ROCH@@",
+    "!has @@Q_JS_ITEM_ANCIENT_INSIGNIA_ROCH@@"
+   ],
+   "Goto": "reissue_aroch"
+  },
+  "lost_aocra": {
+   "Text": "I lost the Ancient Insignia of Ocra.",
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_OCRA@@",
+    "!has @@Q_JS_ITEM_ANCIENT_INSIGNIA_OCRA@@"
+   ],
+   "Goto": "reissue_aocra"
+  },
+  "lost_ritual_scepter": {
+   "Text": "I lost the Xan Ritual Scepter.",
+   "If": [
+    "HasAnyQuest @@Q_JS_ALTAR@@,@@Q_JS_GREAT_MOTHER@@,@@Q_JS_SCEPTER_HESTIYA@@,@@Q_JS_SCEPTER_DARNELL@@",
+    "!has @@Q_JS_ITEM_RITUAL_SCEPTER@@"
+   ],
+   "Goto": "reissue_ritual_scepter"
+  },
+  "lost_corpse": {
+   "Text": "I lost the Corpse of a Canine Mongrel.",
+   "If": [
+    "HasQuest @@Q_JS_MONGREL_RET@@",
+    "!has @@Q_JS_ITEM_MONGREL_CORPSE@@"
+   ],
+   "Goto": "reissue_corpse"
+  },
+  "lost_extractor": {
+   "Text": "I lost the Space-Time Extraction Device.",
+   "If": [
+    "HasQuest @@Q_JS_URN@@",
+    "!has @@Q_JS_ITEM_EXTRACTOR@@"
+   ],
+   "Goto": "reissue_extractor"
+  },
+  "lost_broken_urn": {
+   "Text": "I lost the Broken Xan Prayer Urn.",
+   "If": [
+    "HasQuest @@Q_JS_URN_VANWARD@@",
+    "!has @@Q_JS_ITEM_BROKEN_URN@@"
+   ],
+   "Goto": "reissue_broken_urn"
+  }
+ },
+ "Lines": {
+  "platter": {
+   "Text": "The platter?",
+   "Replies": [
+    "give_platter",
+    "accept_dna"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "platter_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_PLATTER@@ 1}",
+    "{completequest @@Q_JS_PLATTER@@}",
+    "Wonderful. If you have not yet, ask me about the DNA samples."
+   ],
+   "Fail": "take_failed"
+  },
+  "confirm": {
+   "Text": "Did Ulf sign for them?",
+   "Replies": [
+    "give_confirm",
+    "accept_platter",
+    "lost_confirm"
+   ]
+  },
+  "confirm_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_DELIVERY_CONFIRMATION@@ 1}",
+    "{completequest @@Q_JS_DNA_RET@@}",
+    "Good. Ask me again when the platter is done too."
+   ],
+   "Fail": "take_failed"
+  },
+  "stone": {
+   "Text": "Hestiya's stone?",
+   "Replies": [
+    "give_stone",
+    "lost_stone"
+   ]
+  },
+  "stone_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_BURIAL_STONE@@ 1}",
+    "{completequest @@Q_JS_STONE_DARNELL@@}",
+    "So the Xan buried their dead with the gods watching. I have more for you."
+   ],
+   "Fail": "take_failed"
+  },
+  "aroch": {
+   "Text": "The insignia?",
+   "Replies": [
+    "give_aroch",
+    "lost_aroch"
+   ]
+  },
+  "aroch_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_ANCIENT_INSIGNIA_ROCH@@ 1}",
+    "{completequest @@Q_JS_ANCIENT_ROCH@@}",
+    "Good. Take this Insignia of Ocra. Touch it to the garden statue of Ocra, then Roch's, then speak with Conserver Ocra Jha-Ilad in the Garden of Ocra."
+   ],
+   "Fail": "take_failed"
+  },
+  "aocra": {
+   "Text": "The insignia?",
+   "Replies": [
+    "give_aocra",
+    "lost_aocra"
+   ]
+  },
+  "aocra_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_ANCIENT_INSIGNIA_OCRA@@ 1}",
+    "{completequest @@Q_JS_ANCIENT_OCRA@@}",
+    "Good. Take this Insignia of Roch. Touch it to the garden statue of Roch, then Ocra's, then speak with Operator Bhotaar-Bhotaar Roch in the Garden of Roch."
+   ],
+   "Fail": "take_failed"
+  },
+  "ritual": {
+   "Text": "The scepter?",
+   "Replies": [
+    "give_ritual",
+    "lost_ritual_scepter"
+   ]
+  },
+  "ritual_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_RITUAL_SCEPTER@@ 1}",
+    "{completequest @@Q_JS_SCEPTER_DARNELL@@}",
+    "Remarkable. Take this embryo; I have no use for it, you might."
+   ],
+   "Fail": "take_failed"
+  },
+  "corpse": {
+   "Text": "A mongrel?",
+   "Replies": [
+    "give_corpse",
+    "lost_corpse"
+   ]
+  },
+  "corpse_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_MONGREL_CORPSE@@ 1}",
+    "{completequest @@Q_JS_MONGREL_RET@@}",
+    "Fresh enough. Thank you."
+   ],
+   "Fail": "take_failed"
+  },
+  "funeral": {
+   "Text": "The urn?",
+   "Replies": [
+    "give_funeral"
+   ]
+  },
+  "funeral_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_FUNERAL_URN@@ 1}",
+    "{completequest @@Q_JS_URN_DARNELL@@}",
+    "Beautiful. Hestiya has something for Jones, I believe."
+   ],
+   "Fail": "take_failed"
+  },
+  "garden_ret": {
+   "Text": [
+    "{completequest @@Q_JS_GARDEN_RET@@}",
+    "You have seen both gardens. Hestiya was asking for you."
+   ]
+  },
+  "busy_dna": {
+   "Text": "Three DNA samples, then to Guard Ulf Reinhart at Port 5.",
+   "Replies": [
+    "accept_platter",
+    "lost_dna_shadow",
+    "lost_dna_girder",
+    "lost_dna_spider"
+   ]
+  },
+  "busy_ins": {
+   "Text": "The Devoted carry the Ancient Insignias."
+  },
+  "busy_gard": {
+   "Text": "Both statues, then the garden keeper."
+  },
+  "busy_mon": {
+   "Text": "Three Canine Mongrels, Lower Scheol 875x1285."
+  },
+  "busy_urn": {
+   "Text": "The urn first, then Hestiya, then Vanward Four.",
+   "Replies": [
+    "lost_extractor",
+    "lost_broken_urn"
+   ]
+  },
+  "busy_lib": {
+   "Text": "The library goes to Hestiya."
+  },
+  "urns": {
+   "Text": "There is an urn at the foot of the rocky hill in Upper Scheol, 955x440. Lift it with the extractor Hestiya gave you.",
+   "Replies": [
+    "accept_urns",
+    "decline"
+   ]
+  },
+  "urns_given": {
+   "Text": [
+    "{givequest @@Q_JS_URN@@}",
+    "Gently."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "pets": {
+   "Text": "I need a Canine Mongrel for study. Kill three and bring me what is left.",
+   "Replies": [
+    "accept_pets",
+    "decline"
+   ]
+  },
+  "pets_given": {
+   "Text": [
+    "{givequest @@Q_JS_MONGREL@@}",
+    "They come in packs."
+   ]
+  },
+  "devoted": {
+   "Text": "The Devoted of the temples carry Ancient Insignias. Bring me one.",
+   "Replies": [
+    "accept_wens",
+    "accept_torka",
+    "decline"
+   ]
+  },
+  "wens_given": {
+   "Text": [
+    "{givequest @@Q_JS_ANCIENT_ROCH_KILL@@}",
+    "Near the Unredeemed Temple."
+   ]
+  },
+  "torka_given": {
+   "Text": [
+    "{givequest @@Q_JS_ANCIENT_OCRA_KILL@@}",
+    "Near the Redeemed Temple."
+   ]
+  },
+  "library": {
+   "Text": "Both tasks done. Take my Reference Library to Dr. Hestiya; she has something for you.",
+   "Replies": [
+    "accept_library",
+    "decline"
+   ]
+  },
+  "library_given": {
+   "Text": [
+    "{givequest @@Q_JS_LIBRARY@@}",
+    "Thank you."
+   ]
+  },
+  "tasks": {
+   "Text": "Curry sent you? I have two jobs. Pick one, then come back for the other.",
+   "Replies": [
+    "accept_platter",
+    "accept_dna",
+    "decline"
+   ]
+  },
+  "platter_given": {
+   "Text": [
+    "{givequest @@Q_JS_PLATTER@@}",
+    "A Spun Pygmaeus Platter, from The Uncharted Entrance."
+   ]
+  },
+  "dna_given": {
+   "Text": [
+    "{givequest @@Q_JS_DNA_SHADOW@@}",
+    "Toxic Shadow, Girder Runt, Mutant Granite Spider. Then Ulf Reinhart at Port 5."
+   ]
+  },
+  "all_done": {
+   "Text": "Our collection grows. Thank you."
+  },
+  "fallback": {
+   "Text": "Dr. Darnell. I am in the middle of something."
+  },
+  "take_failed": {
+   "Text": "{emote}Dr. Darnell does not take it.{/emote}Not like that. Keep it in your pack, not in your hands, and try again."
+  },
+  "reissue_dna_shadow": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_DNA_SHADOW@@ 1}",
+    "{emote}Dr. Darnell finds you another Tagged Shadow DNA sample.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_dna_girder": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_DNA_GIRDER@@ 1}",
+    "{emote}Dr. Darnell finds you another Tagged Girder DNA sample.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_dna_spider": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_DNA_SPIDER@@ 1}",
+    "{emote}Dr. Darnell finds you another Tagged Spider DNA sample.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_confirm": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_DELIVERY_CONFIRMATION@@ 1}",
+    "{emote}Dr. Darnell finds you another Delivery Confirmation.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_stone": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_BURIAL_STONE@@ 1}",
+    "{emote}Dr. Darnell finds you another Cracked Xan Burial Stone.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_aroch": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_ANCIENT_INSIGNIA_ROCH@@ 1}",
+    "{emote}Dr. Darnell finds you another Ancient Insignia of Roch.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_aocra": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_ANCIENT_INSIGNIA_OCRA@@ 1}",
+    "{emote}Dr. Darnell finds you another Ancient Insignia of Ocra.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_ritual_scepter": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_RITUAL_SCEPTER@@ 1}",
+    "{emote}Dr. Darnell finds you another Xan Ritual Scepter.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_corpse": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_MONGREL_CORPSE@@ 1}",
+    "{emote}Dr. Darnell finds you another Corpse of a Canine Mongrel.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_extractor": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_EXTRACTOR@@ 1}",
+    "{emote}Dr. Darnell finds you another Space-Time Extraction Device.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_broken_urn": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_BROKEN_URN@@ 1}",
+    "{emote}Dr. Darnell finds you another Broken Xan Prayer Urn.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Make some room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "platter": {
+   "If": [
+    "HasQuest @@Q_JS_PLATTER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_PLATTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "platter_done"
+  },
+  "confirm": {
+   "If": [
+    "HasQuest @@Q_JS_DNA_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_DELIVERY_CONFIRMATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "confirm_done"
+  },
+  "stone": {
+   "If": [
+    "HasQuest @@Q_JS_STONE_DARNELL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_BURIAL_STONE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "stone_done"
+  },
+  "aroch": {
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_ROCH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_ANCIENT_INSIGNIA_ROCH@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "aroch_done"
+  },
+  "aocra": {
+   "If": [
+    "HasQuest @@Q_JS_ANCIENT_OCRA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_ANCIENT_INSIGNIA_OCRA@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "aocra_done"
+  },
+  "ritual": {
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER_DARNELL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_RITUAL_SCEPTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_done"
+  },
+  "corpse": {
+   "If": [
+    "HasQuest @@Q_JS_MONGREL_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_MONGREL_CORPSE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "corpse_done"
+  },
+  "funeral": {
+   "If": [
+    "HasQuest @@Q_JS_URN_DARNELL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_FUNERAL_URN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "funeral_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

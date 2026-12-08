@@ -1,0 +1,145 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_COORDINATOR@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_INSURANCE@@"
+   ],
+   "Say": "insurance"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_FIND_RYKER@@"
+   ],
+   "Say": "ryker_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "too_young"
+  }
+ ],
+ "Replies": {
+  "outzones": {
+   "Text": "Tell me about the outzones.",
+   "Goto": "outzones"
+  },
+  "neretva": {
+   "Text": "Neretva Canyons.",
+   "Goto": "neretva"
+  },
+  "arid": {
+   "Text": "Arid Rift.",
+   "If": [
+    "!HasQuest @@Q_LAR_FIND_RYKER@@",
+    "!quest @@Q_LAR_FIND_RYKER@@ done"
+   ],
+   "Goto": "arid"
+  },
+  "bye": {
+   "Text": "Later.",
+   "Goto": "close"
+  },
+  "threaten": {
+   "Text": "Your memory will improve when the press hears about a lost squad.",
+   "Goto": "threat"
+  },
+  "bribe_how": {
+   "Text": "Would five hundred thousand credits help your memory?",
+   "Goto": "bribe_how"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Unicorn outzone coordination. You look like you can handle yourself. Want to hear about the outzones?",
+   "Replies": [
+    "outzones",
+    "bye"
+   ]
+  },
+  "outzones": {
+   "Text": [
+    "Neretva Canyons belongs to the Dust Brigade. Arid Rift belongs to the aliens, and we lost a squad in there.",
+    "{delay 2}Which one interests you?"
+   ],
+   "Replies": [
+    "arid",
+    "neretva",
+    "bye"
+   ]
+  },
+  "neretva": {
+   "Text": "Lance Corporal DeGeus runs that. The shuttle is up the ramp to the left of the ravine.",
+   "Replies": [
+    "arid",
+    "bye"
+   ]
+  },
+  "arid": {
+   "Text": [
+    "{givequest @@Q_LAR_FIND_RYKER@@}",
+    "Go west and southwest around the ravine to the Arid Rift sign, turn right and climb the ramp. Our sentries hold the top. Step on the portal and report to Commander Ryker."
+   ],
+   "Fail": "fail"
+  },
+  "ryker_busy": {
+   "Text": "Commander Ryker is waiting on the far side of the Arid Rift portal."
+  },
+  "too_young": {
+   "Text": "The outzones are no place for you yet."
+  },
+  "insurance": {
+   "Text": [
+    "{emote}He looks around before he answers.{/emote}",
+    "Charlie Moss? Never heard of him. I have a very bad memory."
+   ],
+   "Replies": [
+    "threaten",
+    "bribe_how"
+   ]
+  },
+  "threat": {
+   "Text": [
+    "{completequest @@Q_LAR_INSURANCE@@}",
+    "All right, all right. Moss went out with the squad that never came back. If his friend wants him, she should search the field north of the camp. You did not hear it from me."
+   ],
+   "Fail": "fail"
+  },
+  "bribe_how": {
+   "Text": "It might. Put it in the trade window."
+  },
+  "bribe": {
+   "Text": [
+    "{completequest @@Q_LAR_INSURANCE@@}",
+    "{emote}The credits vanish.{/emote}Moss went out with the squad that never came back. Search the field north of the camp."
+   ],
+   "Fail": "fail"
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "bribe": {
+   "If": [
+    "HasQuest @@Q_LAR_INSURANCE@@"
+   ],
+   "Credits": 500000,
+   "Goto": "bribe"
+  }
+ },
+ "TradeRefused": "refused"
+}

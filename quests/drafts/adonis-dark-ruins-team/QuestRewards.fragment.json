@@ -1,0 +1,61 @@
+{
+ "@@Q_DRT_R_GODDESS@@": {
+  "PickOne": true,
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 282113,
+      "Name": "Boots of the Goddess",
+      "Ql": 150
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 282116,
+      "Name": "Pants of the Goddess",
+      "Ql": 150
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 282117,
+      "Name": "Gloves of the Goddess",
+      "Ql": 150
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 282118,
+      "Name": "Sleeve of the Goddess",
+      "Ql": 150
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 282119,
+      "Name": "Shirt of the Goddess",
+      "Ql": 150
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 282120,
+      "Name": "Hood of the Goddess",
+      "Ql": 150
+     }
+    ]
+   }
+  ]
+ }
+}

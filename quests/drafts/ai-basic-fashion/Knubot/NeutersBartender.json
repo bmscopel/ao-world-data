@@ -1,0 +1,124 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_BARTENDER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MAR_BAR@@"
+   ],
+   "Say": "whiskey"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_GIL_BOTTLE@@,@@Q_BFQ_FRITZ_DRINK@@"
+   ],
+   "Say": "trade"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_IMELDA@@"
+   ],
+   "Say": "drink_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_drink": {
+   "Text": "I spilled the drink for Imelda.",
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_IMELDA@@",
+    "!has @@Q_BFQ_ITEM_GIOVANNI_DRINK@@"
+   ],
+   "Goto": "new_drink"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The bartender polishes a glass.{/emote}What'll it be?"
+  },
+  "whiskey": {
+   "Text": [
+    "{completequest @@Q_BFQ_MAR_BAR@@}",
+    "Whiskey? Four regulars order it.",
+    "{delay 2}{emote}The bartender counts on his fingers and names them.{/emote}Don't say you heard it from me."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Something for me?",
+    "{opentrade}"
+   ]
+  },
+  "bottle_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_GILBERTS_BOTTLE@@ 1}",
+    "{completequest @@Q_BFQ_GIL_BOTTLE@@}",
+    "From Gilbert? He always pays his tab like this. Tell him thanks."
+   ],
+   "Fail": "take_failed"
+  },
+  "drink_given": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_ID_FRITZ@@ 1}",
+    "{completequest @@Q_BFQ_FRITZ_DRINK@@}",
+    "{spawn @@Q_BFQ_ITEM_GIOVANNI_DRINK@@ 1}",
+    "Fritz's tab, a New Giovanni for the lady. Want one yourself? Didn't think so."
+   ],
+   "Fail": "take_failed"
+  },
+  "drink_busy": {
+   "Text": "Imelda's waiting for that drink.",
+   "Replies": [
+    "lost_drink"
+   ]
+  },
+  "new_drink": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_GIOVANNI_DRINK@@ 1}",
+    "{emote}The bartender sighs and pours another.{/emote}"
+   ],
+   "Fail": "no_room"
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "bottle": {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_BOTTLE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_GILBERTS_BOTTLE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bottle_taken"
+  },
+  "id_fritz": {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_DRINK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_ID_FRITZ@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "drink_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

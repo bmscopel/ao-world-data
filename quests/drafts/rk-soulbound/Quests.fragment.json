@@ -1,0 +1,84 @@
+[
+ {
+  "Hash": "@@Q_SB_FONTAIN@@",
+  "Name": "Soulbound",
+  "Title": "Show Priest Fontain six different souls",
+  "Description": "Show Priest Fontain six different souls<BR><BR>Warden Ystanes thinks the souls of the escapees are more than trophies, and sent you to Priest Fontain in the City of Home, Broken Shores (620x1500). Trade him each of six different souls (Jester, Ranger, Summoner, Healer, Gladiator and Illusionist), one at a time. He gives each one back. You may need more than one prisoner hunt to have all six.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_FONTAIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 665,
+    "X": 620,
+    "Y": 0,
+    "Z": 1500
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SB_RELICS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SB_RELICS@@",
+  "Name": "Soulbound",
+  "Title": "Bind the six souls into an Awakened Soul Crystal",
+  "Description": "Bind the six souls into an Awakened Soul Crystal<BR><BR>Priest Fontain wants the six souls combined, in the right order, into an Awakened Soul Crystal: Ranger and Gladiator first; then add the Healer, the Summoner, the Illusionist, and the Jester last (Dull, Dim, Sparkling and Shining Combined Soul Crystal, then the Awakened Soul Crystal). Each combine uses up its two parts.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_SB_ITEM_AWAKENED_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SB_CRYSTAL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SB_CRYSTAL@@",
+  "Name": "Soulbound",
+  "Title": "Show Priest Fontain the Awakened Soul Crystal",
+  "Description": "Show Priest Fontain the Awakened Soul Crystal<BR><BR>The souls are bound. Take the Awakened Soul Crystal back to Priest Fontain in the City of Home, Broken Shores (620x1500), and show it to him.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_FONTAIN@@",
+   "SpecItem": "@@Q_SB_ITEM_AWAKENED_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 665,
+    "X": 620,
+    "Y": 0,
+    "Z": 1500
+   }
+  ],
+  "Flags": "NoXp, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 10000000
+  }
+ }
+]

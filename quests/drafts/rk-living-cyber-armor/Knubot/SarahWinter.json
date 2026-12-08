@@ -1,0 +1,150 @@
+{
+ "Npcs": [
+  "@@Q_LCA_NPC_SARAH@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_LCA_BOOTS@@,@@Q_LCA_GLOVES@@"
+   ],
+   "Say": "expecting"
+  },
+  {
+   "If": [
+    "quest @@Q_LCA_BOOTS@@ done",
+    "quest @@Q_LCA_GLOVES@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_items": {
+   "Text": "I have what you need.",
+   "If": [
+    "HasAnyQuest @@Q_LCA_BOOTS@@,@@Q_LCA_GLOVES@@"
+   ],
+   "Goto": "trade"
+  },
+  "not_yet": {
+   "Text": "Not yet.",
+   "Goto": "close"
+  },
+  "lost_implant": {
+   "Text": "I lost the implant.",
+   "If": [
+    "HasQuest @@Q_LCA_BOOTS@@",
+    "!has @@Q_LCA_ITEM_IMPLANT@@"
+   ],
+   "Goto": "new_implant"
+  },
+  "lost_ring": {
+   "Text": "I lost the ring.",
+   "If": [
+    "HasQuest @@Q_LCA_GLOVES@@",
+    "!has @@Q_LCA_ITEM_RING@@"
+   ],
+   "Goto": "new_ring"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Sarah Winter keeps working on a tangle of wires.{/emote}Mind the cables."
+  },
+  "expecting": {
+   "Text": "You've got the look of someone the Mixer sent. What did you bring me?",
+   "Replies": [
+    "give_items",
+    "lost_implant",
+    "lost_ring",
+    "not_yet"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "gloves_made": {
+   "Text": [
+    "{take @@Q_LCA_ITEM_RING@@ 1}",
+    "{completequest @@Q_LCA_GLOVES@@}",
+    "{emote}Sarah threads the ring's bands through a pair of gloves. They flex on their own.{/emote}",
+    "{delay 2}Hope, woven in. Wear them well."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "It's not in your pack any more. Come back when it is."
+  },
+  "refused": {
+   "Text": "That's not what I need. The implant and one pair of plain Cyber Armor Boots together, or the ring on its own."
+  },
+  "done": {
+   "Text": "They suit you. Living things usually do."
+  },
+  "boots_made_plain": {
+   "Text": [
+    "{take @@Q_LCA_ITEM_IMPLANT@@ 1}",
+    "{take @@Q_LCA_ITEM_BOOTS_PLAIN@@ 1}",
+    "{completequest @@Q_LCA_BOOTS@@}",
+    "{emote}Sarah opens the boot heel and seats the implant inside.{/emote}",
+    "{delay 2}It's waking up. Your new boots."
+   ],
+   "Fail": "take_failed"
+  },
+  "new_implant": {
+   "Text": [
+    "{spawn @@Q_LCA_ITEM_IMPLANT@@ level}",
+    "I salvaged another one. Don't drop this."
+   ],
+   "Fail": "no_room"
+  },
+  "new_ring": {
+   "Text": [
+    "{spawn @@Q_LCA_ITEM_RING@@ level}",
+    "Its owner sent another. Keep it safe."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack's full. Make some room."
+  }
+ },
+ "Trades": {
+  "boots_plain": {
+   "If": [
+    "HasQuest @@Q_LCA_BOOTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_LCA_ITEM_IMPLANT@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_LCA_ITEM_BOOTS_PLAIN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "boots_made_plain"
+  },
+  "ring": {
+   "If": [
+    "HasQuest @@Q_LCA_GLOVES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_LCA_ITEM_RING@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "gloves_made"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,40 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "Mothership_MasterOfSilence",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "ANOV",
+      "Count": 8,
+      "Radius": 10,
+      "LevelPercent": 83,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "ANOV",
+      "Count": 8,
+      "Radius": 10,
+      "LevelPercent": 83,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "MLOS"
+  }
+ ]
+}

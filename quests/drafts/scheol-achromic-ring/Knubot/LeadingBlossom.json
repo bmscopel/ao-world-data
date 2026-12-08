@@ -1,0 +1,106 @@
+{
+ "Npcs": [
+  "@@Q_ACH_NPC_LEADING_BLOSSOM@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_ACH_PARTS@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "quest @@Q_ACH_SKIP@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_monitor": {
+   "Text": "Ergo wants a Local Gravity Monitor.",
+   "Goto": "monitor"
+  },
+  "give_parts": {
+   "Text": "I have the four parts.",
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Leading Blossom looks up from a tangle of small parts.{/emote} Yes?",
+   "Replies": [
+    "ask_monitor",
+    "give_parts"
+   ]
+  },
+  "monitor": {
+   "Text": [
+    "A monitor. I can build one. Bring me a Widget to Gadget, Ravin's Multi-Gyro Component, Navi's Multi-Gyro Component and an Antigravitational Metal Sphere.",
+    "{delay 2}The Undead Engineers in the temple spirit rooms carry widgets. The pyramids above and below hold the gyros. The sphere is at Rock Bottom."
+   ],
+   "Replies": [
+    "give_parts"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "built": {
+   "Text": [
+    "{take @@Q_ACH_ITEM_WIDGET@@ 1}",
+    "{take @@Q_ACH_ITEM_RAVIN@@ 1}",
+    "{take @@Q_ACH_ITEM_NAVI@@ 1}",
+    "{take @@Q_ACH_ITEM_SPHERE@@ 1}",
+    "{spawn @@Q_ACH_ITEM_MONITOR@@ 1}",
+    "{emote}His hands move quickly. The parts become one humming device.{/emote}",
+    "{delay 2}Take it to Ergo."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Not now. Make room in your pack and bring all four again."
+  },
+  "after": {
+   "Text": "Ergo has his monitor. I am glad it worked."
+  },
+  "refused": {
+   "Text": "Those are not the parts I need."
+  }
+ },
+ "Trades": {
+  "parts": {
+   "If": [
+    "!quest @@Q_ACH_PARTS@@ done",
+    "quest @@Q_ACH_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ACH_ITEM_WIDGET@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_RAVIN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_NAVI@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ACH_ITEM_SPHERE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "built"
+  }
+ },
+ "TradeRefused": "refused"
+}

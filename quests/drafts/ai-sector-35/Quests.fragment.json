@@ -1,0 +1,26 @@
+[
+ {
+  "Hash": "@@Q_AI35_AREA35@@",
+  "Name": "Sector 35: the engineer",
+  "Title": "Sector 35: assist the Unicorn Field Engineer",
+  "Description": "Sector 35: assist the Unicorn Field Engineer<BR><BR>Clear Sector 35, then gather under the ship and let the mission holder talk to the Field Engineer. Keep the aliens off his three towers until the waves stop. Then two generals come: kill Field Support Cha'Khaz first, then Field Marshal Cha'Khaz.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI35_R_CORE35@@"
+  }
+ }
+]

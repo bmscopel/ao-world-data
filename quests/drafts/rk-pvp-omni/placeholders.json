@@ -1,0 +1,134 @@
+{
+ "@@Q_PVO_NPC_NEAL@@": {
+  "kind": "npc",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_NPC_SERUGUISU@@": {
+  "kind": "npc",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_MOB_MILITANT_UNIONIST@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_MOB_UNIONIST_RINGLEADER@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_MOB_DELTA_UNIT@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_MOB_SENTINEL_SGT@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_MOB_SCARPESE@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_MOB_HIGGINS@@": {
+  "kind": "mob",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_ITEM_CASE_SCARPESE@@": {
+  "kind": "item",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_ITEM_CASE_HIGGINS@@": {
+  "kind": "item",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_PF_OMNI1_TRADE@@": {
+  "kind": "other",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_PF_4HOLES@@": {
+  "kind": "other",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_PF_TIR@@": {
+  "kind": "other",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_LOCK_4H@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_LOCK_TIR@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_4H_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_4H_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_4H_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_TIR_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_TIR_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_TIR_RETURN_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_TIR_RETURN_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_SERU@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_BOSS_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_BOSS_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_CASE_LOW@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_CASE_HIGH@@": {
+  "kind": "quest",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_R_BA2@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_R_BA3@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_R_BOSS_LOW@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_R_BOSS_HIGH@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_R_FINAL_LOW@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-omni"
+ },
+ "@@Q_PVO_R_FINAL_HIGH@@": {
+  "kind": "reward",
+  "quest": "rk-pvp-omni"
+ }
+}

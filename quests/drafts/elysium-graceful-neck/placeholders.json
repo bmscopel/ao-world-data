@@ -1,0 +1,46 @@
+{
+ "@@Q_GN_HARVEST_1@@": {
+  "kind": "quest",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_HARVEST_2@@": {
+  "kind": "quest",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_HARVEST_3@@": {
+  "kind": "quest",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_HARVEST_4@@": {
+  "kind": "quest",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_HARVEST_5@@": {
+  "kind": "quest",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_REWARD@@": {
+  "kind": "reward",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_NPC_GRACEFUL_NECK@@": {
+  "kind": "npc",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_ITEM_KNIFE@@": {
+  "kind": "item",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_ITEM_PLANT@@": {
+  "kind": "item",
+  "quest": "elysium-graceful-neck"
+ },
+ "@@Q_GN_ITEM_PLANT_STATEL@@": {
+  "kind": "item",
+  "quest": "elysium-graceful-neck"
+ }
+}

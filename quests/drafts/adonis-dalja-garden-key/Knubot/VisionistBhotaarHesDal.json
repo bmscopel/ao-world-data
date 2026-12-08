@@ -1,0 +1,82 @@
+{
+ "Npcs": [
+  "@@NPC_DAL_VISIONIST@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DAL_VISIONIST@@"
+   ],
+   "Say": "note_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_DAL_VISIONIST@@ done"
+   ],
+   "Say": "after_key"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_note": {
+   "Text": "Prophet Man Dal sent me with this Note.",
+   "If": [
+    "HasQuest @@Q_DAL_VISIONIST@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Visionist does not look up.{/emote}This garden is quiet. Keep it that way."
+  },
+  "note_expected": {
+   "Text": "{emote}The Visionist's eyes go to the Note in your hand.{/emote}The panels have read it. I can feel it. Give it to me.",
+   "Replies": [
+    "give_note"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "Not that. The Note."
+  },
+  "key_given": {
+   "Text": [
+    "{take @@ITEM_DAL_NOTE@@ 1}",
+    "{completequest @@Q_DAL_VISIONIST@@}",
+    "{emote}The Visionist folds the Note away and places a key in your palm.{/emote}",
+    "{delay 2}This is Dalja's key. The garden will open for you now."
+   ],
+   "Fail": "note_kept"
+  },
+  "note_kept": {
+   "Text": "{emote}The Visionist does not take it.{/emote}Keep the Note in your pack, not in your hands, and give it to me again."
+  },
+  "after_key": {
+   "Text": "You carry Dalja's key. Use it with care."
+  }
+ },
+ "Trades": {
+  "dal_note": {
+   "If": [
+    "HasQuest @@Q_DAL_VISIONIST@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_DAL_NOTE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "key_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

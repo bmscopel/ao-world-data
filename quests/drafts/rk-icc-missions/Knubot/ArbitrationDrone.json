@@ -1,0 +1,153 @@
+{
+ "Npcs": [
+  "@@Q_ICC_NPC_DRONE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ICC_DR_RETURN@@"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ICC_DR_EUMENIDES@@,@@Q_ICC_DR_CULTISTS@@,@@Q_ICC_DR_FLOATER@@,@@Q_ICC_DR_REINCARNATOR@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ICC_DR_LOCK@@"
+   ],
+   "Say": "cooldown"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "m1": {
+   "Text": "Accept assignment: Condemned Subway.",
+   "If": [
+    "!HasQuest @@Q_ICC_DR_LOCK@@",
+    "!HasAnyQuest @@Q_ICC_DR_EUMENIDES@@,@@Q_ICC_DR_CULTISTS@@,@@Q_ICC_DR_FLOATER@@,@@Q_ICC_DR_REINCARNATOR@@,@@Q_ICC_DR_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 0
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 26
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "m1_given"
+  },
+  "m2": {
+   "Text": "Accept assignment: Temple of Three Winds.",
+   "If": [
+    "!HasQuest @@Q_ICC_DR_LOCK@@",
+    "!HasAnyQuest @@Q_ICC_DR_EUMENIDES@@,@@Q_ICC_DR_CULTISTS@@,@@Q_ICC_DR_FLOATER@@,@@Q_ICC_DR_REINCARNATOR@@,@@Q_ICC_DR_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 25
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 61
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "m2_given"
+  },
+  "m3": {
+   "Text": "Accept assignment: Inner Sanctum.",
+   "If": [
+    "!HasQuest @@Q_ICC_DR_LOCK@@",
+    "!HasAnyQuest @@Q_ICC_DR_EUMENIDES@@,@@Q_ICC_DR_CULTISTS@@,@@Q_ICC_DR_FLOATER@@,@@Q_ICC_DR_REINCARNATOR@@,@@Q_ICC_DR_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 124
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "m3_given"
+  },
+  "decline": {
+   "Text": "Disconnect.",
+   "Goto": "bye"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The drone hums and scans you.{/emote}",
+    "Identity confirmed. Assignments matching your clearance are listed."
+   ],
+   "Replies": [
+    "m1",
+    "m2",
+    "m3",
+    "decline"
+   ]
+  },
+  "m1_given": {
+   "Text": [
+    "{givequest @@Q_ICC_DR_LOCK@@}",
+    "{givequest @@Q_ICC_DR_EUMENIDES@@}",
+    "Target: Eumenides. Location: Condemned Subway. Report on completion."
+   ]
+  },
+  "m2_given": {
+   "Text": [
+    "{givequest @@Q_ICC_DR_LOCK@@}",
+    "{givequest @@Q_ICC_DR_CULTISTS@@}",
+    "Target: thirty Cultists. Location: Temple of Three Winds. Report on completion."
+   ]
+  },
+  "m3_given": {
+   "Text": [
+    "{givequest @@Q_ICC_DR_LOCK@@}",
+    "{givequest @@Q_ICC_DR_FLOATER@@}",
+    "Target: the Lingering Soul, Inner Sanctum floor one. Secondary target: the Re-Incarnator, beyond the portal it opens. Report on completion."
+   ]
+  },
+  "busy": {
+   "Text": "Assignment open. Report on completion."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_ICC_DR_RETURN@@}",
+    "Assignment closed. The ICC acknowledges your service."
+   ]
+  },
+  "cooldown": {
+   "Text": "No assignments for your clearance at this time. Check back later."
+  },
+  "bye": {
+   "Text": "Session closed."
+  }
+ }
+}

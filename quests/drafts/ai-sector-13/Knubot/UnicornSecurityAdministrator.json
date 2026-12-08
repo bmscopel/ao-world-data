@@ -1,0 +1,113 @@
+{
+ "Npcs": [
+  "@@Q_AI13_NPC_SECURITY_ADMIN@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 179
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "hello_low"
+  }
+ ],
+ "Replies": {
+  "area13": {
+   "Text": "Send my team into Sector 13.",
+   "If": [
+    "!HasQuest @@Q_AI13_AREA13@@"
+   ],
+   "Goto": "area13"
+  },
+  "area28": {
+   "Text": "Send my team into Sector 28.",
+   "If": [
+    "!HasQuest @@Q_AI28_AREA28@@"
+   ],
+   "Goto": "area28"
+  },
+  "area35": {
+   "Text": "Send my team into Sector 35.",
+   "If": [
+    "!HasQuest @@Q_AI35_AREA35@@"
+   ],
+   "Goto": "area35"
+  },
+  "plan": {
+   "Text": "I took this from the Artillery Commander.",
+   "If": [
+    "has @@Q_AI42_ITEM_INVASION_PLAN@@",
+    "!HasQuest @@Q_AI42_PLAN@@"
+   ],
+   "Goto": "plan_look"
+  },
+  "bye": {
+   "Text": "Goodbye.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Administrator checks your clearance on a battered datapad.{/emote}",
+    "{delay 1}Sectors 13, 28 and 35 are open to teams. Which one?"
+   ],
+   "Replies": [
+    "area13",
+    "area28",
+    "area35",
+    "plan",
+    "bye"
+   ]
+  },
+  "hello_low": {
+   "Text": "The sectors are for teams between level 180 and 220.",
+   "Replies": [
+    "plan",
+    "bye"
+   ]
+  },
+  "area13": {
+   "Text": [
+    "{givequest @@Q_AI13_AREA13@@}",
+    "Sector 13. They are building a base. Clear the canyon and the crater, then find Recon Agent Chittick on the ridge.",
+    "{delay 2}Do not touch the Sentries while the Supports are alive. And nobody crosses the fence without the transceiver's protection."
+   ]
+  },
+  "area28": {
+   "Text": [
+    "{givequest @@Q_AI28_AREA28@@}",
+    "Sector 28. A rookie hunter found their boss and wants paying to show the way. Keep him alive until you get there.",
+    "{delay 2}Do not hit him and do not heal him. He does not take it well."
+   ]
+  },
+  "area35": {
+   "Text": [
+    "{givequest @@Q_AI35_AREA35@@}",
+    "Sector 35. Clear the area, then talk to the Field Engineer under the ship. Guard his towers with your lives.",
+    "{delay 2}Bring two tanks. Two generals come at once."
+   ]
+  },
+  "plan_look": {
+   "Text": [
+    "{givequest @@Q_AI42_PLAN@@}",
+    "{emote}He turns the plan over twice and goes pale.{/emote}",
+    "{delay 2}This goes to the High Commander, now. North of ICC Andromeda. Do not stop to show it around."
+   ]
+  }
+ }
+}

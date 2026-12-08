@@ -1,0 +1,37 @@
+{
+ "Npcs": [
+  "ACCO"
+ ],
+ "Openers": [
+  {
+   "Say": "hi"
+  }
+ ],
+ "Replies": {
+  "disturbing": {
+   "Text": "Am I disturbing you?",
+   "Goto": "not_really"
+  },
+  "going": {
+   "Text": "Going somewhere?",
+   "Goto": "gates"
+  }
+ },
+ "Lines": {
+  "hi": {
+   "Text": "Hi, there. Sorry I didn't notice you.",
+   "Replies": [
+    "disturbing"
+   ]
+  },
+  "not_really": {
+   "Text": "Not really.",
+   "Replies": [
+    "going"
+   ]
+  },
+  "gates": {
+   "Text": "Yeah, out one of the gates."
+  }
+ }
+}

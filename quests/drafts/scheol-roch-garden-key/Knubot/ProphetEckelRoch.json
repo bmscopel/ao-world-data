@@ -1,0 +1,172 @@
+{
+ "Npcs": [
+  "@@Q_RGK_NPC_ECKEL_ROCH@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RGK_PATTERN@@"
+   ],
+   "Say": "pattern_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_RGK_HYPNA@@,@@Q_RGK_CRAFT@@,@@Q_RGK_KILL@@,@@Q_RGK_CLOTH@@"
+   ],
+   "Say": "go_garden"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RSA_DEITY@@"
+   ],
+   "Say": "deity_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_RGK_CLOTH@@ done"
+   ],
+   "Say": "garden_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_garden": {
+   "Text": "How does one enter Roch's garden?",
+   "If": [
+    "!quest @@Q_RGK_PATTERN@@ done",
+    "!HasQuest @@Q_RGK_PATTERN@@"
+   ],
+   "Goto": "garden"
+  },
+  "accept": {
+   "Text": "I will bring you the pattern.",
+   "If": [
+    "!quest @@Q_RGK_PATTERN@@ done",
+    "!HasQuest @@Q_RGK_PATTERN@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "show_pattern": {
+   "Text": "I have the Empath's pattern.",
+   "If": [
+    "HasQuest @@Q_RGK_PATTERN@@"
+   ],
+   "Goto": "trade"
+  },
+  "summon": {
+   "Text": "Ocra has blessed this pattern. Call Roch.",
+   "If": [
+    "HasQuest @@Q_RSA_DEITY@@",
+    "has @@Q_OSA_ITEM_BLESSED@@"
+   ],
+   "Goto": "summon"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Prophet's eyes glint in the dark of the temple.{/emote}",
+    "{delay 1}Roch watches all who enter here. Why have you come?"
+   ],
+   "Replies": [
+    "ask_garden",
+    "decline"
+   ]
+  },
+  "clan": {
+   "Text": "{emote}The Prophet hisses.{/emote}You stink of Ocra's lies. Get out."
+  },
+  "garden": {
+   "Text": [
+    "There is a weak thing, Min-Ji Liu, that the Redeemed cling to. Her pattern was torn into four, and the Redeemed carry the pieces.",
+    "{delay 2}Take them. Join them into one blueprint, but do not bind it in novictum yet. Bring it to me."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_RGK_PATTERN@@}",
+    "Go. Bring me the whole pattern."
+   ]
+  },
+  "later": {
+   "Text": "Roch does not wait for the slow."
+  },
+  "pattern_expected": {
+   "Text": "Do you have her pattern?",
+   "Replies": [
+    "show_pattern"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not her pattern. Keep it."
+  },
+  "pattern_seen": {
+   "Text": [
+    "{completequest @@Q_RGK_PATTERN@@}",
+    "{emote}The Prophet turns the pattern over and gives it back with an insignia.{/emote}",
+    "{delay 2}Whole. Keep it as it is. Carry Roch's insignia into the garden and find Hypnagogic Urga-Xum Roch. Do as the Hypnagogic says."
+   ],
+   "Fail": "refused"
+  },
+  "go_garden": {
+   "Text": "Hypnagogic Urga-Xum Roch waits in the garden. Go."
+  },
+  "garden_done": {
+   "Text": "You carry Roch's key. The Hypnagogic may have use for you yet."
+  },
+  "deity_offer": {
+   "Text": "{emote}The Prophet's lip curls.{/emote}I smell Ocra on you. What do you carry?",
+   "Replies": [
+    "summon"
+   ]
+  },
+  "summon": {
+   "Text": [
+    "{emote}The Prophet drops to his knees and calls out in a harsh tongue.{/emote}{npcevent 1}",
+    "{delay 3}Give it to her. If she does not come, ask me again in a moment."
+   ]
+  }
+ },
+ "Trades": {
+  "pattern": {
+   "If": [
+    "HasQuest @@Q_RGK_PATTERN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OGK_ITEM_PATTERN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pattern_seen"
+  }
+ },
+ "TradeRefused": "refused"
+}

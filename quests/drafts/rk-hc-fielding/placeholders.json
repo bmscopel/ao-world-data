@@ -1,0 +1,58 @@
+{
+ "@@Q_HCF_NPC_FIELDING@@": {
+  "kind": "npc",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_NPC_SMUG@@": {
+  "kind": "npc",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_ITEM_DCSD@@": {
+  "kind": "item",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_ITEM_DCSD_WEST_12@@": {
+  "kind": "item",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_ITEM_DCSD_MINAMI_12@@": {
+  "kind": "item",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_ITEM_DCSD_M150_12@@": {
+  "kind": "item",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_ITEM_NOTE_SPRAYER@@": {
+  "kind": "item",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_ITEM_NOTE_AUGIAS@@": {
+  "kind": "item",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_DCSD@@": {
+  "kind": "quest",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_NOTE_SPRAYER@@": {
+  "kind": "quest",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_NOTE_AUGIAS@@": {
+  "kind": "quest",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_R_DCSD@@": {
+  "kind": "reward",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_R_NOTE_SPRAYER@@": {
+  "kind": "reward",
+  "quest": "rk-hc-fielding"
+ },
+ "@@Q_HCF_R_NOTE_AUGIAS@@": {
+  "kind": "reward",
+  "quest": "rk-hc-fielding"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "@@Q_ANC_EVA@@": {
+  "kind": "quest",
+  "quest": "adonis-ancient-container"
+ },
+ "@@Q_ANC_JOSHUA@@": {
+  "kind": "quest",
+  "quest": "adonis-ancient-container"
+ },
+ "@@R_ANC_EVA@@": {
+  "kind": "reward",
+  "quest": "adonis-ancient-container"
+ },
+ "@@R_ANC_JOSHUA@@": {
+  "kind": "reward",
+  "quest": "adonis-ancient-container"
+ },
+ "@@MOB_ANC_PROPHET_UNREDEEMED@@": {
+  "kind": "mob",
+  "quest": "adonis-ancient-container"
+ },
+ "@@MOB_ANC_PROPHET_REDEEMED@@": {
+  "kind": "mob",
+  "quest": "adonis-ancient-container"
+ },
+ "@@NPC_ANC_ACOLYTE_UNREDEEMED@@": {
+  "kind": "npc",
+  "quest": "adonis-ancient-container"
+ },
+ "@@NPC_ANC_ACOLYTE_REDEEMED@@": {
+  "kind": "npc",
+  "quest": "adonis-ancient-container"
+ },
+ "@@MOB_ANC_EVA_POURAIS@@": {
+  "kind": "mob",
+  "quest": "adonis-ancient-container"
+ },
+ "@@MOB_ANC_JOSHUA_KHAN@@": {
+  "kind": "mob",
+  "quest": "adonis-ancient-container"
+ },
+ "@@ITEM_ANC_INSIGNIA_DALJA@@": {
+  "kind": "item",
+  "quest": "adonis-ancient-container"
+ },
+ "@@ITEM_ANC_INSIGNIA_GILTHAR@@": {
+  "kind": "item",
+  "quest": "adonis-ancient-container"
+ }
+}

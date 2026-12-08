@@ -1,0 +1,61 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_BRB@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_BRB@@"
+   ],
+   "Say": "chip_expected"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The leet squeaks and hops in a circle.{/emote}"
+  },
+  "chip_expected": {
+   "Text": [
+    "{emote}brb sniffs at your pocket.{/emote}",
+    "{opentrade}"
+   ]
+  },
+  "chip_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_ID_CHIP@@ 1}",
+    "{completequest @@Q_BFQ_MARY_BRB@@}",
+    "{emote}The chip clicks onto brb's collar. He squeaks happily.{/emote}"
+   ],
+   "Fail": "take_failed"
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "chip": {
+   "If": [
+    "HasQuest @@Q_BFQ_MARY_BRB@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_ID_CHIP@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "chip_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,372 @@
+{
+ "Npcs": [
+  "@@Q_SIR_NPC_ERGO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_SIR_RING@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "quest @@Q_SIR_SKIP@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Say": "done_elsewhere"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SIR_RING@@"
+   ],
+   "Say": "trial_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_SIR_OIL@@ done"
+   ],
+   "Say": "mark_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SIR_OIL@@"
+   ],
+   "Say": "oil_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SIR_CANISTER@@"
+   ],
+   "Say": "canister_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 50
+    }
+   ],
+   "Say": "hello_skip"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_trial": {
+   "Text": "What lies beyond?",
+   "If": [
+    "quest @@Q_SIR_CANISTER@@ none",
+    "quest @@Q_SIR_SKIP@@ none",
+    "quest @@Q_SIR_RING@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Goto": "trial_info"
+  },
+  "accept": {
+   "Text": "I will do it.",
+   "If": [
+    "quest @@Q_SIR_CANISTER@@ none",
+    "quest @@Q_SIR_SKIP@@ none",
+    "quest @@Q_SIR_RING@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Goto": "canister_given"
+  },
+  "decline": {
+   "Text": "Not yet.",
+   "Goto": "later"
+  },
+  "give_oil": {
+   "Text": "I have the oil.",
+   "If": [
+    "HasQuest @@Q_SIR_OIL@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_canister": {
+   "Text": "I lost the canister.",
+   "If": [
+    "HasQuest @@Q_SIR_CANISTER@@",
+    "!has @@Q_SIR_ITEM_CANISTER@@"
+   ],
+   "Goto": "canister_again"
+  },
+  "show_mark": {
+   "Text": "I carry the Mark of the Menace.",
+   "If": [
+    "quest @@Q_SIR_OIL@@ done",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Goto": "trade"
+  },
+  "hand_in": {
+   "Text": "I have the crystal and the mark.",
+   "If": [
+    "HasQuest @@Q_SIR_RING@@"
+   ],
+   "Goto": "trade"
+  },
+  "retry": {
+   "Text": "The trial slipped away from me. Open it again.",
+   "If": [
+    "HasQuest @@Q_SIR_RING@@",
+    "!HasQuest @@Q_SIR_TRIAL@@",
+    "!has @@Q_SIR_ITEM_CRYSTAL@@"
+   ],
+   "Goto": "retry"
+  },
+  "how_cross": {
+   "Text": "How do I cross?",
+   "Goto": "crossing"
+  },
+  "lost_mark": {
+   "Text": "I lost the Mark of the Menace.",
+   "If": [
+    "quest @@Q_SIR_OIL@@ done",
+    "!quest @@Q_SIR_RING@@ done",
+    "!quest @@Q_SIR_SKIP@@ done",
+    "!quest @@Q_RKIR_PARTS@@ done",
+    "!has @@Q_SIR_ITEM_MARK@@"
+   ],
+   "Goto": "mark_again"
+  },
+  "skip": {
+   "Text": "I am past such trials. Let me through.",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 50
+    }
+   ],
+   "If": [
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Goto": "skip_given"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A tall shape stands at the edge of the cave, very still.{/emote}",
+    "{delay 1}Another one who wants to leave this place."
+   ],
+   "Replies": [
+    "ask_trial"
+   ]
+  },
+  "hello_skip": {
+   "Text": [
+    "{emote}Ergo regards you without moving.{/emote}",
+    "{delay 1}You are not new to this world. Do you seek the trial, or only the way through?"
+   ],
+   "Replies": [
+    "ask_trial",
+    "skip"
+   ]
+  },
+  "trial_info": {
+   "Text": [
+    "Beyond the portal lies Elysium. Only a ring of passage opens it, and I shape those only for the proven.",
+    "{delay 2}The molokh nest in the swamps. Take this canister to Deep Breath Nine or Long Stare at Danger. They will show you the nest. Bring me the oil of the young one."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "canister_given": {
+   "Text": [
+    "{givequest @@Q_SIR_CANISTER@@}",
+    "Go. The Yuttos will know what to do with it."
+   ]
+  },
+  "canister_again": {
+   "Text": [
+    "{spawn @@Q_SIR_ITEM_CANISTER@@ 1}",
+    "{emote}Ergo hands you another canister.{/emote} Do not lose this one."
+   ]
+  },
+  "later": {
+   "Text": "The portal will still be here."
+  },
+  "canister_busy": {
+   "Text": "The canister goes to the Yuttos. Deep Breath Nine, or Long Stare at Danger in the swamps.",
+   "Replies": [
+    "lost_canister"
+   ]
+  },
+  "oil_busy": {
+   "Text": "The nest, the Young Molokhai, its oil. Bring it to me.",
+   "Replies": [
+    "give_oil"
+   ]
+  },
+  "oil_taken": {
+   "Text": [
+    "{take @@Q_SIR_ITEM_OIL@@ 1}",
+    "{completequest @@Q_SIR_OIL@@}",
+    "{emote}Ergo takes the oil. In its place he leaves a mark in your hand.{/emote}",
+    "{delay 2}The Mark of the Menace. Show it to me when you are ready to face the Menace itself."
+   ],
+   "Fail": "take_failed"
+  },
+  "done": {
+   "Text": "You wear what I shaped. The portal at the back of the cave knows it.",
+   "Replies": [
+    "how_cross"
+   ]
+  },
+  "crossing": {
+   "Text": [
+    "Put the ring on. Use it on the small white circle of the portal at the back of this cave.",
+    "{delay 2}Elysium waits on the other side."
+   ]
+  },
+  "trial_busy": {
+   "Text": "The Menace still waits in the blue circle. Bring me its crystal and the mark.",
+   "Replies": [
+    "hand_in",
+    "retry",
+    "lost_mark",
+    "give_oil"
+   ]
+  },
+  "mark_ready": {
+   "Text": "You carry the mark. Show it to me when you are ready to face what made it.",
+   "Replies": [
+    "show_mark",
+    "lost_mark"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "trial_given": {
+   "Text": [
+    "{givequest @@Q_SIR_RING@@}",
+    "{givequest @@Q_SIR_BOSS@@}",
+    "{givequest @@Q_SIR_TRIAL@@}",
+    "{emote}Ergo turns the mark over once, then gives it back.{/emote}",
+    "{delay 2}Stand in the blue circle in the cavern behind me. The Menace waits there. Bring friends; copy the key for them.",
+    "{delay 2}Return with its crystal, and with the mark."
+   ],
+   "Fail": "closed"
+  },
+  "retry": {
+   "Text": [
+    "{givequest @@Q_SIR_BOSS@@}",
+    "{givequest @@Q_SIR_TRIAL@@}",
+    "Again, then. The circle will take you."
+   ],
+   "Fail": "closed"
+  },
+  "closed": {
+   "Text": "The way will not open for you just now. Come back to me."
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "take_failed": {
+   "Text": "{emote}Ergo does not take it.{/emote} Not like this. Bring all of it, and keep it in your pack, not on your hands."
+  },
+  "mark_again": {
+   "Text": [
+    "{givequest @@Q_SIR_OIL@@}",
+    "{emote}Ergo is silent for a long moment.{/emote}",
+    "{delay 2}A mark is earned, not given. Bring me the oil of the young one again, and you will have another. The Yuttos will open the nest for you."
+   ],
+   "Fail": "closed"
+  },
+  "ring_given": {
+   "Text": [
+    "{take @@Q_SIR_ITEM_CRYSTAL@@ 1}",
+    "{take @@Q_SIR_ITEM_MARK@@ 1}",
+    "{completequest @@Q_SIR_RING@@}",
+    "{emote}The crystal and the mark melt together in Ergo's hands into a plain ring.{/emote}",
+    "{delay 2}Insipid. It is enough to cross. Use it on the portal at the back of the cave."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_given": {
+   "Text": [
+    "{givequest @@Q_SIR_SKIP@@}",
+    "{completequest @@Q_SIR_SKIP@@}",
+    "{emote}Ergo looks at you for a long time.{/emote}",
+    "{delay 2}Yes. You have walked far enough. Take this, and use it on the portal behind me."
+   ]
+  },
+  "done_elsewhere": {
+   "Text": "You already carry a ring of passage, shaped on your own world. The portal at the back of the cave will know it.",
+   "Replies": [
+    "how_cross"
+   ]
+  }
+ },
+ "Trades": {
+  "oil": {
+   "If": [
+    "HasQuest @@Q_SIR_OIL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SIR_ITEM_OIL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "oil_taken"
+  },
+  "mark": {
+   "If": [
+    "quest @@Q_SIR_OIL@@ done",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SIR_ITEM_MARK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "trial_given"
+  },
+  "final": {
+   "If": [
+    "HasQuest @@Q_SIR_RING@@",
+    "quest @@Q_SIR_SKIP@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SIR_ITEM_CRYSTAL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_SIR_ITEM_MARK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

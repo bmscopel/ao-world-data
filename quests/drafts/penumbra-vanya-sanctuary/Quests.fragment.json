@@ -1,0 +1,387 @@
+[
+ {
+  "Hash": "@@Q_VSA_CAL_1@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Calibrate the source (machine 1 of 5)",
+  "Description": "Calibrate the source (machine 1 of 5)<BR><BR>Garboil Roch Van wants the Source machines tuned. Use the Calibration Tuner on the machine. You do not have to kill the creatures around it.<BR><BR><font color=\"#FFFFFF\">Calibrate the source (5 machines)</font><BR><font color=\"#006699\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VSA_ITEM_TUNER@@",
+   "WorldItem": "@@Q_VSA_WORLD_MACHINE_1@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_CAL_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 236680,
+    "Name": "Calibration Tuner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VSA_CAL_2@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Calibrate the source (machine 2 of 5)",
+  "Description": "Calibrate the source (machine 2 of 5)<BR><BR>Garboil Roch Van wants the Source machines tuned. Use the Calibration Tuner on the machine. You do not have to kill the creatures around it.<BR><BR><font color=\"#FFFFFF\">Calibrate the source (5 machines)</font><BR><font color=\"#006699\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VSA_ITEM_TUNER@@",
+   "WorldItem": "@@Q_VSA_WORLD_MACHINE_2@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_CAL_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_CAL_3@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Calibrate the source (machine 3 of 5)",
+  "Description": "Calibrate the source (machine 3 of 5)<BR><BR>Garboil Roch Van wants the Source machines tuned. Use the Calibration Tuner on the machine. You do not have to kill the creatures around it.<BR><BR><font color=\"#FFFFFF\">Calibrate the source (5 machines)</font><BR><font color=\"#006699\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VSA_ITEM_TUNER@@",
+   "WorldItem": "@@Q_VSA_WORLD_MACHINE_3@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_CAL_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_CAL_4@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Calibrate the source (machine 4 of 5)",
+  "Description": "Calibrate the source (machine 4 of 5)<BR><BR>Garboil Roch Van wants the Source machines tuned. Use the Calibration Tuner on the machine. You do not have to kill the creatures around it.<BR><BR><font color=\"#FFFFFF\">Calibrate the source (5 machines)</font><BR><font color=\"#006699\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VSA_ITEM_TUNER@@",
+   "WorldItem": "@@Q_VSA_WORLD_MACHINE_4@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_CAL_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_CAL_5@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Calibrate the source (machine 5 of 5)",
+  "Description": "Calibrate the source (machine 5 of 5)<BR><BR>Garboil Roch Van wants the Source machines tuned. Use the Calibration Tuner on the machine. You do not have to kill the creatures around it.<BR><BR><font color=\"#FFFFFF\">Calibrate the source (5 machines)</font><BR><font color=\"#006699\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VSA_ITEM_TUNER@@",
+   "WorldItem": "@@Q_VSA_WORLD_MACHINE_5@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_1@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Hiisan Steed Tainted",
+  "Description": "Kill Hiisan Steed Tainted<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Hiisan Steed Tainted is at 830x1280.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_HIISAN_STEED@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_2@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Watcher Cama Mara-Thar",
+  "Description": "Kill Watcher Cama Mara-Thar<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Watcher Cama Mara-Thar is at 1050x180, Glacier Hill.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_WATCHER_MARA_THAR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_3@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Chimera Cranii Marked",
+  "Description": "Kill Chimera Cranii Marked<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Chimera Cranii Marked is at 2430x930.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_CHIMERA_CRANII@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_4@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Devoted Gil Wei-Wei",
+  "Description": "Kill Devoted Gil Wei-Wei<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Devoted Gil Wei-Wei is at Adonis, upstairs in the Redeemed temple.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_DEVOTED_GIL_WEI_WEI@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_5@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Devoted Cama Mea-Mara",
+  "Description": "Kill Devoted Cama Mea-Mara<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Devoted Cama Mea-Mara is at the cave at 1897x2555.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_DEVOTED_MEA_MARA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_6@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_6@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Watcher Cama Gil Shan",
+  "Description": "Kill Watcher Cama Gil Shan<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Watcher Cama Gil Shan is at the Redeemed temple, second room.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_WATCHER_GIL_SHAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_7@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_7@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Len Wu",
+  "Description": "Kill Len Wu<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Len Wu is at 1090x300, Glacier Hill.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_LEN_WU@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_8@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_8@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Sipius Cama Ilad-Lux",
+  "Description": "Kill Sipius Cama Ilad-Lux<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Sipius Cama Ilad-Lux is at 1080x340, Redeemed village.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_SIPIUS_ILAD_LUX@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_LEAD_9@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_LEAD_9@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Watcher Cama Hume-Ulma",
+  "Description": "Kill Watcher Cama Hume-Ulma<BR><BR>The machines are tuned. Now Garboil Roch Van wants the Redeemed leaders dead, one after the other. Watcher Cama Hume-Ulma is at the Redeemed temple, top of the stairs.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#FFFFFF\">Kill the nine Redeemed leaders</font><BR><font color=\"#006699\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_WATCHER_HUME_ULMA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_KILL_BELA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_KILL_BELA@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Venerable Ecclesiast Cama Bela",
+  "Description": "Kill Venerable Ecclesiast Cama Bela<BR><BR>Venerable Ecclesiast Cama Bela waits at the top of the Redeemed temple. When she falls, Ardent Gulu Van will come.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#909090\">Kill the nine Redeemed leaders</font><BR><font color=\"#FFFFFF\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#006699\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_BELA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_INSIGNIA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_INSIGNIA@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Give 6 Insignias of Cama to Ardent Gulu Van",
+  "Description": "Give 6 Insignias of Cama to Ardent Gulu Van<BR><BR>Ardent Gulu Van appeared where the Ecclesiast fell. Trade him 6 Insignias of Cama. One set of insignias opens the way for everyone standing with you.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#909090\">Kill the nine Redeemed leaders</font><BR><font color=\"#909090\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#FFFFFF\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#006699\">Kill Redeemed Cama</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_NPC_ARDENT_GULU_VAN@@",
+   "SpecItem": "@@Q_VSA_ITEM_CAMA_INSIGNIA@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VSA_KILL_CAMA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VSA_KILL_CAMA@@",
+  "Name": "Vanya Sanctuary",
+  "Title": "Kill Redeemed Cama",
+  "Description": "Kill Redeemed Cama<BR><BR>The insignias woke Empath Alyssa. Kill her, and Redeemed Cama herself comes. Kill Cama to earn the Key to Vanya's Sanctuary.<BR><BR><font color=\"#909090\">Calibrate the source (5 machines)</font><BR><font color=\"#909090\">Kill the nine Redeemed leaders</font><BR><font color=\"#909090\">Kill Venerable Ecclesiast Cama Bela</font><BR><font color=\"#909090\">Give 6 Insignias of Cama to Ardent Gulu Van</font><BR><font color=\"#FFFFFF\">Kill Redeemed Cama</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VSA_MOB_CAMA_BOSS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_VSA_R_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

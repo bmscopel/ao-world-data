@@ -1,0 +1,131 @@
+{
+ "Npc": "Merchant",
+ "Nodes": {
+  "n0": "Yeah, can I help you with anything?",
+  "n1": "Yes, I am doing alright. I run a shuttle service and despite the Grid and all the teleporting technology business is good. There will always be real, old-style travellers around that prefer scenery while traveling between places.",
+  "n2": "The Grid is a computer network that people can enter into and travel between distant locations in digital form. It is an interesting little thing actually.",
+  "n3": "There are Grid terminals over all on Rubi-Ka. Anyone can use them, but the more literate you are with computers, the more useful the Grid will be to you.",
+  "n4": "Have you tried talking to the colonist in the orange suit over by the entrance?",
+  "n5": "Alright. Then you should talk to the nice lady over by the exit."
+ },
+ "Edges": {
+  "n0": {
+   "Stylish suit. Is business good?": "n1"
+  },
+  "n1": {
+   "The Grid?": "n2"
+  },
+  "n2": {
+   "How can I get into the Grid?": "n3"
+  },
+  "n3": {
+   "I was wondering where I should go. I'm a bit lost.": "n4"
+  },
+  "n4": {
+   "Stylish suit. Is business good?": "n1",
+   "I already talked to him.": "n5"
+  },
+  "n5": {
+   "Stylish suit. Is business good?": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Merchant",
+   "NpcType": 50000,
+   "NpcInstance": 9389200,
+   "Playfield": "Andromeda",
+   "Started": 1796606503310,
+   "LastLine": 1796606522095,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yeah, can I help you with anything?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Stylish suit. Is business good?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, I am doing alright. I run a shuttle service and despite the Grid and all the teleporting technology business is good. There will always be real, old-style travellers around that prefer scenery while traveling between places."
+    },
+    {
+     "Kind": 2,
+     "Text": "The Grid?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The Grid is a computer network that people can enter into and travel between distant locations in digital form. It is an interesting little thing actually."
+    },
+    {
+     "Kind": 2,
+     "Text": "How can I get into the Grid?"
+    },
+    {
+     "Kind": 0,
+     "Text": "There are Grid terminals over all on Rubi-Ka. Anyone can use them, but the more literate you are with computers, the more useful the Grid will be to you."
+    },
+    {
+     "Kind": 2,
+     "Text": "I was wondering where I should go. I'm a bit lost."
+    },
+    {
+     "Kind": 0,
+     "Text": "Have you tried talking to the colonist in the orange suit over by the entrance?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Stylish suit. Is business good?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, I am doing alright. I run a shuttle service and despite the Grid and all the teleporting technology business is good. There will always be real, old-style travellers around that prefer scenery while traveling between places."
+    },
+    {
+     "Kind": 2,
+     "Text": "The Grid?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The Grid is a computer network that people can enter into and travel between distant locations in digital form. It is an interesting little thing actually."
+    },
+    {
+     "Kind": 2,
+     "Text": "How can I get into the Grid?"
+    },
+    {
+     "Kind": 0,
+     "Text": "There are Grid terminals over all on Rubi-Ka. Anyone can use them, but the more literate you are with computers, the more useful the Grid will be to you."
+    },
+    {
+     "Kind": 2,
+     "Text": "I was wondering where I should go. I'm a bit lost."
+    },
+    {
+     "Kind": 0,
+     "Text": "Have you tried talking to the colonist in the orange suit over by the entrance?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I already talked to him."
+    },
+    {
+     "Kind": 0,
+     "Text": "Alright. Then you should talk to the nice lady over by the exit."
+    },
+    {
+     "Kind": 2,
+     "Text": "Stylish suit. Is business good?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, I am doing alright. I run a shuttle service and despite the Grid and all the teleporting technology business is good. There will always be real, old-style travellers around that prefer scenery while traveling between places."
+    }
+   ]
+  }
+ ]
+}

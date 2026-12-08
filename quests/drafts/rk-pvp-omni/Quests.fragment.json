@@ -1,0 +1,327 @@
+[
+ {
+  "Hash": "@@Q_PVO_LOCK_4H@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Take a Break (4 Holes)",
+  "Description": "Take a Break (4 Holes)<BR><BR>Lieutenant Antonio Neal has pulled you off 4 Holes duty for now. You can take his 4 Holes job again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_NPC_NEAL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 12
+ },
+ {
+  "Hash": "@@Q_PVO_LOCK_TIR@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Take a Break (Tir)",
+  "Description": "Take a Break (Tir)<BR><BR>Lieutenant Antonio Neal has pulled you off Tir duty for now. You can take his Tir job again when this timer runs out. This entry cannot be deleted, and it never completes: it simply expires.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_NPC_NEAL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 12
+ },
+ {
+  "Hash": "@@Q_PVO_4H_LOW@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Kill 5 Militant Unionists",
+  "Description": "Kill 5 Militant Unionists<BR><BR>Lieutenant Antonio Neal wants the unionist cells in 4 Holes broken up. Kill 5 Militant Unionists west of the Whom-Pah, then report to him in Omni-1 Trade. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVO_MOB_MILITANT_UNIONIST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVO_4H_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVO_4H_HIGH@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Kill 5 Unionist Ringleaders",
+  "Description": "Kill 5 Unionist Ringleaders<BR><BR>Lieutenant Antonio Neal wants the unionist cells in 4 Holes broken up. Kill 5 Unionist Ringleaders north-north-east of the Whom-Pah, then report to him in Omni-1 Trade. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVO_MOB_UNIONIST_RINGLEADER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVO_4H_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVO_4H_RETURN@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Return to Lieutenant Antonio Neal",
+  "Description": "Return to Lieutenant Antonio Neal<BR><BR>The cell is broken. Report to Lieutenant Antonio Neal in Omni-1 Trade.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVO_R_BA2@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVO_TIR_LOW@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Kill 5 Delta Units",
+  "Description": "Kill 5 Delta Units<BR><BR>Lieutenant Antonio Neal wants pressure on the Clans at home. Kill 5 Delta Units in north-west Tir, then report to him in Omni-1 Trade. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVO_MOB_DELTA_UNIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVO_TIR_RETURN_LOW@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVO_TIR_HIGH@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Kill 5 Sentinel Sergeants",
+  "Description": "Kill 5 Sentinel Sergeants<BR><BR>Lieutenant Antonio Neal wants pressure on the Clans at home. Kill 5 Sentinel Sergeants in south-east Tir, then report to him in Omni-1 Trade. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_PVO_MOB_SENTINEL_SGT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVO_TIR_RETURN_HIGH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVO_TIR_RETURN_LOW@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Return to Lieutenant Antonio Neal",
+  "Description": "Return to Lieutenant Antonio Neal<BR><BR>The Delta Units are down. Report to Lieutenant Antonio Neal in Omni-1 Trade.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVO_R_BA3@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVO_TIR_RETURN_HIGH@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Return to Lieutenant Antonio Neal",
+  "Description": "Return to Lieutenant Antonio Neal<BR><BR>The Sentinel Sergeants are down. Report to Lieutenant Antonio Neal in Omni-1 Trade.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVO_R_BA2@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVO_SERU@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Report to Seruguisu",
+  "Description": "Report to Seruguisu<BR><BR>Lieutenant Antonio Neal sent you to Seruguisu, in Omni-1 Trade, for a bigger target.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_NPC_SERUGUISU@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_PVO_BOSS_LOW@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Kill Unionist Agitator Scarpese",
+  "Description": "Kill Unionist Agitator Scarpese<BR><BR>Seruguisu wants Unionist Agitator Scarpese dead within the hour. He hides north-west of the 4 Holes grid terminal. Take his briefcase from the body. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_MOB_SCARPESE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVO_CASE_LOW@@",
+  "Reward": {
+   "Hash": "@@Q_PVO_R_BOSS_LOW@@"
+  },
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_PVO_BOSS_HIGH@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Kill Sentinel Commander Higgins",
+  "Description": "Kill Sentinel Commander Higgins<BR><BR>Seruguisu wants Sentinel Commander Higgins dead. Take his briefcase from the body. Attacking them flags you for PvP.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_MOB_HIGGINS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_PVO_CASE_HIGH@@",
+  "Reward": {
+   "Hash": "@@Q_PVO_R_BOSS_HIGH@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVO_CASE_LOW@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Bring Scarpese's briefcase to Seruguisu",
+  "Description": "Bring Scarpese's briefcase to Seruguisu<BR><BR>Bring The briefcase of Unionist Agitator Scarpese to Seruguisu in Omni-1 Trade.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_NPC_SERUGUISU@@",
+   "SpecItem": "@@Q_PVO_ITEM_CASE_SCARPESE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVO_R_FINAL_LOW@@"
+  }
+ },
+ {
+  "Hash": "@@Q_PVO_CASE_HIGH@@",
+  "Name": "PvP Quest (Omni)",
+  "Title": "Bring Higgins's briefcase to Seruguisu",
+  "Description": "Bring Higgins's briefcase to Seruguisu<BR><BR>Bring The briefcase of Sentinel Commander Higgins to Seruguisu in Omni-1 Trade.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_PVO_NPC_SERUGUISU@@",
+   "SpecItem": "@@Q_PVO_ITEM_CASE_HIGGINS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_PVO_R_FINAL_HIGH@@"
+  }
+ }
+]

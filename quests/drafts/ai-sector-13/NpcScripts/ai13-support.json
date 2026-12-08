@@ -1,0 +1,38 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai13-support",
+ "Params": {
+  "Reflect": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    12000,
+    18000
+   ],
+   "Do": [
+    {
+     "CastNano": {
+      "Nano": "$Reflect",
+      "Target": "RandomNearby",
+      "Hashes": [
+       "@@Q_AI13_MOB_SENTRY@@"
+      ],
+      "MaxDistance": 40,
+      "NoNanoCost": true
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI13_MOB_SUPPORT@@",
+   "Playfield": 4365,
+   "Args": {
+    "Reflect": "@@Q_AI13_NANO_SUPPORT_REFLECT@@"
+   }
+  }
+ ]
+}

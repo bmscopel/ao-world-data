@@ -1,0 +1,42 @@
+{
+ "@@Q_ULF_SCAN_1@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_SCAN_2@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_SCAN_3@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_REWARD@@": {
+  "kind": "reward",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_NPC_ULF_REINHART@@": {
+  "kind": "npc",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_MOB_PREDATOR_1@@": {
+  "kind": "mob",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_MOB_PREDATOR_2@@": {
+  "kind": "mob",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_MOB_PREDATOR_3@@": {
+  "kind": "mob",
+  "quest": "elysium-guard-ulf-reinhart"
+ },
+ "@@Q_ULF_ITEM_SCANNER@@": {
+  "kind": "item",
+  "quest": "elysium-guard-ulf-reinhart"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "slGauntletBoss": {
+  "RoomChoices": 1,
+  "LevelPercent": 20,
+  "Features": [
+   "SpawnsExitPortal"
+  ]
+ }
+}

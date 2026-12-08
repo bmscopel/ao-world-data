@@ -1,0 +1,194 @@
+{
+ "Npc": "Phasefront Salesbot H-91",
+ "Nodes": {
+  "n0": "Ahead is a brand new assistant droid, the highly-polished metal of his form practically gleaming from every corner. Though his face is motionless, the lips seem to have been formed into a wide, inviting smile.\n\nGreetings, and welcome to the Newland City Phasefront Gallery! I am the H-91 Customer Service Android, personal designation: Andy. How may I assist you today?",
+  "n1": "For this limited time the Phasefront corporation will be accepting planetary currency. Purchase of the Luxury Residence comes with the Phasefront Classic - Charon vehicle...but only for a limited time.  The current price is 989000000 credits...and a steal at that local value.  Compare with the orbital residences of any other colony...you'll see.\n\nWould you be interested in purchasing this residence?  Do you have the necessary credits?",
+  "n2": "Maybe sometime in the future it will be an option for you if you are fortunate.\n\nPerhaps I can offer you one of our less expensive products?",
+  "n3": "Certainly! Which model would you like to know more of?",
+  "n4": "The Wraith was Phasefront's first mass-produced model, released under military contract to the ICC in 29477. Originally fitted with two smooth bore MTI anti-personnel cannons, one high-yield Karpatia energy projector, and titanium metaplast covering, the Wraith was highly praised on the battlefield in its final iterations. After receiving several requests from the private sector for a consumer version of the vehicle, Phasefront began producing the X2-45 version of the Wraith hoverbike for civilian sale.",
+  "n5": "That is me. How may I assist you?\n\nAndy is my personal designation, and I am here to offer you any assistance you may need! Purchasing a Phasefront vehicle is an exciting, life-changing venture, one which many may feel nervous about. But no need! I am here to answer questions, as well as help the end consumer feel welcome within our showroom. I am also available for questions that you may have about Phasefront policies and sales, as well as serving as the official record-keeper of the Phasefront Disclaimer Policy within this district.\n\nAs Phasefront is an interstellar corporation, we have found it more economical to hire automated response androids, such as myself, to man our many various showroom floors. To help the end consumer with their purchase, and to create an air of familiarity, I have been given the personal designation Andy - Number seven-hundred eighty nine of three thousand.\n\nAll Phasefront vehicles come with a standard disclaimer contract, assumed to be agreed upon at the time of purchase. It is the consumer's responsibility to seek out and hear this disclaimer before purchasing one of our fine vehicles, as Phasefront does not hold any legal responsibility for terms outlined within the official disclaimer. Would you like to be read the terms and responsibilities?\n\nThe android pauses for a moment, his head tilting slightly to one side. You would almost think you could see its motionless features shifting slightly, something about its face imperceptibly changed. When it speaks again, the words are spoken with a much less lively tone, and almost seem rather dire.\n\nThe disclaimer:\n\nBy purchasing a Phasefront-branded (heretofore referred to as \"Phasefront\", \"Phasefront Industries\", \"Phasefront Corporation\", \"Phasefront Incorporated\", or \"the company\") vehicle, the end user agrees to the following terms and conditions.\n\nThe end consumer is responsible for all tax, tags, licensing, and titling of their purchase. Phasefront does not provide any or all of the above.\n\nOne size fits all. This statement not guaranteed.\n\nAll Phasefront-branded vehicles within the Rubi-Ka market (sector three-nine-four, marketing plan two) are refurbished and sold \"as-is\". Phasefront does not imply nor will uphold any warranty on vehicles sold within this market.\n\nDo not operate a Phasefront-branded vehicle while under the influence of any form of alcohol or medication."
+ },
+ "Edges": {
+  "n0": {
+   "I was told the Luxury Residences could also be purchased with credits?": "n5"
+  },
+  "n1": {
+   "Ouch.  No thanks..that is way too much credits for me.": "n2"
+  },
+  "n2": {
+   "Can you tell me anything about the hoverbikes?": "n3"
+  },
+  "n3": {
+   "Tell me about the Spectre.": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:38:41.394",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Ahead is a brand new assistant droid, the highly-polished metal of his form practically gleaming from every corner. Though his face is motionless, the lips seem to have been formed into a wide, inviting smile."
+    },
+    {
+     "Kind": 0,
+     "Text": "Greetings, and welcome to the Newland City Phasefront Gallery! I am the H-91 Customer Service Android, personal designation: Andy. How may I assist you today?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I was told the Luxury Residences could also be purchased with credits? || 2) What can you tell me about Phasefront? || 3) Can you tell me anything about the hoverbikes? || 4) Can you tell me anything about the hoverboards? || 5) ... Andy? || 6) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I was told the Luxury Residences could also be purchased with credits?"
+    },
+    {
+     "Kind": 0,
+     "Text": "For this limited time the Phasefront corporation will be accepting planetary currency. Purchase of the Luxury Residence comes with the Phasefront Classic - Charon vehicle...but only for a limited time.  The current price is 989000000 credits...and a steal at that local value.  Compare with the orbital residences of any other colony...you'll see."
+    },
+    {
+     "Kind": 0,
+     "Text": "Would you be interested in purchasing this residence?  Do you have the necessary credits?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Of course I can afford it.  Who do I pay? || 2) Ouch.  No thanks..that is way too much credits for me. || 3) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Ouch.  No thanks..that is way too much credits for me."
+    },
+    {
+     "Kind": 0,
+     "Text": "Maybe sometime in the future it will be an option for you if you are fortunate."
+    },
+    {
+     "Kind": 0,
+     "Text": "Perhaps I can offer you one of our less expensive products?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Can you tell me anything about the hoverbikes? || 2) Can you tell me anything about the hoverboards? || 3) I'd like to ask about something else. || 4) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Can you tell me anything about the hoverbikes?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Certainly! Which model would you like to know more of?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Tell me about the Wraith. || 2) Tell me about the Spectre. || 3) Tell me about the Banshee. || 4) I'd like to ask about something else. || 5) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Tell me about the Spectre."
+    },
+    {
+     "Kind": 0,
+     "Text": "The Wraith was Phasefront's first mass-produced model, released under military contract to the ICC in 29477. Originally fitted with two smooth bore MTI anti-personnel cannons, one high-yield Karpatia energy projector, and titanium metaplast covering, the Wraith was highly praised on the battlefield in its final iterations. After receiving several requests from the private sector for a consumer version of the vehicle, Phasefront began producing the X2-45 version of the Wraith hoverbike for civilian sale."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) So... I don't get all the cool weapons? || 2) Tell me about the Spectre. || 3) Tell me about the Banshee. || 4) I'd like to ask about something else. || 5) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "So... I don't get all the cool weapons?"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:38:59.057",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Ahead is a brand new assistant droid, the highly-polished metal of his form practically gleaming from every corner. Though his face is motionless, the lips seem to have been formed into a wide, inviting smile."
+    },
+    {
+     "Kind": 0,
+     "Text": "Greetings, and welcome to the Newland City Phasefront Gallery! I am the H-91 Customer Service Android, personal designation: Andy. How may I assist you today?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I was told the Luxury Residences could also be purchased with credits? || 2) What can you tell me about Phasefront? || 3) Can you tell me anything about the hoverbikes? || 4) Can you tell me anything about the hoverboards? || 5) ... Andy? || 6) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I was told the Luxury Residences could also be purchased with credits?"
+    },
+    {
+     "Kind": 0,
+     "Text": "That is me. How may I assist you?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) No, no, I... I mean why do they call you Andy? || 2) I'd like to ask about something else. || 3) Goodbye"
+    },
+    {
+     "Kind": 0,
+     "Text": "Andy is my personal designation, and I am here to offer you any assistance you may need! Purchasing a Phasefront vehicle is an exciting, life-changing venture, one which many may feel nervous about. But no need! I am here to answer questions, as well as help the end consumer feel welcome within our showroom. I am also available for questions that you may have about Phasefront policies and sales, as well as serving as the official record-keeper of the Phasefront Disclaimer Policy within this district."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) But why Andy? || 2) Disclaimer? || 3) I'd like to ask about something else. || 4) Goodbye"
+    },
+    {
+     "Kind": 0,
+     "Text": "As Phasefront is an interstellar corporation, we have found it more economical to hire automated response androids, such as myself, to man our many various showroom floors. To help the end consumer with their purchase, and to create an air of familiarity, I have been given the personal designation Andy - Number seven-hundred eighty nine of three thousand."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What was this disclaimer you mentioned? || 2) I'd like to ask about something else. || 3) Goodbye"
+    },
+    {
+     "Kind": 0,
+     "Text": "All Phasefront vehicles come with a standard disclaimer contract, assumed to be agreed upon at the time of purchase. It is the consumer's responsibility to seek out and hear this disclaimer before purchasing one of our fine vehicles, as Phasefront does not hold any legal responsibility for terms outlined within the official disclaimer. Would you like to be read the terms and responsibilities?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Um... sure. I think. || 2) I'd like to ask about something else. || 3) Goodbye"
+    },
+    {
+     "Kind": 0,
+     "Text": "The android pauses for a moment, his head tilting slightly to one side. You would almost think you could see its motionless features shifting slightly, something about its face imperceptibly changed. When it speaks again, the words are spoken with a much less lively tone, and almost seem rather dire."
+    },
+    {
+     "Kind": 0,
+     "Text": ""
+    },
+    {
+     "Kind": 0,
+     "Text": "The disclaimer:"
+    },
+    {
+     "Kind": 0,
+     "Text": "By purchasing a Phasefront-branded (heretofore referred to as \"Phasefront\", \"Phasefront Industries\", \"Phasefront Corporation\", \"Phasefront Incorporated\", or \"the company\") vehicle, the end user agrees to the following terms and conditions."
+    },
+    {
+     "Kind": 0,
+     "Text": "The end consumer is responsible for all tax, tags, licensing, and titling of their purchase. Phasefront does not provide any or all of the above."
+    },
+    {
+     "Kind": 0,
+     "Text": "One size fits all. This statement not guaranteed."
+    },
+    {
+     "Kind": 0,
+     "Text": "All Phasefront-branded vehicles within the Rubi-Ka market (sector three-nine-four, marketing plan two) are refurbished and sold \"as-is\". Phasefront does not imply nor will uphold any warranty on vehicles sold within this market."
+    },
+    {
+     "Kind": 0,
+     "Text": "Do not operate a Phasefront-branded vehicle while under the influence of any form of alcohol or medication."
+    }
+   ]
+  }
+ ]
+}

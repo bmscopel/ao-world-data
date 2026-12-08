@@ -1,0 +1,121 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_ECO_RED@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_ECO@@"
+   ],
+   "Say": "eco"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_SCAN_RETURN@@"
+   ],
+   "Say": "scans_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_UBZ_V_SCAN_1@@,@@Q_UBZ_V_SCAN_2@@,@@Q_UBZ_V_SCAN_3@@,@@Q_UBZ_V_SCAN_4@@,@@Q_UBZ_V_SCAN_5@@"
+   ],
+   "Say": "scan_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ecosystems": {
+   "Text": "Tell me about the ecosystems here.",
+   "If": [
+    "HasQuest @@Q_UBZ_V_ECO@@"
+   ],
+   "Goto": "wildlife"
+  },
+  "wildlife": {
+   "Text": "And the local wildlife?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_ECO@@"
+   ],
+   "Goto": "device_q"
+  },
+  "device": {
+   "Text": "Did you sell Ramon Bauer a strange device?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_ECO@@",
+    "!has @@Q_UBZ_ITEM_SCANNING_DEVICE@@"
+   ],
+   "Goto": "scan_given"
+  },
+  "lost_scandev": {
+   "Text": "I lost your Scanning Device.",
+   "If": [
+    "HasAnyQuest @@Q_UBZ_V_SCAN_1@@,@@Q_UBZ_V_SCAN_2@@,@@Q_UBZ_V_SCAN_3@@,@@Q_UBZ_V_SCAN_4@@,@@Q_UBZ_V_SCAN_5@@",
+    "!has @@Q_UBZ_ITEM_SCANNING_DEVICE@@"
+   ],
+   "Goto": "new_scandev"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Eco Red hums to a bush.{/emote}Shh. It's listening."
+  },
+  "eco": {
+   "Text": "Peace, friend. You look like someone who appreciates nature.",
+   "Replies": [
+    "ecosystems"
+   ]
+  },
+  "wildlife": {
+   "Text": "Oh, the ecosystems! Everything is connected. Everything.",
+   "Replies": [
+    "wildlife"
+   ]
+  },
+  "device_q": {
+   "Text": "The wildlife! Beautiful creatures, all of them. I worry about them.",
+   "Replies": [
+    "device"
+   ]
+  },
+  "scan_given": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_ECO@@}",
+    "{givequest @@Q_UBZ_V_SCAN_1@@}",
+    "{spawn @@Q_UBZ_ITEM_SCANNING_DEVICE@@ 1}",
+    "Device? Maybe. Help my creatures first. Scan them for me, in order: a Hammer Beast in the south, a Rollerat in the Clan backyard, a Monolith Bluebag in Varmint Woods, a Vulture Feuder south-west of Hope, and a Grass Snake in the Omni backyard."
+   ],
+   "Fail": "no_room"
+  },
+  "scan_busy": {
+   "Text": "In order, friend. Hammer Beast, Rollerat, Monolith Bluebag, Vulture Feuder, Grass Snake.",
+   "Replies": [
+    "lost_scandev"
+   ]
+  },
+  "new_scandev": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_SCANNING_DEVICE@@ 1}",
+    "Here's my other one. The creatures thank you."
+   ],
+   "Fail": "no_room"
+  },
+  "scans_done": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_SCAN_RETURN@@}",
+    "{givequest @@Q_UBZ_V_ZIBELL@@}",
+    "They're healthy! Wonderful. The device? My friend Zibell the Wanderer found it, out in Central Artery Valley. I just passed it on."
+   ]
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_REMEMBERS_THE_PAST@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_REMEMBER_RET@@"
+   ],
+   "Say": "ret"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_XCO_NUMB@@,@@Q_XCO_BRISK@@,@@Q_XCO_MALAH@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_SCAN_RET@@ done",
+    "!quest @@Q_XCO_NUMB@@ done",
+    "!HasQuest @@Q_XCO_NUMB@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_REMEMBER_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "accept_offer": {
+   "Text": "I'll clear it.",
+   "If": [
+    "!quest @@Q_XCO_NUMB@@ done",
+    "!HasQuest @@Q_XCO_NUMB@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "ret": {
+   "Text": [
+    "{completequest @@Q_XCO_REMEMBER_RET@@}",
+    "The peninsula is quiet. Mourning Calamity Five, at The Vortex, has the last task."
+   ]
+  },
+  "busy": {
+   "Text": "Four of each, on the peninsula to the west."
+  },
+  "offer": {
+   "Text": "I remember when the peninsula was safe. Clear it: four Numb Eremites, four Brisk Dryads, four Malah Dors.",
+   "Replies": [
+    "accept_offer",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_XCO_NUMB@@}",
+    "The eremites hide under the snow."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "Mourning Calamity Five is at The Vortex, 1925x1108."
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto is lost in memory.{/emote}"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "Hash": "@@Q_AI10_MEDICS@@",
+  "Name": "Sector 10: medics",
+  "Title": "Kill 5 Alien Medics",
+  "Description": "Kill 5 Alien Medics<BR><BR>The Duty Sergeant wants the aliens' medics gone before they patch up the rest.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_AI10_MOB_MEDIC@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 25000
+  }
+ },
+ {
+  "Hash": "@@Q_AI10_COMMS@@",
+  "Name": "Sector 10: communications",
+  "Title": "Kill 5 Alien Communication Officers",
+  "Description": "Kill 5 Alien Communication Officers<BR><BR>Cut their lines: kill five of the aliens' communication officers.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_AI10_MOB_COMMS_OFFICER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 25000
+  }
+ },
+ {
+  "Hash": "@@Q_AI10_LEADERS@@",
+  "Name": "Sector 10: leaders",
+  "Title": "Kill 5 Alien Leaders",
+  "Description": "Kill 5 Alien Leaders<BR><BR>Kill five of the small alien generals that lead the packs in the sector. Not the big ones.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_AI10_MOB_LEADER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 25000
+  }
+ },
+ {
+  "Hash": "@@Q_AI10_VECTORS@@",
+  "Name": "Sector 10: vectors",
+  "Title": "Kill 20 Alien Immature Vectors",
+  "Description": "Kill 20 Alien Immature Vectors<BR><BR>Twenty immature vectors. Take your time; there is no clock on this one.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill the target NPCs",
+  "Objective": {
+   "Count": 20,
+   "Npc": "@@Q_AI10_MOB_IMMATURE_VECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 25000
+  }
+ },
+ {
+  "Hash": "@@Q_AI10_DNA@@",
+  "Name": "Sector 10: DNA",
+  "Title": "Collect 5 Alien DNA",
+  "Description": "Collect 5 Alien DNA<BR><BR>Use the cage on alien larvae and bring five samples of their DNA back to the Duty Sergeant.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Xp": 25000
+  }
+ }
+]

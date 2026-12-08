@@ -1,0 +1,78 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_SEAN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_SEAN_TALK@@"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_SEAN@@"
+   ],
+   "Say": "brief"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_DEFEND@@"
+   ],
+   "Say": "defend"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "again": {
+   "Text": "They will come back. Let them.",
+   "If": [
+    "HasQuest @@Q_DB_DEFEND@@"
+   ],
+   "Goto": "again"
+  }
+ },
+ "Lines": {
+  "brief": {
+   "Text": [
+    "{completequest @@Q_DB_SEAN@@}",
+    "{npcevent 1}",
+    "Constad sent you? Take this card, you will need it. And get ready: I can hear their drones already."
+   ],
+   "Fail": "brief_quiet"
+  },
+  "brief_quiet": {
+   "Text": [
+    "{completequest @@Q_DB_SEAN@@}",
+    "Constad sent you? Take this card. They are already attacking, go!"
+   ]
+  },
+  "defend": {
+   "Text": "Keep them off me until it is over.",
+   "Replies": [
+    "again"
+   ]
+  },
+  "again": {
+   "Text": [
+    "{npcevent 1}",
+    "Here they come again."
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "They are still out there. Fight!"
+  },
+  "after": {
+   "Text": [
+    "{completequest @@Q_DB_SEAN_TALK@@}",
+    "You kept me alive. The Omega drone carried these: their security codes. Constad will want them."
+   ]
+  },
+  "idle": {
+   "Text": "Keep your head down out here."
+  }
+ }
+}

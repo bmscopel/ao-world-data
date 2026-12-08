@@ -1,0 +1,251 @@
+{
+ "Npc": "Windcaller Karrec",
+ "Nodes": {
+  "n0": "Greetings, traveller. My name is Karrec.\\nWould you spare a moment of your precious time?",
+  "n1": "I am but a humble servant carrying out his duties. But even servants need food once in a while...",
+  "n2": "Yes, and of course any spare change...",
+  "n3": "I shall grant you access to the Temple of the Three Winds.",
+  "n4": "There is an annoying man that always eats his bronto burger in front of me.. You must find him and take his burger.\\nSecondly, the rich old woman Maddy Cardile never donated any money to our cause. Force her to do so.",
+  "n5": "Good, good. You know where to find me when you are done.",
+  "n6": "Return to me when you are willing to contribute to the cause.",
+  "n7": "Give it to me!\n{emote}Karrec hands you a note covered with strange words and symbols, none of which make any sense to you. You upload the information to your ncu and throw the paper away.{/emote}\nYour devotion to the Cult of Three Winds gains you passage to the sacred Temple {name}. You may now use the gateway.",
+  "n8": "Have you heard of the Temple of Three Winds?",
+  "n9": "Excellent. Then you might want to go there? But I won't tell you how to get there before you help me...",
+  "n10": "Give it to me!\n{emote}Karrec hands you a note covered with strange words and symbols, none of which make any sense to you. You upload the information to your ncu and throw the paper away.{/emote}\nYour devotion to the Cult of Three Winds gains you passage to the sacred Temple {name}. You may now use the gateway."
+ },
+ "Edges": {
+  "n0": {
+   "You can have a moment, but no more.": "n1",
+   "I have the bronto burger and a donation to your temple": "n10"
+  },
+  "n1": {
+   "So, you want food?": "n2",
+   "A servant?": "n8"
+  },
+  "n2": {
+   "What will I get out of this?": "n3"
+  },
+  "n3": {
+   "Fine, tell me what to do.": "n4"
+  },
+  "n4": {
+   "I'll do it...": "n5"
+  },
+  "n8": {
+   "Yes I have.": "n9"
+  },
+  "n9": {
+   "Fine, tell me what to do.": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 4,
+  "n6": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Windcaller Karrec",
+   "NpcType": 50000,
+   "NpcInstance": 1000168,
+   "Playfield": "Andromeda",
+   "Started": 1795921204192,
+   "LastLine": 1795921215384,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, traveller. My name is Karrec.\\nWould you spare a moment of your precious time?"
+    },
+    {
+     "Kind": 2,
+     "Text": "You can have a moment, but no more."
+    },
+    {
+     "Kind": 0,
+     "Text": "I am but a humble servant carrying out his duties. But even servants need food once in a while..."
+    },
+    {
+     "Kind": 2,
+     "Text": "So, you want food?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, and of course any spare change..."
+    },
+    {
+     "Kind": 2,
+     "Text": "What will I get out of this?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I shall grant you access to the Temple of the Three Winds."
+    },
+    {
+     "Kind": 2,
+     "Text": "Fine, tell me what to do."
+    },
+    {
+     "Kind": 0,
+     "Text": "There is an annoying man that always eats his bronto burger in front of me.. You must find him and take his burger.\\nSecondly, the rich old woman Maddy Cardile never donated any money to our cause. Force her to do so."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll do it..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood, good. You know where to find me when you are done."
+    }
+   ]
+  },
+  {
+   "Npc": "Windcaller Karrec",
+   "NpcType": 50000,
+   "NpcInstance": 1000168,
+   "Playfield": "Andromeda",
+   "Started": 1795921290030,
+   "LastLine": 1795921290030,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Return to me when you are willing to contribute to the cause."
+    }
+   ]
+  },
+  {
+   "Npc": "Windcaller Karrec",
+   "NpcType": 50000,
+   "NpcInstance": 1000168,
+   "Playfield": "Andromeda",
+   "Started": 1795921375140,
+   "LastLine": 1795921386589,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, traveller. My name is Karrec.\\nWould you spare a moment of your precious time?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I have the bronto burger and a donation to your temple"
+    },
+    {
+     "Kind": 0,
+     "Text": "Give it to me!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Karrec hands you a note covered with strange words and symbols, none of which make any sense to you. You upload the information to your ncu and throw the paper away."
+    },
+    {
+     "Kind": 0,
+     "Text": "Your devotion to the Cult of Three Winds gains you passage to the sacred Temple {name}. You may now use the gateway."
+    },
+    {
+     "Kind": 2,
+     "Text": "Thank you, Karrec."
+    }
+   ]
+  },
+  {
+   "Npc": "Windcaller Karrec",
+   "NpcType": 50000,
+   "NpcInstance": 1000035,
+   "Playfield": "Andromeda",
+   "Started": 1795267172888,
+   "LastLine": 1795267190138,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, traveller. My name is Karrec.\\nWould you spare a moment of your precious time?"
+    },
+    {
+     "Kind": 2,
+     "Text": "You can have a moment, but no more."
+    },
+    {
+     "Kind": 0,
+     "Text": "I am but a humble servant carrying out his duties. But even servants need food once in a while..."
+    },
+    {
+     "Kind": 2,
+     "Text": "A servant?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Have you heard of the Temple of Three Winds?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes I have."
+    },
+    {
+     "Kind": 0,
+     "Text": "Excellent. Then you might want to go there? But I won't tell you how to get there before you help me..."
+    },
+    {
+     "Kind": 2,
+     "Text": "Fine, tell me what to do."
+    },
+    {
+     "Kind": 0,
+     "Text": "There is an annoying man that always eats his bronto burger in front of me.. You must find him and take his burger.\\nSecondly, the rich old woman Maddy Cardile never donated any money to our cause. Force her to do so."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll do it..."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood, good. You know where to find me when you are done."
+    }
+   ]
+  },
+  {
+   "Npc": "Windcaller Karrec",
+   "NpcType": 50000,
+   "NpcInstance": 1000035,
+   "Playfield": "Andromeda",
+   "Started": 1795267352990,
+   "LastLine": 1795267352991,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Return to me when you are willing to contribute to the cause."
+    }
+   ]
+  },
+  {
+   "Npc": "Windcaller Karrec",
+   "NpcType": 50000,
+   "NpcInstance": 1000035,
+   "Playfield": "Andromeda",
+   "Started": 1795267465831,
+   "LastLine": 1795267476757,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, traveller. My name is Karrec.\\nWould you spare a moment of your precious time?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I have the bronto burger and a donation to your temple"
+    },
+    {
+     "Kind": 0,
+     "Text": "Give it to me!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Karrec hands you a note covered with strange words and symbols, none of which make any sense to you. You upload the information to your ncu and throw the paper away."
+    },
+    {
+     "Kind": 0,
+     "Text": "Your devotion to the Cult of Three Winds gains you passage to the sacred Temple {name}. You may now use the gateway."
+    },
+    {
+     "Kind": 2,
+     "Text": "Thank you, Karrec."
+    }
+   ]
+  }
+ ]
+}

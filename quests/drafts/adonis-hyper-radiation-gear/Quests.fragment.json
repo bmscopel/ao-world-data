@@ -1,0 +1,28 @@
+[
+ {
+  "Hash": "@@Q_HRG_PARTS@@",
+  "Name": "Hyper-Radiation Protection Skin and Glasses",
+  "Title": "Bring the Milliner the six parts",
+  "Description": "Bring the Milliner the six parts<BR><BR>The Milliner in south-west Adonis can make a skin and glasses that keep out the hyper-radiation of Penumbra. Bring all six parts and trade them to the Milliner in one go:<BR><BR>- 2 Arctic Leet Eyeballs (concealed Arctic Leets outside the Adonis portal in Penumbra)<BR>- A Simple Latex Mask (buy a Latex Base from Zoftig Blimp in Hope, Mort, and give it to Pulcinella at the bar of Reets Retreat, Last Ditch)<BR>- Rubbery Resin (Enigma Trees, Enigma Forest, Central Artery Valley)<BR>- Psudocoelomatic Membrane from a Molock (Named Slithers, under water in north-west Adonis)<BR>- Bladder of Abyssal Shark Bile (Evil Elasmobranches, at the end of the shark chain)",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_HRG_MILLINER@@",
+   "SpecItem": "@@ITEM_HRG_SHARK_BILE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_HRG_GEAR@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

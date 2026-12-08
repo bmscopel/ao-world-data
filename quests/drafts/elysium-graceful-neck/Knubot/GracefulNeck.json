@@ -1,0 +1,185 @@
+{
+ "Npcs": [
+  "@@Q_GN_NPC_GRACEFUL_NECK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_GN_RETURN@@"
+   ],
+   "Say": "plants_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_GN_HARVEST_1@@,@@Q_GN_HARVEST_2@@,@@Q_GN_HARVEST_3@@,@@Q_GN_HARVEST_4@@,@@Q_GN_HARVEST_5@@"
+   ],
+   "Say": "harvest_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_GN_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_truth": {
+   "Text": "What truth do you seek?",
+   "Goto": "truth"
+  },
+  "accept": {
+   "Text": "I will gather them for you.",
+   "If": [
+    "!HasQuest @@Q_GN_HARVEST_1@@",
+    "!quest @@Q_GN_HARVEST_1@@ done"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_knife": {
+   "Text": "I lost the pruning knife.",
+   "If": [
+    "HasAnyQuest @@Q_GN_HARVEST_1@@,@@Q_GN_HARVEST_2@@,@@Q_GN_HARVEST_3@@,@@Q_GN_HARVEST_4@@,@@Q_GN_HARVEST_5@@,@@Q_GN_RETURN@@",
+    "!has @@Q_GN_ITEM_KNIFE@@"
+   ],
+   "Goto": "knife_again"
+  },
+  "lost_plant": {
+   "Text": "I lost one of the plants.",
+   "If": [
+    "HasQuest @@Q_GN_RETURN@@",
+    "!has @@Q_GN_ITEM_PLANT@@ 5"
+   ],
+   "Goto": "plant_again"
+  },
+  "give_plants": {
+   "Text": "Here are the plants, and your knife.",
+   "If": [
+    "HasQuest @@Q_GN_RETURN@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto lifts its long neck and looks down at you.{/emote}",
+    "{delay 1}You have a searching look, traveller. So do I. Perhaps we can help each other."
+   ],
+   "Replies": [
+    "what_truth",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}Be well, traveller."
+  },
+  "truth": {
+   "Text": [
+    "South of here grows a red plant, Adenium rutilus. Its sap helps me see clearly.",
+    "{delay 2}Take this pruning knife and cut five of them. The Hecklers roam near where they grow, so keep your guard up. Bring back the plants and the knife."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_GN_HARVEST_1@@}",
+    "Use the knife on the plants. Five will be enough."
+   ]
+  },
+  "later": {
+   "Text": "The plants will wait. So will I."
+  },
+  "harvest_busy": {
+   "Text": "Five red plants, south of here, near the Hecklers. Use the knife I gave you.",
+   "Replies": [
+    "lost_knife"
+   ]
+  },
+  "knife_again": {
+   "Text": [
+    "{spawn @@Q_GN_ITEM_KNIFE@@ 1}",
+    "{emote}The Yutto produces another knife from its robes.{/emote}Keep this one close."
+   ]
+  },
+  "plant_again": {
+   "Text": [
+    "{spawn @@Q_GN_ITEM_PLANT@@ 1}",
+    "{emote}The Yutto draws a red leaf from a pouch.{/emote}I kept one aside. Here."
+   ]
+  },
+  "plants_ready": {
+   "Text": "{emote}The Yutto notices the red leaves you carry.{/emote}You have them.",
+   "Replies": [
+    "give_plants",
+    "lost_plant",
+    "lost_knife"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give me the five plants and the knife together.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "I need all five plants, and the knife."
+  },
+  "plants_taken": {
+   "Text": [
+    "{completequest @@Q_GN_RETURN@@}",
+    "{emote}The Yutto crushes a leaf and breathes in slowly.{/emote}",
+    "{delay 2}Yes. Thank you. Take this book as well; it tells a truth of its own."
+   ]
+  },
+  "all_done": {
+   "Text": "The sap has served me well. Thank you again, traveller."
+  }
+ },
+ "Trades": {
+  "plants_and_knife": {
+   "If": [
+    "HasQuest @@Q_GN_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_GN_ITEM_PLANT@@",
+     "Count": 5
+    },
+    {
+     "Hash": "@@Q_GN_ITEM_KNIFE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "plants_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

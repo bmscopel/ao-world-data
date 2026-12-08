@@ -1,0 +1,153 @@
+{
+ "Npcs": [
+  "@@Q_IGR_NPC_CAMA_TALK@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "silent"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGR_LIFELESS@@"
+   ],
+   "Say": "lifeless_wanted"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGR_DEITY_BOOK@@"
+   ],
+   "Say": "hello"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@"
+   ],
+   "Say": "heart_busy"
+  },
+  {
+   "Say": "silent"
+  }
+ ],
+ "Replies": {
+  "ask_golem": {
+   "Text": "Tell me about the Ice Golem.",
+   "If": [
+    "HasQuest @@Q_IGR_DEITY_BOOK@@"
+   ],
+   "Goto": "golem"
+  },
+  "ask_ergo": {
+   "Text": "I need to meet Ergo.",
+   "If": [
+    "HasQuest @@Q_IGR_DEITY_BOOK@@"
+   ],
+   "Goto": "ergo"
+  },
+  "give": {
+   "Text": "Here.",
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "silent": {
+   "Text": "{emote}Redeemed Cama looks through you as if you were not there.{/emote}"
+  },
+  "hello": {
+   "Text": "{emote}Redeemed Cama turns slowly towards you.{/emote}You called me with a book of small rituals. Speak.",
+   "Replies": [
+    "ask_golem"
+   ]
+  },
+  "golem": {
+   "Text": [
+    "The Great Ice Golem sleeps in the pattern of the Incarnators. Its shape is locked in a heart that still beats.",
+    "{delay 2}Why would you want it?"
+   ],
+   "Replies": [
+    "ask_ergo"
+   ]
+  },
+  "ergo": {
+   "Text": [
+    "Ergo. Of course. Everyone wants Ergo.",
+    "{delay 2}Give me the book. Then bring me the heart of Unredeemed Vanya, and I will give you the Golem."
+   ],
+   "Replies": [
+    "give"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "book_taken": {
+   "Text": [
+    "{take @@Q_IGU_ITEM_BOOK@@ 1}",
+    "{completequest @@Q_IGR_DEITY_BOOK@@}",
+    "{npcevent 1}",
+    "{emote}The book crumbles to ash in her hands.{/emote}",
+    "{delay 2}Unredeemed Vanya. Ten hours. Bring me his heart, and take these instructions to the Acolyte who serves him."
+   ],
+   "Fail": "silent"
+  },
+  "heart_busy": {
+   "Text": "Bring Vanya's Beating Heart to Ecclesiast Cama Thar. Do not come to me empty-handed."
+  },
+  "lifeless_wanted": {
+   "Text": "Vanya heart is grey now. Give it to me.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "pattern": {
+   "Text": [
+    "{take @@Q_IGR_ITEM_VANYA_LIFELESS@@ 1}",
+    "{completequest @@Q_IGR_LIFELESS@@}",
+    "{npcevent 1}",
+    "{emote}Redeemed Cama presses the dead heart flat. When her hands open, a pattern lies there.{/emote}",
+    "{delay 2}The Great Ice Golem. Wake it at the Incarnator, and take what it leaves to Ergo."
+   ],
+   "Fail": "silent"
+  }
+ },
+ "Trades": {
+  "lifeless": {
+   "If": [
+    "HasQuest @@Q_IGR_LIFELESS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGR_ITEM_VANYA_LIFELESS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pattern"
+  },
+  "book": {
+   "If": [
+    "HasQuest @@Q_IGR_DEITY_BOOK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGU_ITEM_BOOK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "book_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

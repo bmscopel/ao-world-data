@@ -1,0 +1,74 @@
+{
+ "@@Q_COL_RUN@@": {
+  "kind": "quest",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_NPC_ALTAR@@": {
+  "kind": "npc",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_NPC_CONTROLLER@@": {
+  "kind": "npc",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_ESSENCE@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_FRAGMENT@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_BOTANICUS@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_ORCHID@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_SPROUT@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_NANO_COCOON@@": {
+  "kind": "other",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_GUARDIAN@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_NPC_SECRETARY@@": {
+  "kind": "npc",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_COLLECTOR@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_SHADE_FROST@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_SHADE_FIRE@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_SHADE_PLAGUE@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_MOB_SHADE_DEATH@@": {
+  "kind": "mob",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_PF_CAINA@@": {
+  "kind": "other",
+  "quest": "pandemonium-collector"
+ },
+ "@@Q_COL_ENTRANCE_ALTAR@@": {
+  "kind": "other",
+  "quest": "pandemonium-collector"
+ }
+}

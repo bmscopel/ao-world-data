@@ -1,0 +1,34 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "lox-arid-rift-envoy",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 30000,
+   "Do": [
+    {
+     "Say": "Talk is over."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@MOB_LAR_ENVOY@@",
+      "Offset": [
+       0,
+       0,
+       3
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@NPC_LAR_ENVOY_TALK@@"
+  }
+ ]
+}

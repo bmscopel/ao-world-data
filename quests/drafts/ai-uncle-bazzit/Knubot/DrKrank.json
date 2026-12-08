@@ -1,0 +1,97 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_KRANK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_KRANK@@"
+   ],
+   "Say": "transfer_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_KRANK2@@"
+   ],
+   "Say": "confront"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Dr. Krank scowls.{/emote}I have nothing to say to you."
+  },
+  "transfer_expected": {
+   "Text": [
+    "What's that? Paperwork?",
+    "{opentrade}"
+   ]
+  },
+  "transfer_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_TRANSFER_APPLICATION@@ 1}",
+    "{completequest @@Q_UBZ_V_KRANK@@}",
+    "{givequest @@Q_UBZ_V_ZIBELL2@@}",
+    "{emote}Krank reads it twice.{/emote}A transfer. Signed and approved. I have no choice, do I? Get out of my sight."
+   ],
+   "Fail": "take_failed"
+  },
+  "confront": {
+   "Text": [
+    "You again. What now?",
+    "{opentrade}"
+   ]
+  },
+  "confessed": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_KRANK2@@}",
+    "{emote}Krank stares at the analyzer and goes grey.{/emote}",
+    "{delay 2}So it works. We pulled it from the first crash, Bazzit and I. Years ago. Take this sample and tell him I'm sorry."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ },
+ "Trades": {
+  "transfer": {
+   "If": [
+    "HasQuest @@Q_UBZ_V_KRANK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_TRANSFER_APPLICATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "transfer_done"
+  },
+  "analyzer": {
+   "If": [
+    "HasQuest @@Q_UBZ_V_KRANK2@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "confessed"
+  }
+ },
+ "TradeRefused": "refused"
+}

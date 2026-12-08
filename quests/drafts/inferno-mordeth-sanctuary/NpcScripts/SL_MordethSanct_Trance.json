@@ -1,0 +1,131 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_MordethSanct_Trance",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_MSA_FEED@@",
+      "Radius": 60
+     }
+    },
+    {
+     "Say": "Galahad! Your servants are dead and your insignias are mine. Send your Empath, if you dare."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@MOB_MSA_GAWAIN@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "Tag": "gawain",
+      "JoinFight": false
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    18000,
+    22000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "skip"
+     }
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Gt": 20,
+      "Goto": "skip"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@MOB_MSA_GAWAIN_ADD@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "Count": 2,
+      "Radius": 6,
+      "LifetimeSeconds": 300,
+      "JoinFight": false
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "Label": "skip"
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "gawain",
+   "Once": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 2
+     }
+    },
+    {
+     "Say": "The Empath is fallen. Now Galahad himself must answer."
+    },
+    {
+     "Wait": 420000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@MOB_MSA_GALAHAD@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@NPC_MSA_ARDENT_TRANCE@@"
+  }
+ ]
+}

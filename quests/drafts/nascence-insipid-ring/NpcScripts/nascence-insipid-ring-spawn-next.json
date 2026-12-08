@@ -1,0 +1,41 @@
+{
+ "Id": "nascence-insipid-ring-spawn-next",
+ "Params": {
+  "Next": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Next",
+      "DespawnWithOwner": false,
+      "LifetimeSeconds": 1800,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_SIR_MOB_EMBRYONIC@@",
+   "Args": {
+    "Next": "@@Q_SIR_MOB_LARVAL@@"
+   }
+  },
+  {
+   "Hash": "@@Q_SIR_MOB_LARVAL@@",
+   "Args": {
+    "Next": "@@Q_SIR_MOB_METAMORPHOSING@@"
+   }
+  },
+  {
+   "Hash": "@@Q_SIR_MOB_METAMORPHOSING@@",
+   "Args": {
+    "Next": "@@Q_SIR_MOB_YOUNG@@"
+   }
+  }
+ ]
+}

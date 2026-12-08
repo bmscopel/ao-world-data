@@ -1,0 +1,223 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_ANNIE_KINGSGLADE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_THERMOS@@"
+   ],
+   "Say": "thermos"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_COMMINUTOR@@"
+   ],
+   "Say": "errand_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_THERMOS@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "!quest @@Q_CSU_COMMINUTOR@@ none",
+    "!quest @@Q_CSU_COMMINUTOR@@ done",
+    "!HasQuest @@Q_CSU_COMMINUTOR@@",
+    "has @@Q_CSU_ITEM_BIO_COMMINUTOR@@"
+   ],
+   "Say": "old_copy"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_COMMINUTOR@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "If": [
+    "!quest @@Q_CSU_COMMINUTOR@@ none",
+    "!quest @@Q_CSU_COMMINUTOR@@ done",
+    "!HasQuest @@Q_CSU_COMMINUTOR@@",
+    "!has @@Q_CSU_ITEM_BIO_COMMINUTOR@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "calista"
+  },
+  {
+   "Say": "not_clan"
+  }
+ ],
+ "Replies": {
+  "what": {
+   "Text": "What can I do?",
+   "Goto": "errand"
+  },
+  "accept": {
+   "Text": "I'll take it to him.",
+   "If": [
+    "quest @@Q_CSU_COMMINUTOR@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "errand_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "accept_retry": {
+   "Text": "I'll take it to him.",
+   "If": [
+    "!quest @@Q_CSU_COMMINUTOR@@ none",
+    "!quest @@Q_CSU_COMMINUTOR@@ done",
+    "!HasQuest @@Q_CSU_COMMINUTOR@@",
+    "!has @@Q_CSU_ITEM_BIO_COMMINUTOR@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "errand_given"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Annie grins at you.{/emote}",
+    "{delay 1}Fresh from the shuttle, and on the right side too. Want to make yourself useful?"
+   ],
+   "Replies": [
+    "what",
+    "decline"
+   ]
+  },
+  "errand": {
+   "Text": "Robert Ryan, outside the Basic Shop, asked for a bio-comminutor. Take him this one.",
+   "Replies": [
+    "accept",
+    "accept_retry",
+    "decline"
+   ]
+  },
+  "errand_given": {
+   "Text": [
+    "{givequest @@Q_CSU_COMMINUTOR@@}",
+    "Here. After that, see Calista Zazzera in Old Athens, by the whompas. She always has work for new clanners."
+   ]
+  },
+  "later": {
+   "Text": "Freedom waits for nobody, but I can."
+  },
+  "errand_busy": {
+   "Text": "Robert Ryan, outside the Basic Shop. You can't miss him."
+  },
+  "calista": {
+   "Text": "Looking for work? Calista Zazzera in Old Athens, by the whompas."
+  },
+  "thermos": {
+   "Text": [
+    "Is that my thermos? Where did you find it?",
+    "{opentrade}"
+   ]
+  },
+  "thermos_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_THERMOS@@}",
+    "The Party Mixer had it all along! Here, take this, for luck."
+   ]
+  },
+  "refused": {
+   "Text": "That's not my thermos."
+  },
+  "all_done": {
+   "Text": "Good to see you again, friend. Stay free."
+  },
+  "not_clan": {
+   "Text": "{emote}Annie looks you over coldly.{/emote}I don't talk business with your kind."
+  },
+  "old_copy": {
+   "Text": "You still have the comminutor I gave you? Then you don't need another. Sell it or drop it, and I'll find you a new one for Robert."
+  }
+ },
+ "Trades": {
+  "thermos": {
+   "If": [
+    "HasQuest @@Q_CSU_THERMOS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_THERMOS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "thermos_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

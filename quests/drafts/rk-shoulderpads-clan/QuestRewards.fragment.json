@@ -1,0 +1,51 @@
+{
+ "@@Q_SPC_R_P1@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 158087,
+      "Name": "Clan Shoulderpads for the Suspicious",
+      "Ql": 1
+     },
+     {
+      "Id": 156950,
+      "Name": "Dodga's Card I",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPC_R_P2@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 158088,
+      "Name": "First Update Syringe",
+      "Ql": 1
+     },
+     {
+      "Id": 156549,
+      "Name": "Dodga's Card II",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SPC_R_P3@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 158089,
+      "Name": "Second Update Syringe",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

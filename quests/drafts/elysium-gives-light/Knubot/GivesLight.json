@@ -1,0 +1,278 @@
+{
+ "Npcs": [
+  "@@Q_GL_NPC_GIVES_LIGHT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_GL_SUMMERS_ESSENCE@@,@@Q_GL_WINTERS_ESSENCE@@,@@Q_GL_AUTUMNS_ESSENCE@@"
+   ],
+   "Say": "essence_ready"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_summers": {
+   "Text": "Tell me of the summers.",
+   "If": [
+    "!HasAnyQuest @@Q_GL_SUMMERS_KILL@@,@@Q_GL_SUMMERS_NAMED@@,@@Q_GL_SUMMERS_ESSENCE@@"
+   ],
+   "Goto": "summers"
+  },
+  "ask_winters": {
+   "Text": "Tell me of the winters.",
+   "If": [
+    "!HasAnyQuest @@Q_GL_WINTERS_KILL@@,@@Q_GL_WINTERS_NAMED@@,@@Q_GL_WINTERS_ESSENCE@@"
+   ],
+   "Goto": "winters"
+  },
+  "ask_autumns": {
+   "Text": "Tell me of the autumns.",
+   "If": [
+    "!HasAnyQuest @@Q_GL_AUTUMNS_KILL@@,@@Q_GL_AUTUMNS_NAMED@@,@@Q_GL_AUTUMNS_ESSENCE@@"
+   ],
+   "Goto": "autumns"
+  },
+  "accept_summers": {
+   "Text": "I will bring you the essence of summers.",
+   "If": [
+    "!HasAnyQuest @@Q_GL_SUMMERS_KILL@@,@@Q_GL_SUMMERS_NAMED@@,@@Q_GL_SUMMERS_ESSENCE@@"
+   ],
+   "Goto": "summers_given"
+  },
+  "accept_winters": {
+   "Text": "I will bring you the essence of winters.",
+   "If": [
+    "!HasAnyQuest @@Q_GL_WINTERS_KILL@@,@@Q_GL_WINTERS_NAMED@@,@@Q_GL_WINTERS_ESSENCE@@"
+   ],
+   "Goto": "winters_given"
+  },
+  "accept_autumns": {
+   "Text": "I will bring you the essence of autumns.",
+   "If": [
+    "!HasAnyQuest @@Q_GL_AUTUMNS_KILL@@,@@Q_GL_AUTUMNS_NAMED@@,@@Q_GL_AUTUMNS_ESSENCE@@"
+   ],
+   "Goto": "autumns_given"
+  },
+  "give_essence": {
+   "Text": "I have brought an essence.",
+   "If": [
+    "HasAnyQuest @@Q_GL_SUMMERS_ESSENCE@@,@@Q_GL_WINTERS_ESSENCE@@,@@Q_GL_AUTUMNS_ESSENCE@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_summers": {
+   "Text": "I lost the essence of summers lost.",
+   "If": [
+    "HasQuest @@Q_GL_SUMMERS_ESSENCE@@",
+    "!has @@Q_GL_ITEM_ESSENCE_SUMMERS@@"
+   ],
+   "Goto": "summers_again"
+  },
+  "lost_winters": {
+   "Text": "I lost the essence of winters past.",
+   "If": [
+    "HasQuest @@Q_GL_WINTERS_ESSENCE@@",
+    "!has @@Q_GL_ITEM_ESSENCE_WINTERS@@"
+   ],
+   "Goto": "winters_again"
+  },
+  "lost_autumns": {
+   "Text": "I lost the essence of autumns drowned.",
+   "If": [
+    "HasQuest @@Q_GL_AUTUMNS_ESSENCE@@",
+    "!has @@Q_GL_ITEM_ESSENCE_AUTUMNS@@"
+   ],
+   "Goto": "autumns_again"
+  },
+  "decline": {
+   "Text": "Another time.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto inclines its head.{/emote}",
+    "{delay 1}Light is a memory of warmth, traveller. I trade in memories. Bring me what was lost, and I will give you something that keeps you whole."
+   ],
+   "Replies": [
+    "ask_summers",
+    "ask_winters",
+    "ask_autumns",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}Walk in peace. I have nothing for you now."
+  },
+  "summers": {
+   "Text": [
+    "West of the camp, beside the great dark machine, the Fissure Hiathlins gather.",
+    "{delay 2}Their leader, Hiathlin Ossuz, holds the essence of summers lost. Slay four of the Hiathlins, then Ossuz, and bring the essence to me. For it I give five Life Lichen."
+   ],
+   "Replies": [
+    "accept_summers",
+    "decline"
+   ]
+  },
+  "winters": {
+   "Text": [
+    "The same place holds a colder memory. Athlar walks among the Hiathlins.",
+    "{delay 2}Slay four Hiathlins, then Athlar, and bring me the essence of winters past. For it I give five Notum Slugs."
+   ],
+   "Replies": [
+    "accept_winters",
+    "decline"
+   ]
+  },
+  "autumns": {
+   "Text": [
+    "West of the camp the Drowsy Arcorash sleep, and Tdecin watches over them.",
+    "{delay 2}Slay four of the Arcorash, then Tdecin, and bring me the essence of autumns drowned. For it I give five Power Bugs."
+   ],
+   "Replies": [
+    "accept_autumns",
+    "decline"
+   ]
+  },
+  "summers_given": {
+   "Text": [
+    "{givequest @@Q_GL_SUMMERS_KILL@@}",
+    "Four Hiathlins, then Ossuz. Go carefully."
+   ]
+  },
+  "winters_given": {
+   "Text": [
+    "{givequest @@Q_GL_WINTERS_KILL@@}",
+    "Four Hiathlins, then Athlar. Go carefully."
+   ]
+  },
+  "autumns_given": {
+   "Text": [
+    "{givequest @@Q_GL_AUTUMNS_KILL@@}",
+    "Four Arcorash, then Tdecin. Go carefully."
+   ]
+  },
+  "later": {
+   "Text": "As you wish. Memories are patient."
+  },
+  "essence_ready": {
+   "Text": "{emote}The Yutto's gaze rests on what you carry.{/emote}You bring me something that was lost.",
+   "Replies": [
+    "give_essence",
+    "lost_summers",
+    "lost_winters",
+    "lost_autumns",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not the memory I asked for."
+  },
+  "summers_again": {
+   "Text": [
+    "{spawn @@Q_GL_ITEM_ESSENCE_SUMMERS@@ 1}",
+    "{emote}The Yutto closes its eyes, and something warm settles in your hand.{/emote}A memory does not truly leave. Here it is again."
+   ]
+  },
+  "winters_again": {
+   "Text": [
+    "{spawn @@Q_GL_ITEM_ESSENCE_WINTERS@@ 1}",
+    "{emote}The Yutto closes its eyes, and something cold settles in your hand.{/emote}A memory does not truly leave. Here it is again."
+   ]
+  },
+  "autumns_again": {
+   "Text": [
+    "{spawn @@Q_GL_ITEM_ESSENCE_AUTUMNS@@ 1}",
+    "{emote}The Yutto closes its eyes, and something damp settles in your hand.{/emote}A memory does not truly leave. Here it is again."
+   ]
+  },
+  "summers_taken": {
+   "Text": [
+    "{completequest @@Q_GL_SUMMERS_ESSENCE@@}",
+    "{emote}The Yutto holds the essence to the light.{/emote}",
+    "{delay 2}Warm, still. Take these, and return whenever you wish."
+   ]
+  },
+  "winters_taken": {
+   "Text": [
+    "{completequest @@Q_GL_WINTERS_ESSENCE@@}",
+    "{emote}The Yutto holds the essence to the light.{/emote}",
+    "{delay 2}Cold, and clear. Take these, and return whenever you wish."
+   ]
+  },
+  "autumns_taken": {
+   "Text": [
+    "{completequest @@Q_GL_AUTUMNS_ESSENCE@@}",
+    "{emote}The Yutto holds the essence to the light.{/emote}",
+    "{delay 2}Heavy with rain. Take these, and return whenever you wish."
+   ]
+  }
+ },
+ "Trades": {
+  "summers_essence": {
+   "If": [
+    "HasQuest @@Q_GL_SUMMERS_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_GL_ITEM_ESSENCE_SUMMERS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "summers_taken"
+  },
+  "winters_essence": {
+   "If": [
+    "HasQuest @@Q_GL_WINTERS_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_GL_ITEM_ESSENCE_WINTERS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "winters_taken"
+  },
+  "autumns_essence": {
+   "If": [
+    "HasQuest @@Q_GL_AUTUMNS_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_GL_ITEM_ESSENCE_AUTUMNS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "autumns_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

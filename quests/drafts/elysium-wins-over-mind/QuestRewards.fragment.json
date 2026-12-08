@@ -1,0 +1,50 @@
+{
+ "@@Q_WOM_REWARD_BLUETOOTH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226256,
+      "Name": "The Girl that Saw it All - Chapter 1",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_WOM_REWARD_SLEEPING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 233244,
+      "HighId": 233245,
+      "Name": "Defender of Troy",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_WOM_REWARD_CHIEFTAIN@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 247057,
+      "HighId": 247058,
+      "Name": "Bloodlust",
+      "Ql": 120
+     }
+    ]
+   }
+  ]
+ }
+}

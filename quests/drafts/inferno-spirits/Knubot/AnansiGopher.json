@@ -1,0 +1,58 @@
+{
+ "Npcs": [
+  "@@Q_SPI_NPC_GOPHER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SPI_TALE@@",
+    "!has @@Q_SPI_ITEM_TALE@@"
+   ],
+   "Say": "hello_quest"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_TALE@@"
+   ],
+   "Say": "has_tale"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_stories": {
+   "Text": "Do you know any Yutto stories?",
+   "If": [
+    "HasQuest @@Q_SPI_TALE@@",
+    "!has @@Q_SPI_ITEM_TALE@@"
+   ],
+   "Goto": "story"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}He is scribbling in a battered notebook.{/emote}Stories, stories everywhere, and nobody to listen."
+  },
+  "hello_quest": {
+   "Text": "{emote}He looks up from his notebook.{/emote}A listener! Or a seeker, maybe?",
+   "Replies": [
+    "ask_stories"
+   ]
+  },
+  "story": {
+   "Text": [
+    "{spawn @@Q_SPI_ITEM_TALE@@ 1}",
+    "Yutto stories? I have dozens. The best one is about how stubborn they are. Here, I wrote it down.",
+    "{delay 2}The Tale Of The Stubborn Yuttos. Bring it back when they're done with it. They never do."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make some room and I'll give you the story."
+  },
+  "has_tale": {
+   "Text": "You already have the tale. Go on, they're waiting for it."
+  }
+ }
+}

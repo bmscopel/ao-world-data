@@ -1,0 +1,104 @@
+{
+ "Npcs": [
+  "@@Q_COL_NPC_ALTAR@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_COL_RUN@@"
+   ],
+   "Say": "open"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_ready"
+  }
+ ],
+ "Replies": {
+  "touch": {
+   "Text": "Lay a hand on the altar.",
+   "If": [
+    "!HasQuest @@Q_COL_RUN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "what": {
+   "Text": "What is this place?",
+   "Goto": "what"
+  },
+  "leave": {
+   "Text": "Step back.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The right altar hums. Something on the other side is counting what it owns.{/emote}"
+   ],
+   "Replies": [
+    "what",
+    "touch",
+    "leave"
+   ]
+  },
+  "what": {
+   "Text": [
+    "{emote}Shapes drift across the stone: an essence, a garden, three guards that do not die, a woman with a ledger, and behind them all a collector of things.{/emote}",
+    "{delay 2}{emote}It will let one team in at a time.{/emote}"
+   ],
+   "Replies": [
+    "touch",
+    "leave"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_COL_RUN@@}",
+    "{emote}The altar opens. A key settles in your hand; share it with your team before you go through.{/emote}"
+   ],
+   "Fail": "refused"
+  },
+  "open": {
+   "Text": "{emote}The way is already open for you. Use your key at the altar.{/emote}"
+  },
+  "not_ready": {
+   "Text": "{emote}The altar stays cold under your hand.{/emote}"
+  },
+  "refused": {
+   "Text": "{emote}The altar does not answer. Try again in a moment.{/emote}"
+  }
+ }
+}

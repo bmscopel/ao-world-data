@@ -1,0 +1,66 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_TOWER_TALK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_TOWER@@"
+   ],
+   "Say": "codes"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_TOWER_FIGHT@@"
+   ],
+   "Say": "angry"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "again": {
+   "Text": "Enter the codes again.",
+   "If": [
+    "HasQuest @@Q_DB_TOWER_FIGHT@@"
+   ],
+   "Goto": "wake"
+  }
+ },
+ "Lines": {
+  "codes": {
+   "Text": [
+    "{completequest @@Q_DB_TOWER@@}",
+    "{npcevent 1}",
+    "{emote}You key in the codes. The tower whines, then every light on it turns red.{/emote}"
+   ],
+   "Fail": "codes_quiet"
+  },
+  "codes_quiet": {
+   "Text": [
+    "{completequest @@Q_DB_TOWER@@}",
+    "{emote}You key in the codes. The tower is already screaming at someone.{/emote}"
+   ]
+  },
+  "angry": {
+   "Text": "{emote}ACCESS DENIED. ACCESS DENIED.{/emote}",
+   "Replies": [
+    "again"
+   ]
+  },
+  "wake": {
+   "Text": [
+    "{npcevent 1}",
+    "{emote}The tower rejects the codes again, loudly.{/emote}"
+   ],
+   "Fail": "already"
+  },
+  "already": {
+   "Text": "{emote}The tower's defences are already up.{/emote}"
+  },
+  "idle": {
+   "Text": "{emote}The relay tower hums.{/emote}"
+  }
+ }
+}

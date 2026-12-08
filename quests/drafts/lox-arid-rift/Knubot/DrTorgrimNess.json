@@ -1,0 +1,389 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_NESS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_RACKET_FIND@@"
+   ],
+   "Say": "racket_found"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_ARCH_FIND@@"
+   ],
+   "Say": "arch_found"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_DELIVER_NESS@@"
+   ],
+   "Say": "deliver"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_RACKET_GIVE@@"
+   ],
+   "Say": "racket_give"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_RACKET_PARTS1@@,@@Q_LAR_RACKET_DECOY1@@,@@Q_LAR_RACKET_PARTS2@@,@@Q_LAR_RACKET_SHIFTER@@"
+   ],
+   "Say": "racket_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_FK_SIGNET@@,@@Q_LAR_FK_OSTRACON@@,@@Q_LAR_FK_ARROWHEAD@@"
+   ],
+   "Say": "fk_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_FK_SIGNET@@ done",
+    "quest @@Q_LAR_FK_OSTRACON@@ done",
+    "quest @@Q_LAR_FK_ARROWHEAD@@ done",
+    "quest @@Q_LAR_ARCH_REPORT@@ none"
+   ],
+   "Say": "fk_ready"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_decoy": {
+   "Text": "Here it is.",
+   "Goto": "show_trade"
+  },
+  "show_finds": {
+   "Text": "Here are your finds.",
+   "Goto": "show_trade"
+  },
+  "show_backpack": {
+   "Text": "Parser sent this.",
+   "Goto": "show_trade"
+  },
+  "lost_matrix": {
+   "Text": "I lost the Algorithm: Replotting Matrix.",
+   "If": [
+    "HasQuest @@Q_LAR_RACKET_SHIFTER@@",
+    "!has @@ITEM_LAR_SHIFTER@@",
+    "!has @@ITEM_LAR_MATRIX@@"
+   ],
+   "Goto": "lost_matrix_give"
+  },
+  "lost_part_assembler": {
+   "Text": "I lost the Semi Working Cellular Assembler.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_RACKET_DECOY1@@,@@Q_LAR_RACKET_SHIFTER@@",
+    "!has @@ITEM_LAR_WIRED_ASSEMBLER@@",
+    "!has @@ITEM_LAR_SUSTAINABLE@@",
+    "!has @@ITEM_LAR_DECOY@@",
+    "!has @@ITEM_LAR_PART_ASSEMBLER@@"
+   ],
+   "Goto": "lost_part_assembler_give"
+  },
+  "lost_part_wire": {
+   "Text": "I lost the Insulated Nano Wire.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_RACKET_DECOY1@@,@@Q_LAR_RACKET_SHIFTER@@",
+    "!has @@ITEM_LAR_WIRED_ASSEMBLER@@",
+    "!has @@ITEM_LAR_SUSTAINABLE@@",
+    "!has @@ITEM_LAR_DECOY@@",
+    "!has @@ITEM_LAR_PART_WIRE@@"
+   ],
+   "Goto": "lost_part_wire_give"
+  },
+  "lost_part_fiber": {
+   "Text": "I lost the Tube of Flexible Carbon Fiber.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_RACKET_DECOY1@@,@@Q_LAR_RACKET_SHIFTER@@",
+    "!has @@ITEM_LAR_SUSTAINABLE@@",
+    "!has @@ITEM_LAR_DECOY@@",
+    "!has @@ITEM_LAR_PART_FIBER@@"
+   ],
+   "Goto": "lost_part_fiber_give"
+  },
+  "lost_part_flipflop": {
+   "Text": "I lost the Set-and-Reset Flip-Flop.",
+   "If": [
+    "HasAnyQuest @@Q_LAR_RACKET_DECOY1@@,@@Q_LAR_RACKET_SHIFTER@@",
+    "!has @@ITEM_LAR_DECOY@@",
+    "!has @@ITEM_LAR_PART_FLIPFLOP@@"
+   ],
+   "Goto": "lost_part_flipflop_give"
+  },
+  "lost_signet": {
+   "Text": "I lost the Signet ring.",
+   "If": [
+    "quest @@Q_LAR_FK_SIGNET@@ done",
+    "quest @@Q_LAR_ARCH_REPORT@@ none",
+    "!has @@ITEM_LAR_SIGNET@@"
+   ],
+   "Goto": "lost_signet_give"
+  },
+  "lost_ostracon": {
+   "Text": "I lost the Ostracon.",
+   "If": [
+    "quest @@Q_LAR_FK_OSTRACON@@ done",
+    "quest @@Q_LAR_ARCH_REPORT@@ none",
+    "!has @@ITEM_LAR_OSTRACON@@"
+   ],
+   "Goto": "lost_ostracon_give"
+  },
+  "lost_arrowhead": {
+   "Text": "I lost the Arrowhead.",
+   "If": [
+    "quest @@Q_LAR_FK_ARROWHEAD@@ done",
+    "quest @@Q_LAR_ARCH_REPORT@@ none",
+    "!has @@ITEM_LAR_ARROWHEAD@@"
+   ],
+   "Goto": "lost_arrowhead_give"
+  },
+  "lost_supplies": {
+   "Text": "I lost the Backpack of Various Supplies.",
+   "If": [
+    "HasQuest @@Q_LAR_DELIVER_NESS@@",
+    "!has @@ITEM_LAR_SUPPLIES@@"
+   ],
+   "Goto": "lost_supplies_give"
+  },
+  "lost_menu": {
+   "Text": "I lost something you gave me.",
+   "Goto": "lost_menu"
+  },
+  "never_mind": {
+   "Text": "Never mind.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "racket_found": {
+   "Text": [
+    "{completequest @@Q_LAR_RACKET_FIND@@}",
+    "You came! The aliens see straight through ordinary decoys. I need four parts the Assemblers carry, near their leader.",
+    "{delay 2}Bring them, and I will show you how they fit together."
+   ],
+   "Fail": "fail"
+  },
+  "racket_busy": {
+   "Text": "Assembler, wire, fiber, flip-flop. In that order.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "racket_give": {
+   "Text": "Is that my decoy? Trade it to me.",
+   "Replies": [
+    "show_decoy"
+   ]
+  },
+  "show_trade": {
+   "Text": [
+    "Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "decoy_take": {
+   "Text": [
+    "{take @@ITEM_LAR_DECOY@@ 1}",
+    "{completequest @@Q_LAR_RACKET_GIVE@@}",
+    "Perfect. Now, a little thank you: an algorithm that replots where the decoy thinks it is.",
+    "{delay 2}Build a second decoy and add this to it. It will fold you back to the entrance whenever you like, as long as you stay in Arid Rift."
+   ],
+   "Fail": "fail"
+  },
+  "arch_found": {
+   "Text": [
+    "{completequest @@Q_LAR_ARCH_FIND@@}",
+    "{givequest @@Q_LAR_FK_SIGNET@@}",
+    "{givequest @@Q_LAR_FK_OSTRACON@@}",
+    "{givequest @@Q_LAR_FK_ARROWHEAD@@}",
+    "{emote}Ness is crawling in the dust by the ruin.{/emote}My finds! I dropped them when the aliens came. I would wait two days for them to leave, but you could fetch them now.",
+    "{delay 2}A signet ring, an ostracon and an arrowhead. I marked where they fell."
+   ],
+   "Fail": "fail"
+  },
+  "fk_busy": {
+   "Text": "The signet ring, the ostracon and the arrowhead. Any order.",
+   "Replies": [
+    "lost_menu"
+   ]
+  },
+  "fk_ready": {
+   "Text": "You have all three? Trade them to me.",
+   "Replies": [
+    "show_finds",
+    "lost_menu"
+   ]
+  },
+  "finds_take": {
+   "Text": [
+    "{take @@ITEM_LAR_SIGNET@@ 1}",
+    "{take @@ITEM_LAR_OSTRACON@@ 1}",
+    "{take @@ITEM_LAR_ARROWHEAD@@ 1}",
+    "{givequest @@Q_LAR_ARCH_REPORT@@}",
+    "All of them. Give me a moment.",
+    "{delay 2}Here is my report. Masoud has been waiting for it."
+   ],
+   "Fail": "fail"
+  },
+  "deliver": {
+   "Text": "Is that food? Trade it to me, quickly.",
+   "Replies": [
+    "show_backpack",
+    "lost_menu"
+   ]
+  },
+  "backpack_take": {
+   "Text": [
+    "{take @@ITEM_LAR_SUPPLIES@@ 1}",
+    "{completequest @@Q_LAR_DELIVER_NESS@@}",
+    "{emote}Ness eats like a starving man.{/emote}Better. Take my sealed samples to Parser. And tell him about the ruin with the hollow core."
+   ],
+   "Fail": "fail"
+  },
+  "hello": {
+   "Text": "Careful where you step. Everything here is older than you think."
+  },
+  "lost_matrix_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_MATRIX@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_part_assembler_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_PART_ASSEMBLER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_part_wire_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_PART_WIRE@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_part_fiber_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_PART_FIBER@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_part_flipflop_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_PART_FLIPFLOP@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_signet_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SIGNET@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_ostracon_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_OSTRACON@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_arrowhead_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_ARROWHEAD@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_supplies_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_SUPPLIES@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_menu": {
+   "Text": "What is missing?",
+   "Replies": [
+    "lost_matrix",
+    "lost_part_assembler",
+    "lost_part_wire",
+    "lost_part_fiber",
+    "lost_part_flipflop",
+    "lost_signet",
+    "lost_ostracon",
+    "lost_arrowhead",
+    "lost_supplies",
+    "never_mind"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "decoy": {
+   "If": [
+    "HasQuest @@Q_LAR_RACKET_GIVE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_DECOY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "decoy_take"
+  },
+  "finds": {
+   "If": [
+    "quest @@Q_LAR_FK_SIGNET@@ done",
+    "quest @@Q_LAR_FK_OSTRACON@@ done",
+    "quest @@Q_LAR_FK_ARROWHEAD@@ done",
+    "quest @@Q_LAR_ARCH_REPORT@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_SIGNET@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_LAR_OSTRACON@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_LAR_ARROWHEAD@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "finds_take"
+  },
+  "backpack": {
+   "If": [
+    "HasQuest @@Q_LAR_DELIVER_NESS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_SUPPLIES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "backpack_take"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,90 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-gauntlet-ormazd",
+ "Params": {
+  "Stun": "Int"
+ },
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_ORMAZD_TOWER@@",
+      "Count": 3,
+      "Radius": 12,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_GAU_MOB_ORMAZD_TOWER@@",
+      "Count": 3,
+      "Radius": 12,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    25000,
+    35000
+   ],
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "Say": "Kneel."
+    },
+    {
+     "CastNano": {
+      "Nano": "$Stun",
+      "NoNanoCost": true
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_GAU_MOB_ORMAZD@@",
+   "Args": {
+    "Stun": "@@Q_GAU_NANO_ORMAZD_STUN@@"
+   }
+  }
+ ]
+}

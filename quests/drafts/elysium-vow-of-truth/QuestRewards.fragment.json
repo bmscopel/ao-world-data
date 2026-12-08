@@ -1,0 +1,58 @@
+{
+ "@@Q_VOT_REWARD_TEXT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238914,
+      "HighId": 238915,
+      "Name": "Ring of Divine Teardrops",
+      "Ql": 120
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_VOT_REWARD_FROZEN@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238918,
+      "HighId": 238919,
+      "Name": "Sable Sleeves of Fantasies",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_VOT_REWARD_ROOTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 245627,
+      "HighId": 245628,
+      "Name": "Staff of Pelias",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_VOT_REWARD_HIATHLIN@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 233236,
+      "HighId": 233237,
+      "Name": "Wrath of Zeus",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

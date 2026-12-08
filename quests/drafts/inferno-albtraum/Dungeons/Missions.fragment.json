@@ -1,0 +1,15 @@
+{
+ "slAlbtraum": {
+  "Playfields": [
+   "@@Q_ALB_PF_INFERNO@@"
+  ],
+  "Entrance": "@@Q_ALB_ENTRANCE@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "slAlbtraum",
+   "Population": "slAlbtraum",
+   "Chests": "none",
+   "Objective": "slHost"
+  }
+ }
+}

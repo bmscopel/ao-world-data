@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_ROBERT_RYAN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_COMMINUTOR@@"
+   ],
+   "Say": "comm_seen"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "hello": {
+   "Text": "Shop's open. I'm not, I'm on break."
+  },
+  "comm_seen": {
+   "Text": [
+    "{completequest @@Q_CSU_COMMINUTOR@@}",
+    "{emote}Robert looks at the comminutor and shrugs.{/emote}Annie sent that? I bought one yesterday.",
+    "{delay 2}Keep it. Or give it back to her, I don't mind."
+   ]
+  }
+ }
+}

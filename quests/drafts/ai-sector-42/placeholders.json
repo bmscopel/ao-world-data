@@ -1,0 +1,66 @@
+{
+ "@@Q_AI42_PLAN@@": {
+  "kind": "quest",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_ITEM_INVASION_PLAN@@": {
+  "kind": "item",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_RUN@@": {
+  "kind": "quest",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_R_CONTROLLER@@": {
+  "kind": "reward",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_NPC_ACCESS_SUPERVISOR@@": {
+  "kind": "npc",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_NPC_HIGH_COMMANDER@@": {
+  "kind": "npc",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_NPC_RAID_CONTROLLER@@": {
+  "kind": "npc",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_MOB_SIGNAL_TOWER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_MOB_PROTO_EMBALMER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_MOB_SEEKER@@": {
+  "kind": "mob",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_ITEM_CORE13@@": {
+  "kind": "item",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_ITEM_CORE28@@": {
+  "kind": "item",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_ITEM_CORE35@@": {
+  "kind": "item",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_ITEM_DECRYPTED_CORE@@": {
+  "kind": "item",
+  "quest": "ai-sector-42"
+ },
+ "@@Q_AI42_NANO_AUTHORIZATION@@": {
+  "kind": "other",
+  "quest": "ai-sector-42"
+ }
+}

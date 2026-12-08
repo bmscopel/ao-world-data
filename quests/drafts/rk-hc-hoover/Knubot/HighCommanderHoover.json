@@ -1,0 +1,241 @@
+{
+ "Npcs": [
+  "@@Q_HCH_NPC_HOOVER@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCH_RECEIPT@@"
+   ],
+   "Say": "receipt_due"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Say": "note_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_HCH_NOTE@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCF_DCSD@@"
+   ],
+   "Say": "fielding_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_job": {
+   "Text": "Need a hand, Commander?",
+   "Goto": "job"
+  },
+  "accept": {
+   "Text": "Consider it done.",
+   "If": [
+    "!HasQuest @@Q_HCH_DCSD@@",
+    "!quest @@Q_HCH_DCSD@@ done",
+    "!HasQuest @@Q_HCF_DCSD@@",
+    "!has @@Q_HCF_ITEM_DCSD@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "hand_receipt": {
+   "Text": "Smug gave me this receipt.",
+   "If": [
+    "HasQuest @@Q_HCH_RECEIPT@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_receipt": {
+   "Text": "I lost Smug's receipt.",
+   "If": [
+    "HasQuest @@Q_HCH_RECEIPT@@",
+    "!has @@Q_HCH_ITEM_RECEIPT@@"
+   ],
+   "Goto": "new_receipt"
+  },
+  "lost_note": {
+   "Text": "I lost your note for Smug.",
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@",
+    "!has @@Q_HCF_ITEM_NOTE_AUGIAS@@"
+   ],
+   "Goto": "new_note"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}Hoover studies you coldly.{/emote}Whoever let you in here will answer for it. Get out."
+  },
+  "not_now": {
+   "Text": "I need fighters of a certain grade for this. Not you, not today."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Hoover returns your salute.{/emote}",
+    "At ease. You look like you can handle yourself in Avalon."
+   ],
+   "Replies": [
+    "what_job",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": [
+    "Supply Master Smug is short on Minami Love Rains. Omni-Tek's patrols in Avalon carry them.",
+    "{delay 2}Fill this storage device with twelve of them and give it to Smug. Bring me his receipt, and I'll make it worth your while."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_HCH_DCSD@@}",
+    "Twelve Minamis, in the device, to Smug. And get that receipt; I don't trust his books."
+   ]
+  },
+  "later": {
+   "Text": "Dismissed."
+  },
+  "fielding_busy": {
+   "Text": "You are carrying a device for Fielding. Finish with him first; we only have so many of those."
+  },
+  "busy": {
+   "Text": "Twelve Minamis, in the device, to Smug. Then bring me his receipt."
+  },
+  "receipt_due": {
+   "Text": "Did Smug sign for it?",
+   "Replies": [
+    "hand_receipt",
+    "lost_receipt"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not Smug's receipt."
+  },
+  "receipt_taken": {
+   "Text": [
+    "{completequest @@Q_HCH_RECEIPT@@}",
+    "Signed and dated. Good.",
+    "{delay 2}Here is your token. And take him this note: he owes us an Augias Ejector. If he gives you trouble, remind him that Fredrickson reads my reports."
+   ]
+  },
+  "note_busy": {
+   "Text": "Smug still owes you that Ejector. Lean on him if you have to.",
+   "Replies": [
+    "lost_note"
+   ]
+  },
+  "all_done": {
+   "Text": "Smug coughed it up? Ha. Good work, soldier."
+  },
+  "new_receipt": {
+   "Text": [
+    "{spawn @@Q_HCH_ITEM_RECEIPT@@ 1}",
+    "{emote}Hoover pulls a carbon copy from a file.{/emote}I keep copies of everything Smug signs. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make room and ask again."
+  },
+  "new_note": {
+   "Text": [
+    "{spawn @@Q_HCF_ITEM_NOTE_AUGIAS@@ 1}",
+    "{emote}Hoover writes the note out again.{/emote}One Augias Ejector. Remind him about Fredrickson."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "receipt": {
+   "If": [
+    "HasQuest @@Q_HCH_RECEIPT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCH_ITEM_RECEIPT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "receipt_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,169 @@
+{
+ "@@Q_ICC_R_AI@@": {
+  "PickOne": true,
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Hash": "@@Q_ICC_ITEM_KYROZCH_HELMET@@",
+      "Name": "Kyr'Ozch helmet (id not known)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Hash": "@@Q_ICC_ITEM_VIRALBOTS@@",
+      "Name": "viralbots (id not known)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 257968,
+      "Name": "Hacker ICE-Breaker Source",
+      "Ql": 1
+     },
+     {
+      "Id": 257968,
+      "Name": "Hacker ICE-Breaker Source",
+      "Ql": 1
+     },
+     {
+      "Id": 257968,
+      "Name": "Hacker ICE-Breaker Source",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ICC_R_DUST@@": {
+  "PickOne": true,
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 303103,
+      "Name": "Dustbrigade Operative Sleeves",
+      "Ql": 250
+     },
+     {
+      "Id": 303097,
+      "Name": "Overtuned Mother Nitrogena",
+      "Ql": 250
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 303104,
+      "Name": "Dustbrigade Operative Chestpiece",
+      "Ql": 250
+     },
+     {
+      "Id": 303097,
+      "Name": "Overtuned Mother Nitrogena",
+      "Ql": 250
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 303105,
+      "Name": "Dustbrigade Operative Boots",
+      "Ql": 250
+     },
+     {
+      "Id": 303097,
+      "Name": "Overtuned Mother Nitrogena",
+      "Ql": 250
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 303106,
+      "Name": "Dustbrigade Operative Gloves",
+      "Ql": 250
+     },
+     {
+      "Id": 303097,
+      "Name": "Overtuned Mother Nitrogena",
+      "Ql": 250
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 303107,
+      "Name": "Dustbrigade Operative Legwear",
+      "Ql": 250
+     },
+     {
+      "Id": 303097,
+      "Name": "Overtuned Mother Nitrogena",
+      "Ql": 250
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 303108,
+      "Name": "Dustbrigade Operative Covering",
+      "Ql": 250
+     },
+     {
+      "Id": 303097,
+      "Name": "Overtuned Mother Nitrogena",
+      "Ql": 250
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ICC_R_HANDBAG_DROP@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 297055,
+      "Name": "Stolen Handbag",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ICC_R_MAIL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 36780,
+      "Name": "16 - 31  NCU Memory",
+      "Ql": 50
+     },
+     {
+      "Id": 36780,
+      "Name": "16 - 31  NCU Memory",
+      "Ql": 50
+     },
+     {
+      "Id": 36780,
+      "Name": "16 - 31  NCU Memory",
+      "Ql": 50
+     }
+    ]
+   }
+  ]
+ }
+}

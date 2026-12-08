@@ -1,0 +1,654 @@
+[
+ {
+  "Hash": "@@Q_SPI_HUNT_CONTEMPLATING@@",
+  "Name": "Spirit Hunt",
+  "Title": "Kill 5 Contemplating Spirits",
+  "Description": "Kill 5 Contemplating Spirits<BR><BR>One Whose Words Happen to Rhyme wants the restless spirits of the Valley of the Dead put to rest.<BR><BR><font color=\"#FFFFFF\">Kill 5 Contemplating Spirits</font><BR><font color=\"#006699\">Kill 5 Unrepentant Spirits</font><BR><font color=\"#006699\">Kill the Spirit of Disruption</font><BR><font color=\"#006699\">Return to One Whose Words Happen to Rhyme</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_SPI_MOB_CONTEMPLATING_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_HUNT_UNREPENTANT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_HUNT_UNREPENTANT@@",
+  "Name": "Spirit Hunt",
+  "Title": "Kill 5 Unrepentant Spirits",
+  "Description": "Kill 5 Unrepentant Spirits<BR><BR>One Whose Words Happen to Rhyme wants the restless spirits of the Valley of the Dead put to rest.<BR><BR><font color=\"#909090\">Kill 5 Contemplating Spirits</font><BR><font color=\"#FFFFFF\">Kill 5 Unrepentant Spirits</font><BR><font color=\"#006699\">Kill the Spirit of Disruption</font><BR><font color=\"#006699\">Return to One Whose Words Happen to Rhyme</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_SPI_MOB_UNREPENTANT_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_HUNT_DISRUPTION@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_HUNT_DISRUPTION@@",
+  "Name": "Spirit Hunt",
+  "Title": "Kill the Spirit of Disruption",
+  "Description": "Kill the Spirit of Disruption<BR><BR>One Whose Words Happen to Rhyme wants the restless spirits of the Valley of the Dead put to rest.<BR><BR><font color=\"#909090\">Kill 5 Contemplating Spirits</font><BR><font color=\"#909090\">Kill 5 Unrepentant Spirits</font><BR><font color=\"#FFFFFF\">Kill the Spirit of Disruption</font><BR><font color=\"#006699\">Return to One Whose Words Happen to Rhyme</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_MOB_SPIRIT_OF_DISRUPTION@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_HUNT_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_HUNT_RETURN@@",
+  "Name": "Return to One Whose Words Happen to Rhyme",
+  "Title": "Return to One Whose Words Happen to Rhyme",
+  "Description": "Return to One Whose Words Happen to Rhyme<BR><BR>One Whose Words Happen to Rhyme wants the restless spirits of the Valley of the Dead put to rest.<BR><BR><font color=\"#909090\">Kill 5 Contemplating Spirits</font><BR><font color=\"#909090\">Kill 5 Unrepentant Spirits</font><BR><font color=\"#909090\">Kill the Spirit of Disruption</font><BR><font color=\"#FFFFFF\">Return to One Whose Words Happen to Rhyme</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 900,
+    "Y": 0,
+    "Z": 180
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SPI_R_HUNT@@",
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_NUC_ARGEF@@",
+  "Name": "Search for Nuclei",
+  "Title": "Kill 5 Somphos Argef",
+  "Description": "Kill 5 Somphos Argef<BR><BR>One Whose Words Happen to Rhyme sent you after the Somphos around 1730x890. Each kind leaves a Nucleus behind; One Who Asks The Unasked wants all three.<BR><BR><font color=\"#FFFFFF\">Kill 5 Somphos Argef</font><BR><font color=\"#006699\">Kill 5 Somphos Argeele</font><BR><font color=\"#006699\">Kill the Somphos Sorlivet</font><BR><font color=\"#006699\">Bring the three Nuclei to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_SPI_MOB_SOMPHOS_ARGEF@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1730,
+    "Y": 0,
+    "Z": 890
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_NUC_ARGEELE@@",
+  "Reward": {
+   "Hash": "@@Q_SPI_R_NUC_ARGEF@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_NUC_ARGEELE@@",
+  "Name": "Search for Nuclei",
+  "Title": "Kill 5 Somphos Argeele",
+  "Description": "Kill 5 Somphos Argeele<BR><BR>One Whose Words Happen to Rhyme sent you after the Somphos around 1730x890. Each kind leaves a Nucleus behind; One Who Asks The Unasked wants all three.<BR><BR><font color=\"#909090\">Kill 5 Somphos Argef</font><BR><font color=\"#FFFFFF\">Kill 5 Somphos Argeele</font><BR><font color=\"#006699\">Kill the Somphos Sorlivet</font><BR><font color=\"#006699\">Bring the three Nuclei to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_SPI_MOB_SOMPHOS_ARGEELE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1730,
+    "Y": 0,
+    "Z": 890
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_NUC_SORLIVET@@",
+  "Reward": {
+   "Hash": "@@Q_SPI_R_NUC_ARGEELE@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_NUC_SORLIVET@@",
+  "Name": "Search for Nuclei",
+  "Title": "Kill the Somphos Sorlivet",
+  "Description": "Kill the Somphos Sorlivet<BR><BR>One Whose Words Happen to Rhyme sent you after the Somphos around 1730x890. Each kind leaves a Nucleus behind; One Who Asks The Unasked wants all three.<BR><BR><font color=\"#909090\">Kill 5 Somphos Argef</font><BR><font color=\"#909090\">Kill 5 Somphos Argeele</font><BR><font color=\"#FFFFFF\">Kill the Somphos Sorlivet</font><BR><font color=\"#006699\">Bring the three Nuclei to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_MOB_SOMPHOS_SORLIVET@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1730,
+    "Y": 0,
+    "Z": 890
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_NUC_DELIVER@@",
+  "Reward": {
+   "Hash": "@@Q_SPI_R_NUC_SORLIVET@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_NUC_DELIVER@@",
+  "Name": "Search for Nuclei",
+  "Title": "Bring the three Nuclei to One Who Asks The Unasked",
+  "Description": "Bring the three Nuclei to One Who Asks The Unasked<BR><BR>One Whose Words Happen to Rhyme sent you after the Somphos around 1730x890. Each kind leaves a Nucleus behind; One Who Asks The Unasked wants all three.<BR><BR><font color=\"#909090\">Kill 5 Somphos Argef</font><BR><font color=\"#909090\">Kill 5 Somphos Argeele</font><BR><font color=\"#909090\">Kill the Somphos Sorlivet</font><BR><font color=\"#FFFFFF\">Bring the three Nuclei to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_NUCLEUS_ARGEF@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1190,
+    "Y": 0,
+    "Z": 755
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_TALE@@",
+  "Name": "Lost Stories",
+  "Title": "Bring The Tale Of The Stubborn Yuttos to One Who Asks The Unasked",
+  "Description": "Bring The Tale Of The Stubborn Yuttos to One Who Asks The Unasked<BR><BR>One Who Asks The Unasked has lost a story. Anansi Gopher, around 855x722, collects Yutto stories; ask him about them.<BR><BR><font color=\"#FFFFFF\">Bring The Tale Of The Stubborn Yuttos to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_TALE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 855,
+    "Y": 0,
+    "Z": 722
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_ESSENCE@@",
+  "Name": "Capture the Essence",
+  "Title": "Bring two Essence Meshes and an Essence of Clear Thought to One Who Asks The Unasked",
+  "Description": "Bring two Essence Meshes and an Essence of Clear Thought to One Who Asks The Unasked<BR><BR>One Who Asks The Unasked wants the spirits' essences, from Burning Marshes around 1991x1111. The Meditating Spirits leave Essence of Insight and the Conflicted Spirits leave Essence of Primal Understanding. Combine five Essence of Insight into an Essence Mesh of Insight, and five Essence of Primal Understanding into an Essence Mesh of Primal Understanding. The Essence of Clear Thought comes from the Spirit of Coercion, around 2035x1185.<BR><BR><font color=\"#FFFFFF\">Bring the two meshes and the Essence of Clear Thought to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_MESH_INSIGHT@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1991,
+    "Y": 0,
+    "Z": 1111
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SPI_R_ESSENCE@@",
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_TOMBSTONE@@",
+  "Name": "Chasing Legends",
+  "Title": "Use the Blood Of The Innocent on the right tombstone",
+  "Description": "Use the Blood Of The Innocent on the right tombstone<BR><BR>One Who Asks The Unasked gave you the Blood Of The Innocent. Only one of the tombstones near 2330x1390 is the right one: its last line reads \"Et irae absorbeat eas tartarus.\" Pour the blood there and face what rises.<BR><BR><font color=\"#FFFFFF\">Use the Blood Of The Innocent on the right tombstone</font><BR><font color=\"#006699\">Kill the Spirit of Malice</font><BR><font color=\"#006699\">Return to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_SPI_ITEM_BLOOD@@",
+   "WorldItem": "@@Q_SPI_WORLD_TOMBSTONE@@"
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2330,
+    "Y": 0,
+    "Z": 1390
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_MALICE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_MALICE@@",
+  "Name": "Chasing Legends",
+  "Title": "Kill the Spirit of Malice",
+  "Description": "Kill the Spirit of Malice<BR><BR>One Who Asks The Unasked gave you the Blood Of The Innocent. Only one of the tombstones near 2330x1390 is the right one: its last line reads \"Et irae absorbeat eas tartarus.\" Pour the blood there and face what rises.<BR><BR><font color=\"#909090\">Use the Blood Of The Innocent on the right tombstone</font><BR><font color=\"#FFFFFF\">Kill the Spirit of Malice</font><BR><font color=\"#006699\">Return to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_MOB_SPIRIT_OF_MALICE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2330,
+    "Y": 0,
+    "Z": 1390
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_MALICE_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_MALICE_RETURN@@",
+  "Name": "Return to One Who Asks The Unasked",
+  "Title": "Return to One Who Asks The Unasked",
+  "Description": "Return to One Who Asks The Unasked<BR><BR>One Who Asks The Unasked gave you the Blood Of The Innocent. Only one of the tombstones near 2330x1390 is the right one: its last line reads \"Et irae absorbeat eas tartarus.\" Pour the blood there and face what rises.<BR><BR><font color=\"#909090\">Use the Blood Of The Innocent on the right tombstone</font><BR><font color=\"#909090\">Kill the Spirit of Malice</font><BR><font color=\"#FFFFFF\">Return to One Who Asks The Unasked</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1190,
+    "Y": 0,
+    "Z": 755
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_PERCEPTION@@",
+  "Name": "Joining the Hunt",
+  "Title": "Bring an Essence of Perception to One Who Asks The Unasked",
+  "Description": "Bring an Essence of Perception to One Who Asks The Unasked<BR><BR>The Relentless Spirits, around 1430x375 or 2230x2170, carry an Essence of Perception.<BR><BR><font color=\"#FFFFFF\">Bring an Essence of Perception to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_PERCEPTION@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1430,
+    "Y": 0,
+    "Z": 375
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_VIPER@@",
+  "Name": "Snake Eyes",
+  "Title": "Bring an Ashen Viper Eye to One Who Asks The Unasked",
+  "Description": "Bring an Ashen Viper Eye to One Who Asks The Unasked<BR><BR>The Ashen Vipers, around 677x1470 or 3170x3260, have the eyes One Who Asks The Unasked wants.<BR><BR><font color=\"#FFFFFF\">Bring an Ashen Viper Eye to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_VIPER_EYE@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 677,
+    "Y": 0,
+    "Z": 1470
+   }
+  ],
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_IRA@@",
+  "Name": "Killing the Messenger",
+  "Title": "Talk to Ira Atlin",
+  "Description": "Talk to Ira Atlin<BR><BR>One Who Asks The Unasked wants to know what message the couriers carry. Ira Atlin, at Jobe Plaza, knows who can help. Eddie, in Stret West Bank, may sell you what you need if you ask him what he does.<BR><BR><font color=\"#FFFFFF\">Talk to Ira Atlin</font><BR><font color=\"#006699\">Get the Cryptovariable Deduction Algorithm and bring it to One Who Asks The Unasked</font><BR><font color=\"#006699\">Bring a Compact Message Datadisc to One Who Asks The Unasked</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_IRA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_ALGO@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_ALGO@@",
+  "Name": "Killing the Messenger",
+  "Title": "Bring the Cryptovariable Deduction Algorithm to One Who Asks The Unasked",
+  "Description": "Bring the Cryptovariable Deduction Algorithm to One Who Asks The Unasked<BR><BR>One Who Asks The Unasked wants to know what message the couriers carry. Ira Atlin, at Jobe Plaza, knows who can help. Eddie, in Stret West Bank, may sell you what you need if you ask him what he does.<BR><BR><font color=\"#909090\">Talk to Ira Atlin</font><BR><font color=\"#FFFFFF\">Get the Cryptovariable Deduction Algorithm and bring it to One Who Asks The Unasked</font><BR><font color=\"#006699\">Bring a Compact Message Datadisc to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_ALGORITHM@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 790,
+    "X": 1200,
+    "Y": 0,
+    "Z": 2820
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_DATADISC@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_DATADISC@@",
+  "Name": "Killing the Messenger",
+  "Title": "Bring a Compact Message Datadisc to One Who Asks The Unasked",
+  "Description": "Bring a Compact Message Datadisc to One Who Asks The Unasked<BR><BR>The algorithm can read what the Courier Lizards carry, around 1820x1170. Take one of their datadiscs.<BR><BR><font color=\"#909090\">Talk to Ira Atlin</font><BR><font color=\"#909090\">Get the Cryptovariable Deduction Algorithm and bring it to One Who Asks The Unasked</font><BR><font color=\"#FFFFFF\">Bring a Compact Message Datadisc to One Who Asks The Unasked</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_NPC_UNASKED@@",
+   "SpecItem": "@@Q_SPI_ITEM_DATADISC@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1820,
+    "Y": 0,
+    "Z": 1170
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_SPI_SHADES@@",
+  "Name": "Confronting the Scientist",
+  "Title": "Kill 3 Engineered Shades",
+  "Description": "Kill 3 Engineered Shades<BR><BR>One Who Asks The Unasked sent you to the scientist Victor Nonya at the Oasis, around 2140x1885. Tell him the Yutto knows what he is doing, then defeat him and his four shades.<BR><BR><font color=\"#FFFFFF\">Kill 3 Engineered Shades</font><BR><font color=\"#006699\">Kill the Advanced Shade Prototype</font><BR><font color=\"#006699\">Kill Victor Nonya</font><BR><font color=\"#006699\">Return to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_SPI_MOB_ENGINEERED_SHADE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2140,
+    "Y": 0,
+    "Z": 1885
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_PROTOTYPE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_PROTOTYPE@@",
+  "Name": "Confronting the Scientist",
+  "Title": "Kill the Advanced Shade Prototype",
+  "Description": "Kill the Advanced Shade Prototype<BR><BR>One Who Asks The Unasked sent you to the scientist Victor Nonya at the Oasis, around 2140x1885. Tell him the Yutto knows what he is doing, then defeat him and his four shades.<BR><BR><font color=\"#909090\">Kill 3 Engineered Shades</font><BR><font color=\"#FFFFFF\">Kill the Advanced Shade Prototype</font><BR><font color=\"#006699\">Kill Victor Nonya</font><BR><font color=\"#006699\">Return to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_MOB_SHADE_PROTOTYPE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2140,
+    "Y": 0,
+    "Z": 1885
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_VICTOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_VICTOR@@",
+  "Name": "Confronting the Scientist",
+  "Title": "Kill Victor Nonya",
+  "Description": "Kill Victor Nonya<BR><BR>One Who Asks The Unasked sent you to the scientist Victor Nonya at the Oasis, around 2140x1885. Tell him the Yutto knows what he is doing, then defeat him and his four shades.<BR><BR><font color=\"#909090\">Kill 3 Engineered Shades</font><BR><font color=\"#909090\">Kill the Advanced Shade Prototype</font><BR><font color=\"#FFFFFF\">Kill Victor Nonya</font><BR><font color=\"#006699\">Return to One Who Asks The Unasked</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SPI_MOB_VICTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 2140,
+    "Y": 0,
+    "Z": 1885
+   }
+  ],
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_SPI_FINAL_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_SPI_FINAL_RETURN@@",
+  "Name": "Return to One Who Asks The Unasked",
+  "Title": "Return to One Who Asks The Unasked",
+  "Description": "Return to One Who Asks The Unasked<BR><BR>One Who Asks The Unasked sent you to the scientist Victor Nonya at the Oasis, around 2140x1885. Tell him the Yutto knows what he is doing, then defeat him and his four shades.<BR><BR><font color=\"#909090\">Kill 3 Engineered Shades</font><BR><font color=\"#909090\">Kill the Advanced Shade Prototype</font><BR><font color=\"#909090\">Kill Victor Nonya</font><BR><font color=\"#FFFFFF\">Return to One Who Asks The Unasked</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 4605,
+    "X": 1190,
+    "Y": 0,
+    "Z": 755
+   }
+  ],
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SPI_R_FINAL@@",
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ }
+]

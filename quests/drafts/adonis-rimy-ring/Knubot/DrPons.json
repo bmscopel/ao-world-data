@@ -1,0 +1,82 @@
+{
+ "Npcs": [
+  "@@Q_RIM_NPC_DR_PONS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_RIM_PONS@@"
+   ],
+   "Say": "instructions"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RIM_FLEISCH@@"
+   ],
+   "Say": "after"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "Ergo sent you these instructions.",
+   "If": [
+    "HasQuest @@Q_RIM_PONS@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Dr. Pons peers at you through cracked goggles.{/emote} Is the thing outside gone? Good. Now leave me alone."
+  },
+  "instructions": {
+   "Text": "Instructions? From Ergo? Let me see them.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Hand them over.",
+    "{opentrade}"
+   ]
+  },
+  "device": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_INSTRUCTIONS@@ 1}",
+    "{completequest @@Q_RIM_PONS@@}",
+    "{emote}He reads, mutters, and builds something from the junk on his bench.{/emote}",
+    "{delay 2}A calibration device. It is useless until Fleischmann calibrates it. He is in the north-east corner. He will want metal dust."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Not now. Come back when you can carry what I give you."
+  },
+  "after": {
+   "Text": "Fleischmann. North-east corner. Go."
+  },
+  "refused": {
+   "Text": "That is not from Ergo."
+  }
+ },
+ "Trades": {
+  "instructions": {
+   "If": [
+    "HasQuest @@Q_RIM_PONS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_INSTRUCTIONS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "device"
+  }
+ },
+ "TradeRefused": "refused"
+}

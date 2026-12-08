@@ -1,0 +1,15 @@
+{
+ "@@Q_HB_R_ADVANCED@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Hash": "@@Q_HB_ITEM_ADVANCED_UPGRADE@@",
+      "Name": "advanced weapon upgrade (id not known)",
+      "Ql": 180
+     }
+    ]
+   }
+  ]
+ }
+}

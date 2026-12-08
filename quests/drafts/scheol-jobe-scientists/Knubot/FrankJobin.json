@@ -1,0 +1,294 @@
+{
+ "Npcs": [
+  "@@NPC_IND_FRANK_JOBIN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_CRYSTAL@@"
+   ],
+   "Say": "crystal"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_FRANK_RET@@"
+   ],
+   "Say": "frank_ret"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_THIEF_RET@@"
+   ],
+   "Say": "parts"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_VOID_IMMATURE@@,@@Q_JS_VOID_ADOLESCENT@@"
+   ],
+   "Say": "busy2"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_DEVICE@@"
+   ],
+   "Say": "busy3"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_THIEF@@"
+   ],
+   "Say": "busy14"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_NUCLEUS@@ done",
+    "!quest @@Q_JS_THIEF@@ done",
+    "!HasQuest @@Q_JS_THIEF@@"
+   ],
+   "Say": "thief"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_OLD_BONES@@ done",
+    "!quest @@Q_JS_CRYSTAL@@ done",
+    "!HasQuest @@Q_JS_CRYSTAL@@"
+   ],
+   "Say": "crystal_offer"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_THIEF_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_crystal": {
+   "Text": "Here is the crystal.",
+   "If": [
+    "HasQuest @@Q_JS_CRYSTAL@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_parts": {
+   "Text": "Your three stolen parts.",
+   "If": [
+    "HasQuest @@Q_JS_THIEF_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_thief": {
+   "Text": "I'll get them back.",
+   "If": [
+    "!quest @@Q_JS_THIEF@@ done",
+    "!HasQuest @@Q_JS_THIEF@@"
+   ],
+   "Goto": "thief_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "accept_crystal_offer": {
+   "Text": "I'll bring one.",
+   "If": [
+    "!quest @@Q_JS_CRYSTAL@@ done",
+    "!HasQuest @@Q_JS_CRYSTAL@@"
+   ],
+   "Goto": "crystal_offer_given"
+  },
+  "lost_igneous": {
+   "Text": "I lost the Igneous Rock Machine Component.",
+   "If": [
+    "HasQuest @@Q_JS_THIEF_RET@@",
+    "!has @@Q_JS_ITEM_IGNEOUS@@"
+   ],
+   "Goto": "reissue_igneous"
+  },
+  "lost_fuse": {
+   "Text": "I lost the Advanced Alloy Fuse.",
+   "If": [
+    "HasQuest @@Q_JS_THIEF_RET@@",
+    "!has @@Q_JS_ITEM_FUSE@@"
+   ],
+   "Goto": "reissue_fuse"
+  },
+  "lost_circuitry": {
+   "Text": "I lost the Crystallized Notum Circuitry.",
+   "If": [
+    "HasQuest @@Q_JS_THIEF_RET@@",
+    "!has @@Q_JS_ITEM_CIRCUITRY@@"
+   ],
+   "Goto": "reissue_circuitry"
+  }
+ },
+ "Lines": {
+  "crystal": {
+   "Text": "Got a Crystal Filled by the Source?",
+   "Replies": [
+    "give_crystal"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "crystal_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_CRYSTAL_SOURCE@@ 1}",
+    "{completequest @@Q_JS_CRYSTAL@@}",
+    "{emote}Frank slots the crystal into a rig and hands you two others.{/emote}",
+    "{delay 2}Prepared crystals. Western Incarnator first, the immature one. Then the eastern. Kill what comes out."
+   ],
+   "Fail": "take_failed"
+  },
+  "frank_ret": {
+   "Text": [
+    "{completequest @@Q_JS_FRANK_RET@@}",
+    "Both of them? Then the crystals work.",
+    "{delay 2}Here. And take this device to Dr. Hestiya, in the Malah camp. I can't make sense of it."
+   ]
+  },
+  "parts": {
+   "Text": "You found my parts?",
+   "Replies": [
+    "give_parts",
+    "lost_igneous",
+    "lost_fuse",
+    "lost_circuitry"
+   ]
+  },
+  "parts_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_IGNEOUS@@ 1}",
+    "{take @@Q_JS_ITEM_FUSE@@ 1}",
+    "{take @@Q_JS_ITEM_CIRCUITRY@@ 1}",
+    "{completequest @@Q_JS_THIEF_RET@@}",
+    "All three. Wear this, you earned it."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy2": {
+   "Text": "Western Incarnator, then eastern. Kill both Voidlings."
+  },
+  "busy3": {
+   "Text": "The device goes to Dr. Hestiya, in the Malah camp."
+  },
+  "busy14": {
+   "Text": "The Thieving Spirits hang around Ergo's cave."
+  },
+  "thief": {
+   "Text": "Thieving Spirits near Ergo's cave took three of my parts. Get them back?",
+   "Replies": [
+    "accept_thief",
+    "decline"
+   ]
+  },
+  "thief_given": {
+   "Text": [
+    "{givequest @@Q_JS_THIEF@@}",
+    "Kill them until they give the parts up."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "crystal_offer": {
+   "Text": [
+    "Jones sent you? Good.",
+    "{delay 1}I need a Crystal Filled by the Source. Any quality."
+   ],
+   "Replies": [
+    "accept_crystal_offer",
+    "decline"
+   ]
+  },
+  "crystal_offer_given": {
+   "Text": [
+    "{givequest @@Q_JS_CRYSTAL@@}",
+    "Bring it here."
+   ]
+  },
+  "all_done": {
+   "Text": "Machines are running again. Thanks to you."
+  },
+  "fallback": {
+   "Text": "Jobe property. Mind the cables."
+  },
+  "take_failed": {
+   "Text": "{emote}Frank Jobin does not take it.{/emote}Not like that. Keep it in your pack, not in your hands, and try again."
+  },
+  "reissue_igneous": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_IGNEOUS@@ 1}",
+    "{emote}Frank Jobin finds you another Igneous Rock Machine Component.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_fuse": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_FUSE@@ 1}",
+    "{emote}Frank Jobin finds you another Advanced Alloy Fuse.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_circuitry": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_CIRCUITRY@@ 1}",
+    "{emote}Frank Jobin finds you another Crystallized Notum Circuitry.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Make some room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "crystal": {
+   "If": [
+    "HasQuest @@Q_JS_CRYSTAL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_CRYSTAL_SOURCE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "crystal_done"
+  },
+  "parts": {
+   "If": [
+    "HasQuest @@Q_JS_THIEF_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_IGNEOUS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_JS_ITEM_FUSE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_JS_ITEM_CIRCUITRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "parts_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

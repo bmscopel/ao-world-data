@@ -1,0 +1,184 @@
+[
+ {
+  "Hash": "@@Q_RIM_PONS@@",
+  "Name": "Rimy Ring: Dr. Pons",
+  "Title": "Take the instructions to Dr. Pons",
+  "Description": "Take the instructions to Dr. Pons<BR><BR>Ergo gave you Instructions for Dr. Pons. Dr. Pons hides in the Sprawling Hives (Adonis Abyss 2461 x 1740); kill the Lollygagger and he and Dr. Fleischmann come out.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RIM_NPC_DR_PONS@@",
+   "SpecItem": "@@Q_RIM_ITEM_INSTRUCTIONS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_RIM_FLEISCH@@",
+  "Reward": {
+   "Hash": "@@Q_RIM_R_DEVICE@@"
+  },
+  "StartItems": [
+   {
+    "Id": 238945,
+    "Name": "Instructions for Dr. Pons",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_RIM_FLEISCH@@",
+  "Name": "Rimy Ring: Dr. Fleischmann",
+  "Title": "Bring Dr. Fleischmann the device and metal dust",
+  "Description": "Bring Dr. Fleischmann the device and metal dust<BR><BR>Dr. Fleischmann, in the Sprawling Hives, calibrates the Palladium Alloy Calibration Device if you bring it with 3 Assorted Metal Dust from the Dust Golems.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RIM_NPC_DR_FLEISCHMANN@@",
+   "SpecItem": "@@Q_RIM_ITEM_DUST@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RIM_R_TRACE@@"
+  }
+ },
+ {
+  "Hash": "@@Q_RIM_PARTS@@",
+  "Name": "Rimy Ring: the parts",
+  "Title": "Bring Ergo the parts",
+  "Description": "Bring Ergo the parts<BR><BR>Ergo, underwater in the Adonis Abyss (1897 x 3811), wants 2 Palladium Filament (Eremites, Peristaltic Aversions and Abominations), 2 Deuterium Collectors (Balanoid Bileswarms), a Sunburst CF Electrolyte Base (The Platform, under the ARK platform) and the Calibrated Palladium Alloy Trace Base from Dr. Fleischmann.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RIM_NPC_ERGO@@",
+   "SpecItem": "@@Q_RIM_ITEM_TRACE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RIM_R_MARK@@"
+  }
+ },
+ {
+  "Hash": "@@Q_RIM_TRIAL@@",
+  "Name": "Rimy Ring: the Watcher of Adonis",
+  "Title": "Defeat the Watcher of Adonis",
+  "Description": "Defeat the Watcher of Adonis<BR><BR>Enter the trial just north of Ergo and defeat the Watcher of Adonis. Curse the Watcher helps. Copy the mission key for your team; the trial is timed.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RIM_MOB_WATCHER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slTrialAdonis",
+   "Quality": 150,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_RIM_BOSS@@",
+  "Name": "Rimy Ring: a chunk of smoking rock",
+  "Title": "Take a chunk of smoking rock",
+  "Description": "Take a chunk of smoking rock<BR><BR>Defeat the Watcher of Adonis in the trial. It breaks into chunks of smoking rock, one for each of your team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RIM_MOB_WATCHER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RIM_R_CHUNKS@@"
+  }
+ },
+ {
+  "Hash": "@@Q_RIM_RING@@",
+  "Name": "Rimy Ring",
+  "Title": "Bring the chunk, the mark and your Achromic Ring to Ergo",
+  "Description": "Bring the chunk, the mark and your Achromic Ring to Ergo<BR><BR>Give Ergo your chunk of smoking rock, the Mark of the Watcher and your Achromic Ring. Take the ring off first.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RIM_NPC_ERGO@@",
+   "SpecItem": "@@Q_RIM_ITEM_CHUNK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RIM_R_RING@@",
+   "Credits": 0,
+   "Xp": 300000
+  }
+ },
+ {
+  "Hash": "@@Q_RIM_SKIP@@",
+  "Name": "Rimy Ring: passage",
+  "Title": "Ergo lets you pass",
+  "Description": "Ergo lets you pass<BR><BR>You are strong enough to pass. Ergo took your Achromic Ring and gave you a Rimy Ring and Hyper-Radiation Protection Skin and Glasses.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RIM_R_SKIP@@"
+  }
+ }
+]

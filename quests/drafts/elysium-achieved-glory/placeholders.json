@@ -1,0 +1,82 @@
+{
+ "@@Q_AG_MOSS@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_SWAMP_SPINETOOTH@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_SWAMP_KOLAANA@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_SWAMP_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_HORN_BRUNEE@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_HORN_GULEE@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_HORN_GRAINEE@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_HORN_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_REWARD_SWAMP@@": {
+  "kind": "reward",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_NPC_ACHIEVED_GLORY@@": {
+  "kind": "npc",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_NPC_LOVED_BY_SUN@@": {
+  "kind": "npc",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_MOB_BONY_SPINETOOTH@@": {
+  "kind": "mob",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_MOB_KOLAANA_BEHN@@": {
+  "kind": "mob",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_MOB_SOMPHOS_BRUNEE@@": {
+  "kind": "mob",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_MOB_SOMPHOS_GULEE@@": {
+  "kind": "mob",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_MOB_SOMPHOS_GRAINEE@@": {
+  "kind": "mob",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_ITEM_MOSS@@": {
+  "kind": "item",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_ITEM_CLAW@@": {
+  "kind": "item",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_ITEM_FUR@@": {
+  "kind": "item",
+  "quest": "elysium-achieved-glory"
+ },
+ "@@Q_AG_ITEM_HORN@@": {
+  "kind": "item",
+  "quest": "elysium-achieved-glory"
+ }
+}

@@ -1,0 +1,31 @@
+[
+ {
+  "Hash": "@@Q_COL_RUN@@",
+  "Name": "The Collector",
+  "Title": "Enter The Collector's vault",
+  "Description": "Enter The Collector's vault<BR><BR>The right altar beside the Pandemonium portal opened a way into The Collector's vault. Copy the key for your team. The Collected Essence waits first; the rest of the vault wakes behind it.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_COL_MOB_ESSENCE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slPandeCollector",
+   "Quality": 220,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ }
+]

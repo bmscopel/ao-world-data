@@ -1,0 +1,242 @@
+{
+ "@@Q_JR_R_ADV@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165479,
+      "Name": "Ring of the Falcon Talon",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_AGE@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165478,
+      "Name": "Ringlet of Black Panther Whiskers",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_BUR@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165480,
+      "Name": "Band of Snake Skin",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_DOC@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165482,
+      "Name": "Ring of the Dolphin Spine",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_ENF@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165481,
+      "Name": "Band of the Bear Claw",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_ENG@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165477,
+      "Name": "Ring of Crawling Ants",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_FIX@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165485,
+      "Name": "Curl of Weasel Whiskers",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_MAR@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165475,
+      "Name": "Ring of the Monkey Tail",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_MET@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165486,
+      "Name": "Band of the Frog Tongue",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_NAN@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165483,
+      "Name": "Band of Beeswax",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_SOL@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165476,
+      "Name": "Band of Dog Molars",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_JR_R_TRA@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 165484,
+      "Name": "Ring of Magpie Tail Feathers",
+      "Ql": 200
+     }
+    ]
+   }
+  ]
+ }
+}

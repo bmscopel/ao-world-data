@@ -1,0 +1,31 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_ROGNE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_RUNNER_TALK@@"
+   ],
+   "Say": "stop"
+  },
+  {
+   "Say": "run"
+  }
+ ],
+ "Lines": {
+  "stop": {
+   "Text": [
+    "{completequest @@Q_LAR_RUNNER_TALK@@}",
+    "{emote}He stops, out of breath.{/emote}Sheri? Fine. Take this. It is all in there. Now let me run."
+   ],
+   "Fail": "fail"
+  },
+  "run": {
+   "Text": "Can't stop! Can't stop!"
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

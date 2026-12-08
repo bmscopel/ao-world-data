@@ -1,0 +1,34 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-relay-drone",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 300000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_FLAME_DRONE@@",
+      "Offset": [
+       0,
+       0,
+       5
+      ],
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_NPC_RELAY_2@@"
+  },
+  {
+   "Hash": "@@Q_DB_NPC_RELAY_4@@"
+  }
+ ]
+}

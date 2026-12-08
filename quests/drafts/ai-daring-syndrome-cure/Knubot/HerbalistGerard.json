@@ -1,0 +1,248 @@
+{
+ "Npcs": [
+  "@@Q_DSYN_NPC_GERARD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DSYN_RETURN@@"
+   ],
+   "Say": "pay_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DSYN_HERBS@@"
+   ],
+   "Say": "herbs_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DSYN_TOXIN@@"
+   ],
+   "Say": "toxin_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_PAD_EXTRACT@@"
+   ],
+   "Say": "extract_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_DSYN_TOXIN@@ done",
+    "!quest @@Q_DSYN_RETURN@@ done"
+   ],
+   "Say": "antidote_pending"
+  },
+  {
+   "If": [
+    "quest @@Q_DSYN_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_antidote": {
+   "Text": "Do you know anything about an antidote for the Daring Syndrome?",
+   "If": [
+    "!HasQuest @@Q_DSYN_TOXIN@@",
+    "!quest @@Q_DSYN_TOXIN@@ done"
+   ],
+   "Goto": "antidote_info"
+  },
+  "help": {
+   "Text": "Can you help me?",
+   "If": [
+    "!HasQuest @@Q_DSYN_TOXIN@@",
+    "!quest @@Q_DSYN_TOXIN@@ done"
+   ],
+   "Goto": "toxin_given"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  },
+  "herbs_retry": {
+   "Text": "The herbs slipped away from me. Can I try again?",
+   "If": [
+    "quest @@Q_DSYN_TOXIN@@ done",
+    "!HasAnyQuest @@Q_DSYN_HERBS@@,@@Q_DSYN_RETURN@@",
+    "!quest @@Q_DSYN_RETURN@@ done",
+    "!has @@Q_DSYN_ITEM_HERBS@@"
+   ],
+   "Goto": "herbs_again"
+  },
+  "pay_retry": {
+   "Text": "I have the herbs. Can you still make the antidote?",
+   "If": [
+    "quest @@Q_DSYN_TOXIN@@ done",
+    "!HasAnyQuest @@Q_DSYN_HERBS@@,@@Q_DSYN_RETURN@@",
+    "!quest @@Q_DSYN_RETURN@@ done",
+    "has @@Q_DSYN_ITEM_HERBS@@"
+   ],
+   "Goto": "pay_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The herbalist sorts dried leaves into little piles.{/emote}",
+    "{delay 1}Careful where you step. Half of what grows out here can cure you, the other half can kill you."
+   ],
+   "Replies": [
+    "ask_antidote",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "The desert isn't going anywhere, and neither am I."
+  },
+  "antidote_info": {
+   "Text": [
+    "The Daring Syndrome? Nasty business, that alien sickness.",
+    "{delay 2}I could try to brew something, but I'd have to know the toxin first."
+   ],
+   "Replies": [
+    "help",
+    "decline"
+   ]
+  },
+  "toxin_given": {
+   "Text": [
+    "{givequest @@Q_DSYN_TOXIN@@}",
+    "Bring me a sample of the toxin. The aliens carry it; the ones that come down on the cities drop it now and then.",
+    "{delay 2}Hand it to me when you have it, and I'll see what it's made of."
+   ]
+  },
+  "toxin_expected": {
+   "Text": [
+    "Did you find a sample?",
+    "{opentrade}"
+   ]
+  },
+  "toxin_taken": {
+   "Text": [
+    "{take @@Q_DSYN_ITEM_TOXIN@@ 1}",
+    "{completequest @@Q_DSYN_TOXIN@@}",
+    "{emote}Gerard holds the vial to the light and sniffs it.{/emote}",
+    "{delay 2}I have most of what I need. The antidote will cost you 40,000 credits for the rarer parts, and I'm missing Restorative Herbs. The Rhinomen in the camp over there carry them. Be quick, the herbs don't keep."
+   ],
+   "Fail": "take_failed"
+  },
+  "herbs_busy": {
+   "Text": "Restorative Herbs, from the Rhinomen in the camp next door. Don't dawdle."
+  },
+  "pay_expected": {
+   "Text": [
+    "The herbs and 40,000 credits, and the antidote is yours.",
+    "{opentrade}"
+   ]
+  },
+  "antidote_done": {
+   "Text": [
+    "{completequest @@Q_DSYN_RETURN@@}",
+    "{emote}Gerard grinds the herbs into the mixture and fills five stims.{/emote}",
+    "{delay 2}Here. Most people get well after one dose. Keep the rest for your friends."
+   ],
+   "Fail": "pay_failed"
+  },
+  "pay_failed": {
+   "Text": "Something went wrong with the mixture. Talk to me again."
+  },
+  "antidote_pending": {
+   "Text": "You were helping me with that antidote. How is it going?",
+   "Replies": [
+    "herbs_retry",
+    "pay_retry",
+    "decline"
+   ]
+  },
+  "herbs_again": {
+   "Text": [
+    "{givequest @@Q_DSYN_HERBS@@}",
+    "Back to the Rhinomen, then. Ten hours, no more."
+   ]
+  },
+  "pay_again": {
+   "Text": [
+    "{givequest @@Q_DSYN_RETURN@@}",
+    "Good. The herbs and 40,000 credits, then."
+   ]
+  },
+  "all_done": {
+   "Text": "Feeling better? Good. Mind the aliens."
+  },
+  "extract_expected": {
+   "Text": [
+    "Divenchy sent you for Extract of Bodum-Minor? 1,000 credits and I'll fill a jar for you.",
+    "{delay 1}Bring your own Antiseptic Jar and it's only 100.",
+    "{opentrade}"
+   ]
+  },
+  "extract_sold": {
+   "Text": [
+    "{completequest @@Q_BFQ_PAD_EXTRACT@@}",
+    "{emote}Gerard fills the jar from a dark bottle.{/emote}Hurry back to Divenchy. It goes off quickly."
+   ],
+   "Fail": "pay_failed"
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "refused": {
+   "Text": "That's not what I need."
+  }
+ },
+ "Trades": {
+  "toxin": {
+   "If": [
+    "HasQuest @@Q_DSYN_TOXIN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DSYN_ITEM_TOXIN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "toxin_taken"
+  },
+  "antidote": {
+   "If": [
+    "HasQuest @@Q_DSYN_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DSYN_ITEM_HERBS@@",
+     "Count": 1
+    }
+   ],
+   "Credits": 40000,
+   "Goto": "antidote_done"
+  },
+  "extract_buy": {
+   "If": [
+    "HasQuest @@Q_BFQ_PAD_EXTRACT@@"
+   ],
+   "Credits": 1000,
+   "Goto": "extract_sold"
+  },
+  "extract_jar": {
+   "If": [
+    "HasQuest @@Q_BFQ_PAD_EXTRACT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DSYN_ITEM_ANTISEPTIC_JAR@@",
+     "Count": 1
+    }
+   ],
+   "Credits": 100,
+   "Goto": "extract_sold"
+  }
+ },
+ "TradeRefused": "refused"
+}

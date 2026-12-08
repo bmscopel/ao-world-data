@@ -1,0 +1,409 @@
+{
+ "Npc": "Awakened Xan",
+ "Nodes": {
+  "n0": "The Xan being stiffens in your presence.\n\nWho are you?\n\nHer voice, accusing.\n\nHow did you get here?",
+  "n1": "Why would they...\n\nThe spirits all turn towards the awakened Xan, and they start to sing. She looks at them and begins to speak.\n\nI was there to witness the beginning.\n\nI belonged to the skeptical, at least at first. If we truthfully believed or not in the end I no longer can tell, but as it is with fear it... It makes a believer out of you.\nThere were eight of us...\n\nShe stops here.",
+  "n2": "We didn't believe there were consequences for mastering the source. We didn't want to believe.",
+  "n3": "There were eight of us back then, led by the great manipulator.\nHer ancient face hardens, like it would've been cut out from a rock.\nWe were proved wrong. Our actions led to what you know as the cataclysm. \nThe world we knew collapsed and we stood barefoot at the edge of a new world.",
+  "n4": "You have to understand, this wasn't the planet you now know. It was merely a lifeless grain of a world and it was completely alien to us. The source was not what we knew it to be. We had to struggle just to remain alive.\nWith the new conditions, we noticed a change in ourselves.\n\nShe stops here.\n\nI didn't see it back then, but this change started even before the collapse. We had grown more arrogant, and with arrogant came ignorance.\n\nIn this new world, we quickly became more and more impatient. Life without the source was a mortal life. A mortal life was nothing.\nEspecially not here, on this scarred planet.",
+  "n5": "The tower, it's built from Xan technology. We were obsessed about returning to our world. Our engineers built machinery to reconnect with our dimension, only to discover we only half succeeded. An endless chasm opened up, tore the ground apart and caused the death of most Xan.\n\nAs the eight elders, we decided to leave this world until it healed itself.\nSo to protect the historic knowledge we preserved, we built this sacred hall, and in this hall we induced an artificial sleep.\n\nShe stops here.\n\nBut we were awoken.\n\nShe hesitates.\n\nI was awoken by the great manipulator. Most of us were by then already gone. As the full intention of the plan was revealed to me, I understood why.\n\nHer aura glows stronger in a deep red tone.",
+  "n6": "The plan, as I knew it, was to wait for the world to heal. Then slowly rebuild the Xan community with the little creative capacity we had left.\n\nShe lets out what sounds like a sigh.\n\nWe were mislead, or perhaps blinded by despair.\nWhen I awoke, the great manipulator demanded me to help in his struggle to regain power over the source. \nTo do this he would sacrifice the world, as it no longer was his world to lose.\n\nAt his side, walks another awakened.\n\nA sound like a snort lets out of her throat.\n\nA disciple, crazed, corrupted. Ridden by madness he wants to bring forth a second cataclysm to accomplish the final collapse. The end of days.",
+  "n7": "I can't risk the consequences. Being what we are means we cannot start a process of war. A conflict between forces of our magnitude would jeopardize everything. I would risk changing, physically alter my state of being, and I would risk corruption. Become like him.",
+  "n8": "The humans.\n\nShe shrugs slowly.\n\nI've seen your kind cause destruction wherever you turn.\n\nHer voice, full of loathing.\n\nAnd now you've sold yourselves to that... corrupted low life.",
+  "n9": "Don't try to deny it. I heard of that bomb you built.\nThough I can't for the life of me understand why, it's <i>your</i> destruction.",
+  "n10": "You... you mean you don't follow the corrupted?",
+  "n11": "The spirits once again starts their strange singing.\n\nI was wrong. Perhaps there is still hope."
+ },
+ "Edges": {
+  "n0": {
+   "I'm {name}. I was granted access by the spirits.": "n1"
+  },
+  "n1": {
+   "What did or didn't you believe in?": "n2"
+  },
+  "n2": {
+   "There are eight of you?": "n3"
+  },
+  "n3": {
+   "You mean Rubi-Ka?": "n4"
+  },
+  "n4": {
+   "Did you build that tower?": "n5"
+  },
+  "n5": {
+   "What plan?": "n6"
+  },
+  "n6": {
+   "Why don't you fight it?": "n7"
+  },
+  "n7": {
+   "Why are you hiding in here, from the humans?": "n8"
+  },
+  "n8": {
+   "What the hell are you talking about?": "n9"
+  },
+  "n9": {
+   "You're talking about the Dust Brigade? I'm not one of them!": "n10"
+  },
+  "n10": {
+   "I disabled the bomb and we killed the Dust Brigade Chief!": "n11"
+  }
+ },
+ "Starts": {
+  "n0": 4
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-215447",
+   "Time": "2026-12-08 01:01:14.023",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "The Xan being stiffens in your presence."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Her voice, accusing."
+    },
+    {
+     "Kind": 0,
+     "Text": "How did you get here?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I'm {name}. I was granted access by the spirits. || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm {name}. I was granted access by the spirits."
+    },
+    {
+     "Kind": 0,
+     "Text": "Why would they..."
+    },
+    {
+     "Kind": 0,
+     "Text": "The spirits all turn towards the awakened Xan, and they start to sing. She looks at them and begins to speak."
+    },
+    {
+     "Kind": 0,
+     "Text": "I was there to witness the beginning."
+    },
+    {
+     "Kind": 0,
+     "Text": "I belonged to the skeptical, at least at first. If we truthfully believed or not in the end I no longer can tell, but as it is with fear it... It makes a believer out of you.\nThere were eight of us..."
+    },
+    {
+     "Kind": 0,
+     "Text": "She stops here."
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-215447",
+   "Time": "2026-12-08 01:01:22.616",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "The Xan being stiffens in your presence."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Her voice, accusing."
+    },
+    {
+     "Kind": 0,
+     "Text": "How did you get here?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I'm {name}. I was granted access by the spirits. || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm {name}. I was granted access by the spirits."
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-215447",
+   "Time": "2026-12-08 01:01:36.117",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "The Xan being stiffens in your presence."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Her voice, accusing."
+    },
+    {
+     "Kind": 0,
+     "Text": "How did you get here?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I'm {name}. I was granted access by the spirits. || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm {name}. I was granted access by the spirits."
+    },
+    {
+     "Kind": 0,
+     "Text": "Why would they..."
+    },
+    {
+     "Kind": 0,
+     "Text": "The spirits all turn towards the awakened Xan, and they start to sing. She looks at them and begins to speak."
+    },
+    {
+     "Kind": 0,
+     "Text": "I was there to witness the beginning."
+    },
+    {
+     "Kind": 0,
+     "Text": "I belonged to the skeptical, at least at first. If we truthfully believed or not in the end I no longer can tell, but as it is with fear it... It makes a believer out of you.\nThere were eight of us..."
+    },
+    {
+     "Kind": 0,
+     "Text": "She stops here."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What did or didn't you believe in? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "What did or didn't you believe in?"
+    },
+    {
+     "Kind": 0,
+     "Text": "We didn't believe there were consequences for mastering the source. We didn't want to believe."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) There are eight of you? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "There are eight of you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "There were eight of us back then, led by the great manipulator.\nHer ancient face hardens, like it would've been cut out from a rock.\nWe were proved wrong. Our actions led to what you know as the cataclysm. \nThe world we knew collapsed and we stood barefoot at the edge of a new world."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) You mean Rubi-Ka? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "You mean Rubi-Ka?"
+    },
+    {
+     "Kind": 0,
+     "Text": "You have to understand, this wasn't the planet you now know. It was merely a lifeless grain of a world and it was completely alien to us. The source was not what we knew it to be. We had to struggle just to remain alive.\nWith the new conditions, we noticed a change in ourselves."
+    },
+    {
+     "Kind": 0,
+     "Text": "She stops here."
+    },
+    {
+     "Kind": 0,
+     "Text": "I didn't see it back then, but this change started even before the collapse. We had grown more arrogant, and with arrogant came ignorance.\n\nIn this new world, we quickly became more and more impatient. Life without the source was a mortal life. A mortal life was nothing.\nEspecially not here, on this scarred planet."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Did you build that tower? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Did you build that tower?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The tower, it's built from Xan technology. We were obsessed about returning to our world. Our engineers built machinery to reconnect with our dimension, only to discover we only half succeeded. An endless chasm opened up, tore the ground apart and caused the death of most Xan."
+    },
+    {
+     "Kind": 0,
+     "Text": "As the eight elders, we decided to leave this world until it healed itself.\nSo to protect the historic knowledge we preserved, we built this sacred hall, and in this hall we induced an artificial sleep."
+    },
+    {
+     "Kind": 0,
+     "Text": "She stops here."
+    },
+    {
+     "Kind": 0,
+     "Text": "But we were awoken."
+    },
+    {
+     "Kind": 0,
+     "Text": "She hesitates."
+    },
+    {
+     "Kind": 0,
+     "Text": "I was awoken by the great manipulator. Most of us were by then already gone. As the full intention of the plan was revealed to me, I understood why."
+    },
+    {
+     "Kind": 0,
+     "Text": "Her aura glows stronger in a deep red tone."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What plan? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "What plan?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The plan, as I knew it, was to wait for the world to heal. Then slowly rebuild the Xan community with the little creative capacity we had left."
+    },
+    {
+     "Kind": 0,
+     "Text": "She lets out what sounds like a sigh."
+    },
+    {
+     "Kind": 0,
+     "Text": "We were mislead, or perhaps blinded by despair.\nWhen I awoke, the great manipulator demanded me to help in his struggle to regain power over the source. \nTo do this he would sacrifice the world, as it no longer was his world to lose.\n\nAt his side, walks another awakened."
+    },
+    {
+     "Kind": 0,
+     "Text": "A sound like a snort lets out of her throat."
+    },
+    {
+     "Kind": 0,
+     "Text": "A disciple, crazed, corrupted. Ridden by madness he wants to bring forth a second cataclysm to accomplish the final collapse. The end of days."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Why don't you fight it? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Why don't you fight it?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I can't risk the consequences. Being what we are means we cannot start a process of war. A conflict between forces of our magnitude would jeopardize everything. I would risk changing, physically alter my state of being, and I would risk corruption. Become like him."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Why are you hiding in here, from the humans? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Why are you hiding in here, from the humans?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The humans."
+    },
+    {
+     "Kind": 0,
+     "Text": "She shrugs slowly."
+    },
+    {
+     "Kind": 0,
+     "Text": "I've seen your kind cause destruction wherever you turn."
+    },
+    {
+     "Kind": 0,
+     "Text": "Her voice, full of loathing."
+    },
+    {
+     "Kind": 0,
+     "Text": "And now you've sold yourselves to that... corrupted low life."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What the hell are you talking about? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "What the hell are you talking about?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Don't try to deny it. I heard of that bomb you built.\nThough I can't for the life of me understand why, it's <i>your</i> destruction."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) You're talking about the Dust Brigade? I'm not one of them! || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "You're talking about the Dust Brigade? I'm not one of them!"
+    },
+    {
+     "Kind": 0,
+     "Text": "You... you mean you don't follow the corrupted?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I disabled the bomb and we killed the Dust Brigade Chief! || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I disabled the bomb and we killed the Dust Brigade Chief!"
+    },
+    {
+     "Kind": 0,
+     "Text": "The spirits once again starts their strange singing."
+    },
+    {
+     "Kind": 0,
+     "Text": "I was wrong. Perhaps there is still hope."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:50:31.592",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "The Xan being stiffens in your presence."
+    },
+    {
+     "Kind": 0,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Her voice, accusing."
+    },
+    {
+     "Kind": 0,
+     "Text": "How did you get here?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Can I ask you to tell me again? || 2) Goodbye"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+[
+ {
+  "Hash": "@@Q_RKIR_PARTS@@",
+  "Name": "Insipid Ring Quest",
+  "Title": "Bring Ergo four parts from the Condemned Subway",
+  "Description": "Bring Ergo four parts from the Condemned Subway<BR><BR>Ergo, Rubi-Ka Guardian of Shadows, at the Yuttos Camp in the Wailing Wastes, will make you an Insipid Ring if you bring him four parts. The creatures of the Condemned Subway carry them:<BR><BR>- A Burnt Out Memory Chip<BR>- Circuit board<BR>- Copper Wire<BR>- Small Power Supply<BR><BR>Hand all four to Ergo at once.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_RKIR_NPC_ERGO_WW@@",
+   "SpecItem": "@@Q_RKIR_ITEM_POWER@@",
+   "WorldItem": null
+  },
+  "Waypoints": [
+   {
+    "Playfield": 551,
+    "X": 550,
+    "Y": 0,
+    "Z": 540
+   }
+  ],
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_RKIR_R_RING@@"
+  }
+ }
+]

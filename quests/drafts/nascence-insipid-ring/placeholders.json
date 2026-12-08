@@ -1,0 +1,114 @@
+{
+ "@@Q_SIR_CANISTER@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_MOLOKH@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_YOUNG@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_OIL@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_TRIAL@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_BOSS@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_RING@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_SKIP@@": {
+  "kind": "quest",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_R_OIL@@": {
+  "kind": "reward",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_R_MARK@@": {
+  "kind": "reward",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_R_CRYSTAL@@": {
+  "kind": "reward",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_R_RING@@": {
+  "kind": "reward",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_NPC_ERGO@@": {
+  "kind": "npc",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_NPC_DEEP_BREATH_NINE@@": {
+  "kind": "npc",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_NPC_LONG_STARE@@": {
+  "kind": "npc",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_MOB_EMBRYONIC@@": {
+  "kind": "mob",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_MOB_LARVAL@@": {
+  "kind": "mob",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_MOB_METAMORPHOSING@@": {
+  "kind": "mob",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_MOB_YOUNG@@": {
+  "kind": "mob",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_MOB_MENACE@@": {
+  "kind": "mob",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_ITEM_CANISTER@@": {
+  "kind": "item",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_ITEM_OIL@@": {
+  "kind": "item",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_ITEM_MARK@@": {
+  "kind": "item",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_ITEM_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_PF_MOLOKH@@": {
+  "kind": "other",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_ENTRANCE_MOLOKH@@": {
+  "kind": "other",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_PF_TRIAL@@": {
+  "kind": "other",
+  "quest": "nascence-insipid-ring"
+ },
+ "@@Q_SIR_ENTRANCE_TRIAL@@": {
+  "kind": "other",
+  "quest": "nascence-insipid-ring"
+ }
+}

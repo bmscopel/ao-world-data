@@ -1,0 +1,233 @@
+[
+ {
+  "Hash": "@@Q_OSA_CLOTH@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Show the cloth to the Weary Empath",
+  "Description": "Show the cloth to the Weary Empath<BR><BR>Sipius Ocra Nuir-Cama gave you a new piece of the Empath's cloth. Use a second Novictalized Notum Crystal with 'Weary Empath Min-Ji Liu' on an Incarnator, speak with her and show her the cloth.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_EMPATH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_FEED@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214877,
+    "Name": "Old piece of cloth sparkling with notum",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSA_FEED@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Feed six insignias to Acolyte Ocra Duna",
+  "Description": "Feed six insignias to Acolyte Ocra Duna<BR><BR>The Empath named Eric Miller. To reach him, collect 6 Insignias of Roch: they drop from the creatures at the Redeemed Temple and The Court, and rarely from Gluarashs in The Highlands. In the Unredeemed Temple (Scheol Upper 1713x380), second room of the right wing, kill Patriarch Prophet Dom Dal. Acolyte Ocra Duna appears. Give him the six insignias.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@Q_OSA_NPC_ACOLYTE@@",
+   "SpecItem": "@@Q_JS_ITEM_INSIGNIA_ROCH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_OMEGA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OSA_REFEED@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Feed six more insignias to Acolyte Ocra Duna",
+  "Description": "Feed six more insignias to Acolyte Ocra Duna<BR><BR>Omega Eric Miller escaped you. Collect 6 Insignias of Roch again, kill Patriarch Prophet Dom Dal in the Unredeemed Temple and give the insignias to Acolyte Ocra Duna.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@Q_OSA_NPC_ACOLYTE@@",
+   "SpecItem": "@@Q_JS_ITEM_INSIGNIA_ROCH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_OMEGA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OSA_OMEGA@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Kill Omega Eric Miller",
+  "Description": "Kill Omega Eric Miller<BR><BR>The Acolyte's ritual called up Omega Eric Miller. Kill him. More servants of Roch join him every twenty seconds or so, so do not let the fight drag on. Unredeemed Roch may answer his death; you do not have to fight her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSA_MOB_OMEGA_MILLER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "ExpiresAfterHours": 4,
+  "NextStep": "@@Q_OSA_LUX_SHOW@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OSA_LUX_SHOW@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Show the Defiled Pattern to Ecclesiast Ocra Lux",
+  "Description": "Show the Defiled Pattern to Ecclesiast Ocra Lux<BR><BR>Eric Miller carried the Empath's pattern, fouled by Roch. Show the Defiled Pattern of Min-Ji Liu to Ecclesiast Ocra Lux in the Redeemed Temple.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_OCRA_LUX@@",
+   "SpecItem": "@@Q_OSA_ITEM_DEFILED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_MACHINERY@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214867,
+    "Name": "Defiled Pattern of Min-Ji Liu",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSA_MACHINERY@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Find the Small Part of Ancient Machinery",
+  "Description": "Find the Small Part of Ancient Machinery<BR><BR>Ocra Lux wants the old machine to see the pattern first. Go to the Small Part of Ancient Machinery in Lower Scheol (1360x1760), south of Ergo's cave, and use the Defiled Pattern on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_OSA_ITEM_DEFILED@@",
+   "WorldItem": "@@Q_OSA_ITEM_ANCIENT_MACHINERY@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_DEITY@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OSA_DEITY@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Give the pattern to Redeemed Ocra",
+  "Description": "Give the pattern to Redeemed Ocra<BR><BR>Return to Ecclesiast Ocra Lux and ask him to call Ocra. Hand the Defiled Pattern to Redeemed Ocra when she appears.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSA_NPC_REDEEMED_OCRA@@",
+   "SpecItem": "@@Q_OSA_ITEM_DEFILED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_EMPATH_BLESS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OSA_EMPATH_BLESS@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Give the Blessed Pattern to the Weary Empath",
+  "Description": "Give the Blessed Pattern to the Weary Empath<BR><BR>Ocra blessed the pattern. Call Weary Empath Min-Ji Liu once more at an Incarnator and give her the Blessed Pattern of Min-Ji Liu.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_EMPATH@@",
+   "SpecItem": "@@Q_OSA_ITEM_BLESSED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSA_ESSENCE@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214868,
+    "Name": "Blessed Pattern of Min-Ji Liu",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSA_ESSENCE@@",
+  "Name": "Ocra Sanctuary Garden Key Quest",
+  "Title": "Bring the Essence of Patience to Ecclesiast Ocra Lux",
+  "Description": "Bring the Essence of Patience to Ecclesiast Ocra Lux<BR><BR>Min-Ji Liu found her rest and left you an Essence of Patience. Give it to Ecclesiast Ocra Lux in the Redeemed Temple.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_OCRA_LUX@@",
+   "SpecItem": "@@Q_OSA_ITEM_ESSENCE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OSA_R_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 229065,
+    "Name": "Essence of Patience",
+    "Quality": 1
+   }
+  ]
+ }
+]

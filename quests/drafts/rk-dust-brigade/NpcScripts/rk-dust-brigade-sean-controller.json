@@ -1,0 +1,101 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-sean-controller",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_SECURITY_DRONE@@",
+      "Count": 4,
+      "Radius": 10,
+      "LevelPercent": 100,
+      "JoinFight": false,
+      "Tag": "drones"
+     }
+    },
+    {
+     "Wait": 45000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_COMMANDO@@",
+      "Count": 4,
+      "Radius": 12,
+      "LevelPercent": 100,
+      "JoinFight": false,
+      "Tag": "commandos"
+     }
+    },
+    {
+     "Wait": 45000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_COMMANDO@@",
+      "Count": 4,
+      "Radius": 12,
+      "LevelPercent": 100,
+      "JoinFight": false,
+      "Tag": "commandos"
+     }
+    },
+    {
+     "Wait": 30000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_COMMANDO_ARMED@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "LevelPercent": 100,
+      "JoinFight": false,
+      "Tag": "armed"
+     }
+    }
+   ]
+  },
+  {
+   "On": "AddDied",
+   "Tag": "armed",
+   "Once": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_AUNE@@",
+      "Offset": [
+       0,
+       0,
+       6
+      ],
+      "JoinFight": false,
+      "Tag": "aune"
+     }
+    }
+   ]
+  },
+  {
+   "On": "Signal",
+   "Event": 2,
+   "Once": true,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_NPC_SEAN_CONTROLLER@@"
+  }
+ ]
+}

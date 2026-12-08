@@ -1,0 +1,48 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-malah-filio",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "Three blessings, sisters! Tchu, hear your name and come!"
+    },
+    {
+     "Signal": {
+      "Hash": [
+       "@@Q_IB_NPC_MALAH_FRUCTUM@@",
+       "@@Q_IB_NPC_MALAH_FECIT@@",
+       "@@Q_IB_NPC_MALAH_FUISSE@@"
+      ],
+      "Radius": 100,
+      "Event": 1
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_TCHU@@",
+      "Offset": [
+       0,
+       0,
+       10
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_NPC_MALAH_FILIO@@"
+  }
+ ]
+}

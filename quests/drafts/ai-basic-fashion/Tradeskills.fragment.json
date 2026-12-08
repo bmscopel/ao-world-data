@@ -1,0 +1,245 @@
+{
+ "Recipes": [
+  {
+   "Key": "246929>246925",
+   "Name": "Regulated Light Bio Mesh",
+   "Target": [
+    246925
+   ],
+   "Result": {
+    "LowId": 246934,
+    "HighId": 246934
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": false,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 157,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246929>246926",
+   "Name": "Regulated Heavy Bio Mesh",
+   "Target": [
+    246926
+   ],
+   "Result": {
+    "LowId": 246933,
+    "HighId": 246933
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": false,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 157,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246924>246925",
+   "Name": "Basic Fashion Sleeve",
+   "Target": [
+    246925
+   ],
+   "Result": {
+    "LowId": 247164,
+    "HighId": 247164
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246927>246925",
+   "Name": "Basic Fashion Gloves",
+   "Target": [
+    246925
+   ],
+   "Result": {
+    "LowId": 247166,
+    "HighId": 247166
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246926>246932",
+   "Name": "Basic Fashion Footwear",
+   "Target": [
+    246932
+   ],
+   "Result": {
+    "LowId": 247167,
+    "HighId": 247167
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246928>246934",
+   "Name": "Basic Fashion Headwear",
+   "Target": [
+    246934
+   ],
+   "Result": {
+    "LowId": 247157,
+    "HighId": 247157
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246931>246933",
+   "Name": "Basic Fashion Legwear",
+   "Target": [
+    246933
+   ],
+   "Result": {
+    "LowId": 247165,
+    "HighId": 247165
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246930>246933",
+   "Name": "Basic Fashion Vest",
+   "Target": [
+    246933
+   ],
+   "Result": {
+    "LowId": 247163,
+    "HighId": 247163
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "246930>246934",
+   "Name": "Basic Fashion Cloak",
+   "Target": [
+    246934
+   ],
+   "Result": {
+    "LowId": 247169,
+    "HighId": 247169
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": true,
+   "Skills": [
+    {
+     "Stat": 159,
+     "Percent": 3000,
+     "PerBump": 0
+    }
+   ]
+  },
+  {
+   "Key": "156339>156054",
+   "Name": "ID-data",
+   "Target": [
+    156054
+   ],
+   "Result": {
+    "LowId": 156340,
+    "HighId": 156340
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": false,
+   "ConsumeTarget": true,
+   "Skills": []
+  },
+  {
+   "Key": "156340>249811",
+   "Name": "Signed Contract",
+   "Target": [
+    249811
+   ],
+   "Result": {
+    "LowId": 249847,
+    "HighId": 249847
+   },
+   "AnyOrder": false,
+   "ResultQl": "Fixed",
+   "FixedQl": 1,
+   "ConsumeSource": true,
+   "ConsumeTarget": false,
+   "Skills": []
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_OT_TAILOR@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSU_GLOVES@@,@@Q_OSU_HIDES@@"
+   ],
+   "Say": "delivery_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_ORDER@@"
+   ],
+   "Say": "order_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_ANALYZER@@"
+   ],
+   "Say": "analyzer_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Say": "not_omni"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OTT_FLESH_1@@,@@Q_OTT_FLESH_2@@,@@Q_OTT_FLESH_3@@,@@Q_OTT_FLESH_4@@,@@Q_OTT_FLESH_5@@"
+   ],
+   "Say": "flesh_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_OTT_FLESH_5@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_order": {
+   "Text": "I lost the purchase order.",
+   "If": [
+    "HasQuest @@Q_OSU_ORDER@@",
+    "!has @@Q_OSU_ITEM_PURCHASE_ORDER@@"
+   ],
+   "Goto": "new_order"
+  },
+  "lost_analyzer": {
+   "Text": "I lost the analyzer.",
+   "If": [
+    "HasQuest @@Q_OSU_ANALYZER@@",
+    "!has @@Q_OSU_ITEM_SONIC_ANALYZER@@"
+   ],
+   "Goto": "new_analyzer"
+  },
+  "ask_tasks": {
+   "Text": "Do you have any work for me?",
+   "If": [
+    "quest @@Q_OTT_FLESH_1@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Goto": "tasks"
+  },
+  "ask_tasks_retry": {
+   "Text": "Do you have any work for me?",
+   "If": [
+    "!quest @@Q_OTT_FLESH_1@@ none",
+    "!quest @@Q_OTT_FLESH_1@@ done",
+    "!HasQuest @@Q_OTT_FLESH_1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Goto": "tasks"
+  },
+  "accept_flesh": {
+   "Text": "I'll bring you the flesh.",
+   "If": [
+    "quest @@Q_OTT_FLESH_1@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Goto": "flesh_given"
+  },
+  "accept_flesh_retry": {
+   "Text": "I'll bring you the flesh.",
+   "If": [
+    "!quest @@Q_OTT_FLESH_1@@ none",
+    "!quest @@Q_OTT_FLESH_1@@ done",
+    "!HasQuest @@Q_OTT_FLESH_1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Goto": "flesh_given"
+  },
+  "decline": {
+   "Text": "Rollerrats? No thanks.",
+   "Goto": "later"
+  },
+  "give_flesh": {
+   "Text": "I have a piece of rollerrat flesh for you.",
+   "If": [
+    "HasAnyQuest @@Q_OTT_FLESH_1@@,@@Q_OTT_FLESH_2@@,@@Q_OTT_FLESH_3@@,@@Q_OTT_FLESH_4@@,@@Q_OTT_FLESH_5@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The tailor squints at your clothes.{/emote}Hm. We can do better than that, one day.",
+   "Replies": [
+    "ask_tasks",
+    "ask_tasks_retry"
+   ]
+  },
+  "delivery_expected": {
+   "Text": [
+    "What have you brought me?",
+    "{opentrade}"
+   ]
+  },
+  "gloves_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_GLOVES@@}",
+    "Echholt's gloves. Again. I can fix them, but I'm out of bronto hide.",
+    "{delay 2}Take this for your trouble, and this purchase order to the Bronto Drover Apprentice at Harry's, Lush Fields."
+   ]
+  },
+  "order_busy": {
+   "Text": "The Apprentice is in the bronto pen at Harry's, Lush Fields.",
+   "Replies": [
+    "lost_order",
+    "give_flesh",
+    "ask_tasks",
+    "ask_tasks_retry"
+   ]
+  },
+  "hides_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_HIDES@@}",
+    "Good hides. Here, a pair of gloves I made earlier.",
+    "{delay 2}And take this Sonic Analyzer back to the Party Mixer at Baboons. He left it here."
+   ]
+  },
+  "analyzer_busy": {
+   "Text": "The analyzer belongs to the OT Party Mixer at Baboons, Omni-1 Entertainment.",
+   "Replies": [
+    "lost_analyzer",
+    "give_flesh",
+    "ask_tasks",
+    "ask_tasks_retry"
+   ]
+  },
+  "refused": {
+   "Text": "I can't use that."
+  },
+  "new_order": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_PURCHASE_ORDER@@ 1}",
+    "{emote}The tailor scribbles out a new order.{/emote}Here. The Apprentice, at Harry's."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "new_analyzer": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_SONIC_ANALYZER@@ 1}",
+    "Lost it? Lucky for you he left two. Baboons, Omni-1 Entertainment."
+   ],
+   "Fail": "no_room"
+  },
+  "not_omni": {
+   "Text": "{emote}The tailor glances at your clothes and sniffs.{/emote}I only work for Omni-Tek employees. Company policy."
+  },
+  "tasks": {
+   "Text": [
+    "As it happens, yes. The new Special Issue line needs a lining that breathes and stretches, and nothing beats rubbery rollerrat flesh.",
+    "{delay 2}Undamaged pieces only. The rollerrats in the Omni Forest and down at Harry's have the best hides.",
+    "{delay 2}Bring me a piece at a time, and for each one I will make you a piece of the outfit cut for your breed."
+   ],
+   "Replies": [
+    "accept_flesh",
+    "accept_flesh_retry",
+    "decline"
+   ]
+  },
+  "flesh_given": {
+   "Text": [
+    "{givequest @@Q_OTT_FLESH_1@@}",
+    "Splendid. Undamaged, remember. I can't line a jacket with holes."
+   ]
+  },
+  "later": {
+   "Text": "Your loss. The outfit really is very smart."
+  },
+  "flesh_busy": {
+   "Text": "Ah, my supplier. Any flesh for me?",
+   "Replies": [
+    "give_flesh"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me have a look.",
+    "{opentrade}"
+   ]
+  },
+  "piece_1": {
+   "Text": [
+    "{completequest @@Q_OTT_FLESH_1@@}",
+    "{emote}The tailor stretches the flesh between his hands and nods.{/emote}",
+    "{delay 2}Perfect. Gloves first, always. Bring me another piece and I'll do the boots."
+   ]
+  },
+  "piece_2": {
+   "Text": [
+    "{completequest @@Q_OTT_FLESH_2@@}",
+    "Good, good. Your boots. Next come the sleeves."
+   ]
+  },
+  "piece_3": {
+   "Text": [
+    "{completequest @@Q_OTT_FLESH_3@@}",
+    "Sleeves, done. Two more pieces and you'll have the whole outfit."
+   ]
+  },
+  "piece_4": {
+   "Text": [
+    "{completequest @@Q_OTT_FLESH_4@@}",
+    "Here you are. One last piece of flesh and I'll finish the top."
+   ]
+  },
+  "piece_5": {
+   "Text": [
+    "{completequest @@Q_OTT_FLESH_5@@}",
+    "{emote}The tailor brushes a speck of lint off the finished garment.{/emote}",
+    "{delay 2}And that completes the set. You are a credit to the company."
+   ]
+  },
+  "all_done": {
+   "Text": "Looking sharp! Wear it with pride."
+  }
+ },
+ "Trades": {
+  "gloves": {
+   "If": [
+    "HasQuest @@Q_OSU_GLOVES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_TATTERED_GLOVES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "gloves_taken"
+  },
+  "hides": {
+   "If": [
+    "HasQuest @@Q_OSU_HIDES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_BRONTO_HIDES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "hides_taken"
+  },
+  "flesh_1": {
+   "If": [
+    "HasQuest @@Q_OTT_FLESH_1@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OTT_ITEM_FLESH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "piece_1"
+  },
+  "flesh_2": {
+   "If": [
+    "HasQuest @@Q_OTT_FLESH_2@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OTT_ITEM_FLESH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "piece_2"
+  },
+  "flesh_3": {
+   "If": [
+    "HasQuest @@Q_OTT_FLESH_3@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OTT_ITEM_FLESH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "piece_3"
+  },
+  "flesh_4": {
+   "If": [
+    "HasQuest @@Q_OTT_FLESH_4@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OTT_ITEM_FLESH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "piece_4"
+  },
+  "flesh_5": {
+   "If": [
+    "HasQuest @@Q_OTT_FLESH_5@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OTT_ITEM_FLESH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "piece_5"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,28 @@
+{
+ "@@R_ANC_EVA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 224179,
+      "Name": "Eva Pourais' Heirloom",
+      "Ql": 150
+     }
+    ]
+   }
+  ]
+ },
+ "@@R_ANC_JOSHUA@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 224180,
+      "Name": "Joshua Khan's Heirloom",
+      "Ql": 150
+     }
+    ]
+   }
+  ]
+ }
+}

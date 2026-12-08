@@ -1,0 +1,67 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_TWR_SFH@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_TAG_4@@"
+   ],
+   "Say": "channel"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "scoop": {
+   "Text": "Hand the tower the scoop.",
+   "If": [
+    "HasQuest @@Q_DB_TAG_4@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "channel": {
+   "Text": "{emote}A carrier tone answers. The tower is waiting for something to talk to.{/emote}",
+   "Replies": [
+    "scoop"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "{emote}The channel stays open.{/emote}",
+    "{opentrade}"
+   ]
+  },
+  "tagged": {
+   "Text": [
+    "{completequest @@Q_DB_TAG_4@@}",
+    "{emote}The scoop hums as it copies the tower's traffic. You take it back. Tower 4 of 5.{/emote}"
+   ]
+  },
+  "refused": {
+   "Text": "{emote}Static.{/emote}"
+  },
+  "idle": {
+   "Text": "{emote}The relay tower hums.{/emote}"
+  }
+ },
+ "Trades": {
+  "scoop": {
+   "If": [
+    "HasQuest @@Q_DB_TAG_4@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_SCOOP@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "tagged"
+  }
+ },
+ "TradeRefused": "refused"
+}

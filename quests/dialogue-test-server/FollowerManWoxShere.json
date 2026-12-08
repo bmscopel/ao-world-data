@@ -1,0 +1,131 @@
+{
+ "Npc": "Follower Man-Wox Shere",
+ "Nodes": {
+  "n0": "So {name}, you think you have what it takes to become a follower of Shere?",
+  "n1": "Very well.\n\\nI overheard your conversation with Prophet Nar Shere.\n{emote}Follower Man-Wox Shere reaches out for the letter.{/emote}\nLet me have a look.\n{emote}Follower Man-Wox Shere clears his throat, then speaks up loud.{/emote}\n\\nSwear to me that you will force the word of Shere to those less fortunate in the world.",
+  "n2": "Swear to me that you will show no compassion in battle.",
+  "n3": "Swear to me that you are ready to unconditionally lay your life in the hands of the Divine.",
+  "n4": "Then you are also ready to receive the blessing of Shere.\n\\nYou have now taken the Oath of Dedication and have my approval, {name}.",
+  "n5": "{emote}Man-Wox Shere is stunned.{/emote}\nWhat? You hesitate?!!\n\\nCursed be your soul, {name}!"
+ },
+ "Edges": {
+  "n0": {
+   "Yes, of course.": "n1",
+   "Well, I am not sure...": "n5"
+  },
+  "n1": {
+   "I swear.": "n2"
+  },
+  "n2": {
+   "I swear.": "n3"
+  },
+  "n3": {
+   "I am ready, this I swear to you.": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Follower Man-Wox Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101677,
+   "Playfield": "North of Elysium",
+   "Started": 1796155543086,
+   "LastLine": 1796155567654,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "So {name}, you think you have what it takes to become a follower of Shere?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, of course."
+    },
+    {
+     "Kind": 0,
+     "Text": "Very well.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI overheard your conversation with Prophet Nar Shere.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Follower Man-Wox Shere reaches out for the letter."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nLet me have a look.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Follower Man-Wox Shere clears his throat, then speaks up loud."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nSwear to me that you will force the word of Shere to those less fortunate in the world."
+    },
+    {
+     "Kind": 2,
+     "Text": "I swear."
+    },
+    {
+     "Kind": 0,
+     "Text": "Swear to me that you will show no compassion in battle."
+    },
+    {
+     "Kind": 2,
+     "Text": "I swear."
+    },
+    {
+     "Kind": 0,
+     "Text": "Swear to me that you are ready to unconditionally lay your life in the hands of the Divine."
+    },
+    {
+     "Kind": 2,
+     "Text": "I am ready, this I swear to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "Then you are also ready to receive the blessing of Shere.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou have now taken the Oath of Dedication and have my approval, {name}.\n\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Follower Man-Wox Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101677,
+   "Playfield": "North of Elysium",
+   "Started": 1796155660743,
+   "LastLine": 1796155665705,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "So {name}, you think you have what it takes to become a follower of Shere?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Well, I am not sure..."
+    },
+    {
+     "Kind": 1,
+     "Text": "Man-Wox Shere is stunned."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhat? You hesitate?!!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nCursed be your soul, {name}!"
+    }
+   ]
+  }
+ ]
+}

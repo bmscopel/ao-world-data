@@ -1,0 +1,90 @@
+{
+ "@@Q_DRT_NPC_GEORGE_PORTAL@@": {
+  "kind": "npc",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_NPC_GEORGE@@": {
+  "kind": "npc",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_RETURNING_CULTIST@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_SPIRIT_MANIFESTATION@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_SPIRIT_GODDESS@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_GODDESS_ADD@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_RAFTER_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_CREEPER_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_MOB_MALAH_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_NANO_GODDESS_REFLECT@@": {
+  "kind": "other",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_ITEM_DISRUPTOR@@": {
+  "kind": "item",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_PF_SUBURBS@@": {
+  "kind": "other",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_ENTRANCE@@": {
+  "kind": "other",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_SOLO_DONE@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_RUN@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_CULT@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_SPIRIT@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_GODDESS@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_CULT_LOCK@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_SPIRIT_LOCK@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_GODDESS_LOCK@@": {
+  "kind": "quest",
+  "quest": "adonis-dark-ruins-team"
+ },
+ "@@Q_DRT_R_GODDESS@@": {
+  "kind": "reward",
+  "quest": "adonis-dark-ruins-team"
+ }
+}

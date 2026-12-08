@@ -1,0 +1,176 @@
+{
+ "Npcs": [
+  "@@NPC_DAL_MAN_DAL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DAL_NOTE@@"
+   ],
+   "Say": "note_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_DAL_ARK1@@,@@Q_DAL_ARK2@@"
+   ],
+   "Say": "panels_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DAL_VISIONIST@@"
+   ],
+   "Say": "go_visionist"
+  },
+  {
+   "If": [
+    "quest @@Q_DAL_VISIONIST@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "clan"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "what_garden": {
+   "Text": "How do I reach the Garden of Dalja?",
+   "If": [
+    "!quest @@Q_DAL_NOTE@@ done",
+    "!HasQuest @@Q_DAL_NOTE@@"
+   ],
+   "Goto": "garden"
+  },
+  "accept": {
+   "Text": "I will find this Note.",
+   "If": [
+    "!quest @@Q_DAL_NOTE@@ done",
+    "!HasQuest @@Q_DAL_NOTE@@"
+   ],
+   "Goto": "note_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "show_note": {
+   "Text": "I have the Note.",
+   "If": [
+    "HasQuest @@Q_DAL_NOTE@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Prophet turns slowly towards you.{/emote}",
+    "{delay 1}You walk in Dalja's temple. Few come here with a purpose. Do you have one?"
+   ],
+   "Replies": [
+    "what_garden",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Dalja's garden is not for you yet. Grow stronger, then come back."
+  },
+  "clan": {
+   "Text": "{emote}The Prophet looks past you.{/emote}You follow other voices. Dalja has nothing to say to you."
+  },
+  "garden": {
+   "Text": [
+    "The garden opens to those Dalja has seen. The Redeemed carry a Note, written in the old way. Sipius Gil Ilad-Ilad and Watcher Gil Hume-Wei hold such notes, in the Redeemed Village to the north-west.",
+    "{delay 2}Take one from them and bring it to me."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "note_given": {
+   "Text": [
+    "{givequest @@Q_DAL_NOTE@@}",
+    "Go, then. Bring me the Note and I will show you what it is for."
+   ]
+  },
+  "later": {
+   "Text": "The temple will still be here."
+  },
+  "note_expected": {
+   "Text": "Have you brought the Note from the Redeemed?",
+   "Replies": [
+    "show_note"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me read it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not the Note. Keep it."
+  },
+  "note_read": {
+   "Text": [
+    "{completequest @@Q_DAL_NOTE@@}",
+    "{emote}The Prophet reads the Note twice, then hands it back with an insignia.{/emote}",
+    "{delay 2}Keep both. Take the Note to the two Ancient Control Panels: one in the north-east, beyond The Dead Ends, and one on the snowy peak near the Coral Raft exits.",
+    "{delay 2}When both have read it, Visionist Bhotaar-Hes Dal will be waiting in the garden."
+   ]
+  },
+  "panels_busy": {
+   "Text": "The Note must reach both Ancient Control Panels. The first is beyond The Dead Ends, the second near the Coral Raft exits."
+  },
+  "go_visionist": {
+   "Text": "The panels have spoken. Take the Note to Visionist Bhotaar-Hes Dal, in the garden."
+  },
+  "all_done": {
+   "Text": "Dalja has seen you. Walk her garden well."
+  }
+ },
+ "Trades": {
+  "dal_note": {
+   "If": [
+    "HasQuest @@Q_DAL_NOTE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_DAL_NOTE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "note_read"
+  }
+ },
+ "TradeRefused": "refused"
+}

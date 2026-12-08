@@ -1,0 +1,334 @@
+{
+ "Npc": "ICC Bio-Inspector",
+ "Nodes": {
+  "n0": "{emote}The male nanomage looks up from the papers he's reading when you approach and nods. He looks serious but friendly.{/emote}\n\\nHello there. I saw you step off the crashed shuttle. I guess I should say 'Welcome to Rubi-Ka', huh?\n{emote}He laughs, amused.{/emote}",
+  "n1": "Good chap, that Thorn. I could use some help here to be honest. Could help clear up your head as well. Or, if you don't have time, maybe I could give some directions?",
+  "n2": "Great! I could use the help. Ever since the aliens started attacking Rubi-Ka, we've had regular shuttle crashes, and supplies run short all the time.\nI have cataloged the species here, both flora and fauna, and know which ones have beneficial properties.\nI'm also in charge of the wildlife cull.",
+  "n3": "Do you have any idea how fast the animals here on Rubi-Ka breed? If we don't keep the numbers down, they will overrun the island. I need someone to handle a few too many creatures further west on the beach.",
+  "n4": "Great. I'll upload the details to your system. Just head further west and clear out the amount you're asked to. Return to me when you're done, I'll pay you for the job.",
+  "n5": "Good job! The eco system here is a fragile thing, and we have to make sure it doesn't go completely wild. Balance is imperative.",
+  "n6": "Hm...actually, yes, there is. Each of the animal species here on the beach has a leader. Alpha male or female. I need to note down their location, as the herds and packs move around with them. There's five different ones, but I haven't tracked their movement pattern today and the only one I know the approximate whereabouts of is the snake lead. Should be to the east. \\n\nI'd like you to find out where they all are, starting with the snake. I'll upload the details to you. Come back when you're done, I'll make sure to compensate you.",
+  "n7": "Welcome back, friend. How did it go?",
+  "n8": "Thank you so much. I'm very grateful for all the help you've given me. Here, take these credits and this range meter I had lying around. I'm sure it'll help you handle the dangers of Rubi-Ka.",
+  "n9": "Adri Afeli could use a hand. He's just through the tunnel, keeping an eye on the docks. He always has some job or other going and he pays fair.",
+  "n10": "Just run through the tunnel behind me. At the end, you'll come to a ramp leading up to the main compound.\nGo past the soldiers and you'll soon find him.\n\\nIf you decide to stay here, though, let me know. I can always use an extra pair of hands."
+ },
+ "Edges": {
+  "n0": {
+   "Brandon Thorn said I should talk to you.": "n1",
+   "I've killed a few of the creatures.": "n5"
+  },
+  "n1": {
+   "Sure, I'll help. What do you need?": "n2",
+   "Do you know where to find Antonio Stacklund?": "n10"
+  },
+  "n2": {
+   "Cull?": "n3"
+  },
+  "n3": {
+   "I'll do it.": "n4"
+  },
+  "n5": {
+   "Anything else I can help with?": "n6"
+  },
+  "n7": {
+   "I found them all.": "n8"
+  },
+  "n8": {
+   "What should I do now?": "n9"
+  },
+  "n10": {
+   "Sure, I'll help. What do you need?": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 4,
+  "n7": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "ICC Bio-Inspector",
+   "NpcType": 50000,
+   "NpcInstance": 1037507,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795572181893,
+   "LastLine": 1795572203332,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The male nanomage looks up from the papers he's reading when you approach and nods. He looks serious but friendly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nHello there. I saw you step off the crashed shuttle. I guess I should say 'Welcome to Rubi-Ka', huh?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He laughs, amused."
+    },
+    {
+     "Kind": 2,
+     "Text": "Brandon Thorn said I should talk to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good chap, that Thorn. I could use some help here to be honest. Could help clear up your head as well. Or, if you don't have time, maybe I could give some directions?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure, I'll help. What do you need?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Great! I could use the help. Ever since the aliens started attacking Rubi-Ka, we've had regular shuttle crashes, and supplies run short all the time. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "I have cataloged the species here, both flora and fauna, and know which ones have beneficial properties.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " I'm also in charge of the wildlife cull."
+    },
+    {
+     "Kind": 2,
+     "Text": "Cull?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Do you have any idea how fast the animals here on Rubi-Ka breed? If we don't keep the numbers down, they will overrun the island. I need someone to handle a few too many creatures further west on the beach."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll do it."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n Great. I'll upload the details to your system. Just head further west and clear out the amount you're asked to. Return to me when you're done, I'll pay you for the job."
+    }
+   ]
+  },
+  {
+   "Npc": "ICC Bio-Inspector",
+   "NpcType": 50000,
+   "NpcInstance": 1037507,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795627690723,
+   "LastLine": 1795627696276,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The male nanomage looks up from the papers he's reading when you approach and nods. He looks serious but friendly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nHello there. I saw you step off the crashed shuttle. I guess I should say 'Welcome to Rubi-Ka', huh?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He laughs, amused."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've killed a few of the creatures."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood job! The eco system here is a fragile thing, and we have to make sure it doesn't go completely wild. Balance is imperative."
+    },
+    {
+     "Kind": 2,
+     "Text": "Anything else I can help with?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nHm...actually, yes, there is. Each of the animal species here on the beach has a leader. Alpha male or female. I need to note down their location, as the herds and packs move around with them. There's five different ones, but I haven't tracked their movement pattern today and the only one I know the approximate whereabouts of is the snake lead. Should be to the east. \\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "I'd like you to find out where they all are, starting with the snake. I'll upload the details to you. Come back when you're done, I'll make sure to compensate you."
+    }
+   ]
+  },
+  {
+   "Npc": "ICC Bio-Inspector",
+   "NpcType": 50000,
+   "NpcInstance": 1037507,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795628335631,
+   "LastLine": 1795628338919,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Welcome back, friend. How did it go?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I found them all."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nThank you so much. I'm very grateful for all the help you've given me. Here, take these credits and this range meter I had lying around. I'm sure it'll help you handle the dangers of Rubi-Ka."
+    },
+    {
+     "Kind": 2,
+     "Text": "What should I do now?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Adri Afeli could use a hand. He's just through the tunnel, keeping an eye on the docks. He always has some job or other going and he pays fair."
+    }
+   ]
+  },
+  {
+   "Npc": "ICC Bio-Inspector",
+   "NpcType": 50000,
+   "NpcInstance": 1097955,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795179302314,
+   "LastLine": 1795179319625,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The male nanomage looks up from the papers he's reading when you approach and nods. He looks serious but friendly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nHello there. I saw you step off the crashed shuttle. I guess I should say 'Welcome to Rubi-Ka', huh?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He laughs, amused."
+    },
+    {
+     "Kind": 2,
+     "Text": "Brandon Thorn said I should talk to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good chap, that Thorn. I could use some help here to be honest. Could help clear up your head as well. Or, if you don't have time, maybe I could give some directions?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Do you know where to find Antonio Stacklund?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Just run through the tunnel behind me. At the end, you'll come to a ramp leading up to the main compound.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Go past the soldiers and you'll soon find him.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you decide to stay here, though, let me know. I can always use an extra pair of hands."
+    },
+    {
+     "Kind": 2,
+     "Text": "Sure, I'll help. What do you need?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Great! I could use the help. Ever since the aliens started attacking Rubi-Ka, we've had regular shuttle crashes, and supplies run short all the time. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "I have cataloged the species here, both flora and fauna, and know which ones have beneficial properties.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " I'm also in charge of the wildlife cull."
+    },
+    {
+     "Kind": 2,
+     "Text": "Cull?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Do you have any idea how fast the animals here on Rubi-Ka breed? If we don't keep the numbers down, they will overrun the island. I need someone to handle a few too many creatures further west on the beach."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll do it."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n Great. I'll upload the details to your system. Just head further west and clear out the amount you're asked to. Return to me when you're done, I'll pay you for the job."
+    }
+   ]
+  },
+  {
+   "Npc": "ICC Bio-Inspector",
+   "NpcType": 50000,
+   "NpcInstance": 1097955,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795181944542,
+   "LastLine": 1795181954662,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The male nanomage looks up from the papers he's reading when you approach and nods. He looks serious but friendly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nHello there. I saw you step off the crashed shuttle. I guess I should say 'Welcome to Rubi-Ka', huh?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He laughs, amused."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've killed a few of the creatures."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGood job! The eco system here is a fragile thing, and we have to make sure it doesn't go completely wild. Balance is imperative."
+    },
+    {
+     "Kind": 2,
+     "Text": "Anything else I can help with?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nHm...actually, yes, there is. Each of the animal species here on the beach has a leader. Alpha male or female. I need to note down their location, as the herds and packs move around with them. There's five different ones, but I haven't tracked their movement pattern today and the only one I know the approximate whereabouts of is the snake lead. Should be to the east. \\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "I'd like you to find out where they all are, starting with the snake. I'll upload the details to you. Come back when you're done, I'll make sure to compensate you."
+    }
+   ]
+  },
+  {
+   "Npc": "ICC Bio-Inspector",
+   "NpcType": 50000,
+   "NpcInstance": 1097955,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795182918171,
+   "LastLine": 1795182922248,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Welcome back, friend. How did it go?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I found them all."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nThank you so much. I'm very grateful for all the help you've given me. Here, take these credits and this range meter I had lying around. I'm sure it'll help you handle the dangers of Rubi-Ka."
+    },
+    {
+     "Kind": 2,
+     "Text": "What should I do now?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Adri Afeli could use a hand. He's just through the tunnel, keeping an eye on the docks. He always has some job or other going and he pays fair."
+    }
+   ]
+  }
+ ]
+}

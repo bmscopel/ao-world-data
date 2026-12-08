@@ -1,0 +1,90 @@
+{
+ "@@Q_GL_SUMMERS_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_SUMMERS_NAMED@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_SUMMERS_ESSENCE@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_WINTERS_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_WINTERS_NAMED@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_WINTERS_ESSENCE@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_AUTUMNS_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_AUTUMNS_NAMED@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_AUTUMNS_ESSENCE@@": {
+  "kind": "quest",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_REWARD_SUMMERS@@": {
+  "kind": "reward",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_REWARD_WINTERS@@": {
+  "kind": "reward",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_REWARD_AUTUMNS@@": {
+  "kind": "reward",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_NPC_GIVES_LIGHT@@": {
+  "kind": "npc",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_MOB_FISSURE_HIATHLIN@@": {
+  "kind": "mob",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_MOB_HIATHLIN@@": {
+  "kind": "mob",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_MOB_OSSUZ@@": {
+  "kind": "mob",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_MOB_ATHLAR@@": {
+  "kind": "mob",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_MOB_DROWSY_ARCORASH@@": {
+  "kind": "mob",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_MOB_TDECIN@@": {
+  "kind": "mob",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_ITEM_ESSENCE_SUMMERS@@": {
+  "kind": "item",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_ITEM_ESSENCE_WINTERS@@": {
+  "kind": "item",
+  "quest": "elysium-gives-light"
+ },
+ "@@Q_GL_ITEM_ESSENCE_AUTUMNS@@": {
+  "kind": "item",
+  "quest": "elysium-gives-light"
+ }
+}

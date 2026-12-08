@@ -1,0 +1,85 @@
+{
+ "Npcs": [
+  "@@NPC_DSA_INFERNAL_DEMON@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DSA_DEMON_TALK@@"
+   ],
+   "Say": "greet"
+  },
+  {
+   "Say": "ignore"
+  }
+ ],
+ "Replies": {
+  "demand": {
+   "Text": "Enough games. The Visionist sent me. What do you know?",
+   "If": [
+    "HasQuest @@Q_DSA_DEMON_TALK@@"
+   ],
+   "Goto": "test"
+  },
+  "plead": {
+   "Text": "Please, I only want to listen.",
+   "If": [
+    "HasQuest @@Q_DSA_DEMON_TALK@@"
+   ],
+   "Goto": "mock"
+  },
+  "threaten": {
+   "Text": "You are a crystal and a bad memory. Give me the Diviner or go back to the dark.",
+   "If": [
+    "HasQuest @@Q_DSA_DEMON_TALK@@"
+   ],
+   "Goto": "yield"
+  },
+  "hesitate": {
+   "Text": "Maybe I should come back later.",
+   "If": [
+    "HasQuest @@Q_DSA_DEMON_TALK@@"
+   ],
+   "Goto": "mock"
+  }
+ },
+ "Lines": {
+  "greet": {
+   "Text": [
+    "{emote}The demon uncoils from the Incarnator's light and looks down at you.{/emote}",
+    "{delay 2}Another little one who thinks a crystal makes it a master. Kneel, and perhaps I will talk."
+   ],
+   "Replies": [
+    "demand",
+    "plead"
+   ]
+  },
+  "mock": {
+   "Text": "{emote}The demon laughs.{/emote}Then listen to my silence. It is long, and I have so little time left to waste on you.",
+   "Replies": [
+    "demand",
+    "plead"
+   ]
+  },
+  "test": {
+   "Text": [
+    "Bold. The Visionist wants the Diviner who walked away from Dalja. Gil Kald-Thar.",
+    "{delay 2}I kept his shape when he fell. Why should I hand it to you?"
+   ],
+   "Replies": [
+    "threaten",
+    "hesitate"
+   ]
+  },
+  "yield": {
+   "Text": [
+    "{completequest @@Q_DSA_DEMON_TALK@@}{npcevent 1}",
+    "{emote}The demon's grin slips.{/emote}Fine. Take his shape and be done with me.",
+    "{delay 2}Etch it, quicken it, call him up. He will not thank you."
+   ]
+  },
+  "ignore": {
+   "Text": "{emote}The demon's eyes slide past you, as if you were not there.{/emote}"
+  }
+ }
+}

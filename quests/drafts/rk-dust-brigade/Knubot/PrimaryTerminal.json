@@ -1,0 +1,67 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_TERM_PRIMARY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_HACK@@"
+   ],
+   "Say": "ready"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "insert": {
+   "Text": "Plug in the hacking tool.",
+   "If": [
+    "HasQuest @@Q_DB_HACK@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "ready": {
+   "Text": "{emote}The terminal's guard routines are down. A port is open.{/emote}",
+   "Replies": [
+    "insert"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "{emote}The port waits.{/emote}",
+    "{opentrade}"
+   ]
+  },
+  "hacked": {
+   "Text": [
+    "{completequest @@Q_DB_HACK@@}",
+    "{emote}The tool runs, and a countdown starts on the screen. At zero the terminal spits out a set of data chips. You pull the tool back out.{/emote}"
+   ]
+  },
+  "refused": {
+   "Text": "{emote}Nothing happens.{/emote}"
+  },
+  "idle": {
+   "Text": "{emote}LOGIN REQUIRED.{/emote}"
+  }
+ },
+ "Trades": {
+  "tool": {
+   "If": [
+    "HasQuest @@Q_DB_HACK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_DB_ITEM_TOOL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "hacked"
+  }
+ },
+ "TradeRefused": "refused"
+}

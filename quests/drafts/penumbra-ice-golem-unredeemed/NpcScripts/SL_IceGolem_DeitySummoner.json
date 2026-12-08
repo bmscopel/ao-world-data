@@ -1,0 +1,63 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_IceGolem_DeitySummoner",
+ "Params": {
+  "Deity": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 60000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Deity",
+      "At": [
+       0,
+       0,
+       0
+      ],
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 2,
+   "CooldownMs": 60000,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Deity",
+      "At": [
+       0,
+       0,
+       0
+      ],
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IGU_NPC_URGA_VAN@@",
+   "Args": {
+    "Deity": "@@Q_IGU_NPC_VANYA_TALK@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IGR_NPC_CAMA_THAR@@",
+   "Args": {
+    "Deity": "@@Q_IGR_NPC_CAMA_TALK@@"
+   }
+  }
+ ]
+}

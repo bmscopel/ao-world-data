@@ -1,0 +1,165 @@
+[
+ {
+  "Hash": "@@Q_HB_PARTS@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Bring Bridges three parts",
+  "Description": "Bring Bridges three parts<BR><BR>Engineer Heath Bridges needs parts for his guardbot: a Processor Chip from Hatchet or Pierce Class Slayerdroids, Probelet Tail Flaps from Probelets and Fluorocarbon Liquid Coolant from Hunter Droids. They are rare drops. Bring him all three at once.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HB_NPC_BRIDGES@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_HB_GUARDBOT@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Test the Prototype A-9000 Guardbot",
+  "Description": "Test the Prototype A-9000 Guardbot<BR><BR>Take the A-9000 Guardbot Controller to the Prototype A-9000 Guardbot at the marked site and hand it over. Be ready: Bridges expects it to attack. Destroy it.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HB_MOB_GUARDBOT_HOSTILE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_HB_GUARDBOT_RETURN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 273587,
+    "Name": "A-9000 Guardbot Controller",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HB_GUARDBOT_RETURN@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Return to Engineer Heath Bridges",
+  "Description": "Return to Engineer Heath Bridges<BR><BR>The prototype is scrap. Tell Engineer Heath Bridges how it went.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_HB_BASIC@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Kill 6 Buckethead Alloy Grafters",
+  "Description": "Kill 6 Buckethead Alloy Grafters<BR><BR>Engineer Heath Bridges' facility in Stret West Bank is overrun by Buckethead Alloy Grafters. Kill 6, then report to him for a basic weapon upgrade of your choice.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@Q_HB_MOB_BUCKETHEAD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_HB_BASIC_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_HB_BASIC_RETURN@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Return to Engineer Heath Bridges",
+  "Description": "Return to Engineer Heath Bridges<BR><BR>Report to Engineer Heath Bridges and pick your basic weapon upgrade.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_HB_ADVANCED@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Kill 6 Buzzsaw Metal Grinders",
+  "Description": "Kill 6 Buzzsaw Metal Grinders<BR><BR>Buzzsaw Metal Grinders have taken Engineer Heath Bridges' site in Mort. Kill 6, then report to him for an advanced weapon upgrade.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 6,
+   "Npc": "@@Q_HB_MOB_BUZZSAW@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_HB_ADVANCED_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_HB_ADVANCED_RETURN@@",
+  "Name": "Engineer Heath Bridges",
+  "Title": "Return to Engineer Heath Bridges",
+  "Description": "Return to Engineer Heath Bridges<BR><BR>Report to Engineer Heath Bridges for your advanced weapon upgrade.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HB_R_ADVANCED@@"
+  }
+ }
+]

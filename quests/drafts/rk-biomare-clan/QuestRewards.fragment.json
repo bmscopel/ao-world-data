@@ -1,0 +1,85 @@
+{
+ "@@Q_BMC_R_TASKS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258764,
+      "Name": "Security Clearance ID Card Blank",
+      "Ql": 1
+     },
+     {
+      "Id": 258759,
+      "Name": "Weekly Progress Report",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BMC_R_ENCODER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258739,
+      "Name": "Security Clearance ID Card - Alpha Clearance",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BMC_R_DATACUBE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 259248,
+      "Name": "Decrypted Datacube",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BMC_R_HACK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258769,
+      "Name": "Sensitive Data",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BMC_R_DIRECTOR@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258802,
+      "Name": "Director's Identification Card",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_BMC_R_DIRECTOR_RET@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 259265,
+      "Name": "Collar of Amplification",
+      "Ql": 100
+     }
+    ]
+   }
+  ]
+ }
+}

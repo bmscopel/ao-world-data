@@ -1,0 +1,130 @@
+[
+ {
+  "Hash": "@@Q_OGK_PATTERN@@",
+  "Name": "Ocra Garden Key Quest",
+  "Title": "Show the Empath's pattern to Ecclesiast Ocra Lux",
+  "Description": "Show the Empath's pattern to Ecclesiast Ocra Lux<BR><BR>Ecclesiast Ocra Lux, in the south room at the top of the spiral stairs of the Redeemed Temple (Scheol Upper 593x420), wants the Complete Blueprint Pattern of 'Weary Empath Min-Ji Liu'. The four pieces, A to D, drop from Unredeemed creatures. Combine them, but do not novictalize the pattern yet. Show it to him.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_OCRA_LUX@@",
+   "SpecItem": "@@Q_OGK_ITEM_PATTERN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_OGK_SIPIUS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OGK_SIPIUS@@",
+  "Name": "Ocra Garden Key Quest",
+  "Title": "Speak with Sipius Ocra Nuir-Cama",
+  "Description": "Speak with Sipius Ocra Nuir-Cama<BR><BR>Ocra Lux gave you an Insignia of Ocra. Take the statue path south of the temple into the Garden of Ocra and find Sipius Ocra Nuir-Cama (468x495). Show him the Complete Blueprint Pattern, and keep it as it is until he has spoken.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_SIPIUS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OGK_CRAFT@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214840,
+    "Name": "Insignia of Ocra",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OGK_CRAFT@@",
+  "Name": "Ocra Garden Key Quest",
+  "Title": "Novictalize the Empath's crystal",
+  "Description": "Novictalize the Empath's crystal<BR><BR>Sipius wants the pattern bound in novictum. Combine a Crystal Filled by the Source with the pattern to etch it. Combine a Disturbed Sequence of Novictum (at least the pattern's QL) with an Ancient Novictum Refiner to get a Subdued Flow of Novictum. Then combine the Subdued Flow with the etched crystal yourself: the last combine must be your own.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item with a tradeskill combine",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_OGK_ITEM_NOVICT_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OGK_EMPATH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OGK_EMPATH@@",
+  "Name": "Ocra Garden Key Quest",
+  "Title": "Call the Weary Empath at the Incarnator",
+  "Description": "Call the Weary Empath at the Incarnator<BR><BR>Target the Incarnator at Scheol Upper 899x819 and use the Novictalized Notum Crystal on it (level 95 or more is needed to use it). Weary Empath Min-Ji Liu will appear. Do not attack her. Speak with her and listen.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_EMPATH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OGK_CLOTH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OGK_CLOTH@@",
+  "Name": "Ocra Garden Key Quest",
+  "Title": "Bring the cloth to Sipius Ocra Nuir-Cama",
+  "Description": "Bring the cloth to Sipius Ocra Nuir-Cama<BR><BR>The Empath spoke of someone called Miller, then faded and left an old piece of cloth sparkling with notum. Tell Sipius Ocra Nuir-Cama in the Garden of Ocra what she said and give him the cloth.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OGK_NPC_SIPIUS@@",
+   "SpecItem": "@@Q_OGK_ITEM_CLOTH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OGK_R_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 214877,
+    "Name": "Old piece of cloth sparkling with notum",
+    "Quality": 1
+   }
+  ]
+ }
+]

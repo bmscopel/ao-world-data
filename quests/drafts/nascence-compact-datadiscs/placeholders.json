@@ -1,0 +1,218 @@
+{
+ "@@Q_DSC_259959_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259959_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259959@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259959@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_REMUR_NEFER@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_WING_MEMBRANE@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259961_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259961_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259961@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259961@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_TAKHEPERU@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259962_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259962_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259962@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259962@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_NESBANEB@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259963_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259963_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259963@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259963@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_MESUT_RA@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259964_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259964_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259964@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259964@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259971_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259971_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259971@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259971@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_SALIWATA@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_TALON@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259973_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259973_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259973@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259973@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_NARUNKT@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_TONGUE@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259975_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259975_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259975@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259975@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_KUMPARI@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_EGG@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259976_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259976_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259976@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259976@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@MOB_DSC_SASHUQA@@": {
+  "kind": "mob",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_VENOM_SAC@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259977_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@Q_DSC_259977_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@R_DSC_259977@@": {
+  "kind": "reward",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_259977@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ },
+ "@@ITEM_DSC_SKIN@@": {
+  "kind": "item",
+  "quest": "nascence-compact-datadiscs"
+ }
+}

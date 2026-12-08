@@ -1,0 +1,84 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_GHENGIS_PAN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_LICENSE@@"
+   ],
+   "Say": "license_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_CRATE@@"
+   ],
+   "Say": "crate_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_crate": {
+   "Text": "I lost the crate.",
+   "If": [
+    "HasQuest @@Q_CSU_CRATE@@",
+    "!has @@Q_CSU_ITEM_SUPPLY_CRATE@@"
+   ],
+   "Goto": "new_crate"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Hungry? No? Then out of my kitchen."
+  },
+  "license_expected": {
+   "Text": [
+    "My license? Is it approved?",
+    "{opentrade}"
+   ]
+  },
+  "license_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_LICENSE@@}",
+    "Approved! Now I can sell to Sam Chin again.",
+    "{delay 2}Take him this crate, Tir County. Quickly, it won't stay fresh."
+   ]
+  },
+  "crate_busy": {
+   "Text": "Sam Chin, Tir County. Run!",
+   "Replies": [
+    "lost_crate"
+   ]
+  },
+  "refused": {
+   "Text": "What is this? I need the license."
+  },
+  "new_crate": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_SUPPLY_CRATE@@ 1}",
+    "Lost it? Here's another. Sam Chin, Tir County, and run!"
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "license": {
+   "If": [
+    "HasQuest @@Q_CSU_LICENSE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_FOOD_LICENSE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "license_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

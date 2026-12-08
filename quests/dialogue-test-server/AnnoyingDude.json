@@ -1,0 +1,161 @@
+{
+ "Npc": "Annoying Dude",
+ "Nodes": {
+  "n0": "Yo!",
+  "n1": "I would never do such thing!",
+  "n2": "You are nuts, come on! I'm hungry.",
+  "n3": "You will not have my burger!",
+  "n4": "I'm sure we can arrange some sort of agreement?",
+  "n5": "Come on, I'm skinny I need the calories...",
+  "n6": "Ok, ok, ok! Take it, it didn't taste that good anyway. Just leave me alone!"
+ },
+ "Edges": {
+  "n0": {
+   "I'm here to make sure you don't bother Karrec again.": "n1"
+  },
+  "n1": {
+   "Enough lies, hand me your burger.": "n2"
+  },
+  "n2": {
+   "I will count to three...": "n3"
+  },
+  "n3": {
+   "1...": "n4"
+  },
+  "n4": {
+   "2...": "n5"
+  },
+  "n5": {
+   "3!": "n6"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Annoying Dude",
+   "NpcType": 50000,
+   "NpcInstance": 1000157,
+   "Playfield": "Andromeda",
+   "Started": 1795921246692,
+   "LastLine": 1795921257284,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yo!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm here to make sure you don't bother Karrec again."
+    },
+    {
+     "Kind": 0,
+     "Text": "I would never do such thing!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Enough lies, hand me your burger."
+    },
+    {
+     "Kind": 0,
+     "Text": "You are nuts, come on! I'm hungry."
+    },
+    {
+     "Kind": 2,
+     "Text": "I will count to three..."
+    },
+    {
+     "Kind": 0,
+     "Text": "You will not have my burger!"
+    },
+    {
+     "Kind": 2,
+     "Text": "1..."
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm sure we can arrange some sort of agreement?"
+    },
+    {
+     "Kind": 2,
+     "Text": "2..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Come on, I'm skinny I need the calories..."
+    },
+    {
+     "Kind": 2,
+     "Text": "3!"
+    },
+    {
+     "Kind": 0,
+     "Text": "Ok, ok, ok! Take it, it didn't taste that good anyway. Just leave me alone!"
+    }
+   ]
+  },
+  {
+   "Npc": "Annoying Dude",
+   "NpcType": 50000,
+   "NpcInstance": 1000014,
+   "Playfield": "Andromeda",
+   "Started": 1795267301424,
+   "LastLine": 1795267313799,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Yo!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I'm here to make sure you don't bother Karrec again."
+    },
+    {
+     "Kind": 0,
+     "Text": "I would never do such thing!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Enough lies, hand me your burger."
+    },
+    {
+     "Kind": 0,
+     "Text": "You are nuts, come on! I'm hungry."
+    },
+    {
+     "Kind": 2,
+     "Text": "I will count to three..."
+    },
+    {
+     "Kind": 0,
+     "Text": "You will not have my burger!"
+    },
+    {
+     "Kind": 2,
+     "Text": "1..."
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm sure we can arrange some sort of agreement?"
+    },
+    {
+     "Kind": 2,
+     "Text": "2..."
+    },
+    {
+     "Kind": 0,
+     "Text": "Come on, I'm skinny I need the calories..."
+    },
+    {
+     "Kind": 2,
+     "Text": "3!"
+    },
+    {
+     "Kind": 0,
+     "Text": "Ok, ok, ok! Take it, it didn't taste that good anyway. Just leave me alone!"
+    }
+   ]
+  }
+ ]
+}

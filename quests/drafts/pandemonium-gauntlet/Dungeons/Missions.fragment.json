@@ -1,0 +1,15 @@
+{
+ "slPandeGauntlet": {
+  "Playfields": [
+   "@@Q_GAU_PF_CAINA@@"
+  ],
+  "Entrance": "@@Q_GAU_ENTRANCE_WARP@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "slGauntlet",
+   "Population": "slTrialEmpty",
+   "Chests": "none",
+   "Objective": "slGauntletBoss"
+  }
+ }
+}

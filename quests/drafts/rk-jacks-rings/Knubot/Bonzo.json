@@ -1,0 +1,187 @@
+{
+ "Npcs": [
+  "@@Q_JR_NPC_BONZO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JR_ENF@@"
+   ],
+   "Say": "expected"
+  },
+  {
+   "If": [
+    "quest @@Q_JR_ENF@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 9
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 9
+    }
+   ],
+   "Say": "not_now"
+  },
+  {
+   "Say": "other"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "Do you have work for me?",
+   "If": [
+    "!quest @@Q_JR_ENF@@ done",
+    "!HasQuest @@Q_JR_ENF@@"
+   ],
+   "Goto": "offer"
+  },
+  "accept": {
+   "Text": "I'll find a clone.",
+   "If": [
+    "!quest @@Q_JR_ENF@@ done",
+    "!HasQuest @@Q_JR_ENF@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 9
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "hand_over": {
+   "Text": "I have the Jack's Reinforced Gloves.",
+   "If": [
+    "HasQuest @@Q_JR_ENF@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Bonzo cracks his knuckles.{/emote}You look like you can take a punch.",
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "Jack has clones out in Varmint Woods. I want his reinforced gloves. Rip them off one and bring them here.",
+    "{delay 2}The clones show up at the Soul Swapper camps. Do not bother with the real Jack, he never has it."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_JR_ENF@@}",
+    "Varmint Woods. Come back when you have it."
+   ],
+   "Replies": [
+    "hand_over"
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself."
+  },
+  "not_now": {
+   "Text": "Come back when you are seasoned enough to face Jack's clones."
+  },
+  "other": {
+   "Text": "I only deal with my own kind. Find the enforcer who wants what you carry."
+  },
+  "expected": {
+   "Text": "Do you have the Jack's Reinforced Gloves?",
+   "Replies": [
+    "hand_over",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not it. I want the Jack's Reinforced Gloves."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_JR_ENF@@}",
+    "Ha! These are mine now. Take the Bear Claw and go break something."
+   ]
+  },
+  "after": {
+   "Text": "Still wearing the ring? Good."
+  }
+ },
+ "Trades": {
+  "item": {
+   "If": [
+    "HasQuest @@Q_JR_ENF@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JR_ITEM_GLOVES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,41 @@
+{
+ "Id": "adonis-rimy-ring-lollygagger",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_RIM_NPC_DR_PONS@@",
+      "Offset": [
+       -25,
+       0,
+       25
+      ],
+      "DespawnWithOwner": false,
+      "LifetimeSeconds": 900,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_RIM_NPC_DR_FLEISCHMANN@@",
+      "Offset": [
+       25,
+       0,
+       25
+      ],
+      "DespawnWithOwner": false,
+      "LifetimeSeconds": 900,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_RIM_MOB_LOLLYGAGGER@@"
+  }
+ ]
+}

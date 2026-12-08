@@ -1,0 +1,130 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_OT_TAILOR@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSU_GLOVES@@,@@Q_OSU_HIDES@@"
+   ],
+   "Say": "delivery_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_ORDER@@"
+   ],
+   "Say": "order_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_ANALYZER@@"
+   ],
+   "Say": "analyzer_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_order": {
+   "Text": "I lost the purchase order.",
+   "If": [
+    "HasQuest @@Q_OSU_ORDER@@",
+    "!has @@Q_OSU_ITEM_PURCHASE_ORDER@@"
+   ],
+   "Goto": "new_order"
+  },
+  "lost_analyzer": {
+   "Text": "I lost the analyzer.",
+   "If": [
+    "HasQuest @@Q_OSU_ANALYZER@@",
+    "!has @@Q_OSU_ITEM_SONIC_ANALYZER@@"
+   ],
+   "Goto": "new_analyzer"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The tailor squints at your clothes.{/emote}Hm. We can do better than that, one day."
+  },
+  "delivery_expected": {
+   "Text": [
+    "What have you brought me?",
+    "{opentrade}"
+   ]
+  },
+  "gloves_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_GLOVES@@}",
+    "Echholt's gloves. Again. I can fix them, but I'm out of bronto hide.",
+    "{delay 2}Take this for your trouble, and this purchase order to the Bronto Drover Apprentice at Harry's, Lush Fields."
+   ]
+  },
+  "order_busy": {
+   "Text": "The Apprentice is in the bronto pen at Harry's, Lush Fields.",
+   "Replies": [
+    "lost_order"
+   ]
+  },
+  "hides_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_HIDES@@}",
+    "Good hides. Here, a pair of gloves I made earlier.",
+    "{delay 2}And take this Sonic Analyzer back to the Party Mixer at Baboons. He left it here."
+   ]
+  },
+  "analyzer_busy": {
+   "Text": "The analyzer belongs to the OT Party Mixer at Baboons, Omni-1 Entertainment.",
+   "Replies": [
+    "lost_analyzer"
+   ]
+  },
+  "refused": {
+   "Text": "I can't use that."
+  },
+  "new_order": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_PURCHASE_ORDER@@ 1}",
+    "{emote}The tailor scribbles out a new order.{/emote}Here. The Apprentice, at Harry's."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "new_analyzer": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_SONIC_ANALYZER@@ 1}",
+    "Lost it? Lucky for you he left two. Baboons, Omni-1 Entertainment."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "gloves": {
+   "If": [
+    "HasQuest @@Q_OSU_GLOVES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_TATTERED_GLOVES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "gloves_taken"
+  },
+  "hides": {
+   "If": [
+    "HasQuest @@Q_OSU_HIDES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_BRONTO_HIDES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "hides_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

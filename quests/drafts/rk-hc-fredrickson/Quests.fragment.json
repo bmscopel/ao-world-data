@@ -1,0 +1,27 @@
+[
+ {
+  "Hash": "@@Q_HCR_HEAD@@",
+  "Name": "General Kaehler's Head",
+  "Title": "Bring General Kaehler's head on a silver platter",
+  "Description": "Bring General Kaehler's head on a silver platter<BR><BR>High Commander Fredrickson wants the head of Omni-Tek General Kaehler Jr., who commands the Secondary Omni-Tek Base in Avalon (834x1681). Supply Master Eel in the same base has a silver platter. Kill both, put the head on the platter, and bring it to Fredrickson within 9 hours. Bring a strong team: the base is guarded and its entrances are covered by control towers.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCR_NPC_FREDRICKSON@@",
+   "SpecItem": "@@Q_HCR_ITEM_HEAD_PLATTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 9,
+  "Reward": {
+   "Hash": "@@Q_HCR_R_HEAD@@"
+  }
+ }
+]

@@ -1,0 +1,81 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-beast-star-talks-past",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 30000,
+   "Do": [
+    {
+     "Say": "It fell from my hands a moment ago. Look on the ground nearby."
+    },
+    {
+     "Random": [
+      [
+       {
+        "SpawnWorldItem": {
+         "Item": "@@Q_BS_ITEM_UNIT@@",
+         "Offset": [
+          14,
+          0,
+          10
+         ],
+         "LifetimeSeconds": 600,
+         "Quality": 1
+        }
+       }
+      ],
+      [
+       {
+        "SpawnWorldItem": {
+         "Item": "@@Q_BS_ITEM_UNIT@@",
+         "Offset": [
+          -12,
+          0,
+          16
+         ],
+         "LifetimeSeconds": 600,
+         "Quality": 1
+        }
+       }
+      ],
+      [
+       {
+        "SpawnWorldItem": {
+         "Item": "@@Q_BS_ITEM_UNIT@@",
+         "Offset": [
+          18,
+          0,
+          -9
+         ],
+         "LifetimeSeconds": 600,
+         "Quality": 1
+        }
+       }
+      ],
+      [
+       {
+        "SpawnWorldItem": {
+         "Item": "@@Q_BS_ITEM_UNIT@@",
+         "Offset": [
+          -16,
+          0,
+          -13
+         ],
+         "LifetimeSeconds": 600,
+         "Quality": 1
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_ANA_NPC_TALKS@@"
+  }
+ ]
+}

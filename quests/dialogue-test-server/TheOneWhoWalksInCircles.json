@@ -1,0 +1,51 @@
+{
+ "Npc": "The One Who Walks In Circles",
+ "Nodes": {
+  "n0": "Hello there, {name}. I hope you are not lost?",
+  "n1": "You made it this far, so I imagine you really do seek an audience with Ergo, he will be most pleased.\nFrom here, head west over this path before me, be careful of your step else you will fall far below.\nOnce over the path you must find your way under the mountain themselves. A tunnel will lead you out into a rocky plain. You will see the scientists' city of Jobe again to your right as you traverse the rocky path.\nFollow the path south to the far reaches of the rocky plain and then look to your west, you should find the entrance to the path that leads to Ergo's island there."
+ },
+ "Edges": {
+  "n0": {
+   "Actually, I'm trying to get to Ergo.": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "The One Who Walks In Circles",
+   "NpcType": 50000,
+   "NpcInstance": 9501139,
+   "Playfield": "Nascense Swamp",
+   "Started": 1796043164720,
+   "LastLine": 1796043169653,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello there, {name}. I hope you are not lost?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Actually, I'm trying to get to Ergo."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYou made it this far, so I imagine you really do seek an audience with Ergo, he will be most pleased. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "From here, head west over this path before me, be careful of your step else you will fall far below.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Once over the path you must find your way under the mountain themselves. A tunnel will lead you out into a rocky plain. You will see the scientists' city of Jobe again to your right as you traverse the rocky path. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Follow the path south to the far reaches of the rocky plain and then look to your west, you should find the entrance to the path that leads to Ergo's island there."
+    }
+   ]
+  }
+ ]
+}

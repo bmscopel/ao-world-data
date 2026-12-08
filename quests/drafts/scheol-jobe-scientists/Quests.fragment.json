@@ -1,0 +1,1513 @@
+[
+ {
+  "Hash": "@@Q_JS_BEIT_LIMP@@",
+  "Name": "Jobe Scientists",
+  "Title": "Find a Limping Beit",
+  "Description": "Find a Limping Beit<BR><BR>Dr. Jones (Scheol Upper 1179x92) studies the local Beits. Find a Limping Beit and target it, then a plain Beit.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_LIMPING_BEIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_BEIT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_BEIT@@",
+  "Name": "Jobe Scientists",
+  "Title": "Find a Beit",
+  "Description": "Find a Beit<BR><BR>Now find a plain Beit and target it.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_BEIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_BEIT_KILL@@",
+  "Reward": {
+   "Hash": "@@Q_JS_R_BEIT@@",
+   "Credits": 0,
+   "Xp": 100000
+  }
+ },
+ {
+  "Hash": "@@Q_JS_BEIT_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Kill 3 Aggressive Beits",
+  "Description": "Kill 3 Aggressive Beits<BR><BR>Dr. Jones wants bone samples. Kill three Aggressive Beits.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_JS_MOB_AGGRESSIVE_BEIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_OLD_BONES@@",
+  "Reward": {
+   "Hash": "@@Q_JS_R_BEIT_KILL@@",
+   "Credits": 0,
+   "Xp": 150000
+  }
+ },
+ {
+  "Hash": "@@Q_JS_OLD_BONES@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring Old Beit Bones to Dr. Jones",
+  "Description": "Bring Old Beit Bones to Dr. Jones<BR><BR>Fresh bones are not enough. Old Beit Bones lie in The Plunge, at the Facility Entrance. Pick them up and hand them to Dr. Jones.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_JONES@@",
+   "SpecItem": "@@Q_JS_ITEM_OLD_BEIT_BONES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_OLD_BONES@@",
+   "Credits": 0,
+   "Xp": 200000
+  }
+ },
+ {
+  "Hash": "@@Q_JS_CRYSTAL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring a Crystal Filled by the Source to Frank Jobin",
+  "Description": "Bring a Crystal Filled by the Source to Frank Jobin<BR><BR>Technologist Frank Jobin (Scheol Upper 1065x1814) needs a Crystal Filled by the Source, any quality.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_FRANK_JOBIN@@",
+   "SpecItem": "@@Q_JS_ITEM_CRYSTAL_SOURCE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_VOID_IMMATURE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_VOID_IMMATURE@@",
+  "Name": "Jobe Scientists",
+  "Title": "Kill the Immature Voidling",
+  "Description": "Kill the Immature Voidling<BR><BR>Frank gave you two prepared crystals. Target the western Incarnator, use the 'Immature Voidling' crystal and kill what comes out.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_IMMATURE_VOIDLING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_VOID_ADOLESCENT@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265665,
+    "Name": "Prepared Notum Crystal with 'Immature Voidling'",
+    "Quality": 1
+   },
+   {
+    "Id": 265666,
+    "Name": "Prepared Notum Crystal with 'Adolescent Voidling'",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_VOID_ADOLESCENT@@",
+  "Name": "Jobe Scientists",
+  "Title": "Kill the Adolescent Voidling",
+  "Description": "Kill the Adolescent Voidling<BR><BR>Now the eastern Incarnator and the 'Adolescent Voidling' crystal.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_ADOLESCENT_VOIDLING@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_FRANK_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_FRANK_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Return to Frank Jobin",
+  "Description": "Return to Frank Jobin<BR><BR>Both Voidlings are dead. Tell Frank Jobin.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_DEVICE@@",
+  "Reward": {
+   "Hash": "@@Q_JS_R_VOIDLINGS@@",
+   "Credits": 0,
+   "Xp": 570000
+  }
+ },
+ {
+  "Hash": "@@Q_JS_DEVICE@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take the Ancient device to Dr. Hestiya",
+  "Description": "Take the Ancient device to Dr. Hestiya<BR><BR>Frank Jobin found an Ancient device he cannot read. Take it to Dr. Hestiya, in the Malah camp at Scheol Upper 805x605.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_ANCIENT_DEVICE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_JAR_1@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263858,
+    "Name": "Ancient device",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_JAR_1@@",
+  "Name": "Jobe Scientists",
+  "Title": "Extract a first Xan crystal",
+  "Description": "Extract a first Xan crystal<BR><BR>Use the Space-Time Extraction Device on the jars south of Dr. Hestiya or near the western Incarnator. She wants three different Xan Notum Crystals.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_EXTRACTOR@@",
+   "WorldItem": "@@Q_JS_ITEM_XAN_JAR@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_JAR_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 229870,
+    "Name": "Ancient Novictum Refiner",
+    "Quality": 1
+   },
+   {
+    "Id": 263888,
+    "Name": "Space-Time Extraction Device",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_JAR_2@@",
+  "Name": "Jobe Scientists",
+  "Title": "Extract a second Xan crystal",
+  "Description": "Extract a second Xan crystal<BR><BR>Use the Space-Time Extraction Device on the jars south of Dr. Hestiya or near the western Incarnator. She wants three different Xan Notum Crystals.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_EXTRACTOR@@",
+   "WorldItem": "@@Q_JS_ITEM_XAN_JAR@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_JAR_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263918,
+    "Name": "Cracked Xan Notum Crystal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_JAR_3@@",
+  "Name": "Jobe Scientists",
+  "Title": "Extract a third Xan crystal",
+  "Description": "Extract a third Xan crystal<BR><BR>Use the Space-Time Extraction Device on the jars south of Dr. Hestiya or near the western Incarnator. She wants three different Xan Notum Crystals.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_EXTRACTOR@@",
+   "WorldItem": "@@Q_JS_ITEM_XAN_JAR@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_CRYSTALS_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263899,
+    "Name": "Deformed Xan Notum Crystal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_CRYSTALS_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the three crystals to Dr. Hestiya",
+  "Description": "Bring the three crystals to Dr. Hestiya<BR><BR>You have three different Xan Notum Crystals. Hand them to Dr. Hestiya.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_PRISTINE_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_CRYSTALS@@",
+   "Credits": 0,
+   "Xp": 300000
+  },
+  "StartItems": [
+   {
+    "Id": 263919,
+    "Name": "Pristine Xan Notum Crystal",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_WORD_ROCH_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take The Word of Roch from Coma-Eltah",
+  "Description": "Take The Word of Roch from Coma-Eltah<BR><BR>Dr. Curry (Scheol Lower 1090x1145) wants a holy book of the temples. Kill Coma-Eltah outside the Unredeemed Temple for The Word of Roch.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_COMA_ELTAH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_WORD_ROCH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_WORD_ROCH@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring The Word of Roch to Dr. Curry",
+  "Description": "Bring The Word of Roch to Dr. Curry<BR><BR>Hand The Word of Roch to Dr. Curry.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_CURRY@@",
+   "SpecItem": "@@Q_JS_ITEM_WORD_OF_ROCH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_HADRON_1@@",
+  "Reward": {
+   "Hash": "@@Q_JS_R_WORD_ROCH@@",
+   "Credits": 0,
+   "Xp": 200000
+  },
+  "StartItems": [
+   {
+    "Id": 263877,
+    "Name": "The Word of Roch",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_WORD_OCRA_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take The Word of Ocra from Or-Mada Taka",
+  "Description": "Take The Word of Ocra from Or-Mada Taka<BR><BR>Dr. Curry wants a holy book of the temples. Kill Or-Mada Taka outside the Redeemed Temple for The Word of Ocra.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_OR_MADA_TAKA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_WORD_OCRA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_WORD_OCRA@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring The Word of Ocra to Dr. Curry",
+  "Description": "Bring The Word of Ocra to Dr. Curry<BR><BR>Hand The Word of Ocra to Dr. Curry.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_CURRY@@",
+   "SpecItem": "@@Q_JS_ITEM_WORD_OF_OCRA@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_HADRON_1@@",
+  "Reward": {
+   "Hash": "@@Q_JS_R_WORD_OCRA@@",
+   "Credits": 0,
+   "Xp": 200000
+  },
+  "StartItems": [
+   {
+    "Id": 263878,
+    "Name": "The Word of Ocra",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_HADRON_1@@",
+  "Name": "Jobe Scientists",
+  "Title": "Record Diviner Ocra Path-Yeol",
+  "Description": "Record Diviner Ocra Path-Yeol<BR><BR>Dr. Curry gave you a Hadron Recording Device. Use it on Diviner Ocra Path-Yeol, at Mirador.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_NPC_PATH_YEOL@@",
+   "SpecItem": "@@Q_JS_ITEM_HADRON@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_HADRON_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263886,
+    "Name": "Hadron Recording Device",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_HADRON_2@@",
+  "Name": "Jobe Scientists",
+  "Title": "Record Fortuitous Dom-Nar Roch",
+  "Description": "Record Fortuitous Dom-Nar Roch<BR><BR>Now use the device on Fortuitous Dom-Nar Roch, at the Bastion (Scheol Upper 1581x1783).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_NPC_DOM_NAR@@",
+   "SpecItem": "@@Q_JS_ITEM_HADRON@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_HADRON_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_HADRON_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the recordings to Dr. Curry",
+  "Description": "Bring the recordings to Dr. Curry<BR><BR>Both recordings are made. Hand the Hadron Recording Device back to Dr. Curry.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_CURRY@@",
+   "SpecItem": "@@Q_JS_ITEM_HADRON@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_HADRON@@",
+   "Credits": 0,
+   "Xp": 400000
+  }
+ },
+ {
+  "Hash": "@@Q_JS_PLATTER@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring a Spun Pygmaeus Platter to Dr. Darnell",
+  "Description": "Bring a Spun Pygmaeus Platter to Dr. Darnell<BR><BR>Dr. Darnell (Scheol Lower 310x1110, by Leading Blossom) wants a Spun Pygmaeus Platter from The Uncharted Entrance.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_PLATTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_PLATTER@@",
+   "Credits": 0,
+   "Xp": 300000
+  }
+ },
+ {
+  "Hash": "@@Q_JS_DNA_SHADOW@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take a DNA sample from a Toxic Shadow",
+  "Description": "Take a DNA sample from a Toxic Shadow<BR><BR>Dr. Darnell needs three tagged DNA samples for Guard Ulf Reinhart. Kill a Toxic Shadow first.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_TOXIC_SHADOW@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_DNA_GIRDER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_DNA_GIRDER@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take a DNA sample from a Girder Runt",
+  "Description": "Take a DNA sample from a Girder Runt<BR><BR>You have the shadow sample. Now kill a Girder Runt.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_GIRDER_RUNT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_DNA_SPIDER@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263912,
+    "Name": "Tagged Shadow DNA sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_DNA_SPIDER@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take a DNA sample from a Mutant Granite Spider",
+  "Description": "Take a DNA sample from a Mutant Granite Spider<BR><BR>Last one: kill a Mutant Granite Spider.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_MUTANT_GRANITE_SPIDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_DNA_ULF@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263902,
+    "Name": "Tagged Girder DNA sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_DNA_ULF@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take the DNA samples to Guard Ulf Reinhart",
+  "Description": "Take the DNA samples to Guard Ulf Reinhart<BR><BR>Take the three samples to Guard Ulf Reinhart at Port 5, Elysium North (1467x1319).",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ULF_NPC_ULF_REINHART@@",
+   "SpecItem": "@@Q_JS_ITEM_DNA_SPIDER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_DNA_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263911,
+    "Name": "Tagged Spider DNA sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_DNA_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the Delivery Confirmation to Dr. Darnell",
+  "Description": "Bring the Delivery Confirmation to Dr. Darnell<BR><BR>Guard Ulf Reinhart signed for the samples. Hand his Delivery Confirmation to Dr. Darnell.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_DELIVERY_CONFIRMATION@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 263915,
+    "Name": "Delivery Confirmation",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_LIBRARY@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take the Reference Library to Dr. Hestiya",
+  "Description": "Take the Reference Library to Dr. Hestiya<BR><BR>Dr. Darnell is satisfied. Take her Jobe Research Symbolism Reference Library to Dr. Hestiya.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_LIBRARY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_LIBRARY@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 263917,
+    "Name": "Jobe Research Symbolism Reference Library",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_STONE_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Searching for the Unknown",
+  "Description": "Searching for the Unknown<BR><BR>Dr. Hestiya has heard of a Xan burial stone. Kill Passive Aggressive Spirits (Scheol Lower 1255x1770) until one gives up a Cracked Xan Burial Stone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_PASSIVE_AGGRESSIVE_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_STONE_HESTIYA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_STONE_HESTIYA@@",
+  "Name": "Jobe Scientists",
+  "Title": "Show the burial stone to Dr. Hestiya",
+  "Description": "Show the burial stone to Dr. Hestiya<BR><BR>Show the Cracked Xan Burial Stone to Dr. Hestiya.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_BURIAL_STONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_STONE_DARNELL@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 264066,
+    "Name": "Cracked Xan Burial Stone",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_STONE_DARNELL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take the burial stone to Dr. Darnell",
+  "Description": "Take the burial stone to Dr. Darnell<BR><BR>Dr. Hestiya read the stone. Take it to Dr. Darnell in Twilight Basin.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_BURIAL_STONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_ANCIENT_ROCH_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Looting the Devoted",
+  "Description": "Looting the Devoted<BR><BR>Dr. Darnell wants an Ancient Insignia. Kill Cama-Eltah Wens near the Unredeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_CAMA_ELTAH_WENS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_ANCIENT_ROCH@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_ANCIENT_ROCH@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the Ancient Insignia of Roch to Dr. Darnell",
+  "Description": "Bring the Ancient Insignia of Roch to Dr. Darnell<BR><BR>Hand the Ancient Insignia of Roch to Dr. Darnell.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_ANCIENT_INSIGNIA_ROCH@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_OCRA_1@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 264069,
+    "Name": "Ancient Insignia of Roch",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_ANCIENT_OCRA_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Looting the Devoted",
+  "Description": "Looting the Devoted<BR><BR>Dr. Darnell wants an Ancient Insignia. Kill Or-Moda Torka near the Redeemed Temple.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_OR_MODA_TORKA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_ANCIENT_OCRA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_ANCIENT_OCRA@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the Ancient Insignia of Ocra to Dr. Darnell",
+  "Description": "Bring the Ancient Insignia of Ocra to Dr. Darnell<BR><BR>Hand the Ancient Insignia of Ocra to Dr. Darnell.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_ANCIENT_INSIGNIA_OCRA@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_ROCH_1@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 264070,
+    "Name": "Ancient Insignia of Ocra",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_OCRA_1@@",
+  "Name": "Jobe Scientists",
+  "Title": "Learn about the Gardens: the statue of Ocra",
+  "Description": "Learn about the Gardens: the statue of Ocra<BR><BR>Dr. Darnell gave you an Insignia of Ocra. Use it on the garden statue of Ocra, then on the statue of Roch, then speak with Conserver Ocra Jha-Ilad in the Garden of Ocra.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_INSIGNIA_OCRA@@",
+   "WorldItem": "@@Q_JS_ITEM_STATUE_OCRA@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_OCRA_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214840,
+    "Name": "Insignia of Ocra",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_OCRA_2@@",
+  "Name": "Jobe Scientists",
+  "Title": "Learn about the Gardens: the statue of Roch",
+  "Description": "Learn about the Gardens: the statue of Roch<BR><BR>Now use the insignia on the garden statue of Roch.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_INSIGNIA_OCRA@@",
+   "WorldItem": "@@Q_JS_ITEM_STATUE_ROCH@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_OCRA_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_OCRA_3@@",
+  "Name": "Jobe Scientists",
+  "Title": "Speak with Conserver Ocra Jha-Ilad",
+  "Description": "Speak with Conserver Ocra Jha-Ilad<BR><BR>Speak with Conserver Ocra Jha-Ilad, south in the Garden of Ocra (361x262).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_NPC_JHA_ILAD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_ROCH_1@@",
+  "Name": "Jobe Scientists",
+  "Title": "Learn about the Gardens: the statue of Roch",
+  "Description": "Learn about the Gardens: the statue of Roch<BR><BR>Dr. Darnell gave you an Insignia of Roch. Use it on the garden statue of Roch, then on the statue of Ocra, then speak with Operator Bhotaar-Bhotaar Roch in the Garden of Roch.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_INSIGNIA_ROCH@@",
+   "WorldItem": "@@Q_JS_ITEM_STATUE_ROCH@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_ROCH_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214855,
+    "Name": "Insignia of Roch",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_ROCH_2@@",
+  "Name": "Jobe Scientists",
+  "Title": "Learn about the Gardens: the statue of Ocra",
+  "Description": "Learn about the Gardens: the statue of Ocra<BR><BR>Now use the insignia on the garden statue of Ocra.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_INSIGNIA_ROCH@@",
+   "WorldItem": "@@Q_JS_ITEM_STATUE_OCRA@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_ROCH_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_ROCH_3@@",
+  "Name": "Jobe Scientists",
+  "Title": "Speak with Operator Bhotaar-Bhotaar Roch",
+  "Description": "Speak with Operator Bhotaar-Bhotaar Roch<BR><BR>Speak with Operator Bhotaar-Bhotaar Roch, far west in the Garden of Roch.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_NPC_BHOTAAR_ROCH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GARDEN_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_GARDEN_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Return to Dr. Darnell",
+  "Description": "Return to Dr. Darnell<BR><BR>You have seen the gardens. Tell Dr. Darnell.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_SCEPTER@@",
+  "Name": "Jobe Scientists",
+  "Title": "Ancient Rituals",
+  "Description": "Ancient Rituals<BR><BR>Dr. Hestiya heard of a scepter hidden in The Plunge. Find A Scepter there and bring it to her.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_A_SCEPTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_ALTAR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_ALTAR@@",
+  "Name": "Jobe Scientists",
+  "Title": "Use the Xan Ritual Scepter on the moss-covered altar",
+  "Description": "Use the Xan Ritual Scepter on the moss-covered altar<BR><BR>It is a Xan Ritual Scepter. Use it on the moss-covered altar in a Malah camp in the Halls of Scheol, and be ready for what answers.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_RITUAL_SCEPTER@@",
+   "WorldItem": "@@Q_JS_ITEM_MOSS_ALTAR@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_GREAT_MOTHER@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265357,
+    "Name": "Xan Ritual Scepter",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_GREAT_MOTHER@@",
+  "Name": "Jobe Scientists",
+  "Title": "Kill the Great Mother",
+  "Description": "Kill the Great Mother<BR><BR>The altar called the Great Mother. Kill her.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_GREAT_MOTHER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_SCEPTER_HESTIYA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_SCEPTER_HESTIYA@@",
+  "Name": "Jobe Scientists",
+  "Title": "Show the scepter to Dr. Hestiya",
+  "Description": "Show the scepter to Dr. Hestiya<BR><BR>Show the Xan Ritual Scepter to Dr. Hestiya.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_RITUAL_SCEPTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_SCEPTER_DARNELL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_SCEPTER_DARNELL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the scepter to Dr. Darnell",
+  "Description": "Bring the scepter to Dr. Darnell<BR><BR>Dr. Hestiya is done with it. Take the Xan Ritual Scepter to Dr. Darnell.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_RITUAL_SCEPTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_EMBRYO@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_JS_MONGREL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Pet Hunt",
+  "Description": "Pet Hunt<BR><BR>Dr. Darnell wants a specimen. Kill three Canine Mongrels (Scheol Lower 875x1285). They hunt in packs.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_JS_MOB_CANINE_MONGREL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_MONGREL_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_MONGREL_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the corpse to Dr. Darnell",
+  "Description": "Bring the corpse to Dr. Darnell<BR><BR>Hand The Corpse of a Canine Mongrel to Dr. Darnell.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_MONGREL_CORPSE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265515,
+    "Name": "The Corpse of a Canine Mongrel",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_URN@@",
+  "Name": "Jobe Scientists",
+  "Title": "Ancient Urns",
+  "Description": "Ancient Urns<BR><BR>An urn lies at the foot of the rocky hill at Scheol Upper 955x440. Use the Space-Time Extraction Device on it to lift it safely.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_JS_ITEM_EXTRACTOR@@",
+   "WorldItem": "@@Q_JS_ITEM_URN_SPOT@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_URN_HESTIYA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_URN_HESTIYA@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take the urn to Dr. Hestiya",
+  "Description": "Take the urn to Dr. Hestiya<BR><BR>Take the Xan Prayer Urn to Dr. Hestiya.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_HESTIYA@@",
+   "SpecItem": "@@Q_JS_ITEM_PRAYER_URN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_URN_VANWARD@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265349,
+    "Name": "Xan Prayer Urn",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_URN_VANWARD@@",
+  "Name": "Jobe Scientists",
+  "Title": "Take the broken urn to Vanward Four",
+  "Description": "Take the broken urn to Vanward Four<BR><BR>The urn is broken. Vanward Four (Scheol Lower 1115x1360) may be able to mend it.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_KY_NPC_VANWARD@@",
+   "SpecItem": "@@Q_JS_ITEM_BROKEN_URN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_URN_DARNELL@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 265352,
+    "Name": "Broken Xan Prayer Urn",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_URN_DARNELL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the Xan Funeral Urn to Dr. Darnell",
+  "Description": "Bring the Xan Funeral Urn to Dr. Darnell<BR><BR>Vanward Four mended the urn. Bring the Xan Funeral Urn to Dr. Darnell.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_DARNELL@@",
+   "SpecItem": "@@Q_JS_ITEM_FUNERAL_URN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 226016,
+    "Name": "Xan Funeral Urn",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_SCAN@@",
+  "Name": "Jobe Scientists",
+  "Title": "A Delivery",
+  "Description": "A Delivery<BR><BR>Dr. Hestiya has a scan of Yuttos wall carvings for Dr. Jones. Take it to him.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_JONES@@",
+   "SpecItem": "@@Q_JS_ITEM_WALL_SCAN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 264007,
+    "Name": "Scan of Yuttos Wall Carvings",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_NUCLEUS_KILL@@",
+  "Name": "Jobe Scientists",
+  "Title": "Hidden Secrets",
+  "Description": "Hidden Secrets<BR><BR>Dr. Jones wants a Nucleus of Crusty Eremite. Crusty Eremites roam near The Court.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_JS_MOB_CRUSTY_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_NUCLEUS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_NUCLEUS@@",
+  "Name": "Jobe Scientists",
+  "Title": "Bring the nucleus to Dr. Jones",
+  "Description": "Bring the nucleus to Dr. Jones<BR><BR>Hand the Nucleus of Crusty Eremite to Dr. Jones.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_DR_JONES@@",
+   "SpecItem": "@@Q_JS_ITEM_NUCLEUS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 264006,
+    "Name": "Nucleus of Crusty Eremite",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_JS_THIEF@@",
+  "Name": "Jobe Scientists",
+  "Title": "Thieving Spirits",
+  "Description": "Thieving Spirits<BR><BR>Thieving Spirits around Ergo's cave stole three parts from Frank Jobin. Kill three of them.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 3,
+   "Npc": "@@Q_JS_MOB_THIEVING_SPIRIT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_JS_THIEF_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_JS_THIEF_RET@@",
+  "Name": "Jobe Scientists",
+  "Title": "Return the stolen parts to Frank Jobin",
+  "Description": "Return the stolen parts to Frank Jobin<BR><BR>You have the Igneous Rock Machine Component, the Advanced Alloy Fuse and the Crystallized Notum Circuitry. Give them back to Frank Jobin.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_IND_FRANK_JOBIN@@",
+   "SpecItem": "@@Q_JS_ITEM_IGNEOUS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_JS_R_RING@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "StartItems": [
+   {
+    "Id": 265361,
+    "Name": "Igneous Rock Machine Component",
+    "Quality": 1
+   },
+   {
+    "Id": 265664,
+    "Name": "Advanced Alloy Fuse",
+    "Quality": 1
+   },
+   {
+    "Id": 265663,
+    "Name": "Crystallized Notum Circuitry",
+    "Quality": 1
+   }
+  ]
+ }
+]

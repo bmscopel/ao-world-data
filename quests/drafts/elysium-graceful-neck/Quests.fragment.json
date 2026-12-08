@@ -1,0 +1,180 @@
+[
+ {
+  "Hash": "@@Q_GN_HARVEST_1@@",
+  "Name": "Searching for Truth",
+  "Title": "Harvest Adenium rutilus (1 of 5)",
+  "Description": "Harvest Adenium rutilus (1 of 5)<BR><BR>One With a Graceful Neck, in Elysium East, gave you a Gamma pruning knife. Use it on the red Adenium rutilus plants south of him, near the Heckler spawn at about 930 x 690. Keep the knife in your main inventory.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_GN_ITEM_KNIFE@@",
+   "WorldItem": "@@Q_GN_ITEM_PLANT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_GN_HARVEST_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259802,
+    "Name": "Gamma pruning knife",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GN_HARVEST_2@@",
+  "Name": "Searching for Truth",
+  "Title": "Harvest Adenium rutilus (2 of 5)",
+  "Description": "Harvest Adenium rutilus (2 of 5)<BR><BR>One With a Graceful Neck, in Elysium East, gave you a Gamma pruning knife. Use it on the red Adenium rutilus plants south of him, near the Heckler spawn at about 930 x 690. Keep the knife in your main inventory.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_GN_ITEM_KNIFE@@",
+   "WorldItem": "@@Q_GN_ITEM_PLANT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_GN_HARVEST_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259801,
+    "Name": "Adenium rutilua",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GN_HARVEST_3@@",
+  "Name": "Searching for Truth",
+  "Title": "Harvest Adenium rutilus (3 of 5)",
+  "Description": "Harvest Adenium rutilus (3 of 5)<BR><BR>One With a Graceful Neck, in Elysium East, gave you a Gamma pruning knife. Use it on the red Adenium rutilus plants south of him, near the Heckler spawn at about 930 x 690. Keep the knife in your main inventory.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_GN_ITEM_KNIFE@@",
+   "WorldItem": "@@Q_GN_ITEM_PLANT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_GN_HARVEST_4@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259801,
+    "Name": "Adenium rutilua",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GN_HARVEST_4@@",
+  "Name": "Searching for Truth",
+  "Title": "Harvest Adenium rutilus (4 of 5)",
+  "Description": "Harvest Adenium rutilus (4 of 5)<BR><BR>One With a Graceful Neck, in Elysium East, gave you a Gamma pruning knife. Use it on the red Adenium rutilus plants south of him, near the Heckler spawn at about 930 x 690. Keep the knife in your main inventory.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_GN_ITEM_KNIFE@@",
+   "WorldItem": "@@Q_GN_ITEM_PLANT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_GN_HARVEST_5@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259801,
+    "Name": "Adenium rutilua",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GN_HARVEST_5@@",
+  "Name": "Searching for Truth",
+  "Title": "Harvest Adenium rutilus (5 of 5)",
+  "Description": "Harvest Adenium rutilus (5 of 5)<BR><BR>One With a Graceful Neck, in Elysium East, gave you a Gamma pruning knife. Use it on the red Adenium rutilus plants south of him, near the Heckler spawn at about 930 x 690. Keep the knife in your main inventory.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_GN_ITEM_KNIFE@@",
+   "WorldItem": "@@Q_GN_ITEM_PLANT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_GN_RETURN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259801,
+    "Name": "Adenium rutilua",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_GN_RETURN@@",
+  "Name": "Searching for Truth",
+  "Title": "Bring the plants and the knife to One With a Graceful Neck",
+  "Description": "Bring the plants and the knife to One With a Graceful Neck<BR><BR>You cut five Adenium rutilus plants. Give the five plants and the Gamma pruning knife to One With a Graceful Neck in Elysium East.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GN_NPC_GRACEFUL_NECK@@",
+   "SpecItem": "@@Q_GN_ITEM_PLANT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_GN_REWARD@@",
+   "Credits": 50000,
+   "Xp": 20000
+  },
+  "StartItems": [
+   {
+    "Id": 259801,
+    "Name": "Adenium rutilua",
+    "Quality": 1
+   }
+  ]
+ }
+]

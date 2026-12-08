@@ -1,0 +1,80 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_ZIBELL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_ZIBELL@@"
+   ],
+   "Say": "first"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_ZIBELL2@@"
+   ],
+   "Say": "second"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "krank": {
+   "Text": "Do you know a Dr. Krank?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_ZIBELL@@"
+   ],
+   "Goto": "krank"
+  },
+  "analyzer": {
+   "Text": "What about the analyzer you found?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_ZIBELL@@"
+   ],
+   "Goto": "plan"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Zibell leans on a walking stick, gazing at the horizon.{/emote}"
+  },
+  "first": {
+   "Text": "Eco Red sent you? He talks too much.",
+   "Replies": [
+    "krank"
+   ]
+  },
+  "krank": {
+   "Text": "Krank. He watches me. He watches everyone out here.",
+   "Replies": [
+    "analyzer"
+   ]
+  },
+  "plan": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_ZIBELL@@}",
+    "{givequest @@Q_UBZ_V_DODGA@@}",
+    "I can't talk while Krank is around. Get rid of him. He won't tell you anything himself.",
+    "{delay 2}Dodga Demercel in the Aegean is always short of people. Maybe he'd take Krank off our hands."
+   ]
+  },
+  "second": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_ZIBELL2@@}",
+    "{givequest @@Q_UBZ_V_KRANK2@@}",
+    "Krank is packing? Then I can tell you.",
+    "{delay 2}I didn't find the device first. Krank did. He gave it to me to get rid of it. Make him tell you why."
+   ]
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ }
+}

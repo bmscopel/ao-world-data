@@ -1,0 +1,118 @@
+{
+ "@@Q_NSU_NPC_ALEKSEI_INNOKENTI@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_NPC_PETER_ROLAND@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_NPC_INA_CHARLOTTA_KERN@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_NPC_SPRYSI_DLERE@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_NPC_FOOD_PROVIDER@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_NPC_MASTER_DIVENCHY@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_NPC_GOOD_TIME_PARTY_MIXER@@": {
+  "kind": "npc",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_MOB_CHIROP@@": {
+  "kind": "mob",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_VAGABOND_CLOAK@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_POPULATION_STUDY@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_VENDOR_LICENSE@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_BRONTO_BURGER@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_SONIC_ANALYZER@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_LEET_YUMMIES@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_CLOAK@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_COMMINUTOR@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_STUDY@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_LICENSE_FOOD@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_LICENSE_DIVENCHY@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_EGGS@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_EGGS_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ANALYZER@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_YUMMIES@@": {
+  "kind": "quest",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_R_LOCK_PICK@@": {
+  "kind": "reward",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_R_BURGER@@": {
+  "kind": "reward",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_R_TORCH@@": {
+  "kind": "reward",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_R_MICROPHONE@@": {
+  "kind": "reward",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_R_DOLL@@": {
+  "kind": "reward",
+  "quest": "rk-neutral-start-up"
+ },
+ "@@Q_NSU_ITEM_BIO_COMMINUTOR@@": {
+  "kind": "item",
+  "quest": "rk-neutral-start-up"
+ }
+}

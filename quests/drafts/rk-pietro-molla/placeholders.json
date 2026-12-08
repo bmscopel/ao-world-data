@@ -1,0 +1,26 @@
+{
+ "@@Q_PM_ENVELOPE@@": {
+  "kind": "quest",
+  "quest": "rk-pietro-molla"
+ },
+ "@@Q_PM_RING@@": {
+  "kind": "quest",
+  "quest": "rk-pietro-molla"
+ },
+ "@@Q_PM_R_FURNITURE@@": {
+  "kind": "reward",
+  "quest": "rk-pietro-molla"
+ },
+ "@@Q_PM_NPC_PIETRO@@": {
+  "kind": "npc",
+  "quest": "rk-pietro-molla"
+ },
+ "@@Q_PM_ITEM_ENVELOPE@@": {
+  "kind": "item",
+  "quest": "rk-pietro-molla"
+ },
+ "@@Q_PM_ITEM_GIANNA_RING@@": {
+  "kind": "item",
+  "quest": "rk-pietro-molla"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-sean",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 1200000,
+   "Do": [
+    {
+     "Say": "They're here! Don't let them reach me!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_NPC_SEAN_CONTROLLER@@",
+      "Offset": [
+       0,
+       0,
+       -15
+      ],
+      "LifetimeSeconds": 1800,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_NPC_SEAN@@"
+  }
+ ]
+}

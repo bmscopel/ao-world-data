@@ -1,0 +1,127 @@
+{
+ "Npc": "Ergo, Elysium Guardian of Shadows",
+ "Nodes": {
+  "n0": "{emote}Suspended in mid air in front of you is this mysterious android you have heard so much about.{/emote}\n{emote}Ergo.{/emote}",
+  "n1": "{emote}Bowing is hard to do for somone lacking everything but a head, but Ergo comes pretty close with his gestures.{/emote}\n\\nYou honor me my master.  How can I be of service?",
+  "n2": "\\nScheol is a dark and evil place, it is torn and tortured by the great evil that is relentlessly ripping this world apart.\n\\nAre you quite sure you are ready for this yet my Master?",
+  "n3": "{emote}Ergo is about to speak when he suddenly stops and takes a good look at you.{/emote}\n{emote}Tilts his head one way...then the other and ponders...{/emote}\n{emote}One form for gesticulation that actually fits his anatomy...{/emote}\n{emote}And then he continues:{/emote}\nOn second thought, I guess the tasks I need done here in Elysium will be too trivial for someone like you.\n\\nWe would all be served better if I just let you through so you could take on some of the tasks I have for you there as soon as possible.\n\\nWhat say you?\n\\nDo you want to do me some favors here in Elysium first, or do you want to go straight on to Scheol?",
+  "n4": "\\nWise choice, Master!\n\\nTake this ring and use it to navigate the portal here behind me.\n\\nGood luck my Master and I hope to see you soon in the dreary depths of Lower Scheol!"
+ },
+ "Edges": {
+  "n0": {
+   "Greetings once more Ergo, good to see you again!": "n1"
+  },
+  "n1": {
+   "I wish to start my journey to Scheol.": "n2"
+  },
+  "n2": {
+   "Yes well, I feel as ready as I can get.": "n3"
+  },
+  "n3": {
+   "I think I will just go straight over to Scheol if possible.  I will probably be able to do our cause more good in there than I would here.": "n4"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Ergo, Elysium Guardian of Shadows",
+   "NpcType": 50000,
+   "NpcInstance": 1107448,
+   "Playfield": "North of Elysium",
+   "Started": 1796156399369,
+   "LastLine": 1796156489912,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Suspended in mid air in front of you is this mysterious android you have heard so much about."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nErgo."
+    },
+    {
+     "Kind": 2,
+     "Text": "Greetings once more Ergo, good to see you again!"
+    },
+    {
+     "Kind": 1,
+     "Text": "Bowing is hard to do for somone lacking everything but a head, but Ergo comes pretty close with his gestures."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou honor me my master.  How can I be of service?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I wish to start my journey to Scheol."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nScheol is a dark and evil place, it is torn and tortured by the great evil that is relentlessly ripping this world apart.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAre you quite sure you are ready for this yet my Master?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes well, I feel as ready as I can get."
+    },
+    {
+     "Kind": 1,
+     "Text": "Ergo is about to speak when he suddenly stops and takes a good look at you."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nTilts his head one way...then the other and ponders..."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nOne form for gesticulation that actually fits his anatomy..."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAnd then he continues:"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nOn second thought, I guess the tasks I need done here in Elysium will be too trivial for someone like you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWe would all be served better if I just let you through so you could take on some of the tasks I have for you there as soon as possible.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWhat say you?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nDo you want to do me some favors here in Elysium first, or do you want to go straight on to Scheol?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I think I will just go straight over to Scheol if possible.  I will probably be able to do our cause more good in there than I would here."
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWise choice, Master!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nTake this ring and use it to navigate the portal here behind me.\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGood luck my Master and I hope to see you soon in the dreary depths of Lower Scheol!"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

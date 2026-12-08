@@ -1,0 +1,101 @@
+{
+ "Npcs": [
+  "@@NPC_SU_SALINA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SU_SALINA_RETURN@@"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SU_SALINA_KILL@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_SU_SALINA_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What do you need?",
+   "If": [
+    "!HasQuest @@Q_SU_SALINA_KILL@@",
+    "!quest @@Q_SU_SALINA_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "offer"
+  },
+  "accept": {
+   "Text": "I'll do it.",
+   "If": [
+    "!HasQuest @@Q_SU_SALINA_KILL@@",
+    "!quest @@Q_SU_SALINA_KILL@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    }
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The researcher looks up from a rack of empty vials.{/emote}Oh, good, a pair of hands. The Predator Strikers out west carry something I need in their blood.",
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "offer": {
+   "Text": "Six blood samples. Kill a Striker and the sample is yours to bring back. Six of them, please, and do not let them corner you.",
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_SU_SALINA_KILL@@}",
+    "Six Strikers. I will keep the vials cold."
+   ]
+  },
+  "later": {
+   "Text": "Come back if you change your mind."
+  },
+  "busy": {
+   "Text": "Still waiting on those blood samples. The Strikers are west of here."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_SU_SALINA_RETURN@@}",
+    "Six samples, all clean. This will keep the lab busy for weeks. Thank you."
+   ]
+  },
+  "all_done": {
+   "Text": "You have done enough for me. Good luck out there."
+  }
+ }
+}

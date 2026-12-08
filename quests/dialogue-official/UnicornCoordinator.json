@@ -1,0 +1,22 @@
+{
+ "Npc": "Unicorn Coordinator",
+ "Nodes": {
+  "n0": "He eyes you with a slightly tilted head, his left eyebrow crooked."
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:49:22.042",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "He eyes you with a slightly tilted head, his left eyebrow crooked."
+    }
+   ]
+  }
+ ]
+}

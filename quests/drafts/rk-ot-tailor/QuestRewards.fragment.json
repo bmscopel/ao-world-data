@@ -1,0 +1,394 @@
+{
+ "@@Q_OTT_R_PIECE_1@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245513,
+      "Name": "Omni Special Issue Grey Gloves",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245521,
+      "Name": "Special Issue Omni Intern-Op Gloves",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245518,
+      "Name": "Omni Special Issue Executive Gloves",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245528,
+      "Name": "Omni Special Issue Black Gloves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OTT_R_PIECE_2@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245509,
+      "Name": "Omni Special Issue Grey Boots",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245520,
+      "Name": "Special Issue Omni Intern-Op Boots",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245515,
+      "Name": "Omni Special Issue Executive Boots",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245525,
+      "Name": "Omni Special Issue Black Boots",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OTT_R_PIECE_3@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245508,
+      "Name": "Omni Special Issue Grey Sleeves",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245522,
+      "Name": "Special Issue Omni Intern-Op Sleeves",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245517,
+      "Name": "Omni Special Issue Executive Sleeves",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245526,
+      "Name": "Omni Special Issue Black Sleeves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OTT_R_PIECE_4@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     },
+     {
+      "Stat": "Sex",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245505,
+      "Name": "Omni Special Issue Grey Pants",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     },
+     {
+      "Stat": "Sex",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245506,
+      "Name": "Omni Special Issue Grey Skirt",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245519,
+      "Name": "Special Issue Omni Intern-Op Pants",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245514,
+      "Name": "Omni Special Issue Executive Pants",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245524,
+      "Name": "Omni Special Issue Black Pants",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_OTT_R_PIECE_5@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     },
+     {
+      "Stat": "Sex",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245510,
+      "Name": "Omni Special Issue Grey Jacket",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 1
+     },
+     {
+      "Stat": "Sex",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245511,
+      "Name": "Omni Special Issue Grey Blouse",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245523,
+      "Name": "Special Issue Omni Intern-Op Shirt",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245516,
+      "Name": "Omni Special Issue Executive Shirt",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Breed",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 245529,
+      "Name": "Omni Special Issue Black Shirt",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

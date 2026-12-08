@@ -1,0 +1,148 @@
+{
+ "Npcs": [
+  "@@Q_DRT_NPC_GEORGE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "!quest @@Q_DRT_SOLO_DONE@@ done"
+   ],
+   "Say": "solo_first"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "take_all": {
+   "Text": "Tell us what needs doing.",
+   "If": [
+    "quest @@Q_DRT_SOLO_DONE@@ done",
+    "!HasAnyQuest @@Q_DRT_CULT@@,@@Q_DRT_SPIRIT@@,@@Q_DRT_GODDESS@@",
+    "!HasAnyQuest @@Q_DRT_CULT_LOCK@@,@@Q_DRT_SPIRIT_LOCK@@,@@Q_DRT_GODDESS_LOCK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "missions_given"
+  },
+  "wake_cult": {
+   "Text": "Where are the cultists?",
+   "If": [
+    "HasQuest @@Q_DRT_CULT@@"
+   ],
+   "Goto": "wake_cult"
+  },
+  "wake_goddess": {
+   "Text": "We're ready for her.",
+   "If": [
+    "HasQuest @@Q_DRT_GODDESS@@"
+   ],
+   "Goto": "wake_goddess"
+  },
+  "lost_disruptor": {
+   "Text": "I lost the disruptor.",
+   "If": [
+    "HasQuest @@Q_DRT_SPIRIT@@",
+    "!has @@Q_DRT_ITEM_DISRUPTOR@@"
+   ],
+   "Goto": "disruptor_again"
+  },
+  "lockout": {
+   "Text": "Why won't you give me more work?",
+   "If": [
+    "HasAnyQuest @@Q_DRT_CULT_LOCK@@,@@Q_DRT_SPIRIT_LOCK@@,@@Q_DRT_GODDESS_LOCK@@"
+   ],
+   "Goto": "lockout"
+  },
+  "leave": {
+   "Text": "Later.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "solo_first": {
+   "Text": "How did you even get in here? Go through the ruins alone first."
+  },
+  "not_now": {
+   "Text": "This is no place for you. Go back through the portal."
+  },
+  "hello": {
+   "Text": [
+    "{emote}George is crouched behind a broken pillar, whispering.{/emote}",
+    "{delay 1}Good, you're all here. The door is shut behind us now. Three things need doing."
+   ],
+   "Replies": [
+    "take_all",
+    "wake_cult",
+    "wake_goddess",
+    "lost_disruptor",
+    "lockout",
+    "leave"
+   ]
+  },
+  "missions_given": {
+   "Text": [
+    "{givequest @@Q_DRT_CULT@@}{givequest @@Q_DRT_SPIRIT@@}{givequest @@Q_DRT_GODDESS@@}",
+    "{delay 1}First, the cult. Six of them, sneaking around the Joulie Mushrooms. Three dead is enough to scatter them.",
+    "{delay 2}Then her. The Spirit Goddess shields, pulls you around and calls for help, but she never heals.",
+    "{delay 2}Her last call brings a Spirit Manifestation. Target it and use this disruptor on it. Don't chase it past the stairs."
+   ],
+   "Fail": "missions_failed"
+  },
+  "missions_failed": {
+   "Text": "Your notes are too full. Make some room and ask again."
+  },
+  "wake_cult": {
+   "Text": [
+    "{npcevent 1}",
+    "Keep your eyes open. You won't see them until they're close."
+   ]
+  },
+  "wake_goddess": {
+   "Text": [
+    "{npcevent 3}",
+    "Here she comes. Stay together."
+   ]
+  },
+  "disruptor_again": {
+   "Text": [
+    "{spawn @@Q_DRT_ITEM_DISRUPTOR@@ 1}",
+    "Here's another one. Don't drop this one too."
+   ]
+  },
+  "lockout": {
+   "Text": "We've stirred things up enough. Give it a day, then come back."
+  }
+ }
+}

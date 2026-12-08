@@ -1,0 +1,56 @@
+[
+ {
+  "Hash": "@@Q_ANC_EVA@@",
+  "Name": "Ancient Container",
+  "Title": "Kill Eva Pourais",
+  "Description": "Kill Eva Pourais<BR><BR>The Acolyte of the Unredeemed Temple took your six Insignias of Dalja and called Eva Pourais out of the dark. Kill her before she leaves. Her heirloom is yours when she falls.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_ANC_EVA_POURAIS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 1,
+  "Reward": {
+   "Hash": "@@R_ANC_EVA@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_ANC_JOSHUA@@",
+  "Name": "Ancient Container",
+  "Title": "Kill Joshua Khan",
+  "Description": "Kill Joshua Khan<BR><BR>The Acolyte of the Redeemed Temple took your six Insignias of Gilthar and called Joshua Khan out of the light. Kill him before he leaves. His heirloom is yours when he falls.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_ANC_JOSHUA_KHAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 1,
+  "Reward": {
+   "Hash": "@@R_ANC_JOSHUA@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

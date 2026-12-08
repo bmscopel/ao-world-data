@@ -1,0 +1,91 @@
+{
+ "Npcs": [
+  "@@Q_DB_NPC_MEYERS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_DB_MEYERS@@"
+   ],
+   "Say": "talk"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_SOLARE_RET@@"
+   ],
+   "Say": "solare_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_SOLARE@@"
+   ],
+   "Say": "solare_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DB_TOWER@@"
+   ],
+   "Say": "tower_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_DB_SOLARE_RET@@ done",
+    "!quest @@Q_DB_TOWER@@ done"
+   ],
+   "Say": "tower_retry"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "retry": {
+   "Text": "The codes went stale before I reached the tower.",
+   "If": [
+    "quest @@Q_DB_SOLARE_RET@@ done",
+    "!HasQuest @@Q_DB_TOWER@@",
+    "!quest @@Q_DB_TOWER@@ done"
+   ],
+   "Goto": "tower_again"
+  }
+ },
+ "Lines": {
+  "talk": {
+   "Text": [
+    "{completequest @@Q_DB_MEYERS@@}",
+    "{givequest @@Q_DB_SOLARE@@}",
+    "{emote}Meyers glances over your shoulder before he answers.{/emote}",
+    "{delay 2}Not here. Not while Jon Solare is watching. Go and talk to him, if you must; he will ask for more money than you have. Come back when he is no longer a problem."
+   ]
+  },
+  "solare_busy": {
+   "Text": "Solare is still around. I am saying nothing."
+  },
+  "solare_done": {
+   "Text": [
+    "{completequest @@Q_DB_SOLARE_RET@@}",
+    "{givequest @@Q_DB_TOWER@@}",
+    "Solare is dead? Then I can talk.",
+    "{delay 2}They pass messages through the Communications Relay Tower at Steep Shores, 709 x 476. Here are the access codes. They will not stay good for long."
+   ]
+  },
+  "tower_busy": {
+   "Text": "Steep Shores. Hurry, the codes will not last."
+  },
+  "tower_retry": {
+   "Text": "Too slow? I can get fresh codes.",
+   "Replies": [
+    "retry"
+   ]
+  },
+  "tower_again": {
+   "Text": [
+    "{givequest @@Q_DB_TOWER@@}",
+    "Fresh codes. Run."
+   ]
+  },
+  "idle": {
+   "Text": "Keep your voice down."
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "Npcs": [
+  "@@Q_BS_NPC_ERGO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BS_RETURN@@"
+   ],
+   "Say": "star"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BS_UNIT@@"
+   ],
+   "Say": "unit"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BS_CODE@@"
+   ],
+   "Say": "code"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BS_BEAST@@"
+   ],
+   "Say": "beast"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BS_NINE@@"
+   ],
+   "Say": "nine"
+  },
+  {
+   "If": [
+    "quest @@Q_BS_RETURN@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_unit": {
+   "Text": "One Who Talks with the Past lost this.",
+   "If": [
+    "HasQuest @@Q_BS_UNIT@@"
+   ],
+   "Goto": "trade"
+  },
+  "help": {
+   "Text": "I'll help you!",
+   "If": [
+    "HasQuest @@Q_BS_UNIT@@"
+   ],
+   "Goto": "unit_taken"
+  },
+  "give_code": {
+   "Text": "Here is Libra's code.",
+   "If": [
+    "HasQuest @@Q_BS_CODE@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Ergo's attention is somewhere far away.{/emote}The fire keeps its secrets. So do I."
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "unit": {
+   "Text": "{emote}Ergo turns toward you before you speak.{/emote}You carry something that does not belong to this time.",
+   "Replies": [
+    "give_unit"
+   ]
+  },
+  "story": {
+   "Text": [
+    "{emote}Ergo looks at the unit without touching it.{/emote}",
+    "{delay 2}It recorded the moment The Beast broke free of the Source. What it saw is locked, and Libra keeps the keys.",
+    "{delay 2}I cannot leave this place. Will you go where I cannot?"
+   ],
+   "Replies": [
+    "help"
+   ]
+  },
+  "unit_taken": {
+   "Text": [
+    "{take @@Q_BS_ITEM_UNIT@@ 1}{completequest @@Q_BS_UNIT@@}",
+    "Then go to Pandemonium. Libra is the first of the Zodiacs, in the middle. Bring me the code it carries."
+   ],
+   "Fail": "no_unit"
+  },
+  "no_unit": {
+   "Text": "The unit is gone from your hands. Bring it back to me."
+  },
+  "code": {
+   "Text": "Do you have Libra's code?",
+   "Replies": [
+    "give_code"
+   ]
+  },
+  "code_taken": {
+   "Text": [
+    "{take @@Q_BS_ITEM_CODE@@ 1}{completequest @@Q_BS_CODE@@}",
+    "{emote}The code flickers and goes out in Ergo's presence.{/emote}",
+    "{delay 2}Now I can see where The Beast hides. In the heart of Pandemonium. Fight it; I only need you close to it."
+   ],
+   "Fail": "no_code"
+  },
+  "no_code": {
+   "Text": "That code is not in your hands any more."
+  },
+  "beast": {
+   "Text": "The Beast, in the heart of Pandemonium. Stand in the fight. I will see it through you."
+  },
+  "nine": {
+   "Text": "The Beast opened a way to the Pyramid in the Broken Shores. Number Nine waits there. Find him."
+  },
+  "star": {
+   "Text": [
+    "{completequest @@Q_BS_RETURN@@}",
+    "{emote}Ergo is silent for a long time.{/emote}",
+    "{delay 2}So the Source is guarded after all, and the guard is you. Wear this star."
+   ]
+  },
+  "done": {
+   "Text": "The Source is quiet. For now."
+  },
+  "refused": {
+   "Text": "That is not what I need."
+  }
+ },
+ "Trades": {
+  "unit": {
+   "If": [
+    "HasQuest @@Q_BS_UNIT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BS_ITEM_UNIT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "story"
+  },
+  "code": {
+   "If": [
+    "HasQuest @@Q_BS_CODE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BS_ITEM_CODE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "code_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

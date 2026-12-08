@@ -1,0 +1,15 @@
+{
+ "slDarkRuinsTeam": {
+  "Playfields": [
+   "@@Q_DRT_PF_SUBURBS@@"
+  ],
+  "Entrance": "@@Q_DRT_ENTRANCE@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "slDarkRuins",
+   "Population": "slHostEmpty",
+   "Chests": "none",
+   "Objective": "slHost"
+  }
+ }
+}

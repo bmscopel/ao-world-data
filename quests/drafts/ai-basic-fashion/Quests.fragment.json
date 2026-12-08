@@ -1,0 +1,990 @@
+[
+ {
+  "Hash": "@@Q_BFQ_LIGHT_1@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan an Igruana (1 of 3)",
+  "Description": "Scan an Igruana (1 of 3)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on an Igruana. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_IGRUANA@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_LIGHT_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_LIGHT_2@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan a Mornitor (2 of 3)",
+  "Description": "Scan a Mornitor (2 of 3)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on a Mornitor. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_MORNITOR@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_LIGHT_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_LIGHT_3@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan an Igruana (3 of 3)",
+  "Description": "Scan an Igruana (3 of 3)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on an Igruana. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_IGRUANA@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_LIGHT_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_LIGHT_RETURN@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Return to Master Divenchy for the Light Bio Mesh",
+  "Description": "Return to Master Divenchy for the Light Bio Mesh<BR><BR>All the scans are done. Talk to Master Divenchy, north of Lake Rainys near the crash site.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_LIGHT_MESH@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_1@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan an Igruana (1 of 6)",
+  "Description": "Scan an Igruana (1 of 6)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on an Igruana. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_IGRUANA@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_HEAVY_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_2@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan a Mornitor (2 of 6)",
+  "Description": "Scan a Mornitor (2 of 6)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on a Mornitor. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_MORNITOR@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_HEAVY_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_3@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan an Igruana (3 of 6)",
+  "Description": "Scan an Igruana (3 of 6)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on an Igruana. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_IGRUANA@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_HEAVY_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_4@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan a Mornitor (4 of 6)",
+  "Description": "Scan a Mornitor (4 of 6)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on a Mornitor. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_MORNITOR@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_HEAVY_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_5@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan an Igruana (5 of 6)",
+  "Description": "Scan an Igruana (5 of 6)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on an Igruana. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_IGRUANA@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_HEAVY_6@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_6@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Scan a Mornitor (6 of 6)",
+  "Description": "Scan a Mornitor (6 of 6)<BR><BR>Master Divenchy wants the lizards south of his spot scanned in turn: Igruana, then Mornitor, and so on. Use the Meta Roentgen Scanner on a Mornitor. Out of turn, the scan does not count.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_MORNITOR@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_HEAVY_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_HEAVY_RETURN@@",
+  "Name": "Basic Fashion: Bio Mesh",
+  "Title": "Return to Master Divenchy for the Heavy Bio Mesh",
+  "Description": "Return to Master Divenchy for the Heavy Bio Mesh<BR><BR>All the scans are done. Talk to Master Divenchy, north of Lake Rainys near the crash site.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_HEAVY_MESH@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_PAD_EXTRACT@@",
+  "Name": "Basic Fashion: Anti-Perspiring Padding",
+  "Title": "Get Extract of Bodum-Minor from Herbalist Gerard",
+  "Description": "Get Extract of Bodum-Minor from Herbalist Gerard<BR><BR>Master Divenchy needs Extract of Bodum-Minor for the padding. Herbalist Gerard, at the Rhino camps in Newland Desert (about 2800 x 1690), fills a jar for 1,000 credits, or for 100 credits if you bring your own Antiseptic Jar.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DSYN_NPC_GERARD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_PAD_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_EXTRACT@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_PAD_RETURN@@",
+  "Name": "Basic Fashion: Anti-Perspiring Padding",
+  "Title": "Bring the extract to Master Divenchy",
+  "Description": "Bring the extract to Master Divenchy<BR><BR>The extract does not keep. Trade it to Master Divenchy quickly; he turns it into Anti-Perspiring Padding and gives the jar back.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_MASTER_DIVENCHY@@",
+   "SpecItem": "@@Q_BFQ_ITEM_EXTRACT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_BFQ_PEN_LETTER@@",
+  "Name": "Basic Fashion: Multi-Grip Cybernetic Soles",
+  "Title": "Deliver the letter to Gilbert Glove",
+  "Description": "Deliver the letter to Gilbert Glove<BR><BR>Penelope Magistrale, south-west of Meetmedere, wants her letter in Gilbert Glove's hands, and soon. Trade it to him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_GILBERT@@",
+   "SpecItem": "@@Q_BFQ_ITEM_LETTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_PEN_BOOTS@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_BFQ_PEN_BOOTS@@",
+  "Name": "Basic Fashion: Multi-Grip Cybernetic Soles",
+  "Title": "Bring the boots to Penelope",
+  "Description": "Bring the boots to Penelope<BR><BR>Gilbert sent a pair of boots back with you. Trade them to Penelope Magistrale.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_PENELOPE@@",
+   "SpecItem": "@@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_SOLES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_GIL_BOOK@@",
+  "Name": "Basic Fashion: Sensitive Cybernetic Fingertips",
+  "Title": "Give Gilbert Glove his book",
+  "Description": "Give Gilbert Glove his book<BR><BR>Gilbert Glove dropped his book and you picked it up. Trade it back to him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_GILBERT@@",
+   "SpecItem": "@@Q_BFQ_ITEM_GILBERTS_BOOK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_GIL_BOTTLE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_GIL_BOTTLE@@",
+  "Name": "Basic Fashion: Sensitive Cybernetic Fingertips",
+  "Title": "Deliver Gilbert's Bottle to the bartender",
+  "Description": "Deliver Gilbert's Bottle to the bartender<BR><BR>Take Gilbert's Bottle to the bartender at Neuters 'R Us in Newland City. Not Dante Karall: he works the other bar.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_BARTENDER@@",
+   "SpecItem": "@@Q_BFQ_ITEM_GILBERTS_BOTTLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_GIL_CODE_PEN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_GIL_CODE_PEN@@",
+  "Name": "Basic Fashion: Sensitive Cybernetic Fingertips",
+  "Title": "Learn Penelope's colour code",
+  "Description": "Learn Penelope's colour code<BR><BR>The machine with the fingertips wants 4, then 2, then two colour codes. Penelope Magistrale knows one. Ask her, but don't tell her why you want it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_PENELOPE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_GIL_CODE_MAR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_GIL_CODE_MAR@@",
+  "Name": "Basic Fashion: Sensitive Cybernetic Fingertips",
+  "Title": "Learn Investigator Marciello's colour code",
+  "Description": "Learn Investigator Marciello's colour code<BR><BR>Investigator Marciello, by the Meetmedere Forest grid exit, knows the other colour code. Keep your reasons to yourself.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_MARCIELLO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_GIL_READY@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_GIL_READY@@",
+  "Name": "Basic Fashion: Sensitive Cybernetic Fingertips",
+  "Title": "Return to Gilbert Glove",
+  "Description": "Return to Gilbert Glove<BR><BR>You have both colour codes. Talk to Gilbert Glove.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_GIL_MACHINE@@",
+  "Name": "Basic Fashion: Sensitive Cybernetic Fingertips",
+  "Title": "Get the fingertips from the machine",
+  "Description": "Get the fingertips from the machine<BR><BR>Gilbert's machine sits in a building sized to your level. Enter 4, then 2, then the two colour codes, pick the Sensitive Cybernetic Fingertips and activate them on the machine before you leave. If you leave without them, ask Gilbert again.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem",
+  "Summary": "find the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": "@@Q_BFQ_WORLD_FINGERTIPS_MACHINE@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_FINGERTIPS@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_FRITZ_BOOTS@@",
+  "Name": "Basic Fashion: Hair Care Contraption",
+  "Title": "Give Fritz a pair of Blue Boots",
+  "Description": "Give Fritz a pair of Blue Boots<BR><BR>Fritz, at the bar in Neuters 'R Us, wants Blue Boots. Clothing terminals and fashion shops such as Miiir's sell them. Trade him a pair.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_FRITZ@@",
+   "SpecItem": "@@Q_BFQ_ITEM_BLUE_BOOTS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_FRITZ_ASK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_FRITZ_ASK@@",
+  "Name": "Basic Fashion: Hair Care Contraption",
+  "Title": "Talk to Fritz",
+  "Description": "Talk to Fritz<BR><BR>Fritz is trying the boots on. Talk to him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_CONTRAPTION_FEMALE@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_FRITZ_DRINK@@",
+  "Name": "Basic Fashion: Hair Care Contraption",
+  "Title": "Buy Imelda Dane a New Giovanni Drink",
+  "Description": "Buy Imelda Dane a New Giovanni Drink<BR><BR>Pay the Neuters 'R Us bartender with Fritz's ID-data for a New Giovanni Drink.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_BARTENDER@@",
+   "SpecItem": "@@Q_BFQ_ITEM_ID_FRITZ@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_FRITZ_IMELDA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_FRITZ_IMELDA@@",
+  "Name": "Basic Fashion: Hair Care Contraption",
+  "Title": "Deliver the drink to Imelda Dane",
+  "Description": "Deliver the drink to Imelda Dane<BR><BR>Imelda Dane sits in the same room. Trade her the New Giovanni Drink, from Fritz.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_IMELDA@@",
+   "SpecItem": "@@Q_BFQ_ITEM_GIOVANNI_DRINK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_FRITZ_RETURN@@",
+  "Reward": {
+   "Credits": 500
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_FRITZ_RETURN@@",
+  "Name": "Basic Fashion: Hair Care Contraption",
+  "Title": "Give Fritz Imelda's message",
+  "Description": "Give Fritz Imelda's message<BR><BR>Imelda had a message for Fritz. Tell him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_CONTRAPTION@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_CHIP@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Get an ID Chip from Scientist Maud Stevens",
+  "Description": "Get an ID Chip from Scientist Maud Stevens<BR><BR>Mary-Ann, south-west of Newland City, lost her leet brb and needs an ID Chip to track him. Scientist Maud Stevens, over the hill outside the East Gate of Borealis, makes them. She sells one for 15,000 credits, or less if you haggle, or gives one for some field work.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_MAUD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MARY_BRB@@",
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_ID_CHIP@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_SCAN_1@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Tag a Pinner for Maud Stevens",
+  "Description": "Tag a Pinner for Maud Stevens<BR><BR>Maud wants a Pinner, a Tingler and a Twinger tagged, in that order. They live in Newland Desert and near the Wailing Wastes Whom-pah exit. Use her Meta Roentgen Scanner on a Pinner.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_PINNER@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MARY_SCAN_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_SCAN_2@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Tag a Tingler for Maud Stevens",
+  "Description": "Tag a Tingler for Maud Stevens<BR><BR>Maud wants a Pinner, a Tingler and a Twinger tagged, in that order. They live in Newland Desert and near the Wailing Wastes Whom-pah exit. Use her Meta Roentgen Scanner on a Tingler.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_TINGLER@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MARY_SCAN_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_SCAN_3@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Tag a Twinger for Maud Stevens",
+  "Description": "Tag a Twinger for Maud Stevens<BR><BR>Maud wants a Pinner, a Tingler and a Twinger tagged, in that order. They live in Newland Desert and near the Wailing Wastes Whom-pah exit. Use her Meta Roentgen Scanner on a Twinger.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_TWINGER@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MARY_SCAN_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_SCAN_RETURN@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Return the scanner to Maud Stevens",
+  "Description": "Return the scanner to Maud Stevens<BR><BR>All three are tagged. Trade the Meta Roentgen Scanner back to Scientist Maud Stevens.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_MAUD@@",
+   "SpecItem": "@@Q_BFQ_ITEM_META_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_BRB@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Tag brb with the ID Chip",
+  "Description": "Tag brb with the ID Chip<BR><BR>brb sits in front of the Whom-pahs in Newland City. Trade him the ID Chip.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_BRB@@",
+   "SpecItem": "@@Q_BFQ_ITEM_ID_CHIP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MARY_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MARY_RETURN@@",
+  "Name": "Basic Fashion: Transparent Thermostatic Vest",
+  "Title": "Tell Mary-Ann that brb is tagged",
+  "Description": "Tell Mary-Ann that brb is tagged<BR><BR>Mary-Ann can track brb now. Talk to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_VEST@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_SIM_ASK@@",
+  "Name": "Basic Fashion: Antiseptic Protector",
+  "Title": "Ask Ethel Anthony for the capsules",
+  "Description": "Ask Ethel Anthony for the capsules<BR><BR>Simon Stark, west of the Whom-pahs in Newland Desert, will trade an Antiseptic Protector for his Myofortis Capsules. Ethel Anthony has them, behind the Whom-pahs. Talk to her.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_ETHEL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_SIM_LUCA@@",
+  "Name": "Basic Fashion: Antiseptic Protector",
+  "Title": "Kill Filthy Luca",
+  "Description": "Kill Filthy Luca<BR><BR>Ethel won't give the pills back until Simon apologises, and her friend Filthy Luca holds them anyway. Find his hideout with the mission key and take the Myofortis Capsules from his body.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_MOB_FILTHY_LUCA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_SIM_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_CAPSULES@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_SIM_RETURN@@",
+  "Name": "Basic Fashion: Antiseptic Protector",
+  "Title": "Bring Simon Stark the capsules",
+  "Description": "Bring Simon Stark the capsules<BR><BR>Trade the Myofortis Capsules to Simon Stark.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_SIMON@@",
+   "SpecItem": "@@Q_BFQ_ITEM_MYOFORTIS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_PROTECTOR@@"
+  }
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_CONTRACT@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Sign Marciello's contract",
+  "Description": "Sign Marciello's contract<BR><BR>Investigator Marciello wants a signed contract before he shares a case. Combine an ID-extractor with an Expendable Hologram Camera to make ID-data (the camera is used up), then use the ID-data on Marciello's ID Scanner.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "assemble the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_BFQ_ITEM_SIGNED_CONTRACT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MAR_START@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_START@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Give Marciello the scanner and the contract",
+  "Description": "Give Marciello the scanner and the contract<BR><BR>Trade Investigator Marciello his ID Scanner and the Signed Contract together.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_MARCIELLO@@",
+   "SpecItem": "@@Q_BFQ_ITEM_SIGNED_CONTRACT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_BAR@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Ask the bartender who drinks whiskey",
+  "Description": "Ask the bartender who drinks whiskey<BR><BR>The killer wore red and drank whiskey. The bartender at Neuters 'R Us knows his whiskey drinkers.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_BARTENDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MAR_MISA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_MISA@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Ask Misa Ramirez who wore red",
+  "Description": "Ask Misa Ramirez who wore red<BR><BR>Misa Ramirez, behind the first door on the left inside Neuters 'R Us, notices clothes.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_MISA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MAR_MIXER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_MIXER@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Ask the Good Time Party Mixer about the suspect",
+  "Description": "Ask the Good Time Party Mixer about the suspect<BR><BR>Two suspects are left. The Good Time Party Mixer, across from the Bronto Burger food court in Newland City, saw which one it was.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_NSU_NPC_GOOD_TIME_PARTY_MIXER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MAR_TAG@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_TAG@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Tag the suspect",
+  "Description": "Tag the suspect<BR><BR>Use the ID Disk on the suspect.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BFQ_NPC_SUSPECT@@",
+   "SpecItem": "@@Q_BFQ_ITEM_ID_DISK@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BFQ_MAR_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BFQ_MAR_RETURN@@",
+  "Name": "Basic Fashion: Body Heat Pattern Analyzer",
+  "Title": "Report to Investigator Marciello",
+  "Description": "Report to Investigator Marciello<BR><BR>The suspect is tagged. Tell Investigator Marciello.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BFQ_R_ANALYZER@@"
+  }
+ }
+]

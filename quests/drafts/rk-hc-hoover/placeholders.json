@@ -1,0 +1,30 @@
+{
+ "@@Q_HCH_NPC_HOOVER@@": {
+  "kind": "npc",
+  "quest": "rk-hc-hoover"
+ },
+ "@@Q_HCH_ITEM_RECEIPT@@": {
+  "kind": "item",
+  "quest": "rk-hc-hoover"
+ },
+ "@@Q_HCH_DCSD@@": {
+  "kind": "quest",
+  "quest": "rk-hc-hoover"
+ },
+ "@@Q_HCH_RECEIPT@@": {
+  "kind": "quest",
+  "quest": "rk-hc-hoover"
+ },
+ "@@Q_HCH_NOTE@@": {
+  "kind": "quest",
+  "quest": "rk-hc-hoover"
+ },
+ "@@Q_HCH_R_RECEIPT@@": {
+  "kind": "reward",
+  "quest": "rk-hc-hoover"
+ },
+ "@@Q_HCH_R_NOTE@@": {
+  "kind": "reward",
+  "quest": "rk-hc-hoover"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "Npcs": [
+  "@@NPC_ANC_ACOLYTE_REDEEMED@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ANC_JOSHUA@@"
+   ],
+   "Say": "waiting"
+  },
+  {
+   "Say": "presence"
+  }
+ ],
+ "Lines": {
+  "presence": {
+   "Text": "{emote}The Acolyte kneels where the prophet fell, hands open, waiting for an offering.{/emote}"
+  },
+  "waiting": {
+   "Text": "{emote}The Acolyte does not look at you. Your offering has already been made.{/emote}"
+  },
+  "ritual": {
+   "Text": [
+    "{npcevent 1}{take @@ITEM_ANC_INSIGNIA_GILTHAR@@ 6}{givequest @@Q_ANC_JOSHUA@@}",
+    "{emote}The Acolyte closes his hands over the insignias. They burn white, and something answers.{/emote}"
+   ],
+   "Fail": "ritual_fail"
+  },
+  "ritual_fail": {
+   "Text": "{emote}The Acolyte's hands stay closed. Nothing is taken.{/emote}"
+  },
+  "refused": {
+   "Text": "{emote}The Acolyte lets the offering fall back into your hands. Six of Gilthar's insignias, nothing else, and only once. Those who march with the clans find no answer here.{/emote}"
+  }
+ },
+ "Trades": {
+  "insignias": {
+   "If": [
+    "!HasQuest @@Q_ANC_JOSHUA@@",
+    "!quest @@Q_ANC_JOSHUA@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 99
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_ANC_INSIGNIA_GILTHAR@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual"
+  }
+ },
+ "TradeRefused": "refused"
+}

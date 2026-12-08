@@ -1,0 +1,408 @@
+[
+ {
+  "Hash": "@@Q_VGK_TAG_01@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Savvy Spinetooth, Blessed by Cama",
+  "Description": "Find Savvy Spinetooth, Blessed by Cama<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 1490x1150. The timer starts again after each find.<BR><BR><font color=\"#FFFFFF\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#006699\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#006699\">Find Demon of Water</font><BR><font color=\"#006699\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#006699\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#006699\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#006699\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_SAVVY_SPINETOOTH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_02@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_02@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Algor Eremite, Blessed by Cama",
+  "Description": "Find Algor Eremite, Blessed by Cama<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 1280x930. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#FFFFFF\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#006699\">Find Demon of Water</font><BR><font color=\"#006699\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#006699\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#006699\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#006699\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_ALGOR_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_03@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_03@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Demon of Water",
+  "Description": "Find Demon of Water<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 2500x1940. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#FFFFFF\">Find Demon of Water</font><BR><font color=\"#006699\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#006699\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#006699\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#006699\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_DEMON_OF_WATER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_04@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_04@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Son-Len, Blessed by Cama",
+  "Description": "Find Son-Len, Blessed by Cama<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 3270x1730; pull the lever outside the Unredeemed temple first. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#FFFFFF\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#006699\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#006699\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#006699\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_SON_LEN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_05@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_05@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Corpse Sucker, Blessed by Cama",
+  "Description": "Find Corpse Sucker, Blessed by Cama<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 1450x2490, in a cave. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#FFFFFF\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#006699\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#006699\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_CORPSE_SUCKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_06@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_06@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Wandering Chemist, Blessed by Cama",
+  "Description": "Find Wandering Chemist, Blessed by Cama<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 1050x1520. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#FFFFFF\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#006699\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_WANDERING_CHEMIST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_07@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_07@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Frosty Rafter, Twice Marked",
+  "Description": "Find Frosty Rafter, Twice Marked<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 2360x750. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#FFFFFF\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#006699\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_FROSTY_RAFTER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_08@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_08@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Or Mada of the Furious Fists",
+  "Description": "Find Or Mada of the Furious Fists<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 990x155, Glacier Hill. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#FFFFFF\">Find Or Mada of the Furious Fists</font><BR><font color=\"#006699\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_OR_MADA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_09@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_09@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Hiisi Warrior, Blessed by Cama",
+  "Description": "Find Hiisi Warrior, Blessed by Cama<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 1975x1070. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#FFFFFF\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#006699\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_HIISI_WARRIOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_TAG_10@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_TAG_10@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Find Len-We",
+  "Description": "Find Len-We<BR><BR>Follower Yutt-Pi Van wants proof that you know Penumbra. Find the creatures he named and look at them: target each one. This one is at 1051x230, Glacier Hill. The timer starts again after each find.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#FFFFFF\">Find Len-We</font><BR><font color=\"#006699\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_VGK_MOB_LEN_WE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_SCAN_1@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_VGK_SCAN_1@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Scan the Fragments of the Source (1 of 5)",
+  "Description": "Scan the Fragments of the Source (1 of 5)<BR><BR>Combine Fragments of the Source with the Source Fragment Scanner (shift and right-click a Fragment onto it). Seven Fragments fill a scanner, and it shows Scan completed. Keep every completed scanner: Follower Yutt-Pi Van wants five.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#909090\">Find Len-We</font><BR><font color=\"#FFFFFF\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VGK_ITEM_SCAN_DONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_SCAN_2@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 236642,
+    "Name": "Source Fragment Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VGK_SCAN_2@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Scan the Fragments of the Source (2 of 5)",
+  "Description": "Scan the Fragments of the Source (2 of 5)<BR><BR>Combine Fragments of the Source with the Source Fragment Scanner (shift and right-click a Fragment onto it). Seven Fragments fill a scanner, and it shows Scan completed. Keep every completed scanner: Follower Yutt-Pi Van wants five.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#909090\">Find Len-We</font><BR><font color=\"#FFFFFF\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VGK_ITEM_SCAN_DONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_SCAN_3@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 236642,
+    "Name": "Source Fragment Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VGK_SCAN_3@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Scan the Fragments of the Source (3 of 5)",
+  "Description": "Scan the Fragments of the Source (3 of 5)<BR><BR>Combine Fragments of the Source with the Source Fragment Scanner (shift and right-click a Fragment onto it). Seven Fragments fill a scanner, and it shows Scan completed. Keep every completed scanner: Follower Yutt-Pi Van wants five.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#909090\">Find Len-We</font><BR><font color=\"#FFFFFF\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VGK_ITEM_SCAN_DONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_SCAN_4@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 236642,
+    "Name": "Source Fragment Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VGK_SCAN_4@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Scan the Fragments of the Source (4 of 5)",
+  "Description": "Scan the Fragments of the Source (4 of 5)<BR><BR>Combine Fragments of the Source with the Source Fragment Scanner (shift and right-click a Fragment onto it). Seven Fragments fill a scanner, and it shows Scan completed. Keep every completed scanner: Follower Yutt-Pi Van wants five.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#909090\">Find Len-We</font><BR><font color=\"#FFFFFF\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VGK_ITEM_SCAN_DONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_SCAN_5@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 236642,
+    "Name": "Source Fragment Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VGK_SCAN_5@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Scan the Fragments of the Source (5 of 5)",
+  "Description": "Scan the Fragments of the Source (5 of 5)<BR><BR>Combine Fragments of the Source with the Source Fragment Scanner (shift and right-click a Fragment onto it). Seven Fragments fill a scanner, and it shows Scan completed. Keep every completed scanner: Follower Yutt-Pi Van wants five.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#909090\">Find Len-We</font><BR><font color=\"#FFFFFF\">Scan the Fragments of the Source</font><BR><font color=\"#006699\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "Assemble",
+  "Summary": "make the spec item by tradeskill",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_VGK_ITEM_SCAN_DONE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_VGK_RETURN@@",
+  "ExpiresAfterHours": 500,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 236642,
+    "Name": "Source Fragment Scanner",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_VGK_RETURN@@",
+  "Name": "Vanya Garden Key",
+  "Title": "Return to Follower Yutt-Pi Van",
+  "Description": "Return to Follower Yutt-Pi Van<BR><BR>You have five completed scanners. Bring them to Follower Yutt-Pi Van in the north-east Unredeemed temple.<BR><BR><font color=\"#909090\">Find Savvy Spinetooth, Blessed by Cama</font><BR><font color=\"#909090\">Find Algor Eremite, Blessed by Cama</font><BR><font color=\"#909090\">Find Demon of Water</font><BR><font color=\"#909090\">Find Son-Len, Blessed by Cama</font><BR><font color=\"#909090\">Find Corpse Sucker, Blessed by Cama</font><BR><font color=\"#909090\">Find Wandering Chemist, Blessed by Cama</font><BR><font color=\"#909090\">Find Frosty Rafter, Twice Marked</font><BR><font color=\"#909090\">Find Or Mada of the Furious Fists</font><BR><font color=\"#909090\">Find Hiisi Warrior, Blessed by Cama</font><BR><font color=\"#909090\">Find Len-We</font><BR><font color=\"#909090\">Scan the Fragments of the Source</font><BR><font color=\"#FFFFFF\">Return to Follower Yutt-Pi Van</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_VGK_R_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

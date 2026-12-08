@@ -1,0 +1,554 @@
+{
+ "@@Q_ACH_R_MARK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236656,
+      "Name": "Mark of the Lost Souls",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ACH_R_SPIKE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 234602,
+      "Name": "Demonic Spike",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ACH_R_RING@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226065,
+      "Name": "Achromic Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226065,
+      "Name": "Achromic Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226065,
+      "Name": "Achromic Ring for the Artillery Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226066,
+      "Name": "Achromic Ring for the Control Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226066,
+      "Name": "Achromic Ring for the Control Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226067,
+      "Name": "Achromic Ring for the Extermination Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226067,
+      "Name": "Achromic Ring for the Extermination Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226069,
+      "Name": "Achromic Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226069,
+      "Name": "Achromic Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226069,
+      "Name": "Achromic Ring for the Support Unit",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ACH_R_SKIP@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226065,
+      "Name": "Achromic Ring for the Artillery Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226065,
+      "Name": "Achromic Ring for the Artillery Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226065,
+      "Name": "Achromic Ring for the Artillery Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226066,
+      "Name": "Achromic Ring for the Control Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226066,
+      "Name": "Achromic Ring for the Control Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226067,
+      "Name": "Achromic Ring for the Extermination Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226067,
+      "Name": "Achromic Ring for the Extermination Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226068,
+      "Name": "Achromic Ring for the Infantry Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226069,
+      "Name": "Achromic Ring for the Support Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226069,
+      "Name": "Achromic Ring for the Support Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 226069,
+      "Name": "Achromic Ring for the Support Unit",
+      "Ql": 1
+     },
+     {
+      "Hash": "@@Q_ACH_ITEM_SCUBA@@",
+      "Name": "Scuba gear (id unknown)",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

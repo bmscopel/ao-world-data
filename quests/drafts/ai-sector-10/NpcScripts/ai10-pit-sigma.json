@@ -1,0 +1,57 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai10-pit-sigma",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": 600000,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "keep"
+     }
+    },
+    {
+     "Despawn": true
+    },
+    {
+     "Label": "keep"
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    10000,
+    15000
+   ],
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI10_MOB_SIGMA_FLAME@@",
+      "Count": 3,
+      "Radius": 8,
+      "LifetimeSeconds": 20,
+      "JoinFight": false
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI10_MOB_SIGMA_BOSS@@"
+  }
+ ]
+}

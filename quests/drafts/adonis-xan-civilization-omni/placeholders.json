@@ -1,0 +1,418 @@
+{
+ "@@Q_XCO_NPC_POINTS_THE_WAY@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_GREETS_WANDERERS@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_FOURTH_WATCH_DOWN@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_XUM_NAR_DAL@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_SCOTT_FREE@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_KOUMAS@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_STEFFENSEN@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_GIVES_WARNINGS@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_JACKSON_TURNFLOAT@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_REMEMBERS_THE_PAST@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NPC_MOURNING_CALAMITY_FIVE@@": {
+  "kind": "npc",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_STINGER@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_CASCADING_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_VOLUMINOUS_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_SLINKING_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_MAGNANIMOUS_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_DEN_LOSA@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_EL_KAEL@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_CAR_MEA@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_SCINTILLATED_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_AMOK_BARATON@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_RUINS_GUARDIAN@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_RUINS_DEFENDER@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_RUINS_PROTECTOR@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_SIZZLING_SYNAPTID@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_LONE_SHARK@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_AEGIS_BLORRG@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_MUDDY_DRYAD@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_MOLOKH@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_HECKLER_ELEMENTS@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_HECKLER_HARMONY@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_HECKLER_DREAMS@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_DORMANT_GOLEM@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_NUMB_EREMITE@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_BRISK_DRYAD@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_MALAH_DOR@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MOB_TAGNAT@@": {
+  "kind": "mob",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_BUNDLE_OF_FISH@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_SHARD_GREEN@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_SHARD_PEACH@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_SHARD_PURPLE@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_GELATINOUS@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_TENTACLES@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_RHOPALIUM@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_DRYAD_TISSUE@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_SOOTHING_MIXTURE@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_SCANNER@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_FIND_GREETER@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_STINGER@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_INSIGNIAS@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_FISH@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SPIRIT_CASC@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SPIRIT_VOL@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SPIRIT_SLINK@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SPIRIT_MAGN@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_KANEL_1@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SPIRITS_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_DEN_LOSA@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_EL_KAEL@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_CAR_MEA@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_KANEL_2@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_CUSTODIAN_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SHARD_1@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SHARD_2@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SHARD_3@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_KANEL_3@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SHARDS_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_AMOK@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_KANEL_4@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_AMOK_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_RUINS_GUARDIAN@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_RUINS_DEFENDER@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_RUINS_PROTECTOR@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_EMBRYO@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_RUINS_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SYNAPTID@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_LONE_SHARK@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_BLORRG_1@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_BLORRG_2@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_BLORRG_3@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_ADVENTS@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_BLORRG_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_DRYAD@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_DRYAD_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_LEAVES@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_AMBERGRIS@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MIXTURE@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_NCU@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MIXTURE_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SCAN_ELEMENTS@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SCAN_HARMONY@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SCAN_DREAMS@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SCAN_GOLEM@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_WILLS@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_SCAN_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_NUMB@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_BRISK@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_MALAH@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_REMEMBER_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_TAGNAT@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_R_BRAIN@@": {
+  "kind": "reward",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_TAGNAT_RET@@": {
+  "kind": "quest",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_LEAVES@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ },
+ "@@Q_XCO_ITEM_AMBERGRIS@@": {
+  "kind": "item",
+  "quest": "adonis-xan-civilization-omni"
+ }
+}

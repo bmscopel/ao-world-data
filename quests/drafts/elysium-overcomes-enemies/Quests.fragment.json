@@ -1,0 +1,246 @@
+[
+ {
+  "Hash": "@@Q_OE_FEARS_KILL@@",
+  "Name": "Overcome Your Fears",
+  "Title": "Kill the Malah-Fama Prophetess",
+  "Description": "Kill the Malah-Fama Prophetess<BR><BR>One Who Overcomes Enemies, near Remnans in Elysium North (1450 x 870), wants you to face your fear. Kill the Malah-Fama Prophetess, west along the hill path. Level 200 Hiathlin Patrols wander nearby.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_PROPHETESS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_OE_FEARS_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_OE_FEARS_RETURN@@",
+  "Name": "Overcome Your Fears",
+  "Title": "Give the Eye of the Prophetess to One Who Overcomes Enemies",
+  "Description": "Give the Eye of the Prophetess to One Who Overcomes Enemies<BR><BR>You took the Eye of the Prophetess. Give it to One Who Overcomes Enemies near Remnans.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_NPC_OVERCOMES_ENEMIES@@",
+   "SpecItem": "@@Q_OE_ITEM_EYE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_FEARS@@",
+   "Credits": 0,
+   "Xp": 50000
+  },
+  "StartItems": [
+   {
+    "Id": 259805,
+    "Name": "Eye of the Prophetess",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_BEAN_SIDHE@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Bean Sidhe in the Elysium Catacombs",
+  "Description": "Kill Bean Sidhe in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Bean Sidhe in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_BEAN_SIDHE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_EMISSARY@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Emissary in the Elysium Catacombs",
+  "Description": "Kill Emissary in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Emissary in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_EMISSARY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_ARAWN@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Arawn in the Elysium Catacombs",
+  "Description": "Kill Arawn in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Arawn in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_ARAWN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_MARE@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Mare in the Elysium Catacombs",
+  "Description": "Kill Mare in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Mare in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_MARE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_HERNE@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Herne in the Elysium Catacombs",
+  "Description": "Kill Herne in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Herne in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_HERNE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_SLAUGH@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Slaugh in the Elysium Catacombs",
+  "Description": "Kill Slaugh in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Slaugh in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_SLAUGH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_OE_CHALLENGE_BLOOD@@",
+  "Name": "Face a Challenge",
+  "Title": "Kill Blood in the Elysium Catacombs",
+  "Description": "Kill Blood in the Elysium Catacombs<BR><BR>One Who Overcomes Enemies set you a challenge: kill Blood in the Elysium Catacombs, entered from the Redeemed or Unredeemed temple. The catacombs are dangerous; bring a team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OE_MOB_BLOOD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OE_REWARD_CHALLENGE@@",
+   "Credits": 0,
+   "Xp": 0
+  },
+  "ExpiresAfterHours": 10
+ }
+]

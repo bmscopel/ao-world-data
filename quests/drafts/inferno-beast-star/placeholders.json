@@ -1,0 +1,54 @@
+{
+ "@@Q_BS_TALK_PAST@@": {
+  "kind": "quest",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_UNIT@@": {
+  "kind": "quest",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_CODE@@": {
+  "kind": "quest",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_BEAST@@": {
+  "kind": "quest",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_NINE@@": {
+  "kind": "quest",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_R_STAR@@": {
+  "kind": "reward",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_NPC_INVITED_LAST@@": {
+  "kind": "npc",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_NPC_ERGO@@": {
+  "kind": "npc",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_NPC_NUMBER_NINE@@": {
+  "kind": "npc",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_MOB_BEAST@@": {
+  "kind": "mob",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_ITEM_UNIT@@": {
+  "kind": "item",
+  "quest": "inferno-beast-star"
+ },
+ "@@Q_BS_ITEM_CODE@@": {
+  "kind": "item",
+  "quest": "inferno-beast-star"
+ }
+}

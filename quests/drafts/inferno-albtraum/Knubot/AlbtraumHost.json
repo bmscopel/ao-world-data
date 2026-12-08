@@ -1,0 +1,81 @@
+{
+ "Npcs": [
+  "@@Q_ALB_NPC_HOST@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "wake": {
+   "Text": "Wake the three guardians.",
+   "If": [
+    "HasAnyQuest @@Q_ALB_CASING@@,@@Q_ALB_FUEL@@,@@Q_ALB_DETONATOR@@"
+   ],
+   "Goto": "wake"
+  },
+  "call": {
+   "Text": "Call the Keeper of Tortured Souls.",
+   "If": [
+    "quest @@Q_ALB_PARTS@@ done"
+   ],
+   "Goto": "keeper"
+  },
+  "fight": {
+   "Text": "I stand against the Keeper too.",
+   "If": [
+    "quest @@Q_ALB_PARTS@@ done",
+    "!HasQuest @@Q_ALB_KEEPER@@"
+   ],
+   "Goto": "fight"
+  },
+  "leave": {
+   "Text": "I will look around.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A small Yutto sits very still among the dead.{/emote}",
+    "{delay 1}The door is shut now. Only those who came in with you are here."
+   ],
+   "Replies": [
+    "wake",
+    "call",
+    "fight",
+    "leave"
+   ]
+  },
+  "wake": {
+   "Text": [
+    "{npcevent 2}",
+    "{emote}The Yutto whispers three names into the dark.{/emote}",
+    "{delay 2}They are awake. If they are already up, they will not wake twice so soon."
+   ]
+  },
+  "keeper": {
+   "Text": [
+    "{npcevent 1}",
+    "{givequest @@Q_ALB_KEEPER@@}",
+    "{emote}The Yutto lifts its head and calls a name into the dark.{/emote}",
+    "{delay 2}He is coming. The Keeper of Tortured Souls. Do not stand still."
+   ],
+   "Fail": "keeper_up"
+  },
+  "keeper_up": {
+   "Text": "He has already been called. He will not come twice so soon.",
+   "Replies": [
+    "fight",
+    "leave"
+   ]
+  },
+  "fight": {
+   "Text": [
+    "{givequest @@Q_ALB_KEEPER@@}",
+    "Then stand with the others. Watch for the Soul Stealers he brings."
+   ]
+  }
+ }
+}

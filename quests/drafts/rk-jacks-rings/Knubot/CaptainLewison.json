@@ -1,0 +1,187 @@
+{
+ "Npcs": [
+  "@@Q_JR_NPC_LEWISON@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JR_SOL@@"
+   ],
+   "Say": "expected"
+  },
+  {
+   "If": [
+    "quest @@Q_JR_SOL@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "not_now"
+  },
+  {
+   "Say": "other"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "Do you have work for me?",
+   "If": [
+    "!quest @@Q_JR_SOL@@ done",
+    "!HasQuest @@Q_JR_SOL@@"
+   ],
+   "Goto": "offer"
+  },
+  "accept": {
+   "Text": "I'll find a clone.",
+   "If": [
+    "!quest @@Q_JR_SOL@@ done",
+    "!HasQuest @@Q_JR_SOL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given"
+  },
+  "hand_over": {
+   "Text": "I have the Bloodstained Dog-tag.",
+   "If": [
+    "HasQuest @@Q_JR_SOL@@"
+   ],
+   "Goto": "trade"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The captain returns a salute you did not give.{/emote}At ease, soldier.",
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "offer": {
+   "Text": [
+    "We lost a man to Jack's clones in Varmint Woods. One of them still carries his dog-tag. Bring it home.",
+    "{delay 2}The clones show up at the Soul Swapper camps. Do not bother with the real Jack, he never has it."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_JR_SOL@@}",
+    "Varmint Woods. Come back when you have it."
+   ],
+   "Replies": [
+    "hand_over"
+   ]
+  },
+  "later": {
+   "Text": "Suit yourself."
+  },
+  "not_now": {
+   "Text": "Come back when you are seasoned enough to face Jack's clones."
+  },
+  "other": {
+   "Text": "I only deal with my own kind. Find the soldier who wants what you carry."
+  },
+  "expected": {
+   "Text": "Do you have the Bloodstained Dog-tag?",
+   "Replies": [
+    "hand_over",
+    "decline"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not it. I want the Bloodstained Dog-tag."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_JR_SOL@@}",
+    "{emote}He closes his hand around the tag.{/emote}Thank you. Take the Band of Dog Molars."
+   ]
+  },
+  "after": {
+   "Text": "Still wearing the ring? Good."
+  }
+ },
+ "Trades": {
+  "item": {
+   "If": [
+    "HasQuest @@Q_JR_SOL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JR_ITEM_DOGTAG@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

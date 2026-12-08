@@ -1,0 +1,463 @@
+{
+ "Npc": "Omni-Tek Equipment Vendor",
+ "Nodes": {
+  "n0": "Greetings, newcomer!\n\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\nExcellent choice!\n\\n\n{emote}The Omni-Tek Equipment Vendor nods at you approvingly.{/emote}\n\\nYou will be rewarded for your dedication and service to this great corporation.\n\\nIf you need armor upgrades and new equipment, you've come to the right person.",
+  "n1": "Yep! Great stuff, only wearable by Omni-Tek Employees!\n\\nAll you need is some Newcomer's Armor to upgrade.",
+  "n2": "Well, then why don't you go and get it? Either talk talk to the Equipment Vendor over by the Control Bridge.\nHe sells the Newcomer's Armor.\\nOr talk to the Shuttleport Manger, Travis Molen, I have heard that you can get the armor from him if you help him out.\\nCome back here when you've gotten some Newcomer's Armor and I'll help you get it upgraded, sound like a plan?"
+ },
+ "Edges": {
+  "n0": {
+   "Armor upgrades?": "n1"
+  },
+  "n1": {
+   "I don't have any Newcomer's Armor yet.": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 11
+ },
+ "Conversations": [
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1037315,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629206583,
+   "LastLine": 1795629217683,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1037315,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795631452181,
+   "LastLine": 1795631463138,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795179897008,
+   "LastLine": 1795179907940,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795180012213,
+   "LastLine": 1795180814965,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    },
+    {
+     "Kind": 2,
+     "Text": "Armor upgrades?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yep! Great stuff, only wearable by Omni-Tek Employees!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAll you need is some Newcomer's Armor to upgrade."
+    },
+    {
+     "Kind": 2,
+     "Text": "I don't have any Newcomer's Armor yet."
+    },
+    {
+     "Kind": 0,
+     "Text": "Well, then why don't you go and get it? Either talk talk to the Equipment Vendor over by the Control Bridge.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " He sells the Newcomer's Armor.\\nOr talk to the Shuttleport Manger, Travis Molen, I have heard that you can get the armor from him if you help him out.\\nCome back here when you've gotten some Newcomer's Armor and I'll help you get it upgraded, sound like a plan?"
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795182253518,
+   "LastLine": 1795182264632,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795182996096,
+   "LastLine": 1795183007006,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795183213495,
+   "LastLine": 1795183224702,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184076185,
+   "LastLine": 1795184087182,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184286561,
+   "LastLine": 1795184297415,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184780560,
+   "LastLine": 1795184791534,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Equipment Vendor",
+   "NpcType": 50000,
+   "NpcInstance": 1097799,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795185015456,
+   "LastLine": 1795185026433,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings, newcomer!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI see you have chosen to become a loyal and hard-working Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " Excellent choice!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Omni-Tek Equipment Vendor nods at you approvingly."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou will be rewarded for your dedication and service to this great corporation.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you need armor upgrades and new equipment, you've come to the right person."
+    }
+   ]
+  }
+ ]
+}

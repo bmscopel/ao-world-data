@@ -1,0 +1,49 @@
+[
+ {
+  "Hash": "@@Q_AI42_RUN@@",
+  "Name": "Sector 42: the raid",
+  "Title": "Sector 42: take down the Artillery Commanders",
+  "Description": "Sector 42: take down the Artillery Commanders<BR><BR>The Unicorns authorised your entry into Sector 42. Destroy the three Signal Towers at the same time, twice, kill the generals in between, and then the Artillery Commanders. You have about an hour and a half before the recall beacon pulls you out.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AI42_MOB_ARTILLERY_COMMANDER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2
+ },
+ {
+  "Hash": "@@Q_AI42_PLAN@@",
+  "Name": "Kyr'Ozch Invasion Plan",
+  "Title": "Bring the Invasion Plan to the Unicorn High Commander",
+  "Description": "Bring the Invasion Plan to the Unicorn High Commander<BR><BR>The Security Administrator wants the Kyr'Ozch Invasion Plan in the hands of the Unicorn High Commander, north of ICC Andromeda.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_AI42_R_CONTROLLER@@"
+  }
+ }
+]

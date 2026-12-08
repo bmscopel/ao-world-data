@@ -1,0 +1,28 @@
+{
+ "slTrialNascenceMolokh": {
+  "Playfields": [
+   "@@Q_SIR_PF_MOLOKH@@"
+  ],
+  "Entrance": "@@Q_SIR_ENTRANCE_MOLOKH@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "slTrial",
+   "Population": "slTrialEmpty",
+   "Chests": "none",
+   "Objective": "slTrialBoss"
+  }
+ },
+ "slTrialNascenceMenace": {
+  "Playfields": [
+   "@@Q_SIR_PF_TRIAL@@"
+  ],
+  "Entrance": "@@Q_SIR_ENTRANCE_TRIAL@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "slTrial",
+   "Population": "slTrialEmpty",
+   "Chests": "none",
+   "Objective": "slTrialBoss"
+  }
+ }
+}

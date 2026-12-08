@@ -1,0 +1,138 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_BERTA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_COOK@@"
+   ],
+   "Say": "cook_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_DELIVER@@"
+   ],
+   "Say": "cook_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_rib": {
+   "Text": "I lost the prime rib.",
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_COOK@@",
+    "!has @@Q_CSU_ITEM_BRONTO_PRIME_RIB@@"
+   ],
+   "Goto": "new_rib"
+  },
+  "lost_meat": {
+   "Text": "I lost the meat.",
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_COOK@@",
+    "!has @@Q_CSU_ITEM_BRONTO_MEAT@@"
+   ],
+   "Goto": "new_meat"
+  },
+  "lost_stew": {
+   "Text": "I lost the stew.",
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_DELIVER@@",
+    "!has @@Q_CSU_ITEM_BRONTO_STEW@@"
+   ],
+   "Goto": "new_stew"
+  },
+  "lost_rib_burger": {
+   "Text": "I lost the rib burger.",
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_DELIVER@@",
+    "!has @@Q_CSU_ITEM_BRONTO_RIB_BURGER@@"
+   ],
+   "Goto": "new_rib_burger"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Bronto burgers, best in Tir! Bring your own bronto and I'll cook it for free."
+  },
+  "cook_expected": {
+   "Text": [
+    "Raw bronto? Let's see it.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_rib",
+    "lost_meat"
+   ]
+  },
+  "cooked": {
+   "Text": [
+    "{completequest @@Q_CSU_BRONTO_COOK@@}",
+    "{emote}Berta works the grill.{/emote}",
+    "{delay 2}One stew, one rib burger. Tell Nodda it's my best work."
+   ]
+  },
+  "cook_busy": {
+   "Text": "That stew is for Nodda. Don't eat it on the way.",
+   "Replies": [
+    "lost_stew",
+    "lost_rib_burger"
+   ]
+  },
+  "refused": {
+   "Text": "I need the prime rib and the meat together."
+  },
+  "new_rib": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_BRONTO_PRIME_RIB@@ 1}",
+    "{emote}Berta checks the cold store.{/emote}One prime rib. I'll put it on Nodda's tab."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "new_meat": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_BRONTO_MEAT@@ 1}",
+    "Bronto meat I always have. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "new_stew": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_BRONTO_STEW@@ 1}",
+    "You ate it, didn't you? Here's another bowl. For Nodda!"
+   ],
+   "Fail": "no_room"
+  },
+  "new_rib_burger": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_BRONTO_RIB_BURGER@@ 1}",
+    "{emote}Berta flips another burger.{/emote}Straight to Nodda this time."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "meat": {
+   "If": [
+    "HasQuest @@Q_CSU_BRONTO_COOK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_BRONTO_PRIME_RIB@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CSU_ITEM_BRONTO_MEAT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "cooked"
+  }
+ },
+ "TradeRefused": "refused"
+}

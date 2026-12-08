@@ -1,0 +1,31 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_DaljaSanct_Diviner",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Label": "idle"
+    },
+    {
+     "Wait": 900000
+    },
+    {
+     "If": {
+      "HasTarget": true,
+      "Goto": "idle"
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@MOB_DSA_DIVINER@@"
+  }
+ ]
+}

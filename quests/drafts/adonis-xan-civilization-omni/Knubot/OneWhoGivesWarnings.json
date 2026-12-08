@@ -1,0 +1,203 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_GIVES_WARNINGS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_MIXTURE_RET@@"
+   ],
+   "Say": "mixture"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_XCO_SCAN_RET@@"
+   ],
+   "Say": "ret"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_XCO_LEAVES@@,@@Q_XCO_AMBERGRIS@@,@@Q_XCO_MIXTURE@@"
+   ],
+   "Say": "busy_mix"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_XCO_SCAN_ELEMENTS@@,@@Q_XCO_SCAN_HARMONY@@,@@Q_XCO_SCAN_DREAMS@@,@@Q_XCO_SCAN_GOLEM@@"
+   ],
+   "Say": "busy_scan"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_DRYAD_RET@@ done",
+    "!quest @@Q_XCO_LEAVES@@ done",
+    "!HasQuest @@Q_XCO_LEAVES@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_SCAN_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_mixture": {
+   "Text": "A Soothing Mixture.",
+   "If": [
+    "HasQuest @@Q_XCO_MIXTURE_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_offer": {
+   "Text": "I'll ask him.",
+   "If": [
+    "!quest @@Q_XCO_LEAVES@@ done",
+    "!HasQuest @@Q_XCO_LEAVES@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_leaves": {
+   "Text": "I lost the leaves.",
+   "If": [
+    "HasAnyQuest @@Q_XCO_AMBERGRIS@@,@@Q_XCO_MIXTURE@@",
+    "!has @@Q_XCO_ITEM_LEAVES@@"
+   ],
+   "Goto": "reissue_leaves"
+  },
+  "lost_ambergris": {
+   "Text": "I lost the ambergris.",
+   "If": [
+    "HasQuest @@Q_XCO_MIXTURE@@",
+    "!has @@Q_XCO_ITEM_AMBERGRIS@@"
+   ],
+   "Goto": "reissue_ambergris"
+  },
+  "lost_scanner": {
+   "Text": "I lost the scanner.",
+   "If": [
+    "HasAnyQuest @@Q_XCO_SCAN_ELEMENTS@@,@@Q_XCO_SCAN_HARMONY@@,@@Q_XCO_SCAN_DREAMS@@,@@Q_XCO_SCAN_GOLEM@@",
+    "!has @@Q_XCO_ITEM_SCANNER@@"
+   ],
+   "Goto": "reissue_scanner"
+  }
+ },
+ "Lines": {
+  "mixture": {
+   "Text": "{emote}The Yutto coughs.{/emote}Is that for me?",
+   "Replies": [
+    "give_mixture"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "mixture_done": {
+   "Text": [
+    "{take @@Q_XCO_ITEM_SOOTHING_MIXTURE@@ 1}",
+    "{completequest @@Q_XCO_MIXTURE_RET@@}",
+    "{emote}It drinks.{/emote}Better. Take this NCU.",
+    "{delay 2}Now help me once more: scan the three Hecklers to the north and the Dormant Golem to the south with this."
+   ],
+   "Fail": "take_failed"
+  },
+  "ret": {
+   "Text": [
+    "{completequest @@Q_XCO_SCAN_RET@@}",
+    "The stones speak of change. Take these. One Who Remembers The Past, in the Piercing Tundra, is next."
+   ]
+  },
+  "busy_mix": {
+   "Text": "Jackson Turnfloat knows the remedy.",
+   "Replies": [
+    "lost_leaves",
+    "lost_ambergris"
+   ]
+  },
+  "busy_scan": {
+   "Text": "Elements, Harmony, Dreams, then the Golem.",
+   "Replies": [
+    "lost_scanner"
+   ]
+  },
+  "offer": {
+   "Text": "{emote}The Yutto is pale.{/emote}I am unwell. Jackson Turnfloat, near the Golems, may know a cure.",
+   "Replies": [
+    "accept_offer",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_XCO_LEAVES@@}",
+    "South-west of here."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "One Who Remembers The Past waits at 1602x2858."
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto coughs quietly.{/emote}"
+  },
+  "take_failed": {
+   "Text": "{emote}It is handed back to you.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_leaves": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_LEAVES@@ 1}",
+    "{emote}The Yutto hands you a few dry leaves.{/emote}Jackson left these with me. Mind them."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "Make room in your pack first, then ask me again."
+  },
+  "reissue_ambergris": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_AMBERGRIS@@ 1}",
+    "{emote}The Yutto hands you a waxy lump.{/emote}Another Molokh gave this up. Mix it before you lose it too."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_scanner": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_SCANNER@@ 1}",
+    "{emote}The Yutto hands you another scanner.{/emote}Go on from the creature you scanned last."
+   ],
+   "Fail": "reissue_failed"
+  }
+ },
+ "Trades": {
+  "mixture": {
+   "If": [
+    "HasQuest @@Q_XCO_MIXTURE_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_XCO_ITEM_SOOTHING_MIXTURE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "mixture_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

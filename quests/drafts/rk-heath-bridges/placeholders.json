@@ -1,0 +1,154 @@
+{
+ "@@Q_HB_PF_HOLES_IN_THE_WALL@@": {
+  "kind": "other",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_POS_BRIDGES@@": {
+  "kind": "other",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_POS_GUARDBOT@@": {
+  "kind": "other",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_POS_PARTS_SITE@@": {
+  "kind": "other",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_PF_STRET_WEST@@": {
+  "kind": "other",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_PF_MORT@@": {
+  "kind": "other",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_NPC_BRIDGES@@": {
+  "kind": "npc",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_NPC_GUARDBOT@@": {
+  "kind": "npc",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_MOB_GUARDBOT_HOSTILE@@": {
+  "kind": "mob",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_MOB_BUCKETHEAD@@": {
+  "kind": "mob",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_MOB_BUZZSAW@@": {
+  "kind": "mob",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_PROCESSOR_CHIP@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_TAIL_FLAPS@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_COOLANT@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_CONTROLLER@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_ADVANCED_UPGRADE@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_1HB@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_1HE@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_2HB@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_2HE@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_PIERCING@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_MELEE_ENERGY@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_BOW@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_PISTOL@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_ASSAULT_RIFLE@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_SMG@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_SHOTGUN@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_RIFLE@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_GRENADE@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ITEM_KIT_RANGED_ENERGY@@": {
+  "kind": "item",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_PARTS@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_GUARDBOT@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_GUARDBOT_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_BASIC@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_BASIC_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ADVANCED@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_ADVANCED_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-heath-bridges"
+ },
+ "@@Q_HB_R_ADVANCED@@": {
+  "kind": "reward",
+  "quest": "rk-heath-bridges"
+ }
+}

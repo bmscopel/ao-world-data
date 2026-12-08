@@ -1,0 +1,227 @@
+{
+ "Npc": "Scientist Veronica Escobar",
+ "Nodes": {
+  "n0": "{emote}The young woman wrinkles her forehead.{/emote}\nThey can't be serious...\n{emote}You take a quick look around. Yep, she's talking to you.{/emote}\nI ask for an assistant...\nand they send me...",
+  "n1": "{emote}The young woman wrinkles her forehead.{/emote}\nThey can't be serious...\n{emote}You take a quick look around. Yep, she's talking to you.{/emote}\nI ask for an assistant...\nand they send me...\n{emote}Veronica looks at you with disbelief.{/emote}\n...something looking like a science experiment sent here from Rubi-Ka!",
+  "n2": "Ohh.\n\\nDid I hurt your feelings, dear?\n{emote}You can tell by the sound of her voice that she really doesn't care.{/emote}\nI suspect you have the bracer Drake gave you? Let's have a look.\n{emote}Veronica seems to have conducted these readings for quite a while. As she quickly programs her wrist-attached DNA-Recompiler to receive the information from your bracer, you can't help wondering what they aim to accomplish with these experiments.{/emote}",
+  "n3": "{emote}Veronica taps her foot impatiently as she waits for the DNA-Recompiler to reset.{/emote}\nI don't have time for this...",
+  "n4": "I found a strange and ancient-looking object today.\n\\nI am not sure what it might have been used for, nor am I particularly interested in finding out.\n{emote}She proudly lifts her head up and pulls her shoulders back in a well rehearsed pose to look important.{/emote}\nI'm much too valuable for the project to be jeopardized as a consequence of sheer immature curiosity.\n\\nYou on the other hand... are expendable.\n\\nAnd since it doesn't look like I'm getting a new assistant anytime soon, you will just have to do.\n{emote}With that, she starts rummaging around her backpack and digs up a strange item. You wonder whether you should take the job?{/emote}",
+  "n5": "You do that, and make sure to keep any information you find to yourself.\n\\nI would suggest you search West of here. I have heard rumors of a settlement there. Find out anyone there shows interest in this Ancient Device and give it to him for inspection.\n\\nReturn to me if you find something important enough to occupy my precious time.",
+  "n6": "They refer to someone well versed in the past. His title would be, directly translated, Hypnagogic.\n\\nThe one close in touch with the Divine entity is referred to as a Prophet.\n\\nThese are all directly translated titles and my knowledge of the ancient alphabet is limited. Even though it is highly unlikely, keep in mind that there is a slight chance of error due to some phonetic variations that might have been lost in the translation.",
+  "n7": "The Brink can be found North of here.\n\\nBut since seismic readings from that area are not reliable, you would be wise to keep away.\n\\nThe Brink is the very edge of these lands, but I have reached the conclusion that something is causing the edge to dissolve.\n\\nI hope Drake can find a solution to this problem soon or we will be in serious danger out here."
+ },
+ "Edges": {
+  "n1": {
+   "I am one of those science experiments.": "n2"
+  },
+  "n2": {
+   "Here is the Bracer.": "n3"
+  },
+  "n3": {
+   "What's the rush?": "n4"
+  },
+  "n4": {
+   "I'll see what I can do.": "n5"
+  },
+  "n5": {
+   "What can you tell me of the symbols you seem to be researching here?": "n6"
+  },
+  "n6": {
+   "What can you tell me about the Brink?": "n7"
+  }
+ },
+ "Starts": {
+  "n0": 1,
+  "n1": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Scientist Veronica Escobar",
+   "NpcType": 50000,
+   "NpcInstance": 1342269,
+   "Playfield": "Nascense Frontier",
+   "Started": 1795642871069,
+   "LastLine": 1795642879106,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The young woman wrinkles her forehead."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThey can't be serious...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You take a quick look around. Yep, she's talking to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI ask for an assistant... \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "and they send me...\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Scientist Veronica Escobar",
+   "NpcType": 50000,
+   "NpcInstance": 9526578,
+   "Playfield": "Nascense Frontier",
+   "Started": 1796230393266,
+   "LastLine": 1796230485500,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "The young woman wrinkles her forehead."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThey can't be serious...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You take a quick look around. Yep, she's talking to you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI ask for an assistant... \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "and they send me...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Veronica looks at you with disbelief."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n...something looking like a science experiment sent here from Rubi-Ka!"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am one of those science experiments."
+    },
+    {
+     "Kind": 0,
+     "Text": "Ohh.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nDid I hurt your feelings, dear?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You can tell by the sound of her voice that she really doesn't care."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI suspect you have the bracer Drake gave you? Let's have a look.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Veronica seems to have conducted these readings for quite a while. As she quickly programs her wrist-attached DNA-Recompiler to receive the information from your bracer, you can't help wondering what they aim to accomplish with these experiments."
+    },
+    {
+     "Kind": 2,
+     "Text": "Here is the Bracer."
+    },
+    {
+     "Kind": 1,
+     "Text": "Veronica taps her foot impatiently as she waits for the DNA-Recompiler to reset."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI don't have time for this..."
+    },
+    {
+     "Kind": 2,
+     "Text": "What's the rush?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I found a strange and ancient-looking object today.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am not sure what it might have been used for, nor am I particularly interested in finding out.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "She proudly lifts her head up and pulls her shoulders back in a well rehearsed pose to look important."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI'm much too valuable for the project to be jeopardized as a consequence of sheer immature curiosity.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou on the other hand... are expendable.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd since it doesn't look like I'm getting a new assistant anytime soon, you will just have to do.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "With that, she starts rummaging around her backpack and digs up a strange item. You wonder whether you should take the job?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll see what I can do."
+    },
+    {
+     "Kind": 0,
+     "Text": "You do that, and make sure to keep any information you find to yourself.\n\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI would suggest you search West of here. I have heard rumors of a settlement there. Find out anyone there shows interest in this Ancient Device and give it to him for inspection.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nReturn to me if you find something important enough to occupy my precious time."
+    },
+    {
+     "Kind": 2,
+     "Text": "What can you tell me of the symbols you seem to be researching here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "They refer to someone well versed in the past. His title would be, directly translated, Hypnagogic.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe one close in touch with the Divine entity is referred to as a Prophet.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThese are all directly translated titles and my knowledge of the ancient alphabet is limited. Even though it is highly unlikely, keep in mind that there is a slight chance of error due to some phonetic variations that might have been lost in the translation."
+    },
+    {
+     "Kind": 2,
+     "Text": "What can you tell me about the Brink?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The Brink can be found North of here.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut since seismic readings from that area are not reliable, you would be wise to keep away.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe Brink is the very edge of these lands, but I have reached the conclusion that something is causing the edge to dissolve.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI hope Drake can find a solution to this problem soon or we will be in serious danger out here."
+    }
+   ]
+  }
+ ]
+}

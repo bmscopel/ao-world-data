@@ -1,0 +1,218 @@
+{
+ "Npcs": [
+  "@@Q_BB_NPC_MARION@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BB_CONMEN_RETURN@@"
+   ],
+   "Say": "c1_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BB_GUNMEN_RETURN@@"
+   ],
+   "Say": "c2_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BB_RAIDERS_RETURN@@"
+   ],
+   "Say": "c3_done"
+  },
+  {
+   "If": [
+    "quest @@Q_BB_CONMEN_RETURN@@ done",
+    "quest @@Q_BB_GUNMEN_RETURN@@ done",
+    "quest @@Q_BB_RAIDERS_RETURN@@ done",
+    "quest @@Q_BB_MARION_FINAL@@ none"
+   ],
+   "Say": "final"
+  },
+  {
+   "If": [
+    "quest @@Q_BB_MARION_FINAL@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 119
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "c1": {
+   "Text": "I'll handle the Con Men.",
+   "If": [
+    "!quest @@Q_BB_CONMEN_RETURN@@ done",
+    "!HasAnyQuest @@Q_BB_CONMEN@@,@@Q_BB_CONMEN_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 119
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "c1_given"
+  },
+  "c2": {
+   "Text": "I'll handle the Gunmen.",
+   "If": [
+    "!quest @@Q_BB_GUNMEN_RETURN@@ done",
+    "!HasAnyQuest @@Q_BB_GUNMEN@@,@@Q_BB_GUNMEN_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 119
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "c2_given"
+  },
+  "c3": {
+   "Text": "I'll handle the Raiders.",
+   "If": [
+    "!quest @@Q_BB_RAIDERS_RETURN@@ done",
+    "!HasAnyQuest @@Q_BB_RAIDERS@@,@@Q_BB_RAIDERS_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 119
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "c3_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "not_now": {
+   "Text": "Come back when you're tougher. These people shoot back."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Marion taps a map pinned under her tray.{/emote}",
+    "Three gangs hole up in Milky Way, past the cave near the Winstead cyborgs. I want them gone. Bring friends."
+   ],
+   "Replies": [
+    "c1",
+    "c2",
+    "c3",
+    "decline"
+   ]
+  },
+  "c1_given": {
+   "Text": [
+    "{givequest @@Q_BB_CONMEN@@}",
+    "Five Banished Con Men."
+   ]
+  },
+  "c2_given": {
+   "Text": [
+    "{givequest @@Q_BB_GUNMEN@@}",
+    "Five Derelict Gunmen."
+   ]
+  },
+  "c3_given": {
+   "Text": [
+    "{givequest @@Q_BB_RAIDERS@@}",
+    "Five Exiled Raiders."
+   ]
+  },
+  "c1_done": {
+   "Text": [
+    "{completequest @@Q_BB_CONMEN_RETURN@@}",
+    "The Con Men won't be conning anyone. Good."
+   ],
+   "Replies": [
+    "c2",
+    "c3",
+    "decline"
+   ]
+  },
+  "c2_done": {
+   "Text": [
+    "{completequest @@Q_BB_GUNMEN_RETURN@@}",
+    "The Gunmen are down. Good."
+   ],
+   "Replies": [
+    "c1",
+    "c3",
+    "decline"
+   ]
+  },
+  "c3_done": {
+   "Text": [
+    "{completequest @@Q_BB_RAIDERS_RETURN@@}",
+    "The Raiders are finished. Good."
+   ],
+   "Replies": [
+    "c1",
+    "c2",
+    "decline"
+   ]
+  },
+  "final": {
+   "Text": [
+    "{givequest @@Q_BB_MARION_FINAL@@}",
+    "{completequest @@Q_BB_MARION_FINAL@@}",
+    "All three gangs. You've earned more than a burger.",
+    "{delay 2}Take this, and my thanks."
+   ]
+  },
+  "all_done": {
+   "Text": "The area is quiet thanks to you. Enjoy your meal."
+  },
+  "later": {
+   "Text": "They aren't going anywhere."
+  }
+ }
+}

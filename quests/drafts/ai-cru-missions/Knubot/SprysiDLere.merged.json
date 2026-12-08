@@ -1,0 +1,245 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_SPRYSI_DLERE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_NSU_STUDY@@"
+   ],
+   "Say": "study_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_NSU_LICENSE_FOOD@@,@@Q_NSU_LICENSE_DIVENCHY@@"
+   ],
+   "Say": "license_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CRUM_NEUT_RETURN@@"
+   ],
+   "Say": "cru_token_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CRUM_NEUT_KILL@@"
+   ],
+   "Say": "cru_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_license": {
+   "Text": "I lost a license.",
+   "If": [
+    "HasAnyQuest @@Q_NSU_LICENSE_FOOD@@,@@Q_NSU_LICENSE_DIVENCHY@@",
+    "!has @@Q_NSU_ITEM_VENDOR_LICENSE@@"
+   ],
+   "Goto": "new_license"
+  },
+  "cru_ask": {
+   "Text": "I hear you track targets for a Controller Recompiler Unit.",
+   "If": [
+    "!HasAnyQuest @@Q_CRUM_NEUT_KILL@@,@@Q_CRUM_NEUT_RETURN@@",
+    "!HasQuest @@Q_CRUM_LOCK@@",
+    "!has @@Q_CRUM_ITEM_CRU@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 0
+    }
+   ],
+   "Goto": "cru_offer"
+  },
+  "cru_ask_locked": {
+   "Text": "Any new target for me?",
+   "If": [
+    "HasQuest @@Q_CRUM_LOCK@@",
+    "!HasAnyQuest @@Q_CRUM_NEUT_KILL@@,@@Q_CRUM_NEUT_RETURN@@"
+   ],
+   "Goto": "cru_locked"
+  },
+  "cru_ask_have": {
+   "Text": "Any new target for me?",
+   "If": [
+    "has @@Q_CRUM_ITEM_CRU@@",
+    "!HasAnyQuest @@Q_CRUM_NEUT_KILL@@,@@Q_CRUM_NEUT_RETURN@@"
+   ],
+   "Goto": "cru_have"
+  },
+  "cru_accept": {
+   "Text": "Point me at them.",
+   "If": [
+    "!HasAnyQuest @@Q_CRUM_NEUT_KILL@@,@@Q_CRUM_NEUT_RETURN@@",
+    "!HasQuest @@Q_CRUM_LOCK@@",
+    "!has @@Q_CRUM_ITEM_CRU@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 0
+    }
+   ],
+   "Goto": "cru_given"
+  },
+  "cru_decline": {
+   "Text": "Not today.",
+   "Goto": "cru_later"
+  },
+  "cru_lost_crate": {
+   "Text": "I lost the crate.",
+   "If": [
+    "HasQuest @@Q_CRUM_NEUT_RETURN@@",
+    "!has @@Q_CRUM_ITEM_CRATE@@"
+   ],
+   "Goto": "cru_new_crate"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Newland City office. Licenses, permits, complaints. Mostly complaints.",
+   "Replies": [
+    "cru_ask",
+    "cru_ask_locked",
+    "cru_ask_have"
+   ]
+  },
+  "study_expected": {
+   "Text": [
+    "Is that Ina's study? Finally.",
+    "{opentrade}"
+   ]
+  },
+  "study_taken": {
+   "Text": [
+    "{take @@Q_NSU_ITEM_POPULATION_STUDY@@ 1}",
+    "{completequest @@Q_NSU_STUDY@@}",
+    "Thank you. Since you're running errands anyway, these renewals are overdue.",
+    "{givequest @@Q_NSU_LICENSE_DIVENCHY@@}",
+    "{delay 2}One for the Food Provider by the lake, one for Master Divenchy. He'll want a burger too, he always does."
+   ],
+   "Fail": "take_failed"
+  },
+  "license_busy": {
+   "Text": "One license for the Food Provider by the lake, one for Master Divenchy.",
+   "Replies": [
+    "lost_license"
+   ]
+  },
+  "refused": {
+   "Text": "I don't need that."
+  },
+  "take_failed": {
+   "Text": "Where did the study go? Come back when you have it on you."
+  },
+  "new_license": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_VENDOR_LICENSE@@ 1}",
+    "{emote}Sprysi stamps another renewal.{/emote}This is why we keep carbon copies."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "cru_offer": {
+   "Text": [
+    "{emote}The contact lowers their voice.{/emote}",
+    "{delay 1}The recompilers are rare. I get one now and then, and I give it to people who are useful. A criminal neutral has been preying on honest folk. Location changes every time. Kill the leader and leave no witnesses, if you can.",
+    "{delay 2}The criminal carries a sealed crate. Bring it to me unopened. About one in four holds a unit."
+   ],
+   "Replies": [
+    "cru_accept",
+    "cru_decline"
+   ]
+  },
+  "cru_given": {
+   "Text": [
+    "{givequest @@Q_CRUM_NEUT_KILL@@}",
+    "{givequest @@Q_CRUM_LOCK@@}",
+    "Here is the key. One target a day, no more, so make it count."
+   ],
+   "Fail": "cru_no_mission"
+  },
+  "cru_no_mission": {
+   "Text": "The lead went cold before I could hand it over. Ask me again in a moment."
+  },
+  "cru_later": {
+   "Text": "The offer stands. The targets don't wait forever, though."
+  },
+  "cru_locked": {
+   "Text": "Nothing yet. I get one lead a day. Come back tomorrow."
+  },
+  "cru_have": {
+   "Text": "You still carry a recompiler. Use it on your city controller first, then we'll talk."
+  },
+  "cru_busy": {
+   "Text": "Your target is still out there. The mission key shows you the way."
+  },
+  "cru_take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "cru_token_expected": {
+   "Text": [
+    "You have the crate? Give it here, unopened.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "cru_lost_crate"
+   ]
+  },
+  "cru_token_taken": {
+   "Text": [
+    "{take @@Q_CRUM_ITEM_CRATE@@ 1}",
+    "{completequest @@Q_CRUM_NEUT_RETURN@@}",
+    "{emote}Sprysi breaks the seal and rummages inside.{/emote}Let's see what our friend was carrying."
+   ],
+   "Fail": "cru_take_failed"
+  },
+  "cru_new_crate": {
+   "Text": [
+    "{spawn @@Q_CRUM_ITEM_CRATE@@ 1}",
+    "{emote}Sprysi slides a second crate across.{/emote}A colleague recovered this one from the hideout. Don't lose it."
+   ],
+   "Fail": "cru_no_room"
+  },
+  "cru_no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "study": {
+   "If": [
+    "HasQuest @@Q_NSU_STUDY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_POPULATION_STUDY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "study_taken"
+  },
+  "cru_crate": {
+   "If": [
+    "HasQuest @@Q_CRUM_NEUT_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CRUM_ITEM_CRATE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "cru_token_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

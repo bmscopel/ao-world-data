@@ -1,0 +1,128 @@
+{
+ "Npcs": [
+  "@@Q_LEO_NPC_LEONA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LEO_DOLL@@"
+   ],
+   "Say": "doll_back"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LEO_PETER@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LEO_DOLL@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "whats_wrong": {
+   "Text": "Why are you crying?",
+   "If": [
+    "!quest @@Q_LEO_DOLL@@ done",
+    "!HasAnyQuest @@Q_LEO_PETER@@,@@Q_LEO_DOLL@@"
+   ],
+   "Goto": "story"
+  },
+  "accept": {
+   "Text": "I'll get your doll back.",
+   "If": [
+    "!quest @@Q_LEO_DOLL@@ done",
+    "!HasAnyQuest @@Q_LEO_PETER@@,@@Q_LEO_DOLL@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Sorry, I can't help.",
+   "Goto": "later"
+  },
+  "give_doll": {
+   "Text": "Here is your doll.",
+   "If": [
+    "HasQuest @@Q_LEO_DOLL@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}A little girl sniffles behind the burger stand.{/emote}",
+   "Replies": [
+    "whats_wrong",
+    "decline"
+   ]
+  },
+  "story": {
+   "Text": [
+    "Rotten Peter took my doll! He always takes my things.",
+    "{delay 2}Can you get her back? Please?"
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_LEO_PETER@@}",
+    "Really? Thank you! He's mean, so be careful."
+   ]
+  },
+  "later": {
+   "Text": "{emote}She hugs her knees and says nothing.{/emote}"
+  },
+  "busy": {
+   "Text": "Did you find Rotten Peter yet?"
+  },
+  "doll_back": {
+   "Text": "{emote}Her eyes go wide.{/emote}Is that her?",
+   "Replies": [
+    "give_doll"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give her here!",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not my doll."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_LEO_DOLL@@}",
+    "{emote}Leona squeezes the doll tight.{/emote}",
+    "{delay 2}You can have my lanterns. They're pretty, and nobody sells them."
+   ]
+  },
+  "after": {
+   "Text": "{emote}Leona waves her doll at you.{/emote}She says hello!"
+  }
+ },
+ "Trades": {
+  "doll": {
+   "If": [
+    "HasQuest @@Q_LEO_DOLL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_LEO_ITEM_DOLL@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

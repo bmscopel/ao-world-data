@@ -1,0 +1,41 @@
+{
+ "@@Q_HCF_R_DCSD@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 96350,
+      "Name": "Clan Mission Token",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCF_R_NOTE_SPRAYER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 202783,
+      "Name": "Sentient Corrosion Sprayer",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_HCF_R_NOTE_AUGIAS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 202785,
+      "Name": "Augias X-11 Ejector",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

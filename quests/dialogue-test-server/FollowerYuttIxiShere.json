@@ -1,0 +1,210 @@
+{
+ "Npc": "Follower Yutt-Ixi Shere",
+ "Nodes": {
+  "n0": "Ahhh... {name}, your reputation precedes you.\n\\nI am Follower Yutt-Ixi Shere.",
+  "n1": "Straight to the point, I see.\n\\nI like you already.\n{emote}Yutt-Ixi gives you a sharp look.{/emote}\nBut don't forget who is in charge here.",
+  "n2": "How dare you??!\n\\nNo one defies me and lives to tell the tale, pathetic human!",
+  "n3": "Good.\n\\nGive me the letter.\nDo not waste my time, {name}",
+  "n4": "Good.\n\\nGive me the letter.\nInteresting.\n\\nI assume Follower Man-Wox Shere went through the traditional ritual. Asking you questions, accepting your allegiance to our cause?",
+  "n5": "Good.\n\\nThen I have no objections.\n\\nI will talk to the Fortuitous here, to make sure they protect you if necessary.\n\\nNow find Visionist Dom-Xum Shere."
+ },
+ "Edges": {
+  "n0": {
+   "As you already know who am I am, there is no need for further introductions.": "n1"
+  },
+  "n1": {
+   "Yes, for now...": "n2",
+   "Yes, of course.": "n4"
+  },
+  "n4": {
+   "Yes, he did.": "n5"
+  }
+ },
+ "Starts": {
+  "n0": 3
+ },
+ "Conversations": [
+  {
+   "Npc": "Follower Yutt-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9411812,
+   "Playfield": "East of Elysium",
+   "Started": 1796172797972,
+   "LastLine": 1796172812733,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Ahhh... {name}, your reputation precedes you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am Follower Yutt-Ixi Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "As you already know who am I am, there is no need for further introductions."
+    },
+    {
+     "Kind": 0,
+     "Text": "Straight to the point, I see.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI like you already.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Yutt-Ixi gives you a sharp look."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nBut don't forget who is in charge here."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, for now..."
+    },
+    {
+     "Kind": 0,
+     "Text": "How dare you??!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNo one defies me and lives to tell the tale, pathetic human!"
+    }
+   ]
+  },
+  {
+   "Npc": "Follower Yutt-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9411812,
+   "Playfield": "East of Elysium",
+   "Started": 1796172821226,
+   "LastLine": 1796172836218,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Ahhh... {name}, your reputation precedes you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am Follower Yutt-Ixi Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "As you already know who am I am, there is no need for further introductions."
+    },
+    {
+     "Kind": 0,
+     "Text": "Straight to the point, I see.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI like you already.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Yutt-Ixi gives you a sharp look."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nBut don't forget who is in charge here."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, of course."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGive me the letter.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Do not waste my time, {name}"
+    }
+   ]
+  },
+  {
+   "Npc": "Follower Yutt-Ixi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9414960,
+   "Playfield": "East of Elysium",
+   "Started": 1796173637033,
+   "LastLine": 1796173667737,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Ahhh... {name}, your reputation precedes you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am Follower Yutt-Ixi Shere."
+    },
+    {
+     "Kind": 2,
+     "Text": "As you already know who am I am, there is no need for further introductions."
+    },
+    {
+     "Kind": 0,
+     "Text": "Straight to the point, I see.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI like you already.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Yutt-Ixi gives you a sharp look."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nBut don't forget who is in charge here."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, of course."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGive me the letter.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Interesting.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI assume Follower Man-Wox Shere went through the traditional ritual. Asking you questions, accepting your allegiance to our cause?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, he did."
+    },
+    {
+     "Kind": 0,
+     "Text": "Good.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThen I have no objections.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI will talk to the Fortuitous here, to make sure they protect you if necessary.\n\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNow find Visionist Dom-Xum Shere."
+    }
+   ]
+  }
+ ]
+}

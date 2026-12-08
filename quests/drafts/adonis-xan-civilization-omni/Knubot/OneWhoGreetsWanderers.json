@@ -1,0 +1,161 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_GREETS_WANDERERS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_FIND_GREETER@@"
+   ],
+   "Say": "greet"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_XCO_FISH@@"
+   ],
+   "Say": "fish"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_XCO_STINGER@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_FIND_GREETER@@ done",
+    "!quest @@Q_XCO_STINGER@@ done",
+    "!HasQuest @@Q_XCO_STINGER@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_FISH@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "accept_greet": {
+   "Text": "I'll find you something to eat.",
+   "If": [
+    "!quest @@Q_XCO_STINGER@@ done",
+    "!HasQuest @@Q_XCO_STINGER@@"
+   ],
+   "Goto": "greet_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "give_fish": {
+   "Text": "A Bundle Of Fish.",
+   "If": [
+    "HasQuest @@Q_XCO_FISH@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "lost_fish": {
+   "Text": "I lost the fish.",
+   "If": [
+    "HasQuest @@Q_XCO_FISH@@",
+    "!has @@Q_XCO_ITEM_BUNDLE_OF_FISH@@"
+   ],
+   "Goto": "reissue_fish"
+  }
+ },
+ "Lines": {
+  "greet": {
+   "Text": [
+    "{completequest @@Q_XCO_FIND_GREETER@@}",
+    "A wanderer! Welcome. I would tell you of the Xan, but I am so hungry."
+   ],
+   "Replies": [
+    "accept_greet",
+    "decline"
+   ]
+  },
+  "greet_given": {
+   "Text": [
+    "{givequest @@Q_XCO_STINGER@@}",
+    "The Stingers in the water to the north. Three should do."
+   ]
+  },
+  "later": {
+   "Text": "I will be here. Hungry."
+  },
+  "fish": {
+   "Text": "Is that fish I smell?",
+   "Replies": [
+    "give_fish",
+    "lost_fish"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "fish_done": {
+   "Text": [
+    "{take @@Q_XCO_ITEM_BUNDLE_OF_FISH@@ 1}",
+    "{completequest @@Q_XCO_FISH@@}",
+    "Wonderful. Take these insignias; they open doors here. Fourth Watch Down, at The Pool, knows more than I do."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy": {
+   "Text": "Three Stingers, in the water to the north."
+  },
+  "offer": {
+   "Text": "Still hungry, wanderer.",
+   "Replies": [
+    "accept_greet",
+    "decline"
+   ]
+  },
+  "all_done": {
+   "Text": "Fourth Watch Down is at The Pool, past the underwater passage."
+  },
+  "fallback": {
+   "Text": "Welcome, wanderer."
+  },
+  "take_failed": {
+   "Text": "{emote}It is handed back to you.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_fish": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_BUNDLE_OF_FISH@@ 1}",
+    "{emote}The Yutto sniffs, then pulls a second bundle from a basket.{/emote}I kept some back. I always do."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "Make room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "fish": {
+   "If": [
+    "HasQuest @@Q_XCO_FISH@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_XCO_ITEM_BUNDLE_OF_FISH@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "fish_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,510 @@
+{
+ "@@Q_JS_NPC_JHA_ILAD@@": {
+  "kind": "npc",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_NPC_BHOTAAR_ROCH@@": {
+  "kind": "npc",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_NPC_PATH_YEOL@@": {
+  "kind": "npc",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_NPC_DOM_NAR@@": {
+  "kind": "npc",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_LIMPING_BEIT@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_BEIT@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_AGGRESSIVE_BEIT@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_IMMATURE_VOIDLING@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_ADOLESCENT_VOIDLING@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_COMA_ELTAH@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_OR_MADA_TAKA@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_TOXIC_SHADOW@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_GIRDER_RUNT@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_MUTANT_GRANITE_SPIDER@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_PASSIVE_AGGRESSIVE_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_CAMA_ELTAH_WENS@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_OR_MODA_TORKA@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_GREAT_MOTHER@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_CANINE_MONGREL@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_CRUSTY_EREMITE@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MOB_THIEVING_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_OLD_BEIT_BONES@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_CRYSTAL_SOURCE@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_ANCIENT_DEVICE@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_EXTRACTOR@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_XAN_JAR@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_CRACKED_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_DEFORMED_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_PRISTINE_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_WORD_OF_ROCH@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_WORD_OF_OCRA@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_HADRON@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_PLATTER@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_DNA_SHADOW@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_DNA_GIRDER@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_DNA_SPIDER@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_DELIVERY_CONFIRMATION@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_LIBRARY@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_BURIAL_STONE@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_ANCIENT_INSIGNIA_ROCH@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_ANCIENT_INSIGNIA_OCRA@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_INSIGNIA_OCRA@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_INSIGNIA_ROCH@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_STATUE_OCRA@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_STATUE_ROCH@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_A_SCEPTER@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_RITUAL_SCEPTER@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_MOSS_ALTAR@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_MONGREL_CORPSE@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_URN_SPOT@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_PRAYER_URN@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_BROKEN_URN@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_FUNERAL_URN@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_WALL_SCAN@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_NUCLEUS@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_IGNEOUS@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_FUSE@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ITEM_CIRCUITRY@@": {
+  "kind": "item",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_BEIT_LIMP@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_BEIT@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_BEIT@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_BEIT_KILL@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_BEIT_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_OLD_BONES@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_OLD_BONES@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_VOID_IMMATURE@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_VOID_ADOLESCENT@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_VOIDLINGS@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_FRANK_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_DEVICE@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_JAR_1@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_JAR_2@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_JAR_3@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_CRYSTALS@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_CRYSTALS_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_WORD_ROCH_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_WORD_ROCH@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_WORD_ROCH@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_WORD_OCRA_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_WORD_OCRA@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_WORD_OCRA@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_HADRON_1@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_HADRON_2@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_HADRON@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_HADRON_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_PLATTER@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_PLATTER@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_DNA_SHADOW@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_DNA_GIRDER@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_DNA_SPIDER@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_DNA_ULF@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_DNA_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_LIBRARY@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_LIBRARY@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_STONE_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_STONE_HESTIYA@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_STONE_DARNELL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ANCIENT_ROCH_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ANCIENT_ROCH@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ANCIENT_OCRA_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ANCIENT_OCRA@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_OCRA_1@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_OCRA_2@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_OCRA_3@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_ROCH_1@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_ROCH_2@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_ROCH_3@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GARDEN_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_SCEPTER@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_ALTAR@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_GREAT_MOTHER@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_SCEPTER_HESTIYA@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_EMBRYO@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_SCEPTER_DARNELL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MONGREL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_MONGREL_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_URN@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_URN_HESTIYA@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_URN_VANWARD@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_URN_DARNELL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_SCAN@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_NUCLEUS_KILL@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_NUCLEUS@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_THIEF@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_R_RING@@": {
+  "kind": "reward",
+  "quest": "scheol-jobe-scientists"
+ },
+ "@@Q_JS_THIEF_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-jobe-scientists"
+ }
+}

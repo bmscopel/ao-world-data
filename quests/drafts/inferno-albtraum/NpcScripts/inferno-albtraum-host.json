@@ -1,0 +1,83 @@
+{
+ "Id": "inferno-albtraum-host",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Interrupts": true,
+   "CooldownMs": 1800000,
+   "Do": [
+    {
+     "Say": "Keeper! Keeper of Tortured Souls! Come and take what is yours!"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_ALB_MOB_KEEPER@@",
+      "Offset": [
+       0,
+       0,
+       12
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 2,
+   "CooldownMs": 900000,
+   "Do": [
+    {
+     "Say": "Wake. Wake, all three."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_ALB_MOB_MUTANT_EREMITE@@",
+      "Offset": [
+       -12,
+       0,
+       10
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_ALB_MOB_WINGS_OF_DESPAIR@@",
+      "Offset": [
+       12,
+       0,
+       10
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_ALB_MOB_OVERWHELMING_HORROR@@",
+      "Offset": [
+       0,
+       0,
+       -14
+      ],
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_ALB_NPC_HOST@@"
+  }
+ ]
+}

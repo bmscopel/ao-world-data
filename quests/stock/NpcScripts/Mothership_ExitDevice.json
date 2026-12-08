@@ -1,0 +1,22 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "Mothership_ExitDevice",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnWorldItem": {
+      "Item": "ARZPRJ",
+      "LifetimeSeconds": 3600
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Feature": "SpawnsExitDevice"
+  }
+ ]
+}

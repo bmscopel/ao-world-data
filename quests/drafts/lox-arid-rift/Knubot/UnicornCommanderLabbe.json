@@ -1,0 +1,144 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_LABBE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_CONSULT@@"
+   ],
+   "Say": "consult"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_BOUNTY_RET@@"
+   ],
+   "Say": "bounty_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_FROM_WITHIN@@"
+   ],
+   "Say": "within"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_BOUNTY_RIMAH@@,@@Q_LAR_BOUNTY_XOCH@@,@@Q_LAR_BOUNTY_ANKARI@@,@@Q_LAR_BOUNTY_SCOUTSHIP@@,@@Q_LAR_BOUNTY_VICAR@@"
+   ],
+   "Say": "bounty_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "send_again": {
+   "Text": "Send me back.",
+   "If": [
+    "HasQuest @@Q_LAR_FROM_WITHIN@@"
+   ],
+   "Goto": "send_again"
+  },
+  "bounty_take": {
+   "Text": "I'll hunt your specialists.",
+   "If": [
+    "quest @@Q_LAR_EVOLUTION_RET@@ done",
+    "!HasAnyQuest @@Q_LAR_BOUNTY_RIMAH@@,@@Q_LAR_BOUNTY_XOCH@@,@@Q_LAR_BOUNTY_ANKARI@@,@@Q_LAR_BOUNTY_SCOUTSHIP@@,@@Q_LAR_BOUNTY_VICAR@@,@@Q_LAR_BOUNTY_RET@@"
+   ],
+   "Goto": "bounty_take",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 209
+    }
+   ]
+  },
+  "threat": {
+   "Text": "What about the Mitaar Hero?",
+   "If": [
+    "quest @@Q_LAR_FROM_WITHIN@@ done"
+   ],
+   "Goto": "threat"
+  },
+  "threat_again": {
+   "Text": "Remind me of the details.",
+   "If": [
+    "quest @@Q_LAR_FROM_WITHIN@@ done",
+    "!HasQuest @@Q_LAR_ALIEN_THREAT@@",
+    "!quest @@Q_LAR_ALIEN_THREAT@@ done"
+   ],
+   "Goto": "threat_again"
+  },
+  "later": {
+   "Text": "Later.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "consult": {
+   "Text": [
+    "{completequest @@Q_LAR_CONSULT@@}",
+    "Sheri sent word. Let me see that program in your NCU, it might be...",
+    "{delay 2}{emote}The air folds around you.{/emote}",
+    "{teleport @@LAR_TELE_TOWER@@}"
+   ],
+   "Fail": "fail"
+  },
+  "within": {
+   "Text": "You vanished in the middle of a sentence. The Envoy must want you. I can send you back up.",
+   "Replies": [
+    "send_again",
+    "later"
+   ]
+  },
+  "send_again": {
+   "Text": [
+    "Hold still.",
+    "{teleport @@LAR_TELE_TOWER@@}"
+   ],
+   "Fail": "fail"
+  },
+  "hello": {
+   "Text": "Commander Labbe. The aliens are not running out of specialists, and I am not running out of credits.",
+   "Replies": [
+    "bounty_take",
+    "threat",
+    "later"
+   ]
+  },
+  "bounty_take": {
+   "Text": [
+    "{givequest @@Q_LAR_BOUNTY_RIMAH@@}",
+    "Five each: Specialists Rimah'Khaz, Combat Medics Xoch'Uri, Technicians Ankari'Ra, Scoutships and Vicars. Come back when they are dead."
+   ],
+   "Fail": "fail"
+  },
+  "threat": {
+   "Text": "The portal at the bottom of the ramp to Arid Rift. Technomaster Sinuh. The Envoy was very clear about him.",
+   "Replies": [
+    "threat_again"
+   ]
+  },
+  "threat_again": {
+   "Text": [
+    "{givequest @@Q_LAR_ALIEN_THREAT@@}",
+    "Technomaster Sinuh, inside the Mitaar Hero portal. It is in your mission list again."
+   ],
+   "Fail": "fail"
+  },
+  "bounty_busy": {
+   "Text": "Five of each. Rimah'Khaz, Xoch'Uri, Ankari'Ra, Scoutships, Vicars."
+  },
+  "bounty_done": {
+   "Text": [
+    "{completequest @@Q_LAR_BOUNTY_RET@@}",
+    "Twenty-five fewer. Here is your pay. The offer stands."
+   ],
+   "Fail": "fail"
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

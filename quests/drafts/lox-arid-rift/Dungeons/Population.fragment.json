@@ -1,0 +1,14 @@
+{
+ "loxRuinGuards": {
+  "Npcs": [
+   "@@MOB_LAR_RUIN_PROTECTOR@@",
+   "@@MOB_LAR_RUIN_COLLECTOR@@"
+  ],
+  "SpawnChancePercent": 40,
+  "LevelSpreadPercent": 5,
+  "MaxGroup": 2,
+  "Aggressiveness": 60,
+  "Clan": 900362,
+  "AssistanceRadius": 15
+ }
+}

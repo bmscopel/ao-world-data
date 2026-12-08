@@ -1,0 +1,205 @@
+{
+ "Npcs": [
+  "@@Q_HCF_NPC_SMUG@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "not_clan"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Say": "stall"
+  },
+  {
+   "Any": [
+    "HasQuest @@Q_HCF_NOTE_SPRAYER@@",
+    "HasQuest @@Q_HCF_NOTE_AUGIAS@@",
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Say": "expecting"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_note": {
+   "Text": "High Commander Fielding sent a note for you.",
+   "If": [
+    "HasAnyQuest @@Q_HCF_NOTE_SPRAYER@@,@@Q_HCF_NOTE_AUGIAS@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_dcsd": {
+   "Text": "Hoover says this device is for you.",
+   "If": [
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Goto": "trade"
+  },
+  "threaten": {
+   "Text": "Fredrickson might like to hear about your shady business, Smug.",
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Goto": "caved"
+  },
+  "wait": {
+   "Text": "I'll come back later.",
+   "Goto": "close"
+  },
+  "give_note_hoover": {
+   "Text": "Here is the note.",
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "not_clan": {
+   "Text": "{emote}Smug pulls a tarp over a crate.{/emote}Nothing here for you. Nothing at all."
+  },
+  "hello": {
+   "Text": "Supplies are tight. Come back when you have paperwork."
+  },
+  "expecting": {
+   "Text": "{emote}He rubs his hands together.{/emote}Paperwork? Let's see it.",
+   "Replies": [
+    "give_note",
+    "give_dcsd"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what your paperwork says. Take it back."
+  },
+  "note_sprayer": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_NOTE_SPRAYER@@ 1}",
+    "{completequest @@Q_HCF_NOTE_SPRAYER@@}",
+    "{emote}He reads the note twice and sighs.{/emote}",
+    "{delay 2}One Sentient Corrosion Sprayer. Sign here. Don't tell anyone where you got it."
+   ],
+   "Fail": "take_failed"
+  },
+  "note_augias": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_NOTE_AUGIAS@@ 1}",
+    "{completequest @@Q_HCF_NOTE_AUGIAS@@}",
+    "{emote}He reads the note twice and sighs.{/emote}",
+    "{delay 2}One Augias X-11 Ejector. Sign here. Don't tell anyone where you got it."
+   ],
+   "Fail": "take_failed"
+  },
+  "dcsd_taken": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_DCSD_MINAMI_12@@ 1}",
+    "{completequest @@Q_HCH_DCSD@@}",
+    "Twelve Minamis. Hoover's people are getting efficient.",
+    "{delay 2}Here's your cut, and a receipt. Hoover will want to see it."
+   ],
+   "Fail": "take_failed"
+  },
+  "stall": {
+   "Text": [
+    "{emote}Smug barely glances at the note.{/emote}",
+    "An Augias? Those are on back order. Months. Maybe years."
+   ],
+   "Replies": [
+    "threaten",
+    "wait"
+   ]
+  },
+  "caved": {
+   "Text": [
+    "{emote}Smug goes pale.{/emote}",
+    "{delay 2}Now, now, no need for that. Let me look again. Give me the note."
+   ],
+   "Replies": [
+    "give_note_hoover"
+   ]
+  },
+  "hoover_note": {
+   "Text": [
+    "{take @@Q_HCF_ITEM_NOTE_AUGIAS@@ 1}",
+    "{completequest @@Q_HCH_NOTE@@}",
+    "One Augias X-11 Ejector. It just turned up. Funny how that happens.",
+    "{delay 2}And we never had this talk."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Funny, it isn't in your pack any more. Come back when it is."
+  }
+ },
+ "Trades": {
+  "hoover_note": {
+   "If": [
+    "HasQuest @@Q_HCH_NOTE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_NOTE_AUGIAS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "hoover_note"
+  },
+  "note_sprayer": {
+   "If": [
+    "HasQuest @@Q_HCF_NOTE_SPRAYER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_NOTE_SPRAYER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "note_sprayer"
+  },
+  "note_augias": {
+   "If": [
+    "HasQuest @@Q_HCF_NOTE_AUGIAS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_NOTE_AUGIAS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "note_augias"
+  },
+  "hoover_dcsd": {
+   "If": [
+    "HasQuest @@Q_HCH_DCSD@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HCF_ITEM_DCSD_MINAMI_12@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "dcsd_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

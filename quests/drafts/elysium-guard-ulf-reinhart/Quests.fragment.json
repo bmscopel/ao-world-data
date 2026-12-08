@@ -1,0 +1,98 @@
+[
+ {
+  "Hash": "@@Q_ULF_SCAN_1@@",
+  "Name": "Predator Scanning",
+  "Title": "Scan Predator 1 of 3",
+  "Description": "Scan Predator 1 of 3<BR><BR>Guard Ulf Reinhart gave you a scanner for the scientists. Use it on the Predators in Elysium West, around 760 x 950, in order. This is Predator 1 of 3. They may stand a little away from their map markers.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ULF_MOB_PREDATOR_1@@",
+   "SpecItem": "@@Q_ULF_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ULF_SCAN_2@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_ULF_SCAN_2@@",
+  "Name": "Predator Scanning",
+  "Title": "Scan Predator 2 of 3",
+  "Description": "Scan Predator 2 of 3<BR><BR>Guard Ulf Reinhart gave you a scanner for the scientists. Use it on the Predators in Elysium West, around 760 x 950, in order. This is Predator 2 of 3. They may stand a little away from their map markers.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ULF_MOB_PREDATOR_2@@",
+   "SpecItem": "@@Q_ULF_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ULF_SCAN_3@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_ULF_SCAN_3@@",
+  "Name": "Predator Scanning",
+  "Title": "Scan Predator 3 of 3",
+  "Description": "Scan Predator 3 of 3<BR><BR>Guard Ulf Reinhart gave you a scanner for the scientists. Use it on the Predators in Elysium West, around 760 x 950, in order. This is Predator 3 of 3. They may stand a little away from their map markers.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ULF_MOB_PREDATOR_3@@",
+   "SpecItem": "@@Q_ULF_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ULF_RETURN@@",
+  "Reward": null,
+  "ExpiresAfterHours": 168
+ },
+ {
+  "Hash": "@@Q_ULF_RETURN@@",
+  "Name": "Predator Scanning",
+  "Title": "Bring the scanner back to Guard Ulf Reinhart",
+  "Description": "Bring the scanner back to Guard Ulf Reinhart<BR><BR>You scanned every Predator. Trade the scanner back to Guard Ulf Reinhart at the bottom of the bridge from Port 5 (1467 x 1319).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ULF_NPC_ULF_REINHART@@",
+   "SpecItem": "@@Q_ULF_ITEM_SCANNER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ULF_REWARD@@",
+   "Credits": 20000,
+   "Xp": 20000
+  },
+  "ExpiresAfterHours": 168
+ }
+]

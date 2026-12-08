@@ -1,0 +1,202 @@
+{
+ "@@Q_ICC_NPC_PALMIERO@@": {
+  "kind": "npc",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_NPC_DRONE@@": {
+  "kind": "npc",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_NPC_RALPH@@": {
+  "kind": "npc",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_NPC_NATALIA@@": {
+  "kind": "npc",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_PF_ANDROMEDA@@": {
+  "kind": "other",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_HACKERURI@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_ALIEN_GENERAL@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_INVASION_SHIP@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_MOTHERSHIP_LEADER@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_SINUH@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_DB_GENERAL@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_MIKKELSEN@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_AUNE@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_VORTEXX@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_EUMENIDES@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_TEMPLE_CULTIST@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_SANCTUM_FLOATER@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_REINCARNATOR@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MOB_HANDBAG_THIEF@@": {
+  "kind": "mob",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_ITEM_HANDBAG@@": {
+  "kind": "item",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_ITEM_KYROZCH_HELMET@@": {
+  "kind": "item",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_ITEM_VIRALBOTS@@": {
+  "kind": "item",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_LOCK@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_HACKERS@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_GENERALS@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_SHIP@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_LEADER@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_SINUH@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_AI_RALPH@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DUST_LOCK@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DUST_GENERAL@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DUST_MIKKELSEN@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DUST_AUNE@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DUST_VORTEXX@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DUST_RALPH@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DR_LOCK@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DR_EUMENIDES@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DR_CULTISTS@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DR_FLOATER@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DR_REINCARNATOR@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_DR_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_HANDBAG_THIEF@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_HANDBAG_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_R_AI@@": {
+  "kind": "reward",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_R_DUST@@": {
+  "kind": "reward",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_R_HANDBAG_DROP@@": {
+  "kind": "reward",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_NPC_FIALOU@@": {
+  "kind": "npc",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_ITEM_FIA_GIFT@@": {
+  "kind": "item",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_MAIL_GIFT@@": {
+  "kind": "quest",
+  "quest": "rk-icc-missions"
+ },
+ "@@Q_ICC_R_MAIL@@": {
+  "kind": "reward",
+  "quest": "rk-icc-missions"
+ }
+}

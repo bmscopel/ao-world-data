@@ -1,0 +1,32 @@
+{
+ "Npc": "Researcher - Miranda Prue",
+ "Nodes": {
+  "n0": "Hello!"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-222909",
+   "Time": "2026-12-08 01:37:27.615",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello!"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:44:09.357",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello!"
+    }
+   ]
+  }
+ ]
+}

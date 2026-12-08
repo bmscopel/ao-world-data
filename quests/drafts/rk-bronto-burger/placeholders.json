@@ -1,0 +1,142 @@
+{
+ "@@Q_BB_PF_HOLES_IN_THE_WALL@@": {
+  "kind": "other",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_PF_PLEASANT_MEADOWS@@": {
+  "kind": "other",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_POS_BRONTO_BURGER@@": {
+  "kind": "other",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_NPC_TUSCANY@@": {
+  "kind": "npc",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_NPC_MARION@@": {
+  "kind": "npc",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_NPC_AMANDA@@": {
+  "kind": "npc",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MOB_CON_MAN@@": {
+  "kind": "mob",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MOB_GUNMAN@@": {
+  "kind": "mob",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MOB_RAIDER@@": {
+  "kind": "mob",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MOB_GUNBEETLE@@": {
+  "kind": "mob",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MOB_PENPOD@@": {
+  "kind": "mob",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MOB_GOUGER@@": {
+  "kind": "mob",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_LOCATION_MARKER@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_BLUE_FULL@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_PINK_FULL@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_YELLOW_FULL@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_PRUNING_KNIFE@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_CARDBOARD_PALM@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_FLY_AGARIC@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ITEM_ANGELS_TRUMPET@@": {
+  "kind": "item",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_ORCHIDS@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_PLANTS@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_CONMEN@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_CONMEN_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_GUNMEN@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_GUNMEN_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_RAIDERS@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_RAIDERS_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_MARION_FINAL@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_TAG_GUNBEETLE@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_TAG_PENPOD@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_TAG_GOUGER@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_AMANDA_RETURN@@": {
+  "kind": "quest",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_R_MARION_FINAL@@": {
+  "kind": "reward",
+  "quest": "rk-bronto-burger"
+ },
+ "@@Q_BB_R_AMANDA@@": {
+  "kind": "reward",
+  "quest": "rk-bronto-burger"
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_CALISTA_ZAZZERA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_CSU_STUDY@@"
+   ],
+   "Say": "study_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_STUDY@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "!quest @@Q_CSU_STUDY@@ none",
+    "!quest @@Q_CSU_STUDY@@ done",
+    "!HasQuest @@Q_CSU_STUDY@@",
+    "has @@Q_CSU_ITEM_SANITATION_STUDY@@"
+   ],
+   "Say": "old_copy"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_STUDY@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "If": [
+    "!quest @@Q_CSU_STUDY@@ none",
+    "!quest @@Q_CSU_STUDY@@ done",
+    "!HasQuest @@Q_CSU_STUDY@@",
+    "!has @@Q_CSU_ITEM_SANITATION_STUDY@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "outgrown"
+  },
+  {
+   "Say": "not_clan"
+  }
+ ],
+ "Replies": {
+  "what": {
+   "Text": "Annie said you have work.",
+   "Goto": "job"
+  },
+  "accept": {
+   "Text": "I'll take it to Tir.",
+   "If": [
+    "quest @@Q_CSU_STUDY@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "study_given"
+  },
+  "decline": {
+   "Text": "Another time.",
+   "Goto": "later"
+  },
+  "lost_study": {
+   "Text": "I lost the study.",
+   "If": [
+    "HasQuest @@Q_CSU_STUDY@@",
+    "!has @@Q_CSU_ITEM_SANITATION_STUDY@@"
+   ],
+   "Goto": "new_study"
+  },
+  "accept_retry": {
+   "Text": "I'll take it to Tir.",
+   "If": [
+    "!quest @@Q_CSU_STUDY@@ none",
+    "!quest @@Q_CSU_STUDY@@ done",
+    "!HasQuest @@Q_CSU_STUDY@@",
+    "!has @@Q_CSU_ITEM_SANITATION_STUDY@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 51
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "study_given"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "New in Athens? Good. The Clans need people who can walk and carry things.",
+   "Replies": [
+    "what",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": "This sanitation study goes to Iratius Kaiser, the clerk in Tir. Take the whompa from here.",
+   "Replies": [
+    "accept",
+    "accept_retry",
+    "decline"
+   ]
+  },
+  "study_given": {
+   "Text": [
+    "{givequest @@Q_CSU_STUDY@@}",
+    "Iratius is fussy. Don't fold it."
+   ]
+  },
+  "later": {
+   "Text": "I'll be here."
+  },
+  "study_busy": {
+   "Text": "Iratius Kaiser, Tir. The whompa is right there.",
+   "Replies": [
+    "lost_study"
+   ]
+  },
+  "after": {
+   "Text": "Iratius got the study? Good. Keep going, Tir County has plenty for you."
+  },
+  "outgrown": {
+   "Text": "You don't need errands from me any more."
+  },
+  "not_clan": {
+   "Text": "Move along."
+  },
+  "old_copy": {
+   "Text": "You dropped the delivery but kept the study? Iratius will only take a fresh copy. Throw that one away and come back."
+  },
+  "new_study": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_SANITATION_STUDY@@ 1}",
+    "{emote}Calista pulls another copy from a folder.{/emote}I keep spares. Iratius, Tir."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ }
+}

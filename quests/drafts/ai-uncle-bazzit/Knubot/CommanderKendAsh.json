@@ -1,0 +1,265 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_KEND_ASH@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_O_GUN@@"
+   ],
+   "Say": "gun_seen"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_O_BACK@@"
+   ],
+   "Say": "back_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_O_TAG@@"
+   ],
+   "Say": "tag_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_GOODS_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "goods_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_V_ASK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "v_ask"
+  },
+  {
+   "If": [
+    "quest @@Q_UBZ_V_ASK@@ done",
+    "!quest @@Q_UBZ_V_GOODS_RETURN@@ done"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "v_pending"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_tracker": {
+   "Text": "I lost the tracking device.",
+   "If": [
+    "HasAnyQuest @@Q_UBZ_O_TAG@@,@@Q_UBZ_O_BACK@@",
+    "!has @@Q_UBZ_ITEM_TRACKER_OMNI@@"
+   ],
+   "Goto": "new_tracker"
+  },
+  "luck": {
+   "Text": "Feeling lucky today?",
+   "If": [
+    "HasQuest @@Q_UBZ_V_ASK@@"
+   ],
+   "Goto": "goods_given"
+  },
+  "decline": {
+   "Text": "Never mind.",
+   "Goto": "later"
+  },
+  "goods_retry": {
+   "Text": "I need another go at that mission.",
+   "If": [
+    "quest @@Q_UBZ_V_ASK@@ done",
+    "!HasAnyQuest @@Q_UBZ_V_GOODS@@,@@Q_UBZ_V_GOODS_RETURN@@",
+    "!quest @@Q_UBZ_V_GOODS_RETURN@@ done",
+    "!quest @@Q_UBZ_V_GOODS@@ none",
+    "!has @@Q_UBZ_ITEM_STOLEN_GOODS@@"
+   ],
+   "Goto": "goods_again"
+  },
+  "goods_resume": {
+   "Text": "I have it here.",
+   "If": [
+    "quest @@Q_UBZ_V_ASK@@ done",
+    "!HasAnyQuest @@Q_UBZ_V_GOODS@@,@@Q_UBZ_V_GOODS_RETURN@@",
+    "!quest @@Q_UBZ_V_GOODS_RETURN@@ done",
+    "!quest @@Q_UBZ_V_GOODS@@ none",
+    "has @@Q_UBZ_ITEM_STOLEN_GOODS@@"
+   ],
+   "Goto": "goods_return_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The commander barely looks up.{/emote}State your business."
+  },
+  "later": {
+   "Text": "Then stop wasting my time."
+  },
+  "gun_seen": {
+   "Text": [
+    "{completequest @@Q_UBZ_O_GUN@@}",
+    "{givequest @@Q_UBZ_O_TAG@@}",
+    "{spawn @@Q_UBZ_ITEM_TRACKER_OMNI@@ 1}",
+    "{emote}A long look at the weapon.{/emote}Deidre's, is it? I'll retune it, but you do something for me first.",
+    "{delay 2}Tag Ramon Bauer in Old Athen with this tracker. Then bring it back with the weapon."
+   ],
+   "Fail": "no_room"
+  },
+  "tag_busy": {
+   "Text": "Tagged yet? Target them, that's all it takes.",
+   "Replies": [
+    "lost_tracker"
+   ]
+  },
+  "back_expected": {
+   "Text": [
+    "The tracker and the weapon. And Deidre's frequency, rounded to my list.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_tracker"
+   ]
+  },
+  "back_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_TRACKER_OMNI@@ 1}",
+    "{take @@Q_UBZ_ITEM_VANGUARD_GUN@@ 1}",
+    "{completequest @@Q_UBZ_O_BACK@@}",
+    "{givequest @@Q_UBZ_TUNED@@}",
+    "{spawn @@Q_UBZ_ITEM_TUNED_GUN@@ 1}",
+    "{emote}A few adjustments, and the weapon hums at a new pitch.{/emote}Back to Deidre with it."
+   ],
+   "Fail": "no_room"
+  },
+  "new_tracker": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_TRACKER_OMNI@@ 1}",
+    "Another tracker. Don't make a habit of it."
+   ],
+   "Fail": "no_room"
+  },
+  "v_ask": {
+   "Text": "Bazzit wants to know where his toy came from? Information costs.",
+   "Replies": [
+    "luck",
+    "decline"
+   ]
+  },
+  "goods_given": {
+   "Text": [
+    "{completequest @@Q_UBZ_V_ASK@@}",
+    "{givequest @@Q_UBZ_V_GOODS@@}",
+    "Luck, eh? Some of my goods went missing. Bring them back and I'll talk. Here's where they are."
+   ],
+   "Fail": "unavailable"
+  },
+  "goods_expected": {
+   "Text": [
+    "My goods?",
+    "{opentrade}"
+   ]
+  },
+  "goods_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_STOLEN_GOODS@@ 1}",
+    "{completequest @@Q_UBZ_V_GOODS_RETURN@@}",
+    "{givequest @@Q_UBZ_V_ECO@@}",
+    "All there. Fine: I bought the device from Eco Red, in the Aegean. He's gone soft. Good luck getting a straight answer."
+   ],
+   "Fail": "take_failed"
+  },
+  "v_pending": {
+   "Text": "My goods are still out there.",
+   "Replies": [
+    "goods_retry",
+    "goods_resume",
+    "decline"
+   ]
+  },
+  "goods_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_V_GOODS@@}",
+    "Try again. Same goods, new hideout."
+   ],
+   "Fail": "unavailable"
+  },
+  "goods_return_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_V_GOODS_RETURN@@}",
+    "You have them? Hand them over."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ },
+ "Trades": {
+  "back": {
+   "If": [
+    "HasQuest @@Q_UBZ_O_BACK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_TRACKER_OMNI@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_UBZ_ITEM_VANGUARD_GUN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "back_done"
+  },
+  "goods": {
+   "If": [
+    "HasQuest @@Q_UBZ_V_GOODS_RETURN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_STOLEN_GOODS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "goods_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

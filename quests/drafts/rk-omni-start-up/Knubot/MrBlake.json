@@ -1,0 +1,93 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_MR_BLAKE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSU_BURGER@@"
+   ],
+   "Say": "burger_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSU_TRANSCEIVER@@,@@Q_OSU_WHISKEY@@"
+   ],
+   "Say": "blake_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_transceiver": {
+   "Text": "I lost the transceiver.",
+   "If": [
+    "HasQuest @@Q_OSU_TRANSCEIVER@@",
+    "!has @@Q_OSU_ITEM_RADIO_TRANSCEIVER@@"
+   ],
+   "Goto": "new_transceiver"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Busy day, citizen. Busy day."
+  },
+  "burger_expected": {
+   "Text": [
+    "Let me guess. The Chef sent another burger.",
+    "{opentrade}"
+   ]
+  },
+  "burger_taken": {
+   "Text": [
+    "{take @@Q_OSU_ITEM_BRONTO_BURGER@@ 1}",
+    "{completequest @@Q_OSU_BURGER@@}",
+    "{emote}Mr. Blake takes one bite and sets it down.{/emote}",
+    "{delay 2}Still terrible. Here, have a real one, and these chips for that belt of yours.",
+    "{delay 2}Do me a favour: this transceiver goes to Lieutenant Echholt in Omni Forest.",
+    "{givequest @@Q_OSU_WHISKEY@@}",
+    "{delay 2}And bring him a bottle of Scottish Whiskey from the bar next door. He talks more when he's had a drink."
+   ],
+   "Fail": "take_failed"
+  },
+  "blake_busy": {
+   "Text": "The transceiver and the whiskey go to Lieutenant Echholt, Omni Forest. The bar is right next door.",
+   "Replies": [
+    "lost_transceiver"
+   ]
+  },
+  "refused": {
+   "Text": "No thanks. I've had enough of that kitchen."
+  },
+  "take_failed": {
+   "Text": "Where did the burger go? Come back when you have it on you."
+  },
+  "new_transceiver": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_RADIO_TRANSCEIVER@@ 1}",
+    "Lost? We have a crate of them. Here, and this time keep it dry."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "burger": {
+   "If": [
+    "HasQuest @@Q_OSU_BURGER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_BRONTO_BURGER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "burger_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

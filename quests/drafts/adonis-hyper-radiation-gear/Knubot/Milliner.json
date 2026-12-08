@@ -1,0 +1,167 @@
+{
+ "Npcs": [
+  "@@NPC_HRG_MILLINER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Say": "parts_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_HRG_PARTS@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 160
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "too_high"
+  }
+ ],
+ "Replies": {
+  "what_make": {
+   "Text": "What do you make?",
+   "If": [
+    "quest @@Q_HRG_PARTS@@ none"
+   ],
+   "Goto": "skin"
+  },
+  "accept": {
+   "Text": "I'll find the parts.",
+   "If": [
+    "quest @@Q_HRG_PARTS@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  },
+  "have_parts": {
+   "Text": "I have all six parts.",
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Goto": "trade"
+  },
+  "list": {
+   "Text": "Remind me what you need.",
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Goto": "list"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Milliner is stretching a thin, rubbery sheet over a frame.{/emote}",
+    "{delay 1}Going to Penumbra? Then you will want something between you and that radiation."
+   ],
+   "Replies": [
+    "what_make",
+    "decline"
+   ]
+  },
+  "too_high": {
+   "Text": "You have outgrown my work. Ask Ergo; he hands these out to people like you."
+  },
+  "skin": {
+   "Text": [
+    "A skin and a pair of glasses that keep out Penumbra's hyper-radiation. I make them, but I need parts.",
+    "{delay 2}Two Arctic Leet eyeballs, a simple latex mask, rubbery resin, a membrane from a Molock and a bladder of abyssal shark bile. Bring them all at once."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_HRG_PARTS@@}",
+    "Good. The list is in your mission window. Some of it is on Rubi-Ka, so pack for a trip."
+   ]
+  },
+  "later": {
+   "Text": "The radiation will wait. So will I."
+  },
+  "parts_expected": {
+   "Text": "Back with my parts?",
+   "Replies": [
+    "have_parts",
+    "list"
+   ]
+  },
+  "list": {
+   "Text": [
+    "Two Arctic Leet eyeballs, from the hidden leets outside the Adonis portal in Penumbra.",
+    "{delay 1}A simple latex mask: buy a latex base from Zoftig Blimp in Hope and give it to Pulcinella at the Reets Retreat bar in Last Ditch.",
+    "{delay 1}Rubbery resin from the Enigma Trees, a Molock membrane from the Named Slithers under water, and shark bile from the big sharks."
+   ],
+   "Replies": [
+    "have_parts"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Put them all down, then.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not everything. All six parts, nothing else."
+  },
+  "gear_given": {
+   "Text": [
+    "{completequest @@Q_HRG_PARTS@@}",
+    "{emote}The Milliner works quickly, stitching and gluing, then holds up a thin skin and a pair of dark glasses.{/emote}",
+    "{delay 2}There. Wear them and Penumbra will not cook you."
+   ]
+  },
+  "all_done": {
+   "Text": "How are the glasses holding up? Keep them clean."
+  }
+ },
+ "Trades": {
+  "hrg_parts": {
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_HRG_LEET_EYEBALL@@",
+     "Count": 2
+    },
+    {
+     "Hash": "@@ITEM_HRG_LATEX_MASK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_HRG_RESIN@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_HRG_MEMBRANE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_HRG_SHARK_BILE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "gear_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

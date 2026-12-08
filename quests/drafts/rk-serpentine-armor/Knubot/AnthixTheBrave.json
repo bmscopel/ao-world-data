@@ -1,0 +1,176 @@
+{
+ "Npcs": [
+  "@@Q_SER_NPC_ANTHIX@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SER_BOOTS_RETURN@@"
+   ],
+   "Say": "done_boots"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SER_LEGWEAR_RETURN@@"
+   ],
+   "Say": "done_legwear"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SER_BOOTS_KILL@@,@@Q_SER_LEGWEAR_KILL@@"
+   ],
+   "Say": "hunting"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "take_boots": {
+   "Text": "I'll take on T.I.M. for the boots.",
+   "If": [
+    "!quest @@Q_SER_BOOTS_KILL@@ done",
+    "!HasQuest @@Q_SER_BOOTS_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 49
+    }
+   ],
+   "Goto": "given_boots"
+  },
+  "take_legwear": {
+   "Text": "I'll take on Cerubin the Rejected for the legwear.",
+   "If": [
+    "!quest @@Q_SER_LEGWEAR_KILL@@ done",
+    "!HasQuest @@Q_SER_LEGWEAR_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 69
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 110
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "given_legwear"
+  },
+  "leave": {
+   "Text": "Not now.",
+   "Goto": "close"
+  },
+  "ask_boots_early": {
+   "Text": "What about the boots?",
+   "If": [
+    "!quest @@Q_SER_BOOTS_KILL@@ done",
+    "!HasQuest @@Q_SER_BOOTS_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 50
+    }
+   ],
+   "Goto": "boots_early"
+  },
+  "ask_legwear_early": {
+   "Text": "What about the legwear?",
+   "If": [
+    "!quest @@Q_SER_LEGWEAR_KILL@@ done",
+    "!HasQuest @@Q_SER_LEGWEAR_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 70
+    }
+   ],
+   "Goto": "legwear_early"
+  },
+  "ask_legwear_late": {
+   "Text": "What about the legwear?",
+   "If": [
+    "!quest @@Q_SER_LEGWEAR_KILL@@ done",
+    "!HasQuest @@Q_SER_LEGWEAR_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 109
+    }
+   ],
+   "Goto": "legwear_late"
+  }
+ },
+ "Lines": {
+  "given_boots": {
+   "Text": [
+    "{givequest @@Q_SER_BOOTS_KILL@@}",
+    "Good. T.I.M. waits in the Biomare (Foremans). Come back when it's done and the boots is yours."
+   ]
+  },
+  "done_boots": {
+   "Text": [
+    "{completequest @@Q_SER_BOOTS_RETURN@@}",
+    "{emote}Anthix nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine boots. It will grow with you."
+   ]
+  },
+  "given_legwear": {
+   "Text": [
+    "{givequest @@Q_SER_LEGWEAR_KILL@@}",
+    "Good. Cerubin the Rejected waits in the Crypt of Home. Come back when it's done and the legwear is yours."
+   ]
+  },
+  "done_legwear": {
+   "Text": [
+    "{completequest @@Q_SER_LEGWEAR_RETURN@@}",
+    "{emote}Anthix nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine legwear. It will grow with you."
+   ]
+  },
+  "hello": {
+   "Text": "{emote}Anthix the Brave folds his arms.{/emote}Courage is cheap until something bites back. Want to find out what you're made of?",
+   "Replies": [
+    "take_boots",
+    "take_legwear",
+    "ask_boots_early",
+    "ask_legwear_early",
+    "ask_legwear_late",
+    "leave"
+   ]
+  },
+  "hunting": {
+   "Text": "You still have a hunt to finish. Don't come back empty-handed.",
+   "Replies": [
+    "take_boots",
+    "take_legwear",
+    "ask_boots_early",
+    "ask_legwear_early",
+    "ask_legwear_late",
+    "leave"
+   ]
+  },
+  "boots_early": {
+   "Text": "{emote}Anthix shakes his head.{/emote}Not yet. Come back when you have reached level 50, and we'll talk about the boots."
+  },
+  "legwear_early": {
+   "Text": "{emote}Anthix shakes his head.{/emote}Not yet. Come back when you have reached level 70, and we'll talk about the legwear."
+  },
+  "legwear_late": {
+   "Text": "{emote}Anthix looks you over and sighs.{/emote}You have outgrown the legwear. What I make is cut for a smaller fighter, and I can't make it for you any more."
+  }
+ }
+}

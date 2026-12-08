@@ -1,0 +1,91 @@
+{
+ "Npcs": [
+  "@@NPC_LJD_JULIA@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "hello_omni"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "neretva": {
+   "Text": "What do you think of Neretva Canyons?",
+   "Goto": "neretva"
+  },
+  "neretva_omni": {
+   "Text": "What do you think of Neretva Canyons?",
+   "Goto": "neretva_omni"
+  },
+  "arid": {
+   "Text": "And Arid Rift?",
+   "Goto": "arid"
+  },
+  "bye": {
+   "Text": "See you around.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}She stops in mid-stride and turns to you.{/emote}",
+    "Hi. Lost, or just curious? Everybody passes through the Hub sooner or later."
+   ],
+   "Replies": [
+    "neretva",
+    "arid",
+    "bye"
+   ]
+  },
+  "hello_omni": {
+   "Text": [
+    "{emote}She stops, looks at your Omni-Tek colours and sighs.{/emote}",
+    "What do you want? Make it quick."
+   ],
+   "Replies": [
+    "neretva_omni",
+    "arid",
+    "bye"
+   ]
+  },
+  "neretva": {
+   "Text": [
+    "The canyons? The Dust Brigade dug in there like ticks. Turrets, patrols, the lot.",
+    "{delay 2}Unicorn wants them out. I would not go without friends."
+   ],
+   "Replies": [
+    "arid",
+    "bye"
+   ]
+  },
+  "neretva_omni": {
+   "Text": [
+    "Neretva? Your company would probably feel right at home. Fences, guns, and people who think they own the place.",
+    "{delay 2}{emote}She shrugs.{/emote}Fine. The Dust Brigade holds the canyons and they shoot first. Take friends, if you have any."
+   ],
+   "Replies": [
+    "arid",
+    "bye"
+   ]
+  },
+  "arid": {
+   "Text": [
+    "Arid Rift? I have heard it is full of aliens! Full of them!",
+    "{delay 2}Unicorn lost a whole squad in there, if the rumours are true."
+   ],
+   "Replies": [
+    "bye"
+   ]
+  }
+ }
+}

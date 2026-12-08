@@ -1,0 +1,11 @@
+{
+ "slTrialEmpty": {
+  "Npcs": [
+   "ANDR"
+  ],
+  "SpawnChancePercent": 0,
+  "Aggressiveness": 60,
+  "Clan": 900362,
+  "AssistanceRadius": 15
+ }
+}

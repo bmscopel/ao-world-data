@@ -1,0 +1,130 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_GOOD_TIME_PARTY_MIXER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_NSU_ANALYZER@@,@@Q_CSU_REQUISITION@@"
+   ],
+   "Say": "delivery_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_YUMMIES@@"
+   ],
+   "Say": "yummies_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_CSU_THERMOS@@"
+   ],
+   "Say": "thermos_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_yummies": {
+   "Text": "I lost the yummies.",
+   "If": [
+    "HasQuest @@Q_NSU_YUMMIES@@",
+    "!has @@Q_NSU_ITEM_LEET_YUMMIES@@"
+   ],
+   "Goto": "new_yummies"
+  },
+  "lost_thermos": {
+   "Text": "I lost Annie's thermos.",
+   "If": [
+    "HasQuest @@Q_CSU_THERMOS@@",
+    "!has @@Q_CSU_ITEM_THERMOS@@"
+   ],
+   "Goto": "new_thermos"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "Welcome to the good times! First song's on the house."
+  },
+  "delivery_expected": {
+   "Text": [
+    "Got something for me?",
+    "{opentrade}"
+   ]
+  },
+  "analyzer_taken": {
+   "Text": [
+    "{completequest @@Q_NSU_ANALYZER@@}",
+    "My analyzer! Now I can tune this place properly. Have a microphone.",
+    "{delay 2}Take these Leet Yummies to Aleksei in Borealis. He never pays his tab, but he's a friend."
+   ]
+  },
+  "requisition_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_REQUISITION@@}",
+    "Brock wants supplies again? Fine, fine.",
+    "{delay 2}While you're here: Annie Kingsglade left her thermos at the bar. Take it back to West Athens."
+   ]
+  },
+  "yummies_busy": {
+   "Text": "The yummies are for Aleksei Innokenti, Borealis. Before they melt!",
+   "Replies": [
+    "lost_yummies"
+   ]
+  },
+  "thermos_busy": {
+   "Text": "That thermos is Annie Kingsglade's, West Athens.",
+   "Replies": [
+    "lost_thermos"
+   ]
+  },
+  "refused": {
+   "Text": "Not mine, friend."
+  },
+  "new_yummies": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_LEET_YUMMIES@@ 1}",
+    "Melted, eh? There's more in the freezer. Aleksei, Borealis."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "new_thermos": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_THERMOS@@ 1}",
+    "Lost it? There's a whole shelf of thermoses behind the bar. Take one, Annie won't know the difference."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "analyzer": {
+   "If": [
+    "HasQuest @@Q_NSU_ANALYZER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_SONIC_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "analyzer_taken"
+  },
+  "requisition": {
+   "If": [
+    "HasQuest @@Q_CSU_REQUISITION@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_REQUISITION_ORDER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "requisition_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

@@ -1,0 +1,145 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "pandemonium-collector-collector",
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    },
+    {
+     "SetVar": {
+      "Var": 1,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": [
+    15000,
+    20000
+   ],
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "AddVar": {
+      "Var": 1,
+      "Value": 1
+     }
+    },
+    {
+     "If": {
+      "Var": 1,
+      "Lt": 3,
+      "Goto": "early"
+     }
+    },
+    {
+     "Random": [
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_COL_MOB_SHADE_FROST@@",
+         "Count": 2,
+         "Radius": 10,
+         "LevelPercent": 70
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_COL_MOB_SHADE_FIRE@@",
+         "Count": 2,
+         "Radius": 10,
+         "LevelPercent": 70
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_COL_MOB_SHADE_PLAGUE@@",
+         "Count": 2,
+         "Radius": 10,
+         "LevelPercent": 70
+        }
+       }
+      ],
+      [
+       {
+        "SpawnNpc": {
+         "Hash": "@@Q_COL_MOB_SHADE_DEATH@@",
+         "Count": 2,
+         "Radius": 10,
+         "LevelPercent": 70
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "Goto": "calm"
+    },
+    {
+     "Label": "early"
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_SHADE_FROST@@",
+      "Offset": [
+       -6,
+       0,
+       6
+      ],
+      "LevelPercent": 70
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_COL_MOB_SHADE_FIRE@@",
+      "Offset": [
+       6,
+       0,
+       6
+      ],
+      "LevelPercent": 70
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_COL_MOB_COLLECTOR@@"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_IceGolem_TempleBoss",
+ "Params": {
+  "Deity": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Deity",
+      "Offset": [
+       0,
+       0,
+       3
+      ],
+      "LifetimeSeconds": 3600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IGU_MOB_ALYSSA@@",
+   "Args": {
+    "Deity": "@@Q_VSA_MOB_CAMA_BOSS@@"
+   }
+  },
+  {
+   "Hash": "@@Q_IGR_MOB_OMEGA_TRUHILLO@@",
+   "Args": {
+    "Deity": "@@Q_IGR_MOB_VANYA_BOSS@@"
+   }
+  }
+ ]
+}

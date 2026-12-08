@@ -1,0 +1,20 @@
+{
+ "@@R_MGK_KEY@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 226990,
+      "Name": "The Key to the Garden of Lord Mordeth",
+      "Ql": 1
+     },
+     {
+      "Id": 239760,
+      "Name": "Box of Nanocrystals",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

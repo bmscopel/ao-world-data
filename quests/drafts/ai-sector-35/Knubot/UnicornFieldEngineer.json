@@ -1,0 +1,48 @@
+{
+ "Npcs": [
+  "@@Q_AI35_NPC_FIELD_ENGINEER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_AI35_AREA35@@"
+   ],
+   "Say": "ready"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "start": {
+   "Text": "The sector is clear. Set up the towers.",
+   "Goto": "start"
+  },
+  "wait": {
+   "Text": "Give us a minute.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "ready": {
+   "Text": "Everyone under the ship? Once the towers are up, they will come from every side.",
+   "Replies": [
+    "start",
+    "wait"
+   ]
+  },
+  "start": {
+   "Text": [
+    "{npcevent 1}",
+    "Towers going up. Do not touch them, do not heal them, no area attacks near them. Just keep the aliens off."
+   ],
+   "Fail": "busy"
+  },
+  "busy": {
+   "Text": "The towers are already up. Hold them."
+  },
+  "hello": {
+   "Text": "I need the sector cleared and a team with orders from the Administrator."
+  }
+ }
+}

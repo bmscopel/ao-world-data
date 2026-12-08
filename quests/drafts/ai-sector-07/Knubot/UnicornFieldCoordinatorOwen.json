@@ -1,0 +1,98 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_OWEN@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 150
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_beacon": {
+   "Text": "Need a hand?",
+   "If": [
+    "!quest @@Q_AI07_BEACON@@ done",
+    "!HasQuest @@Q_AI07_BEACON@@"
+   ],
+   "Goto": "beacon"
+  },
+  "lost_bomb": {
+   "Text": "I lost the bomb you gave me.",
+   "If": [
+    "HasQuest @@Q_AI07_BEACON@@",
+    "!has @@Q_AI07_ITEM_BOMB@@"
+   ],
+   "Goto": "lost_bomb"
+  },
+  "ask_kill": {
+   "Text": "Any more work inside?",
+   "If": [
+    "quest @@Q_AI07_BEACON@@ done",
+    "!HasQuest @@Q_AI07_KILL30@@"
+   ],
+   "Goto": "kill30"
+  },
+  "bye": {
+   "Text": "Goodbye.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Owen is listening to a headset full of static.{/emote}",
+    "{delay 1}Busy day. What do you want?"
+   ],
+   "Replies": [
+    "ask_beacon",
+    "lost_bomb",
+    "ask_kill",
+    "bye"
+   ]
+  },
+  "not_now": {
+   "Text": "Sorry, I only send people between level 151 and 200 in there."
+  },
+  "beacon": {
+   "Text": [
+    "{givequest @@Q_AI07_BEACON@@}",
+    "Hear that noise? The aliens have a distress beacon running in there. If it reaches anyone, we get reinforcements we do not want.",
+    "{delay 2}Here is a nanobot bomb. Stick it on the beacon. One of you is enough; everyone carrying this job gets the credit."
+   ]
+  },
+  "lost_bomb": {
+   "Text": [
+    "{spawn @@Q_AI07_ITEM_BOMB@@ 1}",
+    "Here is another. Try to keep this one."
+   ],
+   "Fail": "lost_full"
+  },
+  "lost_full": {
+   "Text": "You have no room for it. Make some space first."
+  },
+  "kill30": {
+   "Text": [
+    "{givequest @@Q_AI07_KILL30@@}",
+    "Go back in and kill thirty of the ordinary ones. Guards and the big ones do not count."
+   ]
+  }
+ }
+}

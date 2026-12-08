@@ -1,0 +1,55 @@
+{
+ "Npc": "Toni Akseli",
+ "Nodes": {
+  "n0": "The woman sits in a hovering chair, smiling at you.\n\nHello there. I'm Toni Akseli, salses woman for the Westerlund Series.",
+  "n1": "She taps a few buttons on a display.\n\nI'm sorry. I can't take any more orders. This is a limited edition product, offered to our pre-ordering customers only."
+ },
+ "Edges": {
+  "n0": {
+   "Very cool chair!": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:38:59.057",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "The woman sits in a hovering chair, smiling at you."
+    },
+    {
+     "Kind": 0,
+     "Text": "Hello there. I'm Toni Akseli, salses woman for the Westerlund Series."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Very cool chair! || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Very cool chair!"
+    },
+    {
+     "Kind": 0,
+     "Text": "She taps a few buttons on a display."
+    },
+    {
+     "Kind": 0,
+     "Text": "I'm sorry. I can't take any more orders. This is a limited edition product, offered to our pre-ordering customers only."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

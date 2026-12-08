@@ -1,0 +1,9 @@
+{
+ "slCollectorBoss": {
+  "RoomChoices": 1,
+  "LevelPercent": 36,
+  "Features": [
+   "SpawnsExitPortal"
+  ]
+ }
+}

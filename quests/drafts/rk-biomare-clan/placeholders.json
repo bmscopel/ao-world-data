@@ -1,0 +1,186 @@
+{
+ "@@Q_BMC_REPORT@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_CAMERAS@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_FLOATERS@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_BLOATERS@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_PLUMBO@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_TASKS_RET@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_PROGRESS@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_JOHNSSON@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ENCODER@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_DATACUBE@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_DATACUBE_RET@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_CARDIAC@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_PULMONARY@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_LIVER@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_HACK@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_HACK_RET@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_DIRECTOR@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_DIRECTOR_RET@@": {
+  "kind": "quest",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_R_TASKS@@": {
+  "kind": "reward",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_R_ENCODER@@": {
+  "kind": "reward",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_R_DATACUBE@@": {
+  "kind": "reward",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_R_HACK@@": {
+  "kind": "reward",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_R_DIRECTOR@@": {
+  "kind": "reward",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_R_DIRECTOR_RET@@": {
+  "kind": "reward",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_NPC_ACE@@": {
+  "kind": "npc",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_NPC_RODRIGUEZ@@": {
+  "kind": "npc",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_MOB_CAMERA@@": {
+  "kind": "mob",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_MOB_FLOATER@@": {
+  "kind": "mob",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_MOB_BLOATER@@": {
+  "kind": "mob",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_MOB_PLUMBO@@": {
+  "kind": "mob",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_MOB_JOHNSSON@@": {
+  "kind": "mob",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_MOB_DIRECTOR@@": {
+  "kind": "mob",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_REPORT@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_PROGRESS@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_BLANK@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_KEY@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_CUBE_ENCRYPTED@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_CUBE_DECRYPTED@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_CARDIAC@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_PULMONARY@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_LIVER@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_PROTOCOLS@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_SENSITIVE@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_DIRECTOR_CARD@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_ENCODER@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ },
+ "@@Q_BMC_ITEM_TERMINAL@@": {
+  "kind": "item",
+  "quest": "rk-biomare-clan"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "Npc": "Hypnagogic Urga-Lum Thrak",
+ "Nodes": {
+  "n0": "{emote}At first the Hypnagogic pretends not to see you, but then he notices the artifact.{/emote}\nYou there!\n{emote}As you approach him, he points at the ancient device.{/emote}\nHow did you acquire that artifact?",
+  "n1": "So it is true!\n\\nAs it has been foretold, ancient Xan technology has been recovered and once again returned to the Devoted ones.\n\\nGive me the artifact.\nYes, this is a powerful artifact indeed.\n\\nIt claims the soul of feeble creatures, if one knows how to release its dormant powers.\n\\nFind out how utilize this Ancient Artifact and claim three souls in the name of Thrak.\n{emote}The Hypnagogic unconsciously waves you away, whispering to himself.{/emote}\nI must hurry! All the signs are in place. It is time.\n\\nTime for us to act! Yes, I must let them know now.\n{emote}He suddenly notices you still standing here.{/emote}",
+  "n2": "What are you waiting for, chosen one? Leave at once!",
+  "n3": "{emote}The Hypnagogic gives you a sharp look.{/emote}\nIs that so?\n\\nI did feel a massive surge of power, but I must inspect the Artifact before I can decide whether you deserve a reward or not...\nVery well, {name}. The Artifact seems to be in perfect order.\n\\nWe entrust you to keep it safe and out of reach from Aban, cursed be her name and her treacherous followers.\n\\nYour reward, sanctified by Thrak, will be this sacred key. Use it to gain safe passage to this place, but use it with caution.\n\\nThrak will not look lightly upon misuse of such a powerful gift..."
+ },
+ "Edges": {
+  "n0": {
+   "It was found by a scientist close to Jobe research area.": "n1",
+   "I claimed the three souls as you commanded.": "n3"
+  },
+  "n1": {
+   "Goodbye": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Hypnagogic Urga-Lum Thrak",
+   "NpcType": 50000,
+   "NpcInstance": 9527275,
+   "Playfield": "Garden_of_unredeemed Nascense",
+   "Started": 1796230680220,
+   "LastLine": 1796230708352,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "At first the Hypnagogic pretends not to see you, but then he notices the artifact."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYou there!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "As you approach him, he points at the ancient device."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nHow did you acquire that artifact?"
+    },
+    {
+     "Kind": 2,
+     "Text": "It was found by a scientist close to Jobe research area."
+    },
+    {
+     "Kind": 0,
+     "Text": "So it is true!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs it has been foretold, ancient Xan technology has been recovered and once again returned to the Devoted ones.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGive me the artifact.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\n\nYes, this is a powerful artifact indeed.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt claims the soul of feeble creatures, if one knows how to release its dormant powers.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nFind out how utilize this Ancient Artifact and claim three souls in the name of Thrak.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Hypnagogic unconsciously waves you away, whispering to himself."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI must hurry! All the signs are in place. It is time.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nTime for us to act! Yes, I must let them know now.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He suddenly notices you still standing here."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhat are you waiting for, chosen one? Leave at once!\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Hypnagogic Urga-Lum Thrak",
+   "NpcType": 50000,
+   "NpcInstance": 9527873,
+   "Playfield": "Garden_of_unredeemed Nascense",
+   "Started": 1796230857062,
+   "LastLine": 1796230877407,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "At first the Hypnagogic pretends not to see you, but then he notices the artifact."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYou there!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "As you approach him, he points at the ancient device."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nHow did you acquire that artifact?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I claimed the three souls as you commanded."
+    },
+    {
+     "Kind": 1,
+     "Text": "The Hypnagogic gives you a sharp look."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nIs that so?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI did feel a massive surge of power, but I must inspect the Artifact before I can decide whether you deserve a reward or not...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\nVery well, {name}. The Artifact seems to be in perfect order.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWe entrust you to keep it safe and out of reach from Aban, cursed be her name and her treacherous followers.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYour reward, sanctified by Thrak, will be this sacred key. Use it to gain safe passage to this place, but use it with caution.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThrak will not look lightly upon misuse of such a powerful gift..."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

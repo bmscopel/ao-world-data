@@ -1,0 +1,198 @@
+{
+ "@@Q_ANA_ZEALOT@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_DIVINER@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_DREAMKEEPER@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_A1_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_DEVOTEE@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_PROTECTOR@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_SCRIBE@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_A2_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_SHY@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_BOLD@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_CALAMITY@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_INFO@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_GUARDIAN@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_DATA@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_ORATOR@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_SPEAKER@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_STORYTELLER@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_SOULKEY@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MEDICINE@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_RIGHT_HAND@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_LEFT_HAND@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_FINAL_RETURN@@": {
+  "kind": "quest",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_R_INFO@@": {
+  "kind": "reward",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_R_A3@@": {
+  "kind": "reward",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_R_DATA@@": {
+  "kind": "reward",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_R_SOULKEY@@": {
+  "kind": "reward",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_R_A5@@": {
+  "kind": "reward",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_R_FINAL@@": {
+  "kind": "reward",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_NPC_LEARNS@@": {
+  "kind": "npc",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_NPC_TALKS@@": {
+  "kind": "npc",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_ZEALOT@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_DIVINER@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_DREAMKEEPER@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_DEVOTEE@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_PROTECTOR@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_SCRIBE@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_SHY_EREMITE@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_BOLD_EREMITE@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_CALAMITY_EREMITE@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_GUARDIAN_OF_DISSENT@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_ORATOR@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_SPEAKER@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_STORYTELLER@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_RIGHT_HAND@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_MOB_LEFT_HAND@@": {
+  "kind": "mob",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_ITEM_PSYCHIC_INFO@@": {
+  "kind": "item",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_ITEM_PSYCHIC_DATA@@": {
+  "kind": "item",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_ITEM_SOUL_KEY@@": {
+  "kind": "item",
+  "quest": "inferno-anansi"
+ },
+ "@@Q_ANA_ITEM_MEDICINE@@": {
+  "kind": "item",
+  "quest": "inferno-anansi"
+ }
+}

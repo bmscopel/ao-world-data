@@ -1,0 +1,23 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-omega",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "Signal": {
+      "Hash": "@@Q_DB_NPC_SEAN_CONTROLLER@@",
+      "Radius": 100,
+      "Event": 2
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_MOB_OMEGA@@"
+  }
+ ]
+}

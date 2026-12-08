@@ -1,0 +1,88 @@
+{
+ "Npcs": [
+  "@@Q_NSU_NPC_MASTER_DIVENCHY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_NSU_LICENSE_DIVENCHY@@"
+   ],
+   "Say": "license_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_NSU_ANALYZER@@"
+   ],
+   "Say": "analyzer_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_analyzer": {
+   "Text": "I lost the analyzer.",
+   "If": [
+    "HasQuest @@Q_NSU_ANALYZER@@",
+    "!has @@Q_NSU_ITEM_SONIC_ANALYZER@@"
+   ],
+   "Goto": "new_analyzer"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Divenchy bows slightly.{/emote}Welcome, welcome."
+  },
+  "license_expected": {
+   "Text": [
+    "My license? And did you bring a burger?",
+    "{opentrade}"
+   ]
+  },
+  "taken": {
+   "Text": [
+    "{completequest @@Q_NSU_LICENSE_DIVENCHY@@}",
+    "Paperwork and lunch, in one trip. Take this torch.",
+    "{delay 2}And this Sonic Analyzer belongs to the Good Time Party Mixer in the city. Return it for me."
+   ]
+  },
+  "analyzer_busy": {
+   "Text": "The analyzer goes to the Good Time Party Mixer, Newland City.",
+   "Replies": [
+    "lost_analyzer"
+   ]
+  },
+  "refused": {
+   "Text": "The license and a Bronto Burger, both, please."
+  },
+  "new_analyzer": {
+   "Text": [
+    "{spawn @@Q_NSU_ITEM_SONIC_ANALYZER@@ 1}",
+    "Lost? The Mixer lends me two, he'll never notice. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "license_and_burger": {
+   "If": [
+    "HasQuest @@Q_NSU_LICENSE_DIVENCHY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_NSU_ITEM_VENDOR_LICENSE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_NSU_ITEM_BRONTO_BURGER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

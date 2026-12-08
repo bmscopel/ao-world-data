@@ -1,0 +1,59 @@
+{
+ "Npc": "Unicorn Access Supervisor",
+ "Nodes": {
+  "n0": "Greetings civilian.",
+  "n1": "Please show me your Decrypted Kyr'Ozch Data Core.",
+  "n2": "Give it here.\n\nAccept the mission, then I will grant you access."
+ },
+ "Edges": {
+  "n0": {
+   "I would like authorization to enter sector 42 please.": "n1"
+  },
+  "n1": {
+   "Here you are.": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:47:54.144",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings civilian."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I would like authorization to enter sector 42 please. || 2) What are the rules again? || 3) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "I would like authorization to enter sector 42 please."
+    },
+    {
+     "Kind": 0,
+     "Text": "Please show me your Decrypted Kyr'Ozch Data Core."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Here you are. || 2) I don't have one. || 3) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Here you are."
+    },
+    {
+     "Kind": 0,
+     "Text": "Give it here."
+    },
+    {
+     "Kind": 0,
+     "Text": "Accept the mission, then I will grant you access."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "Npcs": [
+  "@@Q_HB_NPC_GUARDBOT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_HB_GUARDBOT@@"
+   ],
+   "Say": "ready"
+  },
+  {
+   "Say": "idle"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "Hand over the controller.",
+   "If": [
+    "HasQuest @@Q_HB_GUARDBOT@@"
+   ],
+   "Goto": "trade"
+  },
+  "leave": {
+   "Text": "Step away.",
+   "Goto": "bye"
+  }
+ },
+ "Lines": {
+  "idle": {
+   "Text": "{emote}The guardbot's optics flicker. STANDBY.{/emote}"
+  },
+  "ready": {
+   "Text": "{emote}The guardbot's optics lock on the controller in your hand. AWAITING CONTROL UNIT.{/emote}",
+   "Replies": [
+    "give",
+    "leave"
+   ]
+  },
+  "trade": {
+   "Text": "{opentrade}"
+  },
+  "refused": {
+   "Text": "{emote}The guardbot buzzes. INVALID INPUT.{/emote}"
+  },
+  "activated": {
+   "Text": [
+    "{take @@Q_HB_ITEM_CONTROLLER@@ 1}",
+    "{emote}The guardbot whirs and its optics turn red.{/emote}",
+    "{npcevent 1}CONTROL UNIT ACCEPTED. HOSTILE DETECTED."
+   ],
+   "Fail": "not_taken"
+  },
+  "not_taken": {
+   "Text": "{emote}The guardbot buzzes. CONTROL UNIT REJECTED. STANDBY.{/emote}"
+  },
+  "bye": {
+   "Text": "{emote}STANDBY.{/emote}"
+  }
+ },
+ "Trades": {
+  "controller": {
+   "If": [
+    "HasQuest @@Q_HB_GUARDBOT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_HB_ITEM_CONTROLLER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "activated"
+  }
+ },
+ "TradeRefused": "refused"
+}

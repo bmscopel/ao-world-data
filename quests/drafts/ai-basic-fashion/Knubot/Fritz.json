@@ -1,0 +1,202 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_FRITZ@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_RETURN@@"
+   ],
+   "Say": "message"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_ASK@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Sex",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "ask_female"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_ASK@@"
+   ],
+   "Say": "ask_other"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_BOOTS@@"
+   ],
+   "Say": "boots_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_FRITZ_DRINK@@,@@Q_BFQ_FRITZ_IMELDA@@"
+   ],
+   "Say": "errand_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "fritz_ask": {
+   "Text": "Something wrong with your shoes?",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_FRITZ_BOOTS@@,@@Q_BFQ_FRITZ_ASK@@,@@Q_BFQ_FRITZ_DRINK@@,@@Q_BFQ_FRITZ_IMELDA@@,@@Q_BFQ_FRITZ_RETURN@@"
+   ],
+   "Goto": "offer"
+  },
+  "fritz_accept": {
+   "Text": "I'll find you a pair.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_FRITZ_BOOTS@@,@@Q_BFQ_FRITZ_ASK@@,@@Q_BFQ_FRITZ_DRINK@@,@@Q_BFQ_FRITZ_IMELDA@@,@@Q_BFQ_FRITZ_RETURN@@"
+   ],
+   "Goto": "given"
+  },
+  "fritz_help": {
+   "Text": "Sure, I'll help.",
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_ASK@@",
+    "!has @@Q_BFQ_ITEM_ID_FRITZ@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Sex",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "help_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_id": {
+   "Text": "I lost your ID-data.",
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_DRINK@@",
+    "!has @@Q_BFQ_ITEM_ID_FRITZ@@"
+   ],
+   "Goto": "new_id"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Fritz scowls at his feet.{/emote}",
+    "{delay 1}Look at these. Nobody notices a man in boots like these."
+   ],
+   "Replies": [
+    "fritz_ask"
+   ]
+  },
+  "offer": {
+   "Text": "Blue Boots. That's what the ladies like. Bring me a pair, from any clothing terminal or Miiir's.",
+   "Replies": [
+    "fritz_accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_BFQ_FRITZ_BOOTS@@}",
+    "Blue. Not navy, not teal. Blue."
+   ]
+  },
+  "later": {
+   "Text": "Fine, fine."
+  },
+  "boots_expected": {
+   "Text": [
+    "Got them?",
+    "{opentrade}"
+   ]
+  },
+  "boots_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_BLUE_BOOTS@@ 1}",
+    "{completequest @@Q_BFQ_FRITZ_BOOTS@@}",
+    "{emote}Fritz pulls the boots on and struts up and down.{/emote}How do I look?"
+   ],
+   "Fail": "take_failed"
+  },
+  "ask_female": {
+   "Text": [
+    "{completequest @@Q_BFQ_FRITZ_ASK@@}",
+    "{emote}Fritz notices you properly for the first time and blushes.{/emote}",
+    "{delay 2}Er. Here, have this. I don't need it, look at my hair."
+   ]
+  },
+  "ask_other": {
+   "Text": [
+    "You've got to help me. Imelda Dane, over there. Buy her a New Giovanni for me.",
+    "{delay 2}Pay the bartender with my ID-data. Go on!"
+   ],
+   "Replies": [
+    "fritz_help",
+    "decline"
+   ]
+  },
+  "help_given": {
+   "Text": [
+    "{completequest @@Q_BFQ_FRITZ_ASK@@}",
+    "{givequest @@Q_BFQ_FRITZ_DRINK@@}",
+    "{spawn @@Q_BFQ_ITEM_ID_FRITZ@@ 1}",
+    "Here's my ID-data. The bartender will know what to do."
+   ],
+   "Fail": "no_room"
+  },
+  "errand_busy": {
+   "Text": "Well? Did she like it?",
+   "Replies": [
+    "lost_id"
+   ]
+  },
+  "new_id": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_ID_FRITZ@@ 1}",
+    "{emote}Fritz hands over another card.{/emote}Don't lose this one, it has my credit on it."
+   ],
+   "Fail": "no_room"
+  },
+  "message": {
+   "Text": [
+    "{completequest @@Q_BFQ_FRITZ_RETURN@@}",
+    "{emote}Fritz hears the message and turns red.{/emote}",
+    "{delay 2}She said WHAT? {emote}He throws a gadget on the floor.{/emote}Keep it. I'm done with hair."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "blue_boots": {
+   "If": [
+    "HasQuest @@Q_BFQ_FRITZ_BOOTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_BLUE_BOOTS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "boots_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

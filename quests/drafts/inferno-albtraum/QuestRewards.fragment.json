@@ -1,0 +1,347 @@
+{
+ "@@Q_ALB_R_SPINAL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260654,
+      "Name": "Morphing Eremite Spinal Section",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_RESIDUE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260653,
+      "Name": "Crystallized Residue",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_TOOTH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260652,
+      "Name": "Dark Tooth",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_STRANDS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260655,
+      "Name": "Transparent Muscle Strands",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_CASING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260525,
+      "Name": "Perennium Casing",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_FUEL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260526,
+      "Name": "Novictum Fuel",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_DETONATOR@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260527,
+      "Name": "Specialized Detonator",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_BOMB@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260523,
+      "Name": "Novictum Bomb",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_BEADS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 260661,
+      "Name": "Phobia Bead",
+      "Ql": 205
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_ALB_R_WENWEN@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260676,
+      "Name": "Reciprocal Wen-Wen",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260676,
+      "Name": "Reciprocal Wen-Wen",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260673,
+      "Name": "Accurate Wen-Wen",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260673,
+      "Name": "Accurate Wen-Wen",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260669,
+      "Name": "Wen-Wen of Insignificance",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260669,
+      "Name": "Wen-Wen of Insignificance",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260669,
+      "Name": "Wen-Wen of Insignificance",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260669,
+      "Name": "Wen-Wen of Insignificance",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260670,
+      "Name": "Wen-Wen of Fortitude",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260670,
+      "Name": "Wen-Wen of Fortitude",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260675,
+      "Name": "Subtle Wen-Wen",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260675,
+      "Name": "Subtle Wen-Wen",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260672,
+      "Name": "Wen-Wen Decoy",
+      "Ql": 205
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 260672,
+      "Name": "Wen-Wen Decoy",
+      "Ql": 205
+     }
+    ]
+   }
+  ]
+ }
+}

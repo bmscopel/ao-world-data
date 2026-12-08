@@ -1,0 +1,174 @@
+{
+ "@@Q_ALB_NPC_SEES_DEAD@@": {
+  "kind": "npc",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_NPC_COURAGE@@": {
+  "kind": "npc",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_NPC_HOST@@": {
+  "kind": "npc",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_SHADOW_EREMITE@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_SOUL_STEALER@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_SHADOWY_WINGS@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_VORACIOUS_HORROR@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_MUTANT_EREMITE@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_WINGS_OF_DESPAIR@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_OVERWHELMING_HORROR@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_MOB_KEEPER@@": {
+  "kind": "mob",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_SPINAL@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_RESIDUE@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_TOOTH@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_STRANDS@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_CASING@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_FUEL@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_DETONATOR@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ITEM_NECKLACE@@": {
+  "kind": "item",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_PF_INFERNO@@": {
+  "kind": "other",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_ENTRANCE@@": {
+  "kind": "other",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_RUN@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_EREMITES@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_SOULS@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_WINGS@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_HORRORS@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_PARTS@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_CASING@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_FUEL@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_DETONATOR@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_BOMB@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_KEEPER@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_WENWEN@@": {
+  "kind": "quest",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_SPINAL@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_RESIDUE@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_TOOTH@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_STRANDS@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_CASING@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_FUEL@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_DETONATOR@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_BOMB@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_BEADS@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ },
+ "@@Q_ALB_R_WENWEN@@": {
+  "kind": "reward",
+  "quest": "inferno-albtraum"
+ }
+}

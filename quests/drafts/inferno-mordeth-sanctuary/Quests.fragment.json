@@ -1,0 +1,226 @@
+[
+ {
+  "Hash": "@@Q_MSA_KILL_1@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Kuir-Afat, The Custodian",
+  "Description": "Kill Kuir-Afat, The Custodian<BR><BR>Garboil Hes Mord wants six servants of Lord Galahad dead, in any order. This one is Kuir-Afat, The Custodian, in the Inferno Frontier, near 2504x2569. When all six are dead, go back to Garboil Hes Mord.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_KUIR_AFAT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_KILL_2@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Acolyte Gal Bela",
+  "Description": "Kill Acolyte Gal Bela<BR><BR>Garboil Hes Mord wants six servants of Lord Galahad dead, in any order. This one is Acolyte Gal Bela, who wanders between the portal and the Yutto camp. When all six are dead, go back to Garboil Hes Mord.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_GAL_BELA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_KILL_3@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Sipius Gal Jha-Hume",
+  "Description": "Kill Sipius Gal Jha-Hume<BR><BR>Garboil Hes Mord wants six servants of Lord Galahad dead, in any order. This one is Sipius Gal Jha-Hume, near 2462x2628. When all six are dead, go back to Garboil Hes Mord.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_GAL_JHA_HUME@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_KILL_4@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Suir-Katan, The Custodian",
+  "Description": "Kill Suir-Katan, The Custodian<BR><BR>Garboil Hes Mord wants six servants of Lord Galahad dead, in any order. This one is Suir-Katan, The Custodian, near 2501x2526. When all six are dead, go back to Garboil Hes Mord.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_SUIR_KATAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_KILL_5@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Suir-Afat, The Custodian",
+  "Description": "Kill Suir-Afat, The Custodian<BR><BR>Garboil Hes Mord wants six servants of Lord Galahad dead, in any order. This one is Suir-Afat, The Custodian, in Sorrow, near 1168x1440. When all six are dead, go back to Garboil Hes Mord.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_SUIR_AFAT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_KILL_6@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Suir-Shelet, The Custodian",
+  "Description": "Kill Suir-Shelet, The Custodian<BR><BR>Garboil Hes Mord wants six servants of Lord Galahad dead, in any order. This one is Suir-Shelet, The Custodian, in Sorrow, near 1218x1384. When all six are dead, go back to Garboil Hes Mord.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_SUIR_SHELET@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_ECCL@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Venerable Ecclesiast Gal Gil",
+  "Description": "Kill Venerable Ecclesiast Gal Gil<BR><BR>Garboil Hes Mord sends you into the north-west Redeemed temple. On the second floor, in the northern room, Venerable Ecclesiast Gal Gil keeps watch. Kill him.<BR><BR><font color=\"#FFFFFF\">Kill Venerable Ecclesiast Gal Gil</font><BR><font color=\"#006699\">Give six Insignias of Lord Galahad to Ardent Nar Mord</font><BR><font color=\"#006699\">Kill Empath Sir Gawain</font><BR><font color=\"#006699\">Kill Redeemed Lord Galahad</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_ECCLESIAST_GAL_GIL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_MSA_FEED@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_FEED@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Give six Insignias of Lord Galahad to Ardent Nar Mord",
+  "Description": "Give six Insignias of Lord Galahad to Ardent Nar Mord<BR><BR>Ardent Nar Mord comes when the Ecclesiast falls. Give him six Insignias of Lord Galahad. He speaks only to the Omni; a neutral needs an Omni friend to hand them over, and must stand close when it is done.<BR><BR><font color=\"#909090\">Kill Venerable Ecclesiast Gal Gil</font><BR><font color=\"#FFFFFF\">Give six Insignias of Lord Galahad to Ardent Nar Mord</font><BR><font color=\"#006699\">Kill Empath Sir Gawain</font><BR><font color=\"#006699\">Kill Redeemed Lord Galahad</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_MSA_ARDENT_NAR_MORD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MSA_GAWAIN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_GAWAIN@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Empath Sir Gawain",
+  "Description": "Kill Empath Sir Gawain<BR><BR>The Ardent has begun his work. Empath Sir Gawain comes at once, and his followers keep arriving for about seven minutes. Wait until they stop, or they will appear on top of you, then pull Gawain and kill him.<BR><BR><font color=\"#909090\">Kill Venerable Ecclesiast Gal Gil</font><BR><font color=\"#909090\">Give six Insignias of Lord Galahad to Ardent Nar Mord</font><BR><font color=\"#FFFFFF\">Kill Empath Sir Gawain</font><BR><font color=\"#006699\">Kill Redeemed Lord Galahad</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_GAWAIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MSA_GALAHAD@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MSA_GALAHAD@@",
+  "Name": "Lord Mordeth Sanctuary Key Quest",
+  "Title": "Kill Redeemed Lord Galahad",
+  "Description": "Kill Redeemed Lord Galahad<BR><BR>Gawain is dead. About seven minutes later Redeemed Lord Galahad himself will answer. Kill him and take the key to Lord Mordeth's Sanctuary.<BR><BR><font color=\"#909090\">Kill Venerable Ecclesiast Gal Gil</font><BR><font color=\"#909090\">Give six Insignias of Lord Galahad to Ardent Nar Mord</font><BR><font color=\"#909090\">Kill Empath Sir Gawain</font><BR><font color=\"#FFFFFF\">Kill Redeemed Lord Galahad</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MSA_GALAHAD@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_MSA_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

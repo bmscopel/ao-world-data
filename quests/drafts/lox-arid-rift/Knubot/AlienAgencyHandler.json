@@ -1,0 +1,80 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_HANDLER_ATHENS@@",
+  "@@NPC_LAR_HANDLER_ROME@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_RACKET_FIND@@,@@Q_LAR_RACKET_PARTS1@@,@@Q_LAR_RACKET_DECOY1@@,@@Q_LAR_RACKET_GIVE@@,@@Q_LAR_RACKET_PARTS2@@,@@Q_LAR_RACKET_SHIFTER@@"
+   ],
+   "Say": "racket_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 200
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "too_young"
+  }
+ ],
+ "Replies": {
+  "team": {
+   "Text": "With my friends.",
+   "Goto": "team"
+  },
+  "arid": {
+   "Text": "Arid Rift.",
+   "If": [
+    "!HasQuest @@Q_LAR_RACKET_SHIFTER@@",
+    "!quest @@Q_LAR_RACKET_SHIFTER@@ done"
+   ],
+   "Goto": "arid"
+  },
+  "bye": {
+   "Text": "Not today.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The handler glances up from a stack of reports.{/emote}",
+    "The aliens keep us busy. Facing them alone, or with friends?"
+   ],
+   "Replies": [
+    "team",
+    "bye"
+   ]
+  },
+  "team": {
+   "Text": "Then pick a place. I have something in Arid Rift.",
+   "Replies": [
+    "arid",
+    "bye"
+   ]
+  },
+  "arid": {
+   "Text": [
+    "{givequest @@Q_LAR_RACKET_FIND@@}",
+    "A Dr. Torgrim Ness is out there building something to fool the aliens. He needs hands. Through the fence, west past the Collectors, and up the stone ramp on your right after the shards."
+   ],
+   "Fail": "fail"
+  },
+  "racket_busy": {
+   "Text": "Dr. Ness is still waiting for you in Arid Rift."
+  },
+  "too_young": {
+   "Text": "Come back when you have seen more of the world. The outzones would eat you."
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  }
+ }
+}

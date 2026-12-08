@@ -1,0 +1,62 @@
+{
+ "@@Q_SMG_BOOK@@": {
+  "kind": "quest",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_R_BOOK@@": {
+  "kind": "reward",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_ITEM_BOOK@@": {
+  "kind": "item",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_SLEEVES@@": {
+  "kind": "quest",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_R_SLEEVES@@": {
+  "kind": "reward",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_ITEM_OTAF_SLEEVES@@": {
+  "kind": "item",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_BOOTS@@": {
+  "kind": "quest",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_R_BOOTS@@": {
+  "kind": "reward",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_ITEM_OTAF_BOOTS@@": {
+  "kind": "item",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_GLOVES@@": {
+  "kind": "quest",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_R_GLOVES@@": {
+  "kind": "reward",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_ITEM_OTAF_GLOVES@@": {
+  "kind": "item",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_PANTS@@": {
+  "kind": "quest",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_R_PANTS@@": {
+  "kind": "reward",
+  "quest": "rk-supply-master-smug"
+ },
+ "@@Q_SMG_ITEM_OTAF_PANTS@@": {
+  "kind": "item",
+  "quest": "rk-supply-master-smug"
+ }
+}

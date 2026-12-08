@@ -1,0 +1,101 @@
+[
+ {
+  "Hash": "@@Q_DAL_NOTE@@",
+  "Name": "Dalja Garden Key Quest",
+  "Title": "Show the Note to Prophet Man Dal",
+  "Description": "Show the Note to Prophet Man Dal<BR><BR>Prophet Man Dal, in the Unredeemed Temple in southern Adonis Abyss, wants to see a Note carried by the Redeemed. Sipius Gil Ilad-Ilad and Watcher Gil Hume-Wei at the Redeemed Village in north-west Adonis are known to carry one. Bring it to the Prophet and let him read it.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_DAL_MAN_DAL@@",
+   "SpecItem": "@@ITEM_DAL_NOTE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DAL_ARK1@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DAL_ARK1@@",
+  "Name": "Dalja Garden Key Quest",
+  "Title": "Find the first Ancient Control Panel",
+  "Description": "Find the first Ancient Control Panel<BR><BR>Prophet Man Dal read the Note, gave it back and added an Insignia of Dalja. He wants the Note brought to the Ancient Control Panel in the north-east, beyond The Dead Ends. Use the Note on the panel.<BR><BR><font color=\"#FFFFFF\">Ancient Control Panel beyond The Dead Ends</font><BR><font color=\"#006699\">Ancient Control Panel near the Coral Raft exits</font><BR><font color=\"#006699\">Bring the Note to Visionist Bhotaar-Hes Dal</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_DAL_NOTE@@",
+   "WorldItem": "@@ITEM_DAL_PANEL_DEAD_ENDS@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DAL_ARK2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 214881,
+    "Name": "Insignia of Dalja",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_DAL_ARK2@@",
+  "Name": "Dalja Garden Key Quest",
+  "Title": "Find the second Ancient Control Panel",
+  "Description": "Find the second Ancient Control Panel<BR><BR>The first panel answered the Note. The second Ancient Control Panel stands on the north peak near the Coral Raft exits, in the snow. Use the Note on it.<BR><BR><font color=\"#909090\">Ancient Control Panel beyond The Dead Ends</font><BR><font color=\"#FFFFFF\">Ancient Control Panel near the Coral Raft exits</font><BR><font color=\"#006699\">Bring the Note to Visionist Bhotaar-Hes Dal</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@ITEM_DAL_NOTE@@",
+   "WorldItem": "@@ITEM_DAL_PANEL_CORAL_RAFT@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DAL_VISIONIST@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DAL_VISIONIST@@",
+  "Name": "Dalja Garden Key Quest",
+  "Title": "Bring the Note to Visionist Bhotaar-Hes Dal",
+  "Description": "Bring the Note to Visionist Bhotaar-Hes Dal<BR><BR>Both Ancient Control Panels have read the Note. Take it to Visionist Bhotaar-Hes Dal in the Garden of Dalja, just south-west of the island centre, and hand it over.<BR><BR><font color=\"#909090\">Ancient Control Panel beyond The Dead Ends</font><BR><font color=\"#909090\">Ancient Control Panel near the Coral Raft exits</font><BR><font color=\"#FFFFFF\">Bring the Note to Visionist Bhotaar-Hes Dal</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_DAL_VISIONIST@@",
+   "SpecItem": "@@ITEM_DAL_NOTE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@R_DAL_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

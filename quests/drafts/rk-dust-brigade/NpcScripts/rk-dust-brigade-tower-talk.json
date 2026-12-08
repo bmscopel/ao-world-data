@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-tower-talk",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "CooldownMs": 600000,
+   "Do": [
+    {
+     "Say": "ACCESS CODE REJECTED. INTRUDER PROTOCOL ENGAGED."
+    },
+    {
+     "Wait": 2000
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_DB_MOB_TOWER_HOSTILE@@",
+      "Offset": [
+       0,
+       0,
+       4
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_NPC_TOWER_TALK@@"
+  }
+ ]
+}

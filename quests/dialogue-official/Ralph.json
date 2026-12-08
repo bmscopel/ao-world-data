@@ -1,0 +1,79 @@
+{
+ "Npc": "RALPH",
+ "Nodes": {
+  "n0": "Greetings and salutations, meatbag. You have entered the hall of Arbiter Vincenzo Palmiero. Please state your business.",
+  "n1": "Arbiter Vincenzo Palmiero is an Arbiter of ICC. He is a busy individual who normally makes time to return to this office at the start of each month. He expresses some sort of apology if you have missed him, but he will probably return.",
+  "n2": "I am RALPH. I tend to acting Arbiter Vincenzo Palmiero. I am also too busy for these questions.",
+  "n3": "This is the office of ICC Arbiter Vincenzo Palmiero. When he is available, he performs his more clerical duties in this area. If you have business with him, you will need to wait for him to be at his desk."
+ },
+ "Edges": {
+  "n0": {
+   "Who is Vincenzo Palmiero?": "n1"
+  },
+  "n1": {
+   "Who are you?": "n2"
+  },
+  "n2": {
+   "Where are we?": "n3"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:36:47.874",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Greetings and salutations, meatbag. You have entered the hall of Arbiter Vincenzo Palmiero. Please state your business."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Who is Vincenzo Palmiero? || 2) Who are you? || 3) Where are we? || 4) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Who is Vincenzo Palmiero?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Arbiter Vincenzo Palmiero is an Arbiter of ICC. He is a busy individual who normally makes time to return to this office at the start of each month. He expresses some sort of apology if you have missed him, but he will probably return."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Who are you? || 2) Where are we? || 3) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I am RALPH. I tend to acting Arbiter Vincenzo Palmiero. I am also too busy for these questions."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Where are we? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Where are we?"
+    },
+    {
+     "Kind": 0,
+     "Text": "This is the office of ICC Arbiter Vincenzo Palmiero. When he is available, he performs his more clerical duties in this area. If you have business with him, you will need to wait for him to be at his desk."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

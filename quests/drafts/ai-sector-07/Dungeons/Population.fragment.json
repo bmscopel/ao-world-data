@@ -1,0 +1,13 @@
+{
+ "aiS7Ship": {
+  "Npcs": [
+   "@@Q_AI07_MOB_SHIP_ALIEN@@"
+  ],
+  "SpawnChancePercent": 60,
+  "LevelSpreadPercent": 7,
+  "MaxGroup": 2,
+  "Aggressiveness": 60,
+  "Clan": 900386,
+  "AssistanceRadius": 15
+ }
+}

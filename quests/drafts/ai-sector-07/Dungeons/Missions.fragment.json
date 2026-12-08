@@ -1,0 +1,15 @@
+{
+ "aiS7Ship": {
+  "Playfields": [
+   4468
+  ],
+  "Entrance": "@@Q_AI07_ENTRANCE@@",
+  "AwardsTokens": false,
+  "Dungeon": {
+   "Layout": "aiS7Ship",
+   "Population": "aiS7Ship",
+   "Chests": "none",
+   "Objective": "slHost"
+  }
+ }
+}

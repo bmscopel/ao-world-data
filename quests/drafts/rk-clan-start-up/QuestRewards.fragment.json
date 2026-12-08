@@ -1,0 +1,59 @@
+{
+ "@@Q_CSU_R_COMPUTER_LITERACY@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 26523,
+      "Name": "Nano Crystal (Computer Literacy Proficiency)",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CSU_R_HOOD@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168678,
+      "Name": "Notum Hood of Bobic",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CSU_R_HYDRAULICS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 168676,
+      "Name": "Loose-Fitting Hydraulic Glove",
+      "Ql": 1
+     },
+     {
+      "Id": 168677,
+      "Name": "Solid Steel Hydraulic Legwear",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CSU_R_DOLL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 156599,
+      "Name": "A Leet Doll",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

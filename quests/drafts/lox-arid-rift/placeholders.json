@@ -1,0 +1,918 @@
+{
+ "@@ITEM_LAR_ALG_RANDOM@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_ALG_REPEATER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_ALG_SENSOR@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_ALIEN_TECH@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_ARROWHEAD@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_CUTTER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_DECOY@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_DICTATION@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_INTERRUPTER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_JAM_BARRAGE@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_JAM_SPOT@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_JAM_SWEEP@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_JOURNAL@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_LASER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MAGNIFIER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MATRIX@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MIXER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MIXER_1@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MIXER_2@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MIXER_3@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_MIXER_FULL@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_NOTEBOOK@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_OSTRACON@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PART_ASSEMBLER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PART_FIBER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PART_FLIPFLOP@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PART_WIRE@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PSI_CONVERTER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PSI_RECEIVER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_PSI_TRANSMITTER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_REPORT@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_RUNE_CARMINE@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_RUNE_INDIGO@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_RUNE_VIRIDIAN@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SAMPLE@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SAMPLER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SAMPLES@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SCANNER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SHARD@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SHIFTER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SIGNET@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SOCKET_BOTTOM@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SOCKET_TOP@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SUPPLIES@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_SUSTAINABLE@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_TERMINAL@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_TRANSCEIVER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@ITEM_LAR_WIRED_ASSEMBLER@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@LAR_ENTRANCE_RUIN@@": {
+  "kind": "other",
+  "quest": "lox-arid-rift"
+ },
+ "@@LAR_TELE_LABBE@@": {
+  "kind": "other",
+  "quest": "lox-arid-rift"
+ },
+ "@@LAR_TELE_TOWER@@": {
+  "kind": "other",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_AIME@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_ALIEN_COLLECTOR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_ARENAE_LEADER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_ASSEMBLER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_ASSEMBLER_LEADER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_BRITTLE_CHA@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_BRITTLE_ILARI@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_BRITTLE_RIMAH@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_BRITTLE_XOCH@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_CLOAKED_LEADER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_COCOON@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_COLLECTOR_LEADER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_CURATOR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_DROP_SHIP@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_DUSTER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_ENSIGN_IIAN@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_ENVOY@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_EVOLVED_ENTITY@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_JAM_TOWER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_MEDIC_XOCH@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_PLANT_1@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_PLANT_2@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_PLANT_3@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_PLANT_4@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_PLANT_5@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_PROTECTOR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_RUIN_COLLECTOR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_RUIN_PROTECTOR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_SCOUTSHIP@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_SPEC_RIMAH@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_SUPERVISOR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_TECH_ANKARI@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_VICAR@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@MOB_LAR_VICAR_LEADER@@": {
+  "kind": "mob",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_AIME_TALK@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_BASS@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_CHARLIE_BODY@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_COORDINATOR@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_ENVOY_TALK@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_HANDLER_ATHENS@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_HANDLER_ROME@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_HERNANDEZ@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_HOCK@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_KYROZCH_ENVOY@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_LABBE@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_LINDSAY@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_MASOUD@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_NESS@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_PARSER@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_ROGNE@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_RYKER@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@NPC_LAR_TATER@@": {
+  "kind": "npc",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_ABDUCTEE@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_ALIENS@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_ALIEN_THREAT@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_ARCH_FIND@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_ARCH_REPORT@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BACK_RYKER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BASS_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BASS_TOOL@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BOUNTY_ANKARI@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BOUNTY_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BOUNTY_RIMAH@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BOUNTY_SCOUTSHIP@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BOUNTY_VICAR@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_BOUNTY_XOCH@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CAGES@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CAGES_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLOAKED@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLUE_ARENAE@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLUE_ASSEMBLER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLUE_COLLECTOR@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLUE_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLUE_SUPERVISOR@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CLUE_VICAR@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_COCOONED@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_COCOONED_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CONSULT@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CORRUPT_BARRAGE@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CORRUPT_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CORRUPT_SHIP@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CORRUPT_SPOT@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CORRUPT_SWEEP@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CURATOR@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_CURATOR_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DELIVER_NESS@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DELIVER_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DIPLOMACY_KILL@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DIPLOMACY_TALK@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DUSTERS_1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DUSTERS_2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DUSTERS_3@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_DUSTERS_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_EVOLUTION@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_EVOLUTION_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_EXTRACT_KILL@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_EXTRACT_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_EXTRACT_TALK@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_FIND_HOCK@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_FIND_RYKER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_FK_ARROWHEAD@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_FK_OSTRACON@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_FK_SIGNET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_FROM_WITHIN@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_CHA@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_ILARI@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_MIX1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_MIX2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_MIX3@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_MIX4@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_RIMAH@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GENOME_XOCH@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_GO_MASOUD@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_INSURANCE@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_JAM_BUILD@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_JAM_PARTS@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_LIGHTS_HOCK@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_LIGHTS_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_LOST_FRIEND@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_MEET_LINDSAY@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_MISSING_HERNANDEZ@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_MISSING_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_NOTEBOOK_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PLANT_1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PLANT_2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PLANT_3@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PLANT_4@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PLANT_5@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PROVE_1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PROVE_2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PROVE_3@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_PROVE_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RACKET_DECOY1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RACKET_FIND@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RACKET_GIVE@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RACKET_PARTS1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RACKET_PARTS2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RACKET_SHIFTER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RUIN@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RUNNER_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_RUNNER_TALK@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SHARD_1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SHARD_2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SHARD_3@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SHARD_4@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SHARD_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SOCKET_BOTTOM@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_SOCKET_TOP@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TALK_HERNANDEZ@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TALK_LINDSAY@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TALK_PARSER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TALK_TATER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TRACE_1@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TRACE_2@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TRACE_3@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TRACE_4@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_TRACE_RET@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@Q_LAR_XAN_PARSER@@": {
+  "kind": "quest",
+  "quest": "lox-arid-rift"
+ },
+ "@@R_LAR_FK_ARROWHEAD@@": {
+  "kind": "reward",
+  "quest": "lox-arid-rift"
+ },
+ "@@R_LAR_FK_OSTRACON@@": {
+  "kind": "reward",
+  "quest": "lox-arid-rift"
+ },
+ "@@R_LAR_FK_SIGNET@@": {
+  "kind": "reward",
+  "quest": "lox-arid-rift"
+ },
+ "@@R_LAR_FROM_WITHIN@@": {
+  "kind": "reward",
+  "quest": "lox-arid-rift"
+ },
+ "@@R_LAR_SOCKET_BOTTOM@@": {
+  "kind": "reward",
+  "quest": "lox-arid-rift"
+ },
+ "@@R_LAR_SOCKET_TOP@@": {
+  "kind": "reward",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_CRYSTAL_OOZING@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_CRYSTAL_PLAIN@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_CRYSTAL_POLLUTING@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_CRYSTAL_PULSATING@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_FIND_ARROWHEAD@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_FIND_OSTRACON@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_FIND_SIGNET@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_FIND_SOCKET_BOTTOM@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_FIND_SOCKET_TOP@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_RUIN_1@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_RUIN_2@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_RUIN_3@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ },
+ "@@WORLD_LAR_RUIN_4@@": {
+  "kind": "item",
+  "quest": "lox-arid-rift"
+ }
+}

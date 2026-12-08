@@ -1,0 +1,108 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_KURTH@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 150
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_rufus": {
+   "Text": "Is there anything I can do for the Unicorns?",
+   "If": [
+    "!quest @@Q_AI07_RUFUS@@ done",
+    "!HasQuest @@Q_AI07_RUFUS@@"
+   ],
+   "Goto": "rufus_no"
+  },
+  "push": {
+   "Text": "I have been inside worse places than a broken ship.",
+   "Goto": "rufus_story"
+  },
+  "accept_rufus": {
+   "Text": "I will find your commander.",
+   "Goto": "rufus_given"
+  },
+  "ask_ship": {
+   "Text": "My team wants to go into the ship.",
+   "If": [
+    "!HasQuest @@Q_AI07_RUN@@"
+   ],
+   "Goto": "ship"
+  },
+  "bye": {
+   "Text": "Goodbye.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Field Marshal does not look up from his map of the wreck.{/emote}",
+    "{delay 1}Make it quick."
+   ],
+   "Replies": [
+    "ask_rufus",
+    "ask_ship",
+    "bye"
+   ]
+  },
+  "not_now": {
+   "Text": "This outpost is for soldiers between level 151 and 200. Come back when you fit."
+  },
+  "rufus_no": {
+   "Text": "Nothing a volunteer could help with. Go and shoot something.",
+   "Replies": [
+    "push",
+    "bye"
+   ]
+  },
+  "rufus_story": {
+   "Text": [
+    "{emote}He finally looks at you.{/emote}",
+    "{delay 1}Commander Rufus went inside that ship to look around. That was a while ago. Nobody has heard from him.",
+    "{delay 2}Take this before your team goes in. If nobody with you is looking for him, you will not find him."
+   ],
+   "Replies": [
+    "accept_rufus",
+    "bye"
+   ]
+  },
+  "rufus_given": {
+   "Text": [
+    "{givequest @@Q_AI07_RUFUS@@}",
+    "Bring him out. And try not to stare at whatever they did to him."
+   ]
+  },
+  "ship": {
+   "Text": [
+    "{givequest @@Q_AI07_RUN@@}",
+    "The hatch is the round opening in the south-east. Copy the key for your whole team and go in together.",
+    "{delay 2}One of our salvage troopers is already inside. Once you talk to him we seal the hatch behind you."
+   ],
+   "Fail": "ship_failed"
+  },
+  "ship_failed": {
+   "Text": "The hatch will not take another team right now. Try again in a moment."
+  }
+ }
+}

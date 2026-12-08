@@ -1,0 +1,45 @@
+{
+ "Npcs": [
+  "@@Q_AI07_NPC_GENE_BANK@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "!HasQuest @@Q_AI07_PARASITE@@",
+    "!HasQuest @@Q_AI07_IMMUNE@@"
+   ],
+   "Say": "bank"
+  },
+  {
+   "Say": "inert"
+  }
+ ],
+ "Replies": {
+  "touch": {
+   "Text": "Put your hand on the gene bank.",
+   "Goto": "touch"
+  },
+  "leave": {
+   "Text": "Leave it alone.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "bank": {
+   "Text": "{emote}Racks of glistening sacs line the wall above the pool.{/emote}",
+   "Replies": [
+    "touch",
+    "leave"
+   ]
+  },
+  "touch": {
+   "Text": [
+    "{givequest @@Q_AI07_PARASITE@@}{npcevent 1}",
+    "{emote}Something wet slides under your skin. A moment later, something breaks out of it.{/emote}"
+   ]
+  },
+  "inert": {
+   "Text": "{emote}The sacs stay closed. Nothing in here wants you right now.{/emote}"
+  }
+ }
+}

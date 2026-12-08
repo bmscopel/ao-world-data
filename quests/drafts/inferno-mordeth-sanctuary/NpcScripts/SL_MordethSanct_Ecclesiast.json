@@ -1,0 +1,24 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_MordethSanct_Ecclesiast",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@NPC_MSA_ARDENT_NAR_MORD@@",
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@MOB_MSA_ECCLESIAST_GAL_GIL@@"
+  }
+ ]
+}

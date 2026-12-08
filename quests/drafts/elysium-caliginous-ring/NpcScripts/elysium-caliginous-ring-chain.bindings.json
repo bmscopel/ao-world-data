@@ -1,0 +1,53 @@
+{
+ "Script": "nascence-insipid-ring-spawn-next",
+ "Bindings": [
+  {
+   "Hash": "@@Q_CAL_MOB_MORTIIG_LOST@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_MORTIIG_NOWHERE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_MORTIIG_NOWHERE@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_MORTIIG_ANOTHER@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_EREMITE_LOST@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_EREMITE_NOWHERE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_EREMITE_NOWHERE@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_EREMITE_ANOTHER@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_HIATHLIN_LOST@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_HIATHLIN_NOWHERE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_HIATHLIN_NOWHERE@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_HIATHLIN_ANOTHER@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_IMP_LOST@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_IMP_NOWHERE@@"
+   }
+  },
+  {
+   "Hash": "@@Q_CAL_MOB_IMP_NOWHERE@@",
+   "Args": {
+    "Next": "@@Q_CAL_MOB_IMP_ANOTHER@@"
+   }
+  }
+ ]
+}

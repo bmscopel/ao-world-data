@@ -1,0 +1,59 @@
+{
+ "Npc": "Scientist Drake Rodriguez",
+ "Nodes": {
+  "n0": "I am Drake Rodriguez and I will be handling your case today. Here, take this bracer. You'll need it for your mandatory participation in our research.\n\nYou can open your inventory by pressing 'I' or using the inventory icon on your gui.\n\nDo you have your bracer ready?",
+  "n1": "I am a Jobe researcher and I work here. Now, equip that bracer so we can monitor your performance."
+ },
+ "Edges": {
+  "n0": {
+   "What are you doing here?": "n1"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-171732",
+   "Time": "2026-12-07 20:21:55.884",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "I am Drake Rodriguez and I will be handling your case today. Here, take this bracer. You'll need it for your mandatory participation in our research."
+    },
+    {
+     "Kind": 0,
+     "Text": "You can open your inventory by pressing 'I' or using the inventory icon on your gui."
+    },
+    {
+     "Kind": 0,
+     "Text": ""
+    },
+    {
+     "Kind": 0,
+     "Text": "Do you have your bracer ready?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) What are you doing here? || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "What are you doing here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I am a Jobe researcher and I work here. Now, equip that bracer so we can monitor your performance."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

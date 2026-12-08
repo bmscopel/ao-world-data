@@ -1,0 +1,631 @@
+{
+ "Npcs": [
+  "@@Q_SPI_NPC_UNASKED@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SPI_NUC_DELIVER@@"
+   ],
+   "Say": "nuc_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_TALE@@"
+   ],
+   "Say": "tale_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_ESSENCE@@"
+   ],
+   "Say": "essence_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_MALICE_RETURN@@"
+   ],
+   "Say": "malice_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SPI_TOMBSTONE@@,@@Q_SPI_MALICE@@"
+   ],
+   "Say": "malice_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_PERCEPTION@@"
+   ],
+   "Say": "perception_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_VIPER@@"
+   ],
+   "Say": "viper_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_IRA@@"
+   ],
+   "Say": "ira_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_ALGO@@"
+   ],
+   "Say": "algo_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_DATADISC@@"
+   ],
+   "Say": "disc_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SPI_FINAL_RETURN@@"
+   ],
+   "Say": "final"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SPI_SHADES@@,@@Q_SPI_PROTOTYPE@@,@@Q_SPI_VICTOR@@"
+   ],
+   "Say": "shades_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_FINAL_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_DATADISC@@ done"
+   ],
+   "Say": "offer_shades"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_VIPER@@ done"
+   ],
+   "Say": "offer_ira"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_PERCEPTION@@ done"
+   ],
+   "Say": "offer_viper"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_MALICE_RETURN@@ done"
+   ],
+   "Say": "offer_perception"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_ESSENCE@@ done"
+   ],
+   "Say": "offer_tombstone"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_TALE@@ done"
+   ],
+   "Say": "offer_essence"
+  },
+  {
+   "If": [
+    "quest @@Q_SPI_NUC_DELIVER@@ done"
+   ],
+   "Say": "offer_tale"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "hand_in": {
+   "Text": "I have what you asked for.",
+   "If": [
+    "HasAnyQuest @@Q_SPI_NUC_DELIVER@@,@@Q_SPI_TALE@@,@@Q_SPI_ESSENCE@@,@@Q_SPI_PERCEPTION@@,@@Q_SPI_VIPER@@,@@Q_SPI_ALGO@@,@@Q_SPI_DATADISC@@"
+   ],
+   "Goto": "trade"
+  },
+  "accept_tale": {
+   "Text": "What story?",
+   "If": [
+    "!quest @@Q_SPI_TALE@@ done",
+    "!HasQuest @@Q_SPI_TALE@@"
+   ],
+   "Goto": "tale_given"
+  },
+  "accept_essence": {
+   "Text": "What else do you need?",
+   "If": [
+    "!quest @@Q_SPI_ESSENCE@@ done",
+    "!HasQuest @@Q_SPI_ESSENCE@@"
+   ],
+   "Goto": "essence_given"
+  },
+  "accept_tombstone": {
+   "Text": "Tell me the legend.",
+   "If": [
+    "!quest @@Q_SPI_TOMBSTONE@@ done",
+    "!HasQuest @@Q_SPI_TOMBSTONE@@"
+   ],
+   "Goto": "tombstone_given"
+  },
+  "lost_blood": {
+   "Text": "I lost the Blood Of The Innocent.",
+   "If": [
+    "HasQuest @@Q_SPI_TOMBSTONE@@",
+    "!has @@Q_SPI_ITEM_BLOOD@@"
+   ],
+   "Goto": "new_blood"
+  },
+  "accept_perception": {
+   "Text": "What else do you need?",
+   "If": [
+    "!quest @@Q_SPI_PERCEPTION@@ done",
+    "!HasQuest @@Q_SPI_PERCEPTION@@"
+   ],
+   "Goto": "perception_given"
+  },
+  "accept_viper": {
+   "Text": "What else do you need?",
+   "If": [
+    "!quest @@Q_SPI_VIPER@@ done",
+    "!HasQuest @@Q_SPI_VIPER@@"
+   ],
+   "Goto": "viper_given"
+  },
+  "accept_ira": {
+   "Text": "What message?",
+   "If": [
+    "!quest @@Q_SPI_IRA@@ done",
+    "!HasQuest @@Q_SPI_IRA@@"
+   ],
+   "Goto": "ira_given"
+  },
+  "accept_shades": {
+   "Text": "Who is this scientist?",
+   "If": [
+    "!quest @@Q_SPI_SHADES@@ done",
+    "!HasQuest @@Q_SPI_SHADES@@"
+   ],
+   "Goto": "shades_given"
+  },
+  "lost_argef": {
+   "Text": "I lost the Nucleus of Somphos Argef.",
+   "If": [
+    "HasQuest @@Q_SPI_NUC_DELIVER@@",
+    "!has @@Q_SPI_ITEM_NUCLEUS_ARGEF@@"
+   ],
+   "Goto": "new_argef"
+  },
+  "lost_argeele": {
+   "Text": "I lost the Nucleus of Somphos Argeele.",
+   "If": [
+    "HasQuest @@Q_SPI_NUC_DELIVER@@",
+    "!has @@Q_SPI_ITEM_NUCLEUS_ARGEELE@@"
+   ],
+   "Goto": "new_argeele"
+  },
+  "lost_sorlivet": {
+   "Text": "I lost the Nucleus of Somphos Sorlivet.",
+   "If": [
+    "HasQuest @@Q_SPI_NUC_DELIVER@@",
+    "!has @@Q_SPI_ITEM_NUCLEUS_SORLIVET@@"
+   ],
+   "Goto": "new_sorlivet"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Yutto studies you in silence.{/emote}Everyone asks what they want to know. Few ask what they ought to."
+  },
+  "later": {
+   "Text": "The question will still be here when you return."
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked of you."
+  },
+  "full": {
+   "Text": "You carry too much. Make room first."
+  },
+  "nuc_wait": {
+   "Text": "The one who rhymes sent you. Do you bring the three Nuclei of the Somphos?",
+   "Replies": [
+    "hand_in",
+    "lost_argef",
+    "lost_argeele",
+    "lost_sorlivet"
+   ]
+  },
+  "new_argef": {
+   "Text": [
+    "{spawn @@Q_SPI_ITEM_NUCLEUS_ARGEF@@ 1}",
+    "{emote}The Yutto reaches into the air and closes its hand.{/emote}The Somphos you slew still remember you. Here is what they gave."
+   ],
+   "Fail": "full"
+  },
+  "new_argeele": {
+   "Text": [
+    "{spawn @@Q_SPI_ITEM_NUCLEUS_ARGEELE@@ 1}",
+    "{emote}The Yutto reaches into the air and closes its hand.{/emote}The Somphos you slew still remember you. Here is what they gave."
+   ],
+   "Fail": "full"
+  },
+  "new_sorlivet": {
+   "Text": [
+    "{spawn @@Q_SPI_ITEM_NUCLEUS_SORLIVET@@ 1}",
+    "{emote}The Yutto reaches into the air and closes its hand.{/emote}The Sorlivet you slew still remembers you. Here is what it gave."
+   ],
+   "Fail": "full"
+  },
+  "nuc_done": {
+   "Text": [
+    "{completequest @@Q_SPI_NUC_DELIVER@@}",
+    "{emote}The Yutto holds the Nuclei close, as if listening to them.{/emote}",
+    "{delay 2}They remember. Good. There is more to remember, if you will help."
+   ],
+   "Replies": [
+    "accept_tale",
+    "decline"
+   ]
+  },
+  "offer_tale": {
+   "Text": "There is more to remember, if you will help.",
+   "Replies": [
+    "accept_tale",
+    "decline"
+   ]
+  },
+  "tale_given": {
+   "Text": [
+    "{givequest @@Q_SPI_TALE@@}",
+    "A story of my people has been lost to me. Anansi Gopher, not far from here, collects such stories.",
+    "{delay 2}Ask him about Yutto stories, and bring me The Tale Of The Stubborn Yuttos."
+   ]
+  },
+  "tale_wait": {
+   "Text": "Do you have The Tale Of The Stubborn Yuttos? Anansi Gopher keeps it.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "tale_done": {
+   "Text": [
+    "{completequest @@Q_SPI_TALE@@}",
+    "Stubborn, yes. We always were. Thank you.",
+    "{delay 2}Next I need the essence of the spirits themselves."
+   ],
+   "Replies": [
+    "accept_essence",
+    "decline"
+   ]
+  },
+  "offer_essence": {
+   "Text": "I still need the essence of the spirits.",
+   "Replies": [
+    "accept_essence",
+    "decline"
+   ]
+  },
+  "essence_given": {
+   "Text": [
+    "{givequest @@Q_SPI_ESSENCE@@}",
+    "In Burning Marshes the spirits leave essence behind. Gather five Essence of Insight from the Meditating Spirits and five Essence of Primal Understanding from the Conflicted Spirits, and weave each five into a mesh.",
+    "{delay 2}And one Essence of Clear Thought, from the Spirit of Coercion. Bring me the two meshes and that one."
+   ]
+  },
+  "essence_wait": {
+   "Text": "The Essence Mesh of Insight, the Essence Mesh of Primal Understanding, and one Essence of Clear Thought.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "essence_done": {
+   "Text": [
+    "{completequest @@Q_SPI_ESSENCE@@}",
+    "Well woven. Take this; it will steady what is unsteady.",
+    "{delay 2}Now, a legend. Do you know the tale of the Spirit of Malice?"
+   ],
+   "Replies": [
+    "accept_tombstone",
+    "decline"
+   ]
+  },
+  "offer_tombstone": {
+   "Text": "Do you know the legend of the Spirit of Malice?",
+   "Replies": [
+    "accept_tombstone",
+    "decline"
+   ]
+  },
+  "tombstone_given": {
+   "Text": [
+    "{givequest @@Q_SPI_TOMBSTONE@@}",
+    "{spawn @@Q_SPI_ITEM_BLOOD@@ 1}",
+    "Among the tombstones to the south-east, one holds the Spirit of Malice. Its last line reads: Et irae absorbeat eas tartarus.",
+    "{delay 2}Pour this Blood Of The Innocent on that stone, and only that one. Then destroy what rises."
+   ],
+   "Fail": "full"
+  },
+  "malice_busy": {
+   "Text": "Find the stone that reads 'Et irae absorbeat eas tartarus'. Use the blood there, then destroy the Spirit of Malice.",
+   "Replies": [
+    "lost_blood"
+   ]
+  },
+  "new_blood": {
+   "Text": [
+    "{spawn @@Q_SPI_ITEM_BLOOD@@ 1}",
+    "Innocence is easily lost. Here is more. Be careful with it."
+   ],
+   "Fail": "full"
+  },
+  "malice_done": {
+   "Text": [
+    "{completequest @@Q_SPI_MALICE_RETURN@@}",
+    "The legend is ended. Fewer will fear the tombstones now.",
+    "{delay 2}There is a hunt, and I would have you join it."
+   ],
+   "Replies": [
+    "accept_perception",
+    "decline"
+   ]
+  },
+  "offer_perception": {
+   "Text": "The hunt is still on. Will you join it?",
+   "Replies": [
+    "accept_perception",
+    "decline"
+   ]
+  },
+  "perception_given": {
+   "Text": [
+    "{givequest @@Q_SPI_PERCEPTION@@}",
+    "The Relentless Spirits carry an Essence of Perception. Bring me one."
+   ]
+  },
+  "perception_wait": {
+   "Text": "An Essence of Perception, from the Relentless Spirits.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "perception_done": {
+   "Text": [
+    "{completequest @@Q_SPI_PERCEPTION@@}",
+    "Now I see a little further. Thank you.",
+    "{delay 2}And now, eyes of another kind."
+   ],
+   "Replies": [
+    "accept_viper",
+    "decline"
+   ]
+  },
+  "offer_viper": {
+   "Text": "I still need eyes of another kind.",
+   "Replies": [
+    "accept_viper",
+    "decline"
+   ]
+  },
+  "viper_given": {
+   "Text": [
+    "{givequest @@Q_SPI_VIPER@@}",
+    "The Ashen Vipers have eyes that see through smoke. Bring me one Ashen Viper Eye."
+   ]
+  },
+  "viper_wait": {
+   "Text": "One Ashen Viper Eye.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "viper_done": {
+   "Text": [
+    "{completequest @@Q_SPI_VIPER@@}",
+    "Good. Now I can watch the couriers.",
+    "{delay 2}Messages pass through this place, and I would know what they say."
+   ],
+   "Replies": [
+    "accept_ira",
+    "decline"
+   ]
+  },
+  "offer_ira": {
+   "Text": "Messages pass through this place, and I would know what they say.",
+   "Replies": [
+    "accept_ira",
+    "decline"
+   ]
+  },
+  "ira_given": {
+   "Text": [
+    "{givequest @@Q_SPI_IRA@@}",
+    "Couriers carry messages I cannot read. A man named Ira Atlin, at Jobe Plaza, knows who can read them.",
+    "{delay 2}Talk to him. He does not like questions, so be patient."
+   ]
+  },
+  "ira_busy": {
+   "Text": "Ira Atlin, at Jobe Plaza. He knows who can read the couriers' messages."
+  },
+  "algo_wait": {
+   "Text": "Eddie, in Stret West Bank, has something that reads the messages. Bring it to me.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "algo_done": {
+   "Text": [
+    "{completequest @@Q_SPI_ALGO@@}",
+    "An algorithm. Clever humans.",
+    "{delay 2}Now bring me a message to read: a Compact Message Datadisc from the Courier Lizards."
+   ]
+  },
+  "disc_wait": {
+   "Text": "A Compact Message Datadisc, from the Courier Lizards.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "disc_done": {
+   "Text": [
+    "{completequest @@Q_SPI_DATADISC@@}",
+    "{emote}The Yutto reads for a long time.{/emote}",
+    "{delay 3}As I feared. A human scientist, Victor Nonya, is making shades. He must be stopped."
+   ],
+   "Replies": [
+    "accept_shades",
+    "decline"
+   ]
+  },
+  "offer_shades": {
+   "Text": "Victor Nonya is still making his shades. He must be stopped.",
+   "Replies": [
+    "accept_shades",
+    "decline"
+   ]
+  },
+  "shades_given": {
+   "Text": [
+    "{givequest @@Q_SPI_SHADES@@}",
+    "Victor Nonya hides at the Oasis. Tell him I know what he is doing. He will send his Engineered Shades at you, and something worse after them.",
+    "{delay 2}Destroy three of the shades and his Advanced Shade Prototype, and then Victor himself, whatever shape he takes. Do not go alone."
+   ]
+  },
+  "shades_busy": {
+   "Text": "Three Engineered Shades, the Advanced Shade Prototype, and then Victor Nonya, at the Oasis."
+  },
+  "final": {
+   "Text": [
+    "{completequest @@Q_SPI_FINAL_RETURN@@}",
+    "It is done. The spirits of this valley owe you much, and so do I.",
+    "{delay 2}Wear this ring. It is a plausible thing, as you are a plausible hero."
+   ]
+  },
+  "all_done": {
+   "Text": "You asked nothing, and did everything. Rare."
+  }
+ },
+ "Trades": {
+  "nuclei": {
+   "If": [
+    "HasQuest @@Q_SPI_NUC_DELIVER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_NUCLEUS_ARGEF@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_SPI_ITEM_NUCLEUS_ARGEELE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_SPI_ITEM_NUCLEUS_SORLIVET@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "nuc_done"
+  },
+  "tale": {
+   "If": [
+    "HasQuest @@Q_SPI_TALE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_TALE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "tale_done"
+  },
+  "essence": {
+   "If": [
+    "HasQuest @@Q_SPI_ESSENCE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_MESH_INSIGHT@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_SPI_ITEM_MESH_PRIMAL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_SPI_ITEM_CLEAR_THOUGHT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "essence_done"
+  },
+  "perception": {
+   "If": [
+    "HasQuest @@Q_SPI_PERCEPTION@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_PERCEPTION@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "perception_done"
+  },
+  "viper_eye": {
+   "If": [
+    "HasQuest @@Q_SPI_VIPER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_VIPER_EYE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "viper_done"
+  },
+  "algorithm": {
+   "If": [
+    "HasQuest @@Q_SPI_ALGO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_ALGORITHM@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "algo_done"
+  },
+  "datadisc": {
+   "If": [
+    "HasQuest @@Q_SPI_DATADISC@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_SPI_ITEM_DATADISC@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "disc_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

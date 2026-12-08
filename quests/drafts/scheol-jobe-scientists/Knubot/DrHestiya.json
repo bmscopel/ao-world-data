@@ -1,0 +1,596 @@
+{
+ "Npcs": [
+  "@@NPC_IND_DR_HESTIYA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_JS_DEVICE@@"
+   ],
+   "Say": "device"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_CRYSTALS_RET@@"
+   ],
+   "Say": "crystals"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_LIBRARY@@"
+   ],
+   "Say": "library"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_STONE_HESTIYA@@"
+   ],
+   "Say": "stone"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER@@"
+   ],
+   "Say": "scepter"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER_HESTIYA@@"
+   ],
+   "Say": "ritual"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_URN_HESTIYA@@"
+   ],
+   "Say": "urn"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_JAR_1@@,@@Q_JS_JAR_2@@,@@Q_JS_JAR_3@@"
+   ],
+   "Say": "busy3"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_JS_STONE_KILL@@"
+   ],
+   "Say": "busy6"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_JS_ALTAR@@,@@Q_JS_GREAT_MOTHER@@"
+   ],
+   "Say": "busy9"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_URN_DARNELL@@ done",
+    "!quest @@Q_JS_SCAN@@ done",
+    "!HasQuest @@Q_JS_SCAN@@"
+   ],
+   "Say": "scan"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_GARDEN_RET@@ done",
+    "!quest @@Q_JS_SCEPTER@@ done",
+    "!HasQuest @@Q_JS_SCEPTER@@"
+   ],
+   "Say": "rituals"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_LIBRARY@@ done",
+    "!quest @@Q_JS_STONE_KILL@@ done",
+    "!HasQuest @@Q_JS_STONE_KILL@@"
+   ],
+   "Say": "unknown"
+  },
+  {
+   "If": [
+    "quest @@Q_JS_SCAN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_device": {
+   "Text": "Frank Jobin sent this Ancient device.",
+   "If": [
+    "HasQuest @@Q_JS_DEVICE@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_crystals": {
+   "Text": "Cracked, Deformed and Pristine.",
+   "If": [
+    "HasQuest @@Q_JS_CRYSTALS_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_library": {
+   "Text": "Dr. Darnell sent the Reference Library.",
+   "If": [
+    "HasQuest @@Q_JS_LIBRARY@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_stone": {
+   "Text": "Here is the Cracked Xan Burial Stone.",
+   "If": [
+    "HasQuest @@Q_JS_STONE_HESTIYA@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_scepter": {
+   "Text": "I found A Scepter.",
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_ritual": {
+   "Text": "Here is the scepter.",
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER_HESTIYA@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_urn": {
+   "Text": "I found this urn by the hill.",
+   "If": [
+    "HasQuest @@Q_JS_URN_HESTIYA@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_scan": {
+   "Text": "I'll take it to him.",
+   "If": [
+    "!quest @@Q_JS_SCAN@@ done",
+    "!HasQuest @@Q_JS_SCAN@@"
+   ],
+   "Goto": "scan_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "accept_rituals": {
+   "Text": "I'll find it.",
+   "If": [
+    "!quest @@Q_JS_SCEPTER@@ done",
+    "!HasQuest @@Q_JS_SCEPTER@@"
+   ],
+   "Goto": "rituals_given"
+  },
+  "accept_unknown": {
+   "Text": "I'll find it.",
+   "If": [
+    "!quest @@Q_JS_STONE_KILL@@ done",
+    "!HasQuest @@Q_JS_STONE_KILL@@"
+   ],
+   "Goto": "unknown_given"
+  },
+  "lost_device": {
+   "Text": "I lost the Ancient device.",
+   "If": [
+    "HasQuest @@Q_JS_DEVICE@@",
+    "!has @@Q_JS_ITEM_ANCIENT_DEVICE@@"
+   ],
+   "Goto": "reissue_device"
+  },
+  "lost_extractor": {
+   "Text": "I lost the Space-Time Extraction Device.",
+   "If": [
+    "HasAnyQuest @@Q_JS_JAR_1@@,@@Q_JS_JAR_2@@,@@Q_JS_JAR_3@@,@@Q_JS_URN@@",
+    "!has @@Q_JS_ITEM_EXTRACTOR@@"
+   ],
+   "Goto": "reissue_extractor"
+  },
+  "lost_cracked": {
+   "Text": "I lost the Cracked Xan Notum Crystal.",
+   "If": [
+    "HasAnyQuest @@Q_JS_JAR_2@@,@@Q_JS_JAR_3@@,@@Q_JS_CRYSTALS_RET@@",
+    "!has @@Q_JS_ITEM_CRACKED_CRYSTAL@@"
+   ],
+   "Goto": "reissue_cracked"
+  },
+  "lost_deformed": {
+   "Text": "I lost the Deformed Xan Notum Crystal.",
+   "If": [
+    "HasAnyQuest @@Q_JS_JAR_3@@,@@Q_JS_CRYSTALS_RET@@",
+    "!has @@Q_JS_ITEM_DEFORMED_CRYSTAL@@"
+   ],
+   "Goto": "reissue_deformed"
+  },
+  "lost_pristine": {
+   "Text": "I lost the Pristine Xan Notum Crystal.",
+   "If": [
+    "HasQuest @@Q_JS_CRYSTALS_RET@@",
+    "!has @@Q_JS_ITEM_PRISTINE_CRYSTAL@@"
+   ],
+   "Goto": "reissue_pristine"
+  },
+  "lost_stone": {
+   "Text": "I lost the Cracked Xan Burial Stone.",
+   "If": [
+    "HasAnyQuest @@Q_JS_STONE_HESTIYA@@,@@Q_JS_STONE_DARNELL@@",
+    "!has @@Q_JS_ITEM_BURIAL_STONE@@"
+   ],
+   "Goto": "reissue_stone"
+  },
+  "lost_ritual_scepter": {
+   "Text": "I lost the Xan Ritual Scepter.",
+   "If": [
+    "HasAnyQuest @@Q_JS_ALTAR@@,@@Q_JS_GREAT_MOTHER@@,@@Q_JS_SCEPTER_HESTIYA@@,@@Q_JS_SCEPTER_DARNELL@@",
+    "!has @@Q_JS_ITEM_RITUAL_SCEPTER@@"
+   ],
+   "Goto": "reissue_ritual_scepter"
+  },
+  "lost_prayer_urn": {
+   "Text": "I lost the Xan Prayer Urn.",
+   "If": [
+    "HasQuest @@Q_JS_URN_HESTIYA@@",
+    "!has @@Q_JS_ITEM_PRAYER_URN@@"
+   ],
+   "Goto": "reissue_prayer_urn"
+  }
+ },
+ "Lines": {
+  "device": {
+   "Text": "Frank sent something?",
+   "Replies": [
+    "give_device",
+    "lost_device"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "device_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_ANCIENT_DEVICE@@ 1}",
+    "{completequest @@Q_JS_DEVICE@@}",
+    "{emote}She opens the casing.{/emote}",
+    "{delay 2}An Ancient Novictum Refiner. Keep it, you will want it for the gardens.",
+    "{delay 2}Now take this extractor. The jars south of here hold Xan crystals. Bring me three different ones."
+   ],
+   "Fail": "take_failed"
+  },
+  "crystals": {
+   "Text": "Three different crystals?",
+   "Replies": [
+    "give_crystals",
+    "lost_cracked",
+    "lost_deformed",
+    "lost_pristine"
+   ]
+  },
+  "crystals_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_CRACKED_CRYSTAL@@ 1}",
+    "{take @@Q_JS_ITEM_DEFORMED_CRYSTAL@@ 1}",
+    "{take @@Q_JS_ITEM_PRISTINE_CRYSTAL@@ 1}",
+    "{completequest @@Q_JS_CRYSTALS_RET@@}",
+    "Lovely. Dr. Curry, in Lower Scheol, needs a pair of hands next."
+   ],
+   "Fail": "take_failed"
+  },
+  "library": {
+   "Text": "Is that Darnell's library?",
+   "Replies": [
+    "give_library"
+   ]
+  },
+  "library_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_LIBRARY@@ 1}",
+    "{completequest @@Q_JS_LIBRARY@@}",
+    "Finally. Take this for your trouble, it suits your trade."
+   ],
+   "Fail": "take_failed"
+  },
+  "stone": {
+   "Text": "The burial stone?",
+   "Replies": [
+    "give_stone",
+    "lost_stone"
+   ]
+  },
+  "stone_done": {
+   "Text": [
+    "{completequest @@Q_JS_STONE_HESTIYA@@}",
+    "{emote}She reads the stone and hands it back.{/emote}Darnell must see this. Take it to her."
+   ]
+  },
+  "scepter": {
+   "Text": "Did The Plunge give up its scepter?",
+   "Replies": [
+    "give_scepter"
+   ]
+  },
+  "scepter_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_A_SCEPTER@@ 1}",
+    "{completequest @@Q_JS_SCEPTER@@}",
+    "A Xan Ritual Scepter. Use it on the moss-covered altar in the Halls of Scheol. Something will answer."
+   ],
+   "Fail": "take_failed"
+  },
+  "ritual": {
+   "Text": "You survived the Great Mother?",
+   "Replies": [
+    "give_ritual",
+    "lost_ritual_scepter"
+   ]
+  },
+  "ritual_done": {
+   "Text": [
+    "{completequest @@Q_JS_SCEPTER_HESTIYA@@}",
+    "{emote}She checks it and gives it back.{/emote}Unharmed. Darnell will want it."
+   ]
+  },
+  "urn": {
+   "Text": "An urn?",
+   "Replies": [
+    "give_urn",
+    "lost_prayer_urn"
+   ]
+  },
+  "urn_done": {
+   "Text": [
+    "{take @@Q_JS_ITEM_PRAYER_URN@@ 1}",
+    "{completequest @@Q_JS_URN_HESTIYA@@}",
+    "A Broken Xan Prayer Urn. Only a Yutto could mend it. Try Vanward Four."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy3": {
+   "Text": "Three different crystals from the jars, please.",
+   "Replies": [
+    "lost_extractor",
+    "lost_cracked",
+    "lost_deformed"
+   ]
+  },
+  "busy6": {
+   "Text": "The Passive Aggressive Spirits are in Lower Scheol, around 1255x1770."
+  },
+  "busy9": {
+   "Text": "The altar is in a Malah camp in the Halls of Scheol.",
+   "Replies": [
+    "lost_ritual_scepter"
+   ]
+  },
+  "scan": {
+   "Text": "Dr. Jones should see this scan of Yuttos wall carvings.",
+   "Replies": [
+    "accept_scan",
+    "decline"
+   ]
+  },
+  "scan_given": {
+   "Text": [
+    "{givequest @@Q_JS_SCAN@@}",
+    "Thank you. Mind it doesn't get wet."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "rituals": {
+   "Text": "There is talk of a scepter in The Plunge. If it is Xan, I want to see it.",
+   "Replies": [
+    "accept_rituals",
+    "decline"
+   ]
+  },
+  "rituals_given": {
+   "Text": [
+    "{givequest @@Q_JS_SCEPTER@@}",
+    "Bring it here first."
+   ]
+  },
+  "unknown": {
+   "Text": "Have you ever wondered how the Xan buried their dead? The Passive Aggressive Spirits in Lower Scheol carry a stone.",
+   "Replies": [
+    "accept_unknown",
+    "decline"
+   ]
+  },
+  "unknown_given": {
+   "Text": [
+    "{givequest @@Q_JS_STONE_KILL@@}",
+    "Bring the stone to me first."
+   ]
+  },
+  "all_done": {
+   "Text": "Every jar and urn is catalogued. Thank you."
+  },
+  "fallback": {
+   "Text": "Careful, the Malahs here bite."
+  },
+  "take_failed": {
+   "Text": "{emote}Dr. Hestiya does not take it.{/emote}Not like that. Keep it in your pack, not in your hands, and try again."
+  },
+  "reissue_device": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_ANCIENT_DEVICE@@ 1}",
+    "{emote}Dr. Hestiya finds you another Ancient device.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_extractor": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_EXTRACTOR@@ 1}",
+    "{emote}Dr. Hestiya finds you another Space-Time Extraction Device.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_cracked": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_CRACKED_CRYSTAL@@ 1}",
+    "{emote}Dr. Hestiya finds you another Cracked Xan Notum Crystal.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_deformed": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_DEFORMED_CRYSTAL@@ 1}",
+    "{emote}Dr. Hestiya finds you another Deformed Xan Notum Crystal.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_pristine": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_PRISTINE_CRYSTAL@@ 1}",
+    "{emote}Dr. Hestiya finds you another Pristine Xan Notum Crystal.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_stone": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_BURIAL_STONE@@ 1}",
+    "{emote}Dr. Hestiya finds you another Cracked Xan Burial Stone.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_ritual_scepter": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_RITUAL_SCEPTER@@ 1}",
+    "{emote}Dr. Hestiya finds you another Xan Ritual Scepter.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "reissue_prayer_urn": {
+   "Text": [
+    "{spawn @@Q_JS_ITEM_PRAYER_URN@@ 1}",
+    "{emote}Dr. Hestiya finds you another Xan Prayer Urn.{/emote}",
+    "{delay 1}Keep this one safe. The work is not finished."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Make some room in your pack first, then ask me again."
+  }
+ },
+ "Trades": {
+  "device": {
+   "If": [
+    "HasQuest @@Q_JS_DEVICE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_ANCIENT_DEVICE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "device_done"
+  },
+  "crystals": {
+   "If": [
+    "HasQuest @@Q_JS_CRYSTALS_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_CRACKED_CRYSTAL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_JS_ITEM_DEFORMED_CRYSTAL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_JS_ITEM_PRISTINE_CRYSTAL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "crystals_done"
+  },
+  "library": {
+   "If": [
+    "HasQuest @@Q_JS_LIBRARY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_LIBRARY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "library_done"
+  },
+  "stone": {
+   "If": [
+    "HasQuest @@Q_JS_STONE_HESTIYA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_BURIAL_STONE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "stone_done"
+  },
+  "scepter": {
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_A_SCEPTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "scepter_done"
+  },
+  "ritual": {
+   "If": [
+    "HasQuest @@Q_JS_SCEPTER_HESTIYA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_RITUAL_SCEPTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_done"
+  },
+  "urn": {
+   "If": [
+    "HasQuest @@Q_JS_URN_HESTIYA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_JS_ITEM_PRAYER_URN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "urn_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

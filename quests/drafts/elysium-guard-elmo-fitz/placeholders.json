@@ -1,0 +1,38 @@
+{
+ "@@Q_ELMO_KILL@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@Q_ELMO_RETURN@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@Q_ELMO_DEVICE@@": {
+  "kind": "quest",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@R_ELMO_KILL@@": {
+  "kind": "reward",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@R_ELMO_DEVICE@@": {
+  "kind": "reward",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@NPC_ELMO_FITZ@@": {
+  "kind": "npc",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@NPC_WINS_OVER_MIND@@": {
+  "kind": "npc",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@MOB_DEVOURER_OF_LIFE@@": {
+  "kind": "mob",
+  "quest": "elysium-guard-elmo-fitz"
+ },
+ "@@ITEM_ELMO_DEVICE@@": {
+  "kind": "item",
+  "quest": "elysium-guard-elmo-fitz"
+ }
+}

@@ -1,0 +1,213 @@
+[
+ {
+  "Hash": "@@Q_MGK_1@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Odqan",
+  "Description": "Kill Odqan<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Odqan out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#FFFFFF\">Kill Odqan</font><BR><font color=\"#006699\">Kill The Indomitable Chimera</font><BR><font color=\"#006699\">Kill Ahpta</font><BR><font color=\"#006699\">Kill Ushqa</font><BR><font color=\"#006699\">Kill Ho</font><BR><font color=\"#006699\">Kill Haqa</font><BR><font color=\"#006699\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_ODQAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_2@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_2@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill The Indomitable Chimera",
+  "Description": "Kill The Indomitable Chimera<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call The Indomitable Chimera out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#FFFFFF\">Kill The Indomitable Chimera</font><BR><font color=\"#006699\">Kill Ahpta</font><BR><font color=\"#006699\">Kill Ushqa</font><BR><font color=\"#006699\">Kill Ho</font><BR><font color=\"#006699\">Kill Haqa</font><BR><font color=\"#006699\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_CHIMERA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_3@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_3@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Ahpta",
+  "Description": "Kill Ahpta<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Ahpta out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#FFFFFF\">Kill Ahpta</font><BR><font color=\"#006699\">Kill Ushqa</font><BR><font color=\"#006699\">Kill Ho</font><BR><font color=\"#006699\">Kill Haqa</font><BR><font color=\"#006699\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_AHPTA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_4@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_4@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Ushqa",
+  "Description": "Kill Ushqa<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Ushqa out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#909090\">Kill Ahpta</font><BR><font color=\"#FFFFFF\">Kill Ushqa</font><BR><font color=\"#006699\">Kill Ho</font><BR><font color=\"#006699\">Kill Haqa</font><BR><font color=\"#006699\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_USHQA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_5@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_5@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Ho",
+  "Description": "Kill Ho<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Ho out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#909090\">Kill Ahpta</font><BR><font color=\"#909090\">Kill Ushqa</font><BR><font color=\"#FFFFFF\">Kill Ho</font><BR><font color=\"#006699\">Kill Haqa</font><BR><font color=\"#006699\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_HO@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_6@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_6@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Haqa",
+  "Description": "Kill Haqa<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Haqa out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#909090\">Kill Ahpta</font><BR><font color=\"#909090\">Kill Ushqa</font><BR><font color=\"#909090\">Kill Ho</font><BR><font color=\"#FFFFFF\">Kill Haqa</font><BR><font color=\"#006699\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_HAQA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_7@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_7@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Arch Bigot Biap",
+  "Description": "Kill Arch Bigot Biap<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Arch Bigot Biap out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#909090\">Kill Ahpta</font><BR><font color=\"#909090\">Kill Ushqa</font><BR><font color=\"#909090\">Kill Ho</font><BR><font color=\"#909090\">Kill Haqa</font><BR><font color=\"#FFFFFF\">Kill Arch Bigot Biap</font><BR><font color=\"#006699\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_BIAP@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_8@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_8@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Asase Ya",
+  "Description": "Kill Asase Ya<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Asase Ya out of its novictalized crystal at the level 255 Incarnator and kill it. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#909090\">Kill Ahpta</font><BR><font color=\"#909090\">Kill Ushqa</font><BR><font color=\"#909090\">Kill Ho</font><BR><font color=\"#909090\">Kill Haqa</font><BR><font color=\"#909090\">Kill Arch Bigot Biap</font><BR><font color=\"#FFFFFF\">Kill Asase Ya</font><BR><font color=\"#006699\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_ASASE_YA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_MGK_9@@",
+  "ExpiresAfterHours": 10000,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_MGK_9@@",
+  "Name": "Lord Mordeth Garden Key",
+  "Title": "Kill Arch Bigot Lohel",
+  "Description": "Kill Arch Bigot Lohel<BR><BR>Immortal Hypnagogic Yutt-Chi Mord wants nine of the Source's echoes destroyed, one after the other, in the order he gave you. Call Arch Bigot Lohel out of its novictalized crystal at the level 255 Incarnator and kill it. When it dies, the key and a Box of Nanocrystals appear in your inventory. Only the boss your journal names counts; killing another one now does nothing.<BR><BR><font color=\"#909090\">Kill Odqan</font><BR><font color=\"#909090\">Kill The Indomitable Chimera</font><BR><font color=\"#909090\">Kill Ahpta</font><BR><font color=\"#909090\">Kill Ushqa</font><BR><font color=\"#909090\">Kill Ho</font><BR><font color=\"#909090\">Kill Haqa</font><BR><font color=\"#909090\">Kill Arch Bigot Biap</font><BR><font color=\"#909090\">Kill Asase Ya</font><BR><font color=\"#FFFFFF\">Kill Arch Bigot Lohel</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@MOB_MGK_LOHEL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "ExpiresAfterHours": 10000,
+  "Reward": {
+   "Hash": "@@R_MGK_KEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

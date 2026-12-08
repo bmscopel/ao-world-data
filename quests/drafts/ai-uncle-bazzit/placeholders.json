@@ -1,0 +1,342 @@
+{
+ "@@Q_UBZ_NPC_BAZZIT@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_DEIDRE@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_RAMON@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_KEND_ASH@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_OFOZ@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_SIROCCO@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_ECO_RED@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_ZIBELL@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_NPC_KRANK@@": {
+  "kind": "npc",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_CYBORG_LT_COLONEL@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_CYBORG_BRIG_GENERAL@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_PROTOTYPE_INFERNO@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_HAMMER_BEAST@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_ROLLERAT@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_MONOLITH_BLUEBAG@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_VULTURE_FEUDER@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_MOB_GRASS_SNAKE@@": {
+  "kind": "mob",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_UNKNOWN_DEVICE@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_VANGUARD_GUN@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_TUNED_GUN@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_TRACKER_CLAN@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_TRACKER_OMNI@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_ADVANCED_HACKER_TOOL@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_LINKED_HACKER_TOOL@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_NODE19_CARD@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_HACKED_NODE19_CARD@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_NODE19_LOGS@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_HACKER_CLUB_CARD@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_ANALYZER@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_REMOTE_ACCESS_TOOL@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_OT_NODE_LOGS@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_STOLEN_GOODS@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_SCANNING_DEVICE@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ITEM_TRANSFER_APPLICATION@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_WORLD_NODE19_CARD@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_WORLD_NODE19_POLE@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_WORLD_OT_NODE_POLE@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_WORLD_STOLEN_GOODS@@": {
+  "kind": "item",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_DEIDRE@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_C_GUN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_C_TAG@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_C_BACK@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_O_GUN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_O_TAG@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_O_BACK@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_TUNED@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T1@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T1_COLONEL@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T1_GENERAL@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T1_PROTOTYPE@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T2_CARD@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T2_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_NODE19_CARD@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T3_HACK@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_T3_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_NODE19_LOGS@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_ANALYZE@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_TELL@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_ANALYZER@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_OFOZ@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_OT_HACK@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_OT_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_OT_NODE_LOGS@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_SIROCCO@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_REPORT@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_LIBRARY@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_ASK@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_GOODS@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_GOODS_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_STOLEN_GOODS@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_ECO@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_SCAN_1@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_SCAN_2@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_SCAN_3@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_SCAN_4@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_SCAN_5@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_SCAN_RETURN@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_ZIBELL@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_DODGA@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_KRANK@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_ZIBELL2@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_KRANK2@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_V_BAZZIT@@": {
+  "kind": "quest",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_CLUMP@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ },
+ "@@Q_UBZ_R_BELT@@": {
+  "kind": "reward",
+  "quest": "ai-uncle-bazzit"
+ }
+}

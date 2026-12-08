@@ -1,0 +1,41 @@
+{
+ "@@Q_IGU_R_BOOK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 256581,
+      "Name": "The Book of Insignificant Rituals",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_IGU_R_LIFELESS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 236668,
+      "Name": "Cama's Lifeless Heart",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_IGU_R_PATTERN@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 239722,
+      "Name": "Complete Blueprint Pattern of 'The Great Ice Golem'",
+      "Ql": 210
+     }
+    ]
+   }
+  ]
+ }
+}

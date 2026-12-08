@@ -1,0 +1,22 @@
+{
+ "@@Q_GM_FIND@@": {
+  "kind": "quest",
+  "quest": "rk-gianna-molla"
+ },
+ "@@Q_GM_RING@@": {
+  "kind": "quest",
+  "quest": "rk-gianna-molla"
+ },
+ "@@Q_GM_R_FURNITURE@@": {
+  "kind": "reward",
+  "quest": "rk-gianna-molla"
+ },
+ "@@Q_GM_NPC_GIANNA@@": {
+  "kind": "npc",
+  "quest": "rk-gianna-molla"
+ },
+ "@@Q_GM_ITEM_PIETRO_RING@@": {
+  "kind": "item",
+  "quest": "rk-gianna-molla"
+ }
+}

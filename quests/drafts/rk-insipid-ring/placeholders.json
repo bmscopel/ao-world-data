@@ -1,0 +1,62 @@
+{
+ "@@Q_RKIR_PARTS@@": {
+  "kind": "quest",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_R_RING@@": {
+  "kind": "reward",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_NPC_ERGO_WW@@": {
+  "kind": "npc",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_NPC_ERGO_GOF@@": {
+  "kind": "npc",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_NPC_ERGO_SWB@@": {
+  "kind": "npc",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_CHIP@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_BOARD@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_WIRE@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_POWER@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_RING_ARTILLERY@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_RING_CONTROL@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_RING_EXTERMINATION@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_RING_INFANTRY@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ITEM_RING_SUPPORT@@": {
+  "kind": "item",
+  "quest": "rk-insipid-ring"
+ },
+ "@@Q_RKIR_ELYSIUM_DROP@@": {
+  "kind": "other",
+  "quest": "rk-insipid-ring"
+ }
+}

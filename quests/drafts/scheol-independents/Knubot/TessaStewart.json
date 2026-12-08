@@ -1,0 +1,280 @@
+{
+ "Npcs": [
+  "@@NPC_IND_TESSA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IND_RECEIPT@@"
+   ],
+   "Say": "receipt_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_IND_WEB_RET@@"
+   ],
+   "Say": "web_back"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IND_WEB_MOOR@@,@@Q_IND_WEB_HIGHLANDS@@,@@Q_IND_WEB_CANYON@@"
+   ],
+   "Say": "web_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_IND_LETTER@@ done",
+    "quest @@Q_IND_RECEIPT@@ done",
+    "quest @@Q_IND_WEB_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_letter": {
+   "Text": "Need anything delivered?",
+   "If": [
+    "!quest @@Q_IND_LETTER@@ done",
+    "!HasQuest @@Q_IND_LETTER@@"
+   ],
+   "Goto": "letter_offer"
+  },
+  "accept_letter": {
+   "Text": "I'll take it to Laila.",
+   "If": [
+    "!quest @@Q_IND_LETTER@@ done",
+    "!HasQuest @@Q_IND_LETTER@@"
+   ],
+   "Goto": "letter_given"
+  },
+  "ask_web": {
+   "Text": "What are you working on?",
+   "If": [
+    "!quest @@Q_IND_WEB_MOOR@@ done",
+    "!HasQuest @@Q_IND_WEB_MOOR@@"
+   ],
+   "Goto": "web_offer"
+  },
+  "accept_web": {
+   "Text": "I'll get you the egg sacs.",
+   "If": [
+    "!quest @@Q_IND_WEB_MOOR@@ done",
+    "!HasQuest @@Q_IND_WEB_MOOR@@"
+   ],
+   "Goto": "web_given"
+  },
+  "give_sacs": {
+   "Text": "I have the three egg sacs.",
+   "If": [
+    "HasQuest @@Q_IND_WEB_RET@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_receipt": {
+   "Text": "Laila Saleem sent you a receipt.",
+   "If": [
+    "HasQuest @@Q_IND_RECEIPT@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_sac_moor": {
+   "Text": "I lost the Moor Spider Egg Sac.",
+   "If": [
+    "HasAnyQuest @@Q_IND_WEB_HIGHLANDS@@,@@Q_IND_WEB_CANYON@@,@@Q_IND_WEB_RET@@",
+    "!has @@ITEM_IND_EGG_MOOR@@"
+   ],
+   "Goto": "reissue_sac_moor"
+  },
+  "lost_sac_highlands": {
+   "Text": "I lost the Highlands Spider Egg Sac.",
+   "If": [
+    "HasAnyQuest @@Q_IND_WEB_CANYON@@,@@Q_IND_WEB_RET@@",
+    "!has @@ITEM_IND_EGG_HIGHLANDS@@"
+   ],
+   "Goto": "reissue_sac_highlands"
+  },
+  "lost_sac_canyon": {
+   "Text": "I lost the Canyon Spider Egg Sac.",
+   "If": [
+    "HasQuest @@Q_IND_WEB_RET@@",
+    "!has @@ITEM_IND_EGG_CANYON@@"
+   ],
+   "Goto": "reissue_sac_canyon"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Tessa is sorting a row of small glass jars.{/emote}",
+    "{delay 1}Hello. Careful where you step, some of those jars are full."
+   ],
+   "Replies": [
+    "ask_letter",
+    "ask_web",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "Come back when you have time."
+  },
+  "all_done": {
+   "Text": "Thanks again for the help. My jars have never been so full."
+  },
+  "letter_offer": {
+   "Text": "I have a letter for Laila Saleem, by the Court Temple. Would you carry it, and bring me back her receipt?",
+   "Replies": [
+    "accept_letter",
+    "decline"
+   ]
+  },
+  "letter_given": {
+   "Text": [
+    "{givequest @@Q_IND_LETTER@@}",
+    "Here. Put it in her hand, not anyone else's."
+   ]
+  },
+  "web_offer": {
+   "Text": [
+    "Spider eggs. I need one sac from each kind: Moor, Highlands and Canyon Spiders, in that order.",
+    "{delay 2}Kill three of a kind and you'll find a sac. Bring me all three."
+   ],
+   "Replies": [
+    "accept_web",
+    "decline"
+   ]
+  },
+  "web_given": {
+   "Text": [
+    "{givequest @@Q_IND_WEB_MOOR@@}",
+    "Moor Spiders first. Don't squash the sacs."
+   ]
+  },
+  "web_busy": {
+   "Text": "Still hunting spiders? Moor, then Highlands, then Canyon.",
+   "Replies": [
+    "lost_sac_moor",
+    "lost_sac_highlands",
+    "ask_letter",
+    "decline"
+   ]
+  },
+  "web_back": {
+   "Text": "Do I see egg sacs?",
+   "Replies": [
+    "give_sacs",
+    "lost_sac_moor",
+    "lost_sac_highlands",
+    "lost_sac_canyon",
+    "ask_letter"
+   ]
+  },
+  "reissue_sac_moor": {
+   "Text": [
+    "{spawn @@ITEM_IND_EGG_MOOR@@ 1}",
+    "{emote}Tessa sighs and takes a sac from one of her jars.{/emote}",
+    "{delay 1}I kept a spare from the Moor Spiders. Don't lose this one."
+   ],
+   "Fail": "no_spare"
+  },
+  "reissue_sac_highlands": {
+   "Text": [
+    "{spawn @@ITEM_IND_EGG_HIGHLANDS@@ 1}",
+    "{emote}Tessa sighs and takes a sac from one of her jars.{/emote}",
+    "{delay 1}I kept a spare from the Highlands Spiders. Don't lose this one."
+   ],
+   "Fail": "no_spare"
+  },
+  "reissue_sac_canyon": {
+   "Text": [
+    "{spawn @@ITEM_IND_EGG_CANYON@@ 1}",
+    "{emote}Tessa sighs and takes a sac from one of her jars.{/emote}",
+    "{delay 1}I kept a spare from the Canyon Spiders. Don't lose this one."
+   ],
+   "Fail": "no_spare"
+  },
+  "no_spare": {
+   "Text": "Make some room in your pack first."
+  },
+  "take_failed": {
+   "Text": "I can't take that from you right now. Keep it in your pack and try again."
+  },
+  "receipt_expected": {
+   "Text": "Is that a receipt from Laila?",
+   "Replies": [
+    "give_receipt"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Hand it over.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I'm waiting for."
+  },
+  "sacs_taken": {
+   "Text": [
+    "{take @@ITEM_IND_EGG_MOOR@@ 1}",
+    "{take @@ITEM_IND_EGG_HIGHLANDS@@ 1}",
+    "{take @@ITEM_IND_EGG_CANYON@@ 1}",
+    "{completequest @@Q_IND_WEB_RET@@}",
+    "{emote}Tessa slides each sac into its own jar.{/emote}",
+    "{delay 1}Perfect, all three. Here's your pay."
+   ],
+   "Fail": "take_failed"
+  },
+  "receipt_taken": {
+   "Text": [
+    "{take @@ITEM_IND_RECEIPT@@ 1}",
+    "{completequest @@Q_IND_RECEIPT@@}",
+    "Good, that settles it with Laila. Thank you. Here, for your trouble."
+   ],
+   "Fail": "take_failed"
+  }
+ },
+ "Trades": {
+  "egg_sacs": {
+   "If": [
+    "HasQuest @@Q_IND_WEB_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_IND_EGG_MOOR@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_IND_EGG_HIGHLANDS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@ITEM_IND_EGG_CANYON@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "sacs_taken"
+  },
+  "receipt": {
+   "If": [
+    "HasQuest @@Q_IND_RECEIPT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_IND_RECEIPT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "receipt_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

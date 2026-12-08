@@ -1,0 +1,587 @@
+{
+ "Npc": "Prophet Nar Shere",
+ "Nodes": {
+  "n0": "{emote}Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body.{/emote}\n{name}.\n\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me.",
+  "n1": "Perhaps you do.\n{emote}Nar Shere gives you a cynical look.{/emote}\nSuppose I give you the benefit of a doubt. What good could you possibly accomplish for the Gifted One?\n{emote}He chuckles mockingly, clearly doubting your abilities.{/emote}",
+  "n2": "Why, I'd never!!\n{emote}But then Nar Shere smiles, showing his crooked, half-rotten teeth.{/emote}\nYou show promise, {name}.\n\\nWe may have some use for exceptionally resourceful followers, such as yourself.\n\\nTake this letter to Shere's most devoted and gain their approval, then return to me for a fitting reward.",
+  "n3": "I was appointed by the Shere, in all His glory, to command these confused creatures. I'm here to make sure they find their way to Shere and immortality.\n\\nI report directly to Omega Yuan Chi, hallowed be her name.\n{emote}The Prophet humbly looks down, and you sense a presence. You manage to shake the feeling and the Prophet opens his eyes with surprise.{/emote}\nDid you cause that?\n\\nNo, that would be preposterous; you have hardly begun your journey. How could you interfere with the will of an Omega?",
+  "n4": "I was appointed by the Shere, in all His glory, to command these confused creatures. I'm here to make sure they find their way to Shere and immortality.\n\\nI report directly to Omega Yuan Chi, hallowed be her name.\n{emote}The Prophet humbly looks down, and you sense a presence. You manage to shake the feeling and the Prophet opens his eyes with surprise.{/emote}\nDid you cause that?\n\\nNo, that would be preposterous; you have hardly begun your journey. How could you interfere with the will of an Omega?\nI did not ask for this.",
+  "n5": "And you have done well.\n\\nI will accept the letter, {name}.\n{emote}As you give the letter to Prophet Nar Shere, you both notice that the seal is glowing.{/emote}\n\\nThat was most unexpected.\n\\nShere never manifests His will in this manner, unless you are destined to...\n\\nNo, I have said too much already.\n\\n\n{emote}Prophet Nar Shere rips the seal from the letter.{/emote}\nFind the statue raised in Shere's honor.\n\\nPlace an insignia at the feet of the statue and you will gain passage to His sacred garden.\n\\nThis is where you must continue your journey now.",
+  "n6": "Show me the Key and I might have a little something for you.\nNot bad, {name}.\n\\nI suspect you have spoken to the Garboil?",
+  "n7": "Yes, She showed Herself to the Garboil while you were there.\n\\nGraced by Shere, She now holds Divine powers.\n\\nAs all Omegas do.",
+  "n8": "{emote}Prophet Nar Shere shoots a fast glance behind your shoulder. A nagging feeling of being watched creeps over you.{/emote}\nWhy don't we ask... Her.",
+  "n9": "{emote}Prophet Nar Shere closes his eyes and falls silent. A couple of minutes pass and just as you are about to leave he speaks.{/emote}\n\\nI am here, {name}.",
+  "n10": "Yes, but maintaining the connection to Prophet Nar Shere is draining both him and me.\n\\nI have an important task for you.\n{emote}Her voice seems no louder than a whisper, but the tremendous power behind it makes you shiver.{/emote}",
+  "n11": "The data you have gathered provides enough information to launch our plans.\n\\nBut the cursed followers of Enel have somehow found out about our intentions and are trying to tip the scale in their favor.",
+  "n12": "SILENCE!\n{emote}Everyone in the village holds their breath at the mindblowing sound of Yuan Chi's angered voice, expecting severe punishment for whatever they may have done wrong. You find yourself doing the same.{/emote}\n\\nYou do not tell me what to do!\n\\nI have already made preparations to counter any attempts of resistance.\n\\nAnd Shere has decided that you should lead the way.\n\\nThe future of Elysium will be decided by your actions this glorious day.\n\\nMay Shere guide you to victory.\n{emote}Prophet Nar Shere's eyelids twitch rapidly as Yuan Chi leaves his body. He opens his eyes and takes a couple of deep breaths, completely exhausted by the experience.{/emote}",
+  "n13": "There is no need for you to be concerned, {name}.\n\\nYou are to follow orders. Shere will handle any difficulties we may encounter.",
+  "n14": "You did?\n{emote}The Prophet laughs.{/emote}\n\\nBy Shere, your curiosity will get you in trouble one day.\n\\nThese plans were meant to end up in their possession!\n{emote}Prophet Nar Shere reaches out for the briefing.{/emote}\n{emote}The Prophet takes a quick look at the briefing. He tucks it away, then turns to you and continues with a firm voice.{/emote}\nSavior of Elysium, tales will be told of your endeavors this day.\n\\nAccept this reward...\n\\nGraced by Shere and passed on to me by the sanctified Omega Yuan Chi, this key will grant you passage to the most holy of sanctuaries.\n{emote}You get the feeling that you are being watched as Prophet Nar Shere hands you the gift. In the corner of your eye you catch the blurred image of a cold and unpleasant woman. She suddenly disappears again, leaving you with a disturbing sensation of misery and despair.{/emote}"
+ },
+ "Edges": {
+  "n0": {
+   "I seek guidance.": "n1",
+   "Who are you?": "n4",
+   "I've talked to my brethren and wish to return the letter.": "n5",
+   "I have the Key to Shere's Garden, showing my dedication. Do you require my assistance?": "n6",
+   "I completed my assignment and I am concerned, Prophet.": "n13"
+  },
+  "n1": {
+   "Suppose the Gifted One finds out how you reject his dedicated followers?": "n2"
+  },
+  "n4": {
+   "Who are you?": "n3"
+  },
+  "n6": {
+   "Yes, I did and he mentioned someone called Yuan Chi?": "n7"
+  },
+  "n7": {
+   "What can I do to receive such powers?": "n8"
+  },
+  "n8": {
+   "Is she here?": "n9"
+  },
+  "n9": {
+   "Yuan Chi?": "n10"
+  },
+  "n10": {
+   "Of course. What can I do for you, Yuan Chi?": "n11"
+  },
+  "n11": {
+   "This can not be accepted, Yuan Chi. Let me put a stop to their feeble attempts.": "n12"
+  },
+  "n13": {
+   "But I found a detailed briefing, outlining our plans to invade Elysium, in the possession of a follower of Enel.": "n14"
+  }
+ },
+ "Starts": {
+  "n0": 7
+ },
+ "Conversations": [
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101671,
+   "Playfield": "North of Elysium",
+   "Started": 1796155275986,
+   "LastLine": 1796155309267,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "I seek guidance."
+    },
+    {
+     "Kind": 0,
+     "Text": "Perhaps you do.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Nar Shere gives you a cynical look."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nSuppose I give you the benefit of a doubt. What good could you possibly accomplish for the Gifted One?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "He chuckles mockingly, clearly doubting your abilities."
+    },
+    {
+     "Kind": 2,
+     "Text": "Suppose the Gifted One finds out how you reject his dedicated followers?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Why, I'd never!!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "But then Nar Shere smiles, showing his crooked, half-rotten teeth."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYou show promise, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWe may have some use for exceptionally resourceful followers, such as yourself.\n\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nTake this letter to Shere's most devoted and gain their approval, then return to me for a fitting reward."
+    }
+   ]
+  },
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101671,
+   "Playfield": "North of Elysium",
+   "Started": 1796155366214,
+   "LastLine": 1796155389913,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I was appointed by the Shere, in all His glory, to command these confused creatures. I'm here to make sure they find their way to Shere and immortality.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI report directly to Omega Yuan Chi, hallowed be her name.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Prophet humbly looks down, and you sense a presence. You manage to shake the feeling and the Prophet opens his eyes with surprise."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDid you cause that?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNo, that would be preposterous; you have hardly begun your journey. How could you interfere with the will of an Omega?"
+    }
+   ]
+  },
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101671,
+   "Playfield": "North of Elysium",
+   "Started": 1796155575520,
+   "LastLine": 1796155597841,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I was appointed by the Shere, in all His glory, to command these confused creatures. I'm here to make sure they find their way to Shere and immortality.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI report directly to Omega Yuan Chi, hallowed be her name.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Prophet humbly looks down, and you sense a presence. You manage to shake the feeling and the Prophet opens his eyes with surprise."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDid you cause that?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNo, that would be preposterous; you have hardly begun your journey. How could you interfere with the will of an Omega?"
+    }
+   ]
+  },
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 1101671,
+   "Playfield": "North of Elysium",
+   "Started": 1796155724836,
+   "LastLine": 1796155837975,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I was appointed by the Shere, in all His glory, to command these confused creatures. I'm here to make sure they find their way to Shere and immortality.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI report directly to Omega Yuan Chi, hallowed be her name.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Prophet humbly looks down, and you sense a presence. You manage to shake the feeling and the Prophet opens his eyes with surprise."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDid you cause that?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNo, that would be preposterous; you have hardly begun your journey. How could you interfere with the will of an Omega?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I did not ask for this."
+    },
+    {
+     "Kind": 2,
+     "Text": "Who are you?"
+    },
+    {
+     "Kind": 0,
+     "Text": "I was appointed by the Shere, in all His glory, to command these confused creatures. I'm here to make sure they find their way to Shere and immortality.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI report directly to Omega Yuan Chi, hallowed be her name.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Prophet humbly looks down, and you sense a presence. You manage to shake the feeling and the Prophet opens his eyes with surprise."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nDid you cause that?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNo, that would be preposterous; you have hardly begun your journey. How could you interfere with the will of an Omega?"
+    }
+   ]
+  },
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9416874,
+   "Playfield": "North of Elysium",
+   "Started": 1796174294685,
+   "LastLine": 1796174332137,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've talked to my brethren and wish to return the letter."
+    },
+    {
+     "Kind": 0,
+     "Text": "And you have done well.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI will accept the letter, {name}.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "\n\nAs you give the letter to Prophet Nar Shere, you both notice that the seal is glowing."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nThat was most unexpected.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShere never manifests His will in this manner, unless you are destined to...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nNo, I have said too much already.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Prophet Nar Shere rips the seal from the letter."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nFind the statue raised in Shere's honor.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nPlace an insignia at the feet of the statue and you will gain passage to His sacred garden.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThis is where you must continue your journey now."
+    }
+   ]
+  },
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9510500,
+   "Playfield": "North of Elysium",
+   "Started": 1796222853806,
+   "LastLine": 1796223412077,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "I have the Key to Shere's Garden, showing my dedication. Do you require my assistance?"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nShow me the Key and I might have a little something for you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\nNot bad, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI suspect you have spoken to the Garboil?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, I did and he mentioned someone called Yuan Chi?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, She showed Herself to the Garboil while you were there.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGraced by Shere, She now holds Divine powers.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs all Omegas do."
+    },
+    {
+     "Kind": 2,
+     "Text": "What can I do to receive such powers?"
+    },
+    {
+     "Kind": 1,
+     "Text": "Prophet Nar Shere shoots a fast glance behind your shoulder. A nagging feeling of being watched creeps over you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhy don't we ask... Her."
+    },
+    {
+     "Kind": 2,
+     "Text": "Is she here?"
+    },
+    {
+     "Kind": 1,
+     "Text": "Prophet Nar Shere closes his eyes and falls silent. A couple of minutes pass and just as you are about to leave he speaks."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nI am here, {name}."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yuan Chi?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, but maintaining the connection to Prophet Nar Shere is draining both him and me.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI have an important task for you.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Her voice seems no louder than a whisper, but the tremendous power behind it makes you shiver."
+    },
+    {
+     "Kind": 2,
+     "Text": "Of course. What can I do for you, Yuan Chi?"
+    },
+    {
+     "Kind": 0,
+     "Text": "The data you have gathered provides enough information to launch our plans.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut the cursed followers of Enel have somehow found out about our intentions and are trying to tip the scale in their favor."
+    },
+    {
+     "Kind": 2,
+     "Text": "This can not be accepted, Yuan Chi. Let me put a stop to their feeble attempts."
+    },
+    {
+     "Kind": 0,
+     "Text": "SILENCE!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Everyone in the village holds their breath at the mindblowing sound of Yuan Chi's angered voice, expecting severe punishment for whatever they may have done wrong. You find yourself doing the same."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nYou do not tell me what to do!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI have already made preparations to counter any attempts of resistance.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd Shere has decided that you should lead the way.\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe future of Elysium will be decided by your actions this glorious day.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nMay Shere guide you to victory.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Prophet Nar Shere's eyelids twitch rapidly as Yuan Chi leaves his body. He opens his eyes and takes a couple of deep breaths, completely exhausted by the experience."
+    }
+   ]
+  },
+  {
+   "Npc": "Prophet Nar Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9519517,
+   "Playfield": "North of Elysium",
+   "Started": 1796227336913,
+   "LastLine": 1796227414312,
+   "Lines": [
+    {
+     "Kind": 1,
+     "Text": "Nar Shere squints his eyes as you approach. He speaks with a growling voice, sending chills throughout your body."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n{name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIt would lay in your best interests to present an exceptionally good reason for disturbing me."
+    },
+    {
+     "Kind": 2,
+     "Text": "I completed my assignment and I am concerned, Prophet."
+    },
+    {
+     "Kind": 0,
+     "Text": "There is no need for you to be concerned, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou are to follow orders. Shere will handle any difficulties we may encounter."
+    },
+    {
+     "Kind": 2,
+     "Text": "But I found a detailed briefing, outlining our plans to invade Elysium, in the possession of a follower of Enel."
+    },
+    {
+     "Kind": 0,
+     "Text": "You did?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Prophet laughs."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nBy Shere, your curiosity will get you in trouble one day.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThese plans were meant to end up in their possession!\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "Prophet Nar Shere reaches out for the briefing."
+    },
+    {
+     "Kind": 1,
+     "Text": "\nThe Prophet takes a quick look at the briefing. He tucks it away, then turns to you and continues with a firm voice."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nSavior of Elysium, tales will be told of your endeavors this day.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAccept this reward...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGraced by Shere and passed on to me by the sanctified Omega Yuan Chi, this key will grant you passage to the most holy of sanctuaries.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "You get the feeling that you are being watched as Prophet Nar Shere hands you the gift. In the corner of your eye you catch the blurred image of a cold and unpleasant woman. She suddenly disappears again, leaving you with a disturbing sensation of misery and despair."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  }
+ ]
+}

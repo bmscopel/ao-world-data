@@ -1,0 +1,95 @@
+{
+ "Npcs": [
+  "@@Q_IGR_NPC_CAMA_HUME@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@"
+   ],
+   "Say": "instructions"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give": {
+   "Text": "Take them.",
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Acolyte kneels beside the Prophet's body.{/emote}Six insignias of Vanya, and I will call what guards him.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "instructions": {
+   "Text": "Instructions, sealed by Cama? Then give me the Sacred Blueprint of Vanya with them.",
+   "Replies": [
+    "give"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "No. Six Insignias of Vanya, or the Sacred Blueprint of Vanya with its sealed instructions."
+  },
+  "ritual_blueprint": {
+   "Text": [
+    "{take @@Q_IGR_ITEM_VANYA_BLUEPRINT@@ 1}",
+    "{take @@Q_IGR_ITEM_INSTR_HUME@@ 1}",
+    "{npcevent 1}",
+    "{emote}The Acolyte breaks the seal and begins to chant.{/emote}"
+   ],
+   "Fail": "too_late"
+  },
+  "ritual_insignias": {
+   "Text": [
+    "{take @@Q_IGR_ITEM_VANYA_INSIGNIA@@ 6}",
+    "{npcevent 1}",
+    "{emote}The insignias burn in the Acolyte's hands.{/emote}"
+   ],
+   "Fail": "too_late"
+  },
+  "too_late": {
+   "Text": "The ritual has already begun. Keep your offering."
+  }
+ },
+ "Trades": {
+  "blueprint": {
+   "If": [
+    "HasQuest @@Q_IGR_HEART@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_IGR_ITEM_VANYA_BLUEPRINT@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_IGR_ITEM_INSTR_HUME@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_blueprint"
+  },
+  "insignias": {
+   "Items": [
+    {
+     "Hash": "@@Q_IGR_ITEM_VANYA_INSIGNIA@@",
+     "Count": 6
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ritual_insignias"
+  }
+ },
+ "TradeRefused": "refused"
+}

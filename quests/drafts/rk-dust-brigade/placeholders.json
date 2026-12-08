@@ -1,0 +1,438 @@
+{
+ "@@Q_DB_NPC_CONSTAD@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_FONTAIN@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_MEYERS@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TOWER_TALK@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_RELAY_1@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_RELAY_2@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_RELAY_3@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_RELAY_4@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_RELAY_5@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TERM_ENCRYPTION@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TERM_PRIMARY@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TERM_SECONDARY@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TWR_LUSH@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TWR_PW@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TWR_MORT@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TWR_SFH@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_TWR_MW@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_SEAN@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_SEAN_CONTROLLER@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_AUNE_WARNING@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NPC_COURSEY@@": {
+  "kind": "npc",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_ATALAS@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_SOLARE@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_TOWER_HOSTILE@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_SECURITY_DRONE@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_FLAME_DRONE@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_GAMMA@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_SGT_NORTIN@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_SGT_WESTON@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_SGT_ESTARE@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_SGT_SOTOH@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_COMMANDO@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_COMMANDO_ARMED@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_AUNE@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_OMEGA@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_DB2_BOSS@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MOB_MASKED_COMMANDO@@": {
+  "kind": "mob",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_ENCRYPTED@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_TOOL@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_HACKED@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_CODES@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_DATACARD_1@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_DATACARD_2@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ITEM_SCOOP@@": {
+  "kind": "item",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NANO_TOWER_AOE@@": {
+  "kind": "other",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_NANO_AUNE_REFLECT@@": {
+  "kind": "other",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_PF_DB2@@": {
+  "kind": "other",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ENTRANCE_DB2@@": {
+  "kind": "other",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_SET1@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_SET2@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_SET3@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_SET4@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_SET5@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_ENCRYPTED@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_HACKED@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_IDCARD@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_CODES@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_SCOOP@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_R_DATACARD_2@@": {
+  "kind": "reward",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_FONTAIN@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ATALAS@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ATALAS_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_MEYERS@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SOLARE@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SOLARE_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TOWER@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TOWER_FIGHT@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_ENCRYPTED@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CHECK_1@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CHECK_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CHECK_3@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CHECK_4@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CHECK_5@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_GAMMA@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_GAMMA_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RECON_1@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RECON_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RECON_3@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RECON_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SGT_1@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SGT_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SGT_3@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SGT_4@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_HACK@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_HACKED@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RELAY_1@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RELAY_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RELAY_3@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RELAY_4@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RELAY_5@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_RELAY_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SEAN@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_DEFEND@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SEAN_TALK@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CODES@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_DB2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_COURSEY@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_COURSEY_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_FONTAIN_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CONSTAD_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_SCOOP@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TAG_1@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TAG_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TAG_3@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TAG_4@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TAG_5@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_TAG_RET@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_CARD_2@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ },
+ "@@Q_DB_FINAL@@": {
+  "kind": "quest",
+  "quest": "rk-dust-brigade"
+ }
+}

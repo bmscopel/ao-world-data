@@ -1,0 +1,11 @@
+{
+ "rkDb2": {
+  "Npcs": [
+   "@@Q_DB_MOB_MASKED_COMMANDO@@"
+  ],
+  "SpawnChancePercent": 35,
+  "MaxGroup": 3,
+  "Aggressiveness": 60,
+  "AssistanceRadius": 20
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "HB_GuardbotActivate",
+ "Params": {
+  "Hostile": "NpcHash"
+ },
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "$Hostile",
+      "Offset": [
+       0,
+       0,
+       0
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_HB_NPC_GUARDBOT@@",
+   "Args": {
+    "Hostile": "@@Q_HB_MOB_GUARDBOT_HOSTILE@@"
+   }
+  }
+ ]
+}

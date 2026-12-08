@@ -1,0 +1,103 @@
+{
+ "Npcs": [
+  "@@Q_DRT_NPC_GEORGE_PORTAL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "!quest @@Q_DRT_SOLO_DONE@@ done"
+   ],
+   "Say": "solo_first"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_DRT_RUN@@"
+   ],
+   "Say": "ticket_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_ticket": {
+   "Text": "Open the ruins for my team.",
+   "If": [
+    "quest @@Q_DRT_SOLO_DONE@@ done",
+    "!HasQuest @@Q_DRT_RUN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 201
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "ticket"
+  },
+  "decline": {
+   "Text": "Not yet.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "solo_first": {
+   "Text": "You have not been through the Dark Ruins yet. Go alone first; I need to know you can find your way in there."
+  },
+  "not_now": {
+   "Text": "Not you, not now. The ruins would eat you alive."
+  },
+  "hello": {
+   "Text": [
+    "{emote}George checks a battered notebook.{/emote}",
+    "{delay 1}They came back. The cult, the spirit, her. I can't do it alone this time. Bring a team."
+   ],
+   "Replies": [
+    "ask_ticket",
+    "decline"
+   ]
+  },
+  "ticket": {
+   "Text": [
+    "{givequest @@Q_DRT_RUN@@}",
+    "Here. Copy the key for everyone. Find me inside, and only talk to me once you are all there."
+   ],
+   "Fail": "ticket_failed"
+  },
+  "ticket_failed": {
+   "Text": "The portal is acting up. Give it a moment."
+  },
+  "ticket_busy": {
+   "Text": "You already have the key. Get your team through the portal."
+  },
+  "later": {
+   "Text": "I'll be here, as usual."
+  }
+ }
+}

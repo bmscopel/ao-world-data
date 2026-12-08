@@ -1,0 +1,288 @@
+{
+ "Npcs": [
+  "@@Q_XCO_NPC_STEFFENSEN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_XCO_BLORRG_RET@@"
+   ],
+   "Say": "samples"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_XCO_DRYAD_RET@@"
+   ],
+   "Say": "tissue"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_XCO_SYNAPTID@@,@@Q_XCO_LONE_SHARK@@,@@Q_XCO_BLORRG_1@@,@@Q_XCO_BLORRG_2@@,@@Q_XCO_BLORRG_3@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_XCO_DRYAD@@"
+   ],
+   "Say": "busy_dryad"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_BLORRG_RET@@ done",
+    "!quest @@Q_XCO_DRYAD@@ done",
+    "!HasQuest @@Q_XCO_DRYAD@@"
+   ],
+   "Say": "dryad"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_RUINS_RET@@ done",
+    "!quest @@Q_XCO_SYNAPTID@@ done",
+    "!HasQuest @@Q_XCO_SYNAPTID@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_XCO_DRYAD_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_samples": {
+   "Text": "Gelatinous Substance, Jellyfish Tentacles and Rhopalium.",
+   "If": [
+    "HasQuest @@Q_XCO_BLORRG_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "give_tissue": {
+   "Text": "A Dryad Tissue Sample from the Muddy Dryad.",
+   "If": [
+    "HasQuest @@Q_XCO_DRYAD_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_dryad": {
+   "Text": "I'll get a sample.",
+   "If": [
+    "!quest @@Q_XCO_DRYAD@@ done",
+    "!HasQuest @@Q_XCO_DRYAD@@"
+   ],
+   "Goto": "dryad_given"
+  },
+  "accept_offer": {
+   "Text": "I'll do it.",
+   "If": [
+    "!quest @@Q_XCO_SYNAPTID@@ done",
+    "!HasQuest @@Q_XCO_SYNAPTID@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_gelatinous": {
+   "Text": "I lost the Gelatinous Substance.",
+   "If": [
+    "HasAnyQuest @@Q_XCO_BLORRG_2@@,@@Q_XCO_BLORRG_3@@,@@Q_XCO_BLORRG_RET@@",
+    "!has @@Q_XCO_ITEM_GELATINOUS@@"
+   ],
+   "Goto": "reissue_gelatinous"
+  },
+  "lost_tentacles": {
+   "Text": "I lost the Jellyfish Tentacles.",
+   "If": [
+    "HasAnyQuest @@Q_XCO_BLORRG_3@@,@@Q_XCO_BLORRG_RET@@",
+    "!has @@Q_XCO_ITEM_TENTACLES@@"
+   ],
+   "Goto": "reissue_tentacles"
+  },
+  "lost_rhopalium": {
+   "Text": "I lost the Jellyfish Rhopalium.",
+   "If": [
+    "HasQuest @@Q_XCO_BLORRG_RET@@",
+    "!has @@Q_XCO_ITEM_RHOPALIUM@@"
+   ],
+   "Goto": "reissue_rhopalium"
+  },
+  "lost_dryad_tissue": {
+   "Text": "I lost the Dryad Tissue Sample.",
+   "If": [
+    "HasQuest @@Q_XCO_DRYAD_RET@@",
+    "!has @@Q_XCO_ITEM_DRYAD_TISSUE@@"
+   ],
+   "Goto": "reissue_dryad_tissue"
+  }
+ },
+ "Lines": {
+  "samples": {
+   "Text": "Samples?",
+   "Replies": [
+    "give_samples",
+    "lost_gelatinous",
+    "lost_tentacles",
+    "lost_rhopalium"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "samples_done": {
+   "Text": [
+    "{take @@Q_XCO_ITEM_GELATINOUS@@ 1}",
+    "{take @@Q_XCO_ITEM_TENTACLES@@ 1}",
+    "{take @@Q_XCO_ITEM_RHOPALIUM@@ 1}",
+    "{completequest @@Q_XCO_BLORRG_RET@@}",
+    "Excellent. Take these advents. And I have one more question for you."
+   ],
+   "Replies": [
+    "accept_dryad"
+   ],
+   "Fail": "take_failed"
+  },
+  "tissue": {
+   "Text": "Did you find it?",
+   "Replies": [
+    "give_tissue",
+    "lost_dryad_tissue"
+   ]
+  },
+  "tissue_done": {
+   "Text": [
+    "{take @@Q_XCO_ITEM_DRYAD_TISSUE@@ 1}",
+    "{completequest @@Q_XCO_DRYAD_RET@@}",
+    "Fascinating. One Who Gives Warnings, at The Hourglass, is unwell. Maybe you can help."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy": {
+   "Text": "Synaptids, a look at the Lone Shark, then the Blorrgs.",
+   "Replies": [
+    "lost_gelatinous",
+    "lost_tentacles"
+   ]
+  },
+  "busy_dryad": {
+   "Text": "The Muddy Dryad, on its platform in the water."
+  },
+  "dryad": {
+   "Text": "Something big lives on a platform in the water. A Muddy Dryad. I want a tissue sample.",
+   "Replies": [
+    "accept_dryad",
+    "decline"
+   ]
+  },
+  "dryad_given": {
+   "Text": [
+    "{givequest @@Q_XCO_DRYAD@@}",
+    "It pulls people into the water. Be ready."
+   ]
+  },
+  "offer": {
+   "Text": "I study the sea life here. Five Sizzling Synaptids, a sighting of a Lone Shark (don't kill it), and three samples from the Aegis Blorrgs.",
+   "Replies": [
+    "accept_offer",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_XCO_SYNAPTID@@}",
+    "The Synaptids gather around the garden statues."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "One Who Gives Warnings is at The Hourglass, 2544x980."
+  },
+  "fallback": {
+   "Text": "Mind the specimens."
+  },
+  "take_failed": {
+   "Text": "{emote}It is handed back to you.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_gelatinous": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_GELATINOUS@@ 1}",
+    "{emote}Steffensen sighs and opens a cold box.{/emote}I kept a reserve sample. Do not lose this one."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "Make room in your pack first, then ask me again."
+  },
+  "reissue_tentacles": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_TENTACLES@@ 1}",
+    "{emote}Steffensen sighs and opens a cold box.{/emote}I kept a reserve sample. Do not lose this one."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_rhopalium": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_RHOPALIUM@@ 1}",
+    "{emote}Steffensen sighs and opens a cold box.{/emote}I kept a reserve sample. Do not lose this one."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_dryad_tissue": {
+   "Text": [
+    "{spawn @@Q_XCO_ITEM_DRYAD_TISSUE@@ 1}",
+    "{emote}Steffensen sighs and opens a cold box.{/emote}I kept a reserve sample. Do not lose this one."
+   ],
+   "Fail": "reissue_failed"
+  }
+ },
+ "Trades": {
+  "samples": {
+   "If": [
+    "HasQuest @@Q_XCO_BLORRG_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_XCO_ITEM_GELATINOUS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_XCO_ITEM_TENTACLES@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_XCO_ITEM_RHOPALIUM@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "samples_done",
+   "InspectItems": true
+  },
+  "tissue": {
+   "If": [
+    "HasQuest @@Q_XCO_DRYAD_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_XCO_ITEM_DRYAD_TISSUE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "tissue_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

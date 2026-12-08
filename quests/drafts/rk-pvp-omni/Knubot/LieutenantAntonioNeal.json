@@ -1,0 +1,313 @@
+{
+ "Npcs": [
+  "@@Q_PVO_NPC_NEAL@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Say": "not_omni"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_TIR_RETURN_LOW@@"
+   ],
+   "Say": "tir_done_low"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_TIR_RETURN_HIGH@@"
+   ],
+   "Say": "tir_done_high"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_4H_RETURN@@"
+   ],
+   "Say": "h4_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVO_4H_LOW@@,@@Q_PVO_4H_HIGH@@,@@Q_PVO_TIR_LOW@@,@@Q_PVO_TIR_HIGH@@"
+   ],
+   "Say": "kill_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_SERU@@"
+   ],
+   "Say": "go_seru"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PVO_BOSS_LOW@@,@@Q_PVO_BOSS_HIGH@@,@@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Say": "seru_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PVO_LOCK_4H@@",
+    "HasQuest @@Q_PVO_LOCK_TIR@@"
+   ],
+   "Say": "resting"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_job": {
+   "Text": "Reporting for duty, Lieutenant.",
+   "Goto": "job"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "h4_low": {
+   "Text": "I'll take the 4 Holes job.",
+   "If": [
+    "!HasQuest @@Q_PVO_LOCK_4H@@",
+    "!HasAnyQuest @@Q_PVO_4H_LOW@@,@@Q_PVO_4H_HIGH@@,@@Q_PVO_4H_RETURN@@,@@Q_PVO_TIR_LOW@@,@@Q_PVO_TIR_HIGH@@,@@Q_PVO_TIR_RETURN_LOW@@,@@Q_PVO_TIR_RETURN_HIGH@@,@@Q_PVO_SERU@@,@@Q_PVO_BOSS_LOW@@,@@Q_PVO_BOSS_HIGH@@,@@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 200
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "h4_low_given"
+  },
+  "h4_high": {
+   "Text": "I'll take the 4 Holes job.",
+   "If": [
+    "!HasQuest @@Q_PVO_LOCK_4H@@",
+    "!HasAnyQuest @@Q_PVO_4H_LOW@@,@@Q_PVO_4H_HIGH@@,@@Q_PVO_4H_RETURN@@,@@Q_PVO_TIR_LOW@@,@@Q_PVO_TIR_HIGH@@,@@Q_PVO_TIR_RETURN_LOW@@,@@Q_PVO_TIR_RETURN_HIGH@@,@@Q_PVO_SERU@@,@@Q_PVO_BOSS_LOW@@,@@Q_PVO_BOSS_HIGH@@,@@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "h4_high_given"
+  },
+  "tir_low": {
+   "Text": "I'll take the Tir job.",
+   "If": [
+    "!HasQuest @@Q_PVO_LOCK_TIR@@",
+    "!HasAnyQuest @@Q_PVO_4H_LOW@@,@@Q_PVO_4H_HIGH@@,@@Q_PVO_4H_RETURN@@,@@Q_PVO_TIR_LOW@@,@@Q_PVO_TIR_HIGH@@,@@Q_PVO_TIR_RETURN_LOW@@,@@Q_PVO_TIR_RETURN_HIGH@@,@@Q_PVO_SERU@@,@@Q_PVO_BOSS_LOW@@,@@Q_PVO_BOSS_HIGH@@,@@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 200
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "tir_low_given"
+  },
+  "tir_high": {
+   "Text": "I'll take the Tir job.",
+   "If": [
+    "!HasQuest @@Q_PVO_LOCK_TIR@@",
+    "!HasAnyQuest @@Q_PVO_4H_LOW@@,@@Q_PVO_4H_HIGH@@,@@Q_PVO_4H_RETURN@@,@@Q_PVO_TIR_LOW@@,@@Q_PVO_TIR_HIGH@@,@@Q_PVO_TIR_RETURN_LOW@@,@@Q_PVO_TIR_RETURN_HIGH@@,@@Q_PVO_SERU@@,@@Q_PVO_BOSS_LOW@@,@@Q_PVO_BOSS_HIGH@@,@@Q_PVO_CASE_LOW@@,@@Q_PVO_CASE_HIGH@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "tir_high_given"
+  }
+ },
+ "Lines": {
+  "not_omni": {
+   "Text": "{emote}Neal's hand rests on his holster.{/emote}Civilians and traitors keep moving."
+  },
+  "not_now": {
+   "Text": "I need operatives between level 150 and 220. Come back when you qualify."
+  },
+  "hello": {
+   "Text": [
+    "{emote}The lieutenant returns your salute.{/emote}",
+    "Looking for field work? Ours is the kind that gets you shot at by everyone."
+   ],
+   "Replies": [
+    "ask_job",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": [
+    "Two jobs, take them in whichever order you like. 4 Holes: the unionists are organising again. Tir: the Clans need reminding that we can reach them at home.",
+    "{delay 2}Finish either one and Seruguisu will have a bigger target for you. Understand this: open fire on those targets and you are flagged, and players can come for you. After each job you are off that duty for a while."
+   ],
+   "Replies": [
+    "h4_low",
+    "h4_high",
+    "tir_low",
+    "tir_high",
+    "decline"
+   ]
+  },
+  "h4_low_given": {
+   "Text": [
+    "{givequest @@Q_PVO_LOCK_4H@@}",
+    "{givequest @@Q_PVO_4H_LOW@@}",
+    "Five Militant Unionists, west of the Whom-Pah. Report back here."
+   ]
+  },
+  "h4_high_given": {
+   "Text": [
+    "{givequest @@Q_PVO_LOCK_4H@@}",
+    "{givequest @@Q_PVO_4H_HIGH@@}",
+    "Five Unionist Ringleaders, north-north-east of the Whom-Pah. Report back here."
+   ]
+  },
+  "h4_done": {
+   "Text": [
+    "{completequest @@Q_PVO_4H_RETURN@@}",
+    "{givequest @@Q_PVO_SERU@@}",
+    "Good work. Your Battle Awards.",
+    "{delay 2}Seruguisu has one more job for you. Find him here in Trade."
+   ]
+  },
+  "tir_low_given": {
+   "Text": [
+    "{givequest @@Q_PVO_LOCK_TIR@@}",
+    "{givequest @@Q_PVO_TIR_LOW@@}",
+    "Five Delta Units, north-west Tir. Report back here."
+   ]
+  },
+  "tir_high_given": {
+   "Text": [
+    "{givequest @@Q_PVO_LOCK_TIR@@}",
+    "{givequest @@Q_PVO_TIR_HIGH@@}",
+    "Five Sentinel Sergeants, south-east Tir. Report back here."
+   ]
+  },
+  "tir_done_low": {
+   "Text": [
+    "{completequest @@Q_PVO_TIR_RETURN_LOW@@}",
+    "{givequest @@Q_PVO_SERU@@}",
+    "Well done. Your Battle Awards.",
+    "{delay 2}Seruguisu has one more job for you. Find him here in Trade."
+   ]
+  },
+  "tir_done_high": {
+   "Text": [
+    "{completequest @@Q_PVO_TIR_RETURN_HIGH@@}",
+    "{givequest @@Q_PVO_SERU@@}",
+    "Well done. Your Battle Awards.",
+    "{delay 2}Seruguisu has one more job for you. Find him here in Trade."
+   ]
+  },
+  "kill_busy": {
+   "Text": "The targets are still out there. Five of them, then report."
+  },
+  "go_seru": {
+   "Text": "Seruguisu is waiting for you. He's here in Trade."
+  },
+  "seru_busy": {
+   "Text": "You're on Seruguisu's job now. Talk to him."
+  },
+  "later": {
+   "Text": "Dismissed."
+  },
+  "resting": {
+   "Text": "You've done both jobs for now. Stay out of sight until the heat dies down."
+  }
+ }
+}

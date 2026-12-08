@@ -1,0 +1,81 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_ETHEL@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_SIM_ASK@@"
+   ],
+   "Say": "ask"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_SIM_LUCA@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BFQ_SIM_ASK@@ done",
+    "!quest @@Q_BFQ_SIM_LUCA@@ done",
+    "!quest @@Q_BFQ_SIM_LUCA@@ none"
+   ],
+   "Say": "lost_luca"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "luca_retry": {
+   "Text": "Where is Luca now?",
+   "If": [
+    "quest @@Q_BFQ_SIM_ASK@@ done",
+    "!HasAnyQuest @@Q_BFQ_SIM_LUCA@@,@@Q_BFQ_SIM_RETURN@@",
+    "!quest @@Q_BFQ_SIM_LUCA@@ done",
+    "!quest @@Q_BFQ_SIM_LUCA@@ none"
+   ],
+   "Goto": "luca_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Ethel folds her arms.{/emote}What?"
+  },
+  "ask": {
+   "Text": [
+    "{completequest @@Q_BFQ_SIM_ASK@@}",
+    "{givequest @@Q_BFQ_SIM_LUCA@@}",
+    "Simon sent you? He can have them back when he apologises.",
+    "{delay 2}Anyway, my friend Filthy Luca has them now. Here's where he hides out. Good luck getting them off him."
+   ],
+   "Fail": "unavailable"
+  },
+  "unavailable": {
+   "Text": "Luca's moving around. Ask me again in a moment."
+  },
+  "busy": {
+   "Text": "Luca has them. Go bother him."
+  },
+  "lost_luca": {
+   "Text": "Lost Luca's trail? Typical.",
+   "Replies": [
+    "luca_retry"
+   ]
+  },
+  "luca_again": {
+   "Text": [
+    "{givequest @@Q_BFQ_SIM_LUCA@@}",
+    "Here, his new hideout."
+   ],
+   "Fail": "unavailable"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ }
+}

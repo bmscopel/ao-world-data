@@ -1,0 +1,274 @@
+{
+ "@@ITEM_IND_EGG_CANYON@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_EGG_HIGHLANDS@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_EGG_MOOR@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_LETTER@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_MINERAL_ROCK@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_MINERAL_SAMPLE@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_NECKLACE_TWO_GEMS@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_RECEIPT@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@ITEM_IND_ROCK_SAMPLER@@": {
+  "kind": "item",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_BOULDER_RAFTER@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_BRINK_HECKLER@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_BRINK_HORROR@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_CANYON_SPIDER@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_CORRUPTED_SHADOWLEET@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_GRAZING_BEIT@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_HIGHLANDS_SPIDER@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_KOLAANA_KAN@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_MOOR_SPIDER@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_PAINED_SPIRIT@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@MOB_IND_VORACIOUS_HORROR@@": {
+  "kind": "mob",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_ALWAYS_LISTEN@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_BLIND_BOB@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_DANA@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_DR_CURRY@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_DR_DARNELL@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_DR_HESTIYA@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_DR_JONES@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_FEARS_CORRUPTION@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_FRANK_JOBIN@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_HALCYON_CREED@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_JUMBLED@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_KARL@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_LAILA@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_SCOUTING_PANORAMA@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@NPC_IND_TESSA@@": {
+  "kind": "npc",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_CRITTER_BEIT@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_CRITTER_KAN@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_CRITTER_RAFTER@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_CRITTER_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_GIFT@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_HAUNTED@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_HAUNTED_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_HORROR@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_HORROR_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_JOBE_1@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_JOBE_2@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_JOBE_3@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_JOBE_4@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_JOBE_5@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_JOBE_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_LEET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_LEET_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_LETTER@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_RECEIPT@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_ROCK@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_ROCK_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_WEB_CANYON@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_WEB_HIGHLANDS@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_WEB_MOOR@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_WEB_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_WILD_HECKLER@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_WILD_HORROR@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_YUTTO_1@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_YUTTO_2@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_YUTTO_3@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_YUTTO_4@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_YUTTO_5@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ },
+ "@@Q_IND_YUTTO_RET@@": {
+  "kind": "quest",
+  "quest": "scheol-independents"
+ }
+}

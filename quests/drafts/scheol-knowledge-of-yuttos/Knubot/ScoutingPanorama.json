@@ -1,0 +1,238 @@
+{
+ "Npcs": [
+  "@@NPC_IND_SCOUTING_PANORAMA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_PLATE_RET@@"
+   ],
+   "Say": "reports"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_KY_PLATE_W@@,@@Q_KY_PLATE_N@@,@@Q_KY_PLATE_E@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "!quest @@Q_KY_PLATE_RET@@ done"
+   ],
+   "Any": [
+    "quest @@Q_KY_PLATE_N@@ expired",
+    "quest @@Q_KY_PLATE_E@@ expired",
+    "quest @@Q_KY_PLATE_RET@@ expired"
+   ],
+   "Say": "retry"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_GIRDER_RET@@ done",
+    "!quest @@Q_KY_PLATE_W@@ done",
+    "!HasQuest @@Q_KY_PLATE_W@@"
+   ],
+   "Say": "plates"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_PLATE_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_reports": {
+   "Text": "Three Altitude Reports.",
+   "If": [
+    "HasQuest @@Q_KY_PLATE_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "retry_plates": {
+   "Text": "I'll measure again.",
+   "If": [
+    "!quest @@Q_KY_PLATE_RET@@ done",
+    "!HasAnyQuest @@Q_KY_PLATE_W@@,@@Q_KY_PLATE_N@@,@@Q_KY_PLATE_E@@,@@Q_KY_PLATE_RET@@"
+   ],
+   "Goto": "retry_given"
+  },
+  "accept_plates": {
+   "Text": "I'll measure them.",
+   "If": [
+    "!quest @@Q_KY_PLATE_W@@ done",
+    "!HasQuest @@Q_KY_PLATE_W@@"
+   ],
+   "Goto": "plates_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_interferometer": {
+   "Text": "I lost the measuring unit.",
+   "If": [
+    "HasAnyQuest @@Q_KY_PLATE_W@@,@@Q_KY_PLATE_N@@,@@Q_KY_PLATE_E@@",
+    "!has @@Q_KY_ITEM_INTERFEROMETER@@"
+   ],
+   "Goto": "reissue_interferometer"
+  },
+  "lost_report_1": {
+   "Text": "I lost the first Altitude Report.",
+   "If": [
+    "HasAnyQuest @@Q_KY_PLATE_E@@,@@Q_KY_PLATE_RET@@",
+    "!has @@Q_KY_ITEM_REPORT_1@@"
+   ],
+   "Goto": "reissue_report_1"
+  },
+  "lost_report_2": {
+   "Text": "I lost the second Altitude Report.",
+   "If": [
+    "HasQuest @@Q_KY_PLATE_RET@@",
+    "!has @@Q_KY_ITEM_REPORT_2@@"
+   ],
+   "Goto": "reissue_report_2"
+  },
+  "lost_report_3": {
+   "Text": "I lost the third Altitude Report.",
+   "If": [
+    "HasQuest @@Q_KY_PLATE_RET@@",
+    "!has @@Q_KY_ITEM_REPORT_3@@"
+   ],
+   "Goto": "reissue_report_3"
+  }
+ },
+ "Lines": {
+  "reports": {
+   "Text": "The reports, while they are still fresh?",
+   "Replies": [
+    "give_reports",
+    "lost_report_1",
+    "lost_report_2",
+    "lost_report_3"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "reports_done": {
+   "Text": [
+    "{take @@Q_KY_ITEM_REPORT_1@@ 1}",
+    "{take @@Q_KY_ITEM_REPORT_2@@ 1}",
+    "{take @@Q_KY_ITEM_REPORT_3@@ 1}",
+    "{completequest @@Q_KY_PLATE_RET@@}",
+    "{emote}The Yutto reads the reports.{/emote}The land is rising. Wear this; it remembers what it sees."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy": {
+   "Text": "West, north, east. Measure each plate with the unit.",
+   "Replies": [
+    "lost_interferometer",
+    "lost_report_1"
+   ]
+  },
+  "retry": {
+   "Text": "Your reports went stale. Measure again?",
+   "Replies": [
+    "retry_plates",
+    "decline"
+   ]
+  },
+  "retry_given": {
+   "Text": [
+    "{givequest @@Q_KY_PLATE_W@@}",
+    "Faster this time."
+   ]
+  },
+  "plates": {
+   "Text": "I map the land. Take this unit to the three Altitude Plates, west, north and east, and bring me their reports within the hour.",
+   "Replies": [
+    "accept_plates",
+    "decline"
+   ]
+  },
+  "plates_given": {
+   "Text": [
+    "{givequest @@Q_KY_PLATE_W@@}",
+    "Start in the west."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "all_done": {
+   "Text": "The catacombs below the temples hold the next lesson. Speak with One Who is The Same, or One Who is Like the Other."
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto gazes over the hills.{/emote}"
+  },
+  "take_failed": {
+   "Text": "{emote}The Yutto gives it back.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_interferometer": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_INTERFEROMETER@@ 1}",
+    "{emote}The Yutto hands you another unit.{/emote}Careful with this one. The plates will not read themselves."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "{emote}The Yutto waits.{/emote}Make room in your pack first, then ask me again."
+  },
+  "reissue_report_1": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_REPORT_1@@ 1}",
+    "I remember what it said. Here, written again."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_report_2": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_REPORT_2@@ 1}",
+    "I remember what it said. Here, written again."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_report_3": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_REPORT_3@@ 1}",
+    "I remember what it said. Here, written again."
+   ],
+   "Fail": "reissue_failed"
+  }
+ },
+ "Trades": {
+  "reports": {
+   "If": [
+    "HasQuest @@Q_KY_PLATE_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_REPORT_1@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_REPORT_2@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_REPORT_3@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "reports_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

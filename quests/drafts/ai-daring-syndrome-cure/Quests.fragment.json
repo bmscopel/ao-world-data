@@ -1,0 +1,73 @@
+[
+ {
+  "Hash": "@@Q_DSYN_TOXIN@@",
+  "Name": "Daring Syndrome Cure",
+  "Title": "Bring Herbalist Gerard a toxin sample",
+  "Description": "Bring Herbalist Gerard a toxin sample<BR><BR>Herbalist Gerard, by the Rhino camps in Newland Desert, can make an antidote for the Daring Syndrome, but first he needs a sample of the toxin. The aliens sometimes carry one; ground and ship aliens in city raids drop them now and then. Trade him the sample.",
+  "IconId": 11335,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DSYN_NPC_GERARD@@",
+   "SpecItem": "@@Q_DSYN_ITEM_TOXIN@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSYN_HERBS@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DSYN_HERBS@@",
+  "Name": "Daring Syndrome Cure",
+  "Title": "Find Restorative Herbs",
+  "Description": "Find Restorative Herbs<BR><BR>Gerard has nearly everything for the antidote except Restorative Herbs. The Rhinomen carry them, and their camp is right next to him. You have 10 hours.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 1,
+   "Npc": "@@Q_DSYN_MOB_RHINOMAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DSYN_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_DSYN_R_HERBS@@"
+  },
+  "ExpiresAfterHours": 10
+ },
+ {
+  "Hash": "@@Q_DSYN_RETURN@@",
+  "Name": "Daring Syndrome Cure",
+  "Title": "Pay Herbalist Gerard for the antidote",
+  "Description": "Pay Herbalist Gerard for the antidote<BR><BR>Trade Herbalist Gerard the Restorative Herbs together with 40,000 credits. He mixes the antidote for you.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_DSYN_R_STIMS@@"
+  }
+ }
+]

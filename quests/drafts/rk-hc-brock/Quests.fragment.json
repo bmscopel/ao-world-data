@@ -1,0 +1,157 @@
+[
+ {
+  "Hash": "@@Q_HCB_T1@@",
+  "Name": "Rings of Tir",
+  "Title": "Fill a Dog-tag Bag with Grunt dog-tags",
+  "Description": "Fill a Dog-tag Bag with Grunt dog-tags<BR><BR>High Commander Brock, in the outpost south-east of Tir City, wants proof that you fight Omni-Tek. Take Grunt dog-tags from Fresh and Amateur Omni-Tek soldiers, put ten of them into the Dog-tag Bag he gave you, and bring him the full bag. His reward is the Watcher of Tir Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_HCB_ITEM_FULL_1@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCB_R_T1@@"
+  },
+  "StartItems": [
+   {
+    "Id": 165221,
+    "Name": "Dog-tag Bag",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCB_T2@@",
+  "Name": "Rings of Tir",
+  "Title": "Fill a Dog-tag Bag with Rookie dog-tags",
+  "Description": "Fill a Dog-tag Bag with Rookie dog-tags<BR><BR>High Commander Brock, in the outpost south-east of Tir City, wants proof that you fight Omni-Tek. Take Rookie dog-tags from Rookie Omni-Tek soldiers, put ten of them into the Dog-tag Bag he gave you, and bring him the full bag. His reward is the Sergeant of Tir Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_HCB_ITEM_FULL_2@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCB_R_T2@@"
+  },
+  "StartItems": [
+   {
+    "Id": 165221,
+    "Name": "Dog-tag Bag",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCB_T3@@",
+  "Name": "Rings of Tir",
+  "Title": "Fill a Dog-tag Bag with Regular dog-tags",
+  "Description": "Fill a Dog-tag Bag with Regular dog-tags<BR><BR>High Commander Brock, in the outpost south-east of Tir City, wants proof that you fight Omni-Tek. Take Regular dog-tags from Seasoned Omni-Tek soldiers, put ten of them into the Dog-tag Bag he gave you, and bring him the full bag. His reward is the Captain of Tir Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_HCB_ITEM_FULL_3@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCB_R_T3@@"
+  },
+  "StartItems": [
+   {
+    "Id": 165221,
+    "Name": "Dog-tag Bag",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCB_T4@@",
+  "Name": "Rings of Tir",
+  "Title": "Fill a Dog-tag Bag with Elite dog-tags",
+  "Description": "Fill a Dog-tag Bag with Elite dog-tags<BR><BR>High Commander Brock, in the outpost south-east of Tir City, wants proof that you fight Omni-Tek. Take Elite dog-tags from Veteran Omni-Tek soldiers, mostly in missions, put ten of them into the Dog-tag Bag he gave you, and bring him the full bag. His reward is the Commander of Tir Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_HCB_ITEM_FULL_4@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCB_R_T4@@"
+  },
+  "StartItems": [
+   {
+    "Id": 165221,
+    "Name": "Dog-tag Bag",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_HCB_T5@@",
+  "Name": "Rings of Tir",
+  "Title": "Fill a Dog-tag Bag with Commander dog-tags",
+  "Description": "Fill a Dog-tag Bag with Commander dog-tags<BR><BR>High Commander Brock, in the outpost south-east of Tir City, wants proof that you fight Omni-Tek. Take Commander dog-tags from Ace Omni-Tek soldiers, mostly in missions, put ten of them into the Dog-tag Bag he gave you, and bring him the full bag. His reward is the High Commander of Tir Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_HCB_NPC_BROCK@@",
+   "SpecItem": "@@Q_HCB_ITEM_FULL_5@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_HCB_R_T5@@"
+  },
+  "StartItems": [
+   {
+    "Id": 165221,
+    "Name": "Dog-tag Bag",
+    "Quality": 1
+   }
+  ]
+ }
+]

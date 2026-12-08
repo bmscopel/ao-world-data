@@ -1,0 +1,242 @@
+{
+ "Npcs": [
+  "@@Q_RKIR_NPC_ERGO_WW@@",
+  "@@Q_RKIR_NPC_ERGO_GOF@@",
+  "@@Q_RKIR_NPC_ERGO_SWB@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_RKIR_PARTS@@"
+   ],
+   "Say": "parts_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_SIR_RING@@ done"
+   ],
+   "Say": "ring_done"
+  },
+  {
+   "If": [
+    "quest @@Q_SIR_SKIP@@ done"
+   ],
+   "Say": "ring_done"
+  },
+  {
+   "If": [
+    "quest @@Q_RKIR_PARTS@@ done"
+   ],
+   "Say": "ring_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_shadows": {
+   "Text": "Guardian of what shadows?",
+   "If": [
+    "quest @@Q_RKIR_PARTS@@ none",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none"
+   ],
+   "Goto": "shadows"
+  },
+  "ask_shadows_retry": {
+   "Text": "Guardian of what shadows?",
+   "If": [
+    "!quest @@Q_RKIR_PARTS@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done",
+    "!HasQuest @@Q_RKIR_PARTS@@",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none"
+   ],
+   "Goto": "shadows"
+  },
+  "accept_parts": {
+   "Text": "I'll find your parts.",
+   "If": [
+    "quest @@Q_RKIR_PARTS@@ none",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "accept_parts_retry": {
+   "Text": "I'll find your parts.",
+   "If": [
+    "!quest @@Q_RKIR_PARTS@@ none",
+    "!quest @@Q_RKIR_PARTS@@ done",
+    "!HasQuest @@Q_RKIR_PARTS@@",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  },
+  "give_parts": {
+   "Text": "I have the four parts.",
+   "If": [
+    "HasQuest @@Q_RKIR_PARTS@@"
+   ],
+   "Goto": "trade"
+  },
+  "show_ring": {
+   "Text": "I carry an Insipid Ring. Let me through.",
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The tall figure does not move, but you feel its attention settle on you.{/emote}",
+    "{delay 1}Another one who walks under the sun and does not see what lies beneath it."
+   ],
+   "Replies": [
+    "ask_shadows",
+    "ask_shadows_retry",
+    "show_ring"
+   ]
+  },
+  "shadows": {
+   "Text": [
+    "Beyond the portals lie the Shadowlands. The way is closed to those who carry nothing of us.",
+    "{delay 2}I can shape a ring that opens it. But your world must give me the pieces: a burnt out memory chip, a circuit board, copper wire and a small power supply.",
+    "{delay 2}The creatures that crawl in the Condemned Subway hoard such things."
+   ],
+   "Replies": [
+    "accept_parts",
+    "accept_parts_retry",
+    "decline"
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_RKIR_PARTS@@}",
+    "Bring all four together. I will wait. Waiting is what I do."
+   ]
+  },
+  "later": {
+   "Text": "The shadows are patient."
+  },
+  "parts_busy": {
+   "Text": "The memory chip, the circuit board, the copper wire, the power supply. All four, from the Condemned Subway.",
+   "Replies": [
+    "give_parts",
+    "show_ring"
+   ]
+  },
+  "ring_done": {
+   "Text": "You wear what I made. Show it to me when you wish to cross.",
+   "Replies": [
+    "show_ring"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. All four parts, or a ring of passage."
+  },
+  "parts_taken": {
+   "Text": [
+    "{completequest @@Q_RKIR_PARTS@@}",
+    "{emote}Ergo's hands close over the parts. When they open again, a plain ring rests in them.{/emote}",
+    "{delay 2}Insipid, your kind would call it. It is enough. Wear it, and show it to me when you are ready to cross."
+   ]
+  },
+  "ring_portal": {
+   "Text": [
+    "{emote}Ergo looks at the ring for a long moment, then gives it back.{/emote}",
+    "Go, then.",
+    "{teleport @@Q_RKIR_ELYSIUM_DROP@@}"
+   ]
+  }
+ },
+ "Trades": {
+  "parts": {
+   "If": [
+    "HasQuest @@Q_RKIR_PARTS@@",
+    "quest @@Q_SIR_RING@@ none",
+    "quest @@Q_SIR_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_CHIP@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_BOARD@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_WIRE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RKIR_ITEM_POWER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "parts_taken"
+  },
+  "ring_artillery": {
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_portal"
+  },
+  "ring_control": {
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_portal"
+  },
+  "ring_extermination": {
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_portal"
+  },
+  "ring_infantry": {
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_portal"
+  },
+  "ring_support": {
+   "Items": [
+    {
+     "Hash": "@@Q_RKIR_ITEM_RING_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_portal"
+  }
+ },
+ "TradeRefused": "refused"
+}

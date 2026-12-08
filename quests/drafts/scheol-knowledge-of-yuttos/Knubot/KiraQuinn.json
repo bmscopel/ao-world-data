@@ -1,0 +1,29 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_KIRA_QUINN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_LISTEN_KIRA@@"
+   ],
+   "Say": "listen"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {},
+ "Lines": {
+  "listen": {
+   "Text": [
+    "{completequest @@Q_KY_LISTEN_KIRA@@}",
+    "{emote}Kira stares at the strange sky.{/emote}",
+    "{delay 1}You know what I miss? Rain. Real rain, on Rubi-Ka. Nothing here falls like that."
+   ]
+  },
+  "fallback": {
+   "Text": "Hm? Oh. Hello."
+  }
+ }
+}

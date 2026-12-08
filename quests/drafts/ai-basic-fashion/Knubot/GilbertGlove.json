@@ -1,0 +1,266 @@
+{
+ "Npcs": [
+  "@@Q_BFQ_NPC_GILBERT@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_LETTER@@"
+   ],
+   "Say": "letter_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_READY@@"
+   ],
+   "Say": "ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_BOOK@@"
+   ],
+   "Say": "book_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_BFQ_GIL_BOTTLE@@,@@Q_BFQ_GIL_CODE_PEN@@,@@Q_BFQ_GIL_CODE_MAR@@"
+   ],
+   "Say": "run_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_MACHINE@@"
+   ],
+   "Say": "machine_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_BFQ_GIL_READY@@ done",
+    "!quest @@Q_BFQ_GIL_MACHINE@@ done",
+    "!quest @@Q_BFQ_GIL_MACHINE@@ none"
+   ],
+   "Say": "machine_lost"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "gil_ask": {
+   "Text": "You dropped something.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_GIL_BOOK@@,@@Q_BFQ_GIL_BOTTLE@@,@@Q_BFQ_GIL_CODE_PEN@@,@@Q_BFQ_GIL_CODE_MAR@@,@@Q_BFQ_GIL_READY@@,@@Q_BFQ_GIL_MACHINE@@",
+    "!has @@Q_BFQ_ITEM_GILBERTS_BOOK@@"
+   ],
+   "Goto": "book_given"
+  },
+  "gil_ask_have": {
+   "Text": "I still have your book.",
+   "If": [
+    "!HasAnyQuest @@Q_BFQ_GIL_BOOK@@,@@Q_BFQ_GIL_BOTTLE@@,@@Q_BFQ_GIL_CODE_PEN@@,@@Q_BFQ_GIL_CODE_MAR@@,@@Q_BFQ_GIL_READY@@,@@Q_BFQ_GIL_MACHINE@@",
+    "has @@Q_BFQ_ITEM_GILBERTS_BOOK@@"
+   ],
+   "Goto": "book_given_have"
+  },
+  "machine_retry": {
+   "Text": "Can I have another go at the machine?",
+   "If": [
+    "quest @@Q_BFQ_GIL_READY@@ done",
+    "!HasQuest @@Q_BFQ_GIL_MACHINE@@",
+    "!quest @@Q_BFQ_GIL_MACHINE@@ done",
+    "!quest @@Q_BFQ_GIL_MACHINE@@ none"
+   ],
+   "Goto": "machine_again"
+  },
+  "decline": {
+   "Text": "Never mind.",
+   "Goto": "later"
+  },
+  "lost_book": {
+   "Text": "I lost your book.",
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_BOOK@@",
+    "!has @@Q_BFQ_ITEM_GILBERTS_BOOK@@"
+   ],
+   "Goto": "new_book"
+  },
+  "lost_bottle": {
+   "Text": "I lost your bottle.",
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_BOTTLE@@",
+    "!has @@Q_BFQ_ITEM_GILBERTS_BOTTLE@@"
+   ],
+   "Goto": "new_bottle"
+  },
+  "lost_pboots": {
+   "Text": "I lost Penelope's boots.",
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_BOOTS@@",
+    "!has @@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@"
+   ],
+   "Goto": "new_pboots"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Gilbert fumbles with an armful of things and a book slips to the ground.{/emote}",
+    "{delay 1}Oh dear, oh dear."
+   ],
+   "Replies": [
+    "gil_ask",
+    "gil_ask_have",
+    "lost_pboots",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "Yes, yes. Busy, busy."
+  },
+  "book_given": {
+   "Text": [
+    "{givequest @@Q_BFQ_GIL_BOOK@@}",
+    "{spawn @@Q_BFQ_ITEM_GILBERTS_BOOK@@ 1}",
+    "{emote}You pick the book up.{/emote}",
+    "{delay 1}My book! Would you hand it over? My hands are full."
+   ],
+   "Fail": "no_room"
+  },
+  "book_given_have": {
+   "Text": [
+    "{givequest @@Q_BFQ_GIL_BOOK@@}",
+    "My book! Would you hand it over? My hands are full."
+   ]
+  },
+  "book_expected": {
+   "Text": [
+    "My book, please.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_book"
+   ]
+  },
+  "book_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_GILBERTS_BOOK@@ 1}",
+    "{completequest @@Q_BFQ_GIL_BOOK@@}",
+    "{spawn @@Q_BFQ_ITEM_GILBERTS_NOTE@@ 1}",
+    "{spawn @@Q_BFQ_ITEM_GILBERTS_BOTTLE@@ 1}",
+    "Thank you! Take this note, and would you bring this bottle to the bartender at Neuters 'R Us?",
+    "{delay 2}The one at Neuters, mind, not Dante at the other bar."
+   ],
+   "Fail": "take_failed"
+  },
+  "run_busy": {
+   "Text": "The bottle to the bartender, then the colour codes from Penelope and Investigator Marciello. Don't tell them why!",
+   "Replies": [
+    "lost_bottle"
+   ]
+  },
+  "ready": {
+   "Text": [
+    "{completequest @@Q_BFQ_GIL_READY@@}",
+    "{givequest @@Q_BFQ_GIL_MACHINE@@}",
+    "You have them both? Splendid. My machine makes the finest fingertips. It's in a building down the road, here's the key.",
+    "{delay 2}Four, then two, then the colours. Use the fingertips on the machine before you leave, or they're no good."
+   ],
+   "Fail": "machine_unavailable"
+  },
+  "machine_unavailable": {
+   "Text": "Hm, the building is locked up right now. Ask me again in a moment."
+  },
+  "machine_busy": {
+   "Text": "Four, two, then the colours. And activate them before you leave!"
+  },
+  "machine_lost": {
+   "Text": "You left without the fingertips? Oh dear.",
+   "Replies": [
+    "machine_retry",
+    "decline"
+   ]
+  },
+  "machine_again": {
+   "Text": [
+    "{givequest @@Q_BFQ_GIL_MACHINE@@}",
+    "Here's the key again. Four, two, the colours, and activate them!"
+   ],
+   "Fail": "machine_unavailable"
+  },
+  "letter_expected": {
+   "Text": [
+    "A letter? From Penelope? Oh dear, oh dear.",
+    "{opentrade}"
+   ]
+  },
+  "letter_taken": {
+   "Text": [
+    "{take @@Q_BFQ_ITEM_LETTER@@ 1}",
+    "{completequest @@Q_BFQ_PEN_LETTER@@}",
+    "{spawn @@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@ 1}",
+    "{emote}Gilbert reads the letter and goes pale.{/emote}",
+    "{delay 2}Her boots. Of course. Take them back to her, quickly."
+   ],
+   "Fail": "take_failed"
+  },
+  "new_book": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_GILBERTS_BOOK@@ 1}",
+    "{emote}Gilbert drops another book.{/emote}Oh. That one's mine too."
+   ],
+   "Fail": "no_room"
+  },
+  "new_bottle": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_GILBERTS_BOTTLE@@ 1}",
+    "I have another bottle. Don't drink it."
+   ],
+   "Fail": "no_room"
+  },
+  "new_pboots": {
+   "Text": [
+    "{spawn @@Q_BFQ_ITEM_BOOTS_FOR_PENELOPE@@ 1}",
+    "{emote}Gilbert rummages and produces another pair.{/emote}She has so many."
+   ],
+   "Fail": "no_room"
+  },
+  "refused": {
+   "Text": "That's not what I'm after."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  }
+ },
+ "Trades": {
+  "letter": {
+   "If": [
+    "HasQuest @@Q_BFQ_PEN_LETTER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_LETTER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "letter_taken"
+  },
+  "book": {
+   "If": [
+    "HasQuest @@Q_BFQ_GIL_BOOK@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_BFQ_ITEM_GILBERTS_BOOK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "book_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

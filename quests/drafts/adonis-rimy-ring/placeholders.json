@@ -1,0 +1,138 @@
+{
+ "@@Q_RIM_PONS@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_FLEISCH@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_PARTS@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_TRIAL@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_BOSS@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_RING@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_SKIP@@": {
+  "kind": "quest",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_R_DEVICE@@": {
+  "kind": "reward",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_R_TRACE@@": {
+  "kind": "reward",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_R_MARK@@": {
+  "kind": "reward",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_R_CHUNKS@@": {
+  "kind": "reward",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_R_RING@@": {
+  "kind": "reward",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_R_SKIP@@": {
+  "kind": "reward",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_NPC_ERGO@@": {
+  "kind": "npc",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_NPC_DR_PONS@@": {
+  "kind": "npc",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_NPC_DR_FLEISCHMANN@@": {
+  "kind": "npc",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_MOB_LOLLYGAGGER@@": {
+  "kind": "mob",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_MOB_WATCHER@@": {
+  "kind": "mob",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_INSTRUCTIONS@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_DEVICE@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_DUST@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_FILAMENT@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_COLLECTOR@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_ELECTROLYTE@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_TRACE@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_MARK@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_CHUNK@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_PF_TRIAL@@": {
+  "kind": "other",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ENTRANCE_TRIAL@@": {
+  "kind": "other",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_ACHROMIC_ARTILLERY@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_ACHROMIC_CONTROL@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_ACHROMIC_EXTERMINATION@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_ACHROMIC_INFANTRY@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ },
+ "@@Q_RIM_ITEM_ACHROMIC_SUPPORT@@": {
+  "kind": "item",
+  "quest": "adonis-rimy-ring"
+ }
+}

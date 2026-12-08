@@ -1,0 +1,115 @@
+{
+ "Npcs": [
+  "@@NPC_MGK_YUTT_CHI_MORD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_MGK_1@@,@@Q_MGK_2@@,@@Q_MGK_3@@,@@Q_MGK_4@@,@@Q_MGK_5@@,@@Q_MGK_6@@,@@Q_MGK_7@@,@@Q_MGK_8@@,@@Q_MGK_9@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_MGK_9@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 1
+    }
+   ],
+   "Say": "clan"
+  },
+  {
+   "If": [
+    "!quest @@Q_MGK_1@@ done",
+    "!HasQuest @@Q_MGK_1@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask": {
+   "Text": "What do you need?",
+   "Goto": "explain"
+  },
+  "accept": {
+   "Text": "Give me the list.",
+   "If": [
+    "!quest @@Q_MGK_1@@ done",
+    "!HasQuest @@Q_MGK_1@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not today.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Hypnagogic sits very still at the heart of the maze.{/emote}",
+    "{delay 2}You found your way in. Lord Mordeth's garden does not open for those who only find their way."
+   ],
+   "Replies": [
+    "ask",
+    "decline"
+   ]
+  },
+  "explain": {
+   "Text": [
+    "Nine echoes of the Source walk where they should not. Call each from its crystal at the great Incarnator, and destroy it.",
+    "{delay 2}In my order, not yours. Odqan first, Arch Bigot Lohel last. Bring friends. The last ones do not die easily."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_MGK_1@@}",
+    "Your journal will name each one in its turn. An echo out of turn is wasted. Take as long as you need."
+   ]
+  },
+  "later": {
+   "Text": "The maze will still be here."
+  },
+  "busy": {
+   "Text": "Your journal names the next one. Only that one counts."
+  },
+  "all_done": {
+   "Text": "{emote}The Hypnagogic opens his eyes.{/emote}All nine fell, and the key found its way to you. Lord Mordeth's garden is open."
+  },
+  "clan": {
+   "Text": "{emote}The Hypnagogic does not open his eyes.{/emote}Lord Mordeth has nothing to say to the Clans."
+  },
+  "not_now": {
+   "Text": "Not yet. Come back when the Source has made you stronger."
+  }
+ }
+}

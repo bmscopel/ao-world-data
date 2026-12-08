@@ -1,0 +1,83 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_BRONTO_DROVER_APPRENTICE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSU_ORDER@@"
+   ],
+   "Say": "order_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_OSU_HIDES@@"
+   ],
+   "Say": "hides_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "lost_hides": {
+   "Text": "I lost the hides.",
+   "If": [
+    "HasQuest @@Q_OSU_HIDES@@",
+    "!has @@Q_OSU_ITEM_BRONTO_HIDES@@"
+   ],
+   "Goto": "new_hides"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The apprentice leans on the fence.{/emote}Mind the brontos. They step on people."
+  },
+  "order_expected": {
+   "Text": [
+    "Is that an order from the Tailor?",
+    "{opentrade}"
+   ]
+  },
+  "order_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_ORDER@@}",
+    "One stack of hides, as ordered. Heavy, so don't drop it in the mud."
+   ]
+  },
+  "hides_busy": {
+   "Text": "The hides go back to the OT Tailor in Omni-1 Trade.",
+   "Replies": [
+    "lost_hides"
+   ]
+  },
+  "refused": {
+   "Text": "I only fill orders."
+  },
+  "new_hides": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_BRONTO_HIDES@@ 1}",
+    "{emote}The apprentice sighs and stacks another pile of hides.{/emote}In the mud, I bet. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "order": {
+   "If": [
+    "HasQuest @@Q_OSU_ORDER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_PURCHASE_ORDER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "order_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

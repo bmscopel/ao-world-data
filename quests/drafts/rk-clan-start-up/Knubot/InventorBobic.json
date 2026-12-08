@@ -1,0 +1,221 @@
+{
+ "Npcs": [
+  "@@Q_CSU_NPC_INVENTOR_BOBIC@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasAnyQuest @@Q_CSU_YUMMIES@@,@@Q_CSU_PARTS_RETURN@@"
+   ],
+   "Say": "delivery_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_CSU_PARTS_SHADE@@,@@Q_CSU_PARTS_CLAW@@,@@Q_CSU_PARTS_EYE@@"
+   ],
+   "Say": "parts_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_YUMMIES@@ done"
+   ],
+   "Any": [
+    "quest @@Q_CSU_ANALYSIS@@ none",
+    "quest @@Q_CSU_PARTS_SHADE@@ none"
+   ],
+   "Say": "jobs"
+  },
+  {
+   "If": [
+    "quest @@Q_CSU_YUMMIES@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "job_analysis": {
+   "Text": "Do you need anything delivered?",
+   "If": [
+    "quest @@Q_CSU_ANALYSIS@@ none"
+   ],
+   "Goto": "analysis_given"
+  },
+  "job_parts": {
+   "Text": "What are you building?",
+   "If": [
+    "quest @@Q_CSU_PARTS_SHADE@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "lost_analysis": {
+   "Text": "I lost the analysis.",
+   "If": [
+    "HasQuest @@Q_CSU_ANALYSIS@@",
+    "!has @@Q_CSU_ITEM_SUBSTANCE_ANALYSIS@@"
+   ],
+   "Goto": "new_analysis"
+  },
+  "lost_legs": {
+   "Text": "I lost the legs.",
+   "If": [
+    "HasQuest @@Q_CSU_PARTS_RETURN@@",
+    "!has @@Q_CSU_ITEM_ALLOY_LEGS@@"
+   ],
+   "Goto": "new_legs"
+  },
+  "lost_brain": {
+   "Text": "I lost the brain module.",
+   "If": [
+    "HasQuest @@Q_CSU_PARTS_RETURN@@",
+    "!has @@Q_CSU_ITEM_BRAIN_MODULE@@"
+   ],
+   "Goto": "new_brain"
+  },
+  "lost_scanner": {
+   "Text": "I lost the scanner.",
+   "If": [
+    "HasQuest @@Q_CSU_PARTS_RETURN@@",
+    "!has @@Q_CSU_ITEM_TRAC_SCANNER@@"
+   ],
+   "Goto": "new_scanner"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Something sparks on the workbench.{/emote}Don't touch anything!"
+  },
+  "delivery_expected": {
+   "Text": [
+    "Is that for me? Let me see.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_analysis",
+    "lost_legs",
+    "lost_brain",
+    "lost_scanner"
+   ]
+  },
+  "yummies_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_YUMMIES@@}",
+    "Leet Yummies! Brain food. Now, I could use a pair of hands."
+   ],
+   "Replies": [
+    "job_analysis",
+    "job_parts"
+   ]
+  },
+  "jobs": {
+   "Text": "Still here? Good, I have work.",
+   "Replies": [
+    "job_analysis",
+    "job_parts",
+    "lost_analysis"
+   ]
+  },
+  "analysis_given": {
+   "Text": [
+    "{givequest @@Q_CSU_ANALYSIS@@}",
+    "Take this analysis to High Commander Brock at the outpost. He'll know what it means. I don't."
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_CSU_PARTS_SHADE@@}",
+    "A robot, of course! I need legs from a Mutilated Shade, a brain from a Mutilated Claw and a scanner from a Mutilated Eye.",
+    "{delay 2}Start with the Shade. They wander all over Tir County."
+   ]
+  },
+  "parts_busy": {
+   "Text": "Legs, brain, scanner. Shade, Claw, Eye. In that order!",
+   "Replies": [
+    "lost_analysis"
+   ]
+  },
+  "parts_taken": {
+   "Text": [
+    "{completequest @@Q_CSU_PARTS_RETURN@@}",
+    "All three! Here, my notum hood. It keeps the thoughts in."
+   ]
+  },
+  "all_done": {
+   "Text": "Busy, busy. Come back when I've invented something.",
+   "Replies": [
+    "lost_analysis"
+   ]
+  },
+  "refused": {
+   "Text": "I need the legs, the brain module and the scanner, all three at once."
+  },
+  "new_analysis": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_SUBSTANCE_ANALYSIS@@ 1}",
+    "{emote}Bobic prints another copy.{/emote}Brock, at the outpost. Don't read it, you won't understand it either."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "new_legs": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_ALLOY_LEGS@@ 1}",
+    "{emote}Bobic rummages under the bench.{/emote}I salvaged a spare pair from the last Shade. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "new_brain": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_BRAIN_MODULE@@ 1}",
+    "A brain module? I have one in a jar somewhere. Ah. Here."
+   ],
+   "Fail": "no_room"
+  },
+  "new_scanner": {
+   "Text": [
+    "{spawn @@Q_CSU_ITEM_TRAC_SCANNER@@ 1}",
+    "Scanners I have. It's the legs that are hard to find. Here."
+   ],
+   "Fail": "no_room"
+  }
+ },
+ "Trades": {
+  "yummies": {
+   "If": [
+    "HasQuest @@Q_CSU_YUMMIES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_LEET_YUMMIES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "yummies_taken"
+  },
+  "parts": {
+   "If": [
+    "HasQuest @@Q_CSU_PARTS_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_CSU_ITEM_ALLOY_LEGS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CSU_ITEM_BRAIN_MODULE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_CSU_ITEM_TRAC_SCANNER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "parts_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

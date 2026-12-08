@@ -1,0 +1,25 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_IceGolem_TalkingDeity",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Do": [
+    {
+     "Wait": 20000
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IGU_NPC_VANYA_TALK@@"
+  },
+  {
+   "Hash": "@@Q_IGR_NPC_CAMA_TALK@@"
+  }
+ ]
+}

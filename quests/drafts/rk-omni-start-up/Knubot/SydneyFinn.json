@@ -1,0 +1,255 @@
+{
+ "Npcs": [
+  "@@Q_OSU_NPC_SYDNEY_FINN@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_OSU_THERMOS@@"
+   ],
+   "Say": "thermos"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_OSU_RECIPE@@,@@Q_OSU_BURGER@@,@@Q_OSU_TRANSCEIVER@@,@@Q_OSU_WHISKEY@@,@@Q_OSU_GLOVES@@,@@Q_OSU_ORDER@@,@@Q_OSU_HIDES@@,@@Q_OSU_ANALYZER@@"
+   ],
+   "Say": "underway"
+  },
+  {
+   "If": [
+    "quest @@Q_OSU_THERMOS@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_OSU_RECIPE@@ done"
+   ],
+   "Say": "underway"
+  },
+  {
+   "If": [
+    "!quest @@Q_OSU_RECIPE@@ none",
+    "!quest @@Q_OSU_RECIPE@@ done",
+    "!HasQuest @@Q_OSU_RECIPE@@",
+    "has @@Q_OSU_ITEM_RECIPE@@"
+   ],
+   "Say": "old_copy"
+  },
+  {
+   "If": [
+    "quest @@Q_OSU_RECIPE@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 31
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "If": [
+    "!quest @@Q_OSU_RECIPE@@ none",
+    "!quest @@Q_OSU_RECIPE@@ done",
+    "!HasQuest @@Q_OSU_RECIPE@@",
+    "!has @@Q_OSU_ITEM_RECIPE@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 31
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    }
+   ],
+   "Say": "outgrown"
+  },
+  {
+   "Say": "not_omni"
+  }
+ ],
+ "Replies": {
+  "what_job": {
+   "Text": "Work? What kind of work?",
+   "Goto": "job"
+  },
+  "accept": {
+   "Text": "I'll take the recipe.",
+   "If": [
+    "quest @@Q_OSU_RECIPE@@ none"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 31
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "recipe_given"
+  },
+  "decline": {
+   "Text": "Not right now.",
+   "Goto": "later"
+  },
+  "lost_recipe": {
+   "Text": "I lost the recipe.",
+   "If": [
+    "HasQuest @@Q_OSU_RECIPE@@",
+    "!has @@Q_OSU_ITEM_RECIPE@@"
+   ],
+   "Goto": "new_recipe"
+  },
+  "accept_retry": {
+   "Text": "I'll take the recipe.",
+   "If": [
+    "!quest @@Q_OSU_RECIPE@@ none",
+    "!quest @@Q_OSU_RECIPE@@ done",
+    "!HasQuest @@Q_OSU_RECIPE@@",
+    "!has @@Q_OSU_ITEM_RECIPE@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 31
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "recipe_given"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Sydney looks up from a datapad.{/emote}",
+    "{delay 1}New employee? Good. The Corporation runs on small favours, and I have one for you."
+   ],
+   "Replies": [
+    "what_job",
+    "decline"
+   ]
+  },
+  "job": {
+   "Text": [
+    "The OT Bronto Chef down the road has been begging for my sausage recipe.",
+    "{delay 2}Take it to him. He will have errands of his own, they all do. Do them well and it will be noticed."
+   ],
+   "Replies": [
+    "accept",
+    "accept_retry",
+    "decline"
+   ]
+  },
+  "recipe_given": {
+   "Text": [
+    "{givequest @@Q_OSU_RECIPE@@}",
+    "Here. The Chef is east of here, by the road. Don't let anyone copy it."
+   ]
+  },
+  "later": {
+   "Text": "The Corporation remembers who helps it, citizen."
+  },
+  "underway": {
+   "Text": "Still running errands? Good. Finish them; I'll be here.",
+   "Replies": [
+    "lost_recipe"
+   ]
+  },
+  "thermos": {
+   "Text": [
+    "{emote}Sydney eyes the bag you carry.{/emote}",
+    "Is that my thermos? Let me have it.",
+    "{opentrade}"
+   ]
+  },
+  "thermos_taken": {
+   "Text": [
+    "{completequest @@Q_OSU_THERMOS@@}",
+    "My thermos! I left it at Baboons weeks ago.",
+    "{delay 2}You have done more than I asked. Take this, and welcome to Omni-Tek."
+   ]
+  },
+  "refused": {
+   "Text": "That's not my thermos."
+  },
+  "all_done": {
+   "Text": "Keep up the good work, employee."
+  },
+  "outgrown": {
+   "Text": "You are past running errands for me, I think."
+  },
+  "not_omni": {
+   "Text": "{emote}Sydney looks you over and goes back to the datapad.{/emote}I only have work for loyal employees."
+  },
+  "old_copy": {
+   "Text": "You dropped the job but kept my recipe? Throw that copy away and come back. I don't hand out two."
+  },
+  "new_recipe": {
+   "Text": [
+    "{spawn @@Q_OSU_ITEM_RECIPE@@ 1}",
+    "{emote}Sydney sighs and copies the recipe out again.{/emote}Here. Try not to lose this one."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  }
+ },
+ "Trades": {
+  "thermos": {
+   "If": [
+    "HasQuest @@Q_OSU_THERMOS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OSU_ITEM_THERMOS@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "thermos_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

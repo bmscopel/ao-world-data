@@ -1,0 +1,67 @@
+{
+ "@@Q_NSU_R_LOCK_PICK@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 95577,
+      "Name": "Lock Pick",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_NSU_R_BURGER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258676,
+      "Name": "Bronto Burger",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_NSU_R_TORCH@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 31837,
+      "Name": "Floating Torch",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_NSU_R_MICROPHONE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 156764,
+      "Name": "Microphone",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_NSU_R_DOLL@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 156599,
+      "Name": "A Leet Doll",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

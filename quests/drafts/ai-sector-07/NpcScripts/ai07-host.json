@@ -1,0 +1,154 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-host",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_NPC_BEACON@@",
+      "Offset": [
+       -14,
+       0,
+       12
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_NPC_GENE_BANK@@",
+      "Offset": [
+       14,
+       0,
+       12
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_NPC_CORE_SLOT@@",
+      "Offset": [
+       0,
+       0,
+       -14
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "East end. Here it comes."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_CONTROL_LEECH@@",
+      "Offset": [
+       0,
+       0,
+       16
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 2,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "Middle chamber. Mind the guards."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_MAID@@",
+      "Offset": [
+       -16,
+       0,
+       0
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 3,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "West end. Sit when it lights up."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_DRONE_TOWER@@",
+      "Offset": [
+       16,
+       0,
+       0
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 4,
+   "Once": true,
+   "Do": [
+    {
+     "Say": "Prison block. There he is."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_NPC_RUFUS@@",
+      "Offset": [
+       0,
+       0,
+       10
+      ],
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_PRISON_GUARD@@",
+      "Offset": [
+       0,
+       0,
+       10
+      ],
+      "Count": 2,
+      "Radius": 4,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_NPC_SALVAGE@@"
+  }
+ ]
+}

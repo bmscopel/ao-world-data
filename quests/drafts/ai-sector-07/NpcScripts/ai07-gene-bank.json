@@ -1,0 +1,27 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai07-gene-bank",
+ "Handlers": [
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_AI07_MOB_LARVA@@",
+      "Count": 2,
+      "Radius": 3,
+      "LifetimeSeconds": 600,
+      "DespawnWithOwner": true,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI07_NPC_GENE_BANK@@"
+  }
+ ]
+}

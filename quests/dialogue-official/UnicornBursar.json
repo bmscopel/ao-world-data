@@ -1,0 +1,50 @@
+{
+ "Npc": "Unicorn Bursar",
+ "Nodes": {
+  "n0": "Aye?"
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 3
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-222909",
+   "Time": "2026-12-08 01:37:32.083",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Aye?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I found these Kyr'Ozch items that I thought you might find interesting. || 2) Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:44:09.357",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Aye?"
+    },
+    {
+     "Kind": 3,
+     "Text": "1) I found these Kyr'Ozch items that I thought you might find interesting. || 2) Goodbye"
+    }
+   ]
+  },
+  {
+   "Recording": "20261207-224232",
+   "Time": "2026-12-08 01:45:18.908",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Aye?"
+    }
+   ]
+  }
+ ]
+}

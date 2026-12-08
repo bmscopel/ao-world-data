@@ -1,0 +1,283 @@
+{
+ "Npc": "Garboil Chi Shere",
+ "Nodes": {
+  "n0": "{name}, I am Garboil Chi Shere and in charge around here.\n{emote}The Garboil seems to be referring to the settlement around you.{/emote}\nI was told by Prophet Nar Shere that you have proven to be a worthy ally?",
+  "n1": "Flattery will get you nowhere.\n\\nBut is expected from someone with such low rank.\n\\nI am not sure why Prophet Nar Shere, hallowed be his name, even bothered with you.\n\\nAnd why Shere, almighty and divine, chose to give His consent is completely beyond me.\n\\nI will, of course, follow the directives laid upon me.\n\\nBut first I must see the letter sealed by Shere's insignia.\nYes, I can still feel the presence of Shere in this insignia.\n\\nVery well.\n\\nYou are to accept a mission, ordered by Shere himself.\n\\nServe us well and I might reward you.\n\\nFail us and you will wish you never met me.\n\\nIs that understood?",
+  "n2": "{emote}The Garboil seems pleased.{/emote}\n\\nWe need the location of certain followers of Enel, to prepare for our invasion.\n\\nYou are to find them and let the tracking device register their position.",
+  "n3": "You have returned...\n{emote}The Garboil looks busy.{/emote}\nWhat do you want?",
+  "n4": "You have?\n\\nWell, where is the tracking device?\n{emote}As the Garboil takes the device in his hands, something inside it starts glowing. It increases in intensity, forcing you to shut your eyes.{/emote}\nShere...\n\\nShow me the corrupted...\n\\nShow me who dare stand in the way of your Divine will!",
+  "n5": "{emote}You can barely make out Garboil Chi Sheres shapes, even though he is standing right in front of you. But you realize he must be staring straight into the blinding light.{/emote}\nYes...\n\\nI will follow your instructions, Yuan Chi...\n\\n\n{emote}The light gradually fades and finally dies away.{/emote}\n\\nThe data you collected indicates that a full scale attack may be initiated.\n\\nYou have done well, {name}.\n\\nBy your aid we have the element of surprise on our side against the cursed followers of Enel.\n\\nAnd to reward your dedication to the Divine...\n{emote}The Garboil holds a glowing insignia in his hand.{/emote}\nGranted to you by Shere, this ancient device will upon use tap into the Divine flow of energy and immediately take you to this place.\n\\nUse it with care, {name}.",
+  "n6": "You may ask, but I can not tell you.\n\\nThe answer can be found with someone standing closer to Shere, hallowed be his name.",
+  "n7": "{emote}The Garboil widens his eyes, as he realises what you just said.{/emote}\nWhy...\nyou...\nlittle..."
+ },
+ "Edges": {
+  "n0": {
+   "I am just following orders, revered Garboil.": "n1"
+  },
+  "n1": {
+   "Of course, revered Garboil.": "n2"
+  },
+  "n3": {
+   "I have completed my assignment, revered Garboil.": "n4",
+   "Did I give you permission to speak?": "n7"
+  },
+  "n4": {
+   "Goodbye": "n5"
+  },
+  "n5": {
+   "I apologize for my curiosity, revered Garboil, but may I ask who you were speaking to earlier?": "n6"
+  }
+ },
+ "Starts": {
+  "n0": 1,
+  "n3": 2
+ },
+ "Conversations": [
+  {
+   "Npc": "Garboil Chi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9417260,
+   "Playfield": "Garden_of_unredeemed Elysium",
+   "Started": 1796174472065,
+   "LastLine": 1796174519874,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "{name}, I am Garboil Chi Shere and in charge around here.\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Garboil seems to be referring to the settlement around you."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nI was told by Prophet Nar Shere that you have proven to be a worthy ally?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I am just following orders, revered Garboil."
+    },
+    {
+     "Kind": 0,
+     "Text": "Flattery will get you nowhere.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut is expected from someone with such low rank.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am not sure why Prophet Nar Shere, hallowed be his name, even bothered with you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd why Shere, almighty and divine, chose to give His consent is completely beyond me.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI will, of course, follow the directives laid upon me.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBut first I must see the letter sealed by Shere's insignia.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Yes, I can still feel the presence of Shere in this insignia.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nVery well.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou are to accept a mission, ordered by Shere himself.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nServe us well and I might reward you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nFail us and you will wish you never met me.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIs that understood?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Of course, revered Garboil."
+    },
+    {
+     "Kind": 1,
+     "Text": "The Garboil seems pleased."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nWe need the location of certain followers of Enel, to prepare for our invasion.\n\n\n\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou are to find them and let the tracking device register their position."
+    }
+   ]
+  },
+  {
+   "Npc": "Garboil Chi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9507424,
+   "Playfield": "Garden_of_unredeemed Elysium",
+   "Started": 1796220338667,
+   "LastLine": 1796220443153,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "You have returned...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Garboil looks busy."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhat do you want?"
+    },
+    {
+     "Kind": 2,
+     "Text": "I have completed my assignment, revered Garboil."
+    },
+    {
+     "Kind": 0,
+     "Text": "You have?\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nWell, where is the tracking device?\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "\nAs the Garboil takes the device in his hands, something inside it starts glowing. It increases in intensity, forcing you to shut your eyes."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nShere...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShow me the corrupted...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nShow me who dare stand in the way of your Divine will!\n"
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    },
+    {
+     "Kind": 1,
+     "Text": "You can barely make out Garboil Chi Sheres shapes, even though he is standing right in front of you. But you realize he must be staring straight into the blinding light."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nYes...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI will follow your instructions, Yuan Chi...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The light gradually fades and finally dies away."
+    },
+    {
+     "Kind": 0,
+     "Text": "\n\\nThe data you collected indicates that a full scale attack may be initiated.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nYou have done well, {name}.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy your aid we have the element of surprise on our side against the cursed followers of Enel.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAnd to reward your dedication to the Divine...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Garboil holds a glowing insignia in his hand."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nGranted to you by Shere, this ancient device will upon use tap into the Divine flow of energy and immediately take you to this place.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nUse it with care, {name}."
+    },
+    {
+     "Kind": 2,
+     "Text": "I apologize for my curiosity, revered Garboil, but may I ask who you were speaking to earlier?"
+    },
+    {
+     "Kind": 0,
+     "Text": "You may ask, but I can not tell you.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe answer can be found with someone standing closer to Shere, hallowed be his name."
+    }
+   ]
+  },
+  {
+   "Npc": "Garboil Chi Shere",
+   "NpcType": 50000,
+   "NpcInstance": 9507424,
+   "Playfield": "Garden_of_unredeemed Elysium",
+   "Started": 1796220979459,
+   "LastLine": 1796220994263,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "You have returned...\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Garboil looks busy."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhat do you want?"
+    },
+    {
+     "Kind": 2,
+     "Text": "Did I give you permission to speak?"
+    },
+    {
+     "Kind": 1,
+     "Text": "The Garboil widens his eyes, as he realises what you just said."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nWhy...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "you...\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "little..."
+    }
+   ]
+  }
+ ]
+}

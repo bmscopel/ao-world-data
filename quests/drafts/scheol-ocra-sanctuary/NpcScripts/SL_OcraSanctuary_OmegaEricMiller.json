@@ -1,0 +1,80 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_OcraSanctuary_OmegaEricMiller",
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": 20000,
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Eq": 0,
+      "Goto": "calm"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_OSA_MOB_MILLER_ADD@@",
+      "Count": 2,
+      "Radius": 6,
+      "LevelPercent": 90
+     }
+    },
+    {
+     "Label": "calm"
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "Say": "Roch... take back what is yours..."
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_OSA_NPC_UNREDEEMED_ROCH@@",
+      "Offset": [
+       0,
+       0,
+       5
+      ],
+      "LifetimeSeconds": 900,
+      "DespawnWithOwner": false,
+      "JoinFight": false
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_OSA_MOB_OMEGA_MILLER@@"
+  }
+ ]
+}

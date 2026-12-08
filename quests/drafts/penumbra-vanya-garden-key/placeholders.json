@@ -1,0 +1,122 @@
+{
+ "@@Q_VGK_TAG_01@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_02@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_03@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_04@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_05@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_06@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_07@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_08@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_09@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_TAG_10@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_SCAN_1@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_SCAN_2@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_SCAN_3@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_SCAN_4@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_SCAN_5@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_RETURN@@": {
+  "kind": "quest",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_R_KEY@@": {
+  "kind": "reward",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_NPC_YUTT_PI_VAN@@": {
+  "kind": "npc",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_SAVVY_SPINETOOTH@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_ALGOR_EREMITE@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_DEMON_OF_WATER@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_SON_LEN@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_CORPSE_SUCKER@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_WANDERING_CHEMIST@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_FROSTY_RAFTER@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_OR_MADA@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_HIISI_WARRIOR@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_MOB_LEN_WE@@": {
+  "kind": "mob",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_ITEM_SCANNER@@": {
+  "kind": "item",
+  "quest": "penumbra-vanya-garden-key"
+ },
+ "@@Q_VGK_ITEM_SCAN_DONE@@": {
+  "kind": "item",
+  "quest": "penumbra-vanya-garden-key"
+ }
+}

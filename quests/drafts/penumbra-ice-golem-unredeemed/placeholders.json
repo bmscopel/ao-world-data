@@ -1,0 +1,150 @@
+{
+ "@@Q_IGU_PAGE@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_PRIEST@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_DEITY_BOOK@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_HEART@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_LIFELESS@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_GOLEM@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ERGO@@": {
+  "kind": "quest",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_R_BOOK@@": {
+  "kind": "reward",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_R_LIFELESS@@": {
+  "kind": "reward",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_R_PATTERN@@": {
+  "kind": "reward",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_NPC_IXI_LUM_VAN@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_NPC_URGA_VAN@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_NPC_VANYA_TALK@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_CAMA_HEART@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_CAMA_LIFELESS@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_INSTR_GULU@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_CAMA_BLUEPRINT@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_YOMI_PAGE@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_BOOK@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_GOLEM_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_MOLAR@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_MOB_GOLEM@@": {
+  "kind": "mob",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_MOB_ALYSSA@@": {
+  "kind": "mob",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_NPC_ERGO@@": {
+  "kind": "npc",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_TP_VANYA_ROOM@@": {
+  "kind": "other",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_POS_VANYA_ROOM@@": {
+  "kind": "other",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_RIMY_ARTILLERY@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_SANGUINE_ARTILLERY@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_RIMY_CONTROL@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_SANGUINE_CONTROL@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_RIMY_EXTERMINATION@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_SANGUINE_EXTERMINATION@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_RIMY_INFANTRY@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_SANGUINE_INFANTRY@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_RIMY_SUPPORT@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ },
+ "@@Q_IGU_ITEM_SANGUINE_SUPPORT@@": {
+  "kind": "item",
+  "quest": "penumbra-ice-golem-unredeemed"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "@@Q_SER_R_HELMET@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304444,
+      "HighId": 304445,
+      "Name": "Serpentine Sneaking Helmet",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SER_R_SLEEVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304452,
+      "HighId": 304453,
+      "Name": "Serpentine Sneaking Sleeves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SER_R_BOOTS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304456,
+      "HighId": 304457,
+      "Name": "Serpentine Sneaking Boots",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SER_R_LEGWEAR@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304446,
+      "HighId": 304447,
+      "Name": "Serpentine Sneaking Legwear",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SER_R_SUIT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304450,
+      "HighId": 304451,
+      "Name": "Serpentine Sneaking Suit",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SER_R_GLOVES@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304454,
+      "HighId": 304455,
+      "Name": "Serpentine Sneaking Gloves",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_SER_R_SHOULDER@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 304448,
+      "HighId": 304449,
+      "Name": "Serpentine Sneaking Shoulderplate",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

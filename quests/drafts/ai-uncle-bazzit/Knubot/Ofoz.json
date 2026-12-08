@@ -1,0 +1,170 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_OFOZ@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_OFOZ@@"
+   ],
+   "Say": "card_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_OT_RETURN@@"
+   ],
+   "Say": "logs_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_OT_HACK@@"
+   ],
+   "Say": "hack_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_UBZ_OFOZ@@ done",
+    "!quest @@Q_UBZ_OT_RETURN@@ done"
+   ],
+   "Say": "pending"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "decline": {
+   "Text": "Never mind.",
+   "Goto": "later"
+  },
+  "ot_retry": {
+   "Text": "I need another go at that mission.",
+   "If": [
+    "quest @@Q_UBZ_OFOZ@@ done",
+    "!HasAnyQuest @@Q_UBZ_OT_HACK@@,@@Q_UBZ_OT_RETURN@@",
+    "!quest @@Q_UBZ_OT_RETURN@@ done",
+    "!quest @@Q_UBZ_OT_HACK@@ none",
+    "!has @@Q_UBZ_ITEM_OT_NODE_LOGS@@"
+   ],
+   "Goto": "ot_again"
+  },
+  "ot_resume": {
+   "Text": "I have it here.",
+   "If": [
+    "quest @@Q_UBZ_OFOZ@@ done",
+    "!HasAnyQuest @@Q_UBZ_OT_HACK@@,@@Q_UBZ_OT_RETURN@@",
+    "!quest @@Q_UBZ_OT_RETURN@@ done",
+    "!quest @@Q_UBZ_OT_HACK@@ none",
+    "has @@Q_UBZ_ITEM_OT_NODE_LOGS@@"
+   ],
+   "Goto": "ot_return_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}Ofoz doesn't look up from his screen.{/emote}Members only."
+  },
+  "later": {
+   "Text": "Members only."
+  },
+  "card_expected": {
+   "Text": [
+    "Card. And whatever Bazzit sent you with.",
+    "{opentrade}"
+   ]
+  },
+  "card_seen": {
+   "Text": [
+    "{completequest @@Q_UBZ_OFOZ@@}",
+    "{givequest @@Q_UBZ_OT_HACK@@}",
+    "{emote}Ofoz hands both back.{/emote}Omni-Tek has a node with the research logs. My remote tool will reach it; drop it on the node pole."
+   ],
+   "Fail": "unavailable"
+  },
+  "hack_busy": {
+   "Text": "The Omni-Tek node pole. Drop the tool on it."
+  },
+  "logs_expected": {
+   "Text": [
+    "The logs.",
+    "{opentrade}"
+   ]
+  },
+  "logs_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_OT_NODE_LOGS@@ 1}",
+    "{completequest @@Q_UBZ_OT_RETURN@@}",
+    "{givequest @@Q_UBZ_SIROCCO@@}",
+    "No name for the researcher. Just shuttles taking people to secret military bases, and a word: Unicorns.",
+    "{delay 2}Nobody hacks a Unicorn node and lives. Nobody but Sirocco, in Old Athen. Tell him I sent you."
+   ],
+   "Fail": "take_failed"
+  },
+  "pending": {
+   "Text": "The Omni-Tek node?",
+   "Replies": [
+    "ot_retry",
+    "ot_resume",
+    "decline"
+   ]
+  },
+  "ot_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_OT_HACK@@}",
+    "Again, then. Quietly."
+   ],
+   "Fail": "unavailable"
+  },
+  "ot_return_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_OT_RETURN@@}",
+    "Give them here."
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ },
+ "Trades": {
+  "card": {
+   "If": [
+    "HasQuest @@Q_UBZ_OFOZ@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_HACKER_CLUB_CARD@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_UBZ_ITEM_ANALYZER@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "card_seen"
+  },
+  "logs": {
+   "If": [
+    "HasQuest @@Q_UBZ_OT_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_OT_NODE_LOGS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "logs_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

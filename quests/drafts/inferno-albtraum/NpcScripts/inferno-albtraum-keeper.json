@@ -1,0 +1,39 @@
+{
+ "Id": "inferno-albtraum-keeper",
+ "Handlers": [
+  {
+   "On": "Timer",
+   "EveryMs": [
+    20000,
+    30000
+   ],
+   "Do": [
+    {
+     "If": {
+      "HasTarget": false,
+      "Goto": "idle"
+     }
+    },
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_ALB_MOB_SOUL_STEALER@@",
+      "Count": 2,
+      "Radius": 6,
+      "Level": 205,
+      "LifetimeSeconds": 300,
+      "DespawnWithOwner": true,
+      "JoinFight": true
+     }
+    },
+    {
+     "Label": "idle"
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_ALB_MOB_KEEPER@@"
+  }
+ ]
+}

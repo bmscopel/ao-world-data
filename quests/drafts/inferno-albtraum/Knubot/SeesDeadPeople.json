@@ -1,0 +1,316 @@
+{
+ "Npcs": [
+  "@@Q_ALB_NPC_SEES_DEAD@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 199
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 221
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_ticket": {
+   "Text": "Open Albtraum for my team.",
+   "If": [
+    "!HasQuest @@Q_ALB_RUN@@"
+   ],
+   "Goto": "ticket"
+  },
+  "ask_proof": {
+   "Text": "What must we do in there?",
+   "If": [
+    "quest @@Q_ALB_PARTS@@ none"
+   ],
+   "Goto": "proof_info"
+  },
+  "retry_proof": {
+   "Text": "I lost the trail of your proof. Tell me again.",
+   "If": [
+    "!HasQuest @@Q_ALB_PARTS@@",
+    "!quest @@Q_ALB_PARTS@@ done",
+    "!quest @@Q_ALB_PARTS@@ none"
+   ],
+   "Goto": "proof_info"
+  },
+  "accept_proof": {
+   "Text": "We will bring them.",
+   "If": [
+    "!HasQuest @@Q_ALB_PARTS@@",
+    "!quest @@Q_ALB_PARTS@@ done"
+   ],
+   "Goto": "proof_given"
+  },
+  "trade": {
+   "Text": "I have something for you.",
+   "If": [
+    "HasAnyQuest @@Q_ALB_PARTS@@,@@Q_ALB_BOMB@@"
+   ],
+   "Goto": "trade"
+  },
+  "necklace": {
+   "Text": "I made a Necklace of Phobia.",
+   "If": [
+    "has @@Q_ALB_ITEM_NECKLACE@@"
+   ],
+   "Goto": "trade"
+  },
+  "bomb_how": {
+   "Text": "How do we face the Keeper?",
+   "If": [
+    "quest @@Q_ALB_PARTS@@ done"
+   ],
+   "Goto": "bomb_info"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_spinal": {
+   "Text": "I lost the Eremite's spinal section.",
+   "If": [
+    "HasQuest @@Q_ALB_PARTS@@",
+    "quest @@Q_ALB_EREMITES@@ done",
+    "!has @@Q_ALB_ITEM_SPINAL@@"
+   ],
+   "Goto": "again_spinal"
+  },
+  "lost_residue": {
+   "Text": "I lost the crystallized residue.",
+   "If": [
+    "HasQuest @@Q_ALB_PARTS@@",
+    "quest @@Q_ALB_SOULS@@ done",
+    "!has @@Q_ALB_ITEM_RESIDUE@@"
+   ],
+   "Goto": "again_residue"
+  },
+  "lost_tooth": {
+   "Text": "I lost the dark tooth.",
+   "If": [
+    "HasQuest @@Q_ALB_PARTS@@",
+    "quest @@Q_ALB_WINGS@@ done",
+    "!has @@Q_ALB_ITEM_TOOTH@@"
+   ],
+   "Goto": "again_tooth"
+  },
+  "lost_strands": {
+   "Text": "I lost the muscle strands.",
+   "If": [
+    "HasQuest @@Q_ALB_PARTS@@",
+    "quest @@Q_ALB_HORRORS@@ done",
+    "!has @@Q_ALB_ITEM_STRANDS@@"
+   ],
+   "Goto": "again_strands"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto does not look at you. It looks just past you.{/emote}",
+    "{delay 1}They are many, behind that door. Albtraum keeps them. Have you come to look?"
+   ],
+   "Replies": [
+    "ask_ticket",
+    "ask_proof",
+    "retry_proof",
+    "accept_proof",
+    "bomb_how",
+    "trade",
+    "necklace",
+    "lost_spinal",
+    "lost_residue",
+    "lost_tooth",
+    "lost_strands",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "Albtraum is not for you yet. Come back when you have seen more."
+  },
+  "ticket": {
+   "Text": [
+    "{givequest @@Q_ALB_RUN@@}",
+    "Then take this. Copy it for every one of you, and go in together.",
+    "{delay 2}Speak to the one who waits inside only when all of you stand there. After that the door lets no one in."
+   ],
+   "Fail": "ticket_failed"
+  },
+  "ticket_failed": {
+   "Text": "The door does not answer now. Try again in a moment."
+  },
+  "proof_info": {
+   "Text": [
+    "Shadow Eremites, Soul Stealers, Shadowy Wings, Voracious Horrors. Four, twelve, fifteen and twenty.",
+    "{delay 2}Bring me a piece of each kind. Then the one inside will call the Keeper for you."
+   ],
+   "Replies": [
+    "accept_proof",
+    "decline"
+   ]
+  },
+  "proof_given": {
+   "Text": [
+    "{givequest @@Q_ALB_EREMITES@@}",
+    "{givequest @@Q_ALB_SOULS@@}",
+    "{givequest @@Q_ALB_WINGS@@}",
+    "{givequest @@Q_ALB_HORRORS@@}",
+    "{givequest @@Q_ALB_PARTS@@}",
+    "Go. It does not matter how many times you go in."
+   ]
+  },
+  "bomb_info": {
+   "Text": [
+    "Talk to the one inside, and he will call the Keeper. It brings Soul Stealers with it.",
+    "{delay 2}One Whose Courage Fails His Heart knows what clears them. Ask him. Bring me what he names and I will make it."
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "parts_taken": {
+   "Text": [
+    "{take @@Q_ALB_ITEM_SPINAL@@ 1}",
+    "{take @@Q_ALB_ITEM_RESIDUE@@ 1}",
+    "{take @@Q_ALB_ITEM_TOOTH@@ 1}",
+    "{take @@Q_ALB_ITEM_STRANDS@@ 1}",
+    "{completequest @@Q_ALB_PARTS@@}",
+    "{emote}The Yutto turns each piece over and lays them in a row.{/emote}",
+    "{delay 2}So you have seen them. Now go to One Whose Courage Fails His Heart."
+   ],
+   "Fail": "take_failed"
+  },
+  "bomb_made": {
+   "Text": [
+    "{take @@Q_ALB_ITEM_CASING@@ 1}",
+    "{take @@Q_ALB_ITEM_FUEL@@ 1}",
+    "{take @@Q_ALB_ITEM_DETONATOR@@ 1}",
+    "{completequest @@Q_ALB_BOMB@@}",
+    "{emote}The Yutto fits the pieces together with great care.{/emote}",
+    "{delay 2}A Novictum Bomb. Do not open it and do not work on it, or it goes off in your hands.",
+    "{delay 2}Save it for the Soul Stealers that come to the Keeper's call. It reaches only a few at a time."
+   ],
+   "Fail": "take_failed"
+  },
+  "wenwen_given": {
+   "Text": [
+    "{givequest @@Q_ALB_WENWEN@@}",
+    "{take @@Q_ALB_ITEM_NECKLACE@@ 1}",
+    "{completequest @@Q_ALB_WENWEN@@}",
+    "{emote}The Yutto holds the necklace up to the light and smiles.{/emote}",
+    "{delay 2}The Keeper's fear, on a string. Take this in return."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Not now. Keep them for a moment."
+  },
+  "again_spinal": {
+   "Text": [
+    "{givequest @@Q_ALB_EREMITES@@}",
+    "Then find another Shadow Eremite. Four of them, as before."
+   ]
+  },
+  "again_residue": {
+   "Text": [
+    "{givequest @@Q_ALB_SOULS@@}",
+    "Then the Soul Stealers again. Twelve of them."
+   ]
+  },
+  "again_tooth": {
+   "Text": [
+    "{givequest @@Q_ALB_WINGS@@}",
+    "Then the Shadowy Wings again. Fifteen of them."
+   ]
+  },
+  "again_strands": {
+   "Text": [
+    "{givequest @@Q_ALB_HORRORS@@}",
+    "Then the Voracious Horrors again. Twenty of them."
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "later": {
+   "Text": "They are not going anywhere."
+  }
+ },
+ "Trades": {
+  "parts": {
+   "If": [
+    "HasQuest @@Q_ALB_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ALB_ITEM_SPINAL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ALB_ITEM_RESIDUE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ALB_ITEM_TOOTH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ALB_ITEM_STRANDS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "parts_taken"
+  },
+  "bomb": {
+   "If": [
+    "HasQuest @@Q_ALB_BOMB@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ALB_ITEM_CASING@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ALB_ITEM_FUEL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_ALB_ITEM_DETONATOR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "bomb_made"
+  },
+  "necklace": {
+   "Items": [
+    {
+     "Hash": "@@Q_ALB_ITEM_NECKLACE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "wenwen_given"
+  }
+ },
+ "TradeRefused": "refused"
+}

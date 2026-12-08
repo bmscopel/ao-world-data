@@ -1,0 +1,44 @@
+{
+ "Npcs": [
+  "@@Q_GAU_NPC_PRESENCE@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "when": {
+   "Text": "When will you take form again?",
+   "Goto": "when"
+  },
+  "where": {
+   "Text": "Where do I find you?",
+   "Goto": "where"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}A cold light gathers into the shape of a man, then thins again.{/emote}",
+    "{delay 1}I am only an echo. My body sleeps until the Gauntlet calls it."
+   ],
+   "Replies": [
+    "when",
+    "where"
+   ]
+  },
+  "when": {
+   "Text": [
+    "Not every day. Once in the turning of most of a day, the Gauntlet calls me, and I hold a breath before I can be fought.",
+    "{delay 2}Listen near the bridge. I am never quiet when I come."
+   ],
+   "Replies": [
+    "where"
+   ]
+  },
+  "where": {
+   "Text": "Past the bridge, beyond the Zodiac Scourge and its two guards. Take the blue warp there. When I fall, another warp opens, but only for a short while."
+  }
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "Npcs": [
+  "@@Q_OMBA_NPC_STEVENSON@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Say": "not_omni"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Profession",
+     "Operator": "Unequal",
+     "Value": 10
+    }
+   ],
+   "Say": "not_doctor"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 190
+    }
+   ],
+   "Say": "too_young"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "hook_up": {
+   "Text": "Can you hook me up with some equipment, Doctor?",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "explain"
+  },
+  "trade_now": {
+   "Text": "I have armour and a disc for you.",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Goto": "trade"
+  },
+  "leave": {
+   "Text": "Maybe later.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "not_omni": {
+   "Text": "{emote}The doctor keeps one hand near the alarm.{/emote}This is an Omni-Tek medical station. You are not a patient."
+  },
+  "not_doctor": {
+   "Text": "My work is for Omni-Med doctors. If you are hurt, see a medic."
+  },
+  "too_young": {
+   "Text": "You are not ready for this kit yet, doctor. Come back with more experience."
+  },
+  "hello": {
+   "Text": [
+    "{emote}Dr. Stevenson looks up from a dismantled helmet.{/emote}",
+    "A colleague. What can I do for you?"
+   ],
+   "Replies": [
+    "hook_up",
+    "trade_now",
+    "leave"
+   ]
+  },
+  "explain": {
+   "Text": [
+    "Armed Forces armour is built for soldiers, not for us. I can rework it.",
+    "{delay 2}Bring me one Omni-Armed Forces piece and the instruction disc that goes with it, together. I'll give you an Omni-Med piece for each pair."
+   ],
+   "Replies": [
+    "trade_now",
+    "leave"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "One piece and its disc, please.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That's not a matching pair. One Armed Forces piece and the right disc, nothing else."
+  },
+  "later": {
+   "Text": "I'll be here. Somebody always gets shot."
+  },
+  "made_helmet": {
+   "Text": [
+    "{take @@Q_OMBA_ITEM_AF_HELMET@@ 1}",
+    "{take @@Q_OMBA_ITEM_DISC_HELMET@@ 1}",
+    "{givequest @@Q_OMBA_HELMET@@}",
+    "{completequest @@Q_OMBA_HELMET@@}",
+    "{emote}Stevenson works the disc into the armour's lining.{/emote}",
+    "{delay 2}There. Your Omni-Med Battle Helmet. Try not to bleed on it."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_body": {
+   "Text": [
+    "{take @@Q_OMBA_ITEM_AF_BODY@@ 1}",
+    "{take @@Q_OMBA_ITEM_DISC_BODY@@ 1}",
+    "{givequest @@Q_OMBA_BODY@@}",
+    "{completequest @@Q_OMBA_BODY@@}",
+    "{emote}Stevenson works the disc into the armour's lining.{/emote}",
+    "{delay 2}There. Your Omni-Med Battle Body Armor. Try not to bleed on it."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_sleeves": {
+   "Text": [
+    "{take @@Q_OMBA_ITEM_AF_SLEEVES@@ 1}",
+    "{take @@Q_OMBA_ITEM_DISC_SLEEVES@@ 1}",
+    "{givequest @@Q_OMBA_SLEEVES@@}",
+    "{completequest @@Q_OMBA_SLEEVES@@}",
+    "{emote}Stevenson works the disc into the armour's lining.{/emote}",
+    "{delay 2}There. Your Omni-Med Battle Sleeves. Try not to bleed on it."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_gloves": {
+   "Text": [
+    "{take @@Q_OMBA_ITEM_AF_GLOVES@@ 1}",
+    "{take @@Q_OMBA_ITEM_DISC_GLOVES@@ 1}",
+    "{givequest @@Q_OMBA_GLOVES@@}",
+    "{completequest @@Q_OMBA_GLOVES@@}",
+    "{emote}Stevenson works the disc into the armour's lining.{/emote}",
+    "{delay 2}There. Your Omni-Med Battle Gloves. Try not to bleed on it."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_pants": {
+   "Text": [
+    "{take @@Q_OMBA_ITEM_AF_PANTS@@ 1}",
+    "{take @@Q_OMBA_ITEM_DISC_PANTS@@ 1}",
+    "{givequest @@Q_OMBA_PANTS@@}",
+    "{completequest @@Q_OMBA_PANTS@@}",
+    "{emote}Stevenson works the disc into the armour's lining.{/emote}",
+    "{delay 2}There. Your Omni-Med Battle Pants. Try not to bleed on it."
+   ],
+   "Fail": "take_failed"
+  },
+  "made_boots": {
+   "Text": [
+    "{take @@Q_OMBA_ITEM_AF_BOOTS@@ 1}",
+    "{take @@Q_OMBA_ITEM_DISC_BOOTS@@ 1}",
+    "{givequest @@Q_OMBA_BOOTS@@}",
+    "{completequest @@Q_OMBA_BOOTS@@}",
+    "{emote}Stevenson works the disc into the armour's lining.{/emote}",
+    "{delay 2}There. Your Omni-Med Battle Boots. Try not to bleed on it."
+   ],
+   "Fail": "take_failed"
+  },
+  "take_failed": {
+   "Text": "Where did they go? One piece and its disc, both on you, please."
+  }
+ },
+ "Trades": {
+  "helmet": {
+   "If": [
+    "!HasQuest @@Q_OMBA_HELMET@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OMBA_ITEM_AF_HELMET@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_OMBA_ITEM_DISC_HELMET@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_helmet"
+  },
+  "body": {
+   "If": [
+    "!HasQuest @@Q_OMBA_BODY@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OMBA_ITEM_AF_BODY@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_OMBA_ITEM_DISC_BODY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_body"
+  },
+  "sleeves": {
+   "If": [
+    "!HasQuest @@Q_OMBA_SLEEVES@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OMBA_ITEM_AF_SLEEVES@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_OMBA_ITEM_DISC_SLEEVES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_sleeves"
+  },
+  "gloves": {
+   "If": [
+    "!HasQuest @@Q_OMBA_GLOVES@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OMBA_ITEM_AF_GLOVES@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_OMBA_ITEM_DISC_GLOVES@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_gloves"
+  },
+  "pants": {
+   "If": [
+    "!HasQuest @@Q_OMBA_PANTS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OMBA_ITEM_AF_PANTS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_OMBA_ITEM_DISC_PANTS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_pants"
+  },
+  "boots": {
+   "If": [
+    "!HasQuest @@Q_OMBA_BOOTS@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "EqualTo",
+     "Value": 2
+    },
+    {
+     "Stat": "Profession",
+     "Operator": "EqualTo",
+     "Value": 10
+    },
+    {
+     "Operator": "And"
+    },
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 189
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_OMBA_ITEM_AF_BOOTS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_OMBA_ITEM_DISC_BOOTS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "made_boots"
+  }
+ },
+ "TradeRefused": "refused"
+}

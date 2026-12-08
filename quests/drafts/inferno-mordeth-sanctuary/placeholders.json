@@ -1,0 +1,106 @@
+{
+ "@@Q_MSA_KILL_1@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_KUIR_AFAT@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_KILL_2@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_GAL_BELA@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_KILL_3@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_GAL_JHA_HUME@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_KILL_4@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_SUIR_KATAN@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_KILL_5@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_SUIR_AFAT@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_KILL_6@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_SUIR_SHELET@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_ECCL@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_FEED@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_GAWAIN@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@Q_MSA_GALAHAD@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@R_MSA_KEY@@": {
+  "kind": "reward",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@NPC_MSA_GARBOIL@@": {
+  "kind": "npc",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_ECCLESIAST_GAL_GIL@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@NPC_MSA_ARDENT_NAR_MORD@@": {
+  "kind": "npc",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@NPC_MSA_ARDENT_TRANCE@@": {
+  "kind": "npc",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_GAWAIN@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_GAWAIN_ADD@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@MOB_MSA_GALAHAD@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@ITEM_MSA_INSIGNIA_GALAHAD@@": {
+  "kind": "item",
+  "quest": "inferno-mordeth-sanctuary"
+ },
+ "@@ITEM_MSA_GARDEN_KEY@@": {
+  "kind": "item",
+  "quest": "inferno-mordeth-sanctuary"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "Mission_ExitPortal",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "SpawnWorldItem": {
+      "Item": "ARLHAK",
+      "LifetimeSeconds": 3600
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Feature": "SpawnsExitPortal"
+  }
+ ]
+}

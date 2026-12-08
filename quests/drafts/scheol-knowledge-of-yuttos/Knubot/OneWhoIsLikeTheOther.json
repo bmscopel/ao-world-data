@@ -1,0 +1,231 @@
+{
+ "Npcs": [
+  "@@Q_KY_NPC_LIKE_OTHER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_KY_LIKE_RET@@"
+   ],
+   "Say": "ret"
+  },
+  {
+   "Any": [
+    "HasQuest @@Q_KY_LIKE_TEMP@@",
+    "HasQuest @@Q_KY_LIKE_REPO@@",
+    "HasQuest @@Q_KY_LIKE_UNSH@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_KY_SAME_LACROIX@@"
+   ],
+   "Say": "other"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_SAME_LACROIX@@ done"
+   ],
+   "Say": "other"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_PLATE_RET@@ done",
+    "!quest @@Q_KY_LIKE_TEMP@@ done",
+    "!HasQuest @@Q_KY_LIKE_TEMP@@"
+   ],
+   "Say": "offer"
+  },
+  {
+   "If": [
+    "quest @@Q_KY_LIKE_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "fallback"
+  }
+ ],
+ "Replies": {
+  "give_ret": {
+   "Text": "Here is what you asked for.",
+   "If": [
+    "HasQuest @@Q_KY_LIKE_RET@@"
+   ],
+   "Goto": "trade_open"
+  },
+  "accept_offer": {
+   "Text": "I'll go below.",
+   "If": [
+    "!quest @@Q_KY_LIKE_TEMP@@ done",
+    "!HasQuest @@Q_KY_LIKE_TEMP@@",
+    "!quest @@Q_KY_SAME_LACROIX@@ done",
+    "!HasQuest @@Q_KY_SAME_LACROIX@@"
+   ],
+   "Goto": "offer_given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "rituals": {
+   "Text": "Tell me about the Xan rituals.",
+   "If": [
+    "quest @@Q_KY_RITUALS@@ none"
+   ],
+   "Goto": "rituals_told"
+  },
+  "lost_empty_tempestuous": {
+   "Text": "I lost the empty Tempestuous container.",
+   "If": [
+    "HasQuest @@Q_KY_LIKE_TEMP@@",
+    "!has @@Q_KY_ITEM_EMPTY_TEMPESTUOUS@@"
+   ],
+   "Goto": "reissue_empty_tempestuous"
+  },
+  "lost_empty_reposeful": {
+   "Text": "I lost the empty Reposeful container.",
+   "If": [
+    "HasAnyQuest @@Q_KY_LIKE_TEMP@@,@@Q_KY_LIKE_REPO@@",
+    "!has @@Q_KY_ITEM_EMPTY_REPOSEFUL@@"
+   ],
+   "Goto": "reissue_empty_reposeful"
+  },
+  "lost_empty_unshakable": {
+   "Text": "I lost the empty Unshakable container.",
+   "If": [
+    "HasAnyQuest @@Q_KY_LIKE_TEMP@@,@@Q_KY_LIKE_REPO@@,@@Q_KY_LIKE_UNSH@@",
+    "!has @@Q_KY_ITEM_EMPTY_UNSHAKABLE@@"
+   ],
+   "Goto": "reissue_empty_unshakable"
+  }
+ },
+ "Lines": {
+  "ret": {
+   "Text": "You return from below. What did you bring?",
+   "Replies": [
+    "give_ret",
+    "rituals"
+   ]
+  },
+  "trade_open": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for. Keep it."
+  },
+  "ret_done": {
+   "Text": [
+    "{take @@Q_KY_ITEM_FULL_TEMPESTUOUS@@ 1}",
+    "{take @@Q_KY_ITEM_FULL_REPOSEFUL@@ 1}",
+    "{take @@Q_KY_ITEM_FULL_UNSHAKABLE@@ 1}",
+    "{completequest @@Q_KY_LIKE_RET@@}",
+    "{emote}The Yutto accepts it gravely.{/emote}It is done. Take this. Halcyon Creed waits beyond the hills."
+   ],
+   "Fail": "take_failed"
+  },
+  "busy": {
+   "Text": "The catacombs are under the temples. Go carefully.",
+   "Replies": [
+    "rituals",
+    "lost_empty_tempestuous",
+    "lost_empty_reposeful",
+    "lost_empty_unshakable"
+   ]
+  },
+  "other": {
+   "Text": "You walk my twin's path. That is well.",
+   "Replies": [
+    "rituals"
+   ]
+  },
+  "offer": {
+   "Text": "Take these three empty containers. Fill each with the two visions that match it; the catacombs below give them up.",
+   "Replies": [
+    "accept_offer",
+    "rituals",
+    "decline"
+   ]
+  },
+  "offer_given": {
+   "Text": [
+    "{givequest @@Q_KY_LIKE_TEMP@@}",
+    "Bring a friend; it is dark down there."
+   ]
+  },
+  "later": {
+   "Text": "Come back when you are ready."
+  },
+  "rituals_told": {
+   "Text": [
+    "{givequest @@Q_KY_RITUALS@@}",
+    "The Xan made three pacts with their gods, and kept a token of each. Wear these small copies; they carry the memory, if not the power.",
+    "{completequest @@Q_KY_RITUALS@@}"
+   ]
+  },
+  "all_done": {
+   "Text": "Halcyon Creed waits beyond the hills, 1255x860.",
+   "Replies": [
+    "rituals"
+   ]
+  },
+  "fallback": {
+   "Text": "{emote}The Yutto is silent.{/emote}"
+  },
+  "take_failed": {
+   "Text": "{emote}The Yutto gives it back.{/emote}Not like this. Keep it in your pack, not in your hands, and bring all of it."
+  },
+  "reissue_empty_tempestuous": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_EMPTY_TEMPESTUOUS@@ 1}",
+    "{emote}The Yutto hands you another empty container.{/emote}Fill this one before the others."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_failed": {
+   "Text": "{emote}The Yutto waits.{/emote}Make room in your pack first, then ask me again."
+  },
+  "reissue_empty_reposeful": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_EMPTY_REPOSEFUL@@ 1}",
+    "{emote}The Yutto hands you another empty container.{/emote}The order still matters."
+   ],
+   "Fail": "reissue_failed"
+  },
+  "reissue_empty_unshakable": {
+   "Text": [
+    "{spawn @@Q_KY_ITEM_EMPTY_UNSHAKABLE@@ 1}",
+    "{emote}The Yutto hands you another empty container.{/emote}The order still matters."
+   ],
+   "Fail": "reissue_failed"
+  }
+ },
+ "Trades": {
+  "ret": {
+   "If": [
+    "HasQuest @@Q_KY_LIKE_RET@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_KY_ITEM_FULL_TEMPESTUOUS@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_FULL_REPOSEFUL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_KY_ITEM_FULL_UNSHAKABLE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "ret_done",
+   "InspectItems": true
+  }
+ },
+ "TradeRefused": "refused"
+}

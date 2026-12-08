@@ -1,0 +1,224 @@
+{
+ "Npcs": [
+  "@@NPC_IND_DANA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_IND_CRITTER_RET@@"
+   ],
+   "Say": "critters_done"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IND_CRITTER_BEIT@@,@@Q_IND_CRITTER_RAFTER@@,@@Q_IND_CRITTER_KAN@@"
+   ],
+   "Say": "critters_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_IND_WILD_HECKLER@@,@@Q_IND_WILD_HORROR@@"
+   ],
+   "Say": "wild_busy"
+  },
+  {
+   "Any": [
+    "quest @@Q_IND_CRITTER_BEIT@@ expired",
+    "quest @@Q_IND_CRITTER_RAFTER@@ expired",
+    "quest @@Q_IND_CRITTER_KAN@@ expired"
+   ],
+   "If": [
+    "!quest @@Q_IND_CRITTER_RET@@ done"
+   ],
+   "Say": "critters_expired"
+  },
+  {
+   "Any": [
+    "quest @@Q_IND_WILD_HECKLER@@ expired",
+    "quest @@Q_IND_WILD_HORROR@@ expired"
+   ],
+   "If": [
+    "!quest @@Q_IND_WILD_HORROR@@ done"
+   ],
+   "Say": "wild_expired"
+  },
+  {
+   "If": [
+    "quest @@Q_IND_WILD_HORROR@@ done",
+    "quest @@Q_IND_CRITTER_RET@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_wild": {
+   "Text": "What are you studying?",
+   "If": [
+    "!quest @@Q_IND_WILD_HECKLER@@ done",
+    "!HasQuest @@Q_IND_WILD_HECKLER@@"
+   ],
+   "Goto": "wild_offer"
+  },
+  "accept_wild": {
+   "Text": "I'll find them for you.",
+   "If": [
+    "!quest @@Q_IND_WILD_HECKLER@@ done",
+    "!HasQuest @@Q_IND_WILD_HECKLER@@"
+   ],
+   "Goto": "wild_given"
+  },
+  "retry_wild": {
+   "Text": "Let me try the wildlife again.",
+   "If": [
+    "quest @@Q_IND_WILD_HECKLER@@ expired",
+    "!HasAnyQuest @@Q_IND_WILD_HECKLER@@,@@Q_IND_WILD_HORROR@@"
+   ],
+   "Goto": "wild_given"
+  },
+  "retry_wild_horror": {
+   "Text": "Let me look for that Horror again.",
+   "If": [
+    "quest @@Q_IND_WILD_HORROR@@ expired",
+    "!HasAnyQuest @@Q_IND_WILD_HECKLER@@,@@Q_IND_WILD_HORROR@@"
+   ],
+   "Goto": "wild_horror_given"
+  },
+  "ask_critters": {
+   "Text": "Hi! How are things out here?",
+   "If": [
+    "!quest @@Q_IND_CRITTER_BEIT@@ done",
+    "!HasQuest @@Q_IND_CRITTER_BEIT@@"
+   ],
+   "Goto": "critters_offer"
+  },
+  "accept_critters": {
+   "Text": "Consider them culled.",
+   "If": [
+    "!quest @@Q_IND_CRITTER_BEIT@@ done",
+    "!HasQuest @@Q_IND_CRITTER_BEIT@@"
+   ],
+   "Goto": "critters_given"
+  },
+  "retry_critters": {
+   "Text": "Let me have another go at the critters.",
+   "If": [
+    "!HasAnyQuest @@Q_IND_CRITTER_BEIT@@,@@Q_IND_CRITTER_RAFTER@@,@@Q_IND_CRITTER_KAN@@,@@Q_IND_CRITTER_RET@@",
+    "!quest @@Q_IND_CRITTER_RET@@ done"
+   ],
+   "Goto": "critters_given"
+  },
+  "decline": {
+   "Text": "Maybe later.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Dana is scribbling on a hand-drawn map of the Brink.{/emote}",
+    "{delay 1}Oh, hello. Mind the map."
+   ],
+   "Replies": [
+    "ask_wild",
+    "ask_critters",
+    "decline"
+   ]
+  },
+  "later": {
+   "Text": "Sure. The Brink isn't going anywhere."
+  },
+  "all_done": {
+   "Text": "My map is finally filling up. Thanks, {name}."
+  },
+  "wild_offer": {
+   "Text": [
+    "The wildlife of the Brink. Where it lives, what it does. I need someone to go and find them for me, one at a time.",
+    "{delay 2}I pay for each one you find. Just don't take more than seven hours over any of them."
+   ],
+   "Replies": [
+    "accept_wild",
+    "decline"
+   ]
+  },
+  "wild_given": {
+   "Text": [
+    "{givequest @@Q_IND_WILD_HECKLER@@}",
+    "Start with a Heckler. Find one in the Brink and get a good look at it."
+   ]
+  },
+  "wild_horror_given": {
+   "Text": [
+    "{givequest @@Q_IND_WILD_HORROR@@}",
+    "You already found me a Heckler. Now a Horror, in the Brink. Seven hours."
+   ]
+  },
+  "wild_busy": {
+   "Text": "Still out looking? The Brink is that way.",
+   "Replies": [
+    "ask_critters",
+    "retry_critters",
+    "decline"
+   ]
+  },
+  "wild_expired": {
+   "Text": "You took too long, and the creatures have moved on. Want to start over?",
+   "Replies": [
+    "retry_wild",
+    "retry_wild_horror",
+    "ask_critters",
+    "retry_critters",
+    "decline"
+   ]
+  },
+  "critters_offer": {
+   "Text": [
+    "{emote}Dana smiles.{/emote}Nice of you to ask. Not great: the local critters keep chewing through my camp.",
+    "{delay 2}Five Grazing Beits, then five Boulder Rafters, then five Kolaana-Kans. Three days for each lot. Then come back."
+   ],
+   "Replies": [
+    "accept_critters",
+    "decline"
+   ]
+  },
+  "critters_given": {
+   "Text": [
+    "{givequest @@Q_IND_CRITTER_BEIT@@}",
+    "Grazing Beits first. Keep count."
+   ]
+  },
+  "critters_busy": {
+   "Text": "Beits, then Rafters, then Kolaana-Kans. Five of each.",
+   "Replies": [
+    "ask_wild",
+    "retry_wild",
+    "retry_wild_horror",
+    "decline"
+   ]
+  },
+  "critters_expired": {
+   "Text": "Three days have passed. The critters are back to full strength. Again?",
+   "Replies": [
+    "retry_critters",
+    "ask_wild",
+    "retry_wild",
+    "retry_wild_horror",
+    "decline"
+   ]
+  },
+  "critters_done": {
+   "Text": [
+    "{completequest @@Q_IND_CRITTER_RET@@}",
+    "All fifteen. That will give the grass a chance to grow back. Here you go."
+   ],
+   "Replies": [
+    "ask_wild",
+    "retry_wild",
+    "retry_wild_horror",
+    "decline"
+   ]
+  }
+ }
+}

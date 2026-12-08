@@ -1,0 +1,82 @@
+{
+ "@@Q_MGK_1@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_2@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_3@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_4@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_5@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_6@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_7@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_8@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@Q_MGK_9@@": {
+  "kind": "quest",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@R_MGK_KEY@@": {
+  "kind": "reward",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@NPC_MGK_YUTT_CHI_MORD@@": {
+  "kind": "npc",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_ODQAN@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_CHIMERA@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_AHPTA@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_USHQA@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_HO@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_HAQA@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_BIAP@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_ASASE_YA@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ },
+ "@@MOB_MGK_LOHEL@@": {
+  "kind": "mob",
+  "quest": "inferno-mordeth-garden-key"
+ }
+}

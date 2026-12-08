@@ -1,0 +1,583 @@
+[
+ {
+  "Hash": "@@Q_WOM_BT_HARVEST_1@@",
+  "Name": "Bluetooth Harvest",
+  "Title": "Harvest Blue Tooth Fungus 1 of 5",
+  "Description": "Harvest Blue Tooth Fungus 1 of 5<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), gave you a Fungus Sample Bag. Go north-east past Ripwell (about 730 x 2015) and use the bag on a Blue Tooth Fungus. Sample 1 of 5.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_BLUETOOTH_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_BT_HARVEST_2@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259700,
+    "Name": "Fungus Sample Bag",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_BT_HARVEST_2@@",
+  "Name": "Bluetooth Harvest",
+  "Title": "Harvest Blue Tooth Fungus 2 of 5",
+  "Description": "Harvest Blue Tooth Fungus 2 of 5<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), gave you a Fungus Sample Bag. Go north-east past Ripwell (about 730 x 2015) and use the bag on a Blue Tooth Fungus. Sample 2 of 5.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_BLUETOOTH_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_BT_HARVEST_3@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259760,
+    "Name": "Bluetooth (Hydnum cerulean) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_BT_HARVEST_3@@",
+  "Name": "Bluetooth Harvest",
+  "Title": "Harvest Blue Tooth Fungus 3 of 5",
+  "Description": "Harvest Blue Tooth Fungus 3 of 5<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), gave you a Fungus Sample Bag. Go north-east past Ripwell (about 730 x 2015) and use the bag on a Blue Tooth Fungus. Sample 3 of 5.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_BLUETOOTH_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_BT_HARVEST_4@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259760,
+    "Name": "Bluetooth (Hydnum cerulean) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_BT_HARVEST_4@@",
+  "Name": "Bluetooth Harvest",
+  "Title": "Harvest Blue Tooth Fungus 4 of 5",
+  "Description": "Harvest Blue Tooth Fungus 4 of 5<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), gave you a Fungus Sample Bag. Go north-east past Ripwell (about 730 x 2015) and use the bag on a Blue Tooth Fungus. Sample 4 of 5.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_BLUETOOTH_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_BT_HARVEST_5@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259760,
+    "Name": "Bluetooth (Hydnum cerulean) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_BT_HARVEST_5@@",
+  "Name": "Bluetooth Harvest",
+  "Title": "Harvest Blue Tooth Fungus 5 of 5",
+  "Description": "Harvest Blue Tooth Fungus 5 of 5<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), gave you a Fungus Sample Bag. Go north-east past Ripwell (about 730 x 2015) and use the bag on a Blue Tooth Fungus. Sample 5 of 5.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_BLUETOOTH_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_BT_RETURN@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 259760,
+    "Name": "Bluetooth (Hydnum cerulean) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_BT_RETURN@@",
+  "Name": "Bluetooth Harvest",
+  "Title": "Bring the bag and the samples to One Who Wins Over Mind",
+  "Description": "Bring the bag and the samples to One Who Wins Over Mind<BR><BR>Give the Fungus Sample Bag and the 5 Bluetooth Fungus Samples to One Who Wins Over Mind, at the Melting Pot (715 x 1552).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_WINS_OVER_MIND@@",
+   "SpecItem": "@@Q_WOM_ITEM_BLUETOOTH_SAMPLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_WOM_REWARD_BLUETOOTH@@",
+   "Credits": 25000,
+   "Xp": 25000
+  },
+  "StartItems": [
+   {
+    "Id": 259760,
+    "Name": "Bluetooth (Hydnum cerulean) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_NECK@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Speak to One With a Graceful Neck",
+  "Description": "Speak to One With a Graceful Neck<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), needs a sleeping medicine. Speak to One With a Graceful Neck in Elysium East (about 1000 x 1055).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GN_NPC_GRACEFUL_NECK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REQUEST@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REQUEST@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Take the Resource Request to One Who Has Achieved Glory",
+  "Description": "Take the Resource Request to One Who Has Achieved Glory<BR><BR>One With a Graceful Neck gave you a Resource Request. Hurry through the portal at about 1060 x 900 to One Who Has Achieved Glory at Archbile and show it to him. Keep it: he will want it again for the spores.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AG_NPC_ACHIEVED_GLORY@@",
+   "SpecItem": "@@Q_WOM_ITEM_REQUEST@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REDHAT_1@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259776,
+    "Name": "Resource Request",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REDHAT_1@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Harvest Red Hat Mushroom 1 of 5",
+  "Description": "Harvest Red Hat Mushroom 1 of 5<BR><BR>One Who Has Achieved Glory accepted the request. Use the Fungus Sample Bag on a Red Hat mushroom north of his camp. Sample 1 of 5. Be quick.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_REDHAT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REDHAT_2@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259700,
+    "Name": "Fungus Sample Bag",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REDHAT_2@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Harvest Red Hat Mushroom 2 of 5",
+  "Description": "Harvest Red Hat Mushroom 2 of 5<BR><BR>One Who Has Achieved Glory accepted the request. Use the Fungus Sample Bag on a Red Hat mushroom north of his camp. Sample 2 of 5. Be quick.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_REDHAT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REDHAT_3@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259781,
+    "Name": "Red Hat (Amanita muscaria) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REDHAT_3@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Harvest Red Hat Mushroom 3 of 5",
+  "Description": "Harvest Red Hat Mushroom 3 of 5<BR><BR>One Who Has Achieved Glory accepted the request. Use the Fungus Sample Bag on a Red Hat mushroom north of his camp. Sample 3 of 5. Be quick.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_REDHAT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REDHAT_4@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259781,
+    "Name": "Red Hat (Amanita muscaria) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REDHAT_4@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Harvest Red Hat Mushroom 4 of 5",
+  "Description": "Harvest Red Hat Mushroom 4 of 5<BR><BR>One Who Has Achieved Glory accepted the request. Use the Fungus Sample Bag on a Red Hat mushroom north of his camp. Sample 4 of 5. Be quick.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_REDHAT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REDHAT_5@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259781,
+    "Name": "Red Hat (Amanita muscaria) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REDHAT_5@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Harvest Red Hat Mushroom 5 of 5",
+  "Description": "Harvest Red Hat Mushroom 5 of 5<BR><BR>One Who Has Achieved Glory accepted the request. Use the Fungus Sample Bag on a Red Hat mushroom north of his camp. Sample 5 of 5. Be quick.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "EscortItem",
+  "Summary": "use the spec item on the world item",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": "@@Q_WOM_ITEM_BAG@@",
+   "WorldItem": "@@Q_WOM_ITEM_REDHAT_STATEL@@"
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_REDHAT_RETURN@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259781,
+    "Name": "Red Hat (Amanita muscaria) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_REDHAT_RETURN@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Bring the Red Hat samples to One Who Has Achieved Glory",
+  "Description": "Bring the Red Hat samples to One Who Has Achieved Glory<BR><BR>Give the 5 Red Hat samples, the Fungus Sample Bag and the Resource Request to One Who Has Achieved Glory.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_AG_NPC_ACHIEVED_GLORY@@",
+   "SpecItem": "@@Q_WOM_ITEM_REDHAT_SAMPLE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_SPORES@@",
+  "Reward": {
+   "Hash": "",
+   "Credits": 50000,
+   "Xp": 25000
+  },
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259781,
+    "Name": "Red Hat (Amanita muscaria) Fungus Sample",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_SPORES@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Take the Red Hat Spores to One With a Graceful Neck",
+  "Description": "Take the Red Hat Spores to One With a Graceful Neck<BR><BR>One Who Has Achieved Glory gave you a box of Red Hat Spores. They will not keep. Hurry back through the portal at about 530 x 970 to One With a Graceful Neck.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GN_NPC_GRACEFUL_NECK@@",
+   "SpecItem": "@@Q_WOM_ITEM_SPORES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_SM_MIXTURE@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259775,
+    "Name": "Red Hat Spores",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_SM_MIXTURE@@",
+  "Name": "Sleeping Medicine",
+  "Title": "Take the Red Hat Mixture to One Who Wins Over Mind",
+  "Description": "Take the Red Hat Mixture to One Who Wins Over Mind<BR><BR>One With a Graceful Neck made a sleeping draught from the spores. Bring the Red Hat Mixture to One Who Wins Over Mind, at the Melting Pot (715 x 1552) before it spoils.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_WINS_OVER_MIND@@",
+   "SpecItem": "@@Q_WOM_ITEM_MIXTURE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_WOM_REWARD_SLEEPING@@",
+   "Credits": 25000,
+   "Xp": 25000
+  },
+  "ExpiresAfterHours": 1,
+  "StartItems": [
+   {
+    "Id": 259778,
+    "Name": "Red Hat Mixture",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_WOM_LOOT_KILL@@",
+  "Name": "Visiting Barter",
+  "Title": "Kill 5 Looting Mortiigs",
+  "Description": "Kill 5 Looting Mortiigs<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), asked you to visit Barter in West Elysium (about 820 x 1400) and kill 5 Looting Mortiigs. Named Mortiig bosses roam the same camp.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_WOM_MOB_MORTIIG@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_LOOT_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_WOM_LOOT_RETURN@@",
+  "Name": "Visiting Barter",
+  "Title": "Return to One Who Wins Over Mind",
+  "Description": "Return to One Who Wins Over Mind<BR><BR>You killed 5 Looting Mortiigs at Barter. Return to One Who Wins Over Mind, at the Melting Pot (715 x 1552).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "",
+   "Credits": 100000,
+   "Xp": 30000
+  }
+ },
+ {
+  "Hash": "@@Q_WOM_CHIEF_KILL@@",
+  "Name": "Visiting Barter",
+  "Title": "Kill the Mortiig Chieftain",
+  "Description": "Kill the Mortiig Chieftain<BR><BR>One Who Wins Over Mind, at the Melting Pot (715 x 1552), asked you to kill the Mortiig Chieftain at Barter (about 820 x 1400). He is level 100, and the air around him burns.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_WOM_MOB_MORTIIG_CHIEFTAIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_WOM_CHIEF_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_WOM_CHIEF_RETURN@@",
+  "Name": "Visiting Barter",
+  "Title": "Give the Huge diamond on a stick to One Who Wins Over Mind",
+  "Description": "Give the Huge diamond on a stick to One Who Wins Over Mind<BR><BR>The Mortiig Chieftain carried a Huge diamond on a stick. Give it to One Who Wins Over Mind, at the Melting Pot (715 x 1552).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@NPC_WINS_OVER_MIND@@",
+   "SpecItem": "@@Q_WOM_ITEM_DIAMOND@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_WOM_REWARD_CHIEFTAIN@@",
+   "Credits": 500000,
+   "Xp": 150000
+  },
+  "StartItems": [
+   {
+    "Id": 259811,
+    "Name": "Huge diamond on a stick",
+    "Quality": 1
+   }
+  ]
+ }
+]

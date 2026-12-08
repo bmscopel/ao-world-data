@@ -1,0 +1,162 @@
+category	id	text
+100	18	You've received an item as mission reward!
+100	33	You need at least 2 free slots to receive mission reward. Mission completion is pending.
+100	34	Fighting prevents mission checking from being performed. Try to repeat your actions after you finish the fight!
+100	43	Your mission has failed. Target was not killed properly!
+100	101	Your target didn't lose enough to grant any reward.
+100	102	Mission chance of token reward not upped due to your superior level.
+100	103	Team-mission chance of token reward not upped due to too high level character in team.
+100	283	You need at least 2 free inventory slots for mission items.
+100	295	You will not be rewarded for this mission due to a too high level character in the team.
+100	348	You got a new mission.
+100	349	Mission expired.
+100	350	Mission accomplished.
+100	553	You have to kill %d more %s to fulfill one of your missions!
+100	577	Mission chance of token reward upped to %0.0f%% due to your heroic effort.
+100	578	Team-mission chance of token reward upped to %0.0f%% due to the team's heroic effort.
+100	603	Received mission reward: XP %d Cash %d
+100	604	Received mission reward: XP %d
+100	605	Received mission reward: Cash %d
+100	614	For you to receive the full reward from this quest, you can not be grouped with players above level %d while solving the quest or when handing in the quest result.
+100	662	Shop commission set to %d%%!
+100	680	The current commission is: %d%%
+100	23724623	Join team request sent to 
+100	91170781	You need to be in a team to use a team mission booth.
+102	91170781	You need to be in a team to use a team mission booth.
+102	246920037	This mission can not be deleted.
+110	12594478	Your team has received a new mission. The keeper of the mission is %s.
+110	23247575	mission building
+110	31082299	Mission items (including mission items in bags) can not be placed in the bank.
+110	41106052	Team-mission chance of token reward not upped due to too high level character in team.
+110	48324276	Must have specific active mission
+110	51152356	Your inspect request was rejected.
+110	62741893	Unable to create new mission: you have exceeded the limit.
+110	63376425	Access the mission entrance by dragging a valid mission key onto it, or just walk through it!
+
+110	64419060	Mission expired.
+110	66434430	Team-mission chance of token reward upped to %0.0f%% due to the team's heroic effort.
+110	79979934	Mission chance of token reward upped to %0.0f%% due to your heroic effort.
+110	81344862	Playshifting failed: The server was unable to start the mission building. ( %s, %d )
+110	87719948	Someone in your team is of too high level for you to request a team mission. You can not share experience with that person...
+
+110	92364323	You need at least 2 free inventory slots for mission items.
+110	97089187	You received a new mission with %i%% added richness (QL) to the treasures.
+110	100703038	%i team #1{1: member was | members were} unable to receive the team mission, because a member of the team has too high a level to be able to share experience! ( %s )
+
+110	108871108	You've received an item as mission reward!
+110	116194815	Shop commission set to %d%%!
+110	120692516	For you to receive the full reward from this quest, you can not be grouped with players above level %d while solving the quest or when handing in the quest result.
+110	135035262	You will not be rewarded for this mission due to a too high level character in the team.
+110	137609118	Invalid arguments for quest spawning.
+110	143905433	Wrong item: the item is not a mission key!
+
+110	148488884	The current commission is: %d%%
+110	154786440	Received reward: %d SK, %d #2{1:credit | credits}.
+110	157974308	Received mission reward: XP %d Cash %d
+110	158910633	You received a mission key.
+110	160619144	Received reward: %d XP, %d #2{1:credit | credits}.
+110	169479550	You need at least 2 free slots to receive mission reward. Mission completion is pending.
+110	176044766	You got a new mission.
+110	176103600	Received mission reward: XP %d
+110	180544964	Mission spawn performed.
+110	187163108	Mission chance of token reward not upped due to your superior level.
+110	190747645	Unable to create mission: %s was not in the team when the mission was created.
+110	191760312	Your target didn't lose enough to grant any reward.
+110	197138709	Unable to create new mission: %s has exceeded the limit.
+110	204307477	You have to kill %d more %s to fulfill one of your missions!
+110	235433772	All your team members are of too low level for you to request a team mission. You can not share experience with them...
+110	247899273	Unable to enter mission building: are you using an old mission key?
+
+110	253549742	Fighting prevents mission checking from being performed. Try to repeat your actions after you finish the fight!
+110	253883112	Received mission reward: Cash %d
+110	259112197	%s has requested to be your mentor. If you accept, a web browser will be opened to the account management page where you can confirm the request.
+110	264925177	Wrong mission key: the mission key contains no authorization to open this entrance!
+
+110	266398756	Mission accomplished.
+110	268399849	Your mission has failed. Target was not killed properly!
+120	13	quest pet
+506	13590638	This is a Team Mission! It is not meant for one person, and small teams are unlikely to survive it!<br><br> A Team Mission rewards only those who were in your team when you accepted the mission. When you complete the mission, those same members must still be in your team to receive their rewards. Each member will get one of the rewards - randomly picked from the available selection - but you may choose to swap rewards afterward.<br><br>There are level restrictions on the team members. You must be within team-experience-points-sharing-range to be able to do a Team Mission together!
+506	42586692	<font color=CCInfoHeader>Item reward:</font><br>
+506	93116548	<font color=CCInfoHeader>Reward:</font><br>
+506	142393411	Team mission rules:<br>
+508	108	request current active vote info
+508	124	change organization objective
+508	6568276	Requested display of advantages.
+508	109839519	<font color=CCInfoHeadline>Organization information</font>
+<font color=CCInfoHeader>Name: </font><font color=CCInfoText>%s</font>
+<font color=CCInfoHeader>Leader: </font><font color=CCInfoText>%s</font>
+<font color=CCInfoHeader>GoverningForm: </font><font color=CCInfoText>%s</font>
+<font color=CCInfoHeader>Description: </font><font color=CCInfoText>%s</font>
+<font color=CCInfoHeader>Objective: </font><font color=CCInfoText>%s</font>
+<font color=CCInfoHeader>History: </font><font color=CCInfoText>%s</font>
+
+508	197548405	Only the leader is allowed to change the objective.
+700	1573365	Current commission: 90%
+700	30182771	Change Commission
+700	35475527	Equals the chat command '/pet terminate'. Instantly destroys your pet. Careful, no questions are asked!
+700	67805198	Mission
+700	113754991	Shadowknowledge question
+700	119286588	Automatically reject duel requests
+700	130565664	Contains a map of the area seen from high above. Your position and the missions you may have 'uploaded' will show on the map.
+700	131525495	Mission Window
+700	133755575	Mission Selection Window
+700	174352611	Compass
+700	218211572	Contains all current missions (quests) that you have. All new missions get waypoints on the map&nbsp;/&nbsp;compass. Right-click on the mission for more actions.
+1000	27342852	You killed the mission target!..
+1000	250613668	Are you sure you want to send %s to %s and request %s credits in return? A commision of 5%% will be charged by the mail system.
+1005	1634340	Fail mission
+1005	86152078	Completed mission %s
+1005	182615652	Delete mission
+1005	212671124	Complete mission
+2000	68	NumConstructedQuest
+2000	69	MaxConstructedQuest
+2000	253	QuestLevelsSolved
+2000	256	MissionBits1
+2000	257	MissionBits2
+2000	261	QuestStat
+2000	491	QuestInstance
+2000	492	QuestIndex1
+2000	493	QuestIndex2
+2000	494	QuestIndex3
+2000	495	QuestIndex4
+2000	496	QuestIndex5
+2000	509	QuestIndex0
+2000	510	QuestTimeout
+2000	768	HasKnubotData
+2000	800	QuestBoothDifficulty
+2000	801	QuestASMinimumRange
+2000	802	QuestASMaximumRange
+2003	257	Mission Bits 2
+2003	685	Mission Bits 14
+2003	686	Mission Bits 15
+2011	235809454	Mission
+2016	4	Quest
+10000	1635214	Current Commission: %d%%
+10000	8507780	Would you like to team up with %s? To do so you must first say no to the other request and then make the person ask you again.
+10000	22653524	Mission
+10000	44189342	Invalid Commission
+10000	50593137	Mission is not in this area. You will be informed when entering correct area.
+10000	66421390	Do you really want to delete this mission?
+10000	86087694	Request NPC description
+10000	93542798	Accept Mission
+10000	103740371	You must have at least 2 free slots in your inventory when selecting a mission.
+10000	121422094	Look at Mission
+10000	128361390	Center view on mission marker.
+10000	128381694	Enter new shop commission.
+10000	135600211	Request Missions
+10000	141273460	Waypoint uploaded to map and compass.
+10000	150182726	Can't send a join team request to yourself.
+10000	180901566	Delete Mission
+10000	204307732	Uncharted territory.  Mission not found.
+10000	225329134	Shop Commission
+10000	239071396	The waypoint is shown as a white dot on the map and a yellow indicator on the compass.
+10000	242790799	No waypoint info available in mission data.
+10000	264391647	Request NPC info
+10000	268230760	You do not have enough credits for generating missions, you need at least %d.
+10001	85740804	Sending name change request.
+10001	259053652	You are not authorized to perform that command. (Your request has been logged)
+10003	122636030	Commission: %u%%
+20000	219570393	This comand can be used to remove players from you friendslist.
+/cc rembuddy <player> - will remove "player" from your list.
+/cc rembuddy ? - will remove all unknown friends (those listed under the question-mark in the client)
+

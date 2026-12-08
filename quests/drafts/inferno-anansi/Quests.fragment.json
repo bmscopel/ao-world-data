@@ -1,0 +1,523 @@
+[
+ {
+  "Hash": "@@Q_ANA_ZEALOT@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Anansi Zealots",
+  "Description": "Kill 5 Anansi Zealots<BR><BR>One Who Learns the Past wants to learn what the Anansi are planning. Start with their zealots, near the Valley of the Dead.<BR><BR><font color=\"#FFFFFF\">Kill 5 Anansi Zealots</font><BR><font color=\"#006699\">Kill 5 Anansi Diviners</font><BR><font color=\"#006699\">Kill the Anansi Dreamkeeper</font><BR><font color=\"#006699\">Return to One Who Learns the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_ZEALOT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_DIVINER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_DIVINER@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Anansi Diviners",
+  "Description": "Kill 5 Anansi Diviners<BR><BR>One Who Learns the Past wants to learn what the Anansi are planning. Start with their zealots, near the Valley of the Dead.<BR><BR><font color=\"#909090\">Kill 5 Anansi Zealots</font><BR><font color=\"#FFFFFF\">Kill 5 Anansi Diviners</font><BR><font color=\"#006699\">Kill the Anansi Dreamkeeper</font><BR><font color=\"#006699\">Return to One Who Learns the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_DIVINER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_DREAMKEEPER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_DREAMKEEPER@@",
+  "Name": "The Anansi",
+  "Title": "Kill the Anansi Dreamkeeper",
+  "Description": "Kill the Anansi Dreamkeeper<BR><BR>One Who Learns the Past wants to learn what the Anansi are planning. Start with their zealots, near the Valley of the Dead.<BR><BR><font color=\"#909090\">Kill 5 Anansi Zealots</font><BR><font color=\"#909090\">Kill 5 Anansi Diviners</font><BR><font color=\"#FFFFFF\">Kill the Anansi Dreamkeeper</font><BR><font color=\"#006699\">Return to One Who Learns the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_DREAMKEEPER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_A1_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_A1_RETURN@@",
+  "Name": "Return to One Who talks with the Past",
+  "Title": "Return to One Who talks with the Past",
+  "Description": "Return to One Who talks with the Past<BR><BR>One Who Learns the Past wants to learn what the Anansi are planning. Start with their zealots, near the Valley of the Dead.<BR><BR><font color=\"#909090\">Kill 5 Anansi Zealots</font><BR><font color=\"#909090\">Kill 5 Anansi Diviners</font><BR><font color=\"#909090\">Kill the Anansi Dreamkeeper</font><BR><font color=\"#FFFFFF\">Return to One Who Learns the Past</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_DEVOTEE@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Anansi Devotees",
+  "Description": "Kill 5 Anansi Devotees<BR><BR>One Who talks with the Past wants you to go deeper among the Anansi, in Burning Marshes.<BR><BR><font color=\"#FFFFFF\">Kill 5 Anansi Devotees</font><BR><font color=\"#006699\">Kill 5 Anansi Protectors</font><BR><font color=\"#006699\">Kill the Anansi Scribe</font><BR><font color=\"#006699\">Return to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_DEVOTEE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_PROTECTOR@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_PROTECTOR@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Anansi Protectors",
+  "Description": "Kill 5 Anansi Protectors<BR><BR>One Who talks with the Past wants you to go deeper among the Anansi, in Burning Marshes.<BR><BR><font color=\"#909090\">Kill 5 Anansi Devotees</font><BR><font color=\"#FFFFFF\">Kill 5 Anansi Protectors</font><BR><font color=\"#006699\">Kill the Anansi Scribe</font><BR><font color=\"#006699\">Return to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_PROTECTOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_SCRIBE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_SCRIBE@@",
+  "Name": "The Anansi",
+  "Title": "Kill the Anansi Scribe",
+  "Description": "Kill the Anansi Scribe<BR><BR>One Who talks with the Past wants you to go deeper among the Anansi, in Burning Marshes.<BR><BR><font color=\"#909090\">Kill 5 Anansi Devotees</font><BR><font color=\"#909090\">Kill 5 Anansi Protectors</font><BR><font color=\"#FFFFFF\">Kill the Anansi Scribe</font><BR><font color=\"#006699\">Return to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_SCRIBE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_A2_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_A2_RETURN@@",
+  "Name": "Return to One Who talks with the Past",
+  "Title": "Return to One Who talks with the Past",
+  "Description": "Return to One Who talks with the Past<BR><BR>One Who talks with the Past wants you to go deeper among the Anansi, in Burning Marshes.<BR><BR><font color=\"#909090\">Kill 5 Anansi Devotees</font><BR><font color=\"#909090\">Kill 5 Anansi Protectors</font><BR><font color=\"#909090\">Kill the Anansi Scribe</font><BR><font color=\"#FFFFFF\">Return to One Who talks with the Past</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_SHY@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Shy Eremites",
+  "Description": "Kill 5 Shy Eremites<BR><BR>One Who talks with the Past says the Eremites hold the Anansi's thoughts. Kill them and see what is left behind.<BR><BR><font color=\"#FFFFFF\">Kill 5 Shy Eremites</font><BR><font color=\"#006699\">Kill 5 Bold Eremites</font><BR><font color=\"#006699\">Kill the Calamity Eremite</font><BR><font color=\"#006699\">Bring the Concentrated Psychic Information to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_SHY_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_BOLD@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_BOLD@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Bold Eremites",
+  "Description": "Kill 5 Bold Eremites<BR><BR>One Who talks with the Past says the Eremites hold the Anansi's thoughts. Kill them and see what is left behind.<BR><BR><font color=\"#909090\">Kill 5 Shy Eremites</font><BR><font color=\"#FFFFFF\">Kill 5 Bold Eremites</font><BR><font color=\"#006699\">Kill the Calamity Eremite</font><BR><font color=\"#006699\">Bring the Concentrated Psychic Information to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_BOLD_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_CALAMITY@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_CALAMITY@@",
+  "Name": "The Anansi",
+  "Title": "Kill the Calamity Eremite",
+  "Description": "Kill the Calamity Eremite<BR><BR>One Who talks with the Past says the Eremites hold the Anansi's thoughts. Kill them and see what is left behind.<BR><BR><font color=\"#909090\">Kill 5 Shy Eremites</font><BR><font color=\"#909090\">Kill 5 Bold Eremites</font><BR><font color=\"#FFFFFF\">Kill the Calamity Eremite</font><BR><font color=\"#006699\">Bring the Concentrated Psychic Information to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_CALAMITY_EREMITE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_INFO@@",
+  "Reward": {
+   "Hash": "@@Q_ANA_R_INFO@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_INFO@@",
+  "Name": "The Anansi",
+  "Title": "Bring the Concentrated Psychic Information to One Who talks with the Past",
+  "Description": "Bring the Concentrated Psychic Information to One Who talks with the Past<BR><BR>One Who talks with the Past says the Eremites hold the Anansi's thoughts. Kill them and see what is left behind.<BR><BR><font color=\"#909090\">Kill 5 Shy Eremites</font><BR><font color=\"#909090\">Kill 5 Bold Eremites</font><BR><font color=\"#909090\">Kill the Calamity Eremite</font><BR><font color=\"#FFFFFF\">Bring the Concentrated Psychic Information to One Who talks with the Past</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_NPC_TALKS@@",
+   "SpecItem": "@@Q_ANA_ITEM_PSYCHIC_INFO@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ANA_R_A3@@",
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_GUARDIAN@@",
+  "Name": "The Anansi",
+  "Title": "Kill the Guardian of Dissent",
+  "Description": "Kill the Guardian of Dissent<BR><BR>One Who talks with the Past wants what the Guardian of Dissent knows.<BR><BR><font color=\"#FFFFFF\">Kill the Guardian of Dissent</font><BR><font color=\"#006699\">Bring the Concentrated Psychic Data to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_GUARDIAN_OF_DISSENT@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_DATA@@",
+  "Reward": {
+   "Hash": "@@Q_ANA_R_DATA@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_DATA@@",
+  "Name": "The Anansi",
+  "Title": "Bring the Concentrated Psychic Data to One Who talks with the Past",
+  "Description": "Bring the Concentrated Psychic Data to One Who talks with the Past<BR><BR>One Who talks with the Past wants what the Guardian of Dissent knows.<BR><BR><font color=\"#909090\">Kill the Guardian of Dissent</font><BR><font color=\"#FFFFFF\">Bring the Concentrated Psychic Data to One Who talks with the Past</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_NPC_TALKS@@",
+   "SpecItem": "@@Q_ANA_ITEM_PSYCHIC_DATA@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_ORATOR@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Anansi Orators",
+  "Description": "Kill 5 Anansi Orators<BR><BR>One Who talks with the Past wants the Anansi's stories silenced: their orators, speakers and storyteller.<BR><BR><font color=\"#FFFFFF\">Kill 5 Anansi Orators</font><BR><font color=\"#006699\">Kill 5 Anansi Speakers</font><BR><font color=\"#006699\">Kill the Anansi Storyteller</font><BR><font color=\"#006699\">Bring the Damaged Soul Key to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_ORATOR@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_SPEAKER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_SPEAKER@@",
+  "Name": "The Anansi",
+  "Title": "Kill 5 Anansi Speakers",
+  "Description": "Kill 5 Anansi Speakers<BR><BR>One Who talks with the Past wants the Anansi's stories silenced: their orators, speakers and storyteller.<BR><BR><font color=\"#909090\">Kill 5 Anansi Orators</font><BR><font color=\"#FFFFFF\">Kill 5 Anansi Speakers</font><BR><font color=\"#006699\">Kill the Anansi Storyteller</font><BR><font color=\"#006699\">Bring the Damaged Soul Key to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillMultiple",
+  "Summary": "kill N of the target NPC",
+  "Objective": {
+   "Count": 5,
+   "Npc": "@@Q_ANA_MOB_SPEAKER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_STORYTELLER@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_STORYTELLER@@",
+  "Name": "The Anansi",
+  "Title": "Kill the Anansi Storyteller",
+  "Description": "Kill the Anansi Storyteller<BR><BR>One Who talks with the Past wants the Anansi's stories silenced: their orators, speakers and storyteller.<BR><BR><font color=\"#909090\">Kill 5 Anansi Orators</font><BR><font color=\"#909090\">Kill 5 Anansi Speakers</font><BR><font color=\"#FFFFFF\">Kill the Anansi Storyteller</font><BR><font color=\"#006699\">Bring the Damaged Soul Key to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_STORYTELLER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_SOULKEY@@",
+  "Reward": {
+   "Hash": "@@Q_ANA_R_SOULKEY@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_SOULKEY@@",
+  "Name": "The Anansi",
+  "Title": "Bring the Damaged Soul Key to One Who talks with the Past",
+  "Description": "Bring the Damaged Soul Key to One Who talks with the Past<BR><BR>One Who talks with the Past wants the Anansi's stories silenced: their orators, speakers and storyteller.<BR><BR><font color=\"#909090\">Kill 5 Anansi Orators</font><BR><font color=\"#909090\">Kill 5 Anansi Speakers</font><BR><font color=\"#909090\">Kill the Anansi Storyteller</font><BR><font color=\"#FFFFFF\">Bring the Damaged Soul Key to One Who talks with the Past</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_NPC_TALKS@@",
+   "SpecItem": "@@Q_ANA_ITEM_SOUL_KEY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ANA_R_A5@@",
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ },
+ {
+  "Hash": "@@Q_ANA_MEDICINE@@",
+  "Name": "The Anansi",
+  "Title": "Bring Biomechanical Medicine to One Who talks with the Past within 13 hours",
+  "Description": "Bring Biomechanical Medicine to One Who talks with the Past within 13 hours<BR><BR>One Who talks with the Past needs a medicine, and quickly. Take a Brimstone Heart from the Brimstone Demon and a Scalding Weaver Skin from the Scalding Weaver in Sorrow Pass, and combine them into Biomechanical Medicine.<BR><BR><font color=\"#FFFFFF\">Bring the Biomechanical Medicine to One Who talks with the Past</font><BR><BR><font color=\"#D60000\">This task expires 13 hours after you accept it.</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_NPC_TALKS@@",
+   "SpecItem": "@@Q_ANA_ITEM_MEDICINE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Credits": 500000,
+   "Xp": 2000000
+  },
+  "ExpiresAfterHours": 13
+ },
+ {
+  "Hash": "@@Q_ANA_RIGHT_HAND@@",
+  "Name": "The Anansi",
+  "Title": "Kill Anansi's Right Hand",
+  "Description": "Kill Anansi's Right Hand<BR><BR>One Who talks with the Past wants the Anansi's two hands destroyed.<BR><BR><font color=\"#FFFFFF\">Kill Anansi's Right Hand</font><BR><font color=\"#006699\">Kill Anansi's Left Hand</font><BR><font color=\"#006699\">Return to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_RIGHT_HAND@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_LEFT_HAND@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_LEFT_HAND@@",
+  "Name": "The Anansi",
+  "Title": "Kill Anansi's Left Hand",
+  "Description": "Kill Anansi's Left Hand<BR><BR>One Who talks with the Past wants the Anansi's two hands destroyed.<BR><BR><font color=\"#909090\">Kill Anansi's Right Hand</font><BR><font color=\"#FFFFFF\">Kill Anansi's Left Hand</font><BR><font color=\"#006699\">Return to One Who talks with the Past</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_MOB_LEFT_HAND@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_ANA_FINAL_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_ANA_FINAL_RETURN@@",
+  "Name": "Return to One Who talks with the Past",
+  "Title": "Return to One Who talks with the Past",
+  "Description": "Return to One Who talks with the Past<BR><BR>One Who talks with the Past wants the Anansi's two hands destroyed.<BR><BR><font color=\"#909090\">Kill Anansi's Right Hand</font><BR><font color=\"#909090\">Kill Anansi's Left Hand</font><BR><font color=\"#FFFFFF\">Return to One Who talks with the Past</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_ANA_R_FINAL@@",
+   "Credits": 500000,
+   "Xp": 2000000
+  }
+ }
+]

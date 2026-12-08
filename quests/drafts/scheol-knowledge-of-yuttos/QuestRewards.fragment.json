@@ -1,0 +1,338 @@
+{
+ "@@Q_KY_R_COAT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 263291,
+      "Name": "Aythem's Coat of Information",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_EMBRYO_SAME@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 239835,
+      "Name": "Consanguineal Embryo of Annwn'Guinee",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_EMBRYO_LIKE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 239835,
+      "Name": "Consanguineal Embryo of Annwn'Guinee",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_PACT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 225987,
+      "HighId": 225988,
+      "Name": "Bracer of the First Pact",
+      "Ql": 1
+     },
+     {
+      "Id": 225989,
+      "HighId": 225990,
+      "Name": "Ring of the Second Pact",
+      "Ql": 1
+     },
+     {
+      "Id": 225991,
+      "HighId": 225992,
+      "Name": "Band of the Third Pact",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_ESSENCE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 263308,
+      "Name": "Pattern Essence",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_BLUEPRINT@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 242658,
+      "Name": "Complete Blueprint Pattern of 'Weary Empath Min-Ji Liu'",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_RING@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 238914,
+      "HighId": 238915,
+      "Name": "Ring of Divine Teardrops",
+      "Ql": 150
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_KY_R_VANWARD@@": {
+  "Entries": [
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 6
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263280,
+      "Name": "Nano Crystal (Pr0n0wnzm3nt 0f H4xx)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 5
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263245,
+      "Name": "Nano Crystal (Greater Predator)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 8
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263252,
+      "Name": "Nano Crystal (Greater Gunslinger)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 10
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263284,
+      "Name": "Nano Crystal (Poisoned Wounds)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 9
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263254,
+      "HighId": 263255,
+      "Name": "Ephemeral Annoyance",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 3
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263304,
+      "Name": "Nano Crystal (Miniaturization)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 4
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263262,
+      "Name": "Nano Crystal (NCU Crash)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 14
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263286,
+      "Name": "Guard of the Noble Knight",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 2
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263248,
+      "Name": "Nano Crystal (Greater Kyudo)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 12
+     }
+    ],
+    "Items": [
+     {
+      "Id": 267879,
+      "Name": "Nano Crystal (Metaing's Improved Glacial Lance)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 11
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263267,
+      "Name": "Nano Crystal (Notum Overflow Injector)",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 15
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263289,
+      "HighId": 263290,
+      "Name": "Necklace of Alacrity",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 1
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263256,
+      "HighId": 263257,
+      "Name": "Deflection Amplifier",
+      "Ql": 2
+     }
+    ]
+   },
+   {
+    "If": [
+     {
+      "Stat": "Profession",
+      "Operator": "EqualTo",
+      "Value": 7
+     }
+    ],
+    "Items": [
+     {
+      "Id": 263294,
+      "Name": "Nano Crystal (My Enemy's Enemy is my Friend)",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ }
+}

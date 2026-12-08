@@ -1,0 +1,87 @@
+{
+ "Npc": "Ergo, Inferno Guardian of Shadows",
+ "Nodes": {
+  "n0": "Once again the sight of Ergo indicates the point of transition into a different part of this dimension of shadows. This time around, the metallic gatekeeper seems to be a bit less energetic than usual. Not the sparkly, humming and yes, a bit comical figure you have learned to know.\n\nAfter observing him for a second, you realize that it is the last thing that is missing. There is nothing joyful about this instance of Ergo.\n\nHe does not seem to notice you at all.",
+  "n1": "A slight turning of the floating head is the only visual indication that Ergo is aware of your precence. A tiny screen flickers to life.\n\nBAD DATA ERROR",
+  "n2": "A slight turning of the floating head is the only visual indication that Ergo is aware of your precence. A tiny screen flickers to life.\n\nFORMULA TOO COMPLEX ERROR"
+ },
+ "Edges": {
+  "n0": {
+   "Greetings once again Ergo!": "n1"
+  },
+  "n1": {
+   "Is something wrong, Ergo?": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Recording": "20261207-215447",
+   "Time": "2026-12-08 01:03:46.862",
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Once again the sight of Ergo indicates the point of transition into a different part of this dimension of shadows. This time around, the metallic gatekeeper seems to be a bit less energetic than usual. Not the sparkly, humming and yes, a bit comical figure you have learned to know."
+    },
+    {
+     "Kind": 0,
+     "Text": "After observing him for a second, you realize that it is the last thing that is missing. There is nothing joyful about this instance of Ergo."
+    },
+    {
+     "Kind": 0,
+     "Text": "He does not seem to notice you at all."
+    },
+    {
+     "Kind": 3,
+     "Text": "1) Greetings once again Ergo! || 2) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Greetings once again Ergo!"
+    },
+    {
+     "Kind": 0,
+     "Text": "A slight turning of the floating head is the only visual indication that Ergo is aware of your precence. A tiny screen flickers to life."
+    },
+    {
+     "Kind": 0,
+     "Text": "BAD DATA ERROR"
+    },
+    {
+     "Kind": 0,
+     "Text": ""
+    },
+    {
+     "Kind": 0,
+     "Text": ""
+    },
+    {
+     "Kind": 0,
+     "Text": ""
+    },
+    {
+     "Kind": 3,
+     "Text": "1) You aren't of much use here, are you? || 2) Is something wrong, Ergo? || 3) Goodbye"
+    },
+    {
+     "Kind": 2,
+     "Text": "Is something wrong, Ergo?"
+    },
+    {
+     "Kind": 0,
+     "Text": "A slight turning of the floating head is the only visual indication that Ergo is aware of your precence. A tiny screen flickers to life."
+    },
+    {
+     "Kind": 0,
+     "Text": "FORMULA TOO COMPLEX ERROR"
+    },
+    {
+     "Kind": 0,
+     "Text": ""
+    }
+   ]
+  }
+ ]
+}

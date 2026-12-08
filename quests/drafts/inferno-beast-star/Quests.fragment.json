@@ -1,0 +1,138 @@
+[
+ {
+  "Hash": "@@Q_BS_TALK_PAST@@",
+  "Name": "Guarding the Source (Beast Star)",
+  "Title": "Talk to One Who Talks with the Past",
+  "Description": "Talk to One Who Talks with the Past<BR><BR>One Who is Invited Last says the Source is in danger and that One Who Talks with the Past, in the Valley of the Dead, knows what was lost. Talk to him.<BR><BR><font color=\"#FFFFFF\">Talk to One Who Talks with the Past</font><BR><font color=\"#006699\">Bring the Temporal Recovery System Unit to Ergo</font><BR><font color=\"#006699\">Bring Ergo the Activation Code from Libra</font><BR><font color=\"#006699\">Fight The Beast</font><BR><font color=\"#006699\">Find Number Nine in the Pyramid</font><BR><font color=\"#006699\">Return to Ergo</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_ANA_NPC_TALKS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_BS_UNIT@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BS_UNIT@@",
+  "Name": "Guarding the Source (Beast Star)",
+  "Title": "Bring the Temporal Recovery System Unit to Ergo",
+  "Description": "Bring the Temporal Recovery System Unit to Ergo<BR><BR>One Who Talks with the Past let a Temporal Recovery System Unit fall somewhere near him. Find it on the ground and take it to Ergo, in Inferno at about 2800x375. If you cannot find it, ask him again.<BR><BR><font color=\"#909090\">Talk to One Who Talks with the Past</font><BR><font color=\"#FFFFFF\">Bring the Temporal Recovery System Unit to Ergo</font><BR><font color=\"#006699\">Bring Ergo the Activation Code from Libra</font><BR><font color=\"#006699\">Fight The Beast</font><BR><font color=\"#006699\">Find Number Nine in the Pyramid</font><BR><font color=\"#006699\">Return to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BS_NPC_ERGO@@",
+   "SpecItem": "@@Q_BS_ITEM_UNIT@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BS_CODE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BS_CODE@@",
+  "Name": "Guarding the Source (Beast Star)",
+  "Title": "Bring Ergo the Activation Code from Libra",
+  "Description": "Bring Ergo the Activation Code from Libra<BR><BR>Ergo wants the codes that Libra, the first of the Zodiacs in the middle of Pandemonium, carries. Kill Libra, take the Activation Code and give it to Ergo.<BR><BR><font color=\"#909090\">Talk to One Who Talks with the Past</font><BR><font color=\"#909090\">Bring the Temporal Recovery System Unit to Ergo</font><BR><font color=\"#FFFFFF\">Bring Ergo the Activation Code from Libra</font><BR><font color=\"#006699\">Fight The Beast</font><BR><font color=\"#006699\">Find Number Nine in the Pyramid</font><BR><font color=\"#006699\">Return to Ergo</font>",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BS_NPC_ERGO@@",
+   "SpecItem": "@@Q_BS_ITEM_CODE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BS_BEAST@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BS_BEAST@@",
+  "Name": "Guarding the Source (Beast Star)",
+  "Title": "Fight The Beast",
+  "Description": "Fight The Beast<BR><BR>With the code Ergo can follow The Beast, in the heart of Pandemonium. Join the fight against The Beast and stay close; you do not have to see it die.<BR><BR><font color=\"#909090\">Talk to One Who Talks with the Past</font><BR><font color=\"#909090\">Bring the Temporal Recovery System Unit to Ergo</font><BR><font color=\"#909090\">Bring Ergo the Activation Code from Libra</font><BR><font color=\"#FFFFFF\">Fight The Beast</font><BR><font color=\"#006699\">Find Number Nine in the Pyramid</font><BR><font color=\"#006699\">Return to Ergo</font>",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BS_MOB_BEAST@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BS_NINE@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BS_NINE@@",
+  "Name": "Guarding the Source (Beast Star)",
+  "Title": "Find Number Nine in the Pyramid",
+  "Description": "Find Number Nine in the Pyramid<BR><BR>Go to the Pyramid in the Broken Shores, on Rubi-Ka, and find Number Nine there. Select him.<BR><BR><font color=\"#909090\">Talk to One Who Talks with the Past</font><BR><font color=\"#909090\">Bring the Temporal Recovery System Unit to Ergo</font><BR><font color=\"#909090\">Bring Ergo the Activation Code from Libra</font><BR><font color=\"#909090\">Fight The Beast</font><BR><font color=\"#FFFFFF\">Find Number Nine in the Pyramid</font><BR><font color=\"#006699\">Return to Ergo</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_BS_NPC_NUMBER_NINE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_BS_RETURN@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_BS_RETURN@@",
+  "Name": "Guarding the Source (Beast Star)",
+  "Title": "Return to Ergo",
+  "Description": "Return to Ergo<BR><BR>You found Number Nine. Go back to Ergo in Inferno.<BR><BR><font color=\"#909090\">Talk to One Who Talks with the Past</font><BR><font color=\"#909090\">Bring the Temporal Recovery System Unit to Ergo</font><BR><font color=\"#909090\">Bring Ergo the Activation Code from Libra</font><BR><font color=\"#909090\">Fight The Beast</font><BR><font color=\"#909090\">Find Number Nine in the Pyramid</font><BR><font color=\"#FFFFFF\">Return to Ergo</font>",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_BS_R_STAR@@",
+   "Credits": 0,
+   "Xp": 0
+  }
+ }
+]

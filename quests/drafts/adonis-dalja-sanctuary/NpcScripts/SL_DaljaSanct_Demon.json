@@ -1,0 +1,45 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "SL_DaljaSanct_Demon",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Say": "Who wakes me? Speak quickly. I will not stay."
+    },
+    {
+     "Wait": 360000
+    },
+    {
+     "Say": "Enough. Dalja calls me back."
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  },
+  {
+   "On": "Dialog",
+   "Event": 1,
+   "Once": true,
+   "Interrupts": true,
+   "Do": [
+    {
+     "Wait": 5000
+    },
+    {
+     "Say": "We are done. Do not call me again."
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@NPC_DSA_INFERNAL_DEMON@@"
+  }
+ ]
+}

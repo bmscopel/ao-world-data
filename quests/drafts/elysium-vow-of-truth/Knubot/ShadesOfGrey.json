@@ -1,0 +1,212 @@
+{
+ "Npcs": [
+  "@@Q_VOT_NPC_SHADES_OF_GREY@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_MEET@@"
+   ],
+   "Say": "meet"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_HIDES@@"
+   ],
+   "Say": "hides_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_GLAND@@"
+   ],
+   "Say": "gland_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_DELIVER@@"
+   ],
+   "Say": "text_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_SLAYERS@@"
+   ],
+   "Say": "slayers_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_RAFTER@@"
+   ],
+   "Say": "rafter_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_VOT_TEXT_DELIVER@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_hides": {
+   "Text": "Here are the hides.",
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_HIDES@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_gland": {
+   "Text": "Here is the tear gland.",
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_GLAND@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_text": {
+   "Text": "Here is the Ancient text.",
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_DELIVER@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_hides": {
+   "Text": "I lost the hides.",
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_HIDES@@",
+    "!has @@Q_VOT_ITEM_HIDES@@"
+   ],
+   "Goto": "hides_again"
+  },
+  "lost_gland": {
+   "Text": "I lost the tear gland.",
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_GLAND@@",
+    "!has @@Q_VOT_ITEM_GLAND@@"
+   ],
+   "Goto": "gland_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}A figure stands half in shadow, watching you.{/emote}Few come this far."
+  },
+  "meet": {
+   "Text": [
+    "{completequest @@Q_VOT_TEXT_MEET@@}",
+    "{emote}Shades of Grey looks at the text in your pack.{/emote}",
+    "{delay 1}So the Yutto sent you. I will take that text, but not yet. The Stalking Slayers north-east of here have hides I need. Kill five and bring me the hides."
+   ]
+  },
+  "slayers_busy": {
+   "Text": "Five Stalking Slayers, north-east of here. Bring me their hides."
+  },
+  "hides_ready": {
+   "Text": "You have the hides.",
+   "Replies": [
+    "give_hides",
+    "lost_hides"
+   ]
+  },
+  "hides_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_HIDES@@ 1}",
+    "{emote}Shades of Grey nods at a bundle by the rocks.{/emote}You dropped these on the way up. Take them, then give them to me."
+   ]
+  },
+  "hides_taken": {
+   "Text": [
+    "{completequest @@Q_VOT_TEXT_HIDES@@}",
+    "Good. Now something harder.",
+    "{delay 2}Below the cliff behind me live the Rafters. Bring me a Rafter tear gland."
+   ]
+  },
+  "rafter_busy": {
+   "Text": "The Rafters are below the cliff behind me. I need a tear gland."
+  },
+  "gland_ready": {
+   "Text": "You have the gland.",
+   "Replies": [
+    "give_gland",
+    "lost_gland"
+   ]
+  },
+  "gland_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_GLAND@@ 1}",
+    "{emote}Shades of Grey holds out a gland, still wet.{/emote}The Rafter you killed had two. Here."
+   ]
+  },
+  "gland_taken": {
+   "Text": [
+    "{completequest @@Q_VOT_TEXT_GLAND@@}",
+    "{emote}Shades of Grey turns the gland in the light.{/emote}",
+    "{delay 2}You have earned this ring. Now I will take the text. Speak to me again."
+   ]
+  },
+  "text_ready": {
+   "Text": "Give me the Ancient text.",
+   "Replies": [
+    "give_text"
+   ]
+  },
+  "text_taken": {
+   "Text": [
+    "{completequest @@Q_VOT_TEXT_DELIVER@@}",
+    "It is safe with me. Tell the Yutto its vow is kept."
+   ]
+  },
+  "all_done": {
+   "Text": "The text is safe. Go well."
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  }
+ },
+ "Trades": {
+  "hides": {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_HIDES@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VOT_ITEM_HIDES@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "hides_taken"
+  },
+  "gland": {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_GLAND@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VOT_ITEM_GLAND@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "gland_taken"
+  },
+  "text": {
+   "If": [
+    "HasQuest @@Q_VOT_TEXT_DELIVER@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VOT_ITEM_TEXT@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "text_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

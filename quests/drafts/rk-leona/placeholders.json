@@ -1,0 +1,26 @@
+{
+ "@@Q_LEO_PETER@@": {
+  "kind": "quest",
+  "quest": "rk-leona"
+ },
+ "@@Q_LEO_DOLL@@": {
+  "kind": "quest",
+  "quest": "rk-leona"
+ },
+ "@@Q_LEO_R_LANTERN@@": {
+  "kind": "reward",
+  "quest": "rk-leona"
+ },
+ "@@Q_LEO_NPC_LEONA@@": {
+  "kind": "npc",
+  "quest": "rk-leona"
+ },
+ "@@Q_LEO_MOB_PETER@@": {
+  "kind": "mob",
+  "quest": "rk-leona"
+ },
+ "@@Q_LEO_ITEM_DOLL@@": {
+  "kind": "item",
+  "quest": "rk-leona"
+ }
+}

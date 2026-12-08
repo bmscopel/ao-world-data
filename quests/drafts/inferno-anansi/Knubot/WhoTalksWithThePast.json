@@ -1,0 +1,518 @@
+{
+ "Npcs": [
+  "@@Q_ANA_NPC_TALKS@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_ANA_A1_RETURN@@"
+   ],
+   "Say": "a1_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_A2_RETURN@@"
+   ],
+   "Say": "a2_done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_INFO@@"
+   ],
+   "Say": "info_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_DATA@@"
+   ],
+   "Say": "data_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_SOULKEY@@"
+   ],
+   "Say": "key_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_MEDICINE@@"
+   ],
+   "Say": "med_wait"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_FINAL_RETURN@@"
+   ],
+   "Say": "final"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ANA_DEVOTEE@@,@@Q_ANA_PROTECTOR@@,@@Q_ANA_SCRIBE@@"
+   ],
+   "Say": "a2_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ANA_SHY@@,@@Q_ANA_BOLD@@,@@Q_ANA_CALAMITY@@"
+   ],
+   "Say": "a3_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_ANA_GUARDIAN@@"
+   ],
+   "Say": "a4_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ANA_ORATOR@@,@@Q_ANA_SPEAKER@@,@@Q_ANA_STORYTELLER@@"
+   ],
+   "Say": "a5_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_ANA_RIGHT_HAND@@,@@Q_ANA_LEFT_HAND@@"
+   ],
+   "Say": "a7_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_FINAL_RETURN@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_MEDICINE@@ expired"
+   ],
+   "Say": "med_expired"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_MEDICINE@@ done"
+   ],
+   "Say": "offer_a7"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_SOULKEY@@ done"
+   ],
+   "Say": "offer_a6"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_DATA@@ done"
+   ],
+   "Say": "offer_a5"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_INFO@@ done"
+   ],
+   "Say": "offer_a4"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_A2_RETURN@@ done"
+   ],
+   "Say": "offer_a3"
+  },
+  {
+   "If": [
+    "quest @@Q_ANA_A1_RETURN@@ done"
+   ],
+   "Say": "offer_a2"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "accept_a2": {
+   "Text": "What comes next?",
+   "If": [
+    "!quest @@Q_ANA_DEVOTEE@@ done",
+    "!HasQuest @@Q_ANA_DEVOTEE@@"
+   ],
+   "Goto": "a2_given"
+  },
+  "accept_a3": {
+   "Text": "What comes next?",
+   "If": [
+    "!quest @@Q_ANA_SHY@@ done",
+    "!HasQuest @@Q_ANA_SHY@@"
+   ],
+   "Goto": "a3_given"
+  },
+  "accept_a4": {
+   "Text": "What comes next?",
+   "If": [
+    "!quest @@Q_ANA_GUARDIAN@@ done",
+    "!HasQuest @@Q_ANA_GUARDIAN@@"
+   ],
+   "Goto": "a4_given"
+  },
+  "accept_a5": {
+   "Text": "What comes next?",
+   "If": [
+    "!quest @@Q_ANA_ORATOR@@ done",
+    "!HasQuest @@Q_ANA_ORATOR@@"
+   ],
+   "Goto": "a5_given"
+  },
+  "accept_a6": {
+   "Text": "What do you need?",
+   "If": [
+    "!quest @@Q_ANA_MEDICINE@@ done",
+    "!HasQuest @@Q_ANA_MEDICINE@@"
+   ],
+   "Goto": "a6_given"
+  },
+  "retry_a6": {
+   "Text": "Let me try again.",
+   "If": [
+    "quest @@Q_ANA_MEDICINE@@ expired"
+   ],
+   "Goto": "a6_given"
+  },
+  "accept_a7": {
+   "Text": "What comes next?",
+   "If": [
+    "!quest @@Q_ANA_RIGHT_HAND@@ done",
+    "!HasQuest @@Q_ANA_RIGHT_HAND@@"
+   ],
+   "Goto": "a7_given"
+  },
+  "hand_in": {
+   "Text": "I have it.",
+   "If": [
+    "HasAnyQuest @@Q_ANA_INFO@@,@@Q_ANA_DATA@@,@@Q_ANA_SOULKEY@@,@@Q_ANA_MEDICINE@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_info": {
+   "Text": "I lost the Concentrated Psychic Information.",
+   "If": [
+    "HasQuest @@Q_ANA_INFO@@",
+    "!has @@Q_ANA_ITEM_PSYCHIC_INFO@@"
+   ],
+   "Goto": "new_info"
+  },
+  "lost_data": {
+   "Text": "I lost the Concentrated Psychic Data.",
+   "If": [
+    "HasQuest @@Q_ANA_DATA@@",
+    "!has @@Q_ANA_ITEM_PSYCHIC_DATA@@"
+   ],
+   "Goto": "new_data"
+  },
+  "lost_key": {
+   "Text": "I lost the Damaged Soul Key.",
+   "If": [
+    "HasQuest @@Q_ANA_SOULKEY@@",
+    "!has @@Q_ANA_ITEM_SOUL_KEY@@"
+   ],
+   "Goto": "new_key"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The Yutto murmurs to someone who is not there.{/emote}The past speaks, if you listen."
+  },
+  "later": {
+   "Text": "The past is patient. I am less so."
+  },
+  "trade": {
+   "Text": [
+    "Give it to me.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "That is not what the past asks for."
+  },
+  "offer_a2": {
+   "Text": "One Who Learns the Past sent you. Good. The Anansi in Burning Marshes are next.",
+   "Replies": [
+    "accept_a2",
+    "decline"
+   ]
+  },
+  "a1_done": {
+   "Text": [
+    "{completequest @@Q_ANA_A1_RETURN@@}",
+    "One Who Learns the Past sent you, and the Dreamkeeper dreams no more. Good.",
+    "{delay 2}The Anansi in Burning Marshes are next."
+   ],
+   "Replies": [
+    "accept_a2",
+    "decline"
+   ]
+  },
+  "a2_given": {
+   "Text": [
+    "{givequest @@Q_ANA_DEVOTEE@@}",
+    "In Burning Marshes: five Devotees, five Protectors, and then their Scribe. Come back when the Scribe writes no more."
+   ]
+  },
+  "a2_busy": {
+   "Text": "Five Devotees, five Protectors, then the Scribe, in Burning Marshes."
+  },
+  "a2_done": {
+   "Text": [
+    "{completequest @@Q_ANA_A2_RETURN@@}",
+    "Their words are fewer now. Good.",
+    "{delay 2}The Eremites hold the Anansi's thoughts. I want those thoughts."
+   ],
+   "Replies": [
+    "accept_a3",
+    "decline"
+   ]
+  },
+  "offer_a3": {
+   "Text": "The Eremites still hold the Anansi's thoughts.",
+   "Replies": [
+    "accept_a3",
+    "decline"
+   ]
+  },
+  "a3_given": {
+   "Text": [
+    "{givequest @@Q_ANA_SHY@@}",
+    "Five Shy Eremites, five Bold Eremites, then the Calamity Eremite. What they think will stay with you. Bring it to me."
+   ]
+  },
+  "a3_busy": {
+   "Text": "Shy Eremites, Bold Eremites, then the Calamity Eremite."
+  },
+  "info_wait": {
+   "Text": "You carry their thoughts. Give me the Concentrated Psychic Information.",
+   "Replies": [
+    "hand_in",
+    "lost_info"
+   ]
+  },
+  "info_done": {
+   "Text": [
+    "{completequest @@Q_ANA_INFO@@}",
+    "So much noise in so small a thing. Take this prototype. It is flawed, but so are we all.",
+    "{delay 2}There is a guardian whose dissent I would hear."
+   ],
+   "Replies": [
+    "accept_a4",
+    "decline"
+   ]
+  },
+  "offer_a4": {
+   "Text": "There is a guardian whose dissent I would hear.",
+   "Replies": [
+    "accept_a4",
+    "decline"
+   ]
+  },
+  "a4_given": {
+   "Text": [
+    "{givequest @@Q_ANA_GUARDIAN@@}",
+    "Kill the Guardian of Dissent and bring me the Concentrated Psychic Data it leaves with you."
+   ]
+  },
+  "a4_busy": {
+   "Text": "The Guardian of Dissent still argues. Silence it."
+  },
+  "data_wait": {
+   "Text": "Give me the Concentrated Psychic Data.",
+   "Replies": [
+    "hand_in",
+    "lost_data"
+   ]
+  },
+  "data_done": {
+   "Text": [
+    "{completequest @@Q_ANA_DATA@@}",
+    "Yes. Now I know where their stories are told.",
+    "{delay 2}Silence the tellers."
+   ],
+   "Replies": [
+    "accept_a5",
+    "decline"
+   ]
+  },
+  "offer_a5": {
+   "Text": "The Anansi tellers are still telling.",
+   "Replies": [
+    "accept_a5",
+    "decline"
+   ]
+  },
+  "a5_given": {
+   "Text": [
+    "{givequest @@Q_ANA_ORATOR@@}",
+    "Five Orators, five Speakers, then the Storyteller. The Storyteller holds a key. Bring it to me."
+   ]
+  },
+  "a5_busy": {
+   "Text": "Orators, Speakers, then the Storyteller."
+  },
+  "key_wait": {
+   "Text": "Give me the Damaged Soul Key.",
+   "Replies": [
+    "hand_in",
+    "lost_key"
+   ]
+  },
+  "key_done": {
+   "Text": [
+    "{completequest @@Q_ANA_SOULKEY@@}",
+    "Damaged, but it still turns. Take what is yours.",
+    "{delay 2}Now I need a medicine, and I need it soon."
+   ],
+   "Replies": [
+    "accept_a6",
+    "decline"
+   ]
+  },
+  "offer_a6": {
+   "Text": "I still need that medicine, and I need it soon.",
+   "Replies": [
+    "accept_a6",
+    "decline"
+   ]
+  },
+  "a6_given": {
+   "Text": [
+    "{givequest @@Q_ANA_MEDICINE@@}",
+    "A Brimstone Heart from the Brimstone Demon, and a Scalding Weaver Skin from the Scalding Weaver in Sorrow Pass. Combine them into Biomechanical Medicine.",
+    "{delay 2}You have thirteen hours. After that it is too late."
+   ]
+  },
+  "med_wait": {
+   "Text": "The Biomechanical Medicine. Quickly.",
+   "Replies": [
+    "hand_in"
+   ]
+  },
+  "med_expired": {
+   "Text": "Too late. The moment passed. If you are willing, we can try again.",
+   "Replies": [
+    "retry_a6",
+    "decline"
+   ]
+  },
+  "med_done": {
+   "Text": [
+    "{completequest @@Q_ANA_MEDICINE@@}",
+    "In time. Thank you.",
+    "{delay 2}One task remains: Anansi's own hands."
+   ],
+   "Replies": [
+    "accept_a7",
+    "decline"
+   ]
+  },
+  "offer_a7": {
+   "Text": "One task remains: Anansi's own hands.",
+   "Replies": [
+    "accept_a7",
+    "decline"
+   ]
+  },
+  "a7_given": {
+   "Text": [
+    "{givequest @@Q_ANA_RIGHT_HAND@@}",
+    "Anansi's Right Hand, then Anansi's Left Hand. Without them it cannot weave."
+   ]
+  },
+  "a7_busy": {
+   "Text": "The Right Hand first, then the Left."
+  },
+  "final": {
+   "Text": [
+    "{completequest @@Q_ANA_FINAL_RETURN@@}",
+    "The weaving stops. The past is ours again.",
+    "{delay 2}Take this implant. There is rage in it, and you have earned the right to use it."
+   ]
+  },
+  "new_info": {
+   "Text": [
+    "{spawn @@Q_ANA_ITEM_PSYCHIC_INFO@@ 1}",
+    "{emote}The Yutto closes its eyes and listens.{/emote}The Eremites' thoughts still echo. I have drawn them out again. Do not lose them twice."
+   ],
+   "Fail": "full"
+  },
+  "new_data": {
+   "Text": [
+    "{spawn @@Q_ANA_ITEM_PSYCHIC_DATA@@ 1}",
+    "{emote}The Yutto closes its eyes and listens.{/emote}The Guardian's dissent still lingers. Here it is again."
+   ],
+   "Fail": "full"
+  },
+  "new_key": {
+   "Text": [
+    "{spawn @@Q_ANA_ITEM_SOUL_KEY@@ 1}",
+    "{emote}The Yutto closes its eyes and listens.{/emote}The Storyteller's key remembers its lock. Take it, and keep it this time."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "You carry too much already. Make room, then ask me again."
+  },
+  "all_done": {
+   "Text": "The past is quiet now. Thanks to you."
+  }
+ },
+ "Trades": {
+  "psychic_info": {
+   "If": [
+    "HasQuest @@Q_ANA_INFO@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ANA_ITEM_PSYCHIC_INFO@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "info_done"
+  },
+  "psychic_data": {
+   "If": [
+    "HasQuest @@Q_ANA_DATA@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ANA_ITEM_PSYCHIC_DATA@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "data_done"
+  },
+  "soul_key": {
+   "If": [
+    "HasQuest @@Q_ANA_SOULKEY@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ANA_ITEM_SOUL_KEY@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "key_done"
+  },
+  "medicine": {
+   "If": [
+    "HasQuest @@Q_ANA_MEDICINE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_ANA_ITEM_MEDICINE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "med_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

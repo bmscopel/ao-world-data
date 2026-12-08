@@ -1,0 +1,291 @@
+[
+ {
+  "Hash": "@@Q_OSU_RECIPE@@",
+  "Name": "Omni Start-Up: Bronto Sausage",
+  "Title": "Take the recipe to the OT Bronto Chef",
+  "Description": "Take the recipe to the OT Bronto Chef<BR><BR>Sydney Finn in Galway Shire gave you a Bronto Sausage Recipe. The OT Bronto Chef works further east in Galway Shire, at about 485 x 870.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_BRONTO_CHEF@@",
+   "SpecItem": "@@Q_OSU_ITEM_RECIPE@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "None",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSU_BURGER@@",
+  "Reward": {
+   "Hash": "@@Q_OSU_R_RECIPE@@",
+   "Credits": 200,
+   "Xp": 300
+  },
+  "StartItems": [
+   {
+    "Id": 258251,
+    "Name": "Bronto Sausage Recipe",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_BURGER@@",
+  "Name": "Omni Start-Up: Bronto Burger",
+  "Title": "Take the Bronto Burger to Mr. Blake",
+  "Description": "Take the Bronto Burger to Mr. Blake<BR><BR>The OT Bronto Chef wants Mr. Blake to taste his burger. Mr. Blake is in Rome Blue, at about 646 x 426, next to the Trade Department bar.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_MR_BLAKE@@",
+   "SpecItem": "@@Q_OSU_ITEM_BRONTO_BURGER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSU_TRANSCEIVER@@",
+  "Reward": {
+   "Hash": "@@Q_OSU_R_BURGER@@",
+   "Credits": 300,
+   "Xp": 400
+  },
+  "StartItems": [
+   {
+    "Id": 258676,
+    "Name": "Bronto Burger",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_TRANSCEIVER@@",
+  "Name": "Omni Start-Up: Radio Transceiver",
+  "Title": "Take the Radio Transceiver to Lt. Echholt",
+  "Description": "Take the Radio Transceiver to Lt. Echholt<BR><BR>Mr. Blake gave you a Radio Transceiver for Lieutenant Echholt. He is in Omni Forest, at about 478 x 1817.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_LT_ECHHOLT@@",
+   "SpecItem": "@@Q_OSU_ITEM_RADIO_TRANSCEIVER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OSU_R_HELMET@@",
+   "Credits": 300,
+   "Xp": 500
+  },
+  "StartItems": [
+   {
+    "Id": 245581,
+    "Name": "Radio Transceiver",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_WHISKEY@@",
+  "Name": "Omni Start-Up: A Drink for the Lieutenant",
+  "Title": "Bring Lt. Echholt a bottle of Scottish Whiskey",
+  "Description": "Bring Lt. Echholt a bottle of Scottish Whiskey<BR><BR>Mr. Blake says Lieutenant Echholt never turns down a drink. Buy a Scottish Whiskey Group - Vintage xI at the Trade Department bar next to Mr. Blake in Rome Blue and give it to the Lieutenant in Omni Forest.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_LT_ECHHOLT@@",
+   "SpecItem": "@@Q_OSU_ITEM_WHISKEY@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OSU_R_PACK@@",
+   "Credits": 300,
+   "Xp": 500
+  }
+ },
+ {
+  "Hash": "@@Q_OSU_GLOVES@@",
+  "Name": "Omni Start-Up: Tattered Gloves",
+  "Title": "Take the Tattered Bronto Gloves to the OT Tailor",
+  "Description": "Take the Tattered Bronto Gloves to the OT Tailor<BR><BR>Lieutenant Echholt wants his Tattered Bronto Gloves mended. The OT Tailor is in Omni-1 Trade, at about 433 x 359.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OSU_ITEM_TATTERED_GLOVES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSU_ORDER@@",
+  "Reward": {
+   "Hash": "@@Q_OSU_R_TREATMENT@@",
+   "Credits": 400,
+   "Xp": 600
+  },
+  "StartItems": [
+   {
+    "Id": 258253,
+    "Name": "Tattered Bronto Gloves",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_ORDER@@",
+  "Name": "Omni Start-Up: Bronto Hides",
+  "Title": "Take the Purchase Order to the Bronto Drover Apprentice",
+  "Description": "Take the Purchase Order to the Bronto Drover Apprentice<BR><BR>The OT Tailor needs fresh hides. Take his Purchase Order to the Bronto Drover Apprentice in the pen at Harry's, Lush Fields, at about 2890 x 2905.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_BRONTO_DROVER_APPRENTICE@@",
+   "SpecItem": "@@Q_OSU_ITEM_PURCHASE_ORDER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSU_HIDES@@",
+  "Reward": {
+   "Credits": 200,
+   "Xp": 400
+  },
+  "StartItems": [
+   {
+    "Id": 258254,
+    "Name": "Purchase Order",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_HIDES@@",
+  "Name": "Omni Start-Up: Bronto Hides",
+  "Title": "Take the Stack of Bronto Hides to the OT Tailor",
+  "Description": "Take the Stack of Bronto Hides to the OT Tailor<BR><BR>The Apprentice filled the order. Take the Stack of Bronto Hides back to the OT Tailor in Omni-1 Trade.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_TAILOR@@",
+   "SpecItem": "@@Q_OSU_ITEM_BRONTO_HIDES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSU_ANALYZER@@",
+  "Reward": {
+   "Hash": "@@Q_OSU_R_LEATHER@@",
+   "Credits": 500,
+   "Xp": 800
+  },
+  "StartItems": [
+   {
+    "Id": 258255,
+    "Name": "Stack of Bronto Hides",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_ANALYZER@@",
+  "Name": "Omni Start-Up: Sonic Analyzer",
+  "Title": "Take the Sonic Analyzer to the OT Party Mixer",
+  "Description": "Take the Sonic Analyzer to the OT Party Mixer<BR><BR>The OT Tailor has a Sonic Analyzer that belongs to the OT Party Mixer at Baboons, in Omni-1 Entertainment.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_OT_PARTY_MIXER@@",
+   "SpecItem": "@@Q_OSU_ITEM_SONIC_ANALYZER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_OSU_THERMOS@@",
+  "Reward": {
+   "Hash": "@@Q_OSU_R_MICROPHONE@@",
+   "Credits": 500,
+   "Xp": 800
+  },
+  "StartItems": [
+   {
+    "Id": 258258,
+    "Name": "Sonic Analyzer",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_OSU_THERMOS@@",
+  "Name": "Omni Start-Up: The Thermos",
+  "Title": "Take the Thermos back to Sydney Finn",
+  "Description": "Take the Thermos back to Sydney Finn<BR><BR>The OT Party Mixer has a Thermos that Sydney Finn left at the bar. Take it back to Sydney in Galway Shire, at about 205 x 880.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_OSU_NPC_SYDNEY_FINN@@",
+   "SpecItem": "@@Q_OSU_ITEM_THERMOS@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_OSU_R_DOLL@@",
+   "Credits": 1000,
+   "Xp": 1500
+  },
+  "StartItems": [
+   {
+    "Id": 258256,
+    "Name": "Thermos",
+    "Quality": 1
+   }
+  ]
+ }
+]

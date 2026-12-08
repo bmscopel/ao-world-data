@@ -1,0 +1,549 @@
+{
+ "Npcs": [
+  "@@Q_VOT_NPC_VOW_OF_TRUTH@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_VOT_FROZEN_RETURN@@"
+   ],
+   "Say": "frozen_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_FLUX@@",
+    "HasQuest @@Q_VOT_ROOT_CORAL@@",
+    "HasQuest @@Q_VOT_ROOT_MIRE@@",
+    "HasQuest @@Q_VOT_ROOT_CRYSTAL@@"
+   ],
+   "Say": "roots_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_HIA_RETURN@@"
+   ],
+   "Say": "hiathlin_ready"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VOT_TEXT_MEET@@,@@Q_VOT_TEXT_SLAYERS@@,@@Q_VOT_TEXT_HIDES@@,@@Q_VOT_TEXT_RAFTER@@,@@Q_VOT_TEXT_GLAND@@,@@Q_VOT_TEXT_DELIVER@@"
+   ],
+   "Say": "text_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VOT_FROZEN_SPIDERS@@,@@Q_VOT_FROZEN_SHADOWS@@"
+   ],
+   "Say": "frozen_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VOT_ROOT_FLUX_KILL@@,@@Q_VOT_ROOT_CORAL_KILL@@,@@Q_VOT_ROOT_MIRE_KILL@@,@@Q_VOT_ROOT_CRYSTAL_KILL@@,@@Q_VOT_ROOT_FLUX@@,@@Q_VOT_ROOT_CORAL@@,@@Q_VOT_ROOT_MIRE@@,@@Q_VOT_ROOT_CRYSTAL@@"
+   ],
+   "Say": "roots_busy"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_VOT_HIA_CAGEY@@,@@Q_VOT_HIA_FISSURE@@,@@Q_VOT_HIA_MALAH_BEHN@@,@@Q_VOT_HIA_HOATHLAN@@,@@Q_VOT_HIA_BRISK@@,@@Q_VOT_HIA_MALAH_ANA@@,@@Q_VOT_HIA_MALAH@@,@@Q_VOT_HIA_MALAH_DREN@@,@@Q_VOT_HIA_LOOKOUT@@"
+   ],
+   "Say": "hiathlin_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_VOT_ERGO@@"
+   ],
+   "Say": "ergo_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_VOT_ERGO@@ done"
+   ],
+   "Say": "all_done"
+  },
+  {
+   "If": [
+    "quest @@Q_VOT_HIA_RETURN@@ done"
+   ],
+   "Say": "offer_ergo"
+  },
+  {
+   "If": [
+    "quest @@Q_VOT_ROOT_FLUX@@ done"
+   ],
+   "Say": "offer_hiathlin"
+  },
+  {
+   "If": [
+    "quest @@Q_VOT_FROZEN_RETURN@@ done"
+   ],
+   "Say": "offer_roots"
+  },
+  {
+   "If": [
+    "quest @@Q_VOT_TEXT_DELIVER@@ done"
+   ],
+   "Say": "offer_frozen"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 59
+    },
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 151
+    },
+    {
+     "Operator": "And"
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "not_now"
+  }
+ ],
+ "Replies": {
+  "ask_text": {
+   "Text": "What truth do you need carried?",
+   "If": [
+    "!HasQuest @@Q_VOT_TEXT_MEET@@",
+    "!quest @@Q_VOT_TEXT_MEET@@ done"
+   ],
+   "Goto": "text"
+  },
+  "accept_text": {
+   "Text": "I will take it to him.",
+   "If": [
+    "!HasQuest @@Q_VOT_TEXT_MEET@@",
+    "!quest @@Q_VOT_TEXT_MEET@@ done"
+   ],
+   "Goto": "text_given"
+  },
+  "accept_frozen": {
+   "Text": "I will bring them.",
+   "If": [
+    "!HasQuest @@Q_VOT_FROZEN_SPIDERS@@",
+    "!quest @@Q_VOT_FROZEN_SPIDERS@@ done",
+    "quest @@Q_VOT_TEXT_DELIVER@@ done"
+   ],
+   "Goto": "frozen_given"
+  },
+  "accept_roots": {
+   "Text": "I will gather the roots.",
+   "If": [
+    "!HasAnyQuest @@Q_VOT_ROOT_FLUX_KILL@@,@@Q_VOT_ROOT_CORAL_KILL@@,@@Q_VOT_ROOT_MIRE_KILL@@,@@Q_VOT_ROOT_CRYSTAL_KILL@@,@@Q_VOT_ROOT_FLUX@@,@@Q_VOT_ROOT_CORAL@@,@@Q_VOT_ROOT_MIRE@@,@@Q_VOT_ROOT_CRYSTAL@@",
+    "!quest @@Q_VOT_ROOT_FLUX@@ done",
+    "quest @@Q_VOT_FROZEN_RETURN@@ done"
+   ],
+   "Goto": "roots_given"
+  },
+  "accept_hiathlin": {
+   "Text": "I will bring you the Soulcatcher.",
+   "If": [
+    "!HasQuest @@Q_VOT_HIA_CAGEY@@",
+    "!quest @@Q_VOT_HIA_CAGEY@@ done",
+    "quest @@Q_VOT_ROOT_FLUX@@ done"
+   ],
+   "Goto": "hiathlin_given"
+  },
+  "accept_ergo": {
+   "Text": "Show me the way.",
+   "If": [
+    "!HasQuest @@Q_VOT_ERGO@@",
+    "!quest @@Q_VOT_ERGO@@ done",
+    "quest @@Q_VOT_HIA_RETURN@@ done"
+   ],
+   "Goto": "ergo_given"
+  },
+  "give_frozen": {
+   "Text": "Here are the bone and the goblet.",
+   "If": [
+    "HasQuest @@Q_VOT_FROZEN_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_roots": {
+   "Text": "Here are the four root samples.",
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_FLUX@@",
+    "HasQuest @@Q_VOT_ROOT_CORAL@@",
+    "HasQuest @@Q_VOT_ROOT_MIRE@@",
+    "HasQuest @@Q_VOT_ROOT_CRYSTAL@@"
+   ],
+   "Goto": "trade"
+  },
+  "give_hiathlin": {
+   "Text": "Here is the Hiathlin Soulcatcher.",
+   "If": [
+    "HasQuest @@Q_VOT_HIA_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_text": {
+   "Text": "I lost the Ancient text.",
+   "If": [
+    "HasAnyQuest @@Q_VOT_TEXT_MEET@@,@@Q_VOT_TEXT_SLAYERS@@,@@Q_VOT_TEXT_HIDES@@,@@Q_VOT_TEXT_RAFTER@@,@@Q_VOT_TEXT_GLAND@@,@@Q_VOT_TEXT_DELIVER@@",
+    "!has @@Q_VOT_ITEM_TEXT@@"
+   ],
+   "Goto": "text_again"
+  },
+  "lost_bone": {
+   "Text": "I lost the spider bone.",
+   "If": [
+    "HasAnyQuest @@Q_VOT_FROZEN_SHADOWS@@,@@Q_VOT_FROZEN_RETURN@@",
+    "!has @@Q_VOT_ITEM_BONE@@"
+   ],
+   "Goto": "bone_again"
+  },
+  "lost_goblet": {
+   "Text": "I lost the goblet.",
+   "If": [
+    "HasQuest @@Q_VOT_FROZEN_RETURN@@",
+    "!has @@Q_VOT_ITEM_GOBLET@@"
+   ],
+   "Goto": "goblet_again"
+  },
+  "lost_root_flux": {
+   "Text": "I lost the Flux root sample.",
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_FLUX@@",
+    "!has @@Q_VOT_ITEM_ROOT_FLUX@@"
+   ],
+   "Goto": "root_flux_again"
+  },
+  "lost_root_coral": {
+   "Text": "I lost the Coral root sample.",
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_CORAL@@",
+    "!has @@Q_VOT_ITEM_ROOT_CORAL@@"
+   ],
+   "Goto": "root_coral_again"
+  },
+  "lost_root_mire": {
+   "Text": "I lost the Mire root sample.",
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_MIRE@@",
+    "!has @@Q_VOT_ITEM_ROOT_MIRE@@"
+   ],
+   "Goto": "root_mire_again"
+  },
+  "lost_root_crystal": {
+   "Text": "I lost the Crystal root sample.",
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_CRYSTAL@@",
+    "!has @@Q_VOT_ITEM_ROOT_CRYSTAL@@"
+   ],
+   "Goto": "root_crystal_again"
+  },
+  "lost_soulcatcher": {
+   "Text": "I lost the Soulcatcher.",
+   "If": [
+    "HasQuest @@Q_VOT_HIA_RETURN@@",
+    "!has @@Q_VOT_ITEM_SOULCATCHER@@"
+   ],
+   "Goto": "soulcatcher_again"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Yutto bows its head slowly.{/emote}",
+    "{delay 1}I have sworn to speak only truth, traveller. Truth is heavy. Will you help me carry some of it?"
+   ],
+   "Replies": [
+    "ask_text",
+    "decline"
+   ]
+  },
+  "not_now": {
+   "Text": "{emote}The Yutto regards you calmly.{/emote}Walk in truth, traveller."
+  },
+  "later": {
+   "Text": "Truth does not hurry. Return when you are ready."
+  },
+  "text": {
+   "Text": [
+    "This Ancient text belongs with Shades of Grey, who waits at 1672 x 624.",
+    "{delay 2}He will ask things of you before he takes it. Do as he asks, and give it into his hands."
+   ],
+   "Replies": [
+    "accept_text",
+    "decline"
+   ]
+  },
+  "text_given": {
+   "Text": [
+    "{givequest @@Q_VOT_TEXT_MEET@@}",
+    "Here is the text. Guard it well."
+   ]
+  },
+  "text_busy": {
+   "Text": "Shades of Grey still waits for the Ancient text.",
+   "Replies": [
+    "lost_text"
+   ]
+  },
+  "offer_frozen": {
+   "Text": [
+    "You carried the text faithfully. Now I seek two frozen things.",
+    "{delay 2}Slay five Shiver Spiders between Whispervale and Stormshelter for a Frozen Shiver Spider Bone. Then slay five Icy Shadows at the river mouth for a Frozen Goblet of Frost Breath."
+   ],
+   "Replies": [
+    "accept_frozen",
+    "decline"
+   ]
+  },
+  "frozen_given": {
+   "Text": [
+    "{givequest @@Q_VOT_FROZEN_SPIDERS@@}",
+    "Five spiders, then five shadows. Bring me both."
+   ]
+  },
+  "frozen_busy": {
+   "Text": "The bone and the goblet are still out in the cold.",
+   "Replies": [
+    "lost_bone"
+   ]
+  },
+  "frozen_ready": {
+   "Text": "{emote}Frost gathers on what you carry.{/emote}You have found them.",
+   "Replies": [
+    "give_frozen",
+    "lost_bone",
+    "lost_goblet"
+   ]
+  },
+  "frozen_taken": {
+   "Text": [
+    "{completequest @@Q_VOT_FROZEN_RETURN@@}",
+    "{emote}The Yutto holds the goblet without flinching from the cold.{/emote}",
+    "{delay 2}True ice, and a true deed. Take these sleeves."
+   ]
+  },
+  "offer_roots": {
+   "Text": [
+    "The Rafters hide their roots, and I would study them.",
+    "{delay 2}Slay four each of the Flux, Coral, Mire and Crystal Rafters. Bring me one root sample of each kind, all four together. Hunt them in any order."
+   ],
+   "Replies": [
+    "accept_roots",
+    "decline"
+   ]
+  },
+  "roots_given": {
+   "Text": [
+    "{givequest @@Q_VOT_ROOT_FLUX_KILL@@}",
+    "{givequest @@Q_VOT_ROOT_CORAL_KILL@@}",
+    "{givequest @@Q_VOT_ROOT_MIRE_KILL@@}",
+    "{givequest @@Q_VOT_ROOT_CRYSTAL_KILL@@}",
+    "Four kinds of Rafter, four roots. Bring them together."
+   ]
+  },
+  "roots_busy": {
+   "Text": "I need all four root samples together: Flux, Coral, Mire and Crystal.",
+   "Replies": [
+    "lost_root_flux",
+    "lost_root_coral",
+    "lost_root_mire",
+    "lost_root_crystal"
+   ]
+  },
+  "roots_ready": {
+   "Text": "{emote}The Yutto smells the damp earth on you.{/emote}All four roots.",
+   "Replies": [
+    "give_roots",
+    "lost_root_flux",
+    "lost_root_coral",
+    "lost_root_mire",
+    "lost_root_crystal"
+   ]
+  },
+  "roots_taken": {
+   "Text": [
+    "{completequest @@Q_VOT_ROOT_FLUX@@}",
+    "{completequest @@Q_VOT_ROOT_CORAL@@}",
+    "{completequest @@Q_VOT_ROOT_MIRE@@}",
+    "{completequest @@Q_VOT_ROOT_CRYSTAL@@}",
+    "They are what I hoped. Take this staff; it was made for patient hands."
+   ]
+  },
+  "offer_hiathlin": {
+   "Text": [
+    "The Hiathlins keep a Soulcatcher, a thing that feeds on souls.",
+    "{delay 2}First thin their numbers: ten Cagey Hoathlins south of the camp, ten Fissure Hiathlins to the west, five Malah-Behns in the cave. Then those who chant in the Chapel of Chants. Last, the Hiathlin Lookout carries the Soulcatcher."
+   ],
+   "Replies": [
+    "accept_hiathlin",
+    "decline"
+   ]
+  },
+  "hiathlin_given": {
+   "Text": [
+    "{givequest @@Q_VOT_HIA_CAGEY@@}",
+    "It is a long road. Your journal will keep count."
+   ]
+  },
+  "hiathlin_busy": {
+   "Text": "The Soulcatcher is not yet yours. Follow the road as your journal shows it."
+  },
+  "hiathlin_ready": {
+   "Text": "{emote}The Yutto steps back from what you carry.{/emote}The Soulcatcher. Give it to me.",
+   "Replies": [
+    "give_hiathlin",
+    "lost_soulcatcher"
+   ]
+  },
+  "hiathlin_taken": {
+   "Text": [
+    "{completequest @@Q_VOT_HIA_RETURN@@}",
+    "{emote}The Yutto wraps the Soulcatcher in cloth.{/emote}",
+    "{delay 2}It will feed no more. Take this, with my thanks."
+   ]
+  },
+  "offer_ergo": {
+   "Text": [
+    "There is one more truth, and it is not mine to tell. Ergo will tell it.",
+    "{delay 2}Find him. The road is dangerous."
+   ],
+   "Replies": [
+    "accept_ergo",
+    "decline"
+   ]
+  },
+  "ergo_given": {
+   "Text": [
+    "{givequest @@Q_VOT_ERGO@@}",
+    "Go carefully. When you stand before Ergo, you will know."
+   ]
+  },
+  "ergo_busy": {
+   "Text": "Ergo is waiting for you."
+  },
+  "all_done": {
+   "Text": "You have carried every truth I gave you. I am grateful, traveller."
+  },
+  "trade": {
+   "Text": [
+    "Give them to me.",
+    "{opentrade}"
+   ]
+  },
+  "text_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_TEXT@@ 1}",
+    "{emote}The Yutto takes a second copy from beneath its robe.{/emote}A vow of truth keeps a true copy. Guard this one better."
+   ]
+  },
+  "bone_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_BONE@@ 1}",
+    "{emote}Frost spreads over the Yutto's palm, and a bone lies there.{/emote}The cold remembers what you took from it."
+   ]
+  },
+  "goblet_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_GOBLET@@ 1}",
+    "{emote}Frost spreads over the Yutto's palm, and a goblet stands there.{/emote}The cold remembers what you took from it."
+   ]
+  },
+  "root_flux_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_ROOT_FLUX@@ 1}",
+    "{emote}The Yutto brushes earth from a root and hands it to you.{/emote}It fell from your pack at my door. Keep it with the others."
+   ]
+  },
+  "root_coral_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_ROOT_CORAL@@ 1}",
+    "{emote}The Yutto brushes earth from a root and hands it to you.{/emote}It fell from your pack at my door. Keep it with the others."
+   ]
+  },
+  "root_mire_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_ROOT_MIRE@@ 1}",
+    "{emote}The Yutto brushes earth from a root and hands it to you.{/emote}It fell from your pack at my door. Keep it with the others."
+   ]
+  },
+  "root_crystal_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_ROOT_CRYSTAL@@ 1}",
+    "{emote}The Yutto brushes earth from a root and hands it to you.{/emote}It fell from your pack at my door. Keep it with the others."
+   ]
+  },
+  "soulcatcher_again": {
+   "Text": [
+    "{spawn @@Q_VOT_ITEM_SOULCATCHER@@ 1}",
+    "{emote}The Yutto points to the ground at your feet, where the Soulcatcher lies.{/emote}It wants to be found by souls. Pick it up, and give it to me."
+   ]
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  }
+ },
+ "Trades": {
+  "frozen": {
+   "If": [
+    "HasQuest @@Q_VOT_FROZEN_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VOT_ITEM_BONE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_VOT_ITEM_GOBLET@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "frozen_taken"
+  },
+  "roots": {
+   "If": [
+    "HasQuest @@Q_VOT_ROOT_FLUX@@",
+    "HasQuest @@Q_VOT_ROOT_CORAL@@",
+    "HasQuest @@Q_VOT_ROOT_MIRE@@",
+    "HasQuest @@Q_VOT_ROOT_CRYSTAL@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VOT_ITEM_ROOT_FLUX@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_VOT_ITEM_ROOT_CORAL@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_VOT_ITEM_ROOT_MIRE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_VOT_ITEM_ROOT_CRYSTAL@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "roots_taken"
+  },
+  "soulcatcher": {
+   "If": [
+    "HasQuest @@Q_VOT_HIA_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_VOT_ITEM_SOULCATCHER@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "hiathlin_taken"
+  }
+ },
+ "TradeRefused": "refused"
+}

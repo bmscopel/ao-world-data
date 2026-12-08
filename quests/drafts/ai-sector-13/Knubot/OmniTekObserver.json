@@ -1,0 +1,176 @@
+{
+ "Npcs": [
+  "@@Q_AI13_NPC_OBSERVER@@"
+ ],
+ "Openers": [
+  {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "other_side"
+  }
+ ],
+ "Replies": {
+  "show": {
+   "Text": "I have something for you.",
+   "Goto": "show"
+  },
+  "bye": {
+   "Text": "Goodbye.",
+   "Goto": "close"
+  }
+ },
+ "Trades": {
+  "video": {
+   "Items": [
+    {
+     "Hash": "@@Q_AI13_ITEM_VIDEO_UNIT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pay_video",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ]
+  },
+  "audio": {
+   "Items": [
+    {
+     "Hash": "@@Q_AI13_ITEM_AUDIO_PROCESSOR@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pay_audio",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ]
+  },
+  "rank": {
+   "Items": [
+    {
+     "Hash": "@@Q_AI13_ITEM_RANK_ID@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pay_rank",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ]
+  },
+  "water": {
+   "Items": [
+    {
+     "Hash": "@@Q_AI13_ITEM_WATER_UNIT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "pay_water",
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ]
+  },
+  "helmet": {
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AI13_ITEM_HELMET@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "helmet"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}The Omni-Tek Observer glances at your pack.{/emote}",
+    "{delay 1}Kyr'Ozch parts? The battlesuit pieces pay four million each. A helmet earns you a Omni-Tek Award - Exemplar."
+   ],
+   "Replies": [
+    "show",
+    "bye"
+   ]
+  },
+  "show": {
+   "Text": [
+    "Let me see what you brought.",
+    "{opentrade}"
+   ]
+  },
+  "helmet": {
+   "Text": [
+    "{take @@Q_AI13_ITEM_HELMET@@ 1}{givequest @@Q_AI13_EXEMPLAR@@}{completequest @@Q_AI13_EXEMPLAR@@}",
+    "A real Kyr'Ozch helmet. Well earned."
+   ],
+   "Fail": "missing"
+  },
+  "missing": {
+   "Text": "Nothing changed hands. Show it to me again."
+  },
+  "pay_video": {
+   "Text": [
+    "{take @@Q_AI13_ITEM_VIDEO_UNIT@@ 1}{givequest @@Q_AI13_BOUNTY@@}{completequest @@Q_AI13_BOUNTY@@}",
+    "Four million credits, as promised."
+   ],
+   "Fail": "missing"
+  },
+  "pay_audio": {
+   "Text": [
+    "{take @@Q_AI13_ITEM_AUDIO_PROCESSOR@@ 1}{givequest @@Q_AI13_BOUNTY@@}{completequest @@Q_AI13_BOUNTY@@}",
+    "Four million credits, as promised."
+   ],
+   "Fail": "missing"
+  },
+  "pay_rank": {
+   "Text": [
+    "{take @@Q_AI13_ITEM_RANK_ID@@ 1}{givequest @@Q_AI13_BOUNTY@@}{completequest @@Q_AI13_BOUNTY@@}",
+    "Four million credits, as promised."
+   ],
+   "Fail": "missing"
+  },
+  "pay_water": {
+   "Text": [
+    "{take @@Q_AI13_ITEM_WATER_UNIT@@ 1}{givequest @@Q_AI13_BOUNTY@@}{completequest @@Q_AI13_BOUNTY@@}",
+    "Four million credits, as promised."
+   ],
+   "Fail": "missing"
+  },
+  "other_side": {
+   "Text": "I do not deal with your side. Find your own people."
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "Npc": "Omni-Tek Recruitment Officer",
+ "Nodes": {
+  "n0": "Hello citizen!\n\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee.",
+  "n1": "Good to hear, citizen! Here's the application form, let me know when you've signed it.\n\\n\n{emote}To \"sign\" the application form, right click on the application form located in your inventory. For more info, Shift + left click the application form and read its description.{/emote}",
+  "n2": "Excellent! Welcome to Rubi-Ka!\nI trust you will be a loyal and dedicated Omni-Tek employee.\n\\nOne of the first benefits you are given as an Omni-Tek employee, is the ability to access the Omni-Tek Equipment Vendor's shop here at the ICC Shuttleport.\n\\nThe Omni-Tek Equipment Vendor is able to offer you armor upgrades and sell you new equipment.\n\\nGo have a chat with him, he should be able to help you out.",
+  "n3": "When you're ready to leave here and go to the mainland of Rubi-Ka, you can use this access card to activate the teleporter.",
+  "n4": "When you're ready to leave here and go to the mainland of Rubi-Ka, you can use this access card to activate the teleporter.\nBut remember, once you leave here and go to the mainland, you will be unable to return to here, so do keep that in mind.\nOh, and you might find it useful to have these maps!"
+ },
+ "Edges": {
+  "n0": {
+   "Yes, sir! I'll sign an application form right away!": "n1",
+   "I've signed the Omni-Tek Application Form, now what?": "n2",
+   "How do I get to the mainland from here?": "n4"
+  },
+  "n2": {
+   "How do I get to the mainland from here?": "n3"
+  },
+  "n1": {
+   "I've signed the Omni-Tek Application Form.": "n0"
+  }
+ },
+ "Starts": {
+  "n0": 5
+ },
+ "Conversations": [
+  {
+   "Npc": "Omni-Tek Recruitment Officer",
+   "NpcType": 50000,
+   "NpcInstance": 1037368,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795629183859,
+   "LastLine": 1795629194073,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello citizen!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, sir! I'll sign an application form right away!"
+    },
+    {
+     "Kind": 0,
+     "Text": "Good to hear, citizen! Here's the application form, let me know when you've signed it.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "To \"sign\" the application form, right click on the application form located in your inventory. For more info, Shift + left click the application form and read its description."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Recruitment Officer",
+   "NpcType": 50000,
+   "NpcInstance": 1037368,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795631833401,
+   "LastLine": 1795631883264,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello citizen!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've signed the Omni-Tek Application Form, now what?"
+    },
+    {
+     "Kind": 0,
+     "Text": "Excellent! Welcome to Rubi-Ka!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": " I trust you will be a loyal and dedicated Omni-Tek employee.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nOne of the first benefits you are given as an Omni-Tek employee, is the ability to access the Omni-Tek Equipment Vendor's shop here at the ICC Shuttleport.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nThe Omni-Tek Equipment Vendor is able to offer you armor upgrades and sell you new equipment.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nGo have a chat with him, he should be able to help you out."
+    },
+    {
+     "Kind": 2,
+     "Text": "How do I get to the mainland from here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "When you're ready to leave here and go to the mainland of Rubi-Ka, you can use this access card to activate the teleporter.\n"
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Recruitment Officer",
+   "NpcType": 50000,
+   "NpcInstance": 1097819,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795179854140,
+   "LastLine": 1795179891607,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello citizen!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee."
+    },
+    {
+     "Kind": 2,
+     "Text": "Yes, sir! I'll sign an application form right away!"
+    },
+    {
+     "Kind": 0,
+     "Text": "Good to hear, citizen! Here's the application form, let me know when you've signed it.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\n"
+    },
+    {
+     "Kind": 1,
+     "Text": "To \"sign\" the application form, right click on the application form located in your inventory. For more info, Shift + left click the application form and read its description."
+    },
+    {
+     "Kind": 2,
+     "Text": "I've signed the Omni-Tek Application Form."
+    },
+    {
+     "Kind": 0,
+     "Text": "Hello citizen!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee."
+    },
+    {
+     "Kind": 2,
+     "Text": "Goodbye"
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Recruitment Officer",
+   "NpcType": 50000,
+   "NpcInstance": 1097819,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795184068655,
+   "LastLine": 1795184072865,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello citizen!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee."
+    }
+   ]
+  },
+  {
+   "Npc": "Omni-Tek Recruitment Officer",
+   "NpcType": 50000,
+   "NpcInstance": 1097819,
+   "Playfield": "ICC Shuttleport",
+   "Started": 1795185574610,
+   "LastLine": 1795185588079,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Hello citizen!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nAs a newcomer to Rubi-Ka, you're under contract with the Omni-Tek Corporation of Rubi-Ka, which means you're expected to apply for a position with the Corporation upon your arrival.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nBy signing an Omni-Tek Application Form, you will be guaranteed a secure job as an Omni-Tek employee."
+    },
+    {
+     "Kind": 2,
+     "Text": "How do I get to the mainland from here?"
+    },
+    {
+     "Kind": 0,
+     "Text": "When you're ready to leave here and go to the mainland of Rubi-Ka, you can use this access card to activate the teleporter.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "But remember, once you leave here and go to the mainland, you will be unable to return to here, so do keep that in mind. \n"
+    },
+    {
+     "Kind": 0,
+     "Text": "Oh, and you might find it useful to have these maps! "
+    }
+   ]
+  }
+ ]
+}

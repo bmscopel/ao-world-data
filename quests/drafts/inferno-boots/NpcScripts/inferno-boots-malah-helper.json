@@ -1,0 +1,37 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-boots-malah-helper",
+ "Handlers": [
+  {
+   "On": "Signal",
+   "Event": 1,
+   "Once": true,
+   "Do": [
+    {
+     "SpawnNpc": {
+      "Hash": "@@Q_IB_MOB_TCHU_IMP@@",
+      "Count": 10,
+      "Radius": 12,
+      "LifetimeSeconds": 1800,
+      "DespawnWithOwner": 1800,
+      "JoinFight": false
+     }
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_IB_NPC_MALAH_FRUCTUM@@"
+  },
+  {
+   "Hash": "@@Q_IB_NPC_MALAH_FECIT@@"
+  },
+  {
+   "Hash": "@@Q_IB_NPC_MALAH_FUISSE@@"
+  }
+ ]
+}

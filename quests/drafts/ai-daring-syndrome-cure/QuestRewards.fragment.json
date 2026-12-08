@@ -1,0 +1,29 @@
+{
+ "@@Q_DSYN_R_HERBS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 253393,
+      "Name": "Restorative Herbs",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_DSYN_R_STIMS@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 254375,
+      "Name": "Daring Antidote Stim",
+      "Ql": 1,
+      "Count": 5
+     }
+    ]
+   }
+  ]
+ }
+}

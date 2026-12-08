@@ -1,0 +1,56 @@
+{
+ "@@Q_CRUM_R_CRU@@": {
+  "PickOne": true,
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258522,
+      "Name": "Attuned Controller Recompiler Unit",
+      "Ql": 25
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 286991,
+      "Name": "Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 286991,
+      "Name": "Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   },
+   {
+    "Items": [
+     {
+      "Id": 286991,
+      "Name": "Mini-XP Reward",
+      "Ql": "level"
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_CRUM_R_CRATE@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258463,
+      "Name": "Sealed Equipment Crate",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}

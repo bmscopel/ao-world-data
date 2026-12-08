@@ -1,0 +1,28 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "rk-dust-brigade-aune-warning",
+ "Handlers": [
+  {
+   "On": "Spawned",
+   "Do": [
+    {
+     "Wait": 2000
+    },
+    {
+     "Say": "You are poking at things you do not understand, ICC. Go home while you still can."
+    },
+    {
+     "Wait": 8000
+    },
+    {
+     "Despawn": true
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_DB_NPC_AUNE_WARNING@@"
+  }
+ ]
+}

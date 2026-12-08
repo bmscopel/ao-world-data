@@ -1,0 +1,633 @@
+{
+ "Npcs": [
+  "@@Q_RIM_NPC_ERGO@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "quest @@Q_RIM_RING@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "quest @@Q_RIM_SKIP@@ done"
+   ],
+   "Say": "done"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RIM_RING@@"
+   ],
+   "Say": "trial_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_RIM_PARTS@@ done"
+   ],
+   "Say": "mark_ready"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_RIM_PARTS@@"
+   ],
+   "Say": "parts_busy"
+  },
+  {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "Say": "hello_skip"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "ask_trial": {
+   "Text": "How do I go on from here?",
+   "If": [
+    "quest @@Q_RIM_PARTS@@ none",
+    "quest @@Q_RIM_SKIP@@ none",
+    "quest @@Q_RIM_RING@@ none"
+   ],
+   "Goto": "trial_info"
+  },
+  "accept": {
+   "Text": "I will gather them.",
+   "If": [
+    "quest @@Q_RIM_PARTS@@ none",
+    "quest @@Q_RIM_SKIP@@ none",
+    "quest @@Q_RIM_RING@@ none"
+   ],
+   "Goto": "parts_given"
+  },
+  "decline": {
+   "Text": "Not yet.",
+   "Goto": "later"
+  },
+  "give_parts": {
+   "Text": "I have the parts.",
+   "If": [
+    "HasQuest @@Q_RIM_PARTS@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_instructions": {
+   "Text": "I lost the instructions for Dr. Pons.",
+   "If": [
+    "HasQuest @@Q_RIM_PONS@@",
+    "!has @@Q_RIM_ITEM_INSTRUCTIONS@@"
+   ],
+   "Goto": "reissue_instructions"
+  },
+  "show_mark": {
+   "Text": "I carry the Mark of the Watcher.",
+   "If": [
+    "quest @@Q_RIM_PARTS@@ done",
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Goto": "trade"
+  },
+  "hand_in": {
+   "Text": "I have the chunk, the mark and my old ring.",
+   "If": [
+    "HasQuest @@Q_RIM_RING@@"
+   ],
+   "Goto": "trade"
+  },
+  "retry": {
+   "Text": "The time ran out on me. Open the trial again.",
+   "If": [
+    "HasQuest @@Q_RIM_RING@@",
+    "!HasQuest @@Q_RIM_TRIAL@@",
+    "!has @@Q_RIM_ITEM_CHUNK@@"
+   ],
+   "Goto": "retry"
+  },
+  "how_cross": {
+   "Text": "How do I cross?",
+   "Goto": "crossing"
+  },
+  "skip": {
+   "Text": "I have outgrown this trial. Let me pass.",
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "If": [
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Goto": "skip_trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Ergo stands on the sea floor as if the water were air.{/emote}",
+    "{delay 1}You came down here. Good. Few think to look."
+   ],
+   "Replies": [
+    "ask_trial"
+   ]
+  },
+  "hello_skip": {
+   "Text": [
+    "{emote}Ergo looks you over.{/emote}",
+    "{delay 1}You hardly need my trials. Do you want one anyway, or only the way on?"
+   ],
+   "Replies": [
+    "ask_trial",
+    "skip"
+   ]
+  },
+  "trial_info": {
+   "Text": [
+    "I need parts for the Watcher's mark. Two palladium filaments, two deuterium collectors, a sunburst electrolyte base.",
+    "{delay 2}And a calibrated trace base. Dr. Pons and Dr. Fleischmann can make it. They hide in the Sprawling Hives; the Lollygagger keeps them in.",
+    "{delay 2}Take these instructions to Dr. Pons."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "parts_given": {
+   "Text": [
+    "{givequest @@Q_RIM_PARTS@@}",
+    "{givequest @@Q_RIM_PONS@@}",
+    "Dr. Pons first. Then Dr. Fleischmann. Then me."
+   ]
+  },
+  "later": {
+   "Text": "The abyss will keep."
+  },
+  "parts_busy": {
+   "Text": "Two filaments, two collectors, the electrolyte base, the trace base. All together.",
+   "Replies": [
+    "give_parts",
+    "lost_instructions"
+   ]
+  },
+  "reissue_instructions": {
+   "Text": [
+    "{spawn @@Q_RIM_ITEM_INSTRUCTIONS@@ 1}",
+    "{emote}Ergo writes them out again.{/emote}",
+    "{delay 1}Dr. Pons. The north-west corner of the Sprawling Hives. Do not lose these too."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "Make room in your pack first."
+  },
+  "parts_taken": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_FILAMENT@@ 2}",
+    "{take @@Q_RIM_ITEM_COLLECTOR@@ 2}",
+    "{take @@Q_RIM_ITEM_ELECTROLYTE@@ 1}",
+    "{take @@Q_RIM_ITEM_TRACE@@ 1}",
+    "{completequest @@Q_RIM_PARTS@@}",
+    "{emote}Ergo fits the parts together and gives you a mark.{/emote}",
+    "{delay 2}The Mark of the Watcher. Give it back to me when you are ready to face the Watcher."
+   ],
+   "Fail": "take_failed"
+  },
+  "done": {
+   "Text": "The rimy ring is yours. Penumbra waits.",
+   "Replies": [
+    "how_cross"
+   ]
+  },
+  "crossing": {
+   "Text": [
+    "Wear the ring. The portal knows it.",
+    "{delay 2}Penumbra is colder than this. Be ready."
+   ]
+  },
+  "trial_busy": {
+   "Text": "The Watcher of Adonis waits north of me, and it will not wait long. Bring a chunk of smoking rock from it, the mark and the ring you wear now.",
+   "Replies": [
+    "hand_in",
+    "retry"
+   ]
+  },
+  "mark_ready": {
+   "Text": "You carry the Mark of the Watcher. Give it back to me when you are ready, and I will open the way.",
+   "Replies": [
+    "show_mark"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "trial_given": {
+   "Text": [
+    "{givequest @@Q_RIM_RING@@}",
+    "{givequest @@Q_RIM_BOSS@@}",
+    "{givequest @@Q_RIM_TRIAL@@}",
+    "{emote}Ergo weighs the mark in his hand, then returns it.{/emote}",
+    "{delay 2}North of me. The Watcher of Adonis. Its time is short, and so is yours once you go in. Curse it if you can.",
+    "{delay 2}Bring me a chunk of smoking rock from it, the mark and your Achromic Ring. It breaks into enough pieces for each of your team."
+   ],
+   "Fail": "closed"
+  },
+  "retry": {
+   "Text": [
+    "{givequest @@Q_RIM_BOSS@@}",
+    "{givequest @@Q_RIM_TRIAL@@}",
+    "Again. The way north is open."
+   ],
+   "Fail": "closed"
+  },
+  "closed": {
+   "Text": "The way will not open for you just now. Come back to me."
+  },
+  "refused": {
+   "Text": "That is not what I asked for."
+  },
+  "take_failed": {
+   "Text": "{emote}Ergo does not take it.{/emote} Not like this. Bring all of it, and keep it in your pack, not on your hands."
+  },
+  "ring_artillery": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_CHUNK@@ 1}",
+    "{take @@Q_RIM_ITEM_MARK@@ 1}",
+    "{take @@Q_RIM_ITEM_ACHROMIC_ARTILLERY@@ 1}",
+    "{completequest @@Q_RIM_RING@@}",
+    "{emote}Frost spreads across your old ring in Ergo's hands.{/emote}",
+    "{delay 2}Rimy. Wear it, and go on."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_control": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_CHUNK@@ 1}",
+    "{take @@Q_RIM_ITEM_MARK@@ 1}",
+    "{take @@Q_RIM_ITEM_ACHROMIC_CONTROL@@ 1}",
+    "{completequest @@Q_RIM_RING@@}",
+    "{emote}Frost spreads across your old ring in Ergo's hands.{/emote}",
+    "{delay 2}Rimy. Wear it, and go on."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_extermination": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_CHUNK@@ 1}",
+    "{take @@Q_RIM_ITEM_MARK@@ 1}",
+    "{take @@Q_RIM_ITEM_ACHROMIC_EXTERMINATION@@ 1}",
+    "{completequest @@Q_RIM_RING@@}",
+    "{emote}Frost spreads across your old ring in Ergo's hands.{/emote}",
+    "{delay 2}Rimy. Wear it, and go on."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_infantry": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_CHUNK@@ 1}",
+    "{take @@Q_RIM_ITEM_MARK@@ 1}",
+    "{take @@Q_RIM_ITEM_ACHROMIC_INFANTRY@@ 1}",
+    "{completequest @@Q_RIM_RING@@}",
+    "{emote}Frost spreads across your old ring in Ergo's hands.{/emote}",
+    "{delay 2}Rimy. Wear it, and go on."
+   ],
+   "Fail": "take_failed"
+  },
+  "ring_support": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_CHUNK@@ 1}",
+    "{take @@Q_RIM_ITEM_MARK@@ 1}",
+    "{take @@Q_RIM_ITEM_ACHROMIC_SUPPORT@@ 1}",
+    "{completequest @@Q_RIM_RING@@}",
+    "{emote}Frost spreads across your old ring in Ergo's hands.{/emote}",
+    "{delay 2}Rimy. Wear it, and go on."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_trade": {
+   "Text": [
+    "Show me the ring you carry.",
+    "{opentrade}"
+   ]
+  },
+  "skip_artillery": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_ACHROMIC_ARTILLERY@@ 1}",
+    "{givequest @@Q_RIM_SKIP@@}",
+    "{completequest @@Q_RIM_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a frosted one, and a protective skin.{/emote}",
+    "{delay 2}Go."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_control": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_ACHROMIC_CONTROL@@ 1}",
+    "{givequest @@Q_RIM_SKIP@@}",
+    "{completequest @@Q_RIM_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a frosted one, and a protective skin.{/emote}",
+    "{delay 2}Go."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_extermination": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_ACHROMIC_EXTERMINATION@@ 1}",
+    "{givequest @@Q_RIM_SKIP@@}",
+    "{completequest @@Q_RIM_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a frosted one, and a protective skin.{/emote}",
+    "{delay 2}Go."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_infantry": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_ACHROMIC_INFANTRY@@ 1}",
+    "{givequest @@Q_RIM_SKIP@@}",
+    "{completequest @@Q_RIM_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a frosted one, and a protective skin.{/emote}",
+    "{delay 2}Go."
+   ],
+   "Fail": "take_failed"
+  },
+  "skip_support": {
+   "Text": [
+    "{take @@Q_RIM_ITEM_ACHROMIC_SUPPORT@@ 1}",
+    "{givequest @@Q_RIM_SKIP@@}",
+    "{completequest @@Q_RIM_SKIP@@}",
+    "{emote}Ergo takes your old ring and gives you a frosted one, and a protective skin.{/emote}",
+    "{delay 2}Go."
+   ],
+   "Fail": "take_failed"
+  }
+ },
+ "Trades": {
+  "parts": {
+   "If": [
+    "HasQuest @@Q_RIM_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_FILAMENT@@",
+     "Count": 2
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_COLLECTOR@@",
+     "Count": 2
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_ELECTROLYTE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_TRACE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "parts_taken"
+  },
+  "mark": {
+   "If": [
+    "quest @@Q_RIM_PARTS@@ done",
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_MARK@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "trial_given"
+  },
+  "final_artillery": {
+   "If": [
+    "HasQuest @@Q_RIM_RING@@",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_CHUNK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_artillery"
+  },
+  "final_control": {
+   "If": [
+    "HasQuest @@Q_RIM_RING@@",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_CHUNK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_control"
+  },
+  "final_extermination": {
+   "If": [
+    "HasQuest @@Q_RIM_RING@@",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_CHUNK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_extermination"
+  },
+  "final_infantry": {
+   "If": [
+    "HasQuest @@Q_RIM_RING@@",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_CHUNK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_infantry"
+  },
+  "final_support": {
+   "If": [
+    "HasQuest @@Q_RIM_RING@@",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_CHUNK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_MARK@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "ring_support"
+  },
+  "skip_artillery": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "If": [
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_ARTILLERY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_artillery"
+  },
+  "skip_control": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "If": [
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_CONTROL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_control"
+  },
+  "skip_extermination": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "If": [
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_EXTERMINATION@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_extermination"
+  },
+  "skip_infantry": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "If": [
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_INFANTRY@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_infantry"
+  },
+  "skip_support": {
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 159
+    }
+   ],
+   "If": [
+    "quest @@Q_RIM_RING@@ none",
+    "quest @@Q_RIM_SKIP@@ none"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_RIM_ITEM_ACHROMIC_SUPPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "skip_support"
+  }
+ },
+ "TradeRefused": "refused"
+}

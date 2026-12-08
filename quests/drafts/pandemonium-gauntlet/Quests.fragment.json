@@ -1,0 +1,56 @@
+[
+ {
+  "Hash": "@@Q_GAU_RUN@@",
+  "Name": "The Gauntlet",
+  "Title": "Climb the Gauntlet",
+  "Description": "Climb the Gauntlet<BR><BR>Vizaresh fell and the blue warp opened. Copy the key for your team and go up: Sraosha holds the first floor, and every guardian above waits for the one below to fall.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GAU_MOB_SRAOSHA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slPandeGauntlet",
+   "Quality": 220,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_GAU_AZI@@",
+  "Name": "The Gauntlet: Azi Dahaka",
+  "Title": "Defeat Azi Dahaka",
+  "Description": "Defeat Azi Dahaka<BR><BR>Azi Dahaka waits on the roof of the Gauntlet. Defeat him and take a strand of the dark energy he is made of.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_GAU_MOB_AZI@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_GAU_R_STRAND@@"
+  },
+  "ExpiresAfterHours": 2
+ }
+]

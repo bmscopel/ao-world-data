@@ -1,0 +1,209 @@
+[
+ {
+  "Hash": "@@Q_SIR_CANISTER@@",
+  "Name": "Insipid Ring: the canister",
+  "Title": "Take the Fumigating Canister to a Yutto",
+  "Description": "Take the Fumigating Canister to a Yutto<BR><BR>Ergo, Nascence Guardian of Shadows, gave you a Fumigating Canister. Take it to Deep Breath Nine or to Long Stare at Danger, in the Swamps (1447 x 686). They know where the molokh nest.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_NPC_LONG_STARE@@",
+   "SpecItem": "@@Q_SIR_ITEM_CANISTER@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 234878,
+    "Name": "Fumigating Canister",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_SIR_MOLOKH@@",
+  "Name": "Insipid Ring: the molokh nest",
+  "Title": "Clear the molokh nest",
+  "Description": "Clear the molokh nest<BR><BR>Use the mission key the Yutto gave you and enter the nest. The Embryonic Molokhai is the first of four; each one that dies brings the next.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_MOB_EMBRYONIC@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slTrialNascenceMolokh",
+   "Quality": 35,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_SIR_YOUNG@@",
+  "Name": "Insipid Ring: the Young Molokhai",
+  "Title": "Kill the Young Molokhai",
+  "Description": "Kill the Young Molokhai<BR><BR>Kill the Embryonic, Larval and Metamorphosing Molokhai in the nest until the Young Molokhai comes. It carries Baby Molok Oil.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_MOB_YOUNG@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SIR_R_OIL@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SIR_OIL@@",
+  "Name": "Insipid Ring: Baby Molok Oil",
+  "Title": "Bring Baby Molok Oil to Ergo",
+  "Description": "Bring Baby Molok Oil to Ergo<BR><BR>Ergo, Nascence Guardian of Shadows (1428 x 196, the south-east island), wants the Baby Molok Oil from the Young Molokhai.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_NPC_ERGO@@",
+   "SpecItem": "@@Q_SIR_ITEM_OIL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SIR_R_MARK@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SIR_TRIAL@@",
+  "Name": "Insipid Ring: the Nascence Menace",
+  "Title": "Defeat the Nascence Menace",
+  "Description": "Defeat the Nascence Menace<BR><BR>Ergo opened the trial behind him. Stand in the blue circle in the cavern and defeat the Nascence Menace. Copy the mission key for your team; the trial does not wait forever.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_MOB_MENACE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 2,
+  "Dungeon": {
+   "Mission": "slTrialNascenceMenace",
+   "Quality": 40,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_SIR_BOSS@@",
+  "Name": "Insipid Ring: the Pellucid Crystal",
+  "Title": "Take a Pellucid Crystal from the Nascence Menace",
+  "Description": "Take a Pellucid Crystal from the Nascence Menace<BR><BR>The Menace holds a Pellucid Crystal. Defeat it in the trial.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_MOB_MENACE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SIR_R_CRYSTAL@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SIR_RING@@",
+  "Name": "Insipid Ring",
+  "Title": "Bring the Pellucid Crystal and the Mark of the Menace to Ergo",
+  "Description": "Bring the Pellucid Crystal and the Mark of the Menace to Ergo<BR><BR>Give Ergo the Pellucid Crystal and the Mark of the Menace. He will shape your Insipid Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_SIR_NPC_ERGO@@",
+   "SpecItem": "@@Q_SIR_ITEM_CRYSTAL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SIR_R_RING@@"
+  }
+ },
+ {
+  "Hash": "@@Q_SIR_SKIP@@",
+  "Name": "Insipid Ring: passage",
+  "Title": "Ergo lets you pass",
+  "Description": "Ergo lets you pass<BR><BR>You are strong enough to pass without the trial. Ergo gave you an Insipid Ring.",
+  "IconId": 158429,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_SIR_R_RING@@"
+  }
+ }
+]

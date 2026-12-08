@@ -1,0 +1,13 @@
+{
+ "slGauntlet": {
+  "Styles": [
+   341
+  ],
+  "Rooms": [
+   10,
+   14
+  ],
+  "Floors": 5,
+  "FloorHeight": 128
+ }
+}

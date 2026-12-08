@@ -1,0 +1,1162 @@
+[
+ {
+  "Hash": "@@Q_DB_FONTAIN@@",
+  "Name": "Dust Brigade",
+  "Title": "Talk to Priest Fontain",
+  "Description": "Talk to Priest Fontain<BR><BR>Peacekeeper Constad wants you to see Priest Fontain in the City of Home, Broken Shores (620 x 1500).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_FONTAIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_ATALAS@@",
+  "Name": "Dust Brigade",
+  "Title": "Kill Priest Atalas",
+  "Description": "Kill Priest Atalas<BR><BR>Priest Fontain gave you one hour to kill Priest Atalas in the Dead Maze, Broken Shores (459 x 4055). He cannot be pulled and drags people to him from far away.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_ATALAS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_ATALAS_RET@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_ATALAS_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Return to Priest Fontain",
+  "Description": "Return to Priest Fontain<BR><BR>Atalas is dead. Tell Priest Fontain.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_MEYERS@@",
+  "Name": "Dust Brigade",
+  "Title": "Talk to David Meyers",
+  "Description": "Talk to David Meyers<BR><BR>Priest Fontain named a helper at the Sea of Home, Broken Shores (1193 x 730): David Meyers. Find him.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_MEYERS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_SOLARE@@",
+  "Name": "Dust Brigade",
+  "Title": "Deal with Jon Solare",
+  "Description": "Deal with Jon Solare<BR><BR>David Meyers wants nothing to do with you while Jon Solare is around. Solare is at the Sea of Home too, and he will ask a price no one can pay. Kill him.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_SOLARE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_SOLARE_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_SOLARE_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Return to David Meyers",
+  "Description": "Return to David Meyers<BR><BR>Jon Solare is dead. Tell David Meyers.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_TOWER@@",
+  "Name": "Dust Brigade",
+  "Title": "Reach the Communications Relay Tower",
+  "Description": "Reach the Communications Relay Tower<BR><BR>David Meyers told you where the Communications Relay Tower stands: Steep Shores, Broken Shores (709 x 476). Talk to it before the codes go stale. Everyone in your team who needs the mission must talk to it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TOWER_TALK@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TOWER_FIGHT@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_TOWER_FIGHT@@",
+  "Name": "Dust Brigade",
+  "Title": "Destroy the Communications Relay Tower",
+  "Description": "Destroy the Communications Relay Tower<BR><BR>The codes were wrong and the tower turned on you. Destroy it and take its Encrypted Data Chips.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_TOWER_HOSTILE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_ENCRYPTED@@",
+  "Reward": {
+   "Hash": "@@Q_DB_R_ENCRYPTED@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_ENCRYPTED@@",
+  "Name": "Dust Brigade",
+  "Title": "Bring the Encrypted Data Chips to Constad",
+  "Description": "Bring the Encrypted Data Chips to Constad<BR><BR>Give the Encrypted Data Chips to Peacekeeper Constad at ICC HQ, Andromeda.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_CONSTAD@@",
+   "SpecItem": "@@Q_DB_ITEM_ENCRYPTED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_CHECK_1@@",
+  "Name": "Dust Brigade",
+  "Title": "Checkpoint 1 of 5",
+  "Description": "Checkpoint 1 of 5<BR><BR>Talk to the Dust Brigade checkpoint relay in Mort at 1979 x 390.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_RELAY_1@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CHECK_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_CHECK_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Checkpoint 2 of 5",
+  "Description": "Checkpoint 2 of 5<BR><BR>Talk to the Dust Brigade checkpoint relay in Mort at 2291 x 855.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_RELAY_2@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CHECK_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_CHECK_3@@",
+  "Name": "Dust Brigade",
+  "Title": "Checkpoint 3 of 5",
+  "Description": "Checkpoint 3 of 5<BR><BR>Talk to the Dust Brigade checkpoint relay in Mort at 2206 x 1672.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_RELAY_3@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CHECK_4@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_CHECK_4@@",
+  "Name": "Dust Brigade",
+  "Title": "Checkpoint 4 of 5",
+  "Description": "Checkpoint 4 of 5<BR><BR>Talk to the Dust Brigade checkpoint relay in Mort at 2263 x 2469.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_RELAY_4@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CHECK_5@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_CHECK_5@@",
+  "Name": "Dust Brigade",
+  "Title": "Checkpoint 5 of 5",
+  "Description": "Checkpoint 5 of 5<BR><BR>Talk to the Dust Brigade checkpoint relay in Mort at 2676 x 3104.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_RELAY_5@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_GAMMA@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_GAMMA@@",
+  "Name": "Dust Brigade",
+  "Title": "Destroy Dust Brigade Drone - Gamma",
+  "Description": "Destroy Dust Brigade Drone - Gamma<BR><BR>The last relay called a Gamma drone. Destroy it.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_GAMMA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_GAMMA_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_GAMMA_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Report the checkpoints to Constad",
+  "Description": "Report the checkpoints to Constad<BR><BR>Tell Peacekeeper Constad what you saw at the Mort checkpoints, and about Ground Chief Aune's warning.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_DB_R_SET1@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_RECON_1@@",
+  "Name": "Dust Brigade",
+  "Title": "Recon: the Data Encryption terminal",
+  "Description": "Recon: the Data Encryption terminal<BR><BR>Find the Data Encryption terminal in the Secluded Camp, Eastern Fouls Plain (1359 x 569), and look at it closely.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TERM_ENCRYPTION@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RECON_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_RECON_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Recon: the Primary Terminal",
+  "Description": "Recon: the Primary Terminal<BR><BR>Find the Primary Terminal in the Secluded Camp, Eastern Fouls Plain (1359 x 569), and look at it closely.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TERM_PRIMARY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RECON_3@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_RECON_3@@",
+  "Name": "Dust Brigade",
+  "Title": "Recon: the Secondary terminal",
+  "Description": "Recon: the Secondary terminal<BR><BR>Find the Secondary terminal in the Secluded Camp, Eastern Fouls Plain (1359 x 569), and look at it closely.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TargetNpc",
+  "Summary": "target the NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TERM_SECONDARY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RECON_RET@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_RECON_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Report the recon to Constad",
+  "Description": "Report the recon to Constad<BR><BR>Tell Peacekeeper Constad what the Secluded Camp terminals are.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_SGT_1@@",
+  "Name": "Dust Brigade",
+  "Title": "Kill drill sergeant Nortin",
+  "Description": "Kill drill sergeant Nortin<BR><BR>Constad wants the Secluded Camp's drill sergeants dead before the hack, within two hours. Next: Nortin. They do not fight alone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_SGT_NORTIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_SGT_2@@",
+  "Reward": null,
+  "ExpiresAfterHours": 2
+ },
+ {
+  "Hash": "@@Q_DB_SGT_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Kill drill sergeant Weston",
+  "Description": "Kill drill sergeant Weston<BR><BR>Constad wants the Secluded Camp's drill sergeants dead before the hack, within two hours. Next: Weston. They do not fight alone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_SGT_WESTON@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_SGT_3@@",
+  "Reward": null,
+  "ExpiresAfterHours": 2
+ },
+ {
+  "Hash": "@@Q_DB_SGT_3@@",
+  "Name": "Dust Brigade",
+  "Title": "Kill drill sergeant Estare",
+  "Description": "Kill drill sergeant Estare<BR><BR>Constad wants the Secluded Camp's drill sergeants dead before the hack, within two hours. Next: Estare. They do not fight alone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_SGT_ESTARE@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_SGT_4@@",
+  "Reward": null,
+  "ExpiresAfterHours": 2
+ },
+ {
+  "Hash": "@@Q_DB_SGT_4@@",
+  "Name": "Dust Brigade",
+  "Title": "Kill drill sergeant Sotoh",
+  "Description": "Kill drill sergeant Sotoh<BR><BR>Constad wants the Secluded Camp's drill sergeants dead before the hack, within two hours. Next: Sotoh. They do not fight alone.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_SGT_SOTOH@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_HACK@@",
+  "Reward": null,
+  "ExpiresAfterHours": 2
+ },
+ {
+  "Hash": "@@Q_DB_HACK@@",
+  "Name": "Dust Brigade",
+  "Title": "Hack the Primary Terminal",
+  "Description": "Hack the Primary Terminal<BR><BR>With the sergeants dead, put the ICC-Modified Hacking Tool into the Primary Terminal in the Secluded Camp. Keep the tool afterwards: Constad will need it again.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TERM_PRIMARY@@",
+   "SpecItem": "@@Q_DB_ITEM_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_HACKED@@",
+  "Reward": {
+   "Hash": "@@Q_DB_R_HACKED@@"
+  },
+  "ExpiresAfterHours": 2,
+  "StartItems": [
+   {
+    "Id": 273230,
+    "Name": "ICC-Modified Hacking Tool",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_DB_HACKED@@",
+  "Name": "Dust Brigade",
+  "Title": "Bring the Hacked Data Chips to Constad",
+  "Description": "Bring the Hacked Data Chips to Constad<BR><BR>Give the Hacked Data Chips to Peacekeeper Constad.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_CONSTAD@@",
+   "SpecItem": "@@Q_DB_ITEM_HACKED@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_DB_R_SET2@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_RELAY_1@@",
+  "Name": "Dust Brigade",
+  "Title": "Hack relay tower 1 of 5",
+  "Description": "Hack relay tower 1 of 5<BR><BR>Reach the Dust Brigade relay tower in Lush Fields within the time and use the ICC-Modified Hacking Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_LUSH@@",
+   "SpecItem": "@@Q_DB_ITEM_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RELAY_2@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_RELAY_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Hack relay tower 2 of 5",
+  "Description": "Hack relay tower 2 of 5<BR><BR>Reach the Dust Brigade relay tower in Perpetual Wastelands within the time and use the ICC-Modified Hacking Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_PW@@",
+   "SpecItem": "@@Q_DB_ITEM_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RELAY_3@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_RELAY_3@@",
+  "Name": "Dust Brigade",
+  "Title": "Hack relay tower 3 of 5",
+  "Description": "Hack relay tower 3 of 5<BR><BR>Reach the Dust Brigade relay tower in Mort within the time and use the ICC-Modified Hacking Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_MORT@@",
+   "SpecItem": "@@Q_DB_ITEM_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RELAY_4@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_RELAY_4@@",
+  "Name": "Dust Brigade",
+  "Title": "Hack relay tower 4 of 5",
+  "Description": "Hack relay tower 4 of 5<BR><BR>Reach the Dust Brigade relay tower in Southern Fouls Hills (the tree house; mind the snipers) within the time and use the ICC-Modified Hacking Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_SFH@@",
+   "SpecItem": "@@Q_DB_ITEM_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RELAY_5@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_RELAY_5@@",
+  "Name": "Dust Brigade",
+  "Title": "Hack relay tower 5 of 5",
+  "Description": "Hack relay tower 5 of 5<BR><BR>Reach the Dust Brigade relay tower in Milky Way (at the end of a cave) within the time and use the ICC-Modified Hacking Tool on it.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "UseItemOnCharacter",
+  "Summary": "use the spec item on the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_MW@@",
+   "SpecItem": "@@Q_DB_ITEM_TOOL@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_RELAY_RET@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_RELAY_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Report the relay towers to Constad",
+  "Description": "Report the relay towers to Constad<BR><BR>All five relay towers are hacked. Report to Peacekeeper Constad.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_DB_R_SET3@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_SEAN@@",
+  "Name": "Dust Brigade",
+  "Title": "Talk to Sean Powell",
+  "Description": "Talk to Sean Powell<BR><BR>Constad sends you to Sean Powell at the Secluded Base, Southern Fouls Hills (2597 x 2891).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_SEAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_DEFEND@@",
+  "Reward": {
+   "Hash": "@@Q_DB_R_IDCARD@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_DEFEND@@",
+  "Name": "Dust Brigade",
+  "Title": "Defend Sean Powell",
+  "Description": "Defend Sean Powell<BR><BR>The Dust Brigade is coming for Sean Powell: drones first, then Elite Commandos. Keep him alive. The armed commando brings Ground Chief Aune, and Aune brings the Omega drone. Destroy Drone - Omega.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_OMEGA@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_SEAN_TALK@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_SEAN_TALK@@",
+  "Name": "Dust Brigade",
+  "Title": "Talk to Sean Powell again",
+  "Description": "Talk to Sean Powell again<BR><BR>The attack is over. Talk to Sean Powell.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_SEAN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CODES@@",
+  "Reward": {
+   "Hash": "@@Q_DB_R_CODES@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_CODES@@",
+  "Name": "Dust Brigade",
+  "Title": "Show the Dust Brigade Security Codes to Constad",
+  "Description": "Show the Dust Brigade Security Codes to Constad<BR><BR>Show the Dust Brigade Security Codes to Peacekeeper Constad. Keep them: they open the way to the Dust Brigade Dig Site.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_CONSTAD@@",
+   "SpecItem": "@@Q_DB_ITEM_CODES@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_DB_R_SET4@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_DB2@@",
+  "Name": "Dust Brigade",
+  "Title": "Deus Ex Machina",
+  "Description": "Deus Ex Machina<BR><BR>Before the final mission Constad wants the Deus Ex Machina challenge done: the Dust Brigade Dig Site in Perpetual Wastelands (2117 x 2758), the left cave. Ground Chief Aune waits at the heart of the Machine. Take your team.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Team",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_MOB_DB2_BOSS@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 4,
+  "Dungeon": {
+   "Mission": "rkDustBrigadeDb2",
+   "Quality": 220,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_DB_COURSEY@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: the first datacard",
+  "Description": "Locating the Threat: the first datacard<BR><BR>Take the ICC Secure Datacard to Peacekeeper Heather Coursey in Newland City (477 x 282).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_COURSEY@@",
+   "SpecItem": "@@Q_DB_ITEM_DATACARD_1@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_COURSEY_RET@@",
+  "Reward": null,
+  "StartItems": [
+   {
+    "Id": 274986,
+    "Name": "ICC Secure Datacard",
+    "Quality": 1
+   }
+  ]
+ },
+ {
+  "Hash": "@@Q_DB_COURSEY_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: back to Constad",
+  "Description": "Locating the Threat: back to Constad<BR><BR>Coursey has read the datacard. Tell Peacekeeper Constad.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_FONTAIN_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_FONTAIN_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: Priest Fontain",
+  "Description": "Locating the Threat: Priest Fontain<BR><BR>Constad wants Priest Fontain's word on what Coursey found. Talk to him in the City of Home (620 x 1500).",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_FONTAIN@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CONSTAD_2@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_CONSTAD_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: back to Constad",
+  "Description": "Locating the Threat: back to Constad<BR><BR>Bring Priest Fontain's answer to Peacekeeper Constad.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_SCOOP@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_SCOOP@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: the scoop",
+  "Description": "Locating the Threat: the scoop<BR><BR>Constad sends you back to Heather Coursey in Newland City for the equipment.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "TalkTo",
+  "Summary": "talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_COURSEY@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TAG_1@@",
+  "Reward": {
+   "Hash": "@@Q_DB_R_SCOOP@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_TAG_1@@",
+  "Name": "Dust Brigade",
+  "Title": "Tag tower 1 of 5",
+  "Description": "Tag tower 1 of 5<BR><BR>Open a channel to the Dust Brigade tower in Lush Fields (445 x 3506) and hand it the Zero-Point Transmission Relay Scoop, in time.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_LUSH@@",
+   "SpecItem": "@@Q_DB_ITEM_SCOOP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TAG_2@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_TAG_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Tag tower 2 of 5",
+  "Description": "Tag tower 2 of 5<BR><BR>Open a channel to the Dust Brigade tower in Perpetual Wastelands (2323 x 3422) and hand it the Zero-Point Transmission Relay Scoop, in time.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_PW@@",
+   "SpecItem": "@@Q_DB_ITEM_SCOOP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TAG_3@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_TAG_3@@",
+  "Name": "Dust Brigade",
+  "Title": "Tag tower 3 of 5",
+  "Description": "Tag tower 3 of 5<BR><BR>Open a channel to the Dust Brigade tower in Mort (3630 x 3620) and hand it the Zero-Point Transmission Relay Scoop, in time.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_MORT@@",
+   "SpecItem": "@@Q_DB_ITEM_SCOOP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TAG_4@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_TAG_4@@",
+  "Name": "Dust Brigade",
+  "Title": "Tag tower 4 of 5",
+  "Description": "Tag tower 4 of 5<BR><BR>Open a channel to the Dust Brigade tower in Southern Fouls Hills (1630 x 1660) and hand it the Zero-Point Transmission Relay Scoop, in time.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_SFH@@",
+   "SpecItem": "@@Q_DB_ITEM_SCOOP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TAG_5@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_TAG_5@@",
+  "Name": "Dust Brigade",
+  "Title": "Tag tower 5 of 5",
+  "Description": "Tag tower 5 of 5<BR><BR>Open a channel to the Dust Brigade tower in Milky Way (4310 x 2080) and hand it the Zero-Point Transmission Relay Scoop, in time.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_TWR_MW@@",
+   "SpecItem": "@@Q_DB_ITEM_SCOOP@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_TAG_RET@@",
+  "Reward": null,
+  "ExpiresAfterHours": 1
+ },
+ {
+  "Hash": "@@Q_DB_TAG_RET@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: report to Coursey",
+  "Description": "Locating the Threat: report to Coursey<BR><BR>All five towers are tagged. Report to Peacekeeper Heather Coursey in Newland City.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_CARD_2@@",
+  "Reward": {
+   "Hash": "@@Q_DB_R_DATACARD_2@@"
+  }
+ },
+ {
+  "Hash": "@@Q_DB_CARD_2@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: the second datacard",
+  "Description": "Locating the Threat: the second datacard<BR><BR>Take Coursey's ICC Secure Datacard to Peacekeeper Constad at ICC HQ, Andromeda.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "FindItem2",
+  "Summary": "trade the spec item",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_DB_NPC_CONSTAD@@",
+   "SpecItem": "@@Q_DB_ITEM_DATACARD_2@@",
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": "@@Q_DB_FINAL@@",
+  "Reward": null
+ },
+ {
+  "Hash": "@@Q_DB_FINAL@@",
+  "Name": "Dust Brigade",
+  "Title": "Locating the Threat: back to Coursey",
+  "Description": "Locating the Threat: back to Coursey<BR><BR>Constad has what he needs. Return to Peacekeeper Heather Coursey in Newland City.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_DB_R_SET5@@"
+  }
+ }
+]

@@ -1,0 +1,554 @@
+{
+ "Npcs": [
+  "@@Q_UBZ_NPC_DEIDRE@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_DEIDRE@@"
+   ],
+   "Say": "device_seen"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_TUNED@@"
+   ],
+   "Say": "tuned_expected"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_UBZ_C_GUN@@,@@Q_UBZ_C_TAG@@,@@Q_UBZ_C_BACK@@,@@Q_UBZ_O_GUN@@,@@Q_UBZ_O_TAG@@,@@Q_UBZ_O_BACK@@"
+   ],
+   "Say": "route_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_T1@@"
+   ],
+   "Say": "t1_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_T2_RETURN@@"
+   ],
+   "Say": "t2_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_T2_CARD@@"
+   ],
+   "Say": "t2_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_T3_RETURN@@"
+   ],
+   "Say": "t3_expected"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_T3_HACK@@"
+   ],
+   "Say": "t3_busy"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_UBZ_ANALYZE@@"
+   ],
+   "Say": "analyze_expected"
+  },
+  {
+   "If": [
+    "quest @@Q_UBZ_TUNED@@ done",
+    "!quest @@Q_UBZ_T3_RETURN@@ done"
+   ],
+   "Say": "lounge"
+  },
+  {
+   "If": [
+    "quest @@Q_UBZ_T3_RETURN@@ done"
+   ],
+   "Say": "member"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "route_clan": {
+   "Text": "I'll take it to Ramon Bauer.",
+   "If": [
+    "HasQuest @@Q_UBZ_DEIDRE@@",
+    "!has @@Q_UBZ_ITEM_VANGUARD_GUN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 2
+    }
+   ],
+   "Goto": "clan_given"
+  },
+  "route_omni": {
+   "Text": "I'll take it to Commander Kend Ash.",
+   "If": [
+    "HasQuest @@Q_UBZ_DEIDRE@@",
+    "!has @@Q_UBZ_ITEM_VANGUARD_GUN@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Side",
+     "Operator": "Unequal",
+     "Value": 1
+    }
+   ],
+   "Goto": "omni_given"
+  },
+  "lost_gun": {
+   "Text": "I lost your weapon.",
+   "If": [
+    "HasAnyQuest @@Q_UBZ_C_GUN@@,@@Q_UBZ_C_TAG@@,@@Q_UBZ_C_BACK@@,@@Q_UBZ_O_GUN@@,@@Q_UBZ_O_TAG@@,@@Q_UBZ_O_BACK@@",
+    "!has @@Q_UBZ_ITEM_VANGUARD_GUN@@"
+   ],
+   "Goto": "new_gun"
+  },
+  "lost_tuned": {
+   "Text": "I lost the retuned weapon.",
+   "If": [
+    "HasQuest @@Q_UBZ_TUNED@@",
+    "!has @@Q_UBZ_ITEM_TUNED_GUN@@"
+   ],
+   "Goto": "new_tuned"
+  },
+  "t1_offer": {
+   "Text": "About this Smokers Lounge...",
+   "If": [
+    "quest @@Q_UBZ_TUNED@@ done",
+    "!HasAnyQuest @@Q_UBZ_T1@@,@@Q_UBZ_T1_COLONEL@@,@@Q_UBZ_T1_GENERAL@@,@@Q_UBZ_T1_PROTOTYPE@@",
+    "!quest @@Q_UBZ_T1@@ done"
+   ],
+   "Goto": "t1_given"
+  },
+  "t1_hand": {
+   "Text": "All three are hacked.",
+   "If": [
+    "HasQuest @@Q_UBZ_T1@@",
+    "quest @@Q_UBZ_T1_COLONEL@@ done",
+    "quest @@Q_UBZ_T1_GENERAL@@ done",
+    "quest @@Q_UBZ_T1_PROTOTYPE@@ done"
+   ],
+   "Goto": "t1_trade"
+  },
+  "t2_offer": {
+   "Text": "I'm ready for the next test.",
+   "If": [
+    "quest @@Q_UBZ_T1@@ done",
+    "quest @@Q_UBZ_T2_CARD@@ none",
+    "!has @@Q_UBZ_ITEM_NODE19_CARD@@"
+   ],
+   "Goto": "t2_given"
+  },
+  "lost_lht": {
+   "Text": "I lost the Linked Hacker Tool.",
+   "If": [
+    "HasAnyQuest @@Q_UBZ_T2_CARD@@,@@Q_UBZ_T2_RETURN@@",
+    "!has @@Q_UBZ_ITEM_LINKED_HACKER_TOOL@@"
+   ],
+   "Goto": "new_lht"
+  },
+  "lost_clubcard": {
+   "Text": "I lost my club card.",
+   "If": [
+    "HasAnyQuest @@Q_UBZ_ANALYZE@@,@@Q_UBZ_TELL@@,@@Q_UBZ_OFOZ@@,@@Q_UBZ_OT_HACK@@,@@Q_UBZ_OT_RETURN@@,@@Q_UBZ_SIROCCO@@",
+    "!has @@Q_UBZ_ITEM_HACKER_CLUB_CARD@@"
+   ],
+   "Goto": "new_clubcard"
+  },
+  "decline": {
+   "Text": "Later.",
+   "Goto": "later"
+  },
+  "t2_retry": {
+   "Text": "I need another go at that mission.",
+   "If": [
+    "quest @@Q_UBZ_T1@@ done",
+    "!HasAnyQuest @@Q_UBZ_T2_CARD@@,@@Q_UBZ_T2_RETURN@@",
+    "!quest @@Q_UBZ_T2_RETURN@@ done",
+    "!quest @@Q_UBZ_T2_CARD@@ none",
+    "!has @@Q_UBZ_ITEM_NODE19_CARD@@"
+   ],
+   "Goto": "t2_again"
+  },
+  "t2_resume": {
+   "Text": "I have it here.",
+   "If": [
+    "quest @@Q_UBZ_T1@@ done",
+    "!HasAnyQuest @@Q_UBZ_T2_CARD@@,@@Q_UBZ_T2_RETURN@@",
+    "!quest @@Q_UBZ_T2_RETURN@@ done",
+    "!quest @@Q_UBZ_T2_CARD@@ none",
+    "has @@Q_UBZ_ITEM_NODE19_CARD@@"
+   ],
+   "Goto": "t2_return_again"
+  },
+  "t3_retry": {
+   "Text": "I need another go at that mission.",
+   "If": [
+    "quest @@Q_UBZ_T2_RETURN@@ done",
+    "!HasAnyQuest @@Q_UBZ_T3_HACK@@,@@Q_UBZ_T3_RETURN@@",
+    "!quest @@Q_UBZ_T3_RETURN@@ done",
+    "!quest @@Q_UBZ_T3_HACK@@ none",
+    "!has @@Q_UBZ_ITEM_NODE19_LOGS@@"
+   ],
+   "Goto": "t3_again"
+  },
+  "t3_resume": {
+   "Text": "I have it here.",
+   "If": [
+    "quest @@Q_UBZ_T2_RETURN@@ done",
+    "!HasAnyQuest @@Q_UBZ_T3_HACK@@,@@Q_UBZ_T3_RETURN@@",
+    "!quest @@Q_UBZ_T3_RETURN@@ done",
+    "!quest @@Q_UBZ_T3_HACK@@ none",
+    "has @@Q_UBZ_ITEM_NODE19_LOGS@@"
+   ],
+   "Goto": "t3_return_again"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": [
+    "{emote}Deidre leans against the wall, watching the street.{/emote}",
+    "{delay 1}Looking for ink? The tattoo man is over there."
+   ],
+   "Replies": [
+    "lost_clubcard"
+   ]
+  },
+  "later": {
+   "Text": "I'll be here."
+  },
+  "device_seen": {
+   "Text": [
+    "{emote}Deidre's eyes go wide at the sight of Bazzit's device.{/emote}",
+    "{delay 1}Where did he get that? Never mind. I want to know more.",
+    "{delay 2}First, a favour. This weapon belongs to the Vanguards. It needs retuning to my frequency; write it down. Clan folk take it to Ramon Bauer in Old Athen, Omni folk to Commander Kend Ash in Omni-1 Trade."
+   ],
+   "Replies": [
+    "route_clan",
+    "route_omni",
+    "decline"
+   ]
+  },
+  "clan_given": {
+   "Text": [
+    "{completequest @@Q_UBZ_DEIDRE@@}",
+    "{givequest @@Q_UBZ_C_GUN@@}",
+    "{spawn @@Q_UBZ_ITEM_VANGUARD_GUN@@ 1}",
+    "Ramon, Old Athen. He has a temper."
+   ],
+   "Fail": "no_room"
+  },
+  "omni_given": {
+   "Text": [
+    "{completequest @@Q_UBZ_DEIDRE@@}",
+    "{givequest @@Q_UBZ_O_GUN@@}",
+    "{spawn @@Q_UBZ_ITEM_VANGUARD_GUN@@ 1}",
+    "Kend Ash, Omni-1 Trade. Watch your back over there."
+   ],
+   "Fail": "no_room"
+  },
+  "route_busy": {
+   "Text": "Retuned yet? My frequency, remember.",
+   "Replies": [
+    "lost_gun"
+   ]
+  },
+  "new_gun": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_VANGUARD_GUN@@ 1}",
+    "{emote}Deidre sighs and hands over another one.{/emote}The Vanguards have plenty."
+   ],
+   "Fail": "no_room"
+  },
+  "tuned_expected": {
+   "Text": [
+    "Let me see it.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_tuned"
+   ]
+  },
+  "new_tuned": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_TUNED_GUN@@ 1}",
+    "{emote}Deidre retunes a spare herself, grumbling.{/emote}"
+   ],
+   "Fail": "no_room"
+  },
+  "tuned_taken": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_TUNED_GUN@@ 1}",
+    "{completequest @@Q_UBZ_TUNED@@}",
+    "Perfect pitch. You might be Smokers Lounge material.",
+    "{delay 2}Come back when you want to find out. There are three tests."
+   ],
+   "Replies": [
+    "t1_offer",
+    "decline"
+   ],
+   "Fail": "take_failed"
+  },
+  "lounge": {
+   "Text": "Ready for the Smokers Lounge?",
+   "Replies": [
+    "t1_offer",
+    "t2_offer",
+    "t2_retry",
+    "t2_resume",
+    "t3_retry",
+    "t3_resume",
+    "decline"
+   ]
+  },
+  "t1_given": {
+   "Text": [
+    "{givequest @@Q_UBZ_T1@@}",
+    "{givequest @@Q_UBZ_T1_COLONEL@@}",
+    "{givequest @@Q_UBZ_T1_GENERAL@@}",
+    "{givequest @@Q_UBZ_T1_PROTOTYPE@@}",
+    "Test of Speed. You have an hour. Equip an Advanced Hacker Tool and hack a Cyborg Lieutenant Colonel and a Cyborg Brigadier General in Mort, by the Sentinels grid exit, and Prototype Inferno in the Cyborg Barracks of Greater Tir County.",
+    "{delay 2}Then bring me the tool."
+   ]
+  },
+  "t1_busy": {
+   "Text": "Tick tock. Colonel, General, Prototype Inferno.",
+   "Replies": [
+    "t1_hand"
+   ]
+  },
+  "t1_trade": {
+   "Text": [
+    "The tool, then.",
+    "{opentrade}"
+   ]
+  },
+  "t1_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_ADVANCED_HACKER_TOOL@@ 1}",
+    "{completequest @@Q_UBZ_T1@@}",
+    "{spawn @@Q_UBZ_ITEM_LINKED_HACKER_TOOL@@ 1}",
+    "Fast enough. Here, I linked a tool of my own to yours. You'll need it."
+   ],
+   "Replies": [
+    "t2_offer",
+    "decline"
+   ],
+   "Fail": "take_failed"
+  },
+  "t2_given": {
+   "Text": [
+    "{givequest @@Q_UBZ_T2_CARD@@}",
+    "Access Denied. A Vanguard Node 19 Access Card lies in a building I'll mark for you. Get in, get it, get out. Six hours."
+   ],
+   "Fail": "unavailable"
+  },
+  "t2_busy": {
+   "Text": "The card, six hours.",
+   "Replies": [
+    "lost_lht"
+   ]
+  },
+  "t2_expected": {
+   "Text": [
+    "The card and my linked tool, together.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_lht"
+   ]
+  },
+  "t2_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_NODE19_CARD@@ 1}",
+    "{take @@Q_UBZ_ITEM_LINKED_HACKER_TOOL@@ 1}",
+    "{completequest @@Q_UBZ_T2_RETURN@@}",
+    "{givequest @@Q_UBZ_T3_HACK@@}",
+    "{emote}Deidre's fingers fly over the card.{/emote}Hacked. It's on its way to you with the mission key.",
+    "{delay 2}The Hack: find the Node 19 access pole, purge Uncle Bazzit's records, print the logs. No trace of Bazzit, mind."
+   ],
+   "Fail": "unavailable"
+  },
+  "t2_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_T2_CARD@@}",
+    "Another building, another card. Six hours."
+   ],
+   "Fail": "unavailable"
+  },
+  "t2_return_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_T2_RETURN@@}",
+    "You kept the card? Good. Hand it over with my tool."
+   ]
+  },
+  "t3_busy": {
+   "Text": "The Node 19 pole. Purge, then print."
+  },
+  "t3_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_T3_HACK@@}",
+    "Another try at the node. Don't leave traces."
+   ],
+   "Fail": "unavailable"
+  },
+  "t3_return_again": {
+   "Text": [
+    "{givequest @@Q_UBZ_T3_RETURN@@}",
+    "Let's see those logs, then."
+   ]
+  },
+  "t3_expected": {
+   "Text": [
+    "The logs?",
+    "{opentrade}"
+   ]
+  },
+  "t3_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_NODE19_LOGS@@ 1}",
+    "{completequest @@Q_UBZ_T3_RETURN@@}",
+    "{spawn @@Q_UBZ_ITEM_HACKER_CLUB_CARD@@ 1}",
+    "{givequest @@Q_UBZ_ANALYZE@@}",
+    "{emote}Deidre reads the logs and grins.{/emote}Not a word about Bazzit. Welcome to the Smokers Lounge; here's your card.",
+    "{delay 2}Now, about that device of his. Hand it over and I'll have Ofoz take a proper look."
+   ],
+   "Fail": "no_room"
+  },
+  "analyze_expected": {
+   "Text": [
+    "The device, please.",
+    "{opentrade}"
+   ],
+   "Replies": [
+    "lost_clubcard"
+   ]
+  },
+  "analyze_done": {
+   "Text": [
+    "{take @@Q_UBZ_ITEM_UNKNOWN_DEVICE@@ 1}",
+    "{completequest @@Q_UBZ_ANALYZE@@}",
+    "{emote}Deidre sends a quick message and waits.{/emote}Ofoz confirms it: a Kyr'Ozch Structural Analyzer. Here, put right.",
+    "{delay 2}You should tell Bazzit."
+   ],
+   "Fail": "take_failed"
+  },
+  "new_lht": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_LINKED_HACKER_TOOL@@ 1}",
+    "{emote}Deidre links another tool.{/emote}"
+   ],
+   "Fail": "no_room"
+  },
+  "new_clubcard": {
+   "Text": [
+    "{spawn @@Q_UBZ_ITEM_HACKER_CLUB_CARD@@ 1}",
+    "Lose that again and I'll have you thrown out."
+   ],
+   "Fail": "no_room"
+  },
+  "member": {
+   "Text": "Welcome back, member.",
+   "Replies": [
+    "lost_clubcard"
+   ]
+  },
+  "refused": {
+   "Text": "That's not what I asked for."
+  },
+  "no_room": {
+   "Text": "Your pack is full. Make some room and ask again."
+  },
+  "take_failed": {
+   "Text": "Where did it go? Come back when you have it on you."
+  },
+  "unavailable": {
+   "Text": "The way in is closed right now. Ask me again in a moment."
+  }
+ },
+ "Trades": {
+  "tuned": {
+   "If": [
+    "HasQuest @@Q_UBZ_TUNED@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_TUNED_GUN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "tuned_taken"
+  },
+  "aht": {
+   "If": [
+    "HasQuest @@Q_UBZ_T1@@",
+    "quest @@Q_UBZ_T1_COLONEL@@ done",
+    "quest @@Q_UBZ_T1_GENERAL@@ done",
+    "quest @@Q_UBZ_T1_PROTOTYPE@@ done"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_ADVANCED_HACKER_TOOL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t1_done"
+  },
+  "card": {
+   "If": [
+    "HasQuest @@Q_UBZ_T2_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_NODE19_CARD@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_UBZ_ITEM_LINKED_HACKER_TOOL@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t2_done"
+  },
+  "logs": {
+   "If": [
+    "HasQuest @@Q_UBZ_T3_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_NODE19_LOGS@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "t3_done"
+  },
+  "device": {
+   "If": [
+    "HasQuest @@Q_UBZ_ANALYZE@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_UBZ_ITEM_UNKNOWN_DEVICE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "analyze_done"
+  }
+ },
+ "TradeRefused": "refused"
+}

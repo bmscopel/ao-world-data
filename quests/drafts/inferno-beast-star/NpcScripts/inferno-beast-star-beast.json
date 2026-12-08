@@ -1,0 +1,82 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "inferno-beast-star-beast",
+ "Handlers": [
+  {
+   "On": "CombatStart",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 1
+     }
+    }
+   ]
+  },
+  {
+   "On": "CombatEnd",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Reset",
+   "Interrupts": true,
+   "Do": [
+    {
+     "SetVar": {
+      "Var": 0,
+      "Value": 0
+     }
+    }
+   ]
+  },
+  {
+   "On": "Timer",
+   "EveryMs": 15000,
+   "Interrupts": true,
+   "Do": [
+    {
+     "If": {
+      "Var": 0,
+      "Ne": 1,
+      "Goto": "skip"
+     }
+    },
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_BS_BEAST@@",
+      "Radius": 100
+     }
+    },
+    {
+     "Label": "skip"
+    }
+   ]
+  },
+  {
+   "On": "Death",
+   "Interrupts": true,
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_BS_BEAST@@",
+      "Radius": 100
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_BS_MOB_BEAST@@"
+  }
+ ]
+}

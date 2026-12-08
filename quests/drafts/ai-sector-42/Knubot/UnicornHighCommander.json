@@ -1,0 +1,64 @@
+{
+ "Npcs": [
+  "@@Q_AI42_NPC_HIGH_COMMANDER@@"
+ ],
+ "Openers": [
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_plan": {
+   "Text": "The Security Administrator sent me with this plan.",
+   "If": [
+    "HasQuest @@Q_AI42_PLAN@@"
+   ],
+   "Goto": "show_plan"
+  },
+  "bye": {
+   "Text": "Goodbye.",
+   "Goto": "close"
+  }
+ },
+ "Trades": {
+  "plan": {
+   "If": [
+    "HasQuest @@Q_AI42_PLAN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_AI42_ITEM_INVASION_PLAN@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "plan"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "The war is not won at the outpost. What do you have for me?",
+   "Replies": [
+    "show_plan",
+    "bye"
+   ]
+  },
+  "show_plan": {
+   "Text": [
+    "Show me.",
+    "{opentrade}"
+   ]
+  },
+  "plan": {
+   "Text": [
+    "{take @@Q_AI42_ITEM_INVASION_PLAN@@ 1}{completequest @@Q_AI42_PLAN@@}",
+    "{emote}He reads it in silence.{/emote}",
+    "{delay 2}This changes things. Take this. You have earned it."
+   ],
+   "Fail": "plan_no"
+  },
+  "plan_no": {
+   "Text": "Show it to me again. Nothing has changed hands."
+  }
+ }
+}

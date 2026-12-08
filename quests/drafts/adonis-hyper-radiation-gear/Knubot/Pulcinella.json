@@ -1,0 +1,73 @@
+{
+ "Npcs": [
+  "@@NPC_HRG_PULCINELLA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Say": "latex"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "give_base": {
+   "Text": "Can you make a mask out of this latex base?",
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Goto": "trade"
+  }
+ },
+ "Lines": {
+  "hello": {
+   "Text": "{emote}The atrox grunts into his drink.{/emote}Busy."
+  },
+  "latex": {
+   "Text": "{emote}The atrox looks at you, then at your pack.{/emote}You smell like the Milliner's errands.",
+   "Replies": [
+    "give_base"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Give it here.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "Not that. Latex base."
+  },
+  "mask_made": {
+   "Text": [
+    "{take @@ITEM_HRG_LATEX_BASE@@ 1}",
+    "{emote}Pulcinella stretches the latex between his huge hands and pulls it into a rough mask.{/emote}",
+    "{spawn @@ITEM_HRG_LATEX_MASK@@ 1}",
+    "{delay 2}There. Tell the Milliner I want a drink for that."
+   ],
+   "Fail": "no_room"
+  },
+  "no_room": {
+   "Text": "{emote}Pulcinella pushes the latex back at you.{/emote}No room in your pack for a mask. Come back when there is."
+  }
+ },
+ "Trades": {
+  "latex_base": {
+   "If": [
+    "HasQuest @@Q_HRG_PARTS@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_HRG_LATEX_BASE@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "mask_made"
+  }
+ },
+ "TradeRefused": "refused"
+}

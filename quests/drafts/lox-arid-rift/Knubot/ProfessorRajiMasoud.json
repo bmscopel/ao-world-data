@@ -1,0 +1,130 @@
+{
+ "Npcs": [
+  "@@NPC_LAR_MASOUD@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_LAR_GO_MASOUD@@"
+   ],
+   "Say": "meet"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_LAR_ARCH_REPORT@@"
+   ],
+   "Say": "report"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_LAR_ARCH_FIND@@,@@Q_LAR_FK_SIGNET@@,@@Q_LAR_FK_OSTRACON@@,@@Q_LAR_FK_ARROWHEAD@@"
+   ],
+   "Say": "ness_busy"
+  },
+  {
+   "If": [
+    "quest @@Q_LAR_ARCH_FIND@@ done",
+    "!quest @@Q_LAR_ARCH_REPORT@@ done"
+   ],
+   "Say": "ness_busy"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "show_report": {
+   "Text": "Here.",
+   "Goto": "show_report"
+  },
+  "lost_report": {
+   "Text": "I lost the Ness's Archaeological Report.",
+   "If": [
+    "HasQuest @@Q_LAR_ARCH_REPORT@@",
+    "!has @@ITEM_LAR_REPORT@@"
+   ],
+   "Goto": "lost_report_give"
+  },
+  "lost_menu": {
+   "Text": "I lost something you gave me.",
+   "Goto": "lost_menu"
+  },
+  "never_mind": {
+   "Text": "Never mind.",
+   "Goto": "close"
+  }
+ },
+ "Lines": {
+  "meet": {
+   "Text": [
+    "{completequest @@Q_LAR_GO_MASOUD@@}",
+    "Parser's samples are impressive, but I need Dr. Ness's field notes, and Ness has gone quiet.",
+    "{delay 2}Find him, the same way you went before. Make sure he is alive."
+   ],
+   "Fail": "fail"
+  },
+  "ness_busy": {
+   "Text": "Dr. Ness, up the stone ramp past the shards. Bring me his report."
+  },
+  "report": {
+   "Text": "Is that his report? Trade it to me.",
+   "Replies": [
+    "show_report",
+    "lost_menu"
+   ]
+  },
+  "show_report": {
+   "Text": [
+    "Let me read it.",
+    "{opentrade}"
+   ]
+  },
+  "report_take": {
+   "Text": [
+    "{take @@ITEM_LAR_REPORT@@ 1}",
+    "{completequest @@Q_LAR_ARCH_REPORT@@}",
+    "A signet, an ostracon and an arrowhead. Human hands, Xan patterns. Parser must see this summary. Go and talk to him."
+   ],
+   "Fail": "fail"
+  },
+  "hello": {
+   "Text": "Professor Masoud. I study what Parser digs up."
+  },
+  "lost_report_give": {
+   "Text": [
+    "{spawn @@ITEM_LAR_REPORT@@ 1}",
+    "Here is another one. Hold on to it this time."
+   ],
+   "Fail": "fail"
+  },
+  "lost_menu": {
+   "Text": "What is missing?",
+   "Replies": [
+    "lost_report",
+    "never_mind"
+   ]
+  },
+  "fail": {
+   "Text": "Not now. Make some room in your bags and ask me again."
+  },
+  "refused": {
+   "Text": "That is not what I am waiting for. Keep it."
+  }
+ },
+ "Trades": {
+  "report": {
+   "If": [
+    "HasQuest @@Q_LAR_ARCH_REPORT@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@ITEM_LAR_REPORT@@",
+     "Count": 1
+    }
+   ],
+   "InspectItems": true,
+   "Goto": "report_take"
+  }
+ },
+ "TradeRefused": "refused"
+}

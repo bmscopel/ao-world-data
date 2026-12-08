@@ -1,0 +1,204 @@
+{
+ "Npcs": [
+  "@@Q_SER_NPC_FIONA@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_SER_SUIT_RETURN@@"
+   ],
+   "Say": "done_suit"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SER_GLOVES_RETURN@@"
+   ],
+   "Say": "done_gloves"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_SER_SHOULDER_RETURN@@"
+   ],
+   "Say": "done_shoulder"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_SER_SUIT_KILL@@,@@Q_SER_GLOVES_KILL@@,@@Q_SER_SHOULDER_KILL@@"
+   ],
+   "Say": "hunting"
+  },
+  {
+   "Say": "hello"
+  }
+ ],
+ "Replies": {
+  "take_suit": {
+   "Text": "I'll take on Hezak the Immortal for the suit.",
+   "If": [
+    "!quest @@Q_SER_SUIT_KILL@@ done",
+    "!HasQuest @@Q_SER_SUIT_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 124
+    }
+   ],
+   "Goto": "given_suit"
+  },
+  "take_gloves": {
+   "Text": "I'll take on the Den Mantis Queen for the gloves.",
+   "If": [
+    "!quest @@Q_SER_GLOVES_KILL@@ done",
+    "!HasQuest @@Q_SER_GLOVES_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 129
+    }
+   ],
+   "Goto": "given_gloves"
+  },
+  "take_shoulder": {
+   "Text": "I'll take on Ian Warr for the shoulderplate.",
+   "If": [
+    "!quest @@Q_SER_SHOULDER_KILL@@ done",
+    "!HasQuest @@Q_SER_SHOULDER_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "GreaterThan",
+     "Value": 149
+    }
+   ],
+   "Goto": "given_shoulder"
+  },
+  "leave": {
+   "Text": "Not now.",
+   "Goto": "close"
+  },
+  "ask_suit_early": {
+   "Text": "What about the suit?",
+   "If": [
+    "!quest @@Q_SER_SUIT_KILL@@ done",
+    "!HasQuest @@Q_SER_SUIT_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 125
+    }
+   ],
+   "Goto": "suit_early"
+  },
+  "ask_gloves_early": {
+   "Text": "What about the gloves?",
+   "If": [
+    "!quest @@Q_SER_GLOVES_KILL@@ done",
+    "!HasQuest @@Q_SER_GLOVES_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 130
+    }
+   ],
+   "Goto": "gloves_early"
+  },
+  "ask_shoulder_early": {
+   "Text": "What about the shoulderplate?",
+   "If": [
+    "!quest @@Q_SER_SHOULDER_KILL@@ done",
+    "!HasQuest @@Q_SER_SHOULDER_KILL@@"
+   ],
+   "Requirements": [
+    {
+     "Stat": "Level",
+     "Operator": "LessThan",
+     "Value": 150
+    }
+   ],
+   "Goto": "shoulder_early"
+  }
+ },
+ "Lines": {
+  "given_suit": {
+   "Text": [
+    "{givequest @@Q_SER_SUIT_KILL@@}",
+    "Good. Hezak the Immortal waits in the Inner Sanctum. Come back when it's done and the suit is yours."
+   ]
+  },
+  "done_suit": {
+   "Text": [
+    "{completequest @@Q_SER_SUIT_RETURN@@}",
+    "{emote}Fiona nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine suit. It will grow with you."
+   ]
+  },
+  "given_gloves": {
+   "Text": [
+    "{givequest @@Q_SER_GLOVES_KILL@@}",
+    "Good. The Den Mantis Queen waits in the Mantis and Smuggler's Den. Come back when it's done and the gloves is yours."
+   ]
+  },
+  "done_gloves": {
+   "Text": [
+    "{completequest @@Q_SER_GLOVES_RETURN@@}",
+    "{emote}Fiona nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine gloves. It will grow with you."
+   ]
+  },
+  "given_shoulder": {
+   "Text": [
+    "{givequest @@Q_SER_SHOULDER_KILL@@}",
+    "Good. Ian Warr waits with the Mercenaries at the Primus camp in Eastern Fouls Plains. Come back when it's done and the shoulderplate is yours."
+   ]
+  },
+  "done_shoulder": {
+   "Text": [
+    "{completequest @@Q_SER_SHOULDER_RETURN@@}",
+    "{emote}Fiona nods slowly.{/emote}",
+    "{delay 2}So the stories about you are true. Here, the Serpentine shoulderplate. It will grow with you."
+   ]
+  },
+  "hello": {
+   "Text": "{emote}Fiona the Wise studies you a long moment.{/emote}The serpent's skin is only given to those who have faced the oldest dangers of Rubi-Ka.",
+   "Replies": [
+    "take_suit",
+    "take_gloves",
+    "take_shoulder",
+    "ask_suit_early",
+    "ask_gloves_early",
+    "ask_shoulder_early",
+    "leave"
+   ]
+  },
+  "hunting": {
+   "Text": "You still have a hunt to finish. Don't come back empty-handed.",
+   "Replies": [
+    "take_suit",
+    "take_gloves",
+    "take_shoulder",
+    "ask_suit_early",
+    "ask_gloves_early",
+    "ask_shoulder_early",
+    "leave"
+   ]
+  },
+  "suit_early": {
+   "Text": "{emote}Fiona shakes her head.{/emote}Not yet. Come back when you have reached level 125, and we'll talk about the suit."
+  },
+  "gloves_early": {
+   "Text": "{emote}Fiona shakes her head.{/emote}Not yet. Come back when you have reached level 130, and we'll talk about the gloves."
+  },
+  "shoulder_early": {
+   "Text": "{emote}Fiona shakes her head.{/emote}Not yet. Come back when you have reached level 150, and we'll talk about the shoulderplate."
+  }
+ }
+}

@@ -1,0 +1,186 @@
+[
+ {
+  "Hash": "@@Q_CRUM_LOCK@@",
+  "Name": "CRU Missions",
+  "Title": "Wait for the next CRU lead",
+  "Description": "Wait for the next CRU lead<BR><BR>The CRU contacts track one target a day. Come back after about 20 hours for the next one.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": null,
+  "ExpiresAfterHours": 20
+ },
+ {
+  "Hash": "@@Q_CRUM_CLAN_KILL@@",
+  "Name": "CRU Missions",
+  "Title": "Kill the Unicorn Company squad leader",
+  "Description": "Kill the Unicorn Company squad leader<BR><BR>Iratius Kaiser in Tir tracked a Unicorn Company squad leader. Find the hideout with the mission key and kill the leader. Clearing the rest is up to you, but the guide advises it, so you are sure to come away with a mission token.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CRUM_MOB_UNICORN_LEADER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_CRUM_CLAN_RETURN@@",
+  "Reward": null,
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_CRUM_CLAN_RETURN@@",
+  "Name": "CRU Missions",
+  "Title": "Bring Iratius Kaiser a mission token",
+  "Description": "Bring Iratius Kaiser a mission token<BR><BR>The squad leader is dead. Trade Iratius Kaiser, next to the Whom-pahs in Tir, a Clan Mission Token. Any token will do, not only one from this mission. One time in four, he can spare an Attuned Controller Recompiler Unit.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CRUM_R_CRU@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CRUM_OMNI_KILL@@",
+  "Name": "CRU Missions",
+  "Title": "Kill the clan rebellion leader",
+  "Description": "Kill the clan rebellion leader<BR><BR>City Administrator Rex Chapman in Omni-1 Entertainment tracked a clan rebellion leader. Find the hideout with the mission key and kill the leader. Clearing the rest makes sure you come away with a mission token.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CRUM_MOB_REBEL_LEADER@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_CRUM_OMNI_RETURN@@",
+  "Reward": null,
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_CRUM_OMNI_RETURN@@",
+  "Name": "CRU Missions",
+  "Title": "Bring Rex Chapman a mission token",
+  "Description": "Bring Rex Chapman a mission token<BR><BR>The rebel leader is dead. Trade City Administrator Rex Chapman, between the billboards by the east gate of Omni-1 Entertainment, an Omni-Tek Mission Token. Any token will do. One time in four, he can spare an Attuned Controller Recompiler Unit.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CRUM_R_CRU@@"
+  }
+ },
+ {
+  "Hash": "@@Q_CRUM_NEUT_KILL@@",
+  "Name": "CRU Missions",
+  "Title": "Kill the criminal neutral",
+  "Description": "Kill the criminal neutral<BR><BR>Sprysi D'Lere in Newland City tracked a criminal neutral. Find the hideout with the mission key and kill the criminal. The criminal carries a Sealed Equipment Crate.",
+  "IconId": 11330,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "KillOne",
+  "Summary": "kill the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": "@@Q_CRUM_MOB_CRIMINAL@@",
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash",
+  "MissionBit": null,
+  "NextStep": "@@Q_CRUM_NEUT_RETURN@@",
+  "Reward": {
+   "Hash": "@@Q_CRUM_R_CRATE@@"
+  },
+  "ExpiresAfterHours": 48,
+  "Dungeon": {
+   "Mission": "rkSolo",
+   "Quality": null,
+   "Playfield": 0,
+   "Entrance": null
+  }
+ },
+ {
+  "Hash": "@@Q_CRUM_NEUT_RETURN@@",
+  "Name": "CRU Missions",
+  "Title": "Bring Sprysi D'Lere the crate",
+  "Description": "Bring Sprysi D'Lere the crate<BR><BR>Trade the Sealed Equipment Crate to Sprysi D'Lere, by the tree near the Whom-pahs in Newland City. One time in four, it holds an Attuned Controller Recompiler Unit.",
+  "IconId": 244818,
+  "QasInstance": 0,
+  "Scope": "Solo",
+  "Action": "ReturnToQuestGiver",
+  "Summary": "return to / talk to the target NPC",
+  "Objective": {
+   "Count": null,
+   "Npc": null,
+   "SpecItem": null,
+   "WorldItem": null
+  },
+  "Waypoints": null,
+  "Flags": "NoXp, NoCash, NoDelete",
+  "MissionBit": null,
+  "NextStep": null,
+  "Reward": {
+   "Hash": "@@Q_CRUM_R_CRU@@"
+  }
+ }
+]

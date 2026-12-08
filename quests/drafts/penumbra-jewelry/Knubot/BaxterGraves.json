@@ -1,0 +1,248 @@
+{
+ "Npcs": [
+  "@@Q_PJ_NPC_BAXTER@@"
+ ],
+ "Openers": [
+  {
+   "If": [
+    "HasQuest @@Q_PJ_BAXTER_RETURN@@"
+   ],
+   "Say": "samples_back"
+  },
+  {
+   "If": [
+    "HasAnyQuest @@Q_PJ_BAXTER_SLITHER@@,@@Q_PJ_BAXTER_MOLOKH@@,@@Q_PJ_BAXTER_SCOURGE@@"
+   ],
+   "Say": "busy"
+  },
+  {
+   "If": [
+    "quest @@Q_PJ_BAXTER_RETURN@@ done"
+   ],
+   "Say": "after"
+  },
+  {
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@"
+   ],
+   "Say": "hello"
+  },
+  {
+   "Say": "stranger"
+  }
+ ],
+ "Replies": {
+  "truth": {
+   "Text": "Karoliina Kaski sent me, about the ring.",
+   "Goto": "honest"
+  },
+  "lie": {
+   "Text": "Nobody sent me. I just heard you make rings.",
+   "Goto": "liar"
+  },
+  "accept": {
+   "Text": "I'll get your samples.",
+   "If": [
+    "!quest @@Q_PJ_BAXTER_SLITHER@@ done",
+    "!HasQuest @@Q_PJ_BAXTER_SLITHER@@"
+   ],
+   "Goto": "given"
+  },
+  "decline": {
+   "Text": "Not now.",
+   "Goto": "later"
+  },
+  "lost_device": {
+   "Text": "I lost the collection device.",
+   "If": [
+    "!has @@Q_PJ_ITEM_DEVICE@@"
+   ],
+   "Goto": "new_device"
+  },
+  "hand_over": {
+   "Text": "Here are the samples and the device.",
+   "If": [
+    "HasQuest @@Q_PJ_BAXTER_RETURN@@"
+   ],
+   "Goto": "trade"
+  },
+  "lost_ring": {
+   "Text": "I lost the ring.",
+   "If": [
+    "HasQuest @@Q_PJ_JEWELRY@@",
+    "quest @@Q_PJ_BAXTER_RETURN@@ done",
+    "!has @@Q_PJ_ITEM_RING@@"
+   ],
+   "Goto": "new_ring"
+  },
+  "lost_sample_slither": {
+   "Text": "I lost the Jagged Slither sample.",
+   "If": [
+    "HasAnyQuest @@Q_PJ_BAXTER_MOLOKH@@,@@Q_PJ_BAXTER_SCOURGE@@,@@Q_PJ_BAXTER_RETURN@@",
+    "!has @@Q_PJ_ITEM_SAMPLE_SLITHER@@"
+   ],
+   "Goto": "new_sample_slither"
+  },
+  "lost_sample_molokh": {
+   "Text": "I lost the Anti-Molokh sample.",
+   "If": [
+    "HasAnyQuest @@Q_PJ_BAXTER_SCOURGE@@,@@Q_PJ_BAXTER_RETURN@@",
+    "!has @@Q_PJ_ITEM_SAMPLE_MOLOKH@@"
+   ],
+   "Goto": "new_sample_molokh"
+  },
+  "lost_sample_scourge": {
+   "Text": "I lost the Notum Scourge sample.",
+   "If": [
+    "HasAnyQuest @@Q_PJ_BAXTER_RETURN@@",
+    "!has @@Q_PJ_ITEM_SAMPLE_SCOURGE@@"
+   ],
+   "Goto": "new_sample_scourge"
+  }
+ },
+ "Lines": {
+  "stranger": {
+   "Text": "{emote}He glances at you, then back at his instruments.{/emote}I'm working."
+  },
+  "hello": {
+   "Text": "{emote}He narrows his eyes.{/emote}Who sent you here?",
+   "Replies": [
+    "truth",
+    "lie"
+   ]
+  },
+  "liar": {
+   "Text": [
+    "Nobody comes to Purity by accident. I don't deal with liars.",
+    "{close 3}"
+   ]
+  },
+  "honest": {
+   "Text": [
+    "Karoliina. Of course. Fine, I'll make her ring, but I want something in return.",
+    "{delay 2}I study the creatures out here. I need tissue samples from a Jagged Slither, an Anti-Molokh and a Notum Scourge."
+   ],
+   "Replies": [
+    "accept",
+    "decline"
+   ]
+  },
+  "given": {
+   "Text": [
+    "{givequest @@Q_PJ_BAXTER_SLITHER@@}",
+    "{spawn @@Q_PJ_ITEM_DEVICE@@ 1}",
+    "Take this collection device. Use it on each creature; it does the rest.",
+    "{delay 2}Slither first, then the Anti-Molokh, then the Scourge. Bring the samples and the device back to me."
+   ],
+   "Fail": "full"
+  },
+  "full": {
+   "Text": "Your pack is full. Make some room and I'll give you the device."
+  },
+  "later": {
+   "Text": "Then don't waste my time."
+  },
+  "busy": {
+   "Text": "Jagged Slither, Anti-Molokh, Notum Scourge. Use the device on each one. If a Scourge won't register, try the ones further south-west.",
+   "Replies": [
+    "lost_device",
+    "lost_sample_slither",
+    "lost_sample_molokh"
+   ]
+  },
+  "new_device": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_DEVICE@@ 1}",
+    "{emote}He sighs and hands you another one.{/emote}Try to keep this one."
+   ],
+   "Fail": "full"
+  },
+  "samples_back": {
+   "Text": "You have all three? Give them here, with the device.",
+   "Replies": [
+    "hand_over",
+    "lost_device",
+    "lost_sample_slither",
+    "lost_sample_molokh",
+    "lost_sample_scourge"
+   ]
+  },
+  "trade": {
+   "Text": [
+    "Carefully.",
+    "{opentrade}"
+   ]
+  },
+  "refused": {
+   "Text": "I need the device and all three samples: Jagged Slither, Anti-Molokh and Notum Scourge."
+  },
+  "done": {
+   "Text": [
+    "{completequest @@Q_PJ_BAXTER_RETURN@@}",
+    "Good, clean samples. You were honest with me, so I'll be fair with you.",
+    "{delay 2}The Ring of Penumbra. Karoliina will like it more than she deserves."
+   ]
+  },
+  "after": {
+   "Text": "The samples are telling me a lot. Thank you again.",
+   "Replies": [
+    "lost_ring"
+   ]
+  },
+  "new_ring": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_RING@@ 1}",
+    "{emote}He opens a case of test castings and hands you one.{/emote}Same ring. Do not tell her it is a test piece."
+   ],
+   "Fail": "full"
+  },
+  "new_sample_slither": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_SAMPLE_SLITHER@@ 1}",
+    "{emote}He takes a vial from the cold box. The device logged your sample, so he trusts it.{/emote}Here. Keep it cold."
+   ],
+   "Fail": "full"
+  },
+  "new_sample_molokh": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_SAMPLE_MOLOKH@@ 1}",
+    "{emote}He takes a vial from the cold box. The device logged your sample, so he trusts it.{/emote}Here. Keep it cold."
+   ],
+   "Fail": "full"
+  },
+  "new_sample_scourge": {
+   "Text": [
+    "{spawn @@Q_PJ_ITEM_SAMPLE_SCOURGE@@ 1}",
+    "{emote}He takes a vial from the cold box. The device logged your sample, so he trusts it.{/emote}Here. Keep it cold."
+   ],
+   "Fail": "full"
+  }
+ },
+ "Trades": {
+  "samples": {
+   "If": [
+    "HasQuest @@Q_PJ_BAXTER_RETURN@@"
+   ],
+   "Items": [
+    {
+     "Hash": "@@Q_PJ_ITEM_DEVICE@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_SAMPLE_SLITHER@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_SAMPLE_MOLOKH@@",
+     "Count": 1
+    },
+    {
+     "Hash": "@@Q_PJ_ITEM_SAMPLE_SCOURGE@@",
+     "Count": 1
+    }
+   ],
+   "Goto": "done"
+  }
+ },
+ "TradeRefused": "refused"
+}

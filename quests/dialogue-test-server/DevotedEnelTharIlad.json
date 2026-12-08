@@ -1,0 +1,34 @@
+{
+ "Npc": "Devoted Enel Thar-Ilad",
+ "Nodes": {
+  "n0": "Welcome, stranger.\n\\nI am Enel Thar-Ilad - Devoted to Enel, as it was requested by the Divine for all that take their last staggering steps towards enlightenment in the final stages of their journey.\n\\nPraised be Enel."
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Devoted Enel Thar-Ilad",
+   "NpcType": 50000,
+   "NpcInstance": 9506894,
+   "Playfield": "Central Elysium",
+   "Started": 1796219950930,
+   "LastLine": 1796219953906,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "Welcome, stranger.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nI am Enel Thar-Ilad - Devoted to Enel, as it was requested by the Divine for all that take their last staggering steps towards enlightenment in the final stages of their journey.\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nPraised be Enel."
+    }
+   ]
+  }
+ ]
+}

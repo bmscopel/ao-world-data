@@ -1,0 +1,23 @@
+{
+ "$schema": "../../Schemas/NpcScripts.schema.json",
+ "Id": "ai35-field-marshal",
+ "Handlers": [
+  {
+   "On": "Death",
+   "Do": [
+    {
+     "CompleteQuest": {
+      "Hash": "@@Q_AI35_AREA35@@",
+      "Radius": 100
+     }
+    }
+   ]
+  }
+ ],
+ "Bindings": [
+  {
+   "Hash": "@@Q_AI35_MOB_FIELD_MARSHAL@@",
+   "Playfield": 4367
+  }
+ ]
+}

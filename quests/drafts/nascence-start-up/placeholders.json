@@ -1,0 +1,282 @@
+{
+ "@@Q_SU_SALINA_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_SALINA_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@NPC_SU_SALINA@@": {
+  "kind": "npc",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_PREDATOR_STRIKER@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_LIBBIE_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_LIBBIE_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@NPC_SU_LIBBIE@@": {
+  "kind": "npc",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_WEAVER_OF_MALICE@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@NPC_SU_ABAN_KALD_NUIR@@": {
+  "kind": "npc",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_HATCH@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_MALAH@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_GLOVES_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_ABAN_GLOVES@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_SPINETOOTH_HATCHLING@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_MALAH_ANA@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C1_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C1_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C1_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_ABAN_C1@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_CRAIG_OR@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_GULU_MAV_THRAK@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C2_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C2_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C2_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_ABAN_C2@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_CALAN_CUR@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_CHI_CHI_THRAK@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C3_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C3_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C3_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_ABAN_C3@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_SAN_LEN@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_OMA_YUTT_THRAK@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C4_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C4_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_ABAN_C4_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_ABAN_C4@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_BARAD_OR@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_MAN_DOM_THRAK@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@NPC_SU_URGA_PI_THRAK@@": {
+  "kind": "npc",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_CRIPPLER@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_CROAKER@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_GLOVES_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_THRAK_GLOVES@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_CRIPPLER_OF_GROWTH@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_CROAKER_OF_NIGHT@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C1_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C1_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C1_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_THRAK_C1@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_LEN_DOSA@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_WEI_NUIR@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C2_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C2_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C2_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_THRAK_C2@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_CUR_BEAT@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_PATH_DUNA@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C3_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C3_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C3_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_THRAK_C3@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_OR_FORANT@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_LUX_NUIR@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C4_KILL@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C4_NAMED@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@Q_SU_THRAK_C4_RETURN@@": {
+  "kind": "quest",
+  "quest": "nascence-start-up"
+ },
+ "@@R_SU_THRAK_C4@@": {
+  "kind": "reward",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_OR_JERAD@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ },
+ "@@MOB_SU_HOME_OCRA@@": {
+  "kind": "mob",
+  "quest": "nascence-start-up"
+ }
+}

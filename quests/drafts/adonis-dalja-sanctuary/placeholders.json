@@ -1,0 +1,58 @@
+{
+ "@@Q_DSA_PATTERN@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@Q_DSA_DEMON_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@Q_DSA_DEMON_TALK@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@Q_DSA_DIVINER_CRYSTAL@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@Q_DSA_DIVINER_KILL@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@Q_DSA_RECORD@@": {
+  "kind": "quest",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@R_DSA_KEY@@": {
+  "kind": "reward",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@NPC_DSA_INFERNAL_DEMON@@": {
+  "kind": "npc",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@MOB_DSA_DIVINER@@": {
+  "kind": "mob",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@ITEM_DSA_DEMON_PATTERN@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@ITEM_DSA_DEMON_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@ITEM_DSA_DIVINER_CRYSTAL@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@ITEM_DSA_RECORD@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-sanctuary"
+ },
+ "@@ITEM_DSA_DIVINER_PATTERN@@": {
+  "kind": "item",
+  "quest": "adonis-dalja-sanctuary"
+ }
+}

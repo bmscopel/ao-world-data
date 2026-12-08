@@ -1,0 +1,41 @@
+{
+ "@@Q_AI13_R_CORE13@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 258296,
+      "Name": "Kyr'Ozch Data Core",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_AI13_R_EXEMPLAR@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 257112,
+      "Name": "Omni-Tek Award - Exemplar",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ },
+ "@@Q_AI13_R_PARAGON@@": {
+  "Entries": [
+   {
+    "Items": [
+     {
+      "Id": 257113,
+      "Name": "Clan Merits - Paragon",
+      "Ql": 1
+     }
+    ]
+   }
+  ]
+ }
+}
