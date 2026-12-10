@@ -1,0 +1,51 @@
+{
+ "Npc": "Natalia Akcora",
+ "Nodes": {
+  "n0": "You have to help me!",
+  "n1": "My handbag, a thief stole it! Please hurry, he ran in to the Subway.",
+  "n2": "Thank you."
+ },
+ "Edges": {
+  "n0": {
+   "What do you want me to help you with?": "n1"
+  },
+  "n1": {
+   "I'll help you out.": "n2"
+  }
+ },
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Natalia Akcora",
+   "NpcType": 50000,
+   "NpcInstance": 9388724,
+   "Playfield": "Andromeda",
+   "Started": 1796858177552,
+   "LastLine": 1796858181990,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "You have to help me!"
+    },
+    {
+     "Kind": 2,
+     "Text": "What do you want me to help you with?"
+    },
+    {
+     "Kind": 0,
+     "Text": "My handbag, a thief stole it! Please hurry, he ran in to the Subway."
+    },
+    {
+     "Kind": 2,
+     "Text": "I'll help you out."
+    },
+    {
+     "Kind": 0,
+     "Text": "\nThank you."
+    }
+   ]
+  }
+ ]
+}

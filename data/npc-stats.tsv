@@ -445,9 +445,6 @@ Young Woman	4	1	1
 Young Woman	59	3	1
 Young Woman	455	100	1
 Young Woman	466	0	1
-Zyvania Bagh	4	3	1
-Zyvania Bagh	59	3	1
-Zyvania Bagh	466	0	1
 Flea	455	25	0
 Sand Flea	455	25	0
 Beach Leet	455	36	0
@@ -542,7 +539,6 @@ Cultist	455	136	1
 Eternal Sentinel	455	136	1
 Deathless Legionnaire	455	136	1
 Jacinto Clemente	4	1	2
-Zyvania Bagh	455	103	6
 1st Class Defense Patroller	4	4	6
 1st Class Defense Patroller	59	1	6
 1st Class Defense Patroller	455	1	6
@@ -1207,18 +1203,12 @@ Emissary of Jobe	455	158	1
 Engineer Maple	4	1	1
 Engineer Maple	59	2	1
 Engineer Maple	455	153	1
-Engineer Wardroid	4	7	1
-Engineer Wardroid	59	1	1
-Engineer Wardroid	455	95	1
 Enhanced 34-I	4	7	4
 Enhanced 34-I	59	1	4
 Enhanced 34-I	455	4	4
 Enkindled Spirit	4	1	1
 Enkindled Spirit	59	3	1
 Enkindled Spirit	455	170	1
-Enmity Personification	4	7	1
-Enmity Personification	59	1	1
-Enmity Personification	455	97	1
 Enthralled Molock	4	6	2
 Enthralled Molock	59	0	2
 Enthralled Molock	455	207	2
@@ -1430,27 +1420,6 @@ Grila Monster	455	37	15
 Guard Patroller	4	1	8
 Guard Patroller	59	2	8
 Guard Patroller	455	1	8
-Guardian Conductor of Corruption	4	0	1
-Guardian Conductor of Corruption	59	0	1
-Guardian Conductor of Corruption	455	152	1
-Guardian Conductor of Learning	4	0	1
-Guardian Conductor of Learning	59	0	1
-Guardian Conductor of Learning	455	152	1
-Guardian Conductor of Life	4	0	7
-Guardian Conductor of Life	59	0	7
-Guardian Conductor of Life	455	152	7
-Guardian Conductor of Mind	4	0	1
-Guardian Conductor of Mind	59	0	1
-Guardian Conductor of Mind	455	152	1
-Guardian Conductor of Ransacking	4	0	4
-Guardian Conductor of Ransacking	59	0	4
-Guardian Conductor of Ransacking	455	152	4
-Guardian Conductor of Transfer	4	0	11
-Guardian Conductor of Transfer	59	0	11
-Guardian Conductor of Transfer	455	152	11
-Guardian Conductor of Will	4	0	1
-Guardian Conductor of Will	59	0	1
-Guardian Conductor of Will	455	152	1
 Guardian of Discord	4	6	1
 Guardian of Discord	59	0	1
 Guardian of Discord	455	207	1
@@ -2287,9 +2256,6 @@ Sand Mantis Scout	455	39	37
 Sand Nano-Mantis	4	6	33
 Sand Nano-Mantis	59	1	33
 Sand Nano-Mantis	455	39	33
-Sanoo	4	7	1
-Sanoo	59	1	1
-Sanoo	455	96	1
 Sarita Dinnen	4	3	1
 Sarita Dinnen	59	3	1
 Sarita Dinnen	455	103	1
@@ -2572,9 +2538,6 @@ Tac-V88 Runaway	455	70	12
 Tamera Barchus	4	1	1
 Tamera Barchus	59	3	1
 Tamera Barchus	455	158	1
-Target Drone (0 AC)	4	6	1
-Target Drone (0 AC)	59	1	1
-Target Drone (0 AC)	455	36	1
 Target Drone (10000 AC)	4	6	1
 Target Drone (10000 AC)	59	1	1
 Target Drone (10000 AC)	455	36	1
@@ -2626,9 +2589,6 @@ Tombberry	455	66	5
 Tower Research Droid v.04	4	6	23
 Tower Research Droid v.04	59	0	23
 Tower Research Droid v.04	455	74	23
-Tradeskiller	4	7	2
-Tradeskiller	59	1	2
-Tradeskiller	455	95	2
 Trash King Lackey	4	6	1
 Trash King Lackey	59	0	1
 Trash King Lackey	455	69	1
@@ -5252,12 +5212,6 @@ Frosty Rafterr - Twice Marked	455	175	4
 GalacTech WF MK II	4	6	1
 GalacTech WF MK II	59	1	1
 GalacTech WF MK II	455	16	1
-Guardian Conductor of Speed	4	0	1
-Guardian Conductor of Speed	59	0	1
-Guardian Conductor of Speed	455	152	1
-Guardian Conductor of Tapping	4	0	1
-Guardian Conductor of Tapping	59	0	1
-Guardian Conductor of Tapping	455	152	1
 Guardian of Strife	4	6	8
 Guardian of Strife	59	0	8
 Guardian of Strife	455	207	8
@@ -5553,3 +5507,63 @@ Yuttos Penumbra Geosurvey Dog	455	200	2
 Zaven Areyan	4	4	1
 Zaven Areyan	59	1	1
 Zaven Areyan	455	158	1
+Anti-Molokh	4	1	12
+Anti-Molokh	59	3	12
+Anti-Molokh	455	174	12
+Baxter Graves	4	3	1
+Baxter Graves	59	2	1
+Baxter Graves	455	103	1
+Death Wing	4	6	1
+Death Wing	59	0	1
+Death Wing	455	207	1
+Devoted Cama Gil-Lux	4	1	1
+Devoted Cama Gil-Lux	59	3	1
+Devoted Cama Gil-Lux	455	201	1
+Devoted Cama Thar-Yeol	4	1	1
+Devoted Cama Thar-Yeol	59	3	1
+Devoted Cama Thar-Yeol	455	201	1
+Diviner Cama Mara-Ruth	4	1	1
+Diviner Cama Mara-Ruth	59	3	1
+Diviner Cama Mara-Ruth	455	201	1
+Ecclesiast Cama Thar	4	1	1
+Ecclesiast Cama Thar	59	3	1
+Ecclesiast Cama Thar	455	201	1
+El-Feret - Marked by Vanya	4	6	1
+El-Feret - Marked by Vanya	59	0	1
+El-Feret - Marked by Vanya	455	201	1
+Jagged Slither	4	6	10
+Jagged Slither	59	0	10
+Jagged Slither	455	207	10
+Kuir-Kaleth, The Custodian	4	1	1
+Kuir-Kaleth, The Custodian	59	3	1
+Kuir-Kaleth, The Custodian	455	201	1
+Maar	4	6	1
+Maar	59	0	1
+Maar	455	207	1
+Sipius Cama Path-Ilad	4	1	1
+Sipius Cama Path-Ilad	59	3	1
+Sipius Cama Path-Ilad	455	201	1
+Sipius Gal Wei-Zean	4	1	1
+Sipius Gal Wei-Zean	59	3	1
+Sipius Gal Wei-Zean	455	201	1
+Venerable Ecclesiast Cama Bela	4	1	1
+Venerable Ecclesiast Cama Bela	59	3	1
+Venerable Ecclesiast Cama Bela	455	201	1
+Wandering  Pharmacist	4	7	1
+Wandering  Pharmacist	59	1	1
+Wandering  Pharmacist	455	200	1
+Wandering Chemist - Blessed by Cama	4	7	1
+Wandering Chemist - Blessed by Cama	59	1	1
+Wandering Chemist - Blessed by Cama	455	200	1
+Wandering Metalworker	4	7	1
+Wandering Metalworker	59	1	1
+Wandering Metalworker	455	200	1
+Watcher Cama Gil-Shan	4	1	1
+Watcher Cama Gil-Shan	59	3	1
+Watcher Cama Gil-Shan	455	201	1
+Watcher Cama Hume-Ulma	4	1	1
+Watcher Cama Hume-Ulma	59	3	1
+Watcher Cama Hume-Ulma	455	201	1
+Watcher Cama Mara-Path	4	1	1
+Watcher Cama Mara-Path	59	3	1
+Watcher Cama Mara-Path	455	201	1

@@ -211,7 +211,7 @@ playfield	hash	name	monsterdata	levels	source
 551	QOHT	Ergo, Rubi-Ka Guardian of Shadows	236598	220-220	capture
 551	QUOV	1st Class Scout Patroller	26137	200-240	capture
 551	RECF	Rookie Clan Fixer		34-50	documented
-551	RPWJ	Neophyte Clan Adventurer		28-30	documented
+551	RPWJ	Pixie	38414	28-30	capture
 551	SRMH	Clan Trader		25-28,28-30,30-32	documented
 551	SSCL	Smug's Control Tower		200	documented
 551	SUPR	Scout Patroller		150	documented
@@ -300,6 +300,7 @@ playfield	hash	name	monsterdata	levels	source
 570	HLLC	Major Trobin Minnoha	17641	250	capture
 570	MSCA	Masked Commando		250	documented
 570	MSCM	Masked Commando Elite		250	documented
+570	SCGU	Cyborg General	17647	199,200	capture
 570	THBN	Thin Bernice	26076	195	capture
 570	UNPU	Uncle Pumpkin-Head		200-250	documented
 585	BCTX	Bronto Chef	26139	190-200	capture
@@ -427,6 +428,7 @@ playfield	hash	name	monsterdata	levels	source
 620	OEBS	Obediency Enforcer		220-270	documented
 620	OIRX	Secondary Computer Terminal		200	documented
 620	ORAU	Order Automator		220-220	documented
+620	OTPL	Primus Nanoaddict	26092	237,243	capture
 620	QATH	Quartus Bully	26101	178	capture
 620	QRBL	Quartus Bully		175-185	documented
 620	QRMI	Quartus Diversionist	26125	175-185	capture
@@ -437,6 +439,7 @@ playfield	hash	name	monsterdata	levels	source
 620	SENN	Secundus Nanoaddict		215-225	documented
 620	TEBU	Tertius Bully		195-205	documented
 620	TEFE	Tertius Felon		195-205	documented
+620	TETH	Tertius Sharper	26133	203	capture
 620	TTNA	Tertius Nanogun	26090	195-205	capture
 620	UNAO	Unexplained Alien Tower		250	documented
 625	AEPS	Acidic Prisoner		215	documented
@@ -497,6 +500,7 @@ playfield	hash	name	monsterdata	levels	source
 630	MLPA	ICC Peacekeeper		90-109	documented
 630	N038	Milo Chatter		180	documented
 630	PACS	Pierce Class Slayerdroid		120-135	documented
+630	PNTP	Pendpod Trapper	55647	135	capture
 630	SEKI	Sergeant Kingdon		275	documented
 630	TAIL	Tailor	26076	180-200	capture
 635	FECO	Female Corporal	26090	90-100,110-129	capture
@@ -540,6 +544,7 @@ playfield	hash	name	monsterdata	levels	source
 647	FEPA	ICC Peacekeeper		100	documented
 647	HOOE	Hologram of Adeline Guerra		200-200	capture
 647	LIME	Live Metal		130-130	documented
+647	QKDU	Gargantula	30379	54,56,57	capture
 647	R2RA	R-2000 Vermin Disposal Unit		100-100	documented
 647	TOTH	Torrith the Ancient		115-115	documented
 647	XROG	Hermit		200	documented
@@ -610,7 +615,6 @@ playfield	hash	name	monsterdata	levels	source
 655	VAWT	Transportation Officer Darren Plush	26088	220	capture
 655	WIKA	Windcaller Karrec	40818	200	capture
 655	YOWO	Young Woman	165181	38,48,82,142	capture
-655	ZYBA	Zyvania Bagh	274625	75	capture
 665	AOSE	Brenda Diamond		200	documented
 665	DSNA	Desert Nomad		100-150	documented
 665	DVME	David Meyers		200	documented
@@ -657,6 +661,7 @@ playfield	hash	name	monsterdata	levels	source
 670	NEOT	Neophyte OT Bureaucrat		10-25	documented
 670	NVOT	Novice OT Engineer		20-30	documented
 670	OAAV	OT Advanced Quality Pharmacist		120-150	documented
+670	OBBS	OT Basic Tradeskills Merchant	26139	141	capture
 670	OBCE	OT Bronto Chef		180-200	capture
 670	OCCP	OT Computer Merchant	26135	120-150	capture
 670	OFPO	OT Food Provider	26092	180-200	capture
@@ -694,6 +699,7 @@ playfield	hash	name	monsterdata	levels	source
 695	BQAU	Basic Quality Armorer	26097	180-200	capture
 695	BTDR	Bronto Drover Apprentice	26097	110	capture
 695	BWCM	Bartender	26137	180-200	capture
+695	CIRA	Communications Relay Tower	201533	200	capture
 695	DRTH	Daria Marie Walzer	152242	150	game client
 695	EBBR	Ed Burton	26092	170	capture
 695	ETAL	Metalomania		130	documented
@@ -776,6 +782,7 @@ playfield	hash	name	monsterdata	levels	source
 716	MACO	Male Corporal		110-120	documented
 716	MASR	Male Sergeant	26097	130-149	capture
 716	N003	Karly Desal		107-120	documented
+716	N006	Alex Diminov	26088	130	capture
 716	OISC	Omni-Pol Shock Trooper FI677-339		190-195	documented
 716	RPOR	Reprogrammed OT Warbot		15-30	documented
 717	GALV	Galvano		130-130	documented
@@ -811,7 +818,7 @@ playfield	hash	name	monsterdata	levels	source
 750	OOSF	Omni Special Forces	26092	150-150	capture
 750	PREU	Prime Evolution Huzzum		120-120	documented
 750	SAWM	Sand Worm		135-150	documented
-750	SGMO	Sergeant Major Sovic		220-220	documented
+750	SGMO	Sergeant Major Sovic	26074	220-220	capture
 750	SLDT	Silent Death	209050	100-110	capture
 750	SNGU	Sentinel Guard		150-150	documented
 750	WASK	Warcheif Skawt		170	documented
@@ -903,6 +910,7 @@ playfield	hash	name	monsterdata	levels	source
 800	STGF	Stolen Gift		1	documented
 800	STGI	Stolen Gift		1	documented
 800	TAZR	Hologram of Tarkhan Zora	26092	250	capture
+800	THIL	Careless Citizen	26097	50	capture
 800	UNDT	Unicorn Duty Sergeant	257040	220	capture
 800	UNPU	Uncle Pumpkin-Head		1-15	documented
 1136	TAIL	Tailor	26076	193	capture
@@ -1153,6 +1161,7 @@ playfield	hash	name	monsterdata	levels	source
 4005	AADE	Anansi Dreamkeeper		205-205	documented
 4005	AADS	Anansi Disciple		200-200	documented
 4005	ACGA	Contemplating Spirit	217008	200-200	capture
+4005	AHVI	Ashen Viper	30252	197,198,202,204	capture
 4005	AIAR	Anansi's Abettor		240-250	documented
 4005	ANCE	Anansi Cosset	209150	195-205	capture
 4005	ANCH	Anansi's Child	208842	230-240	capture
@@ -1458,6 +1467,7 @@ playfield	hash	name	monsterdata	levels	source
 4320	GAOI	Guardian of Strife	214973	190,200	documented
 4320	HFRA	Hefty Rafter		170-175	documented
 4320	HIRN	Hiisi Runner	159966	160-170	capture
+4320	HOOH	Heckler of Harmony	214982	193	capture
 4320	JANE	Jaden Next	26084	189-189	capture
 4320	JASL	Jagged Slither		190-190	documented
 4320	KCNT	Sleet	209173	170,180	documented
@@ -1486,15 +1496,18 @@ playfield	hash	name	monsterdata	levels	source
 4320	RIRA	Riven Rafter		170-180	documented
 4320	RMSE	Ruminating Strife		200-200	documented
 4320	SACF	Sipius Cama Fala-Thar		170-170	documented
+4320	SFIC	Kuir-Moor	214087	169-170	capture
 4320	SNRA	Snappy Rafter		170-180	documented
 4320	STSK	Stubby Stalker		170-175	documented
 4320	TACH	Taigan Chimera		160-170	documented
 4320	TEHO	The Hollow's Warden		180-185	documented
 4320	THHL	The Hollow's Ranger		180-185	documented
 4320	TISA	Taigan Stalker - Tainted		160-170	documented
+4320	TVJS	El-Korat	214083,236640	98,99,100,102,106,108,165,192	capture
 4320	UVCD	Savvy Spinetooth - Blessed by Cama		160-170	documented
 4320	WCCM	Watcher Cama Mara-Thar - Leader		170-170	documented
 4320	WHCM	Watcher Cama Shan-Kald		170-170	documented
+4320	WHDY	White Dryad	209082	161,162,166,167,168,170	capture
 4320	XBCU	Kuir-Kaleth, The Custodian		246-246	documented
 4320	XJUX	Maar		190-190	documented
 4320	YNUK	Hiisian Steed - Tainted		160-170	documented
@@ -1507,7 +1520,9 @@ playfield	hash	name	monsterdata	levels	source
 4321	BYST	Bony Stalker		170-180	documented
 4321	CDSR	Cascading Spirit	217022	165-165	capture
 4321	CFOE	Craig-Or of Preservation	208640	170-170	capture
-4321	CIOO	Craig-Or of Preservation		160-170	documented
+4321	CIOM	Craig-Or of Flaming Barrels	208640	166	capture
+4321	CIOO	Craig-Or of Protection	208640	164	capture
+4321	CIOU	Craig-Or of the Furious Fists	208640	168	capture
 4321	COCW	Malah-Extus		180-190	documented
 4321	CROM	Craig-Or of Gear & Ammo	208640	170-170	capture
 4321	DYSA	Danny Sawyer		187-187	documented
@@ -1559,6 +1574,7 @@ playfield	hash	name	monsterdata	levels	source
 4321	SKYR	Skyros		200-200	documented
 4321	SLRA	Slight Rafter		170-180	documented
 4321	SLRF	Slender Rafter		170-180	documented
+4321	SPTP	Spirit Trapper	209361	161	capture
 4321	SUGW	Malah-Ea		160-170	documented
 4321	SVSN	Savvy Spinetooth		160-170	documented
 4321	TASA	Taigan Razorclaw		160-170	documented
@@ -2174,6 +2190,7 @@ playfield	hash	name	monsterdata	levels	source
 4605	HAWQ	Hawqana		250-250	documented
 4605	HIMK	Ishimk'imk'		250-250	documented
 4605	HOOO	Heckler of Hope		230-240	documented
+4605	HSZL	Anansi Serf	55648	195,196,197,200,201,202,203,204,205	capture
 4605	HYDO	Hypnagogic Dom-Abad Mord		200-200	documented
 4605	HYSH	Hoary Spinetooth	226557	198,201	capture
 4605	IFSI	Infernal Spirit Hunter	209215	195-205	capture
@@ -2318,6 +2335,9 @@ playfield	hash	name	monsterdata	levels	source
 4627	ECCA	Ecclesiast Cama Thar		185-185	documented
 4627	FOBE	Forgotten Beast		165-165	documented
 4627	HHEL	Venerable Ecclesiast Cama Bela		185-185	documented
+4627	MHCL	Cur-Baat	214078	163-163	capture
+4627	MXUM	El-Karat	214083	165-165	capture
+4627	OLML	Kuir-Mare	214087	168-168	capture
 4627	SGSI	Slinking Spirit		165-165	documented
 4627	SICM	Sipius Cama Path-Ilad		170-180	documented
 4627	SPGA	Sipius Gal Wei-Zean		200-210	documented
@@ -2446,6 +2466,7 @@ playfield	hash	name	monsterdata	levels	source
 4690	GARO	Garboil Roch Van		170-170	documented
 4690	HNMN	Hypnagogic Man-Abad Van		170-170	documented
 4690	OEWX	Operator Wox-Gulu Van		170-170	documented
+4690	SLDE	Soul Devourer	246135	200	capture
 4690	VIEK	Visionist Eckel-Nar Van		170-170	documented
 4691	CIOO	Craig-Or of Preservation		170-170	documented
 4691	GADO	Garboil Dom Van		170-170	documented
@@ -2526,6 +2547,7 @@ playfield	hash	name	monsterdata	levels	source
 4697	RVOX	Felen-Cur	208544	244-244	game client
 4697	RYOO	Eron-Cur	208523	240-240	capture
 4697	SCOI	Son-Len, Official of Chaos	208646	230-230	capture
+4697	SROL	Sun-Len	208647	58,60,64,130,160,226	capture
 4697	TCNZ	Celeth-Cur	208551	250-250	game client
 4697	UBBV	Kurd-Kuir	208760	256-256	game client
 4697	VOEK	Visionist Eckel-Xum Nic	208863	220-220	capture
@@ -2552,6 +2574,7 @@ playfield	hash	name	monsterdata	levels	source
 4872	CBGL	Crabby Golem		195-195	documented
 4872	CDSP	Cascading Spirit	217022	135-135	capture
 4872	CHPJ	Kuir-Maleth, The Custodian	214087	170-170	capture
+4872	CIIT	White Dryad	209068,209082	135,136,137,138,139,140,141,142,143,144,145,146,147,149,150,160,161,162,163,165,166,167,168,169,170	capture
 4872	CJYX	Or-Mada	214067	130-130	capture
 4872	CMND	Den-Losa	236640	155-175	capture
 4872	CNGG	Conserver Gil Gala-Hume		175-175	documented
@@ -2641,6 +2664,7 @@ playfield	hash	name	monsterdata	levels	source
 4872	TFTO	Son-Len	208648	134-138	capture
 4872	TRKE	Tower Keeper Tagnat		210-210	documented
 4872	UOEY	Len-We	214072	134-138	capture
+4872	URAM	Auram-Cur	208637	138,163,190	capture
 4872	VILU	Visionist Lum-Bhotaar Dal		140-140	documented
 4872	VMSP	Voluminous Spirit	217007	135-135	capture
 4872	VONI	Len-Dosa	214072	134-138	capture
@@ -2790,6 +2814,7 @@ playfield	hash	name	monsterdata	levels	source
 4880	SGCA	Snarling Chimera		130-130	documented
 4880	SGPR	Scouting Panorama		150-150	documented
 4880	SHEM	Shell Eremite		120-120	documented
+4880	SHFF	Ercorash	208912	110,111,113,117,119,120,160,164,165	capture
 4880	SIOR	Sipius Ocra Mara-Zean		100-100	documented
 4880	SIZP	Nebamun		120-120	documented
 4880	SMCI	Sickly Chimera		100-100	documented

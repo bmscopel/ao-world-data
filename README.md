@@ -10,15 +10,15 @@ All files are UTF-8, tab-separated, with one header line.
 
 | File | Rows | What it holds |
 |---|---|---|
-| data/spawn-names.tsv | 3216 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
-| data/spawn-bodies.tsv | 1070 | Body (MonsterData) seen for a spawn hash. |
-| data/npcs.tsv | 2237 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
-| data/npc-size-speed.tsv | 5830 | Scale (percent) and run speed by name and level. |
-| data/npc-stats.tsv | 5554 | Other stats by name (stat number = AO stat id). |
-| data/npc-health.tsv | 747 | Health by name and level. |
+| data/spawn-names.tsv | 3241 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
+| data/spawn-bodies.tsv | 1098 | Body (MonsterData) seen for a spawn hash. |
+| data/npcs.tsv | 2242 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
+| data/npc-size-speed.tsv | 5787 | Scale (percent) and run speed by name and level. |
+| data/npc-stats.tsv | 5568 | Other stats by name (stat number = AO stat id). |
+| data/npc-health.tsv | 745 | Health by name and level. |
 | data/npc-credits.tsv | 181 | Credits on corpses. |
 | data/npc-weapons.tsv | 113 | Weapon items NPCs attacked with, by name. |
-| data/spawn-weapons.tsv | 347 | Weapons per spawn hash. |
+| data/spawn-weapons.tsv | 360 | Weapons per spawn hash. |
 | data/named-spots.tsv | 82 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |

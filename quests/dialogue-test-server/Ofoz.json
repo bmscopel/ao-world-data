@@ -1,0 +1,34 @@
+{
+ "Npc": "Ofoz",
+ "Nodes": {
+  "n0": "And a good day to you as well!\n\\nSay....\n\\nIf you happen to know a seasoned Fixer, ask him to drop by, I might have a business proposal for him if he is interested..."
+ },
+ "Edges": {},
+ "Starts": {
+  "n0": 1
+ },
+ "Conversations": [
+  {
+   "Npc": "Ofoz",
+   "NpcType": 50000,
+   "NpcInstance": 9408046,
+   "Playfield": "Newland City",
+   "Started": 1796862594986,
+   "LastLine": 1796862597913,
+   "Lines": [
+    {
+     "Kind": 0,
+     "Text": "And a good day to you as well!\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nSay....\n"
+    },
+    {
+     "Kind": 0,
+     "Text": "\\nIf you happen to know a seasoned Fixer, ask him to drop by, I might have a business proposal for him if he is interested..."
+    }
+   ]
+  }
+ ]
+}

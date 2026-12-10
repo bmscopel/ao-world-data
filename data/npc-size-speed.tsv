@@ -935,27 +935,6 @@ Sand Flea	16	98
 Sand Flea	17	98	
 Sand Flea	18	98	
 Sand Flea	19	98	
-Sanoo	56	109	
-Sanoo	57	109	
-Sanoo	58	109	
-Sanoo	59	109	
-Sanoo	60	109	
-Sanoo	61	109	
-Sanoo	62	109	
-Sanoo	63	109	
-Sanoo	64	109	
-Sanoo	65	109	
-Sanoo	66	109	
-Sanoo	67	109	
-Sanoo	68	109	
-Sanoo	69	109	
-Sanoo	70	109	
-Sanoo	71	109	
-Sanoo	72	109	
-Sanoo	73	109	
-Sanoo	74	109	
-Sanoo	75	109	
-Sanoo	76	109	
 Sarah Greene	20	99	72
 Sashuqa	30	200	
 Scalefang of the Wastes	1	182	
@@ -1683,7 +1662,6 @@ Pebble Blubbag	6	93	22
 Pedro Gavrillo	20	99	69
 Plague Rollerrat	23	100	80
 Restite	99	111	435
-Sanoo	77	108	876
 Seasoned Adventurer	132	116	423
 Seasoned Trader	142	116	428
 Sharon Goldman	50	105	171
@@ -2154,12 +2132,10 @@ Elian Zuwadza	110	113	371
 Emerald Viper	38	103	131
 Emerald Viper	39	103	134
 Engineer Maple	250	91	1100
-Engineer Wardroid	184	119	859
 Enhanced 34-I	57	106	178
 Enhanced 34-I	58	106	181
 Enhanced 34-I	59	107	185
 Enkindled Spirit	212	130	656
-Enmity Personification	173	118	932
 Enthralled Molock	238	25	960
 Epidemic Rollerrat	16	97	55
 Epidemic Rollerrat	17	98	59
@@ -2299,24 +2275,6 @@ Guard Patroller	155	117	435
 Guard Patroller	157	118	436
 Guard Patroller	159	118	437
 Guard Patroller	164	118	440
-Guardian Conductor of Corruption	244	129	1030
-Guardian Conductor of Learning	269	133	1100
-Guardian Conductor of Life	45	104	154
-Guardian Conductor of Life	145	117	430
-Guardian Conductor of Life	150	117	432
-Guardian Conductor of Life	248	130	1077
-Guardian Conductor of Mind	49	105	168
-Guardian Conductor of Ransacking	145	117	430
-Guardian Conductor of Ransacking	150	117	432
-Guardian Conductor of Ransacking	246	130	1054
-Guardian Conductor of Ransacking	251	131	1100
-Guardian Conductor of Transfer	46	105	158
-Guardian Conductor of Transfer	77	109	273
-Guardian Conductor of Transfer	147	117	431
-Guardian Conductor of Transfer	148	117	431
-Guardian Conductor of Transfer	249	130	1089
-Guardian Conductor of Transfer	266	133	1100
-Guardian Conductor of Will	41	104	141
 Guardian of Discord	234	100	913
 Hai-Tempterus	7	140	25
 Hai-Tempterus	190	150	454
@@ -3001,7 +2959,6 @@ Tac-V88 Runaway	63	107	220
 Tac-V88 Runaway	64	107	224
 Tac-V88 Runaway	65	107	228
 Tamera Barchus	68	114	239
-Target Drone (0 AC)	1	120	1
 Target Drone (10000 AC)	1	120	1
 Target Drone (15000 AC)	1	120	1
 Target Drone (2500 AC)	1	120	1
@@ -3027,8 +2984,6 @@ Tower Research Droid v.04	128	115	416
 Tower Research Droid v.04	130	115	421
 Tower Research Droid v.04	131	116	422
 Tower Research Droid v.04	132	116	423
-Tradeskiller	211	90	1372
-Tradeskiller	213	85	1374
 Trash King Lackey	130	46	421
 Traveller	183	120	450
 Tuq'usk	215	130	691
@@ -3483,15 +3438,6 @@ Grimwolf	116	114	386
 Grimwolf	117	114	389
 Grimwolf	118	114	391
 Grimwolf	119	114	394
-Guardian Conductor of Corruption	111	113	374
-Guardian Conductor of Learning	115	114	384
-Guardian Conductor of Life	92	111	326
-Guardian Conductor of Life	114	113	381
-Guardian Conductor of Life	120	114	396
-Guardian Conductor of Ransacking	99	112	344
-Guardian Conductor of Transfer	91	111	324
-Guardian Conductor of Transfer	113	113	379
-Guardian Conductor of Transfer	118	114	391
 Hardened Bully	76	109	269
 Hardened Bully	77	109	273
 Hardened Nanogun	69	108	243
@@ -3749,7 +3695,6 @@ Young Malle	5	93	19
 Young Sand Mantis	77	109	300
 Young Sand Mantis	78	109	304
 Zhyl Kleta the Pus Eyed	9	123	31
-Zyvania Bagh	75	105	365
 De'Valos' Attendant	250	130	1100
 Ghasap's Minion	100	112	346
 Ghasap's Minion	101	112	349
@@ -4011,10 +3956,6 @@ Blind Cultist	300	137	1100
 Buzzsaw tech-scavenger	21	99	73
 Control Tower - Clan	39	103	134
 Gargantula	54	106	186
-Guardian Conductor of Corruption	57	106	198
-Guardian Conductor of Life	37	103	127
-Guardian Conductor of Transfer	40	103	137
-Guardian Conductor of Will	40	103	137
 ICC Peacekeeper	100	100	346
 Novice Bothacker	34	102	117
 Novice Botrunner	31	101	107
@@ -4047,7 +3988,6 @@ Cyborg Technician	67	108	235
 Eye-Q93 Escapee	22	99	76
 Eye-Q93 Escapee	24	100	83
 Eye-Q93 Runaway	21	99	73
-Guardian Conductor of Corruption	44	104	151
 Mudpuppy Salamander	14	97	44
 Mudpuppy Salamander	15	97	47
 Notum Viper	32	102	110
@@ -4260,7 +4200,6 @@ Claw-C22 Runaway	18	98	62
 Eye-Q93 Outlaw	32	102	110
 Eye-Q93 Public Enemy	38	103	131
 Frail Pixie	29	41	90
-Guardian Conductor of Life	30	101	103
 Prickler Scorpiod	30	101	103
 Probe 5000-2	38	103	131
 Tac-V85 Fugitive	29	101	100
@@ -5474,14 +5413,6 @@ Greywolf	91	111	324
 Greywolf	92	111	326
 Greywolf	99	112	344
 Grimwolf	120	114	396
-Guardian Conductor of Corruption	54	106	186
-Guardian Conductor of Speed	60	107	209
-Guardian Conductor of Tapping	60	107	209
-Guardian Conductor of Transfer	42	104	144
-Guardian Conductor of Transfer	57	106	198
-Guardian Conductor of Transfer	60	107	209
-Guardian Conductor of Will	55	106	190
-Guardian Conductor of Will	60	107	209
 Guardian of Discord	190	100	454
 Guardian of Discord	191	100	454
 Guardian of Discord	199	100	503
@@ -5829,3 +5760,29 @@ White Dryad	170	100	443
 Young Bronto	22	99	76
 Yuttos Penumbra Geosurvey Dog	160	100	569
 Zaven Areyan	187	100	452
+Baxter Graves	191	110	454
+Cur-Baat	163	100	439
+Death Wing	190	100	454
+Devoted Cama Gil-Lux	175	140	446
+Devoted Cama Thar-Yeol	170	140	443
+Diviner Cama Mara-Ruth	170	140	443
+Ecclesiast Cama Thar	185	140	451
+El-Farat	166	100	441
+El-Feret - Marked by Vanya	165	100	440
+El-Karat	165	100	440
+El-Korat	165	100	440
+Jagged Slither	190	25	454
+Kuir-Kaleth, The Custodian	246	100	1054
+Kuir-Mare	168	100	442
+Kuir-Moor	169	100	442
+Kuir-Moor	170	100	443
+Maar	190	50	454
+Sipius Cama Path-Ilad	178	140	447
+Sipius Gal Wei-Zean	203	140	550
+Venerable Ecclesiast Cama Bela	185	140	451
+Wandering  Pharmacist	160	250	438
+Wandering Chemist - Blessed by Cama	161	250	438
+Wandering Metalworker	170	250	443
+Watcher Cama Gil-Shan	178	140	447
+Watcher Cama Hume-Ulma	173	140	445
+Watcher Cama Mara-Path	180	140	448

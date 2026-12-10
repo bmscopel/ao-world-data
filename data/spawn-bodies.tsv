@@ -911,6 +911,29 @@ playfield	hash	name	monsterdata	sightings	source
 4321	N362	Taigan Razorclaw	209022	63	capture
 4321	N5B1	Taigan Stalker - Marked by Vanya	209022	20	capture
 4321	N558	Two-Time Maloney	26097	6	capture
+4320	BYWS	Wandering Metalworker	22802	1	capture
+4627	DE2C	Devoted Cama Thar-Yeol	214087	1	capture
+4627	DECA	Devoted Cama Gil-Lux	214087	1	capture
+4627	DICA	Diviner Cama Mara-Ruth	214083	1	capture
+4320	DTWN	Death Wing	213208	1	capture
+4627	HHEL	Venerable Ecclesiast Cama Bela	214119	1	capture
+4320	JASL	Jagged Slither	214479	16	capture
+4320	LNMC	Wandering Chemist - Blessed by Cama	22802	1	capture
+4320	N234	Baxter Graves	26157	2	capture
+4627	N263	Sipius Cama Path-Ilad	214083	1	capture
+4627	N264	Ecclesiast Cama Thar	214119	1	capture
+4627	N38F	Watcher Cama Hume-Ulma	214083	2	capture
+2161303	N484	Den Mantis Earthmelder	30375	58	capture
+4320	OFNA	Wandering  Pharmacist	22802	1	capture
+4627	SPGA	Sipius Gal Wei-Zean	214087	1	capture
+4627	WACM	Watcher Cama Mara-Path	214083	1	capture
+4320	XBCU	Kuir-Kaleth, The Custodian	214087	2	capture
+4320	XJUX	Maar	214479	1	capture
+4320	N53F	Devoted Cama Gil-Lux	214087	1	capture
+4320	N360	Jagged Slither	214479	16	capture
+4629	N59E	Sipius Gal Wei-Zean	214087	1	capture
+4605	OAOP	Or-Mada of Preservation	214067	1	capture
+4605	OAOR	Or-Mada of Protection	214067	1	capture
 610	N443	Assault Commander Pax	26090	1	capture
 550	N44F	Assault Commander Sleek	26090	1	capture
 4872	N395	Brisk Dryad	209082	3	capture
@@ -1069,3 +1092,8 @@ playfield	hash	name	monsterdata	sightings	source
 4321	N558	Two-Time Maloney	26097	1	capture
 4320	N54D	White Dryad	209082	25	capture
 4321	N233	Zaven Areyan	40805	1	capture
+4320	N234	Baxter Graves	26157	1	capture
+4627	N264	Ecclesiast Cama Thar	214119	1	capture
+4320	N360	Jagged Slither	214479	10	capture
+4627	N263	Sipius Cama Path-Ilad	214083	1	capture
+4627	N38F	Watcher Cama Hume-Ulma	214083	1	capture
