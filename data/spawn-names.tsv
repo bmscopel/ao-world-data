@@ -15,6 +15,7 @@ playfield	hash	name	monsterdata	levels	source
 120	SRGW	Sir Gawain		300	documented
 120	SRPR	Sir Percival		300	documented
 120	SRTR	Sir Tristan		300	documented
+120	TJZI	Sir Gareth		1	capture
 125	ASAN	Ash Andersen	26139	200	capture
 125	BI15	Evolved Outcast	30258	100-105	capture
 125	BI16	Ancient Outcast	30258	104-107	capture
@@ -29,6 +30,8 @@ playfield	hash	name	monsterdata	levels	source
 125	DEVT	Den Veteran Smuggler	26092	155-165	capture
 125	DG06	Clawfinger Forefather	95352	125	capture
 125	DLLW	Den Loot Warden	45873	116-120	capture
+125	DMC1	Locked Smuggler's Cargo Crate		1	capture
+125	DMC2	Smuggler's Cargo Crate		1	capture
 125	DMMI	Den Mantis Ravager	30375	180-189	capture
 125	DMMS	Den Mantis Drone	30375	93-98	capture
 125	DMMT	Den Mantis Forager	30375	96-115	capture
@@ -239,16 +242,22 @@ playfield	hash	name	monsterdata	levels	source
 560	N035	Elmer Raag		180	documented
 560	UNPU	Uncle Pumpkin-Head		150-200	documented
 560	ZFBL	Zoftig Blimp	205867	90	game client
+565	BMMR	Punisher Skupro the Grim		18-24	capture
+565	BOMF	Blacksting the Furious Leaper		30-36	capture
 565	BQWR	Basic Quality Weaponsdealer	26092	188-200	capture
+565	BRMR	Dame Tuttia the Old		24-30	capture
+565	BSML	Lumma the Fiery Muddevil		36-42	capture
+565	BTMI	Charger Rumblehoof		48-54	capture
 565	BWCM	Bartender	26137	1-200	capture
 565	DSNA	Desert Nomad		1-30	documented
 565	ETAN	Ethel Anthony	248060	190	capture
 565	FEPA	ICC Peacekeeper		90-109	documented
 565	FEWT	Female Watcher	26090	90-109	capture
+565	FMSN	Senior ICC Representative		110-129	capture
 565	FPBY	Food Provider	26090	175-200	capture
 565	GIGL	Gilbert Glove	248082	207-207	game client
-565	HBGR	Herbalist Gerard		175-175	documented
-565	INMA	Investigator Marciello		190-190	documented
+565	HBGR	Herbalist Gerard		175	capture
+565	INMA	Investigator Marciello		190	capture
 565	MAGU	Male Guard	26139	90-109	capture
 565	MASN	Senior ICC Representative		110-129	documented
 565	MLPA	ICC Peacekeeper		90-109	documented
@@ -256,6 +265,7 @@ playfield	hash	name	monsterdata	levels	source
 565	N056	Bryan Connor		105-110	documented
 565	PNMA	Penelope Magistrale	248087	195-195	game client
 565	PRJN	Professor van Horn		180	documented
+565	RH04	Rhinoman Apprentice		25-30	capture
 565	SATL	Sally Tall	26121	200	capture
 565	SNSR	Simon Stark	248077	180-180	game client
 565	STJE	Stolt Jensenberg	26103	100	capture
