@@ -1,0 +1,85 @@
+playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
+505	MAKN	group	Veteran Male Knight Patroller:1, Female Veteran Knight Guard:1	2	13.9	capture
+551	CRAN	one name	Monolith Blubbag:1	1	7.3	capture
+551	EFSP	group	Slitter Scorpiod:1, Sand Fiend:1, Clan Gridcourier:1	3	14.5	capture
+551	JUME	group	Hammer Herd Protector:2, Monolith Blubbag:2	4	6.4	capture
+551	RPWJ	one name	Pixie:1	1	4.2	capture
+551	SKME	one name	Hammer Herd Protector:1	1	16.6	capture
+551	SP03	one name	Claw-C22 Runaway:1	1	25.9	capture
+551	SS01	group	Eye-Q93 Escapee:2, Tac-V85 Outlaw:1, Bloodcreeper:1, Eye-Q93 Runaway:1	5	12.4	capture
+551	SS03	group	Boneheaded Bloodcreeper:1, Claw-C22 Escapee:1	2	10.5	capture
+570	ALSL	one name	Sand Mantis Scout:1	1	9.7	capture
+570	BIRU	one name	Sand Mantis Scout:1	1	1.3	capture
+570	BNMS	one name	Greater Anun Shredder:3	3	9.9	capture
+570	CRAN	group	Sand Mantis Scout:2, Cyborg Lieutenant Colonel:1	3	2.4	capture
+570	GAPI	group	Greater Anun Shredder:4, Sand Nano-Mantis:1, Sand Mantis Scout:1	6	5.1	capture
+570	JUME	group	Sand Nano-Mantis:2, Cyborg Major:1	3	11.6	capture
+570	MILA	group	Sand Mantis Scout:1, Cyborg Brigadier General:1	2	2.0	capture
+570	MSSA	group	Cyborg Lieutenant Colonel:1, Cyborg Colonel:1	2	6.2	capture
+570	SBGN	group	Cyborg Major General:4, Cyborg General:3, Cyborg Lieutenant General:1	8	8.2	capture
+570	SCGU	one name	Cyborg General:1	1	25.6	capture
+570	SMGN	group	Cyborg Major General:7, Cyborg Lieutenant General:4, Cyborg General:3	14	7.2	capture
+570	THBN	group	Thin Bernice:1, Seasoned Adventurer:1	2	0.7	capture
+620	OTPL	one name	Primus Nanoaddict:1	1	0.2	capture
+620	PITH	group	Primus Techwrecker:1, Primus Bully:1	2	0.0	capture
+620	PSMI	group	Primus Scrap Pillager:1, Primus Diversionist:1	2	0.1	capture
+620	TEMX	group	Tertius Scrap Pillager:2, Tertius Nanorobber:1	3	0.2	capture
+620	TETH	one name	Tertius Sharper:1	1	0.4	capture
+630	GOSC	group	Gouger Scorpiod:1, Rookie Highwayman:1	2	7.6	capture
+630	PNTP	one name	Pendpod Trapper:1	1	21.1	capture
+635	PPOA	group	Eye-Q97 Runaway:8, Breed-B40 Runaway:6, Tac-V88 Runaway:5, Bio-X44 Runaway:4	23	5.1	capture
+647	QKDU	one name	Gargantula:1	1	9.4	capture
+655	3846	one name	ICC Peacekeeper Commander:1	1	7.5	capture
+655	AUPU	group	Irish Fahrni:1, Sol McCullors:1, Roberto Belote:1, Wilburn Brockmeyer:1	4	11.1	capture
+655	BRSK	group	Sylvie Giscombe:1, Josef Pippin:1	2	3.5	capture
+655	FPBY	one name	Food Provider:1	1	0.0	capture
+655	IPPE	group	Frankenleet:1, Rollerpumpkin:1	2	1.6	capture
+655	RXKL	one name	ICC Peacekeeper:1	1	7.7	capture
+655	SWLR	group	Ghouleet:1, ICC Peacekeeper:1	2	4.8	capture
+665	CARO	group	17-IV Mole:4, Offal Maggot:2, Offal Grub:1, Seasoned Bandit:1, Seasoned OT Bodyguard:1	9	1.5	capture
+665	H019	group	Rookie Clan Martial Artist:1, Vulture Quibbler:1	2	2.9	capture
+665	H079	one name	Rookie Clan Adventurer:1	1	3.1	capture
+665	H124	group	Breiflabb Floater:2, Rookie Clan Enforcer:1	3	0.6	capture
+670	CPAD	group	Inimical Thistle:2, Shrike Reet:1	3	24.0	capture
+670	HA02	one name	Hammer Breeder:1	1	8.2	capture
+670	HO02	one name	Wasteprowler:1	1	13.6	capture
+670	OAAE	group	OT Advanced Tradeskills Merchant:1, Rookie Con Man:1	2	2.1	capture
+670	OBBS	one name	OT Basic Tradeskills Merchant:1	1	1.1	capture
+670	SP06	group	Novice OT Sharpshooter:2, Twinger Scorpiod:2	4	13.4	capture
+685	PAMO	group	Info Disk:1, Stout Chirop:1	2	1.0	capture
+695	CIRA	one name	Communications Relay Tower:1	1	2.1	capture
+710	AUPU	one name	Waste Collector:1	1	17.5	capture
+710	JRES	one name	Female Guard:1	1	9.4	capture
+710	OBCE	one name	OT Bronto Chef:1	1	0.1	capture
+716	ALSL	group	Nighthowler:6, Soft Lunatic:2, Pestilence Rollerrat:2, Soft Sharper:1	11	1.8	capture
+716	CADY	one name	Failed Bio-X39:1	1	1.9	capture
+716	CRAN	group	Pebble Blubbag:3, Daft Bully:2, Grain Blubbag:1, Grass Snake:1	7	2.3	capture
+716	EFSP	group	Eyemutant Ruffian:4, Biofreak Carcass:2, Daft Clan Informer:1, Grass Snake:1	8	5.9	capture
+716	GAPI	group	Young Malle:3, Igruana:3, Daft Criminal:1, Minibronto:1	8	5.0	capture
+716	N006	one name	Alex Diminov:1	1	0.8	capture
+716	SAME	one name	Failed Bio-X39:1	1	15.8	capture
+716	SKME	group	Young Malle:1, Ailing Chirop:1, Minibronto:1	3	7.9	capture
+716	TEME	one name	Igruana:2	2	0.6	capture
+750	SGMO	one name	Sergeant Major Sovic:1	1	0.4	capture
+795	H019	one name	Rookie Clan Fixer:1	1	21.9	capture
+795	MAWT	group	Male Watcher:2, Rookie Clan Mercenary:1, Rookie Clan Spy:1	4	9.6	capture
+800	2CIE	group	Tiny Stalker:10, Grecko:10, Eleet:10, Reet Warbler:9, Contagious Rollerrat:9, Chirop:8, Blight Rollerrat:6, Leetas:5, Young Malle:4, Igruana:4, Flea:4, Failed Bio-X39:3, Pebble Blubbag:3, Chiffchaff Reet:3, Failed Tac-V85:2, Rejected Bio-X39:2, Robust Chirop:2, Reet of Paradise:1, Fresh Fixer:1, Fresh Soldier:1, Fresh Engineer:1, Fresh Bureaucrat:1, Failed Claw-C22:1	100	0.6	capture
+800	ANLB	one name	Fresh Agent:1	1	6.4	capture
+800	AUPU	one name	Levon Karubian:1	1	13.3	capture
+800	HEVR	one name	Hologram of Hephas Derringer:1	1	0.0	capture
+800	HOOX	one name	Hologram of Xeavier Humbold:1	1	0.0	capture
+800	THIL	one name	Careless Citizen:1	1	13.1	capture
+800	WDAH	one name	Leet:1	1	12.5	capture
+4005	AHVI	one name	Ashen Viper:2	2	20.4	capture
+4320	TVJS	one name	El-Korat:1	1	26.0	capture
+4543	BCHS	group	Sun-Len:3, Kolaana:1, Cron-Or:1, Calan-Cur:1	6	19.6	capture
+4605	HSZL	one name	Anansi Serf:3	3	10.5	capture
+4697	SROL	one name	Sun-Len:1	1	9.7	capture
+4872	CIIT	one name	White Dryad:1	1	8.8	capture
+4872	CYGM	one name	Crabby Golem:1	1	0.8	capture
+4872	LRDY	one name	Lurking Dryad:1	1	0.2	capture
+4872	URAM	one name	Auram-Cur:1	1	6.0	capture
+4872	XQUG	one name	Calan-Cur:1	1	3.7	capture
+4880	CIIO	group	Croaker of Light:1, Vortexoid:1	2	12.8	capture
+4880	CLIG	group	Arcorash:1, Granite Spider:1	2	13.5	capture
+4880	SHFF	one name	Ercorash:4	4	7.7	capture

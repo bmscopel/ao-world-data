@@ -616,6 +616,7 @@ playfield	hash	name	monsterdata	levels	source
 655	WIKA	Windcaller Karrec	40818	200	capture
 655	YOWO	Young Woman	165181	38,48,82,142	capture
 665	AOSE	Brenda Diamond		200	documented
+665	CARO	Offal Grub	40486	40-110	capture
 665	DSNA	Desert Nomad		100-150	documented
 665	DVME	David Meyers		200	documented
 665	FMSE	Female Sergeant	26149	73	capture
@@ -913,6 +914,7 @@ playfield	hash	name	monsterdata	levels	source
 800	THIL	Careless Citizen	26097	50	capture
 800	UNDT	Unicorn Duty Sergeant	257040	220	capture
 800	UNPU	Uncle Pumpkin-Head		1-15	documented
+800	WDAH	Leet	17655	1-1	capture
 1136	TAIL	Tailor	26076	193	capture
 1137	TAIL	Tailor	26076	193	capture
 1826	RLBT	Dave Rancer		1-200	documented
@@ -1105,6 +1107,7 @@ playfield	hash	name	monsterdata	levels	source
 2063	TAIL	Tailor	26076	180-200	capture
 2064	AQAW	Advanced Quality Augmenter	26159	180-200	capture
 2073	AQAW	Advanced Quality Augmenter	26159	180-200	capture
+3085	NEGD	Guide	26076	200-200	capture
 3100	CLGD	Guide	26076	200	capture
 3101	CLGD	Guide	26076	200	capture
 3102	CLGD	Guide	26076	200	capture
@@ -1757,6 +1760,7 @@ playfield	hash	name	monsterdata	levels	source
 4532	ANFR	Anita Franklin	215033	80	capture
 4532	CHDO	Chang Dong	215035	90	capture
 4532	CRTH	Christian Thorwaldsen	215032	80	capture
+4532	POTN	Portal Technician	26103	200-200	capture
 4532	SIRE	Master Remin	215050	200-200	capture
 4533	JBRS	Jobe Researcher - Ira Atlin	26092	200	capture
 4533	LADA	Lady Darksilver Topaz	215040	200-200	capture
