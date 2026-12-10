@@ -145,14 +145,12 @@ playfield	hash	name	monsterdata	sightings	source
 4696	TTIB	Or-Mada	214067	14	capture
 4321,4627,4628	FOBE	Forgotten Beast	217019	80	capture
 4320,4627	OLML	Kuir-Mare	214087	9	capture
-4623	XDQL	El-Korat	214083	19	capture
 4872	CBGL	Crabby Golem	214982	2	capture
 4629	SIST	Slinking Spirit	217022	4	capture
 4623,4624	SKST	Slinking Spirit	217022	4	capture
 4504,4505,4540,4541,4542,4543	QTJQ	Len-Dasa	214072	21	capture
 4543,4544	MSOL	Heckler of Elements	214982	6	capture
 4321,4627,4628	SGSI	Slinking Spirit	217022	4	capture
-4320	FBKR	Len-Wu	214072	10	capture
 4872	FHZR	Cantankerous  Golem	214982	1	capture
 6055	MECD	Masked Commando	26092	29	capture
 4872	JLTP	El-Korat	214083	19	capture
@@ -182,7 +180,6 @@ playfield	hash	name	monsterdata	sightings	source
 4694	N2A1	Ardent Nar Mord	208746	0	capture
 4694	N2A2	Ardent Nar Mord	208746	0	capture
 	LTAN	Ardent Nar Mord	208746	0	capture
-4005	FLEK	Follower Eckel-Jorr Mord	208746	0	capture
 4605	FLGB	Follower Gulu-Abad Mord	208746	0	capture
 4005	FTDC	Fortuitous Dom-Chi Mord	208746	0	capture
 4605	FRMN	Fortuitous Man-Lum Mord	208746	0	capture
@@ -202,8 +199,6 @@ playfield	hash	name	monsterdata	sightings	source
 4694	VSNR	Visionist Nar-Man Mord	208746	0	capture
 	QB70	Blessed Silvertail	208922	0	capture
 	Q0F0	Cursed Silvertail	208922	0	capture
-4504,4541,4542,4543	EHSI	Etheral Silvertail	208922	0	capture
-4505,4540	LCSL	Lucent Silvertail	208922	0	capture
 4505,4540,4543,4544	TQSI	Tranquil Silvertail	208922	0	capture
 4313	ESSI	Young Silvertail	208922	0	capture
 4872	YUGO	Yuttos Adonis Geosurvey Dog	209173	0	capture
@@ -227,25 +222,7 @@ playfield	hash	name	monsterdata	sightings	source
 	THEY	The Elysian Soul Dredge	209215	0	capture
 	IMWX	The Infernal Soul Dredge	209215	0	capture
 	TSSE	The Scheolian Soul Dredge	209215	0	capture
-4881	BESD	Beefy Spider	209347	0	capture
-4880	BFSP	Beefy Spider	209347	0	capture
-4880	CYSD	Canyon Spider	209347	0	capture
-4880	N276	Canyon Spider	209347	0	capture
 4505,4540,4544	CPSP	Chill Spider	209347	0	capture
-4880	GSSP	Gross Spider	209347	0	capture
-4881	N110	Gross Spider	209347	0	capture
-4881	N114	Gross Spider	209347	0	capture
-4880	HESD	Heavy Spider	209347	0	capture
-4881	HVSR	Heavy Spider	209347	0	capture
-4880	HNSR	Highlands Spider	209347	0	capture
-4880	N279	Highlands Spider	209347	0	capture
-4880	N27A	Moor Spider	209347	0	capture
-4881	MUGR	Mutant Granite Spider	209347	0	capture
-4881	N33A	Mutant Granite Spider	209347	0	capture
-4881	OBSD	Obese Spider	209347	0	capture
-4880	OBSR	Obese Spider	209347	0	capture
-4543	CPSD	Shiver Spider	209347	0	capture
-4543	N386	Shiver Spider	209347	0	capture
 4605	LRAN	Silent Spider	209347	0	capture
 4312,4676	OOOA	Or-Mada of Flaming Barrels	214067	0	capture
 4320,4688,4689	ODOF	Or-Mada of the Furious Fists	214067	0	capture
@@ -417,6 +394,523 @@ playfield	hash	name	monsterdata	sightings	source
 565	TTTK	Mornitor	22794	12	capture
 1862	DS06	Nightcrawler	30379	25	capture
 1862	DS06	Young Malle	17660	28	capture
+2161196	KHSA	Kyr'Ozch Specialist	251778	4	capture
+2161196	N3F4	Kyr'Ozch Technician	251785	3	capture
+2161135	AQPY	Advanced Quality Pharmacist	26149	2	capture
+4881	BHSR	Blah Spirit	217019	2	capture
+4543	BSJY	Kolaana-Ana	209215	13	capture
+4542	BUDY	Brutish Dryad	209082	4	capture
+4543	CBKW	Comatosed Soul	217007	1	capture
+4542	CLXG	Cur-Dosa	236640	2	capture
+4543	CPSD	Shiver Spider	209354	8	capture
+4542	CRAZ	Craz-Cur	208635	4	capture
+4542,4543	CRRA	Coral Rafter	212846	15	capture
+4543	DCWA	Deceitful Weaver	209361	8	capture
+4542	DEEE	Devoted Enel Thar-Ilad	214072	1	capture
+4881	DMYS	Apathic Spirit	217019	21	capture
+4542	DVEL	Devoted Enel Thar-Jha	214072	1	capture
+4542	ECEE	Ecclesiast Enel Gil	214078	1	capture
+4542,4543	EHSI	Etheral Silvertail	208929	46	capture
+4881	EHSR	Euphoric Spirit	217019	2	capture
+4543	ELSP	Elysian Spirit Hunter	209215	11	capture
+4542	EWWN	Diviner Enel Wei-Nuir	214072	1	capture
+4542	FEER	Fecund Eremite	209158	6	capture
+4881	FEIP	Festering Imp	40515	1	capture
+4542	FLRA	Flux Rafter	212186	42	capture
+4542	FRGO	Crystal Rafter	212846	9	capture
+4680	GACH	Garboil Chi Shere	208635	1	capture
+4543	GEER	Gelid Eremite	209158	3	capture
+4881	GMST	Gloomy Spirit	217019	1	capture
+4881	GUDP	Benacen	209196	2	capture
+4543	HFQK	Malah	209229	40	capture
+4683	IMOM	Immortal Omega Eric Miller	26092	1	capture
+4881	IRGI	Ironwood Girder	212842	50	capture
+4881	ISHO	Island Horror	214973	4	capture
+4542,4543	IZFF	El-Moda	214083	23	capture
+4542,4543	JBYV	Or-Moda	214067	9	capture
+4881	JHTW	Asatix	209196	1	capture
+4881	JISP	Jovial Spirit	217019	2	capture
+4543	LCSL	Lucent Silvertail	208929	2	capture
+4542	LMDR	Limber Dryad	209082	2	capture
+4881	LSSP	Listless Spirit	217019	1	capture
+4543	LTSL	Lost Soul	217022	1	capture
+4543	MCBM	Malah-Dren	209229	8	capture
+4881	MEHI	Snaamehiel	209196	1	capture
+4881	MPMX	Mephitic Minx	28513	3	capture
+4881	MTSP	Mirthful Spirit	217019	2	capture
+4881	N218	Vanward Four	22802	1	capture
+4872	N225	One Who Points The Way	22802	1	capture
+4877	N239	One Who Greets Wanderers	22802	1	capture
+4542	N342	El-Karat	214083	2	capture
+4543	N383	Hiathlin Lookout	209203	5	capture
+4872	N3A5	Tower Keeper Tagnat	208912	1	capture
+4881	N5D3	Rugged Girder	212842	1	capture
+4881	NUQL	Poros	214973	4	capture
+4881	NXMN	Noxious Minx	28513	1	capture
+4881	PAAG	Passive Aggressive Spirit	260844	3	capture
+4881	PDSP	Pained Spirit	217019	28	capture
+4881	PLDE	Plague Demon	40515	23	capture
+4881	PLSI	Plagued Spirit	217019	2	capture
+4881	RASP	Radiant Spirit	217019	42	capture
+4881	RBGI	Robust Girder	212842	2	capture
+4881	RIGD	Rigid Girder	212842	1	capture
+4881	RIIM	Rancid Imp	40515	1	capture
+4881	SASQ	Caal	209196	1	capture
+4881	SDMH	Sisterhood Malah	209252	4	capture
+4542	SIEM	Sipius Enel Mara-Ilad	214072	1	capture
+4542	SLSA	Splintered Girder	212842	5	capture
+4542	SNDY	Shunpike Dryad	209082	53	capture
+4680	SNOI	Son-Len, Official of Might	208646	1	capture
+4881	SOGD	Solid Girder	212842	1	capture
+4881	THOW	The One Who Runs Back	22802	1	capture
+4881	THSP	Thieving Spirit	260844	13	capture
+4881	TLWE	Dolored Spirit	217019	2	capture
+4881	TMSI	Tormented Spirit	217019	1	capture
+4881	TOST	Tortured Spirit	217019	3	capture
+4542	UWXO	Craz-Or	208640	7	capture
+4680	VIDM	Visionist Dom-Eckel Shere	208640	4	capture
+4542	WAEE	Watcher Enel Fala-Path	214067	2	capture
+4542	WAEN	Watcher Enel Gil-Wei	214067	1	capture
+4543	WASO	Wandering Soul	217022	10	capture
+4881	WQQR	Coah	209196	2	capture
+4542	WSTN	Dach-Len	208647	2	capture
+4542	WTEE	Watcher Enel Mara-Cama	214067	3	capture
+4541	N0EC	Brutish Dryad	209082	4	capture
+4543,4544,4680,4681	CAOS	Comatosed Soul	217007	1	capture
+4540	N380	Coral Rafter	212846	15	capture
+4540	N381	Crystal Rafter	212846	9	capture
+4313	N5BA	Deceitful Weaver	209361	8	capture
+4542	N563	Devoted Enel Thar-Ilad	214072	1	capture
+4542	N5A0	Diviner Enel Wei-Nuir	214072	1	capture
+4542	N562	Ecclesiast Enel Gil	214078	1	capture
+4544	N382	Flux Rafter	212186	42	capture
+4680	N57E	Garboil Chi Shere	208635	1	capture
+6007	10T1	Guard	26097	4	capture
+6007	15T2	Guard	26097	4	capture
+6007	17TO	Guard	26097	4	capture
+6007	20TO	Guard	26097	4	capture
+6007	60T1	Guard	26097	4	capture
+110	7QGB	Guard	26097	4	capture
+1836	ADDA	Guard	26097	4	capture
+800	ALGR	Guard	26097	4	capture
+7001	ARVI	Guard	26097	4	capture
+7001	ARVN	Guard	26097	4	capture
+6071	BARL	Guard	26097	4	capture
+6071	BOBJ	Guard	26097	4	capture
+106,500	BSMF	Guard	26097	4	capture
+106,565,695,1186,1187,1913,4376	BWCM	Guard	26097	4	capture
+106,1893,6553	CBUT	Guard	26097	4	capture
+952	CLBG	Guard	26097	4	capture
+1136,1137	CMSL	Guard	26097	4	capture
+540	CZCT	Guard	26097	4	capture
+1826,1836	DC00	Guard	26097	4	capture
+1836,1840	DC01	Guard	26097	4	capture
+1836,1840	DC02	Guard	26097	4	capture
+1836,1840	DC03	Guard	26097	4	capture
+1836	DCO4	Guard	26097	4	capture
+1836	DCO5	Guard	26097	4	capture
+1836	DCO6	Guard	26097	4	capture
+540	DPJT	Guard	26097	4	capture
+7013	DQFQ	Guard	26097	4	capture
+4347,4348,4349	DRJE	Guard	26097	4	capture
+6300,6301,6302,6303,6304,6305,6306	DTND	Guard	26097	4	capture
+102	FAUN	Guard	26097	4	capture
+567	FOPV	Guard	26097	4	capture
+1846	H918	Guard	26097	4	capture
+1840	H919	Guard	26097	4	capture
+1840	H921	Guard	26097	4	capture
+800	HEVR	Guard	26097	4	capture
+800	HOOX	Guard	26097	4	capture
+710	IDSC	Guard	26097	4	capture
+7012	JUAG	Guard	26097	4	capture
+9042	KFQM	Guard	26097	4	capture
+9042	LDNI	Guard	26097	4	capture
+6131	LE25	Guard	26097	4	capture
+6131	LE50	Guard	26097	4	capture
+6007	MGOS	Guard	26097	4	capture
+1886	MIAT	Guard	26097	4	capture
+545	MIRO	Guard	26097	4	capture
+1902	NDIM	Guard	26097	4	capture
+954	NEBG	Guard	26097	4	capture
+954,955,3060,3061,3062,3063,3064,3065,3066,3067,3068,3069,3070,3071,3080,3081,3082,3083,3084,3085,3086,3087,3088,3089	NEGD	Guard	26097	4	capture
+640	NGSQ	Guard	26097	4	capture
+7012	NREO	Guard	26097	4	capture
+625,1887,2040	OAAN	Guard	26097	4	capture
+6071	OBOO	Guard	26097	4	capture
+9042	OEWG	Guard	26097	4	capture
+705	OLSF	Guard	26097	4	capture
+710	OMCI	Guard	26097	4	capture
+1136,1137,2096	OMSM	Guard	26097	4	capture
+695,1840	OPMU	Guard	26097	4	capture
+950	OTBG	Guard	26097	4	capture
+950,3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,3011,3012,3013,3014,3015,3016,3017,3018,3019,3020,3021,3022,3023,3024,3025,3026,3027,3028,3029,3030,3031,3032,3033,3034,3035,3036,3037,3038,3039,3040,3041,3042,3043,3044,3045,3046,3047,3048,3049,3050,3051,3052,3053,3054,3055,3056,3057,3058,3059	OTGD	Guard	26097	4	capture
+1836	OTPA	Guard	26097	4	capture
+567,625	PNCH	Guard	26097	4	capture
+1840	QBQD	Guard	26097	4	capture
+800	QQQA	Guard	26097	4	capture
+7013	QUAT	Guard	26097	4	capture
+6071	RJIS	Guard	26097	4	capture
+545,685,730,795,800	RUMA	Guard	26097	4	capture
+1913	SLQU	Guard	26097	4	capture
+7012	SNAG	Guard	26097	4	capture
+800	SSAW	Guard	26097	4	capture
+7018	TFOC	Guard	26097	4	capture
+7019	TXOF	Guard	26097	4	capture
+7020	TXOI	Guard	26097	4	capture
+1893	VIUE	Guard	26097	4	capture
+800	WIBN	Guard	26097	4	capture
+106	XEPA	Guard	26097	4	capture
+106	XEPR	Guard	26097	4	capture
+106	XOPT	Guard	26097	4	capture
+4347,4348,4349	ZNSA	Guard	26097	4	capture
+4347,4348,4349	ZNSH	Guard	26097	4	capture
+4880	AIPA	Kolaana-Behn	209215	1	capture
+4212,4221	ARIS	Kolaana-Behn	209215	1	capture
+4880	BNEM	Kolaana-Behn	209215	1	capture
+4881	BSSD	Kolaana-Behn	209215	1	capture
+4881	CEOF	Kolaana-Behn	209215	1	capture
+4543,4680,4681	CIOC	Kolaana-Behn	209215	1	capture
+4881	DOAP	Kolaana-Behn	209215	1	capture
+4881	GOSE	Kolaana-Behn	209215	1	capture
+4543	ICSH	Kolaana-Behn	209215	1	capture
+4872	LAAN	Kolaana-Behn	209215	1	capture
+4880	LX38	Kolaana-Behn	209215	1	capture
+4880	LX39	Kolaana-Behn	209215	1	capture
+4881	LX3A	Kolaana-Behn	209215	1	capture
+4880	LX3F	Kolaana-Behn	209215	1	capture
+4880	LX43	Kolaana-Behn	209215	1	capture
+4212,4221	METI	Kolaana-Behn	209215	1	capture
+4880	MROE	Kolaana-Behn	209215	1	capture
+4505,4540,4543,4622	PGUS	Kolaana-Behn	209215	1	capture
+4880	RRLU	Kolaana-Behn	209215	1	capture
+-	YE03	Kolaana-Behn	209215	1	capture
+4504,4541,4543,4544	YTLA	Kolaana-Behn	209215	1	capture
+4214,4223	ERLO	Malah-Dren	209229	8	capture
+4320	FLPE	Malah-Dren	209229	8	capture
+4214,4223	HUMB	Malah-Dren	209229	8	capture
+4321	MGSP	Malah-Dren	209229	8	capture
+4320	MRR3	Malah-Dren	209229	8	capture
+4320	MSRV	Malah-Dren	209229	8	capture
+4320	TVJS	Malah-Dren	209229	8	capture
+4320,4321	YUGE	Malah-Dren	209229	8	capture
+4880	N349	Or-Moda	214067	9	capture
+4543	N386	Shiver Spider	209354	8	capture
+4542	N581	Sipius Enel Mara-Ilad	214072	1	capture
+4542	N573	Watcher Enel Mara-Cama	214067	3	capture
+4320	FBKR	Len-Wu	236640	3	capture
+4320	EWGD	El-Afat, The Custodian	214083	1	capture
+4880	COOD	Croaker of Dawn	209319	2	capture
+4880	AGBI	Aggressive Beit	17691	21	capture
+4880	ALIR	Valirash	208904	9	capture
+4880	AOMA	Acolyte Malah	209245	2	capture
+4881	BESD	Beefy Spider	209354	2	capture
+4623	DEOC	Devoted Ocra Shan-Mara	214078	1	capture
+4623	DIOC	Diviner Ocra Bela-Ilad	214072	1	capture
+4880	DRGR	Dirty Girder	212186	1	capture
+4623	DVOC	Devoted Ocra Cama-Jha	214078	1	capture
+4623	ECOC	Ecclesiast Ocra Lux	214083	1	capture
+4880	ELLM	Crusty Eremite	209143	3	capture
+4880	FWKB	Beit	17691	60	capture
+4881	GIRU	Girder Runt	212842	29	capture
+4880	GLUA	Gluarash	208904	18	capture
+4623	HCEI	Venerable Ecclesiast Ocra Lum	214083	1	capture
+4880	HNSR	Highlands Spider	209354	6	capture
+4881	HVSR	Heavy Spider	209354	2	capture
+4881	JQYD	Canine Mongrel	40071	5	capture
+4880	KIAG	Kinetic Aggressor	214973	11	capture
+4880	LIBT	Limping Beit	17691	17	capture
+4880	MOGI	Mossy Girder	212186	36	capture
+4881	MUGR	Mutant Granite Spider	209354	25	capture
+4881	N217	One Who Fears Corruption	22802	2	capture
+4880	N24E	Scouting Panorama	22802	1	capture
+4880	N274	Boulder Rafter	212842	2	capture
+4881	OBSD	Obese Spider	209354	3	capture
+4880	OMTK	Or-Moda Torka	214067	7	capture
+4880	ORTA	Or-Moda Taka	214067	6	capture
+4880	PECD	Vinstur	17691	1	capture
+4623	PGSR	Piping Spirit	217022	37	capture
+4880	QAGI	Quaggy Girder	212186	1	capture
+4881	SABV	Shadowy Bravado	209136	1	capture
+4881	SDIL	Shadowy Illusion	209136	1	capture
+4623	SIOC	Sipius Ocra Gil-Fala	214072	1	capture
+4881	TWSH	Twisted Shadow	209136	20	capture
+4881	TXSH	Toxic Shadow	209136	14	capture
+4623	UNEG	Undead Engineer	217019	4	capture
+4880	UOPE	Dr.Hestyia - Archaeologist	26076	1	capture
+4623	WAOC	Watcher Ocra Shan-Ruth	214072	4	capture
+4623	WAOR	Watcher Ocra Enel-Cama	214072	1	capture
+4623	WTOC	Watcher Ocra Path-Jha	214072	4	capture
+4880	WYBS	Keppur	17691	1	capture
+4623	XDQL	El-Korat	236640	9	capture
+4880	N330	Aggressive Beit	17691	21	capture
+4880	BFSP	Beefy Spider	209354	2	capture
+4880	N331	Beit	17691	60	capture
+4881	N333	Canine Mongrel	40071	5	capture
+4880	N335	Crusty Eremite	209143	3	capture
+4880	N222	Ecclesiast Ocra Lux	214083	1	capture
+4881	N336	Girder Runt	212842	29	capture
+4880	N344	Gluarash	208904	18	capture
+4880	GSSP	Gross Spider	209354	2	capture
+4881	N110	Gross Spider	209354	2	capture
+4881	N114	Gross Spider	209354	2	capture
+4880	HESD	Heavy Spider	209354	2	capture
+4880	N279	Highlands Spider	209354	6	capture
+4880	N339	Limping Beit	17691	17	capture
+4880	N348	Mossy Girder	212186	36	capture
+4881	N33A	Mutant Granite Spider	209354	25	capture
+4880	OBSR	Obese Spider	209354	3	capture
+4880	N33C	Or-Moda Torka	214067	7	capture
+4880	N34F	Valirash	208904	9	capture
+4621	HGES	Venerable Ecclesiast Ocra Lum	214083	1	capture
+4880	CRMX	Corroded Minx	28513	1	capture
+4880	CRSA	Corrupted Shadowleet	226880	20	capture
+4880	CYSD	Canyon Spider	209354	21	capture
+4880	EBEN	Webensenu	209319	1	capture
+4880	EIXT	Or-Igo	236640	1	capture
+4880	FWEG	Thapt	209319	1	capture
+4880	HEFE	Kheferu	209319	2	capture
+4880	HJOR	Kolaana-Kan	209222	6	capture
+4880	HRDU	Harijay Durjand	208912	1	capture
+4880	KABR	Karl Berth	263581	1	capture
+4880	MDVI	Madanda Vishudr	213108	1	capture
+4880	N0F9	Crinkling Eremite	209158	4	capture
+4880	N219	Laila Saleem	26090	2	capture
+4880	N21E	Technologist Frank Jobin	263581	1	capture
+4880	N24F	One Whose Words Are Jumbled	22802	1	capture
+4880	N250	One Who Will Always Listen	22802	1	capture
+4880	N257	Miya Okuma	165179	2	capture
+4880	N259	Shawn Ramsey	263052	1	capture
+4880	N27A	Moor Spider	209354	6	capture
+4880	N334	Coma-Eltah	208565	2	capture
+4880	RXGY	Sa-en-ankh	209319	2	capture
+4880	SHEM	Shell Eremite	209143	52	capture
+4880	SIZP	Nebamun	209319	5	capture
+4880	SURY	Saunik Ray	208912	2	capture
+4880	SWEM	Swirling Eremite	209158	6	capture
+4880	TMKG	Nabur	209319	4	capture
+4540,4544	BEER	Bending Eremite	209143	3	capture
+-	N0F7	Bending Eremite	209143	3	capture
+-	N276	Canyon Spider	209354	21	capture
+4540,4544	COER	Coiling Eremite	209158	11	capture
+-	N0F8	Coiling Eremite	209158	11	capture
+-	N277	Corrupted Shadowleet	226880	20	capture
+-	N2A0	Karl Berth	263581	1	capture
+-	N5D6	Or-Mada of the Furious Fists	214067	2	capture
+-	N350	Shell Eremite	209143	52	capture
+4540,4544	SHER	Shell Eremite	209143	52	capture
+4540,4544	SWER	Swirling Eremite	209158	6	capture
+4005	AADE	Anansi Dreamkeeper	208842	2	capture
+4005	AADS	Anansi Disciple	209347	22	capture
+4005	ANDV	Anansi Devotee	209347	27	capture
+4005	ANGO	Anansi Gopher	209347	1	capture
+4005	ANOR	Anansi Orator	209347	3	capture
+4005	ANZE	Anansi Zealot	209347	16	capture
+4005	ASCH	Asase's Child	208842	10	capture
+4005	ASDR	Asase's Drudge	214479	3	capture
+4005	ASGU	Asase's Guardian	209347	34	capture
+4005	ASPE	Anansi Protector	209347	21	capture
+4005	BGIM	Bigot Inmodeah	216869	2	capture
+4005	BINZ	Bigot Nzaemihiel	216869	1	capture
+4005	BLEM	Bold Eremite	226823	4	capture
+4005	BMSX	Suir-Dura	214123	7	capture
+4005	BWSY	Suir-Shelet, The Custodian	214121	4	capture
+4005	CACN	Chimera Crawler	209180	77	capture
+4005	CGSR	Contemplating Spirit	217008	51	capture
+4005	CHCR	Chimera Crusher	209180	33	capture
+4005	CIAE	Chimera Aberrant	209180	5	capture
+4005	DEML	Desolate Malah	209252	6	capture
+4005	DNGA	Diviner Gal Yeol-Path	214087	1	capture
+4005	DOGL	Devoted Gal Kald-Zean	214119	3	capture
+4005	DVSR	Devoted Spirit Hunter	209215	1	capture
+4005	EBOS	Embodiment of Sorrow	209252	1	capture
+4005	ERAT	Erath-Suir, The Custodian	208877	6	capture
+4005	FEVR	Feral Vortexoid Mindbreaker	209458	4	capture
+4005	FLEK	Follower Eckel-Jorr Mord	208863	1	capture
+4005	FLVO	Feral Vortexoid Soother	209458	37	capture
+4005	FLVR	Feral Vortexoid Striker	209458	36	capture
+4005	GRML	Grieving Malah	209252	6	capture
+4005	HKFT	Conflicted Spirit	217019	1	capture
+4005	KFBM	Suir-Dara	214121	5	capture
+4005	LIOX	Anansi Speaker	209347	4	capture
+4005	MDSP	Meditating Spirit	217008	4	capture
+4005	N23F	One Who Talks With The Past	22802	5	capture
+4005	N240	One Who Asks The Unasked	22802	6	capture
+4005	N284	Acolyte Gal Bela	214067	2	capture
+4005	N2B4	Guardian of Dissent	214973	19	capture
+4005	NDJB	Somphos Sorlivet	209090	2	capture
+4005	NYAB	Nyame's Abettor	208842	2	capture
+4880	OAOG	Or-Mada of Gear & Ammo	214067	2	capture
+4005	OEWH	One Who Learns The Past	22802	1	capture
+4880	OROU	Or-Mada of the Furious Fists	214067	2	capture
+4005	OWWW	One Whose Words Happen to Rhyme	22802	1	capture
+4005	PDSI	Pursued Spirit	217022	2	capture
+4005	QCME	Anansi Scribe	208842	1	capture
+4005	SIOD	Spirit of Disruption	260844	3	capture
+4005	SMAR	Somphos Argeele	209090	62	capture
+4005	SOAG	Somphos Argef	209090	62	capture
+4005	SUGD	Sipius Gal Kald-Ruth	214087	3	capture
+4005	SYEM	Shy Eremite	226823	7	capture
+4005	THOH	The One Who Sees Dead People	22802	3	capture
+4005	URSP	Unrepentant Spirit	260844	57	capture
+4005	VJXV	Celeth-Kuir, The Custodian	208767	3	capture
+4005	WECH	Weakened Chimera	209180	34	capture
+4005	WTGL	Watcher Gal Gil-Mara	214087	2	capture
+4321	WXMU	Ergo, Penumbra Guardian of Shadows	236599	1	capture
+4005	XYOR	Cur-Men	214078	9	capture
+4005	YBHN	Suir-Afat, The Custodian	214119	2	capture
+4605	N241	Anansi Gopher	209347	1	capture
+4605	N2B5	Anansi Zealot	209347	16	capture
+4605	N328	Chimera Crusher	209180	33	capture
+4605	N32A	Embodiment of Sorrow	209252	1	capture
+4605	N23D	One Who Learns the Past	22802	1	capture
+4605	N23E	One Whose Words Happen to Rhyme	22802	1	capture
+640	N509	Shy Eremite	226823	7	capture
+4605	N36D	Somphos Argeele	209090	62	capture
+4605	N36E	Somphos Argef	209090	62	capture
+4605	N36F	Somphos Sorlivet	209090	2	capture
+4605	N32D	Weakened Chimera	209180	34	capture
+4320	AADA	A Daring Dryad	209082	1	capture
+4321	ABNO	Abnoba	213108	1	capture
+4320	ADDU	A Dauntless Dryad	209082	1	capture
+4320	AEFL	A Fearless Dryad	209082	2	capture
+625	AEPS	Acidic Prisoner	116713	2	capture
+4321	AKAP	Akapan	209368	3	capture
+695	ALOD	Alvin Odeleder	26135	7	capture
+4321	BORT	Boorish Rafter	212846	3	capture
+4321	BWJU	Eile-Len - Coordinator - Coordinator	208649	18	capture
+4321	COCW	Malah-Extus	209245	32	capture
+625	DEIV	Explosive Prisoner	116713	4	capture
+625	DEPI	Deadly Prisoner	116713	2	capture
+2161303	DG06	Clawfinger Forefather	95352	7	capture
+620	DIFO	Diamondine Trainee	26123	1	capture
+615	DUBD	Dust Brigade Sniper	273526	4	capture
+4321	DYSA	Danny Sawyer	26139	1	capture
+4321	EOTT	Environmental Test Unit 4	259253	2	capture
+4321	EQVD	Eron-Cur - Leader	208523	12	capture
+4321	ERTE	Environmental Test Unit 3	259253	2	capture
+4320	EYLW	Imperturbable  Eremite	209158	3	capture
+695	FEEL	Female Elite Guard	26090	3	capture
+4321	FICL	Son-Len - Blessed by Cama	208648	18	capture
+615	FLOH	Follower of The One	40065	1	capture
+4320	FODN	Frost Demon	209434	6	capture
+4321	FOLE	Folegandros	214982	2	capture
+4320	FORF	Frosty Rafter - Marked by Vanya	212846	10	capture
+4321	FTHE	Fortuitous Hes-Yutt Van	208746	7	capture
+4321	FTRF	Frosty Rafterr - Twice Marked	212846	10	capture
+4321	FWQX	Cama-El - Marked by Vanya	246042	25	capture
+615	H579	Ace OT Mercenary	26101	1	capture
+615	H789	Ace OT Spy	26139	2	capture
+620	HEFA	Hellion Fanatic	40515	1	capture
+4321	IKAR	Ikaria	214982	4	capture
+4321	IPAK	Ipakut	209368	2	capture
+4321	JDCY	Celeth-El, The Custodian	247048	5	capture
+4321	KTEN	Rawa-El - Marked!	247042	44	capture
+4320	LEFK	Lefkada	214982	2	capture
+4321	LISL	Lithe Stalker	209022	1	capture
+620	LTM2	Perimeter Enforcement	26097	19	capture
+620	LTMD	Research Analyst	267084	20	capture
+4321	MAEA	Malah Eadem	209245	5	capture
+4321	MAYW	Maywaqaham	226557	4	capture
+620	MEGN	Medusa Grandmatriarch	26048	5	capture
+4321	MIOH	Mortiig of the Hourglass	209368	17	capture
+4321	MMCK	Memorial Caretaker	22802	1	capture
+4320	MMCR	Memorial Caretaker	22802	1	capture
+4321	MMCT	Memorial Caretaker	22802	1	capture
+4321	MRSK	Meager Stalker	209022	2	capture
+625	MUPS	Murderous Prisoner	116713	2	capture
+2161303	N181	Den Smuggler Pilot	159084	14	capture
+565	N204	Investigator Marciello	26086	1	capture
+4321	N232	Miska Verone	26082	2	capture
+4321	N233	Zaven Areyan	40805	1	capture
+4320	N235	Jaden Next	26084	2	capture
+4321	N376	Frosty Rafter	212846	43	capture
+2161303	N480	Den Mantis Bantling	30375	32	capture
+2161303	N481	Den Mantis Burrower	30375	120	capture
+2161303	N482	Den Mantis Digger	30375	20	capture
+2161303	N483	Den Mantis Drone	30375	59	capture
+2161303	N485	Den Mantis Forager	30375	60	capture
+2161303	N486	Den Mantis Runner	30375	133	capture
+2161303	N487	Den Mantis Scout	30375	92	capture
+2161303	N488	Den Mantis Worker	30375	41	capture
+2161303	N489	Den Adamant Hound	17720	39	capture
+2161303	N48A	Den Loot Controller	20614	51	capture
+2161303	N48B	Den Loot Warden	45873	86	capture
+2161303	N48C	Den Protector MK II	40073	46	capture
+2161303	N48D	Den Smuggler Brute	159085	77	capture
+2161303	N48F	Den Smuggler Technician	26133	39	capture
+2161303	N492	Den Hive Guardian	30375	63	capture
+2161303	N494	Den Mantis Ravager	30375	38	capture
+2161303	N4CC	Robin Raag	165195	8	capture
+695	N4DD	Metalomania	43352	3	capture
+4320	N5A5	Hiisi Runner	159966	5	capture
+4321	N5CF	Spirit Trapper	209361	1	capture
+4321	NISK	Nimble Stalker	209022	4	capture
+4320	OHWL	One Who Lights The Way	22802	2	capture
+625	OKKV	Burning Prisoner	116713	1	capture
+4320	PHER	Phlegmatic Eremite	209158	2	capture
+4321	PNFC	Skedaddling Spirit	217022	4	capture
+4321	PNSP	Penumbral Spirit Hunter	209215	94	capture
+696	PRJU	The Iron Reet	22798	4	capture
+625	PSPI	Poisonous Prisoner	116713	2	capture
+625	QADD	Spiritual Destroyer	96194	7	capture
+4320	RIRA	Riven Rafter	212846	2	capture
+4321	RURA	Rugged Rafter	212846	1	capture
+4321	SGSP	Magnanimous Spirit	217008	13	capture
+4321	SKYR	Skyros	214982	2	capture
+4321	SUGW	Malah-Ea	209245	20	capture
+625	SUPI	Spiritual Prisoner	116713	2	capture
+4321	SVSN	Savvy Spinetooth	226557	43	capture
+4320	TACH	Taigan Chimera	209173	14	capture
+4321	TASA	Taigan Razorclaw	209022	63	capture
+4321	TEMG	The Mortiig's Vindicator	214973	38	capture
+4321	TGSA	Taigan Stalker - Marked by Vanya	209022	20	capture
+4321	THHC	The Heckler's Vindicator	214973	48	capture
+4321	TLDV	Splintered Spinetooth	226557	50	capture
+625	TMPI	Temporal Prisoner	116713	1	capture
+4321	TWMA	Two-Time Maloney	26097	6	capture
+620	UNAO	Unexplained Alien Tower	260034	2	capture
+4321	VADL	Vadleany	213108	3	capture
+4321	VASP	Vamoosing Spirit	217022	2	capture
+4690	VIEK	Visionist Eckel-Nar Van	208746	1	capture
+4321	VLSI	Voluminous Spirit - Marked by Vanya	217007	13	capture
+4321	VSMA	Visionist Man-Bhotaar Van	247042	7	capture
+4321	WAQA	Waqamawi	226557	2	capture
+4321	XJNO	Coma-El - Marked by Vanya	208565	25	capture
+4321	XWQV	Calun-Cur - Leader	208636	13	capture
+4320	YNUK	Hiisian Steed - Tainted	208929	5	capture
+695	N55A	Alvin Odeleder	26135	7	capture
+665	N437	Communications Relay Tower	201533	3	capture
+560	N505	Communications Relay Tower	201533	3	capture
+4321	N554	Danny Sawyer	26139	1	capture
+4365	JXIW	Ensign - Ankari'Uri	253899	1	capture
+4370	NCSQ	Ensign - Ankari'Uri	253899	1	capture
+4370	GLVR	Ensign - Cha'Uri	253893	1	capture
+4365,4367	IDUO	Ensign - Cha'Uri	253893	1	capture
+4370	MNXF	Ensign - Jaax'Heru	254002	10	capture
+4365,4367	VPYC	Ensign - Jaax'Heru	254002	10	capture
+4370	IJRP	Ensign - Jaax'Uri	253649	3	capture
+4365,4367	NAUU	Ensign - Jaax'Uri	253649	3	capture
+4370	KGLO	Ensign - Rimah'Heru	254006	9	capture
+4365,4367	XGWR	Ensign - Rimah'Heru	254006	9	capture
+4370	OTUW	Ensign - Xoch'Heru	254002	1	capture
+4365,4367	XIGC	Ensign - Xoch'Heru	254002	1	capture
+6123	CKRG	Ensign - Xoch'Uri	253649	3	capture
+4370	HRBJ	Ensign - Xoch'Uri	253649	3	capture
+4365,4367	NMQP	Ensign - Xoch'Uri	253649	3	capture
+4321	N5A9	Environmental Test Unit 3	259253	2	capture
+4321	N5AA	Environmental Test Unit 4	259253	2	capture
+4320	N54C	Frost Demon	209434	6	capture
+4320	N53D	Frosty Rafter - Marked by Vanya	212846	10	capture
+9042	ICSA	Icy Shadow	209125	21	capture
+-	Q8FD	Malah-Ea	209245	20	capture
+4321	MECR	Memorial Caretaker	22802	3	capture
+4320	MRCR	Memorial Caretaker	22802	3	capture
+4320	N555	One Who Lights the Way	22802	2	capture
+620	N43E	Perimeter Enforcement	26097	19	capture
+4320	N37A	Savvy Spinetooth	226557	43	capture
+4321	N362	Taigan Razorclaw	209022	63	capture
+4321	N5B1	Taigan Stalker - Marked by Vanya	209022	20	capture
+4321	N558	Two-Time Maloney	26097	6	capture
 610	N443	Assault Commander Pax	26090	1	capture
 550	N44F	Assault Commander Sleek	26090	1	capture
 4872	N395	Brisk Dryad	209082	3	capture
@@ -493,3 +987,85 @@ playfield	hash	name	monsterdata	sightings	source
 790	N1EC	Eddie	26097	1	capture
 790	N1E9	Gianna Molla	254445	1	capture
 550	N4DF	Trash King	45873	1	capture
+111	EXDP	Bronto Mama	30346	1	capture
+111	EXDP	Leet	17655	25	capture
+1862	DS02	Leet	17655	25	capture
+1862	DS06	Bronto Mama	30346	1	capture
+1862	DS06	Nightcrawler	30379	25	capture
+1862	DS06	Young Malle	17660	28	capture
+1862	MN15	Bronto Mama	30346	1	capture
+551	BRMS	Bronto Mama	30346	1	capture
+565	BRMS	Bronto Mama	30346	1	capture
+565	TTTK	Bronto Mama	30346	1	capture
+565	TTTK	Mornitor	22794	12	capture
+655	BRMS	Bronto Mama	30346	1	capture
+750	SILZ	Leet	17655	25	capture
+4542	N563	Devoted Enel Thar-Ilad	214072	1	capture
+4542	N5A0	Diviner Enel Wei-Nuir	214072	1	capture
+4542	N562	Ecclesiast Enel Gil	214078	1	capture
+4680	N57E	Garboil Chi Shere	208635	1	capture
+4543	N383	Hiathlin Lookout	209203	1	capture
+4877	N239	One Who Greets Wanderers	22802	1	capture
+4872	N225	One Who Points The Way	22802	1	capture
+4532	N5D6	Portal Technician	26103	1	capture
+4881	N5D3	Rugged Girder	212842	1	capture
+4543	N386	Shiver Spider	209354	6	capture
+4542	N581	Sipius Enel Mara-Ilad	214072	1	capture
+4542	N2A7	Somphos Brunee	209082	1	capture
+4872	N3A5	Tower Keeper Tagnat	208912	1	capture
+4881	N218	Vanward Four	22802	1	capture
+4542	N573	Watcher Enel Mara-Cama	214067	1	capture
+4880	N330	Aggressive Beit	17691	8	capture
+4880	N331	Beit	17691	38	capture
+4880	N274	Boulder Rafter	212842	2	capture
+4881	N333	Canine Mongrel	40071	5	capture
+4880	N335	Crusty Eremite	209143	2	capture
+4881	N336	Girder Runt	212842	5	capture
+4880	N344	Gluarash	208904	14	capture
+4881	N110	Gross Spider	209354	2	capture
+4880	N279	Highlands Spider	209354	6	capture
+4880	N339	Limping Beit	17691	7	capture
+4880	N348	Mossy Girder	212186	32	capture
+4881	N33A	Mutant Granite Spider	209354	5	capture
+4881	N217	One Who Fears Corruption	22802	1	capture
+4880	N349	Or-Moda	214067	13	capture
+4880	N33C	Or-Moda Torka	214067	5	capture
+4880	N24E	Scouting Panorama	22802	1	capture
+4880	N34F	Valirash	208904	9	capture
+4880	N0F7	Bending Eremite	209143	1	capture
+4880	N276	Canyon Spider	209354	6	capture
+4880	N0F8	Coiling Eremite	209158	3	capture
+4880	N334	Coma-Eltah	208565	2	capture
+4880	N277	Corrupted Shadowleet	226880	10	capture
+4880	N0F9	Crinkling Eremite	209158	2	capture
+4880	N219	Laila Saleem	26090	1	capture
+4880	N257	Miya Okuma	165179	1	capture
+4880	N250	One Who Will Always Listen	22802	1	capture
+4880	N24F	One Whose Words Are Jumbled	22802	1	capture
+4880	N259	Shawn Ramsey	263052	1	capture
+4880	N21E	Technologist Frank Jobin	263581	1	capture
+4005	N240	One Who Asks The Unasked	22802	1	capture
+4005	N23F	One Who Talks With The Past	22802	1	capture
+695	N55A	Alvin Odeleder	26135	1	capture
+4321	N59F	Craig-Or of Preservation	208640	1	capture
+4321	N554	Danny Sawyer	26139	1	capture
+4321	N375	Demon of Water	209434	9	capture
+4321	N5A9	Environmental Test Unit 3	259253	1	capture
+4321	N5AA	Environmental Test Unit 4	259253	1	capture
+4320	N54C	Frost Demon	209434	6	capture
+4321	N376	Frosty Rafter	212846	20	capture
+4320	N53D	Frosty Rafter - Marked by Vanya	212846	6	capture
+4321	N35F	Frozen Rafter	212846	13	capture
+4320	N5A5	Hiisi Runner	159966	5	capture
+565	N204	Investigator Marciello	26086	1	capture
+4320	N235	Jaden Next	26084	1	capture
+695	N4DD	Metalomania	43352	1	capture
+4321	N232	Miska Verone	26082	1	capture
+4320	N555	One Who Lights The Way	22802	1	capture
+620	N43E	Perimeter Enforcement	26097	8	capture
+4321	N5CF	Spirit Trapper	209361	1	capture
+4321	N362	Taigan Razorclaw	209022	20	capture
+4321	N5B1	Taigan Stalker - Marked by Vanya	209022	11	capture
+4321	N558	Two-Time Maloney	26097	1	capture
+4320	N54D	White Dryad	209082	25	capture
+4321	N233	Zaven Areyan	40805	1	capture

@@ -34,7 +34,6 @@ Allegra McDuff	26090	8	710	capture
 Amateur OT Assassin	26135	8	567	capture
 Amateur OT Contract Killer	26135	4,5	567	capture
 Amateur OT Sharpshooter	26076	4,5	567	capture
-Amateur Sharpshooter	26101	4	695	capture
 Andre Bottle	26147	200	800	capture
 Anger Manifestation	96195	1,2,3,4,6,10	655,800,4582,478032,1044525,1187842	capture
 Angry Minibull	30360	8,9,10,11,12,13	478032,1044525	capture
@@ -57,7 +56,6 @@ Balbuto the Gibberer	96194	181	800	capture
 Ballsofheal	96193	215	972800	capture
 Barking Chimera	209173	5,6,7,8	4310	capture
 Barry the Food Vendor	26139	10	6553,478032,1044525	capture
-Bartender	26137	16,180,189,192,193,195,196,198,200	565,478024,579662,917521,937984,938031,946191,970752,972800,1021955,1042442,1079309,1089543	capture
 Basic Quality Augmenter	26139	191	478081	capture
 Basic Quality Pharmacist	26151	180	1187842,1363982	capture
 Basic Tools Merchant	26137	180	1187842,1363982	capture
@@ -100,7 +98,6 @@ Burma Washer	26082	74	4532	capture
 Burning Cleaning Robot	297023	3,5	478032,1044525,1277953,1304579	capture
 Calista Zazzera	274388	197	540	capture
 Careless Citizen	26097	50	800	capture
-Carmelita Lene	26090	1	478032	capture
 Carmen Svancara	26097	29	478032	capture
 Carol Schieffer	26090	21,156	655,6553,1044525	capture
 Caska The Faithful	26137	26,27,28	938000	capture
@@ -245,7 +242,6 @@ Galactech WF2 MK II	40073	59	695	capture
 Gamma Unit Sentinel	249667	20	478032,1044525	capture
 Garbage Flea	17657	1,2,5,6	6553,478032,1044525	capture
 Gartua the Doorkeeper	159085	62,64,65	938000	capture
-Genaro Grebel	26139	2	478032	capture
 Giggity-Giggity	96195	1,6,10	478032	capture
 Gilitrutt Amacione	215030	100	4001	capture
 Gnarl the Roller	17687	7	6553,478032,1044525	capture
@@ -292,8 +288,6 @@ Iratius Kaiser	258666	200	640	capture
 Island Reet	30365	1	4582	capture
 JD-Vance	96194	5	647,477565	capture
 Jake Carnalla	26097,26139	19,56	655,478032	capture
-Jamison Clasen	26097	6,98	655,6553,1044525	capture
-Janae Seaman	26149	23	6553,1044525	capture
 Jane Simmons	215026	30	4531	capture
 Janee Forejt	26090	6	6553,1044525	capture
 Janos	40818	5	7101	capture
@@ -460,8 +454,6 @@ Redface	96195	62	655	capture
 Redundant Scan	204178	19,20,21,22	1187842,1407006,1419333	capture
 Reet of Paradise	30365	1	800,794626,1044495,1108028	capture
 Rejected Breed-B37	44143	8	567	capture
-Rejected Eye-Q93	17653	8,10	567,800	capture
-Rejected Tac-V85	17695	8	567	capture
 Remi Gallois	26084	10	6553,478032,1044525	capture
 Representative of IPS	26088	25	655	capture
 Restite	96193	99	655,937984	capture
@@ -494,7 +486,6 @@ Rookie OT Enforcer	26101	50	670	capture
 Rookie OT Engineer	26090	54,55,56,57	665	capture
 Rookie OT Martial Artist	26076	54,55,58	665	capture
 Rookie OT Soldier	26097	50,53	665	capture
-Rookie OT Techhunter	26076	41	695	capture
 Roving Eye	96194	41,46,48,49,50	1318913	capture
 Rubyeyes	45871	17	695	capture
 Russel Aronstein	26139	1	6553,1044525	capture
@@ -515,7 +506,6 @@ Sdari Divine	26155	100	4001	capture
 Seasoned OT Adventurer	26135	142	695	capture
 Secondhand Peddler	26090	200	6553,477920,478032,1044500,1044525,1108028,1218560	capture
 Senior Agency Handler	26090	220	7011	capture
-Senior ICC Representative	26076,26088	115,118	565	capture
 Sensualcrat	17627	191	655	capture
 Sergio Zembower	26097	69	655	capture
 Shade of IPS	26159	40	1042454	capture
@@ -666,7 +656,6 @@ Karly Shorts	26149	140	655	capture
 Laci Kaba	26155	2	665	capture
 Louie Demesa	26151	6	4531	capture
 Marvin	17649	200		capture
-Rosario Ashwell	26103	30	710	capture
 Terra Silvestrini	26082	55	655	capture
 1st Class Defense Patroller	26097	200,231	551	capture
 1st Class Guard Patroller	26097	200,226	551	capture
@@ -677,17 +666,14 @@ Abyssal Stalker	209361	130,135,137,138,150	4873	capture
 Adan Denk	26088	62	4532	capture
 Adeline Guerra [Freelancers Inc.]	26155	210	7001	capture
 Aegis Blorrg	205933	130,131,132,133,134,135,136,137,138	4873	capture
-Afflicted Eremite	209143	195,197,198,199,200,201,202,203	4605	capture
 Afreet Ellis	209458	230	4605	capture
 Ahomac	209196	215	4605	capture
-Aile-Len	208650	232	4697	capture
 Akshk'i	233173	215	4605	capture
 Aldo Wittbrodt	26101	3	685	capture
 Algid Eremite	226823	140,142,143,144,145,146	4873	capture
 Alphonso Stych	26092	8	685	capture
 Alta Fuchs	26155	2	687	capture
 Amateur Clan Assassin	26139	9	716	capture
-Amateur Lasersniper	26097	8	716	capture
 Amateur OT Nanoshifter	26074	10	740	capture
 Amesha Vizaresh	209319	1	4328	capture
 Amok Baraton	41694	169	4872	capture
@@ -702,18 +688,14 @@ Ancient Tombstone	262645	100	4005	capture
 Andrea Machioni	26090	200	550	capture
 Aniitap	209395	250	4605	capture
 Aniitap's Shadow	209136	215	4605	capture
-Antediluvian Spinetooth	233173	195,198,199,200,201	4605	capture
 Apprentice OT Nano-Technician	26090	28	670	capture
 Arlean Cervenak	26090	14	655	capture
 Asanon	209441	230	4605	capture
-Ashen Viper	30252	197	4605	capture
 Assault Commander Pax	26090	300	610	capture
 Assault Commander Sleek	26090	300	550	capture
-Auram-Cur	208637	138	4872	capture
 Avenger Xhur of the Swarm	30375	166	570	capture
 Avenger Zshoron of the Fathomless Brood	30375	199	570	capture
 Barad-Or	208644	228	4697	capture
-Baran-Kuir	208725	147	4872	capture
 Battle Mechdog	17720	41,44	685	capture
 Beasthandler Trainee	209090	198,205	4605	capture
 Best in Brass	43352	130	687	capture
@@ -721,10 +703,8 @@ Bia's Favorite	209347	230	4605	capture
 Biledrinker	30260	172,173,174,175,176,177,178	610	capture
 Bileswarm Defender	31909	116,120	795	capture
 Bio-X44 Fugitive	30258	71,72,73,74,75	635	capture
-Bio-X44 Outlaw	30258	81,83	635	capture
 Bio-X44 Runaway	30258	61,62,63,64,65	635	capture
 Bionic Menace	233478	140,147	4873	capture
-Blazing Spirit	217022	195,196,197,198,199,200,201,202,205	4005	capture
 Bloated Aegis Blorrg	205933	143,144	4873	capture
 Boran-Kaar	208725	164,165,167,169,173,175	4872	capture
 Borer Scorpiod	17693	38,40,41,42	551,795	capture
@@ -737,11 +717,7 @@ Buckethead Technoscavenger	43352	9,10,11	795	capture
 Buran-Kuir	208732	195	4630	capture
 Burger Bar Guard	26103	160	687	capture
 Buzzsaw technoscavenger	45874	22,23	550	capture
-Calan-Cur	246185	136,190	4630,4872	capture
-Calun-Cur	208636	190,236	4605,4697	capture
-Cama-El	246042	192	4605,4630	capture
 Cantankerous  Golem	214982	195	4872	capture
-Cascading Spirit	217008,217022	10,135,195	4310,4605,4872	capture
 Celeth-Cur	208551	250	4697	capture
 Celeth-El	247048	255	4697	capture
 Celeth-Len	208653	240	4697	capture
@@ -750,7 +726,6 @@ Chaotic Heckler	214982	230	4005,4605	capture
 Chatty OT Bartender	26103	100	4364	capture
 Chi Clyburn	26101	3	740	capture
 Chong Matt	26097,26133	9,32	687,4531	capture
-Cierra Thompon	26149,26155	3,43	655,740	capture
 Cimi-El	208565	156,157,158,165,168,170,173,175	4872	capture
 Clan Advanced Quality Armorer	26092	200	795	capture
 Clan Advanced Quality Pharmacist	26137	197	550	capture
@@ -775,7 +750,6 @@ Commander Mo	26092	160	551	capture
 Commander Niala Toboe	17639	232	570	capture
 Commander Soul	26092	220	551	capture
 Conflagrant Spirit	217022	215	4005	capture
-Control Tower - Neutral	201635	10	670	capture
 Coordinator Santos	40810	250	551	capture
 Coordinator Shelly	26090	250	551	capture
 Coordinator Staple	26155	250	551	capture
@@ -787,19 +761,8 @@ Corrupted Xan-Len	214072	228,229,230,234,237	4328	capture
 Coy Isgro	26159	2	685	capture
 Crabby Golem	214982	195	4872	capture
 CragBite Mountainslinger	40075	74	551	capture
-Craig-Or	208640	130,220	4697,4872	capture
-Craig-Or of Flaming Barrels	208640	135,235	4686,4697	capture
-Craig-Or of Gear & Ammo	208640	135,235	4686,4697	capture
-Craig-Or of Preservation	208640	135,235	4686,4697	capture
-Craig-Or of Protection	208640	135,235	4686,4697	capture
-Craig-Or of the Furious Fists	208640	135,235	4686,4697	capture
-Creepos	209173	130,131,132,134,136,137,139,140	4872	capture
 Creepy Spider	209347	230	4605	capture
-Crippler of Life	209340	160	4872	capture
 Cur-Afa, The Custodian	214078	155	4872	capture
-Cur-Baat	214078	135,190	4605,4872	capture
-Cur-Beat	214078	140,141,143	4872	capture
-Cur-Man	214078	140,142,190	4605,4872	capture
 Cyborg Brigadier General	17637	187,188	570	capture
 Cyborg Fixer	17647	130	610	capture
 Cyborg General	17647	199,200	570	capture
@@ -807,7 +770,6 @@ Cyborg Lieutenant Colonel	17645	176,178	570	capture
 Cyborg Lieutenant General	17637	195,196,197,198	570	capture
 Cyborg Major	17645	171	570	capture
 Cyborg Major General	17637	191,192,193,194	570	capture
-Cyborg Staff Sergeant	17643	127,129,130,131	570	capture
 Cyrus Cervenak	26151	6	740	capture
 Daft Nanohoarder	26097	10	716	capture
 Daft Nanoplaguer	26155	6	716	capture
@@ -835,16 +797,13 @@ Dune Incubus	40515	127,128,129,130,131	570	capture
 Eblis the Smouldering Fiend of the Burning Desert	40515	204	570	capture
 Effie Depaolo	26125	1	670	capture
 El-Farat	214083	193,194,195	4605	capture
-El-Feret	214083	145,146,147	4872	capture
 El-Kael	214083	159,162,163,165,171	4872	capture
-El-Korat	214083	192	4605	capture
 Eleanore Kenley	26082	51	4532	capture
 Elian Zuwadza	258744	110	687	capture
 Emissary of Jobe	215047	200	4310	capture
 Engineer Maple	26088	250	551	capture
 Engineer Wardroid	17697	184	566	capture
 Enhanced 34-I	17649	57,58,59	670	capture
-Enkindled Spirit	217022	212	4005	capture
 Enthralled Molock	214479	238	4005	capture
 Ergo, Inferno Guardian of Shadows	236598	220	4605	capture
 Eron-Cur	208523	240	4697	capture
@@ -863,7 +822,6 @@ Fire Sprouting Turret	201634	146	635	capture
 Follower Fes-Nar Nic	208863	220	4697	capture
 Follower Urga-Dom Nic	208863	220	4697	capture
 Force Recon Commander 191	267048	300	670	capture
-Forgotten Beast	217019	195	4605,4630	capture
 Fortuitous Bhotaar-Orma Mord	208746	200	4630	capture
 Fortuitous Chi-Man Nic	208746	220	4697	capture
 Fortuitous Hes-Eckel Mord	208746	208	4630	capture
@@ -879,7 +837,6 @@ Fresh OT Bureaucrat	26159	9	740	capture
 Fresh OT Functionary	26097	3	740	capture
 Fresh OT Mercenary	26088	10	735	capture
 Freshman OT Adventurer	26090	11,12	670	capture
-Frozen Rafter	212846	139	4872	capture
 Garboil Eckel Dal	247042	140	4686	capture
 Gargantula Challenger	30379	65	685	capture
 General Nirtox	26076	300	570	capture
@@ -895,17 +852,13 @@ Greedy Shade	26137	220	4697	capture
 Grila Monster	22794	23,24,25	550,670	capture
 Guard Patroller	26092	150,151,152,155,157,159,164	551	capture
 Guardian Conductor of Mind	201633	49	685	capture
-Guardian of Discord	214973	234	4605	capture
 Guardian of the Weak	26097	200	4310	capture
-Hai-Tempterus	209182	5,7,8,9,10,190,191,192,193,194,195	4310,4605	capture
 Hal Goliday	26074	120	4533	capture
 Halle Ford	26135	110	670	capture
 Hammer Breeder	30383	37,39,40	551,670	capture
 Hardened Criminal	26090	85,87	570	capture
 Hardened Desperado	26076	106,110	570	capture
 Hebiel	209196	215	4605	capture
-Heckler of Elements	214982	210	4872	capture
-Heckler of Harmony	214982	210,230	4605,4872	capture
 Herschel Musco	26088	67	4532	capture
 Hesosas	209196	18	4310	capture
 Hiathlin	209196	14,15,16,17	4310	capture
@@ -914,7 +867,6 @@ High Commander Fielding	26092	250	551	capture
 High Commander Fredrickson	26092	300	551	capture
 High Commander Hoover	203724	250	551	capture
 Hoary Spinetooth	226557	196,198,200,201,204	4605	capture
-Hoathlan	209203	190,191,192,193,194,195,196,197,198,199,200	4605	capture
 Huge Shark	233478	180,185	4873	capture
 Hwall	209354	110	4310	capture
 Hypnagogic Abad-Urga Dal	247042	140	4686	capture
@@ -922,9 +874,7 @@ Hypnagogic Fes-Pi Nic	208746	220	4697	capture
 Hypnagogic Urga-Fes Nic	208746	220	4697	capture
 Hypnagogic Wox-Jorr Nic	208863	220	4697	capture
 Hypnagogic Yutt-Chi Mord	208746	208	4630	capture
-Icy Predator	209050	140,141,143,144	4872	capture
 Incandescent Spirit	217019	215	4005	capture
-Infernal Spirit Hunter	209215	195,202,203,204	4605	capture
 Infernal Vortexoid	209458	220,221,222,224,225	4605	capture
 Info Disk	273406	1	685	capture
 Inimical Thistle	30377	30,31,32,33,34,35,36	670	capture
@@ -945,14 +895,12 @@ Kirby Schatz	26139	5	685	capture
 Kuir-Afat, The Custodian	214087	205	4605	capture
 Kuir-Aman	214087	196,197	4605	capture
 Kuir-Maleth, The Custodian	214087	170	4872	capture
-Kuir-Mare	214087	147,149	4872	capture
 Kuir-Moor	214087	195	4605	capture
 Kurd-Kuir	208760	256	4697	capture
 Lady Darksilver Topaz	215040	200	4533	capture
 Lady Sarella Starshyne	215041	200	4533	capture
 Large Shark	233478	175,180	4873	capture
 Lashon Timas	26155	2	687	capture
-Len-Dasa	214072	134,136,138	4872	capture
 Len-Dosa	214072	137	4872	capture
 Len-We	214072	136,138	4872	capture
 Len-Wu	214072	134,135	4872	capture
@@ -963,23 +911,18 @@ Lord of the Void	213208	250	4605	capture
 Ludwig DeVille	215037	130	4533	capture
 Lunaspell	30377	130	610	capture
 Lurking Dryad	209068	150,160	4872	capture
-Magnanimous Spirit	217008,217019	135,195	4605,4872	capture
 Major Aegis Blorrg	205933	137,138,139,140,141,142,143,144	4873	capture
 Major Trobin Minnoha	17641	250	570	capture
-Malah-Ana	209229	15,16,17	4310	capture
 Malah-Dor	209245	174,175	4872	capture
 Malah-Fama	209252	195,197,198,199,202,203,204,205	4605	capture
 Malah-Furcifera	209252	215	4605	capture
-Male Elite Guard	26097	114,117,175,179,183,185,191,193	610,670	capture
 Male Factory Guard	26074	123,124,130,146	685	capture
 Male Protector	26097	181	560	capture
 Male Watch Leader	26103	132	551	capture
-Marsh Lizard	17710	196,197,198,199,201,202,203,204,205	4605	capture
 Marsh Warden	30260	191	610	capture
 Marshal Niala Krebb	17639	250	570	capture
 Masked Commando	26092	250	570	capture
 Masked Commando Elite	26092	250	570	capture
-Massive Cannon Turret	201634	47,148,250	570,635,685	capture
 Master Deiros Goldbane	215051	200	4531	capture
 Master OT Lab Assistant	26135	152	740	capture
 Master OT Lab Supervisor	26103	198	740	capture
@@ -1000,7 +943,6 @@ Molokh	214748	140	4872	capture
 Monolith Blubbag	40075	53,54,55,56	551	capture
 Mooching Dryad	209068	160	4872	capture
 Moog	26147	100	610	capture
-Mortiig Predator	209395	214,215,217,218,220	4605	capture
 Myra Pillot	26137	6	685	capture
 Nascence Spirit Hunter	209215	12	4310	capture
 Neophyte OT Bureaucrat	258744	11	670	capture
@@ -1025,8 +967,6 @@ Operator Hes-Chi Nic	208863	220	4697	capture
 Operator Urga-Ixi Dal	247042	140	4686	capture
 Operator Xum-Nar Dal	247042	175	4872	capture
 Or-Iga	214067	130,133	4872	capture
-Or-Mada	214067	130	4872	capture
-Or-Mada of Gear & Ammo	214067	135,200	4605,4872	capture
 Or-Mada of Preservation	214067	135,200	4605,4872	capture
 Or-Mada of Protection	214067	135,200	4605,4872	capture
 Orad-Or	208645	230	4697	capture
@@ -1056,20 +996,17 @@ Plague Rollerrat	17687	21,22,23	550,551	capture
 Planting Old Seeds	22802	200	4005	capture
 Pothole Eremite	226823	150	4873	capture
 Predator Striker	209022	10,15	4310	capture
-Prime Devourer of Light	223561	212,219	4605	capture
 Probe 2000-1	20614	6	550	capture
 Probe 3000-2	20614	16,17	551	capture
 Punctilious Hiathlin	209203	215	4605	capture
 Quintus Romulus	26139	160	795	capture
 Raggie Monaghan	215039	130	4533	capture
 RALPH	96056	200	7001	capture
-Rawa-El	247042	244	4697	capture
 Relentless Spirit	217008	215	4605	capture
 Reprobate Spirit	217019	140,141,142,143,144,145	4872	capture
 Researcher - Miranda Prue	257048	160	4364	capture
 Resurrecting Swamp Hag	252056	250	610	capture
 Richelieu	26101	75	610	capture
-Rippled Eremite	209158	131,132,133,135	4872	capture
 Roaming Dryad	209068	144,147,148,149	4873	capture
 Roberto Belote	26139	143	655	capture
 Ron McBain	26092	150	635	capture
@@ -1086,11 +1023,9 @@ Rookie OT Keeper	26090	11,12	670	capture
 Rookie OT Nano-Technician	26090	55	670	capture
 Roosevelt Swanzy	26097	9	687	capture
 Rotting Eremite	209150	190,191	4605	capture
-Rowa-El	247043	246	4697	capture
 Ruminating Spirit	217008	205	4005	capture
 Sabina Florenta	259890	100	4310	capture
 Salahpt	233173	215	4605	capture
-Sand Fiend	40515	91,93	551	capture
 Sand Mantis Scout	30375	135,136,137,138,139	570	capture
 Sand Nano-Mantis	30375	165,166,167,168,169	570	capture
 Sarita Dinnen	26149	155	655	capture
@@ -1103,7 +1038,6 @@ Seasoned Enforcer	26088	129,132	570	capture
 Seasoned Exterminator	26147	110	570	capture
 Seasoned OT Hired Killer	26133	115	635	capture
 Seasoned OT Huntsman	26092	116	635	capture
-Seasoned OT Marksman	26082	103,104,106,108	635	capture
 Seasoned OT Saboteur	26074	107,108,111,113	635	capture
 Seasoned OT Secretary	26159	115,116	635	capture
 Seasoned OT Techhunter	26147	110,112,117	635	capture
@@ -1120,16 +1054,12 @@ Skilled OT Contract Killer	26076	115,116,117	635	capture
 Skilled OT Sharpshooter	26101	111,112,114,116	635	capture
 Skulking Dryad	209068	150,160	4872	capture
 Slayer Xhur of the Eternal Brood	30375	202	570	capture
-Slinking Spirit	217022	135	4872	capture
-Slotherian	206213	138	4873	capture
 Slotherian Magna	206213	143,144,145,146,149	4873	capture
 Smug's Control Tower	201636	200	551	capture
 Soft Bully	26082	20,21,22	670	capture
 Soft Torpedo	26133	21,23	670	capture
 Sol McCullors	26097	115	655	capture
 Somphos	209075	135,136,137,138,139,140	4872	capture
-Somphos Brunee	209082	132	4872	capture
-Son-Len	208648	135,137,225	4697,4872	capture
 Son-Len, Official of Chaos	208646	230	4697	capture
 Son-Len, Official of Energy	208646	140	4686	capture
 Soul Devourer	246135	200	4686	capture
@@ -1147,7 +1077,6 @@ Stinger	95357	130,131,132,133,134,135,136,137	4873	capture
 Stray dog	209173	160	4872	capture
 Suir-Katan, The Custodian	214121	210	4605	capture
 Sun Tzu	26074	200	550	capture
-Sun-Len	208647	226	4697	capture
 Supa Leet	17655	33	550	capture
 Swamp Flea	17657	27,28,29	550,685	capture
 Swiftwind	208922	10	4310	capture
@@ -1210,9 +1139,7 @@ Watcher Gal Nuir-Jha	214087	200	4605	capture
 Watcher Gil Hume-Wei	214078	140	4872	capture
 Watchful Spirit	217022	250	6013	capture
 Weaver of Malice	209354	15	4310	capture
-Weaver of Shadow	209347	210,212,213,214,215,218,219,220	4605	capture
 Whirling Rocks	214982	190	4872	capture
-White Dryad	209068	135,136,137,138,139,140,141,142,143,144,145,146,147,149,150	4872	capture
 Wicked Shadow	209136	197,200,201,202,205	4605	capture
 Wicked Soul Dredge	209215	155	4872	capture
 Wilburn Brockmeyer	26139	148	655	capture
@@ -1220,7 +1147,6 @@ Wilfred Eberling	26088	80	4532	capture
 Woodwolf	30348	106,107,108,109,110	610	capture
 Yasuhiro Yamashita	215038	200	4533	capture
 Young Scab Hyena	30352	41,42,43,44,45,46,47	685,795	capture
-Yuttos Inferno Geosurvey Dog	209173	193,208	4605	capture
 Yuttos Loafer	22802	84,85,86,87,88	795	capture
 Zodiac	216869	250	4328	capture
 17-II Shovelet	40059	58,59,60	630	capture
@@ -1230,37 +1156,25 @@ Zodiac	216869	250	4328	capture
 34-V Worker	17649	34	630	capture
 Alex Diminov	26088	130	716	capture
 Amateur Bothacker	26101	5	716	capture
-Anun Slasher	38389	94	615	capture
 Anvian Wing Leader	17651	151,152,153,154,155,156	615	capture
 Assault Trooper	249667	250	630	capture
 Babyface	40065	85,97,98	615,625	capture
-Beefy Pixie	38414	50,52,54	630	capture
 Bileswarm Breeder	31907	156,157,158,159,160	620	capture
 Bileswarm Queen	31909	112	625	capture
-Black Death	30356	86,87,88,89	615,625	capture
 Blood-Stopper	32419	157	625	capture
 Bloodsnout the Outcast	30352	17	716	capture
 Body Snatcher	85351	118,119	625	capture
-Brain-Stealer	32419	186,189	620	capture
 Breed-B37 Outlaw	44143	32	630	capture
 Breed-B40 Fugitive	44143	71	630	capture
 Breed-B40 Outlaw	44143	81,82,83,84,85	615	capture
 Breiflabb Drencher	17706	77,80	630	capture
 Breiflabb Soaker	17706	61,64	630	capture
 Brightscale the Angry Lizard	22794	7	716	capture
-Butcher Python	32419	101,102,103,104	615,625	capture
 Colonel Frank Kaehler	152238	200	716	capture
 Corporal Morrisson	26149	275	630	capture
 CragGrind Stonespitter	40075	4	716	capture
-Cyborg 1st Lieutenant	17641	160	625	capture
-Cyborg 2nd Lieutenant	17641	151,153	625	capture
-Cyborg Aggressor	17639	152,154,155,156,167,169,171,173	625	capture
-Cyborg Captain	17641	169	625	capture
-Cyborg Constructor	17641	150,154,155,158,160,163	625	capture
 Cyborg Corporal	17639	102,111	625	capture
-Cyborg Nanobiologist	17643,17647	158,159,163,165,167,168,170,172	625	capture
 Cyborg Recruit	17639	63,66	625	capture
-Cyborg Sergeant	17643	125	625	capture
 Cyborg Techwrecker	17639	175	625	capture
 Daft Bully	26097	2	716	capture
 Daft Clan Techwrecker	26074	4,5	716	capture
@@ -1285,8 +1199,6 @@ Dust Brigade Drone - Omega	209712	300	615	capture
 Dust Brigade Security Drone	209712	280	615	capture
 Enigma Sapling	38383	155,156,157,159	620	capture
 Eye-Q93 Fugitive	17653	30	630	capture
-Eye-Q97 Outlaw	17653	82,85	615,625,630	capture
-Fatestealer	38394	72,73,74	625,630	capture
 Fearspinner	30379	68,74	630	capture
 Fossegrim	30358	127	620	capture
 Fresh Contrabandist	26137	4,5	716	capture
@@ -1299,27 +1211,19 @@ General Vivyan	26082	300	570	capture
 Giant Sylvabane	30377	61,62,63,64,65,66,67	630	capture
 Gouger Scorpiod	17693	135	630	capture
 Greater Greywolf	30348	126,127,128,129,130	620,625	capture
-Greater Grimwolf	30348	146,148,149,150	620,625	capture
-Greater Woodwolf	30348	137	625	capture
 Grevious Wounder	38394	160,163	625	capture
-Greywolf	30348	93,94,95,96,97,98,100,101,102,103,104,105	615,620,625	capture
-Grimwolf	30348	116,117,118,119	615,620,625	capture
-Hardened Bully	26101	76,77	630	capture
 Hardened Nanogun	26097	69	630	capture
 Humongous Baraton	41694	212	570	capture
 Impaler-Class Slayerdroid	22821	195,196	620	capture
 Joo	17655	5	716	capture
 Karly Desal	26090	118	716	capture
-Lambast Mamba	30252	89	615,625	capture
 Lieutenant Echholt	245898	200	716	capture
 Limp Tentaclemutant	17695	2	716	capture
 Major Woon	267170	300	630	capture
 Manteze Champion	41369	113,114,115,116,117,118,119,120	620	capture
-Manteze Legionnaire	41369	105	620	capture
 Masked Eleet	40059	1	615	capture
 Milo Chatter	26092	180	630	capture
 Minimammoth	30360	53,55,57	630	capture
-Night Predator	30356	75,76,78	625,630	capture
 Notum Profundis	26092	238	620	capture
 Obediency Inspector	17697	253	620	capture
 Offal Maggot	40486	103,105,106,107,108	620	capture
@@ -1341,13 +1245,11 @@ Primus Nanoaddict	26092	237,243	620	capture
 Primus Outlaw	26076	243	620	capture
 Primus Scrap Pillager	26082	244	620	capture
 Primus Techwrecker	26088	245	620	capture
-Probe 2000-3	20614	5,7	716	capture
 Quartus Bully	26101	178,184	620	capture
 Quartus Diversionist	26125	176,177,182	620	capture
 Quartus Outlaw	26076	179	620	capture
 Quartus Techwrecker	26088	183	620	capture
 Quietus Parspalum	30377	47,48,49	630	capture
-Red Widow	30379	77,78,80	615,630	capture
 Reprogrammed OT Warbot	273568	17,21,30	716	capture
 RockGnash Lavaspitter	40075	10	716	capture
 Rookie Highwayman	26135	26,28	630	capture
@@ -1356,7 +1258,6 @@ Rookie Nano-Technician	26155	60	630	capture
 Rookie Ruffian	26097	12	716	capture
 Rookie Soldier	26092	60	630	capture
 Sand Demon	40515	113	570	capture
-Sand Incubus	40515	97,99	570	capture
 Savage Panther	30356	61	630	capture
 Scavenger Vulture	30363	102,103,104,105,106,107	620,625	capture
 Sean Powell	40810	200	615	capture
@@ -1371,16 +1272,11 @@ Secundus Nanoaddict	26092	224	620	capture
 Secundus Scrap Pillager	26082	219	620	capture
 Secundus Techwrecker	26088	223	620	capture
 Sergeant Kingdon	26097	275	630	capture
-Shade-Y42 Outlaw	30464	32,34,35	630	capture
-Shimmering Malle	17660	48	630	capture
 Silenced Prisoner	116713	215	625	capture
-Silent Roamer	30356	63	630	capture
 Skilled Botrunner	26101	103	570	capture
 Skilled Contract Killer	26137	106,110	560	capture
 Skilled Virusbuilder	26151	69,79	630	capture
-Soft Lunatic	26088	12,13	716	capture
 Soft OT Techwrecker	26090	39,40	630	capture
-Soft Rascal	26082	13	716	capture
 Soft Sharper	26101	13	716	capture
 Striker Stalker	17708	97	615	capture
 Sylvan Mantis Hive Guardian	30375	138	615	capture
@@ -1436,19 +1332,15 @@ Boulder Blubbag	40075	49,50,51,52	551,670	capture
 Breiflabb Dipper	17706	26,27,28,29		capture
 Breiflabb Swimmer	17706	46,47,49	630	capture
 Corrupted Hiisi Berserker	159966	224,225,226,230,231,232,233,234,238,240	4328	capture
-Emerald Viper	30252	37,38,39	670	capture
 Female Protector	26090	171,174	560	capture
 Fresh OT Bountyhunter	26092	7,8		capture
 Fresh OT Hitman	26137	7,8,9		capture
 Giant Chirop	17699	38,39,40,41		capture
-Lesser Greywolf	30348	66,68,69,70	630	capture
-Lesser Woodwolf	30348	71,74,76,77,78	630	capture
 Nighthowler	30352	12,13,14		capture
 Novice Clan Contract Killer	26082	34,35	795	capture
 Novice OT Assassin	26149	48,49,50,51	670	capture
 Novice OT Lasersniper	26103	53,54,55,57,58	670	capture
 Novice OT Robotbuilder	26090	46,49,50,51	635	capture
-Novice OT Sharpshooter	26092	28,29,31	670	capture
 Novice Sharpshooter	26125	41,42		capture
 Old Nightcrawler	30379	47,48,49,51	551,795	capture
 Omni-Pol Elite Guard	249667	205,206,207,209		capture
@@ -1467,32 +1359,26 @@ Rookie OT Hunter	26139	50,51,53,54		capture
 Rookie OT Mercenary	26097	46,51		capture
 Royal Reet	30365	41,42,43		capture
 Sabretoothed Panther	30356	46,47,48,49,50,52,54	670	capture
-Salt Flea	17657	24,25	685	capture
 Soft Felon	26103	31,33	630	capture
 Strike Mamba	30252	56,57	630	capture
 Sturdy Chirop	17699	12,13,14		capture
 Waste Collector	17714	2,5		capture
 Yuttos Pandemonium Geosurvey Dog	209173	229,230	4328	capture
 Ancient Gargantula	30379	59,60,62,64		capture
-Gargantula	30379	54,56		capture
-Guardian Conductor of Will	201532	40,41	685	capture
 Novice Botrunner	26092	28,30,31	670	capture
 Soft Techrejecter	26139	53,54,55,56,57,58		capture
 Adult Gofle	17691	32,33	600	capture
 Agrama	22794	9,10	647	capture
 Amateur OT Lasersniper	26103	7,9	600,647	capture
-Bio-X39 Escapee	30258	24,25	600,647	capture
 Black Hat	26092	85,86,87,88	600	capture
 Body Swapper	85351	117	600	capture
 Brian Slominski	26092	39	567	capture
 Brightscale the Tormented Agrama	22794	20	600	capture
-Bronto Mama	30346	63	600	capture
 Buzzsaw tech-scavenger	45874	21,22,23,24	647	capture
 Crypto Cracker	26151	80,81,82	600	capture
 Fresh Disavowed Medic	26155	6	647	capture
 Fresh OT Huntsman	26137	5	600	capture
 Fresh OT Manhunter	26143	9	647	capture
-GalacTech Pacifier MK III	40073	170	750	capture
 Junkbot technoscavenger	45873	27,28,29,30,31	647	capture
 Life Swapper	85351	121,123,125,127,128	600	capture
 M.A.G.S.	22821	200	750	capture
@@ -1540,7 +1426,6 @@ Novice Techdabbler	26088	35	647	capture
 Alpha Female	30352	32,33,34,35	551,685	capture
 Alpha Male	30352	33,35,36,37	685	capture
 Cyborg Private	17639	84,85,86	625	capture
-Cyborg Private 1st Class	17639	91,95,99	625	capture
 Novice OT Contract Killer	26135	27,29,30,31	670	capture
 Shrike Reet	30365	35,36,37		capture
 Female Veteran Knight Guard	26121	180,184		capture
@@ -1550,7 +1435,6 @@ Cyborg Biotechnician	17643	70	647	capture
 Cyborg Technician	17647	67	647	capture
 Eye-Q93 Escapee	17653	22,24	647	capture
 Mudpuppy Salamander	30354	14,15	647	capture
-SAM Battery	262331	22	647	capture
 Soft OT Diversionist	26088	16	647	capture
 Tac-V85 Escapee	17695	22,23,24,25	647	capture
 Tac-V85 Runaway	17695	18,19,20,21	647	capture
@@ -1559,17 +1443,13 @@ Female Knight Guard	40816	160	505	capture
 Veteran Male Knight Patroller	26129	172	505	capture
 71-Alpha Ninjadroid	17627	124,126	630	capture
 71-Beta Ninjadroid	17627	140,141	630	capture
-Chaos Minion	38394	87,88,89,90	610	capture
-Eye-Q97 Fugitive	17653	71,74	630	capture
 Hammer Herd Protector	30383	71,72,73,74	551	capture
 Lesser Anun Cleaver	38389	71,72,74	570	capture
 Lesser Anun Shredder	38389	79,82,83	505	capture
-Lesser Grimwolf	30348	81,83,86,87,89	625,630	capture
 Lifebleeder	38394	65,67,68,69	625	capture
 Novice Virusbuilder	26159	20,22	647	capture
 Rookie OT Huntsman	26082	36,40	600	capture
 Seasoned OT Exterminator	26143	95,100,101,102	635	capture
-Vulture Feuder	30363	92,93,94,95	615	capture
 Vulture Quibbler	30363	74,75,76,77,78	505	capture
 Pixie	38414	40,42,43	670	capture
 Prickler Scorpiod	17693	26,27,28,29,30	551	capture
@@ -1578,12 +1458,7 @@ Stone Blubbag	40075	9,10,11,12,13,14,15	551,685	capture
 Bio-X39 Fugitive	30258	26,28,29	647	capture
 Bio-X39 Outlaw	30258	32,34	647	capture
 Bio-X39 Public Enemy	30258	37,38,39		capture
-Claw-C22 Escapee	38387	22,23	647	capture
-Claw-C22 Outlaw	38387	31,32,33,34	630	capture
-Claw-C22 Public Enemy	38387	36,37,38,40	630	capture
 Eye-Q93 Outlaw	17653	31,32	630	capture
-Tac-V85 Outlaw	17695	31,32,33,34	630	capture
-Tac-V85 Public Enemy	17695	36,37	630	capture
 1st Class Defense Private	26097	200,201,203,205,207,209,210,217,219,223,225,227,228,230,231	505	capture
 1st Class Guard Private	26097	200,205,207,209,211,212,213,214,229,231	505	capture
 1st Class Scout Private	26137	200,203,208,211,213,216,217,218,220,221,225,231	505	capture
@@ -1611,7 +1486,6 @@ Sergeant Janet	26125	220	505	capture
 Sergeant Magenta	26092	220	505	capture
 Sergeant Rocky	26090	220	505	capture
 Supply Master Eel	26135	300	505	capture
-A-500 Elite	17697	38,40	505	capture
 A-500 Soldier	17697	36	505	capture
 Engineer Moses	26088	250	505	capture
 General Hardbuckle	26092	250	505	capture
@@ -1631,8 +1505,6 @@ Novice Clan Agent	26133	48	551	capture
 Sweet Dunethorn	30377	66,71	505	capture
 VolcanoCrunch Mountainslinger	40075	42	551	capture
 Claw-C22 Runaway	38387	18	551	capture
-Eye-Q93 Public Enemy	17653	38	551	capture
-Claw-C22 Fugitive	38387	27,30	551	capture
 Control Tower - Omni	201635,201636	14,21,80,247	570,635,687	capture
 Female Watcher	26090	99,100,120,122,129		capture
 Large Chirop	17699	24,25,26,27		capture
@@ -1647,7 +1519,6 @@ Tickler Scorpiod	17693	20,22	647	capture
 Tingler Scorpiod	17693	22,23	647	capture
 Young Minibull	30360	21,22,23		capture
 Asphalt Adder	30252	11,12,14,15	685,716	capture
-Basic Quality Armorer	26097	45,180		capture
 Basic Quality Weaponsdealer	26092	27,45,180,185		capture
 Discontinued Bio-X39	30258	11,12,13		capture
 Discontinued Claw-C22	38387	11,12,13	716	capture
@@ -1657,7 +1528,6 @@ Failed Bio-X39	30258	5,6,7		capture
 Failed Shade-Y42	30464	5,6,7		capture
 Failed Tac-V85	17695	5,6,7		capture
 Female Senior Watcher	26082	123,126	551	capture
-ICC Peacekeeper	26082,26090,26139	92,93,97,99,100,101,250	565,630,647,655,695,800,6553,478032,1044525	capture
 Igruana	22794	5,6		capture
 Notum Viper	30252	28,29,30,31,32,33,34,35	670	capture
 Pareet	30365	11,12,13	550,716	capture
@@ -1684,12 +1554,10 @@ Gianna Molla	254445	160	790	capture
 Nihana Fincher	26137	192	790	capture
 Rust Viper	30252	26	790	capture
 Sam Cadena	26092	125	550	capture
-Tac-V85 Outcast	17695	14	790	capture
 Tattoo Artist	26092	89	790	capture
 William Robert	265985	300	790	capture
 Seasoned OT Mercenary	26103	128	735	capture
 17-I Scooplet	40059	50,51,52,53		capture
-34-IV Janitor	17649	15,17		capture
 A-2000 Soldier	17697	51,52,53,54,55,56,57		capture
 Alien Larvae	253588	210,250		capture
 Ancient Nightcrawler	30379	50,51,52,53,54,55		capture
@@ -1699,32 +1567,22 @@ Bloodcreeper	30379	24,25,26,27,28,29,30,31		capture
 Boneheaded Bloodcreeper	30379	38,39,40,41,42,43		capture
 Breed-B37 Public Enemy	44143	36,38,40		capture
 Bronto Chef	26139	188,194		capture
-Bronto Drover Apprentice	26097	98,101		capture
 Brontocatcher	17714	30,31		capture
 Claw-C27 Fugitive	38387	71,72,73,75		capture
 Claw-C27 Outlaw	38387	81,82,83,84,85	635	capture
 Concrete Adder	30252	16,18,19		capture
 Container Supplier	26082	45,180,190,194,200		capture
-Control Tower - Clan	201635,201636	14,15,17,22,24,36,39,47,48,50,66,110,147,169,223,228	551,570,635,685,687,795	capture
 Coral Snake	30252	5,6,7,8,9		capture
 Cyborg Colonel	17645	181,184,185	570	capture
-Cyborg Master Sergeant	17643	139,140,141,142,143	570	capture
 Cyborg Sergeant 1st Class	17643	133,134,135,136,137,138	570	capture
 Cyborg Sergeant Major	17643	145,146,147,148,149,150	570	capture
 Daft Clan Diversionist	26135	2,3		capture
 Daft Criminal	26139	2,3	716	capture
 Daft Nanoaddict	26159	2,3	716	capture
-Dark Prowler	30356	71,72,73	610	capture
 Desert Cenobite	31762	145,147	570	capture
-Energy-Sucker	32419	145,146,148		capture
 Enmity Personification	96195	155,173,179		capture
 Epidemic Rollerrat	17687	16,17,18,19,20		capture
 Eyemutant Ruffian	17653	3,4		capture
-Fearplanter	38394	75,76,81,82,83,84,85,86,89,90,99		capture
-Female Corporal	26090	92,110,111,112,113,125		capture
-Female Guard	26090	90,91,92,96,105,107		capture
-Female Sergeant	26149	73,130,131,132,136		capture
-Food Provider	26090	10,185,190,192,194,196,197		capture
 Frail Pixie	38414	28,29,30,31,32	670	capture
 Fresh Agent	26123	7,9		capture
 Fresh Bandit	26076	4,5	716	capture
@@ -1734,22 +1592,14 @@ Furniture Merchant	26137	104,148,187		capture
 Gail Somani	26097	6,9		capture
 Galway County Ranger	26074	90,125,154,168,173		capture
 Grain Blubbag	40075	2,3,4,5		capture
-Gravebeau	30377	109,110,111,114,115		capture
 Greater Anun Shredder	38389	166,167,168,169,170	570	capture
 Grecko	22794	2,3,4		capture
-Guardian Conductor of Corruption	201638	44,57,102,111,244		capture
 Guardian Conductor of Learning	201532	93,115,269		capture
 Guardian Conductor of Life	201633	30,37,45,92,101,114,120,145,150,248		capture
 Guardian Conductor of Ransacking	201637	99,101,103,145,150,246,251		capture
-Guardian Conductor of Transfer	201638	40,46,77,91,102,113,118,147,148,249,266		capture
-Hammer Broodling	30383	26,28,29		capture
 Kea Reet	30365	23,24,25		capture
 Killer Mechdog	17720	52,53,54		capture
-Lesser Anun Tearer	38389	60,63,64,67,68,69,70,71,72,73,75,76,79,80	551	capture
 Male Captain	26151	163,166,167,169,170,171,174		capture
-Male Corporal	26092	101,114,116,123	635,670	capture
-Male Guard	26139	93,94,95,96,98,99,101,107,108,109		capture
-Male Lieutenant	26088	45,50,60,150,151,152,153,154,155,158,159,161,162		capture
 Male Omni-Pol Supreme	26092	199,200,250		capture
 Male Prison Guard	26097	173,174,175,179,181,186,194,196,198,200		capture
 Male Sergeant	26097	71,130,134,142,148		capture
@@ -1764,11 +1614,9 @@ OT Basic Quality Weaponsdealer	26090	120,150		capture
 OT Bronto Chef	26090	176,184,189,200		capture
 OT Computer Merchant	26135	147,187,188		capture
 Patrol mechdog	17720	33,34,35,36		capture
-Primordial Chirop	40061	131,133		capture
 Probe 3000-1	20614	15,16		capture
 Probe 5000-1	20614	35,36,38		capture
 Reet Warbler	30365	3,4,5		capture
-Rejected Shade-Y42	30464	8,9		capture
 Rookie Clan Soldier	26097	48,50		capture
 Rookie OT Spy	26101	46,48,49,50,51		capture
 Sand Mantis Drone	30375	94,95,96,97,98	570	capture
@@ -1783,15 +1631,11 @@ Seasoned Nano-Technician	26147	129,131	570	capture
 Seasoned OT Agent	26137	126,127		capture
 Shade-Y42 Fugitive	30464	26,27,28,29,30		capture
 Shade-Y44 Fugitive	30464	71,72,74,75		capture
-Shade-Y44 Outlaw	30464	81,83,84,85		capture
 Shirl Daken	26149	27,77		capture
 Simple Missile Turret	201533	10,50,97,103		capture
 Slack Tentaclemutant	17695	3,4		capture
 Slayer Python	32419	116,117,118,119,120		capture
 Slitter Scorpiod	17693	41,42,43,44,45		capture
-Soft Scrap Pillager	26137	24,25		capture
-Solar Turret	201533	62,90,92,150		capture
-Soul Snatcher	85351	136,142	610	capture
 Soulstepper	38394	155,156,157,158,159	610	capture
 Stout Chirop	17699	9,10,11		capture
 Swift Silvertail	208922	5,6,7,8,9,10,12,19		capture
@@ -1804,3 +1648,591 @@ Waste collector	17714	2,4,5		capture
 Young Malle	17660	3,4,5		capture
 Young Minimammoth	30360	38,39,40,41		capture
 Young Nightcrawler	30379	41,42,43,44,45		capture
+Male Lieutenant	26088	45,50,60,150,151,152,153,154,155,158,159,160,161,162		capture
+Bronto Mama	30346	62,63	600	capture
+Creepos	209173	130,131,132,133,134,136,137,139,140	4872	capture
+Genaro Grebel	26088,26139	2,82		capture
+Hai-Tempterus	209182	1,5,7,8,9,10,190,191,192,193,194,195	4310,4605	capture
+Hoathlan	209203	61,62,64,65,190,191,192,193,194,195,196,197,198,199,200	4605	capture
+Jamison Clasen	26088,26097	6,61,98		capture
+Len-Dasa	214072	64,67,69,70,71,134,136,138	4872	capture
+Malah-Ana	209229	15,16,17,64,65,66,68,69,70	4310	capture
+Or-Mada	214067,236640	63,130	4872	capture
+Rippled Eremite	209158	72,131,132,133,135	4872	capture
+Slotherian	206213	130,138	4873	capture
+Somphos Brunee	209082	68,132	4872	capture
+Son-Len	208648	69,71,135,137,225	4697,4872	capture
+Apathic Spirit	217019	106,108,109,110,111	4881	capture
+Asatix	209196	130	4881	capture
+Benacen	209196	130	4881	capture
+Blah Spirit	217019	130	4881	capture
+Brisk Hoathlan	209203	64,65,66,67,68,69,70	4543	capture
+Brutish Dryad	209082	75	4542	capture
+Caal	209196	130	4881	capture
+Cagey Hoathlan	209203	71	4543	capture
+Calan-El	246043	62,65	4543	capture
+Coah	209196	130	4881	capture
+Comatosed Soul	217007	80	4543	capture
+Coral Rafter	212846	53,56,57,59,60,64	4542,4543	capture
+Cordial Soul Dredge	209215	130	4881	capture
+Craz-Cur	208635	79	4542	capture
+Craz-Or	208640	72,75,78	4542	capture
+Crystal Rafter	212846	70,73,74,77	4542	capture
+Cur-Dosa	236640	65	4542	capture
+Dach-Len	208647	72	4542	capture
+Deceitful Weaver	209361	1	4543	capture
+Deshawn Mandonado	26088	86	4532	capture
+Devoted Enel Thar-Ilad	214072	70	4542	capture
+Devoted Enel Thar-Jha	214072	70	4542	capture
+Dismal Soul Dredge	209215	130	4881	capture
+Diviner Enel Wei-Nuir	214072	70	4542	capture
+Dolored Spirit	217019	130	4881	capture
+Drowsy Arcorash	208904	63,64,66	4542	capture
+Ecclesiast Enel Gil	214078	85	4542	capture
+El-Moda	214083	64,66,68,69,70	4542,4543	capture
+Elvera Demesa	26082	77	4532	capture
+Elysian Spirit Hunter	209215	75,76,77,79,80	4543	capture
+Ergo, Scheol Guardian of Shadow	236598	220	4881	capture
+Esoteric Hiathlin	209196	110,111,112,113,114,115,116,117,118,119,120	4881	capture
+Etheral Silvertail	208929	62,63,64,65,66,67,68,69,71	4542,4543	capture
+Euphoric Spirit	217019	130	4881	capture
+Fecund Eremite	209158	68,72,73	4542	capture
+Ferne Baytos	26082	72	4532	capture
+Festering Imp	40515	130	4881	capture
+Flux Rafter	212186	61,62,64,67,69,70,71,72,73,74,75	4542	capture
+Garboil Chi Shere	208635	70	4680	capture
+Gelid Eremite	209158	60	4543	capture
+Gloomy Spirit	217019	130	4881	capture
+Guard - Elmo Fitz	26135	200	4543	capture
+Harrowing Soul Dredge	209215	120	4881	capture
+Heckler of Stones	214982	165,166,167,168,169,171,172,173,175	4543	capture
+Hiathlin Lookout	209203	95	4543	capture
+Immortal Omega Eric Miller	26092	135	4683	capture
+Ironwood Girder	212842	110,111,112,113,114,115,116,117,118,119,120	4881	capture
+Island Horror	214973	170	4881	capture
+Jaclyn Gruesbeck	26082	85	4532	capture
+Jejune Soul Dredge	209215	130	4881	capture
+Jovial Spirit	217019	130	4881	capture
+Kolaana-Ana	209215	68,70,73,74	4543	capture
+Kolaana-Behn	209215	72	4543	capture
+Lili Ratti	26082	63	4532	capture
+Limber Dryad	209082	75	4542	capture
+Listless Spirit	217019	130	4881	capture
+Lost Soul	217022	80	4543	capture
+Lucent Silvertail	208929	52	4543	capture
+Majestic Silvertail	208929	70	4542	capture
+Malah	209229	53,57,58,64,65	4543	capture
+Master Remin	215050	200	4532	capture
+Mephitic Minx	28513	130	4881	capture
+Mirthful Spirit	217019	130	4881	capture
+Mohamed Reineman	26088	68,82	4532	capture
+Moss Covered Altar	265391	140	4881	capture
+Noxious Minx	28513	130	4881	capture
+One Who Greets Wanderers	22802	175	4877	capture
+One Who Points The Way	22802	175	4872	capture
+Oppressing Soul Dredge	209215	120	4881	capture
+Pained Spirit	217019	110,111,112,114,115	4881	capture
+Passive Aggressive Spirit	260844	120	4881	capture
+Plague Demon	40515	110,111,112,113,114,115	4881	capture
+Plagued Spirit	217019	130	4881	capture
+Pleasant Soul Dredge	209215	130	4881	capture
+Poros	214973	220	4881	capture
+Prosy Soul Dredge	209215	130	4881	capture
+Radiant Spirit	217019	110,111,112,113,114,115	4881	capture
+Rancid Imp	40515	130	4881	capture
+Rigid Girder	212842	130	4881	capture
+Robust Girder	212842	130	4881	capture
+Rugged Girder	212842	130	4881	capture
+Scheolian Spirit Hunter	209215	105,106,107,108,109,110,111,112,113,114,115	4881	capture
+Shadowleet	226880	1	4543	capture
+Shiver Spider	209354	80,81,83,84	4543	capture
+Shunpike Dryad	209082	67,68,69,70	4542	capture
+Sipius Enel Mara-Ilad	214072	70	4542	capture
+Sisterhood Malah	209252	135	4881	capture
+Snaamehiel	209196	130	4881	capture
+Solid Girder	212842	130	4881	capture
+Son-Len, Official of Might	208646	95	4680	capture
+Splintered Girder	212842	75	4542	capture
+The One Who Runs Back	22802	40	4881	capture
+Thieving Spirit	260844	110	4881	capture
+Tormented Spirit	217019	130	4881	capture
+Tortured Spirit	217019	130	4881	capture
+Tower Keeper Tagnat	208912	210	4872	capture
+Vanward Four	22802	150	4881	capture
+Visionist Dom-Eckel Shere	208640	70	4680	capture
+Wandering Soul	217022	75	4543	capture
+Watcher Enel Fala-Path	214067	70	4542	capture
+Watcher Enel Gil-Wei	214067	70	4542	capture
+Watcher Enel Mara-Cama	214067	70	4542	capture
+Weaver of Decay	209354	100,101,102,103,104,105,109	4542,4543	capture
+Yuttos Elysium Geosurvey Dog	209173	53,54,55,60	4543	capture
+Calun-Cur	208636	115,190,236	4605,4697	capture
+Cama-El	246042	73,125,192	4605,4630	capture
+Craig-Or	208640	130,132,220	4697,4872	capture
+Cron-Or	208641	70,71,72,73,133	4542,4543	capture
+Cur-Baat	214078	109,110,111,112,113,114,115,116,117,118,135,190	4605,4872	capture
+Cur-Man	214078	130,140,142,190	4605,4872	capture
+El-Korat	214083,236640	98,99,100,102,106,108,192	4605	capture
+Or-Moda	214067	65,66,67,69,100,101,102,103,104,105,106,107,108,109	4542,4543	capture
+Acolyte Malah	209245	120	4880	capture
+Aggressive Beit	17691	92,95,96,99,100,102,109,110	4880	capture
+Beefy Spider	209354	130	4881	capture
+Beit	17691	90,91,92,93,94,95,96,99,100,101,102,103,104,105,106,107,108,109,110	4880	capture
+Boulder Rafter	212842	118,126	4880	capture
+Canine Mongrel	40071	140	4881	capture
+Crusty Eremite	209143	130	4880	capture
+Devoted Ocra Cama-Jha	214078	127	4623	capture
+Devoted Ocra Shan-Mara	214078	126	4623	capture
+Dirty Girder	212186	130	4880	capture
+Diviner Ocra Bela-Ilad	214072	122	4623	capture
+Dr.Hestyia - Archaeologist	26076	200	4880	capture
+Ecclesiast Ocra Lux	214083	130	4623	capture
+Girder Runt	212842	140	4881	capture
+Gross Spider	209354	130	4881	capture
+Heavy Spider	209354	130	4881	capture
+Highlands Spider	209354	111,113,115,121,126,128	4880	capture
+Keppur	17691	128	4880	capture
+Kinetic Aggressor	214973	120	4880	capture
+Limping Beit	17691	90,93,94,101,103,109,110	4880	capture
+Mossy Girder	212186	90,91,92,94,95,96,97,98,99,101,103,104,105,106,108,109,110	4880	capture
+Mutant Granite Spider	209354	130	4881	capture
+Nen-Or	208642	110	4880	capture
+Obese Spider	209354	130	4881	capture
+One Who Fears Corruption	22802	150	4881	capture
+Or-Moda Taka	214067	130	4880	capture
+Or-Moda Torka	214067	130	4880	capture
+Piping Spirit	217022	100,101,102,103,104,105,106,107,108,109,110,111,112	4623	capture
+Quaggy Girder	212186	130	4880	capture
+Scouting Panorama	22802	150	4880	capture
+Shadowy Bravado	209136	120	4881	capture
+Shadowy Illusion	209136	120	4881	capture
+Sipius Ocra Gil-Fala	214072	123	4623	capture
+Toxic Shadow	209136	130	4881	capture
+Twisted Shadow	209136	120	4881	capture
+Undead Engineer	217019	150	4623	capture
+Valirash	208904	120,121,122,124,125,126,129	4880	capture
+Venerable Ecclesiast Ocra Lum	214083	130	4623	capture
+Vinstur	17691	122	4880	capture
+Watcher Ocra Enel-Cama	214072	125	4623	capture
+Watcher Ocra Path-Jha	214072	125	4623	capture
+Watcher Ocra Shan-Ruth	214072	122	4623	capture
+Arcorash	208904	100,101,102,103,116,117,118,119,120	4880	capture
+Chimeran Canine	209173	111,113,115,116,117,119,120	4881	capture
+Crippler of Life	209340	137,138,139,140,141,142,144,160	4872	capture
+Devourer of Life	209409	100,104,105,130,131,132,133,134,135,136,137,138,139,140,141,142,143	4542,4543	capture
+Gluarash	208904	100,101,102,103,104,105,106,107,108,109,110,111	4880	capture
+Granite Spider	209354	100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,119,120	4880,4881	capture
+Heckler of Earth	214982	170,171,172,175,200	4543	capture
+Heckler of Elements	214982	173,200,210	4872	capture
+Heckler of Metals	214982	167,200	4543	capture
+Kolaana	209215	58,59,60,62,63,64,100,101,102,103	4543	capture
+Or-Mada of Gear & Ammo	214067	105,135,200	4605,4872	capture
+Rock Rafter	212842	100,101,102,103,105,107,108,109,110	4880	capture
+Salt Flea	17657	23,24,25	685	capture
+Soft Scrap Pillager	26137	23,24,25		capture
+Voracious Horror	214973	165,200	4543	capture
+Vulturine Shadow	209136	100,101,102,103,104,106,107,108,109,110	4880	capture
+Bending Eremite	209143	130	4880	capture
+Canyon Rafter	212842	107,108,109,110	4880	capture
+Canyon Spider	209354	110,115,116,118,121,124	4880	capture
+Coiling Eremite	209158	130	4880	capture
+Coma-Eltah	208565	130	4880	capture
+Corroded Minx	28513	130	4880	capture
+Corrupted Shadowleet	226880	123,125,126,128,129,131,135,137,138	4880	capture
+Crinkling Eremite	209158	130	4880	capture
+Crippler of Passion	209340	130,131,132,133,134,135,136,137,138,139,140,141,142,143	4880	capture
+Croaker of Dawn	209319	120,121,123,125,126,127,128,129,130,132,133,134,135,136,137,138,140	4880	capture
+Croaker of Light	209326	130,131,132,133,134,135,136,137,138,139,140,142	4880	capture
+Croaker of Night	209319	100,101,103,104,105,106,107,108,109,110,137,138,139,140,141,143,144,145	4880	capture
+Harijay Durjand	208912	130	4880	capture
+Karl Berth	263581	200	4880	capture
+Kheferu	209319	120	4880	capture
+Kolaana-Kan	209222	112,114,119	4880	capture
+Laila Saleem	26090	200	4880	capture
+Madanda Vishudr	213108	130	4880	capture
+Miya Okuma	165179	118	4880	capture
+Moor Spider	209354	113,122,125,126,128	4880	capture
+Nabur	209319	120	4880	capture
+Nebamun	209319	120	4880	capture
+One Who Will Always Listen	22802	150	4880	capture
+One Whose Words Are Jumbled	22802	150	4880	capture
+Or-Igo	236640	90	4880	capture
+Or-Mada of the Furious Fists	214067	105	4880	capture
+Sa-en-ankh	209319	120	4880	capture
+Saunik Ray	208912	130	4880	capture
+Shawn Ramsey	263052	112	4880	capture
+Shell Eremite	209143	120	4880	capture
+Swirling Eremite	209158	130	4880	capture
+Technologist Frank Jobin	263581	200	4880	capture
+Thapt	209319	120	4880	capture
+Twirling Eremite	209158	130	4880	capture
+Twisted Horror	214978	200	4880	capture
+Webensenu	209319	120	4880	capture
+Afflicted Eremite	209143	195,197,198,199,200,201,202,203,205	4605	capture
+Antediluvian Spinetooth	233173	195,198,199,200,201,203	4605	capture
+Ashen Viper	30252	197,198,202,204	4605	capture
+Baran-Kuir	208725	147,195	4872	capture
+Blazing Spirit	217022	195,196,197,198,199,200,201,202,203,204,205	4005	capture
+Cur-Beat	214078	120,140,141,143,190	4872	capture
+El-Feret	214083	145,146,147,192	4872	capture
+El-Karat	214083	72,115,116,117,118,119,120,121,122,123,124,125,192	4542	capture
+Enkindled Spirit	217022	206,212	4005	capture
+Gargantula	30379	54,56,57		capture
+Infernal Spirit Hunter	209215	195,196,197,198,199,200,202,203,204,205	4605	capture
+Kuir-Mare	214087	147,149,195	4872	capture
+Malah-Dren	209229,209252	80,196,197	4543	capture
+Marsh Lizard	17710	195,196,197,198,199,201,202,203,204,205	4605	capture
+Mortiig Predator	209395	210,211,212,213,214,215,217,218,219,220	4605	capture
+Prime Devourer of Light	223561	212,217,219	4605	capture
+Rawa-El	247042	192,244	4697	capture
+Soft Rascal	26082	13,15	716	capture
+Tempterus	209189	1,190,191,192,193,194,195	4542	capture
+Weaver of Shadow	209347	210,211,212,213,214,215,216,218,219,220	4605	capture
+Yuttos Inferno Geosurvey Dog	209173	190,193,208	4605	capture
+Acolyte Gal Bela	214067	200	4005	capture
+Anansi Devotee	209347	210	4005	capture
+Anansi Disciple	209347	200	4005	capture
+Anansi Dreamkeeper	208842	205	4005	capture
+Anansi Gopher	209347	200	4005	capture
+Anansi Orator	209347	210	4005	capture
+Anansi Protector	209347	210	4005	capture
+Anansi Scribe	208842	210	4005	capture
+Anansi Speaker	209347	210	4005	capture
+Anansi Zealot	209347	200	4005	capture
+Asase's Child	208842	230,231,233	4005	capture
+Asase's Drudge	214479	247	4005	capture
+Asase's Guardian	209347	220,221,222,223,224,225	4005	capture
+Bigot Inmodeah	216869	250	4005	capture
+Bigot Nzaemihiel	216869	250	4005	capture
+Bold Eremite	226823	210	4005	capture
+Brimstone Demon	209441	192,195,196,197,198,200,201,206,209	4005	capture
+Celeth-Kuir, The Custodian	208767	205	4005	capture
+Chimera Aberrant	209180	205	4005	capture
+Chimera Crawler	209180	190,191,192,193,194,196,197,198,199,200	4005	capture
+Chimera Crusher	209180	200	4005	capture
+Coal Lizard	17710	190,192,195,198,201,204,207	4005	capture
+Conflicted Spirit	217019	205	4005	capture
+Contemplating Spirit	217008	200	4005	capture
+Cur-Men	214078	190,192	4005	capture
+Demon of Shadow	209441	210,212,213,215,216,218,220	4005	capture
+Desolate Malah	209252	210	4005	capture
+Devoted Gal Kald-Zean	214119	200	4005	capture
+Devoted Spirit Hunter	209215	215	4005	capture
+Diviner Gal Yeol-Path	214087	200	4005	capture
+Ember Chimera	209180	193,194,197,198,200,202,203,204	4005	capture
+Embodiment of Sorrow	209252	215	4005	capture
+Erath-Suir, The Custodian	208877	210	4005	capture
+Ergo, Penumbra Guardian of Shadows	236599	220	4321	capture
+Feral Vortexoid	209458	210,217,219	4005	capture
+Feral Vortexoid Mindbreaker	209458	215	4005	capture
+Feral Vortexoid Soother	209458	210	4005	capture
+Feral Vortexoid Striker	209458	210	4005	capture
+Fiery Chimera	209180	190,191,193,194,195,196,198,200	4005	capture
+Fire Flea	17657	100	4005	capture
+Follower Eckel-Jorr Mord	208863	200	4005	capture
+Fortuitous Dom-Chi Mord	208746	200	4005	capture
+Grieving Malah	209252	210	4005	capture
+Guardian of Dissent	214973	190,193,195,196,197,198,200,210	4005	capture
+Hypnagogic Pi-Pi Mord	208746	200	4005	capture
+Meditating Spirit	217008	205	4005	capture
+Myrkon-Suir	208842	198,199	4005	capture
+Nyame's Abettor	208842	248	4005	capture
+One Who Asks The Unasked	22802	200	4005	capture
+One Who Learns The Past	22802	200	4005	capture
+One Who Talks With The Past	22802	200	4005	capture
+One Whose Words Happen to Rhyme	22802	200	4005	capture
+Pursued Spirit	217022	215	4005	capture
+Scalding Weaver	209347	192,193,197,198,203,209	4005	capture
+Shy Eremite	226823	210	4005	capture
+Sipius Gal Kald-Ruth	214087	200	4005	capture
+Smoky Salamander	30354	191,193,195,196,197,198,200,201,203,205,206,207,210	4005	capture
+Smoldering Shadow	209136	190,192,194,200,204,205,207,208,211,212,216,217,219	4005	capture
+Soft Nanogun	26147	12,14	647	capture
+Somphos Argeele	209090	210	4005	capture
+Somphos Argef	209090	210	4005	capture
+Somphos Logee	209090	195,196,197,198,199,200	4005	capture
+Somphos Sorlivet	209090	215	4005	capture
+Spirit of Disruption	260844	205	4005	capture
+Suir-Afat, The Custodian	214119	215	4005	capture
+Suir-Dara	214121	200	4005	capture
+Suir-Dura	214123	198,199	4005	capture
+Suir-Shelet, The Custodian	214121	210	4005	capture
+The One Who Sees Dead People	22802	200	4005	capture
+Unrepentant Spirit	260844	200	4005	capture
+Visionist Dom-Hes Mord	208746	200	4005	capture
+Watcher Gal Gil-Mara	214087	200	4005	capture
+Weakened Chimera	209180	200	4005	capture
+34-IV janitor	17649	14,15,17		capture
+34-IV Janitor	17649	14,15,17		capture
+A-500 Elite	17697	38,39,40	505	capture
+Aile-Len	208650	160,161,162,163,232	4697	capture
+Amateur Lasersniper	26097	8,9,10	716	capture
+Amateur Sharpshooter	26101	4,5		capture
+Anun Slasher	38389	94,97	615	capture
+Auram-Cur	208637	138,163,190	4872	capture
+Bartender	26137	16,106,180,189,192,193,195,196,198,200		capture
+Basic Quality Armorer	26097	45,180,200		capture
+Beefy Pixie	38414	50,51,52,53,54	630	capture
+Bio-X39 Escapee	30258	22,24,25	600,647	capture
+Bio-X44 Outlaw	30258	81,82,83,84,85	635	capture
+Black Death	30356	85,86,87,88,89,90	615,625	capture
+Brain-Stealer	32419	186,187,188,189,190	620	capture
+Bronto Drover Apprentice	26097	98,101,110		capture
+Butcher Python	32419	101,102,103,104,105	615,625	capture
+Calan-Cur	246185	61,120,136,163,190	4630,4872	capture
+Carmelita Lene	26090	1,8		capture
+Cascading Spirit	217008,217022	10,135,165,195	4310,4605,4872	capture
+Chaos Minion	38394	86,87,88,89,90	610	capture
+Cierra Thompon	26149,26155	3,6,43	655,740	capture
+Claw-C22 Escapee	38387	22,23,24	647	capture
+Claw-C22 Fugitive	38387	26,27,28,29,30	551	capture
+Claw-C22 Outlaw	38387	31,32,33,34,35	630	capture
+Claw-C22 Public Enemy	38387	36,37,38,39,40	630	capture
+Control Tower - Clan	201635,201636	14,15,17,22,24,36,38,39,47,48,50,58,66,110,116,147,169,223,228	551,570,635,685,687,795	capture
+Control Tower - Neutral	201635	10,40	670	capture
+Craig-Or of Flaming Barrels	208640	65,135,166,235	4686,4697	capture
+Craig-Or of Gear & Ammo	208640	63,65,135,170,200,235	4686,4697	capture
+Craig-Or of Preservation	208640	63,65,135,170,200,235	4686,4697	capture
+Craig-Or of Protection	208640	65,135,164,235	4686,4697	capture
+Craig-Or of the Furious Fists	208640	65,135,168,200,235	4686,4697	capture
+Cyborg 1st Lieutenant	17641	157,160,162	625	capture
+Cyborg 2nd Lieutenant	17641	151,153,156	625	capture
+Cyborg Aggressor	17639	152,154,155,156,164,167,169,171,173,174,175	625	capture
+Cyborg Captain	17641	164,169	625	capture
+Cyborg Constructor	17641	150,154,155,157,158,160,162,163,164,171,173	625	capture
+Cyborg Master Sergeant	17643	139,140,141,142,143,144	570	capture
+Cyborg Nanobiologist	17643,17647	153,154,155,158,159,163,165,167,168,170,172	625	capture
+Cyborg Private 1st Class	17639	91,92,95,99	625	capture
+Cyborg Sergeant	17643	121,123,125	625	capture
+Cyborg Staff Sergeant	17643	127,128,129,130,131	570	capture
+Dark Prowler	30356	69,71,72,73,74	610	capture
+Emerald Viper	30252	36,37,38,39	670	capture
+Energy-Sucker	32419	145,146,147,148		capture
+Ercorash	208912	110,111,113,117,119,120,160,164,165	4881	capture
+Eye-Q93 Public Enemy	17653	38,39	551	capture
+Eye-Q97 Fugitive	17653	71,72,74	630	capture
+Eye-Q97 Outlaw	17653	81,82,83,84,85	615,625,630	capture
+Fatestealer	38394	70,72,73,74	625,630	capture
+Fearplanter	38394	75,76,78,81,82,83,84,85,86,89,90,99		capture
+Female Corporal	26090	92,110,111,112,113,115,121,124,125		capture
+Female Guard	26090	90,91,92,95,96,97,99,102,103,105,107		capture
+Female Sergeant	26149	73,130,131,132,136,139		capture
+Food Provider	26090	10,185,188,190,192,194,196,197		capture
+Forgotten Beast	217019	165,195	4605,4630	capture
+Frozen Rafter	212846	139,165,166,167,168,169,170	4872	capture
+GalacTech Pacifier MK III	40073	169,170	750	capture
+Gravebeau	30377	109,110,111,112,113,114,115		capture
+Greater Grimwolf	30348	146,147,148,149,150	620,625	capture
+Greater Woodwolf	30348	136,137,139,140,141,142,143,144,145	625	capture
+Greywolf	30348	91,92,93,94,95,96,97,98,99,100,101,102,103,104,105	615,620,625	capture
+Grimwolf	30348	116,117,118,119,120	615,620,625	capture
+Guardian Conductor of Corruption	201638	44,54,57,102,111,244		capture
+Guardian Conductor of Transfer	201638	40,42,46,57,60,77,91,102,113,118,147,148,249,266		capture
+Guardian Conductor of Will	201532	40,41,55,60	685	capture
+Guardian of Discord	214973	190,191,199,200,234	4605	capture
+Hammer Broodling	30383	26,27,28,29		capture
+Hardened Bully	26101	72,76,77	630	capture
+Heckler of Harmony	214982	191,193,196,197,198,200,210,220,230	4605,4872	capture
+ICC Peacekeeper	26082,26090,26139	90,91,92,93,94,96,97,98,99,100,101,103,106,107,250	565,630,647,655,695,800,6553,478032,1044525	capture
+Icy Predator	209050	140,141,143,144,160,161,162,163,164,165	4872	capture
+Janae Seaman	26090,26149	6,8,23		capture
+Lambast Mamba	30252	86,87,88,89,90	615,625	capture
+Lesser Anun Tearer	38389	60,63,64,66,67,68,69,70,71,72,73,75,76,77,79,80	551	capture
+Lesser Greywolf	30348	66,67,68,69,70	630	capture
+Lesser Grimwolf	30348	81,83,84,85,86,87,88,89,90	625,630	capture
+Lesser Woodwolf	30348	71,72,73,74,75,76,77,78	630	capture
+Magnanimous Spirit	217008,217019	135,165,195	4605,4872	capture
+Male Corporal	26092	101,114,116,118,123,124	635,670	capture
+Male Elite Guard	26097	114,117,175,177,179,183,185,191,192,193	610,670	capture
+Male Guard	26139	90,92,93,94,95,96,97,98,99,100,101,102,105,106,107,108,109		capture
+Manteze Legionnaire	41369	99,100,102,103,104,105,106	620	capture
+Massive Cannon Turret	201634	47,60,148,250	570,635,685	capture
+Night Predator	30356	75,76,77,78,83	625,630	capture
+Novice OT Sharpshooter	26092	28,29,30,31	670	capture
+Primordial Chirop	40061	130,131,132,133,134,135		capture
+Probe 2000-3	20614	5,6,7	716	capture
+Red Widow	30379	76,77,78,80	615,630	capture
+Rejected Eye-Q93	17653	8,9,10		capture
+Rejected Shade-Y42	30464	8,9,10		capture
+Rejected Tac-V85	17695	8,10		capture
+Rookie OT Techhunter	26076	41,44		capture
+Rosario Ashwell	26088,26103	3,30	710	capture
+Rowa-El	247043	166,167,246	4697	capture
+SAM Battery	262331	22,23,45,48	647	capture
+Sand Fiend	40515	91,93,94	551	capture
+Sand Incubus	40515	97,99,100	570	capture
+Seasoned OT Marksman	26082	103,104,106,107,108	635	capture
+Senior ICC Representative	26076,26088	115,118,123,128		capture
+Shade-Y42 Outlaw	30464	31,32,33,34,35	630	capture
+Shade-Y44 Outlaw	30464	81,82,83,84,85		capture
+Shimmering Malle	17660	47,48,49,50	630	capture
+Silent Roamer	30356	63,64,66,67,68,69,70	630	capture
+Slinking Spirit	217022	62,63,64,66,68,95,96,97,98,99,100,101,102,103,104,105,106,107,135,165	4872	capture
+Soft Lunatic	26088	12,13,14,15	716	capture
+Solar Turret	201533	44,58,60,62,90,92,150		capture
+Soul Snatcher	85351	131,136,142	610	capture
+Sun-Len	208647	58,60,64,130,160,226	4697	capture
+Tac-V85 Outcast	17695	14,15	790	capture
+Tac-V85 Outlaw	17695	31,32,33,34,35	630	capture
+Tac-V85 Public Enemy	17695	36,37,38,39,40	630	capture
+Vortexoid	209448	130,131,132,133,134,135,136,137,138,139,141,142,182,184,185,186,187,188,190	4880	capture
+Vulture Feuder	30363	92,93,94,95,96	615	capture
+White Dryad	209068,209082	135,136,137,138,139,140,141,142,143,144,145,146,147,149,150,160,161,162,163,165,166,167,168,169,170	4872	capture
+34-VII Guard	17649	45,46,48	625	capture
+A Daring Dryad	209082	177	4320	capture
+A Dauntless Dryad	209082	177	4320	capture
+A Fearless Dryad	209082	175	4320	capture
+Abnoba	213108	173	4321	capture
+Ace OT Lasersniper	26076	242	615	capture
+Ace OT Mercenary	26101	237	615	capture
+Ace OT Spy	26139	248	615	capture
+Acidic Prisoner	116713	215	625	capture
+Akapan	209368	190	4321	capture
+Algor Eremite - Blessed by Cama	209158	160,162,165,167,169	4320	capture
+Alonissos	214982	200	4320	capture
+Altered Mechdog	17720	71,72,74	695	capture
+Alvin Odeleder	26135	200	695	capture
+Amateur Botrunner	26159	6	695	capture
+Amateur Laseraim	26097	4,5	695,696	capture
+Amateur Nanomanipulator	26076	8,9,10	695,696	capture
+Amateur Robotbuilder	26088	10	695	capture
+Arnulfo Dupaski	26101	3	625	capture
+Bio-X39 Runaway	30258	21	695,696	capture
+Boom Lizard	40482	115	615	capture
+Boorish Rafter	212846	175	4321	capture
+Breaker Reijo	159966	170	4320	capture
+Burning Prisoner	116713	215	625	capture
+Calun-Cur - Leader	208636	163	4321	capture
+Cama-El - Marked by Vanya	246042	165	4321	capture
+Celeth-El, The Custodian	247048	175	4321	capture
+Chimera Cranii - Marked	209173	160,161,162,163,164,166,167,170	4321	capture
+Coma-El - Marked by Vanya	208565	165	4321	capture
+Communications Relay Tower	201533	200	615,695	capture
+Cruz Suitt	26076	3	625	capture
+Danny Sawyer	26139	187	4321	capture
+Daria Marie Walzer	152242	150	695	capture
+Deadly Prisoner	116713	215	625	capture
+Demon of Shadow - Marked by Vanya	209441	180,181,182,183,184,185,186,187,189,190	4320	capture
+Demon of Water	209434	180,183,184,185,187,188,189	4321	capture
+Desert Demon	40515	181,182,183,184,185	620	capture
+Desert Incubus	40515	180	620	capture
+Diamondine Trainee	26123	263	620	capture
+Disturbed Vortexoid	209448	171,173,174,175,176,177,178,179,180	4320	capture
+Dragor Krupp	26139	200	615	capture
+Drill Investigator	38385	144	615	capture
+Dross Anaconda	32419	74,75,76,77,78	620	capture
+Dust Brigade Sniper	273526	230	615	capture
+Edwardo Schieffer	26097	9	625	capture
+Eile-Len - Coordinator - Coordinator	208649	160	4321	capture
+Enhanced A-1000	17697	97,98,99,100,101	615	capture
+Environmental Test Unit 3	259253	200	4321	capture
+Environmental Test Unit 4	259253	200	4321	capture
+Eron-Cur - Leader	208523	164,165	4321	capture
+Explosive Prisoner	116713	215	625	capture
+Female Elite Guard	26090	179,183	695	capture
+Floe	209173	175	4320	capture
+Folegandros	214982	200	4321	capture
+Follower of The One	40065	182	615	capture
+Fortuitous Hes-Yutt Van	208746	170	4321	capture
+Fresh Martial Artist	26135	8	695	capture
+Frost Demon	209434	180	4320	capture
+Frosty Rafter	212846	161,162,163,164,165,166,168,169,170	4321	capture
+Frosty Rafter - Marked by Vanya	212846	162,164,165,166,169	4320	capture
+Frosty Rafterr - Twice Marked	212846	160,161,163	4321	capture
+GalacTech WF MK II	40073	25	695	capture
+Guardian Conductor of Speed	201633	60	695	capture
+Guardian Conductor of Tapping	201637	60	695	capture
+Guardian of Strife	214973	190,191,193,194,196,197,198,199	4320	capture
+Hardened Convict	26088	70	630	capture
+Harry	26092	180	695	capture
+Heckler of Amity	214982	192,195,196,197,200	4321	capture
+Heckler of Dreams	214982	220	4320,4321	capture
+Heckler of Life	214982	220	4321	capture
+Heckler of the Hourglass	214982	190	4321	capture
+Hellion Fanatic	40515	205	620	capture
+Hiisi Runner	159966	160,166,170	4320	capture
+Hiisian Steed - Tainted	208929	160,163,165,166,169	4320	capture
+Icy Shadow	209125	166,167,168,169,170	4321	capture
+Ikaria	214982	204	4321	capture
+Imperturbable  Eremite	209158	174	4320	capture
+Investigator Marciello	26086	190	565	capture
+Ipakut	209368	190	4321	capture
+Jaden Next	26084	189	4320	capture
+Lance Hereda	26097	10	625	capture
+Lefkada	214982	200	4320	capture
+Life-Stopper	32419	180	620	capture
+Lithe Stalker	209022	173	4321	capture
+Malah Eadem	209245	171	4321	capture
+Malah-Ea	209245	163,168,169	4321	capture
+Malah-Extus	209245	181,182,183,185,186,189	4321	capture
+Manteze Decurion	41369	106,109,110,111	620	capture
+Maywaqaham	226557	170	4321	capture
+Meager Stalker	209022	171	4321	capture
+Medusa Elite Soldier	26048	191,192,193,194,195	620	capture
+Medusa Elite Soldier Elder	26048	200	620	capture
+Medusa Entertainer	26048	169,170	620	capture
+Medusa Grandmatriarch	26048	246,257,281	620	capture
+Medusa Hunter	26048	161,163,164	620	capture
+Memorial Caretaker	22802	200	4320,4321	capture
+Metalomania	43352	130	695	capture
+Miska Verone	26082	190	4321	capture
+Mortiig of the Hourglass	209368	180,182,184,185,186,189	4321	capture
+Murderous Prisoner	116713	215	625	capture
+Nimble Stalker	209022	170	4321	capture
+Notum Scourge	216869	220	4320	capture
+Novice OT Techno-Architect	26151	41,42	695	capture
+One Who Lights The Way	22802	200	4320	capture
+Penumbral Spirit Hunter	209215	160,161,162,163,164,165,166,167,168,170	4321	capture
+Perimeter Enforcement	26097	250	620	capture
+Phlegmatic Eremite	209158	174	4320	capture
+Poisonous Prisoner	116713	215	625	capture
+Primal Chirop	40061	117,118,120,122	620	capture
+Prime Devourer of Light - Leader	223561	181,182,184,185,186,187,188,190	4321	capture
+Rap Mamba	30252	69,70,71,72	615,620,625	capture
+Rawa-El - Marked!	247042	165	4321	capture
+Research Analyst	267084	250	620	capture
+Riven Rafter	212846	179	4320	capture
+Rob Mackey	26092	200	615	capture
+Rocco Mustache	26092	8	625	capture
+Rueben Harnett	26092	7	625	capture
+Rugged Rafter	212846	176	4321	capture
+Sand Mantis Hive Guardian	30375	188,189,190,191,192,193	620	capture
+Savvy Spinetooth	226557	161,163,165,167,168,170	4321	capture
+Scourge-Class Slayerdroid	22821	171,172,173	695	capture
+Seasoned OT Nano-Technician	26082	141	615	capture
+Seasoned Poacher	26092	80	630	capture
+Seasoned Rustler	26139	71,73	630	capture
+Shade-Y42 Public Enemy	30464	36,38,39	696	capture
+Shade-Y42 Runaway	30464	20	695	capture
+Shadowmane	208929	172	4320	capture
+Skedaddling Spirit	217022	173	4321	capture
+Skyros	214982	200	4321	capture
+Sleet	209173	171	4320	capture
+Soft Clan Informer	26135	11	696	capture
+Solomonne	120525	180	695	capture
+Son-Len - Blessed by Cama	208648	160	4321	capture
+Spirit Trapper	209361	161	4321	capture
+Spiritual Destroyer	96194	210	625	capture
+Spiritual Prisoner	116713	215	625	capture
+Splintered Spinetooth	226557	185,187,188,189,190,192,193,194,195	4321	capture
+Stalking Predator - Leader	209022	160	4320,4321	capture
+Stefan Messamore	26097	10	625	capture
+Taigan Chimera	209173	161,162,165,167,168,170	4320	capture
+Taigan Razorclaw	209022	160,161,162,163,166,168,170	4321	capture
+Taigan Stalker - Marked by Vanya	209022	160,164,165,167,168,169,170	4321	capture
+Temporal Prisoner	116713	215	625	capture
+The Heckler's Vindicator	214973	200,203,204,206,207,208,210	4321	capture
+The Iron Reet	22798	120	696	capture
+The Mortiig's Vindicator	214973	202,203,204,206,208,210	4321	capture
+Two-Time Maloney	26097	199	4321	capture
+Unexplained Alien Tower	260034	250	620	capture
+Vadleany	213108	171	4321	capture
+Vamoosing Spirit	217022	171	4321	capture
+Veteran OT Doctor	26082	199	615	capture
+Visionist Eckel-Nar Van	208746	170	4690	capture
+Visionist Man-Bhotaar Van	247042	170	4321	capture
+Voluminous Spirit - Marked by Vanya	217007	165	4321	capture
+Waqamawi	226557	175	4321	capture
+Weaver of Spirits	209361	180,181,182,183,185,186,187,188	4321	capture
+Yuttos Penumbra Geosurvey Dog	209173	160	4321	capture
+Zaven Areyan	40805	187	4321	capture

@@ -185,15 +185,10 @@ Island Reet	59	1	11
 Island Reet	455	53	11
 Island Reet	466	0	11
 Jacinto Clemente	59	2	1
-Jacinto Clemente	455	103	1
 Jacinto Clemente	466	0	1
-Jamison Clasen	4	4	1
-Jamison Clasen	59	1	1
-Jamison Clasen	455	103	1
 Jamison Clasen	466	0	1
 Janae Seaman	4	3	1
 Janae Seaman	59	3	1
-Janae Seaman	455	103	1
 Janae Seaman	466	0	1
 Janee Forejt	4	1	1
 Janee Forejt	59	3	1
@@ -1317,7 +1312,6 @@ Force Recon Commander 191	4	1	1
 Force Recon Commander 191	59	2	1
 Force Recon Commander 191	455	2	1
 Forgotten Beast	4	1	80
-Forgotten Beast	59	3	80
 Forgotten Beast	455	170	80
 Fortuitous Bhotaar-Orma Mord	4	6	1
 Fortuitous Bhotaar-Orma Mord	59	0	1
@@ -2254,9 +2248,6 @@ Rookie OT Nano-Technician	455	107	1
 Roosevelt Swanzy	4	4	2
 Roosevelt Swanzy	59	1	2
 Roosevelt Swanzy	455	105	2
-Rosario Ashwell	4	4	1
-Rosario Ashwell	59	1	1
-Rosario Ashwell	455	158	1
 Rotting Eremite	4	6	7
 Rotting Eremite	59	0	7
 Rotting Eremite	455	186	7
@@ -2791,7 +2782,6 @@ Whirling Rocks	4	6	30
 Whirling Rocks	59	1	30
 Whirling Rocks	455	207	30
 White Dryad	4	6	81
-White Dryad	59	1	81
 White Dryad	455	207	81
 Wicked Shadow	4	6	6
 Wicked Shadow	59	0	6
@@ -4220,3 +4210,1346 @@ Rollerrat Queen	455	55	5
 Seasoned OT Mercenary	4	4	1
 Seasoned OT Mercenary	59	1	1
 Seasoned OT Mercenary	455	108	1
+Jamison Clasen	4	1	1
+Jamison Clasen	59	2	1
+Jamison Clasen	455	158	1
+Apathic Spirit	4	1	8
+Apathic Spirit	59	2	8
+Apathic Spirit	455	170	8
+Asatix	4	6	1
+Asatix	59	0	1
+Asatix	455	207	1
+Benacen	4	6	1
+Benacen	59	0	1
+Benacen	455	207	1
+Blah Spirit	4	1	1
+Blah Spirit	59	2	1
+Blah Spirit	455	170	1
+Brisk Hoathlan	4	6	15
+Brisk Hoathlan	59	0	15
+Brutish Dryad	4	6	2
+Brutish Dryad	59	0	2
+Brutish Dryad	455	207	2
+Caal	4	6	1
+Caal	59	0	1
+Caal	455	207	1
+Cagey Hoathlan	4	6	1
+Cagey Hoathlan	59	0	1
+Cagey Hoathlan	455	189	1
+Calan-El	4	6	2
+Calan-El	59	0	2
+Calan-El	455	202	2
+Cierra Thompon	455	103	1
+Coah	4	6	1
+Coah	59	0	1
+Coah	455	207	1
+Comatosed Soul	4	1	1
+Comatosed Soul	59	2	1
+Comatosed Soul	455	207	1
+Coral Rafter	4	6	12
+Coral Rafter	59	0	12
+Coral Rafter	455	175	12
+Cordial Soul Dredge	4	6	1
+Cordial Soul Dredge	59	0	1
+Cordial Soul Dredge	455	207	1
+Craz-Cur	4	6	1
+Craz-Cur	59	0	1
+Craz-Cur	455	202	1
+Craz-Or	4	6	3
+Craz-Or	59	0	3
+Craz-Or	455	202	3
+Cron-Or	4	6	10
+Cron-Or	59	0	10
+Cron-Or	455	202	10
+Crystal Rafter	4	6	8
+Crystal Rafter	59	0	8
+Crystal Rafter	455	175	8
+Cur-Dosa	4	6	1
+Cur-Dosa	59	0	1
+Cur-Dosa	455	201	1
+Dach-Len	4	0	1
+Dach-Len	59	0	1
+Dach-Len	455	202	1
+Deceitful Weaver	4	6	8
+Deceitful Weaver	59	0	8
+Deceitful Weaver	455	183	8
+Deshawn Mandonado	4	1	1
+Deshawn Mandonado	59	2	1
+Deshawn Mandonado	455	158	1
+Devoted Enel Thar-Ilad	4	6	1
+Devoted Enel Thar-Ilad	59	0	1
+Devoted Enel Thar-Ilad	455	201	1
+Devoted Enel Thar-Jha	4	6	1
+Devoted Enel Thar-Jha	59	0	1
+Devoted Enel Thar-Jha	455	201	1
+Devourer of Life	4	6	11
+Devourer of Life	59	0	11
+Devourer of Life	455	195	11
+Dismal Soul Dredge	4	6	1
+Dismal Soul Dredge	59	0	1
+Dismal Soul Dredge	455	207	1
+Diviner Enel Wei-Nuir	4	6	1
+Diviner Enel Wei-Nuir	59	0	1
+Diviner Enel Wei-Nuir	455	201	1
+Dolored Spirit	4	1	1
+Dolored Spirit	59	2	1
+Dolored Spirit	455	170	1
+Drowsy Arcorash	4	6	7
+Drowsy Arcorash	59	0	7
+Drowsy Arcorash	455	173	7
+Ecclesiast Enel Gil	4	6	1
+Ecclesiast Enel Gil	59	0	1
+Ecclesiast Enel Gil	455	201	1
+El-Karat	4	1	1
+El-Karat	59	3	1
+El-Karat	455	201	1
+El-Moda	4	1	17
+El-Moda	59	3	17
+El-Moda	455	201	17
+Elvera Demesa	4	1	1
+Elvera Demesa	59	3	1
+Elvera Demesa	455	158	1
+Elysian Spirit Hunter	4	6	10
+Elysian Spirit Hunter	59	0	10
+Elysian Spirit Hunter	455	211	10
+Ergo, Scheol Guardian of Shadow	4	6	1
+Ergo, Scheol Guardian of Shadow	59	0	1
+Ergo, Scheol Guardian of Shadow	455	200	1
+Esoteric Hiathlin	4	6	36
+Esoteric Hiathlin	59	0	36
+Esoteric Hiathlin	455	207	36
+Etheral Silvertail	4	6	26
+Etheral Silvertail	59	0	26
+Etheral Silvertail	455	172	26
+Euphoric Spirit	4	1	1
+Euphoric Spirit	59	2	1
+Euphoric Spirit	455	170	1
+Fecund Eremite	4	6	3
+Fecund Eremite	59	0	3
+Fecund Eremite	455	186	3
+Ferne Baytos	4	1	1
+Ferne Baytos	59	3	1
+Ferne Baytos	455	158	1
+Festering Imp	4	7	1
+Festering Imp	59	1	1
+Festering Imp	455	207	1
+Flux Rafter	4	6	26
+Flux Rafter	59	0	26
+Flux Rafter	455	175	26
+Garboil Chi Shere	4	6	1
+Garboil Chi Shere	59	0	1
+Garboil Chi Shere	455	202	1
+Gelid Eremite	4	6	2
+Gelid Eremite	59	0	2
+Gelid Eremite	455	186	2
+Genaro Grebel	4	1	1
+Genaro Grebel	59	2	1
+Genaro Grebel	455	158	1
+Gloomy Spirit	4	1	1
+Gloomy Spirit	59	2	1
+Gloomy Spirit	455	170	1
+Guard	4	4	4
+Guard	59	1	4
+Guard	455	158	4
+Guard - Elmo Fitz	4	2	1
+Guard - Elmo Fitz	59	2	1
+Guard - Elmo Fitz	455	158	1
+Harrowing Soul Dredge	4	6	1
+Harrowing Soul Dredge	59	0	1
+Harrowing Soul Dredge	455	207	1
+Heckler of Earth	4	6	4
+Heckler of Earth	59	1	4
+Heckler of Earth	455	171	4
+Heckler of Metals	4	6	1
+Heckler of Metals	59	1	1
+Heckler of Metals	455	171	1
+Heckler of Stones	4	6	11
+Heckler of Stones	59	1	11
+Heckler of Stones	455	171	11
+Hiathlin Lookout	4	6	1
+Hiathlin Lookout	59	0	1
+Hiathlin Lookout	455	207	1
+Immortal Omega Eric Miller	4	1	1
+Immortal Omega Eric Miller	59	2	1
+Immortal Omega Eric Miller	455	202	1
+Ironwood Girder	4	6	43
+Ironwood Girder	59	0	43
+Ironwood Girder	455	175	43
+Island Horror	4	6	2
+Island Horror	59	1	2
+Island Horror	455	207	2
+Jaclyn Gruesbeck	4	1	1
+Jaclyn Gruesbeck	59	3	1
+Jaclyn Gruesbeck	455	158	1
+Jejune Soul Dredge	4	6	1
+Jejune Soul Dredge	59	0	1
+Jejune Soul Dredge	455	207	1
+Jovial Spirit	4	1	1
+Jovial Spirit	59	2	1
+Jovial Spirit	455	170	1
+Kolaana	4	6	12
+Kolaana	59	0	12
+Kolaana-Ana	4	6	5
+Kolaana-Ana	59	0	5
+Kolaana-Behn	4	6	1
+Kolaana-Behn	59	0	1
+Kolaana-Behn	455	190	1
+Lili Ratti	4	1	1
+Lili Ratti	59	3	1
+Lili Ratti	455	158	1
+Limber Dryad	4	6	1
+Limber Dryad	59	0	1
+Limber Dryad	455	207	1
+Listless Spirit	4	1	1
+Listless Spirit	59	2	1
+Listless Spirit	455	170	1
+Lost Soul	4	1	1
+Lost Soul	59	3	1
+Lost Soul	455	207	1
+Lucent Silvertail	4	6	1
+Lucent Silvertail	59	0	1
+Lucent Silvertail	455	172	1
+Majestic Silvertail	4	6	1
+Majestic Silvertail	59	0	1
+Majestic Silvertail	455	172	1
+Malah	4	6	11
+Malah	59	0	11
+Malah	455	191	11
+Malah-Dren	4	6	2
+Malah-Dren	59	0	2
+Malah-Dren	455	191	2
+Master Remin	4	4	1
+Master Remin	59	1	1
+Master Remin	455	158	1
+Mephitic Minx	4	7	1
+Mephitic Minx	59	3	1
+Mephitic Minx	455	207	1
+Mirthful Spirit	4	1	1
+Mirthful Spirit	59	2	1
+Mirthful Spirit	455	170	1
+Mohamed Reineman	4	1	2
+Mohamed Reineman	59	2	2
+Mohamed Reineman	455	158	2
+Moss Covered Altar	4	6	1
+Moss Covered Altar	59	0	1
+Moss Covered Altar	455	232	1
+Noxious Minx	4	7	1
+Noxious Minx	59	3	1
+Noxious Minx	455	207	1
+One Who Greets Wanderers	4	7	1
+One Who Greets Wanderers	59	1	1
+One Who Greets Wanderers	455	200	1
+One Who Points The Way	4	7	1
+One Who Points The Way	59	1	1
+One Who Points The Way	455	200	1
+Oppressing Soul Dredge	4	6	1
+Oppressing Soul Dredge	59	0	1
+Oppressing Soul Dredge	455	207	1
+Or-Moda	4	6	7
+Or-Moda	59	0	7
+Or-Moda	455	201	7
+Pained Spirit	4	1	14
+Pained Spirit	59	2	14
+Pained Spirit	455	170	14
+Passive Aggressive Spirit	4	1	3
+Passive Aggressive Spirit	59	2	3
+Passive Aggressive Spirit	455	170	3
+Plague Demon	4	7	17
+Plague Demon	59	1	17
+Plague Demon	455	207	17
+Plagued Spirit	4	1	1
+Plagued Spirit	59	2	1
+Plagued Spirit	455	170	1
+Pleasant Soul Dredge	4	6	1
+Pleasant Soul Dredge	59	0	1
+Pleasant Soul Dredge	455	207	1
+Poros	4	6	1
+Poros	59	1	1
+Poros	455	207	1
+Prosy Soul Dredge	4	6	1
+Prosy Soul Dredge	59	0	1
+Prosy Soul Dredge	455	207	1
+Radiant Spirit	4	1	22
+Radiant Spirit	59	2	22
+Radiant Spirit	455	170	22
+Rancid Imp	4	7	1
+Rancid Imp	59	1	1
+Rancid Imp	455	207	1
+Rigid Girder	4	6	1
+Rigid Girder	59	0	1
+Rigid Girder	455	175	1
+Robust Girder	4	6	1
+Robust Girder	59	0	1
+Robust Girder	455	175	1
+Rugged Girder	4	6	1
+Rugged Girder	59	0	1
+Rugged Girder	455	175	1
+Scheolian Spirit Hunter	4	6	32
+Scheolian Spirit Hunter	59	0	32
+Scheolian Spirit Hunter	455	211	32
+Shadowleet	4	6	10
+Shadowleet	59	1	10
+Shadowleet	455	168	10
+Shiver Spider	4	6	6
+Shiver Spider	59	0	6
+Shiver Spider	455	207	6
+Shunpike Dryad	4	6	19
+Shunpike Dryad	59	0	19
+Shunpike Dryad	455	207	19
+Sipius Enel Mara-Ilad	4	6	1
+Sipius Enel Mara-Ilad	59	0	1
+Sipius Enel Mara-Ilad	455	201	1
+Sisterhood Malah	4	6	2
+Sisterhood Malah	59	0	2
+Sisterhood Malah	455	207	2
+Snaamehiel	4	6	1
+Snaamehiel	59	0	1
+Snaamehiel	455	207	1
+Solid Girder	4	6	1
+Solid Girder	59	0	1
+Solid Girder	455	175	1
+Son-Len, Official of Might	4	0	1
+Son-Len, Official of Might	59	0	1
+Son-Len, Official of Might	455	202	1
+Splintered Girder	4	6	4
+Splintered Girder	59	0	4
+Splintered Girder	455	175	4
+Tempterus	4	6	16
+Tempterus	59	0	16
+Tempterus	455	202	16
+The One Who Runs Back	4	7	1
+The One Who Runs Back	59	1	1
+The One Who Runs Back	455	200	1
+Thieving Spirit	4	1	5
+Thieving Spirit	59	2	5
+Thieving Spirit	455	170	5
+Tormented Spirit	4	1	1
+Tormented Spirit	59	2	1
+Tormented Spirit	455	170	1
+Tortured Spirit	4	1	1
+Tortured Spirit	59	2	1
+Tortured Spirit	455	170	1
+Tower Keeper Tagnat	4	6	1
+Tower Keeper Tagnat	59	0	1
+Tower Keeper Tagnat	455	173	1
+Vanward Four	4	7	1
+Vanward Four	59	1	1
+Vanward Four	455	200	1
+Visionist Dom-Eckel Shere	4	6	1
+Visionist Dom-Eckel Shere	59	0	1
+Visionist Dom-Eckel Shere	455	202	1
+Voracious Horror	4	6	1
+Voracious Horror	59	0	1
+Voracious Horror	455	174	1
+Wandering Soul	4	1	9
+Wandering Soul	59	3	9
+Wandering Soul	455	207	9
+Watcher Enel Fala-Path	4	6	1
+Watcher Enel Fala-Path	59	0	1
+Watcher Enel Fala-Path	455	201	1
+Watcher Enel Gil-Wei	4	6	1
+Watcher Enel Gil-Wei	59	0	1
+Watcher Enel Gil-Wei	455	201	1
+Watcher Enel Mara-Cama	4	6	1
+Watcher Enel Mara-Cama	59	0	1
+Watcher Enel Mara-Cama	455	201	1
+Weaver of Decay	4	6	19
+Weaver of Decay	59	0	19
+Weaver of Decay	455	183	19
+Yorick Kjarval	4	1	1
+Yorick Kjarval	59	2	1
+Yorick Kjarval	455	158	1
+Yuttos Elysium Geosurvey Dog	4	6	4
+Yuttos Elysium Geosurvey Dog	59	0	4
+Yuttos Elysium Geosurvey Dog	455	200	4
+Acolyte Malah	4	6	1
+Acolyte Malah	59	0	1
+Acolyte Malah	455	207	1
+Aggressive Beit	4	6	8
+Aggressive Beit	59	2	8
+Aggressive Beit	455	169	8
+Arcorash	4	6	3
+Arcorash	59	0	3
+Arcorash	455	173	3
+Beefy Spider	4	6	2
+Beefy Spider	59	0	2
+Beefy Spider	455	207	2
+Beit	4	6	38
+Beit	59	2	38
+Beit	455	169	38
+Boulder Rafter	4	6	2
+Boulder Rafter	59	0	2
+Boulder Rafter	455	175	2
+Canine Mongrel	4	6	5
+Canine Mongrel	59	1	5
+Canine Mongrel	455	22	5
+Chimeran Canine	4	6	6
+Chimeran Canine	59	0	6
+Chimeran Canine	455	207	6
+Crusty Eremite	4	6	2
+Crusty Eremite	59	0	2
+Crusty Eremite	455	207	2
+Devoted Ocra Cama-Jha	4	6	1
+Devoted Ocra Cama-Jha	59	0	1
+Devoted Ocra Cama-Jha	455	201	1
+Devoted Ocra Shan-Mara	4	6	1
+Devoted Ocra Shan-Mara	59	0	1
+Devoted Ocra Shan-Mara	455	201	1
+Dirty Girder	4	6	1
+Dirty Girder	59	0	1
+Dirty Girder	455	175	1
+Diviner Ocra Bela-Ilad	4	6	1
+Diviner Ocra Bela-Ilad	59	0	1
+Diviner Ocra Bela-Ilad	455	201	1
+Dr.Hestyia - Archaeologist	4	1	1
+Dr.Hestyia - Archaeologist	59	3	1
+Dr.Hestyia - Archaeologist	455	103	1
+Ecclesiast Ocra Lux	4	1	1
+Ecclesiast Ocra Lux	59	3	1
+Ecclesiast Ocra Lux	455	201	1
+Ercorash	4	6	16
+Ercorash	59	0	16
+Ercorash	455	207	16
+Girder Runt	4	6	5
+Girder Runt	59	0	5
+Girder Runt	455	175	5
+Gluarash	4	6	14
+Gluarash	59	0	14
+Gluarash	455	173	14
+Granite Spider	4	6	66
+Granite Spider	59	0	66
+Granite Spider	455	207	66
+Gross Spider	4	6	2
+Gross Spider	59	0	2
+Gross Spider	455	207	2
+Heavy Spider	4	6	2
+Heavy Spider	59	0	2
+Heavy Spider	455	207	2
+Highlands Spider	4	6	6
+Highlands Spider	59	0	6
+Highlands Spider	455	207	6
+Keppur	4	6	1
+Keppur	59	2	1
+Keppur	455	169	1
+Kinetic Aggressor	4	6	6
+Kinetic Aggressor	59	0	6
+Kinetic Aggressor	455	174	6
+Limping Beit	4	6	7
+Limping Beit	59	2	7
+Limping Beit	455	169	7
+Mossy Girder	4	6	32
+Mossy Girder	59	0	32
+Mossy Girder	455	175	32
+Mutant Granite Spider	4	6	5
+Mutant Granite Spider	59	0	5
+Mutant Granite Spider	455	207	5
+Nen-Or	4	6	11
+Nen-Or	59	0	11
+Nen-Or	455	202	11
+Obese Spider	4	6	2
+Obese Spider	59	0	2
+Obese Spider	455	207	2
+One Who Fears Corruption	4	7	1
+One Who Fears Corruption	59	1	1
+One Who Fears Corruption	455	200	1
+Or-Moda Taka	4	6	5
+Or-Moda Taka	59	0	5
+Or-Moda Taka	455	201	5
+Or-Moda Torka	4	6	5
+Or-Moda Torka	59	0	5
+Or-Moda Torka	455	201	5
+Piping Spirit	4	1	37
+Piping Spirit	59	3	37
+Piping Spirit	455	170	37
+Quaggy Girder	4	6	1
+Quaggy Girder	59	0	1
+Quaggy Girder	455	175	1
+Rock Rafter	4	6	2
+Rock Rafter	59	0	2
+Rock Rafter	455	175	2
+Scouting Panorama	4	7	1
+Scouting Panorama	59	1	1
+Scouting Panorama	455	200	1
+Shadowy Bravado	4	6	1
+Shadowy Bravado	59	0	1
+Shadowy Bravado	455	207	1
+Shadowy Illusion	4	6	1
+Shadowy Illusion	59	0	1
+Shadowy Illusion	455	207	1
+Sipius Ocra Gil-Fala	4	6	1
+Sipius Ocra Gil-Fala	59	0	1
+Sipius Ocra Gil-Fala	455	201	1
+Toxic Shadow	4	6	4
+Toxic Shadow	59	0	4
+Toxic Shadow	455	207	4
+Twisted Shadow	4	6	17
+Twisted Shadow	59	0	17
+Twisted Shadow	455	207	17
+Undead Engineer	4	1	4
+Undead Engineer	59	2	4
+Undead Engineer	455	170	4
+Valirash	4	6	9
+Valirash	59	0	9
+Valirash	455	173	9
+Venerable Ecclesiast Ocra Lum	4	1	1
+Venerable Ecclesiast Ocra Lum	59	3	1
+Venerable Ecclesiast Ocra Lum	455	201	1
+Vinstur	4	6	1
+Vinstur	59	2	1
+Vinstur	455	169	1
+Vulturine Shadow	4	6	4
+Vulturine Shadow	59	0	4
+Vulturine Shadow	455	185	4
+Watcher Ocra Enel-Cama	4	6	1
+Watcher Ocra Enel-Cama	59	0	1
+Watcher Ocra Enel-Cama	455	201	1
+Watcher Ocra Path-Jha	4	6	1
+Watcher Ocra Path-Jha	59	0	1
+Watcher Ocra Path-Jha	455	201	1
+Watcher Ocra Shan-Ruth	4	6	1
+Watcher Ocra Shan-Ruth	59	0	1
+Watcher Ocra Shan-Ruth	455	201	1
+Bending Eremite	4	6	1
+Bending Eremite	59	0	1
+Bending Eremite	455	207	1
+Canyon Rafter	4	6	23
+Canyon Rafter	59	0	23
+Canyon Rafter	455	175	23
+Canyon Spider	4	6	6
+Canyon Spider	59	0	6
+Canyon Spider	455	207	6
+Coiling Eremite	4	6	3
+Coiling Eremite	59	0	3
+Coiling Eremite	455	207	3
+Coma-Eltah	4	6	2
+Coma-Eltah	59	0	2
+Coma-Eltah	455	202	2
+Corroded Minx	4	7	1
+Corroded Minx	59	3	1
+Corroded Minx	455	207	1
+Corrupted Shadowleet	4	6	10
+Corrupted Shadowleet	59	1	10
+Corrupted Shadowleet	455	207	10
+Crinkling Eremite	4	6	2
+Crinkling Eremite	59	0	2
+Crinkling Eremite	455	207	2
+Crippler of Passion	4	6	34
+Crippler of Passion	59	0	34
+Crippler of Passion	455	193	34
+Croaker of Dawn	4	6	26
+Croaker of Dawn	59	0	26
+Croaker of Dawn	455	192	26
+Croaker of Light	4	6	24
+Croaker of Light	59	0	24
+Croaker of Light	455	192	24
+Croaker of Night	4	6	47
+Croaker of Night	59	0	47
+Harijay Durjand	4	6	1
+Harijay Durjand	59	0	1
+Harijay Durjand	455	207	1
+Karl Berth	4	1	1
+Karl Berth	59	2	1
+Karl Berth	455	103	1
+Kheferu	4	6	1
+Kheferu	59	0	1
+Kheferu	455	207	1
+Kolaana-Kan	4	6	4
+Kolaana-Kan	59	0	4
+Kolaana-Kan	455	190	4
+Laila Saleem	4	1	1
+Laila Saleem	59	3	1
+Laila Saleem	455	103	1
+Madanda Vishudr	4	6	1
+Madanda Vishudr	59	0	1
+Madanda Vishudr	455	207	1
+Miya Okuma	4	1	1
+Miya Okuma	59	3	1
+Miya Okuma	455	3	1
+Moor Spider	4	6	5
+Moor Spider	59	0	5
+Moor Spider	455	207	5
+Nabur	4	6	1
+Nabur	59	0	1
+Nabur	455	207	1
+Nebamun	4	6	1
+Nebamun	59	0	1
+Nebamun	455	207	1
+One Who Will Always Listen	4	7	1
+One Who Will Always Listen	59	1	1
+One Who Will Always Listen	455	200	1
+One Whose Words Are Jumbled	4	7	1
+One Whose Words Are Jumbled	59	1	1
+One Whose Words Are Jumbled	455	200	1
+Or-Igo	4	6	1
+Or-Igo	59	0	1
+Or-Igo	455	201	1
+Or-Mada of the Furious Fists	4	6	1
+Or-Mada of the Furious Fists	59	0	1
+Or-Mada of the Furious Fists	455	201	1
+Sa-en-ankh	4	6	1
+Sa-en-ankh	59	0	1
+Sa-en-ankh	455	207	1
+Saunik Ray	4	6	1
+Saunik Ray	59	0	1
+Saunik Ray	455	207	1
+Shawn Ramsey	4	3	1
+Shawn Ramsey	59	2	1
+Shawn Ramsey	455	3	1
+Shell Eremite	4	6	20
+Shell Eremite	59	0	20
+Shell Eremite	455	207	20
+Swirling Eremite	4	6	3
+Swirling Eremite	59	0	3
+Swirling Eremite	455	207	3
+Technologist Frank Jobin	4	1	1
+Technologist Frank Jobin	59	2	1
+Technologist Frank Jobin	455	103	1
+Thapt	4	6	1
+Thapt	59	0	1
+Thapt	455	207	1
+Twirling Eremite	4	6	1
+Twirling Eremite	59	0	1
+Twirling Eremite	455	207	1
+Twisted Horror	4	1	24
+Twisted Horror	59	3	24
+Twisted Horror	455	174	24
+Vortexoid	4	6	22
+Vortexoid	59	0	22
+Vortexoid	455	179	22
+Webensenu	4	6	1
+Webensenu	59	0	1
+Webensenu	455	207	1
+Acolyte Gal Bela	4	6	1
+Acolyte Gal Bela	59	0	1
+Acolyte Gal Bela	455	201	1
+Anansi Devotee	4	6	8
+Anansi Devotee	59	0	8
+Anansi Devotee	455	207	8
+Anansi Disciple	4	6	9
+Anansi Disciple	59	0	9
+Anansi Disciple	455	207	9
+Anansi Dreamkeeper	4	6	1
+Anansi Dreamkeeper	59	0	1
+Anansi Dreamkeeper	455	207	1
+Anansi Gopher	4	6	1
+Anansi Gopher	59	0	1
+Anansi Gopher	455	207	1
+Anansi Orator	4	6	3
+Anansi Orator	59	0	3
+Anansi Orator	455	207	3
+Anansi Protector	4	6	7
+Anansi Protector	59	0	7
+Anansi Protector	455	207	7
+Anansi Scribe	4	6	1
+Anansi Scribe	59	0	1
+Anansi Scribe	455	207	1
+Anansi Speaker	4	6	4
+Anansi Speaker	59	0	4
+Anansi Speaker	455	207	4
+Anansi Zealot	4	6	8
+Anansi Zealot	59	0	8
+Anansi Zealot	455	207	8
+Asase's Child	4	6	4
+Asase's Child	59	0	4
+Asase's Child	455	207	4
+Asase's Drudge	4	6	1
+Asase's Drudge	59	0	1
+Asase's Drudge	455	207	1
+Asase's Guardian	4	6	16
+Asase's Guardian	59	0	16
+Asase's Guardian	455	207	16
+Bigot Inmodeah	4	6	1
+Bigot Inmodeah	59	0	1
+Bigot Inmodeah	455	207	1
+Bigot Nzaemihiel	4	6	1
+Bigot Nzaemihiel	59	0	1
+Bigot Nzaemihiel	455	207	1
+Bold Eremite	4	6	2
+Bold Eremite	59	1	2
+Bold Eremite	455	23	2
+Brimstone Demon	4	6	10
+Brimstone Demon	59	0	10
+Brimstone Demon	455	180	10
+Celeth-Kuir, The Custodian	4	6	1
+Celeth-Kuir, The Custodian	59	0	1
+Celeth-Kuir, The Custodian	455	202	1
+Chimera Aberrant	4	6	1
+Chimera Aberrant	59	0	1
+Chimera Aberrant	455	187	1
+Chimera Crawler	4	6	30
+Chimera Crawler	59	0	30
+Chimera Crawler	455	187	30
+Chimera Crusher	4	6	7
+Chimera Crusher	59	0	7
+Chimera Crusher	455	187	7
+Coal Lizard	4	6	10
+Coal Lizard	59	0	10
+Coal Lizard	455	207	10
+Conflicted Spirit	4	1	1
+Conflicted Spirit	59	3	1
+Conflicted Spirit	455	170	1
+Contemplating Spirit	4	1	11
+Contemplating Spirit	59	3	11
+Contemplating Spirit	455	170	11
+Cur-Men	4	6	4
+Cur-Men	59	0	4
+Cur-Men	455	201	4
+Demon of Shadow	4	6	55
+Demon of Shadow	59	0	55
+Demon of Shadow	455	180	55
+Desolate Malah	4	6	5
+Desolate Malah	59	0	5
+Desolate Malah	455	207	5
+Devoted Gal Kald-Zean	4	1	1
+Devoted Gal Kald-Zean	59	3	1
+Devoted Gal Kald-Zean	455	201	1
+Devoted Spirit Hunter	4	6	1
+Devoted Spirit Hunter	59	0	1
+Devoted Spirit Hunter	455	211	1
+Diviner Gal Yeol-Path	4	1	1
+Diviner Gal Yeol-Path	59	3	1
+Diviner Gal Yeol-Path	455	201	1
+Ember Chimera	4	6	10
+Ember Chimera	59	0	10
+Ember Chimera	455	187	10
+Embodiment of Sorrow	4	6	1
+Embodiment of Sorrow	59	0	1
+Embodiment of Sorrow	455	207	1
+Erath-Suir, The Custodian	4	6	1
+Erath-Suir, The Custodian	59	0	1
+Erath-Suir, The Custodian	455	202	1
+Ergo, Penumbra Guardian of Shadows	4	6	1
+Ergo, Penumbra Guardian of Shadows	59	0	1
+Ergo, Penumbra Guardian of Shadows	455	200	1
+Feral Vortexoid	4	6	3
+Feral Vortexoid	59	0	3
+Feral Vortexoid	455	179	3
+Feral Vortexoid Mindbreaker	4	6	1
+Feral Vortexoid Mindbreaker	59	0	1
+Feral Vortexoid Mindbreaker	455	179	1
+Feral Vortexoid Soother	4	6	9
+Feral Vortexoid Soother	59	0	9
+Feral Vortexoid Soother	455	179	9
+Feral Vortexoid Striker	4	6	8
+Feral Vortexoid Striker	59	0	8
+Feral Vortexoid Striker	455	179	8
+Fiery Chimera	4	6	8
+Fiery Chimera	59	0	8
+Fiery Chimera	455	187	8
+Fire Flea	4	6	10
+Fire Flea	59	1	10
+Fire Flea	455	25	10
+Follower Eckel-Jorr Mord	4	6	1
+Follower Eckel-Jorr Mord	59	0	1
+Follower Eckel-Jorr Mord	455	202	1
+Fortuitous Dom-Chi Mord	4	6	1
+Fortuitous Dom-Chi Mord	59	0	1
+Fortuitous Dom-Chi Mord	455	202	1
+Grieving Malah	4	6	5
+Grieving Malah	59	0	5
+Grieving Malah	455	207	5
+Guardian of Dissent	4	6	9
+Guardian of Dissent	59	0	9
+Guardian of Dissent	455	207	9
+Hypnagogic Pi-Pi Mord	4	6	1
+Hypnagogic Pi-Pi Mord	59	0	1
+Hypnagogic Pi-Pi Mord	455	202	1
+Meditating Spirit	4	1	3
+Meditating Spirit	59	3	3
+Meditating Spirit	455	170	3
+Myrkon-Suir	4	6	3
+Myrkon-Suir	59	0	3
+Myrkon-Suir	455	202	3
+Nyame's Abettor	4	6	1
+Nyame's Abettor	59	0	1
+Nyame's Abettor	455	207	1
+One Who Asks The Unasked	4	7	1
+One Who Asks The Unasked	59	1	1
+One Who Asks The Unasked	455	200	1
+One Who Learns The Past	4	7	1
+One Who Learns The Past	59	1	1
+One Who Learns The Past	455	200	1
+One Who Talks With The Past	4	7	1
+One Who Talks With The Past	59	1	1
+One Who Talks With The Past	455	200	1
+One Whose Words Happen to Rhyme	4	7	1
+One Whose Words Happen to Rhyme	59	1	1
+One Whose Words Happen to Rhyme	455	200	1
+Pursued Spirit	4	1	1
+Pursued Spirit	59	3	1
+Pursued Spirit	455	170	1
+Scalding Weaver	4	6	10
+Scalding Weaver	59	0	10
+Scalding Weaver	455	183	10
+Shy Eremite	4	6	4
+Shy Eremite	59	1	4
+Shy Eremite	455	23	4
+Sipius Gal Kald-Ruth	4	1	1
+Sipius Gal Kald-Ruth	59	3	1
+Sipius Gal Kald-Ruth	455	201	1
+Smoky Salamander	4	6	18
+Smoky Salamander	59	1	18
+Smoky Salamander	455	57	18
+Smoldering Shadow	4	6	15
+Smoldering Shadow	59	0	15
+Smoldering Shadow	455	207	15
+Soft Nanogun	4	3	2
+Soft Nanogun	59	2	2
+Soft Nanogun	455	100	2
+Somphos Argeele	4	6	9
+Somphos Argeele	59	0	9
+Somphos Argeele	455	184	9
+Somphos Argef	4	6	9
+Somphos Argef	59	0	9
+Somphos Argef	455	184	9
+Somphos Logee	4	6	65
+Somphos Logee	59	0	65
+Somphos Logee	455	184	65
+Somphos Sorlivet	4	6	1
+Somphos Sorlivet	59	0	1
+Somphos Sorlivet	455	184	1
+Spirit of Disruption	4	1	1
+Spirit of Disruption	59	2	1
+Spirit of Disruption	455	170	1
+Suir-Afat, The Custodian	4	1	1
+Suir-Afat, The Custodian	59	3	1
+Suir-Afat, The Custodian	455	201	1
+Suir-Dara	4	1	3
+Suir-Dara	59	3	3
+Suir-Dara	455	201	3
+Suir-Dura	4	1	3
+Suir-Dura	59	3	3
+Suir-Dura	455	201	3
+Suir-Shelet, The Custodian	4	1	1
+Suir-Shelet, The Custodian	59	3	1
+Suir-Shelet, The Custodian	455	201	1
+The One Who Sees Dead People	4	7	1
+The One Who Sees Dead People	59	1	1
+The One Who Sees Dead People	455	200	1
+Unrepentant Spirit	4	1	13
+Unrepentant Spirit	59	2	13
+Unrepentant Spirit	455	170	13
+Visionist Dom-Hes Mord	4	6	1
+Visionist Dom-Hes Mord	59	0	1
+Visionist Dom-Hes Mord	455	202	1
+Watcher Gal Gil-Mara	4	1	1
+Watcher Gal Gil-Mara	59	3	1
+Watcher Gal Gil-Mara	455	201	1
+Weakened Chimera	4	6	6
+Weakened Chimera	59	0	6
+Weakened Chimera	455	187	6
+Forgotten Beast	59	2	6
+Jacinto Clemente	455	105	1
+Janae Seaman	455	105	2
+Rosario Ashwell	4	1	1
+Rosario Ashwell	59	2	1
+Rosario Ashwell	455	105	1
+White Dryad	59	0	25
+34-VII Guard	4	7	4
+34-VII Guard	59	1	4
+34-VII Guard	455	4	4
+A Daring Dryad	4	6	1
+A Daring Dryad	59	0	1
+A Daring Dryad	455	207	1
+A Dauntless Dryad	4	6	1
+A Dauntless Dryad	59	0	1
+A Dauntless Dryad	455	207	1
+A Fearless Dryad	4	6	1
+A Fearless Dryad	59	0	1
+A Fearless Dryad	455	207	1
+Abnoba	4	6	1
+Abnoba	59	0	1
+Abnoba	455	207	1
+Ace OT Lasersniper	4	1	1
+Ace OT Lasersniper	59	3	1
+Ace OT Lasersniper	455	110	1
+Ace OT Mercenary	4	4	1
+Ace OT Mercenary	59	1	1
+Ace OT Mercenary	455	110	1
+Ace OT Spy	4	2	1
+Ace OT Spy	59	2	1
+Ace OT Spy	455	110	1
+Acidic Prisoner	4	1	1
+Acidic Prisoner	59	2	1
+Acidic Prisoner	455	85	1
+Akapan	4	6	1
+Akapan	59	0	1
+Akapan	455	207	1
+Algor Eremite - Blessed by Cama	4	6	9
+Algor Eremite - Blessed by Cama	59	0	9
+Algor Eremite - Blessed by Cama	455	207	9
+Alonissos	4	6	1
+Alonissos	59	1	1
+Alonissos	455	207	1
+Altered Mechdog	4	6	5
+Altered Mechdog	59	1	5
+Altered Mechdog	455	40	5
+Alvin Odeleder	4	2	1
+Alvin Odeleder	59	2	1
+Alvin Odeleder	455	2	1
+Amateur Botrunner	4	3	2
+Amateur Botrunner	59	2	2
+Amateur Botrunner	455	123	2
+Amateur Laseraim	4	4	5
+Amateur Laseraim	59	1	5
+Amateur Laseraim	455	123	5
+Amateur Nanomanipulator	4	1	4
+Amateur Nanomanipulator	59	3	4
+Amateur Nanomanipulator	455	123	4
+Amateur Robotbuilder	4	1	2
+Amateur Robotbuilder	59	2	2
+Amateur Robotbuilder	455	123	2
+Amateur Sharpshooter	4	4	2
+Amateur Sharpshooter	59	1	2
+Amateur Sharpshooter	455	123	2
+Andre Bottle	4	3	2
+Andre Bottle	59	2	2
+Andre Bottle	455	0	2
+Arnulfo Dupaski	4	4	1
+Arnulfo Dupaski	59	1	1
+Arnulfo Dupaski	455	105	1
+Bartender	4	2	2
+Bartender	59	3	2
+Bartender	455	0	2
+Bio-X39 Runaway	4	7	2
+Bio-X39 Runaway	59	2	2
+Bio-X39 Runaway	455	12	2
+Boom Lizard	4	6	1
+Boom Lizard	59	1	1
+Boom Lizard	455	26	1
+Boorish Rafter	4	6	1
+Boorish Rafter	59	0	1
+Boorish Rafter	455	175	1
+Breaker Reijo	4	4	1
+Breaker Reijo	59	1	1
+Breaker Reijo	455	207	1
+Burning Prisoner	4	1	1
+Burning Prisoner	59	2	1
+Burning Prisoner	455	85	1
+Calun-Cur - Leader	4	6	2
+Calun-Cur - Leader	59	0	2
+Calun-Cur - Leader	455	202	2
+Cama-El - Marked by Vanya	4	6	5
+Cama-El - Marked by Vanya	59	0	5
+Cama-El - Marked by Vanya	455	202	5
+Careless Citizen	4	4	1
+Careless Citizen	59	1	1
+Careless Citizen	455	103	1
+Carmelita Lene	4	1	1
+Carmelita Lene	59	3	1
+Carmelita Lene	455	105	1
+Celeth-El, The Custodian	4	6	1
+Celeth-El, The Custodian	59	0	1
+Celeth-El, The Custodian	455	202	1
+Chimera Cranii - Marked	4	6	16
+Chimera Cranii - Marked	59	0	16
+Chimera Cranii - Marked	455	187	16
+Coma-El - Marked by Vanya	4	6	5
+Coma-El - Marked by Vanya	59	0	5
+Coma-El - Marked by Vanya	455	202	5
+Communications Relay Tower	4	0	2
+Communications Relay Tower	59	0	2
+Communications Relay Tower	455	3	2
+Cruz Suitt	4	1	1
+Cruz Suitt	59	3	1
+Cruz Suitt	455	105	1
+Danny Sawyer	4	2	1
+Danny Sawyer	59	2	1
+Danny Sawyer	455	103	1
+Daria Marie Walzer	4	1	1
+Daria Marie Walzer	59	3	1
+Daria Marie Walzer	455	90	1
+Deadly Prisoner	4	1	1
+Deadly Prisoner	59	2	1
+Deadly Prisoner	455	85	1
+Demon of Shadow - Marked by Vanya	4	6	21
+Demon of Shadow - Marked by Vanya	59	0	21
+Demon of Shadow - Marked by Vanya	455	180	21
+Demon of Water	4	6	9
+Demon of Water	59	0	9
+Demon of Water	455	180	9
+Desert Demon	4	6	21
+Desert Demon	59	1	21
+Desert Demon	455	20	21
+Desert Incubus	4	6	27
+Desert Incubus	59	1	27
+Desert Incubus	455	20	27
+Diamondine Trainee	4	2	1
+Diamondine Trainee	59	3	1
+Diamondine Trainee	455	145	1
+Disturbed Vortexoid	4	6	16
+Disturbed Vortexoid	59	0	16
+Disturbed Vortexoid	455	179	16
+Dragor Krupp	4	2	1
+Dragor Krupp	59	2	1
+Dragor Krupp	455	89	1
+Drill Investigator	4	6	1
+Drill Investigator	59	1	1
+Drill Investigator	455	21	1
+Dross Anaconda	4	6	14
+Dross Anaconda	59	1	14
+Dross Anaconda	455	27	14
+Dust Brigade Sniper	4	1	3
+Dust Brigade Sniper	59	2	3
+Dust Brigade Sniper	455	135	3
+Edwardo Schieffer	4	4	1
+Edwardo Schieffer	59	1	1
+Edwardo Schieffer	455	105	1
+Eile-Len - Coordinator - Coordinator	4	6	4
+Eile-Len - Coordinator - Coordinator	59	0	4
+Eile-Len - Coordinator - Coordinator	455	202	4
+Enhanced A-1000	4	7	9
+Enhanced A-1000	59	1	9
+Enhanced A-1000	455	74	9
+Environmental Test Unit 3	4	6	1
+Environmental Test Unit 3	59	0	1
+Environmental Test Unit 3	455	129	1
+Environmental Test Unit 4	4	6	1
+Environmental Test Unit 4	59	0	1
+Environmental Test Unit 4	455	129	1
+Eron-Cur - Leader	4	1	2
+Eron-Cur - Leader	59	0	2
+Eron-Cur - Leader	455	202	2
+Experiment Gone Awry	4	7	4
+Experiment Gone Awry	59	1	4
+Experiment Gone Awry	455	62	4
+Experiment Gone Wrong	4	7	9
+Experiment Gone Wrong	59	1	9
+Experiment Gone Wrong	455	62	9
+Explosive Prisoner	4	1	1
+Explosive Prisoner	59	2	1
+Explosive Prisoner	455	85	1
+Female Elite Guard	4	1	2
+Female Elite Guard	59	3	2
+Female Elite Guard	455	2	2
+Floe	4	6	1
+Floe	59	0	1
+Floe	455	207	1
+Folegandros	4	6	1
+Folegandros	59	1	1
+Folegandros	455	207	1
+Follower of The One	4	6	1
+Follower of The One	59	1	1
+Follower of The One	455	146	1
+Fortuitous Hes-Yutt Van	4	6	1
+Fortuitous Hes-Yutt Van	59	0	1
+Fortuitous Hes-Yutt Van	455	202	1
+Fresh Martial Artist	4	2	1
+Fresh Martial Artist	59	2	1
+Fresh Martial Artist	455	118	1
+Frost Demon	4	6	6
+Frost Demon	59	0	6
+Frost Demon	455	180	6
+Frosty Rafter	4	6	20
+Frosty Rafter	59	0	20
+Frosty Rafter	455	175	20
+Frosty Rafter - Marked by Vanya	4	6	6
+Frosty Rafter - Marked by Vanya	59	0	6
+Frosty Rafter - Marked by Vanya	455	175	6
+Frosty Rafterr - Twice Marked	4	6	4
+Frosty Rafterr - Twice Marked	59	0	4
+Frosty Rafterr - Twice Marked	455	175	4
+GalacTech WF MK II	4	6	1
+GalacTech WF MK II	59	1	1
+GalacTech WF MK II	455	16	1
+Guardian Conductor of Speed	4	0	1
+Guardian Conductor of Speed	59	0	1
+Guardian Conductor of Speed	455	152	1
+Guardian Conductor of Tapping	4	0	1
+Guardian Conductor of Tapping	59	0	1
+Guardian Conductor of Tapping	455	152	1
+Guardian of Strife	4	6	8
+Guardian of Strife	59	0	8
+Guardian of Strife	455	207	8
+Hardened Convict	4	1	3
+Hardened Convict	59	2	3
+Hardened Convict	455	100	3
+Harry	4	1	1
+Harry	59	2	1
+Harry	455	2	1
+Heckler of Amity	4	6	6
+Heckler of Amity	59	1	6
+Heckler of Amity	455	207	6
+Heckler of Dreams	4	6	7
+Heckler of Dreams	59	1	7
+Heckler of Dreams	455	171	7
+Heckler of Life	4	6	6
+Heckler of Life	59	1	6
+Heckler of Life	455	171	6
+Heckler of the Hourglass	4	6	2
+Heckler of the Hourglass	59	1	2
+Heckler of the Hourglass	455	207	2
+Hellion Fanatic	4	7	1
+Hellion Fanatic	59	1	1
+Hellion Fanatic	455	180	1
+Hiisi Runner	4	4	5
+Hiisi Runner	59	1	5
+Hiisi Runner	455	207	5
+Hiisian Steed - Tainted	4	6	5
+Hiisian Steed - Tainted	59	0	5
+Hiisian Steed - Tainted	455	207	5
+Icy Shadow	4	6	14
+Icy Shadow	59	0	14
+Ikaria	4	6	1
+Ikaria	59	1	1
+Ikaria	455	207	1
+Imperturbable  Eremite	4	6	1
+Imperturbable  Eremite	59	0	1
+Imperturbable  Eremite	455	207	1
+Investigator Marciello	4	1	1
+Investigator Marciello	59	2	1
+Investigator Marciello	455	137	1
+Ipakut	4	6	1
+Ipakut	59	0	1
+Ipakut	455	207	1
+Jaden Next	4	1	1
+Jaden Next	59	2	1
+Jaden Next	455	103	1
+Lance Hereda	4	4	1
+Lance Hereda	59	1	1
+Lance Hereda	455	105	1
+Lefkada	4	6	1
+Lefkada	59	1	1
+Lefkada	455	207	1
+Life-Stopper	4	6	23
+Life-Stopper	59	1	23
+Life-Stopper	455	27	23
+Lithe Stalker	4	6	1
+Lithe Stalker	59	0	1
+Lithe Stalker	455	207	1
+Magnanimous Spirit	59	3	8
+Malah Eadem	4	6	1
+Malah Eadem	59	0	1
+Malah Eadem	455	207	1
+Malah-Ea	4	6	5
+Malah-Ea	59	0	5
+Malah-Ea	455	207	5
+Malah-Extus	4	6	10
+Malah-Extus	59	0	10
+Malah-Extus	455	207	10
+Manteze Decurion	4	7	5
+Manteze Decurion	59	1	5
+Manteze Decurion	455	33	5
+Maywaqaham	4	6	1
+Maywaqaham	59	0	1
+Maywaqaham	455	207	1
+Meager Stalker	4	6	1
+Meager Stalker	59	0	1
+Meager Stalker	455	207	1
+Medusa Elite Soldier	4	7	35
+Medusa Elite Soldier	59	3	35
+Medusa Elite Soldier	455	41	35
+Medusa Elite Soldier Elder	4	7	1
+Medusa Elite Soldier Elder	59	3	1
+Medusa Elite Soldier Elder	455	41	1
+Medusa Entertainer	4	7	2
+Medusa Entertainer	59	3	2
+Medusa Entertainer	455	41	2
+Medusa Grandmatriarch	4	7	3
+Medusa Grandmatriarch	59	3	3
+Medusa Grandmatriarch	455	41	3
+Medusa Hunter	4	7	4
+Medusa Hunter	59	3	4
+Medusa Hunter	455	41	4
+Memorial Caretaker	4	7	3
+Memorial Caretaker	59	1	3
+Memorial Caretaker	455	200	3
+Metalomania	4	6	1
+Metalomania	59	0	1
+Metalomania	455	69	1
+Miska Verone	4	1	1
+Miska Verone	59	3	1
+Miska Verone	455	103	1
+Mortiig of the Hourglass	4	6	7
+Mortiig of the Hourglass	59	0	7
+Mortiig of the Hourglass	455	207	7
+Murderous Prisoner	4	1	1
+Murderous Prisoner	59	2	1
+Murderous Prisoner	455	85	1
+Nimble Stalker	4	6	1
+Nimble Stalker	59	0	1
+Nimble Stalker	455	207	1
+Notum Scourge	4	1	13
+Notum Scourge	59	3	13
+Notum Scourge	455	174	13
+Novice OT Techno-Architect	4	3	2
+Novice OT Techno-Architect	59	2	2
+Novice OT Techno-Architect	455	102	2
+One Who Lights The Way	4	7	1
+One Who Lights The Way	59	1	1
+One Who Lights The Way	455	200	1
+Penley Meer	4	1	1
+Penley Meer	59	2	1
+Penley Meer	455	158	1
+Penumbral Spirit Hunter	4	6	29
+Penumbral Spirit Hunter	59	0	29
+Penumbral Spirit Hunter	455	211	29
+Perimeter Enforcement	4	4	8
+Perimeter Enforcement	59	1	8
+Perimeter Enforcement	455	2	8
+Phlegmatic Eremite	4	6	1
+Phlegmatic Eremite	59	0	1
+Phlegmatic Eremite	455	207	1
+Poisonous Prisoner	4	1	1
+Poisonous Prisoner	59	2	1
+Poisonous Prisoner	455	85	1
+Primal Chirop	4	6	8
+Primal Chirop	59	1	8
+Primal Chirop	455	76	8
+Prime Devourer of Light - Leader	4	1	10
+Prime Devourer of Light - Leader	59	2	10
+Prime Devourer of Light - Leader	455	195	10
+Rap Mamba	4	6	17
+Rap Mamba	59	1	17
+Rap Mamba	455	27	17
+Rawa-El - Marked!	4	6	8
+Rawa-El - Marked!	59	0	8
+Rawa-El - Marked!	455	202	8
+Research Analyst	4	3	8
+Research Analyst	59	2	8
+Research Analyst	455	2	8
+Riven Rafter	4	6	1
+Riven Rafter	59	0	1
+Riven Rafter	455	175	1
+Rob Mackey	4	1	1
+Rob Mackey	59	2	1
+Rob Mackey	455	2	1
+Rocco Mustache	4	1	1
+Rocco Mustache	59	2	1
+Rocco Mustache	455	105	1
+Rookie OT Techhunter	4	1	2
+Rookie OT Techhunter	59	3	2
+Rookie OT Techhunter	455	107	2
+Rueben Harnett	4	1	1
+Rueben Harnett	59	2	1
+Rueben Harnett	455	105	1
+Rugged Rafter	4	6	1
+Rugged Rafter	59	0	1
+Rugged Rafter	455	175	1
+Sally Tall	4	2	1
+Sally Tall	59	3	1
+Sally Tall	455	137	1
+Sand Mantis Hive Guardian	4	6	44
+Sand Mantis Hive Guardian	59	1	44
+Sand Mantis Hive Guardian	455	39	44
+Savvy Spinetooth	4	6	10
+Savvy Spinetooth	59	0	10
+Savvy Spinetooth	455	207	10
+Scourge-Class Slayerdroid	4	6	8
+Scourge-Class Slayerdroid	59	1	8
+Scourge-Class Slayerdroid	455	64	8
+Seasoned OT Nano-Technician	4	1	1
+Seasoned OT Nano-Technician	59	3	1
+Seasoned OT Nano-Technician	455	108	1
+Seasoned Poacher	4	1	2
+Seasoned Poacher	59	2	2
+Seasoned Poacher	455	120	2
+Seasoned Rustler	4	2	3
+Seasoned Rustler	59	2	3
+Seasoned Rustler	455	120	3
+Senior ICC Representative	4	1	2
+Senior ICC Representative	455	0	2
+Shade-Y42 Escapee	4	7	1
+Shade-Y42 Escapee	59	2	1
+Shade-Y42 Escapee	455	60	1
+Shade-Y42 Public Enemy	4	7	5
+Shade-Y42 Public Enemy	59	2	5
+Shade-Y42 Public Enemy	455	60	5
+Shade-Y42 Runaway	4	7	1
+Shade-Y42 Runaway	59	2	1
+Shade-Y42 Runaway	455	60	1
+Shadowmane	4	6	1
+Shadowmane	59	0	1
+Shadowmane	455	207	1
+Skedaddling Spirit	4	1	1
+Skedaddling Spirit	59	3	1
+Skedaddling Spirit	455	170	1
+Skyros	4	6	1
+Skyros	59	1	1
+Skyros	455	207	1
+Sleet	4	6	1
+Sleet	59	0	1
+Soft Clan Informer	4	2	1
+Soft Clan Informer	59	2	1
+Soft Clan Informer	455	101	1
+Solomonne	4	1	1
+Solomonne	59	2	1
+Solomonne	455	1	1
+Son-Len - Blessed by Cama	4	6	4
+Son-Len - Blessed by Cama	59	0	4
+Son-Len - Blessed by Cama	455	202	4
+Spirit Trapper	4	6	1
+Spirit Trapper	59	0	1
+Spirit Trapper	455	207	1
+Spiritual Destroyer	4	6	3
+Spiritual Destroyer	59	0	3
+Spiritual Destroyer	455	174	3
+Spiritual Prisoner	4	1	1
+Spiritual Prisoner	59	2	1
+Spiritual Prisoner	455	85	1
+Splintered Spinetooth	4	6	15
+Splintered Spinetooth	59	0	15
+Splintered Spinetooth	455	207	15
+Stalking Predator - Leader	4	6	24
+Stalking Predator - Leader	59	0	24
+Stalking Predator - Leader	455	181	24
+Stefan Messamore	4	4	1
+Stefan Messamore	59	1	1
+Stefan Messamore	455	105	1
+Taigan Chimera	4	6	10
+Taigan Chimera	59	0	10
+Taigan Chimera	455	207	10
+Taigan Razorclaw	4	6	20
+Taigan Razorclaw	59	0	20
+Taigan Razorclaw	455	207	20
+Taigan Stalker - Marked by Vanya	4	6	11
+Taigan Stalker - Marked by Vanya	59	0	11
+Taigan Stalker - Marked by Vanya	455	207	11
+Temporal Prisoner	4	1	1
+Temporal Prisoner	59	2	1
+Temporal Prisoner	455	85	1
+The Heckler's Vindicator	4	6	13
+The Heckler's Vindicator	59	0	13
+The Heckler's Vindicator	455	207	13
+The Iron Reet	4	1	1
+The Iron Reet	59	0	1
+The Iron Reet	455	90	1
+The Mortiig's Vindicator	4	6	8
+The Mortiig's Vindicator	59	0	8
+The Mortiig's Vindicator	455	207	8
+Two-Time Maloney	4	4	1
+Two-Time Maloney	59	1	1
+Two-Time Maloney	455	103	1
+Unexplained Alien Tower	4	6	1
+Unexplained Alien Tower	59	0	1
+Unexplained Alien Tower	455	234	1
+Vadleany	4	6	1
+Vadleany	59	0	1
+Vadleany	455	207	1
+Vamoosing Spirit	4	1	1
+Vamoosing Spirit	59	3	1
+Vamoosing Spirit	455	170	1
+Veteran OT Doctor	4	1	1
+Veteran OT Doctor	59	3	1
+Veteran OT Doctor	455	109	1
+Visionist Eckel-Nar Van	4	6	1
+Visionist Eckel-Nar Van	59	0	1
+Visionist Eckel-Nar Van	455	202	1
+Visionist Man-Bhotaar Van	4	6	1
+Visionist Man-Bhotaar Van	59	0	1
+Visionist Man-Bhotaar Van	455	202	1
+Voluminous Spirit - Marked by Vanya	4	1	8
+Voluminous Spirit - Marked by Vanya	59	2	8
+Voluminous Spirit - Marked by Vanya	455	170	8
+Waqamawi	4	6	1
+Waqamawi	59	0	1
+Waqamawi	455	207	1
+Weaver of Spirits	4	6	16
+Weaver of Spirits	59	0	16
+Weaver of Spirits	455	183	16
+Yuttos Penumbra Geosurvey Dog	4	6	2
+Yuttos Penumbra Geosurvey Dog	59	0	2
+Yuttos Penumbra Geosurvey Dog	455	200	2
+Zaven Areyan	4	4	1
+Zaven Areyan	59	1	1
+Zaven Areyan	455	158	1
