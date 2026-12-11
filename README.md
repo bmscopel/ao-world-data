@@ -21,6 +21,8 @@ All files are UTF-8, tab-separated, with one header line.
 | data/npc-credits.tsv | 181 | Credits on corpses. |
 | data/npc-weapons.tsv | 112 | Weapon items NPCs attacked with, by name. |
 | data/spawn-weapons.tsv | 407 | Weapons per spawn hash. |
+| data/weapon-pools.tsv | 218 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
+| data/npc-looks.tsv | 1565 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
 | data/named-spots.tsv | 83 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |

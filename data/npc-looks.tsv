@@ -1,0 +1,1566 @@
+hash	name	field	value	source
+UIRC	Unicorn Recruiter	meshes	1:244838:0:2	capture
+UNAC	Unicorn Access Supervisor	meshes	1:244838:0:2	capture
+N410	Unicorn Security Administrator	meshes	0:234530:0:0|0:40694:0:4|1:244840:0:2	capture
+RNUG	Researcher - Miranda Prue	textures	1:247963 2:40968 3:247917 4:248056	capture
+UNAC	Unicorn Access Supervisor	stat:4	1	capture
+UNAC	Unicorn Access Supervisor	stat:59	2	capture
+UIGU	Unicorn Guard	stat:4	1	capture
+UIGU	Unicorn Guard	stat:59	2	capture
+01V1	Dockworker	textures	0:295555 1:295553 2:295554 3:295552 4:295556	capture
+10T1	Guard	stat:64	40111	capture
+10T1	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+15T2	Guard	stat:64	40111	capture
+15T2	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+17TO	Guard	stat:64	40111	capture
+17TO	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+1CCL	1st Class Scout Patroller	meshes	0:20047:31719:2|1:254900:0:2	capture
+1CCL	1st Class Scout Patroller	stat:64	40209	capture
+1CCL	1st Class Scout Patroller	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+1SCA	1st Class Guard Patroller	stat:64	40111	capture
+1SCA	1st Class Guard Patroller	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+1SCS	1st Class Scout Private	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+20TO	Guard	stat:64	40111	capture
+20TO	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+60T1	Guard	stat:64	40111	capture
+60T1	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+7QGB	Guard	stat:64	40111	capture
+7QGB	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+AACE	Guard	stat:64	40111	capture
+AACE	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ADDA	Guard	stat:64	40111	capture
+ADDA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+AEFC	Sergeant Eddy	meshes	0:20104:0:2|1:35564:0:2	capture
+AEFC	Sergeant Eddy	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+AEHN	Agency Handler	textures	1:247966 2:247977 3:247920 4:248016	capture
+AEPS	Acidic Prisoner	stat:64	116711	capture
+AEPS	Acidic Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+AKIN	Guard	stat:64	40111	capture
+AKIN	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ALGO	Alan Goodwin	textures	1:247933 2:247977 3:247887 4:248016	capture
+ALGR	Guard	stat:64	40111	capture
+ALGR	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ALOD	Alvin Odeleder	meshes	1:35543:0:2	capture
+ALOD	Alvin Odeleder	stat:64	40271	capture
+ALOD	Alvin Odeleder	textures	1:9613 2:9619 3:9606 4:9626	capture
+ANFR	Anita Franklin	meshes	0:20091:40992:2	capture
+ANFR	Anita Franklin	textures	1:40943 2:42260 3:40922 4:40911	capture
+ANKI	Guard	stat:64	40111	capture
+ANKI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+APCM	Apprentice Clan Meta-Physicist	meshes	0:20108:55996:2|1:154305:0:2|2:154299:0:2	capture
+APCM	Apprentice Clan Meta-Physicist	stat:64	40187	capture
+APCM	Apprentice Clan Meta-Physicist	textures	1:151901 3:151902 4:151900	capture
+APOT	Apprentice OT Nano-Technician	meshes	0:20091:0:2|1:233251:0:2	capture
+APOT	Apprentice OT Nano-Technician	stat:64	40629	capture
+APOT	Apprentice OT Nano-Technician	textures	0:9264 1:21826 2:21818 3:21821 4:21833	capture
+AQPY	Advanced Quality Pharmacist	meshes	1:7777:0:2	capture
+AQPY	Advanced Quality Pharmacist	stat:64	40151	capture
+AQPY	Advanced Quality Pharmacist	textures	1:30862 2:40903 3:30839 4:30886	capture
+ARVI	Guard	stat:64	40111	capture
+ARVI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ARVN	Guard	stat:64	40111	capture
+ARVN	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ASAN	Ash Andersen	textures	1:21825 2:15807 3:21820 4:21832	capture
+AYTH	Elian Zuwadza	meshes	1:18483:0:2	capture
+AYTH	Elian Zuwadza	stat:64	40672	capture
+AYTH	Elian Zuwadza	textures	1:9609 2:14050 3:87439 4:14051	capture
+BARL	Guard	stat:64	40111	capture
+BARL	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+BART	Bartender	meshes	1:7777:0:2	capture
+BART	Bartender	stat:64	40209	capture
+BART	Bartender	textures	1:30862 2:40903 3:30839 4:30886	capture
+BBAN	Beebela Andravita	textures	1:42243 2:42260 3:42241 4:42242	capture
+BCTX	Bronto Chef	meshes	1:7777:0:2	capture
+BCTX	Bronto Chef	textures	1:30862 2:40903 3:30839 4:30886	capture
+BE_A	Donald Sosnowski	textures	1:118176 2:118177 3:118179 4:118178	capture
+BHSE	Guard	stat:64	40111	capture
+BHSE	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+BIRV	Magnus Galway	textures	1:42249 2:42260 3:42247 4:42248	capture
+BJLN	Field Commander Lock	meshes	0:120604:120605:2|1:21124:0:2	capture
+BJLN	Field Commander Lock	textures	0:99761 1:99756 2:99753 3:99754 4:99755	capture
+BLHT	Black Hat	meshes	0:20109:245921:2|1:264704:0:2	capture
+BLHT	Black Hat	stat:64	40694	capture
+BLHT	Black Hat	textures	0:245920 1:245918 2:245919 3:245917 4:245922	capture
+BMSX	Suir-Dura	meshes	1:234632:0:2	capture
+BNCI	Blind Cultist	meshes	0:20057:161720:2|0:20059:0:0	capture
+BNCI	Blind Cultist	textures	1:161710 2:161715 3:161705 4:161725	capture
+BOBJ	Guard	stat:64	40111	capture
+BOBJ	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+BODO	Bronto Drover	meshes	0:20005:0:2|1:35566:0:2	capture
+BODO	Bronto Drover	stat:64	40103	capture
+BODO	Bronto Drover	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+BRDR	Bronto Drover Apprentice	meshes	0:20009:0:2|1:99154:0:2	capture
+BRDR	Bronto Drover Apprentice	textures	0:9408 1:8741 2:9416 3:9400 4:9417	capture
+BSMF	Guard	stat:64	40111	capture
+BSMF	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+BUBA	Burger Bar Guard	meshes	0:20009:0:2|1:99154:0:2	capture
+BUBA	Burger Bar Guard	textures	0:9408 1:8741 2:9416 3:9400 4:9417	capture
+BWCM	Bartender	meshes	1:7777:0:2	capture
+BWCM	Bartender	stat:64	40209	capture
+BWCM	Bartender	textures	1:30862 2:40903 3:30839 4:30886	capture
+BWSY	Suir-Shelet, The Custodian	meshes	1:234632:0:2	capture
+BYPZ	Tuxedo - Deluxe Edition	textures	1:285065 2:285029 3:285025 4:285028	capture
+CACZ	Careless Citizen	meshes	0:204895:0:0|1:258983:0:2	capture
+CACZ	Careless Citizen	textures	1:247939 2:247978 3:247893 4:248018	capture
+CAQA	Clan Advanced Quality Armorer	meshes	1:7777:0:2	capture
+CAQA	Clan Advanced Quality Armorer	stat:64	40694	capture
+CAQA	Clan Advanced Quality Armorer	textures	1:37030 2:40903 3:37031 4:30883	capture
+CAQP	Clan Advanced Quality Pharmacist	meshes	1:7777:0:2	capture
+CAQP	Clan Advanced Quality Pharmacist	stat:64	40209	capture
+CAQP	Clan Advanced Quality Pharmacist	textures	1:37030 2:40903 3:37031 4:30883	capture
+CATM	Clan Advanced Tradeskills Merchant	meshes	1:7777:0:2	capture
+CATM	Clan Advanced Tradeskills Merchant	stat:64	40694	capture
+CATM	Clan Advanced Tradeskills Merchant	textures	1:37030 2:40903 3:37031 4:30883	capture
+CBUT	Guard	stat:64	40111	capture
+CBUT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+CCUJ	Man-At-Arms	meshes	0:32155:0:2|1:96330:0:2|3:32187:0:0|4:32187:0:0	capture
+CCUJ	Man-At-Arms	stat:64	40694	capture
+CCUJ	Man-At-Arms	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+CDSO	Commander Lang	meshes	0:20060:31712:2|1:35547:0:2	capture
+CDSO	Commander Lang	stat:64	40215	capture
+CDSO	Commander Lang	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+CFPE	Clan Food Provider	meshes	1:7777:0:2	capture
+CFPE	Clan Food Provider	stat:64	40171	capture
+CFPE	Clan Food Provider	textures	1:37030 2:40903 3:37031 4:30883	capture
+CHDO	Chang Dong	meshes	0:20108:55998:2	capture
+CHDO	Chang Dong	textures	0:117653 1:45765 2:45792 3:45766 4:45764	capture
+CHOT	Chatty OT Bartender	meshes	1:7777:0:2	capture
+CHOT	Chatty OT Bartender	textures	1:30862 2:40903 3:30839 4:30886	capture
+CIAD	Guard	stat:64	40111	capture
+CIAD	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+CLBG	Guard	stat:64	40111	capture
+CLBG	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+CLGD	Guide	textures	1:42239 2:42260 3:42240 4:42261	capture
+CLZA	Guard	stat:64	40111	capture
+CLZA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+CMCH	Commander Charm	meshes	0:20094:31712:2|1:35564:0:2	capture
+CMCH	Commander Charm	stat:64	40629	capture
+CMCH	Commander Charm	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+CMEH	Clan Basic Tools Merchant	meshes	1:7777:0:2	capture
+CMEH	Clan Basic Tools Merchant	stat:64	40111	capture
+CMEH	Clan Basic Tools Merchant	textures	1:37030 2:40903 3:37031 4:30883	capture
+CMMN	Colonel Frank Kaehler	meshes	1:96305:0:2	capture
+CMMN	Colonel Frank Kaehler	textures	0:117653 1:22572 2:42260 3:22544 4:22631	capture
+CMSL	Guard	stat:64	40111	capture
+CMSL	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+CMWW	Computer Merchant	meshes	1:7777:0:2	capture
+CMWW	Computer Merchant	textures	1:30862 2:40903 3:30839 4:30886	capture
+CNBO	Commander Bo	meshes	0:20103:0:2|1:21037:0:2	capture
+CNBO	Commander Bo	stat:64	40694	capture
+CNBO	Commander Bo	textures	0:15810 1:15813 2:15811 3:15812 4:15804	capture
+CNSA	Commander Soul	meshes	0:20111:31712:2	capture
+CNSA	Commander Soul	textures	0:22614 1:22649 2:22602 3:22556 4:22644	capture
+CNST	Coordinator Staple	meshes	0:120599:0:2|1:7830:0:2	capture
+CNST	Coordinator Staple	stat:64	40138	capture
+CNST	Coordinator Staple	textures	0:99752 1:99757 2:99760 3:99758 4:99759	capture
+COBR	Commander Bart	meshes	0:20043:31712:2|1:20720:0:2	capture
+COBR	Commander Bart	stat:64	40173	capture
+COBR	Commander Bart	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+COCN	Commander Cunning	meshes	0:20043:31712:2|1:7820:0:2	capture
+COCN	Commander Cunning	stat:64	40173	capture
+COCN	Commander Cunning	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+COFI	Commander Finch	meshes	0:20111:31712:2|1:35564:0:2	capture
+COFI	Commander Finch	stat:64	40694	capture
+COFI	Commander Finch	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+COGE	Commander Grieg	meshes	0:20009:31712:2|1:35554:0:2	capture
+COGE	Commander Grieg	stat:64	40111	capture
+COGE	Commander Grieg	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+COJE	Commander Joe	meshes	0:20103:0:2|1:21037:0:2	capture
+COJE	Commander Joe	stat:64	40694	capture
+COJE	Commander Joe	textures	0:15810 1:15813 2:15811 3:15812 4:15804	capture
+COSY	Coordinator Shelly	meshes	0:20092:96155:2	capture
+COSY	Coordinator Shelly	stat:64	40629	capture
+COSY	Coordinator Shelly	textures	0:99775 1:99774 2:99773 3:99776 4:99772	capture
+CPCC	Crypto Cracker	meshes	0:20033:163339:2|1:233252:0:2	capture
+CPCC	Crypto Cracker	stat:64	40171	capture
+CPCC	Crypto Cracker	textures	0:163338 1:163336 2:163337 3:163335 4:163340	capture
+CRSS	Coordinator Santos	meshes	0:20040:0:2	capture
+CRSS	Coordinator Santos	stat:64	40187	capture
+CRSS	Coordinator Santos	textures	0:9264 1:21826 2:21818 3:21821 4:21833	capture
+CRTH	Christian Thorwaldsen	textures	1:42243 2:42260 3:42241 4:42242	capture
+CSQA	Clan Superior Quality Armorer	meshes	1:7777:0:2	capture
+CSQA	Clan Superior Quality Armorer	textures	1:37030 2:40903 3:37031 4:30883	capture
+CSQW	Clan Superior Quality Weaponsdealer	meshes	1:7777:0:2	capture
+CSQW	Clan Superior Quality Weaponsdealer	textures	1:37030 2:40903 3:37031 4:30883	capture
+CZCT	Guard	stat:64	40111	capture
+CZCT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DC00	Guard	stat:64	40111	capture
+DC00	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DC01	Guard	stat:64	40111	capture
+DC01	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DC02	Guard	stat:64	40111	capture
+DC02	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DC03	Guard	stat:64	40111	capture
+DC03	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DCO4	Guard	stat:64	40111	capture
+DCO4	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DCO5	Guard	stat:64	40111	capture
+DCO5	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DCO6	Guard	stat:64	40111	capture
+DCO6	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DEBG	1st Class Guard Patroller	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+DEIV	Explosive Prisoner	stat:64	116711	capture
+DEIV	Explosive Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+DEPI	Deadly Prisoner	stat:64	116711	capture
+DEPI	Deadly Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+DFPA	Defense Patroller	meshes	0:19997:31718:2|1:35566:0:2	capture
+DFPA	Defense Patroller	stat:64	40111	capture
+DFPA	Defense Patroller	textures	0:22606 1:22569 2:22593 3:22542 4:27608	capture
+DICA	Diviner Cama Mara-Ruth	meshes	1:234632:0:2	capture
+DIFO	Diamondine Trainee	meshes	1:31861:0:2	capture
+DIFO	Diamondine Trainee	stat:64	40214	capture
+DIFO	Diamondine Trainee	textures	0:9418 1:22571 2:9420 3:9419 4:22626	capture
+DMSG	Den Smuggler Broker	meshes	0:20068:0:2|1:7832:0:2	capture
+DMSG	Den Smuggler Broker	textures	0:96096 1:96099 2:9617 3:9266 4:96097	capture
+DNSL	Den Smuggler Pilot	meshes	1:7802:0:2	capture
+DNSL	Den Smuggler Pilot	textures	0:9418 1:8729 2:9420 3:9455 4:9456	capture
+DNSM	Den Smuggler Thug	stat:64	40249	capture
+DNSU	Den Smuggler Technician	meshes	0:20064:0:2|1:7777:0:2	capture
+DNSU	Den Smuggler Technician	textures	0:9418 1:14052 2:9420 3:9455 4:9456	capture
+DNVE	Den Veteran Smuggler	stat:64	40694	capture
+DOGI	Devoted Gil Mara-Shan	meshes	1:234632:0:2	capture
+DOGL	Devoted Gal Kald-Zean	meshes	1:234632:0:2	capture
+DONR	Doctor Neraal	meshes	0:265748:0:2|1:264694:0:2	capture
+DONR	Doctor Neraal	stat:64	40691	capture
+DONR	Doctor Neraal	textures	0:265548 1:265556 2:265546 3:265552 4:265550	capture
+DPJT	Guard	stat:64	40111	capture
+DPJT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DQFQ	Guard	stat:64	40111	capture
+DQFQ	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DRJE	Guard	stat:64	40111	capture
+DRJE	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DRTH	Daria Marie Walzer	textures	1:30859 2:30869 3:87434 4:30884	capture
+DSPS	Diseased Prisoner	stat:64	116711	capture
+DSPS	Diseased Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+DTBE	Dust Brigade Commando	meshes	0:278822:0:2	capture
+DTGL	Devoted Gal Nuir-Fala	meshes	1:234632:0:2	capture
+DTND	Guard	stat:64	40111	capture
+DTND	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+DUBD	Dust Brigade Sniper	meshes	0:278821:0:2|1:264701:0:2	capture
+DUBD	Dust Brigade Sniper	stat:64	40694	capture
+DYSA	Danny Sawyer	meshes	0:234533:0:0|5:214621:213830:0	capture
+DYSA	Danny Sawyer	stat:64	40249	capture
+DYSA	Danny Sawyer	textures	0:164805 1:164803 2:164804 3:164802 4:164806	capture
+ECOC	Ecclesiast Ocra Lux	meshes	1:234632:0:2	capture
+ECOF	Exchange Officer of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+ECOF	Exchange Officer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+EGMO	Engineer Moses	stat:64	40687	capture
+EGMO	Engineer Moses	textures	0:9422 1:8736 2:9424 3:9423 4:9425	capture
+EIQU	Janella Gheron	meshes	0:20046:31745:2	capture
+EIQU	Janella Gheron	stat:64	40214	capture
+EIQU	Janella Gheron	textures	0:22603 1:9410 2:22590 3:22539 4:9411	capture
+ELFA	Guard	stat:64	40111	capture
+ELFA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ELKI	Guard	stat:64	40111	capture
+ELKI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+EMGJ	1st Class Defense Patroller	meshes	0:19997:31719:2|1:254902:0:2	capture
+EMGJ	1st Class Defense Patroller	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+ENMP	Engineer Maple	stat:64	40687	capture
+ENMP	Engineer Maple	textures	0:22614 1:22649 2:22602 3:22556 4:22644	capture
+EQVD	Eron-Cur - Leader	meshes	1:233207:0:2	capture
+E_AU	Chong Matt	stat:64	40111	capture
+FAUN	Guard	stat:64	40111	capture
+FAUN	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+FBLC	Andre Bottle	meshes	3:267869:0:0|4:267869:0:0	capture
+FBLC	Andre Bottle	stat:64	223931	capture
+FBLC	Andre Bottle	textures	0:265654 1:265650 2:265652 3:265658 4:265656	capture
+FECL	Freshman Clan Doctor	meshes	1:136588:0:2	capture
+FECL	Freshman Clan Doctor	stat:64	40651	capture
+FECL	Freshman Clan Doctor	textures	0:151870 1:120627 2:151871 3:120625 4:120626	capture
+FECO	Female Corporal	meshes	0:20089:0:2|1:35566:0:2	capture
+FECO	Female Corporal	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+FEEL	Female Elite Guard	meshes	0:20089:0:2|1:35566:0:2	capture
+FEEL	Female Elite Guard	stat:64	40629	capture
+FEEL	Female Elite Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+FEGU	Female Guard	meshes	0:20089:0:2|1:35566:0:2	capture
+FEGU	Female Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+FEKN	Female Knight Guard	meshes	0:32154:0:2|1:35554:0:2|3:32189:0:0|4:32189:0:0	capture
+FEKN	Female Knight Guard	stat:64	40651	capture
+FEKN	Female Knight Guard	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+FEPA	ICC Peacekeeper	meshes	0:266647:286562:2|1:262556:0:2|3:286461:0:0	capture
+FESN	Female Senior Watcher	stat:64	40634	capture
+FESN	Female Senior Watcher	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+FEVE	Female Veteran Knight Guard	meshes	0:32152:0:2|1:7814:0:2|3:32184:0:0|4:32184:0:0	capture
+FEVE	Female Veteran Knight Guard	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+FEWT	Female Watcher	meshes	0:20094:31712:2|1:27723:0:2	capture
+FEWT	Female Watcher	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+FHOT	Freshman OT Adventurer	meshes	0:265726:0:2|1:264692:0:2|2:262517:0:2	capture
+FHOT	Freshman OT Adventurer	textures	0:265520 1:265516 2:265518 3:265524 4:265522	capture
+FMSE	Female Sergeant	meshes	0:20021:0:2|1:35566:0:2	capture
+FMSE	Female Sergeant	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+FMSN	Senior ICC Representative	meshes	0:265793:286562:2|1:262556:0:2|3:286446:0:0	capture
+FMSN	Senior ICC Representative	stat:64	40687	capture
+FMSN	Senior ICC Representative	textures	0:286229 1:286227 2:286228 3:286226 4:286225	capture
+FOPV	Guard	stat:64	40111	capture
+FOPV	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+FOYM	Commander Mo	meshes	0:20103:0:2|1:21037:0:2	capture
+FOYM	Commander Mo	textures	0:15810 1:15813 2:15811 3:15812 4:15804	capture
+GAOT	Valkyrie of the Triumvirate	meshes	0:20060:0:2|1:15827:0:2	capture
+GAOT	Valkyrie of the Triumvirate	stat:64	40214	capture
+GAOT	Valkyrie of the Triumvirate	textures	0:99761 1:9415 2:99753 3:99754 4:9417	capture
+GAPT	Guard Patroller	stat:64	40694	capture
+GCRC	Galway County Ranger	meshes	0:20106:0:2|1:35566:0:2	capture
+GCRC	Galway County Ranger	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+GEFE	General Freewheeler	meshes	0:20106:0:2|1:35564:0:2	capture
+GEFE	General Freewheeler	stat:64	40694	capture
+GEFE	General Freewheeler	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+GEKA	General Kaehler Jr.	meshes	0:20106:0:2|1:35564:0:2	capture
+GEKA	General Kaehler Jr.	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+GEKR	General Kronillis	meshes	0:278824:0:2	capture
+GENI	General Nirtox	meshes	0:278824:0:2	capture
+GENI	General Nirtox	stat:64	40635	capture
+GEVI	General Vivyan	meshes	0:278824:0:2	capture
+GEVI	General Vivyan	stat:64	40634	capture
+GFHX	Field Commander Wock	meshes	0:22279:31745:2|1:20720:0:2	capture
+GFHX	Field Commander Wock	textures	0:22603 1:22564 2:22590 3:22539 4:22620	capture
+GNHA	General Hardbuckle	stat:64	40677	capture
+GNHA	General Hardbuckle	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+GRJO	Guard	stat:64	40111	capture
+GRJO	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+GTPM	Guard	stat:64	40111	capture
+GTPM	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+H008	Seasoned OT Soldier	meshes	0:20020:0:2|1:15839:0:2	capture
+H008	Seasoned OT Soldier	stat:64	40138	capture
+H008	Seasoned OT Soldier	textures	0:9422 1:8729 2:9618 3:9605 4:9421	capture
+H094	Rookie Clan Trader	meshes	1:99154:0:2	capture
+H094	Rookie Clan Trader	stat:64	40629	capture
+H094	Rookie Clan Trader	textures	0:9452 1:42244 2:45792 3:9451 4:42245	capture
+H139	Rookie Clan Doctor	meshes	1:7777:0:2	capture
+H139	Rookie Clan Doctor	stat:64	40173	capture
+H292	Hardened Criminal	meshes	1:30238:0:2	capture
+H292	Hardened Criminal	stat:64	40629	capture
+H558	Seasoned OT Marksman	meshes	0:20088:40993:2|1:15839:0:2	capture
+H558	Seasoned OT Marksman	stat:64	40634	capture
+H558	Seasoned OT Marksman	textures	0:27656 1:8729 2:22595 3:22546 4:22633	capture
+H579	Ace OT Mercenary	meshes	0:19994:0:2|1:15839:0:2	capture
+H579	Ace OT Mercenary	stat:64	40105	capture
+H579	Ace OT Mercenary	textures	0:9418 1:8729 2:9420 3:9419 4:9421	capture
+H697	Seasoned Ruffian	stat:64	40635	capture
+H762	Skilled Clan Sharpshooter	meshes	0:20004:40993:2|1:15839:0:2	capture
+H762	Skilled Clan Sharpshooter	stat:64	40103	capture
+H762	Skilled Clan Sharpshooter	textures	0:27656 1:8729 2:22595 3:22546 4:22633	capture
+H789	Ace OT Spy	meshes	0:20065:0:2|1:15839:0:2	capture
+H789	Ace OT Spy	stat:64	40249	capture
+H789	Ace OT Spy	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+H872	Skilled Virusbuilder	meshes	1:7777:0:2	capture
+H872	Skilled Virusbuilder	stat:64	40171	capture
+H872	Skilled Virusbuilder	textures	0:14048 1:9610 2:9616 3:9602 4:9623	capture
+H918	Guard	stat:64	40111	capture
+H918	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+H919	Guard	stat:64	40111	capture
+H919	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+H921	Guard	stat:64	40111	capture
+H921	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+HCEI	Venerable Ecclesiast Ocra Lum	meshes	1:234632:0:2	capture
+HEVR	Guard	stat:64	40111	capture
+HEVR	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+HHEL	Venerable Ecclesiast Cama Bela	meshes	1:234632:0:2	capture
+HM00	Home Guard	textures	1:99786 2:9615 3:87439 4:9622	capture
+HOOX	Guard	stat:64	40111	capture
+HOOX	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+IACR	Guard	stat:64	40111	capture
+IACR	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+IDSC	Guard	stat:64	40111	capture
+IDSC	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+IEPP	Greedy Shade	meshes	0:214559:214490:2|1:204732:0:2|2:226469:0:2	capture
+IEPP	Greedy Shade	stat:64	40223	capture
+IEPP	Greedy Shade	textures	0:215431 1:216740 2:215436 3:216769 4:216761	capture
+IEVR	Guard	stat:64	40111	capture
+IEVR	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+IMOM	Immortal Omega Eric Miller	meshes	0:214665:0:2|1:209531:0:2	capture
+IMOM	Immortal Omega Eric Miller	stat:64	40694	capture
+IMOM	Immortal Omega Eric Miller	textures	0:213864 1:213769 2:213825 3:213725 4:213949	capture
+INOF	Information Officer Schultz	meshes	5:214720:213781:0	capture
+INOF	Information Officer Schultz	stat:64	40187	capture
+INOF	Information Officer Schultz	textures	0:213860 1:213765 2:213821 3:213721 4:213939	capture
+IPPK	Annoying Dude	meshes	1:136570:0:2	capture
+IPPK	Annoying Dude	stat:64	40117	capture
+IPPK	Annoying Dude	textures	1:247946 2:247981 3:247900 4:248021	capture
+IRKA	Guard	stat:64	40111	capture
+IRKA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+IROF	Information Officer Sweeny	stat:64	40629	capture
+IROF	Information Officer Sweeny	textures	0:14037 1:14038 2:14035 3:14036 4:14034	capture
+IROI	Information Officer Stiller	meshes	0:20037:0:2|1:7830:0:2	capture
+IROI	Information Officer Stiller	stat:64	40173	capture
+IROI	Information Officer Stiller	textures	0:9620 1:9612 2:9618 3:9605 4:9625	capture
+IVFP	Novice Clan Agent	meshes	0:266641:0:2|1:264699:0:2|5:214619:213685:0	capture
+IVFP	Novice Clan Agent	stat:64	40251	capture
+IVFP	Novice Clan Agent	textures	0:265526 1:265532 2:265534 3:265530 4:265528	capture
+IZFF	El-Moda	meshes	1:234632:0:2	capture
+JALA	Jane Law	meshes	0:266608:0:2	capture
+JALA	Jane Law	stat:64	40209	capture
+JALA	Jane Law	textures	0:256244 1:256242 2:265578 3:265584 4:256245	capture
+JBRS	Jobe Researcher - Ira Atlin	meshes	0:20108:215300:2|5:214715:0:0	capture
+JBRS	Jobe Researcher - Ira Atlin	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+JCRH	Auram-Cur	meshes	1:233207:0:2	capture
+JELO	Hologram of Jessica Lonare	stat:64	223832	capture
+JELO	Hologram of Jessica Lonare	textures	1:22573 2:9615 3:22545 4:22632	capture
+JGJJ	Field Commander Stock	meshes	0:20108:55999:2	capture
+JGJJ	Field Commander Stock	textures	1:45754 3:45756 4:45753	capture
+JIAN	Alien Agency Handler	stat:64	40680	capture
+JIAN	Alien Agency Handler	textures	0:256220 1:256218 2:256219 3:256217 4:256216	capture
+JIKE	Auram-Cur	meshes	1:233207:0:2	capture
+JOFE	Guard	stat:64	40111	capture
+JOFE	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+JOIS	Guard	stat:64	40111	capture
+JOIS	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+JUAG	Guard	stat:64	40111	capture
+JUAG	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+JYTS	El-Karat	meshes	1:234632:0:2	capture
+KABR	Karl Berth	meshes	5:214715:0:0	capture
+KABR	Karl Berth	stat:64	223809	capture
+KABR	Karl Berth	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+KFBM	Suir-Dara	meshes	1:234632:0:2	capture
+KFQM	Guard	stat:64	40111	capture
+KFQM	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+KMEG	Guard	meshes	0:205110:0:2	capture
+KPTR	Samuel Caesar	textures	1:42243 2:42260 3:42241 4:42233	capture
+LADA	Lady Darksilver Topaz	textures	0:213851 1:213751 2:213807 3:213708 4:215294	capture
+LALV	Lady Loviza	meshes	0:20023:215300:2	capture
+LALV	Lady Loviza	textures	0:215295 1:213751 2:213807 3:215296 4:213925	capture
+LAMD	Death Squad	meshes	0:265775:0:2|1:264763:0:2	capture
+LAMD	Death Squad	stat:64	40691	capture
+LAMD	Death Squad	textures	0:265643 1:265639 2:265641 3:265647 4:265645	capture
+LCEC	Trond McDougal	textures	1:42244 2:42260 3:42246 4:42245	capture
+LDNI	Guard	stat:64	40111	capture
+LDNI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+LDSA	Lady Sarella Starshyne	textures	0:213851 1:213751 2:213807 3:213708 4:215294	capture
+LE25	Guard	stat:64	40111	capture
+LE25	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+LE50	Guard	stat:64	40111	capture
+LE50	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+LEKA	Levon Karubian	stat:64	40666	capture
+LEKA	Levon Karubian	textures	1:265597 2:265598 3:265606 4:245681	capture
+LIND	Lindalu	meshes	1:7777:0:2	capture
+LIND	Lindalu	textures	1:22579 2:9619 3:22550 4:22638	capture
+LMMG	Assault Trooper	meshes	0:265738:0:2	capture
+LMMG	Assault Trooper	stat:64	40686	capture
+LMMG	Assault Trooper	textures	0:265600 1:265608 2:265598 3:265606 4:265604	capture
+LTGE	Hologram of Lt. Gen.  Rosuma	meshes	1:209529:0:2|3:11499:206969:0|4:11499:206969:0|5:11507:206969:0	capture
+LTGE	Hologram of Lt. Gen.  Rosuma	stat:64	40687	capture
+LTGE	Hologram of Lt. Gen.  Rosuma	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+LTM2	Perimeter Enforcement	stat:64	40111	capture
+LTM2	Perimeter Enforcement	textures	0:265589 1:265595 2:265587 3:265593 4:265591	capture
+LTMD	Research Analyst	stat:64	40691	capture
+LTMD	Research Analyst	textures	0:265548 1:265556 2:265546 3:265552 4:265550	capture
+LUDE	Ludwig DeVille	textures	1:42249 2:42260 3:42247 4:42248	capture
+LUIO	Major Burns	meshes	0:20109:96154:2	capture
+LUIO	Major Burns	textures	0:99767 1:99768 2:99769 3:99771 4:99770	capture
+MACO	Male Corporal	meshes	0:20106:0:2|1:35566:0:2	capture
+MACO	Male Corporal	stat:64	40694	capture
+MACO	Male Corporal	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+MADV	Guard	stat:64	40111	capture
+MADV	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+MAEL	Male Elite Guard	meshes	0:20005:0:2|1:35566:0:2	capture
+MAEL	Male Elite Guard	stat:64	40111	capture
+MAEL	Male Elite Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+MAFA	Male Factory Guard	meshes	0:20106:0:2|1:35566:0:2	capture
+MAFA	Male Factory Guard	stat:64	40691	capture
+MAFA	Male Factory Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+MAGU	Male Guard	meshes	0:20072:0:2|1:35566:0:2	capture
+MAGU	Male Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+MAIN	Maintainance Technician	meshes	0:205116:0:2	capture
+MAIN	Maintainance Technician	textures	0:215123 1:215121 2:215122 3:215120 4:215124	capture
+MARY	Guard	stat:64	40111	capture
+MARY	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+MASN	Senior ICC Representative	meshes	0:265793:286562:2|1:262556:0:2|3:286446:0:0	capture
+MASN	Senior ICC Representative	stat:64	40687	capture
+MASN	Senior ICC Representative	textures	0:286229 1:286227 2:286228 3:286226 4:286225	capture
+MASR	Male Sergeant	meshes	0:20005:0:2|1:35566:0:2	capture
+MASR	Male Sergeant	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+MAVT	Male Veteran Knight Guard	meshes	0:32153:0:2|1:7814:0:2|3:32185:0:0|4:32185:0:0	capture
+MAVT	Male Veteran Knight Guard	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+MAWC	Male Watch Leader	meshes	0:20009:31712:2|1:21130:0:2	capture
+MAWC	Male Watch Leader	stat:64	40103	capture
+MAWC	Male Watch Leader	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+MAWT	Male Watcher	meshes	0:20077:31712:2|1:21130:0:2	capture
+MBBA	Bridal Collection - Tropical Beauty	meshes	1:290995:0:2	capture
+MBBA	Bridal Collection - Tropical Beauty	textures	1:291023 2:291031 3:291019 4:291027	capture
+MBOF	Agent of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MBOF	Agent of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MBOI	Adventurer of IPS	stat:64	40209	capture
+MBOI	Adventurer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MBOP	Enforcer of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MBOP	Enforcer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MCCM	Drill Sergeant Sotoh	meshes	0:278824:0:2|1:156636:0:2	capture
+MCCM	Drill Sergeant Sotoh	stat:64	40694	capture
+MCTH	Mick 'Nugget' McMullet	meshes	1:21122:0:2	capture
+MCTH	Mick 'Nugget' McMullet	stat:64	40105	capture
+MCTH	Mick 'Nugget' McMullet	textures	1:9609 2:9615 3:9607 4:9622	capture
+MDBC	Bridal Collection - Blossoming Love	meshes	1:290995:0:2	capture
+MDBC	Bridal Collection - Blossoming Love	textures	1:291024 2:291032 3:291020 4:291028	capture
+MDCM	Drill Sergeant Weston	meshes	0:278824:0:2|1:156636:0:2	capture
+MDCM	Drill Sergeant Weston	stat:64	40694	capture
+MDOD	Bureaucrat of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MDOD	Bureaucrat of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MDOE	Adventurer of IPS	stat:64	40694	capture
+MDOE	Adventurer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MDOI	Keeper of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MDOI	Keeper of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MDON	Fixer of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MDON	Fixer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MDWA	Bridal Collection - Ivory	meshes	1:290995:0:2	capture
+MDWA	Bridal Collection - Ivory	textures	1:291036 2:291034 3:291242 4:291038	capture
+MDWR	Model wearing a Mankini	textures	0:85939 1:301341 2:85938 3:85940 4:301340	capture
+MEOD	Soldier of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MEOD	Soldier of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MEOI	Bureaucrat of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MEOI	Bureaucrat of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MFOI	Shade of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MFOI	Shade of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MFON	Engineer of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MFON	Engineer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MFOP	Meta-Physicist of IPS	meshes	0:214631:0:2|5:214688:0:0	capture
+MFOP	Meta-Physicist of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MFOS	Martial Artist of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MFOS	Martial Artist of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MGOS	Guard	stat:64	40111	capture
+MGOS	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+MIAT	Guard	stat:64	40111	capture
+MIAT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+MIMO	Corporal Morrisson	meshes	0:265724:0:2|1:233251:0:2	capture
+MIMO	Corporal Morrisson	stat:64	40151	capture
+MIMO	Corporal Morrisson	textures	0:265621 1:265627 2:265619 3:265625 4:265623	capture
+MIOD	Soldier of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MIOD	Soldier of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MIOE	Shade of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MIOE	Shade of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MIOI	Trader of IPS	meshes	0:214631:0:2|5:214688:0:0	capture
+MIOI	Trader of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MION	Trader of IPS	meshes	0:214631:0:2|5:214688:0:0	capture
+MION	Trader of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MIOP	Shade of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MIOP	Shade of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MIOR	Engineer of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MIOR	Engineer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MIOS	Meta-Physicist of IPS	meshes	0:214631:0:2|5:214688:0:0	capture
+MIOS	Meta-Physicist of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MIRO	Guard	stat:64	40111	capture
+MIRO	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+MKCD	Drill Sergeant Estare	meshes	0:278824:0:2|1:156636:0:2	capture
+MKCD	Drill Sergeant Estare	stat:64	40694	capture
+MLBC	Bridal Collection - Alabaster	meshes	1:290995:0:2	capture
+MLBC	Bridal Collection - Alabaster	textures	1:291037 2:291034 3:291242 4:291039	capture
+MLBL	Guard	stat:64	40111	capture
+MLBL	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+MLCR	Mr Carlsberg	meshes	1:258990:0:2	capture
+MLCR	Mr Carlsberg	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MLOM	Male Omni-Pol Supreme	meshes	0:20106:0:2|1:35566:0:2	capture
+MLOM	Male Omni-Pol Supreme	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+MLPA	ICC Peacekeeper	meshes	0:266647:286562:2|1:262556:0:2|3:286461:0:0	capture
+MLPA	ICC Peacekeeper	stat:64	40249	capture
+MMOF	Doctor of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MMOF	Doctor of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MMOI	Doctor of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MMOI	Doctor of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MNOD	Engineer of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MNOD	Engineer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MNOE	Agent of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MNOE	Agent of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MNOI	Fixer of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MNOI	Fixer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MNOP	Adventurer of IPS	stat:64	40694	capture
+MNOP	Adventurer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MNOS	Enforcer of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MNOS	Enforcer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MOLI	Mohang Li	meshes	0:20108:55998:2	capture
+MOLI	Mohang Li	textures	0:117653 1:45765 2:45792 3:45766 4:45764	capture
+MOOP	Fixer of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MOOP	Fixer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOD	Soldier of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MPOD	Soldier of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOE	Meta-Physicist of IPS	meshes	0:214631:0:2|5:214688:0:0	capture
+MPOE	Meta-Physicist of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPON	Keeper of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MPON	Keeper of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOO	Agent of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MPOO	Agent of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOP	Nano-Technician of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MPOP	Nano-Technician of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOR	Enforcer of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MPOR	Enforcer of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOS	Martial Artist of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MPOS	Martial Artist of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MPOT	Bureaucrat of IPS	meshes	0:214550:0:2|5:214599:0:0	capture
+MPOT	Bureaucrat of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MRBC	Bridal Collection - Verdant Grace	meshes	1:290995:0:2	capture
+MRBC	Bridal Collection - Verdant Grace	textures	1:291025 2:291033 3:291021 4:291029	capture
+MRBD	Bridal Collection - Floral Delight	meshes	1:290995:0:2	capture
+MRBD	Bridal Collection - Floral Delight	textures	1:291022 2:291030 3:291018 4:291026	capture
+MROD	Trader of IPS	meshes	0:214631:0:2|5:214688:0:0	capture
+MROD	Trader of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MROI	Doctor of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MROI	Doctor of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MRON	Nano-Technician of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MRON	Nano-Technician of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MROS	Keeper of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MROS	Keeper of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MSCA	Masked Commando	meshes	0:278822:0:2	capture
+MSCA	Masked Commando	stat:64	40694	capture
+MSCM	Masked Commando Elite	meshes	0:278822:0:2|1:156636:0:2	capture
+MSCM	Masked Commando Elite	stat:64	40694	capture
+MSON	Nano-Technician of IPS	meshes	0:214654:0:2|5:214715:0:0	capture
+MSON	Nano-Technician of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MSOP	Martial Artist of IPS	meshes	0:214487:0:2|5:214524:0:0	capture
+MSOP	Martial Artist of IPS	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+MSOS	Male Sentinel	meshes	0:31597:0:2|1:247494:0:2	capture
+MSOS	Male Sentinel	stat:64	40111	capture
+MSOS	Male Sentinel	textures	1:31605 2:31607 3:31606 4:31608	capture
+MUMR	Mia Munro	textures	1:253317 2:253330 3:253304 4:253344	capture
+MUPS	Murderous Prisoner	stat:64	116711	capture
+MUPS	Murderous Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+MXUM	El-Karat	meshes	1:234632:0:2	capture
+N003	Karly Desal	textures	0:9408 1:9415 2:9416 3:9400 4:9417	capture
+N006	Alex Diminov	textures	1:30848 2:55956 3:30831 4:42250	capture
+N009	Stanley Adams	textures	0:9418 1:8729 2:9420 3:9419 4:9421	capture
+N013	Ron McBain	meshes	0:20108:55998:2	capture
+N013	Ron McBain	textures	2:81913	capture
+N022	Richelieu	textures	1:45754 3:45756 4:45753	capture
+N026	Andrea Machioni	meshes	0:45774:0:0|1:21130:0:2	capture
+N026	Andrea Machioni	textures	0:22614 1:285058 2:22602 3:285062 4:22644	capture
+N027	Sam Cadena	meshes	0:20108:55996:2	capture
+N027	Sam Cadena	textures	1:55995 3:55994 4:56001	capture
+N028	Sun Tzu	textures	1:81911 2:42260 3:81908 4:42233	capture
+N037	Silverleaf Funguspore	textures	1:42243 2:81914 3:87439 4:81917	capture
+N038	Milo Chatter	meshes	0:45776:0:0	capture
+N038	Milo Chatter	textures	1:45765 2:40903 3:45766 4:45764	capture
+N044	Halle Ford	textures	1:9610 2:31607 4:31608	capture
+N181	Den Smuggler Pilot	meshes	1:7802:0:2	capture
+N181	Den Smuggler Pilot	stat:64	40105	capture
+N181	Den Smuggler Pilot	textures	0:9418 1:8729 2:9420 3:9455 4:9456	capture
+N1D5	Sydney Finn	textures	0:155956 1:155954 2:155955 3:155953 4:155957	capture
+N1E2	Good Time Party Mixer	meshes	1:7777:0:2	capture
+N1E2	Good Time Party Mixer	textures	1:30862 2:40903 3:30839 4:30886	capture
+N1E3	Peter Roland	textures	1:247970 2:247990 3:85940 4:248031	capture
+N1E4	Aleksei Innokenti	textures	1:247965 2:247977 3:247919 4:248016	capture
+N1E8	Leona	textures	1:247974 2:248887 3:85940 4:248037	capture
+N1EC	Eddie	textures	1:42253 2:82115 3:42252 4:42256	capture
+N1EF	Quintus Romulus	textures	0:85939 1:120627 3:120625 4:120626	capture
+N1F3	Lieutenant Antonio Neal	meshes	1:264701:0:2|3:11499:206969:0|4:11499:206969:0|5:11507:206969:0	capture
+N1F3	Lieutenant Antonio Neal	stat:64	223809	capture
+N1F3	Lieutenant Antonio Neal	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+N1F5	Commander Kend Ash	meshes	1:20720:0:2	capture
+N1F5	Commander Kend Ash	textures	0:22614 1:246836 2:22602 3:246835 4:246837	capture
+N1F8	David Meyers	meshes	1:264695:0:2	capture
+N1F8	David Meyers	stat:64	223936	capture
+N1F8	David Meyers	textures	0:208249 1:208247 2:208248 3:208246 4:208251	capture
+N1F9	Sean Powell	meshes	1:233252:0:2	capture
+N1F9	Sean Powell	stat:64	223925	capture
+N1F9	Sean Powell	textures	0:270313 1:270304 2:270308 3:270293 4:270325	capture
+N204	Investigator Marciello	meshes	1:29084:0:2	capture
+N204	Investigator Marciello	textures	0:245512 1:247944 2:9615 3:247898 4:248049	capture
+N205	Mary-Ann	textures	1:247969 2:247998 3:85940 4:248036	capture
+N206	Scientist Maud Stevens	textures	1:247963 2:40968 3:247917 4:248056	capture
+N20C	Professor Dedlock	meshes	0:204955:0:0	capture
+N20C	Professor Dedlock	textures	0:99764 1:213751 2:9424 3:14049 4:22626	capture
+N219	Laila Saleem	meshes	5:29073:0:0	capture
+N219	Laila Saleem	textures	1:247940 2:247989 3:247894 4:248030	capture
+N21E	Technologist Frank Jobin	meshes	5:214715:0:0	capture
+N21E	Technologist Frank Jobin	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+N22A	Dr. Marko Steffensen	meshes	5:214715:0:0	capture
+N22A	Dr. Marko Steffensen	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+N232	Miska Verone	meshes	0:234532:0:0|1:35554:0:2	capture
+N232	Miska Verone	stat:64	40663	capture
+N232	Miska Verone	textures	0:226941 1:226927 2:226934 3:226920 4:226948	capture
+N233	Zaven Areyan	meshes	0:234535:0:0	capture
+N233	Zaven Areyan	stat:64	40108	capture
+N233	Zaven Areyan	textures	0:248879 1:21827 2:9615 3:21822 4:19698	capture
+N234	Baxter Graves	meshes	0:234530:0:0|1:233252:0:2	capture
+N234	Baxter Graves	stat:64	40191	capture
+N234	Baxter Graves	textures	1:247963 3:247917 4:248056	capture
+N235	Jaden Next	meshes	0:234530:0:0	capture
+N235	Jaden Next	stat:64	40696	capture
+N235	Jaden Next	textures	0:245840 1:245836 2:161717 3:245834 4:245842	capture
+N23A	Jackson Turnfloat	textures	0:248006 1:247939 2:247978 3:247893 4:248018	capture
+N245	Stephen Richards	meshes	0:234533:0:0|5:259011:0:0	capture
+N245	Stephen Richards	textures	1:247954 2:234538 3:247908 4:248030	capture
+N257	Miya Okuma	textures	1:245161 3:215296 4:215294	capture
+N259	Shawn Ramsey	textures	1:45754 3:45756 4:45753	capture
+N263	Sipius Cama Path-Ilad	meshes	1:234632:0:2	capture
+N264	Ecclesiast Cama Thar	meshes	1:234632:0:2	capture
+N301	Elliot Fairlane	textures	0:206966 1:206963 2:206965 3:206964 4:206968	capture
+N342	El-Karat	meshes	1:234632:0:2	capture
+N370	Victor Nonya	meshes	0:20108:215300:2|5:214715:0:0	capture
+N370	Victor Nonya	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+N38F	Watcher Cama Hume-Ulma	meshes	1:234632:0:2	capture
+N3D5	Unicorn Coordinator	stat:64	40691	capture
+N3D5	Unicorn Coordinator	textures	0:246867 1:247096 2:40968 3:246864 4:246869	capture
+N3DA	Unicorn Commander Labbe	meshes	1:244838:0:2	capture
+N3E2	Julia DeSilva	stat:64	40646	capture
+N3E2	Julia DeSilva	textures	0:265580 1:265586 2:265578 3:265584 4:265582	capture
+N40E	Clan Liaison	meshes	0:20110:0:0|1:96312:0:2	capture
+N40E	Clan Liaison	textures	1:21827 3:21822 4:19698	capture
+N40F	Omni-Tek Observer	meshes	1:29084:0:2	capture
+N40F	Omni-Tek Observer	textures	1:247933 2:247977 3:247887 4:248016	capture
+N426	Bartender	meshes	1:7777:0:2	capture
+N426	Bartender	stat:64	40209	capture
+N426	Bartender	textures	1:30862 2:40903 3:30839 4:30886	capture
+N435	Jon Solare	meshes	0:19996:256239:2|1:264763:0:2|3:11559:268502:0|4:11559:268502:0|5:41481:268502:0	capture
+N435	Jon Solare	textures	0:256232 1:256236 2:256237 3:256235 4:256240	capture
+N43C	OT Special Forces	meshes	0:265775:0:2|1:264763:0:2	capture
+N43C	OT Special Forces	textures	0:265643 1:265639 2:265641 3:265647 4:265645	capture
+N43D	Death Squad	meshes	0:265775:0:2|1:264763:0:2	capture
+N43D	Death Squad	textures	0:265643 1:265639 2:265641 3:265647 4:265645	capture
+N43E	Perimeter Enforcement	textures	0:265589 1:265595 2:265587 3:265593 4:265591	capture
+N43F	Assault Trooper	meshes	0:265738:0:2	capture
+N43F	Assault Trooper	textures	0:265600 1:265608 2:265598 3:265606 4:265604	capture
+N443	Assault Commander Pax	meshes	1:264697:0:2	capture
+N443	Assault Commander Pax	textures	0:265540 1:265536 2:265538 3:265544 4:265542	capture
+N445	Major Woon	meshes	0:265698:0:2|1:264742:0:2	capture
+N445	Major Woon	textures	0:265559 1:265565 2:265557 3:265563 4:265561	capture
+N447	Outpost Sentry	meshes	0:265775:0:2|1:264763:0:2	capture
+N447	Outpost Sentry	textures	0:265643 1:265639 2:265641 3:265647 4:265645	capture
+N44F	Assault Commander Sleek	meshes	1:264695:0:2	capture
+N44F	Assault Commander Sleek	textures	0:265540 1:265536 2:265538 3:265544 4:265542	capture
+N470	Outzone Supplier	stat:64	223810	capture
+N470	Outzone Supplier	textures	0:35585 1:9613 2:9619 3:9606 4:9626	capture
+N48F	Den Smuggler Technician	meshes	0:20064:0:2|1:7777:0:2	capture
+N48F	Den Smuggler Technician	textures	0:9418 1:14052 2:9420 3:9455 4:9456	capture
+N4B3	Warden Ystanes	meshes	0:20009:0:2|1:99154:0:2	capture
+N4B3	Warden Ystanes	textures	0:9408 1:8741 2:9416 3:9400 4:9417	capture
+N4B7	High Commander Fielding	meshes	0:31604:0:2|1:35564:0:2|3:31544:0:0|4:31544:0:0	capture
+N4B7	High Commander Fielding	textures	0:15810 1:31605 2:31607 3:31606 4:31608	capture
+N4B9	High Commander Hoover	meshes	3:31544:0:0|4:31544:0:0	capture
+N4B9	High Commander Hoover	textures	0:15810 1:31605 2:31607 3:31606 4:31608	capture
+N4BA	High Commander Fredrickson	meshes	0:31604:0:2|1:246920:0:2|3:31544:0:0|4:31544:0:0	capture
+N4BA	High Commander Fredrickson	stat:64	40707	capture
+N4BA	High Commander Fredrickson	textures	0:15810 1:31605 2:31607 3:31606 4:31608	capture
+N4C7	Janella Gheron	meshes	0:20046:31745:2	capture
+N4C7	Janella Gheron	stat:64	40214	capture
+N4C7	Janella Gheron	textures	0:22603 1:9410 2:22590 3:22539 4:9411	capture
+N4CC	Robin Raag	stat:64	40118	capture
+N4CC	Robin Raag	textures	1:21825 2:15807 3:21820 4:21832	capture
+N4D0	Dr. Henrik Stevenson	meshes	0:20098:206967:2	capture
+N4D0	Dr. Henrik Stevenson	textures	0:206966 1:206963 2:206965 3:206964 4:206968	capture
+N4D1	Lieutenant Echholt	meshes	0:20110:0:0	capture
+N4D1	Lieutenant Echholt	textures	0:40976 1:14038 2:40903 3:14036 4:14034	capture
+N4D2	OT Party Mixer	meshes	1:136585:0:2	capture
+N4D2	OT Party Mixer	textures	1:42231 2:42224 3:42221 4:42227	capture
+N51A	Omni-Pol Commissioner Lee	meshes	0:20005:0:2|1:96307:0:2	capture
+N51A	Omni-Pol Commissioner Lee	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+N51B	Omni-Pol Elite Guard	meshes	0:20106:0:2|1:96307:0:2	capture
+N51B	Omni-Pol Elite Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+N52F	Dr. Hercules Lincoln	meshes	3:214667:0:0|4:214667:0:0|5:214696:0:0	capture
+N52F	Dr. Hercules Lincoln	textures	0:213839 1:213741 2:213796 3:213694 4:213914	capture
+N537	Nanobot Hacker	meshes	0:20047:164807:2|1:264712:0:2	capture
+N537	Nanobot Hacker	textures	0:164805 1:164803 2:164804 3:164802 4:164806	capture
+N53A	Auram-Cur	meshes	1:233207:0:2	capture
+N54B	Supply Master Eel	meshes	1:15827:0:2	capture
+N54B	Supply Master Eel	textures	0:245920 1:245918 2:245919 3:245917 4:245922	capture
+N554	Danny Sawyer	meshes	0:234533:0:0|5:214621:213830:0	capture
+N554	Danny Sawyer	textures	0:164805 1:164803 2:164804 3:164802 4:164806	capture
+N558	Two-Time Maloney	meshes	0:234535:0:0	capture
+N558	Two-Time Maloney	stat:64	40112	capture
+N558	Two-Time Maloney	textures	1:247969 2:248878 3:247923 4:248036	capture
+N55A	Alvin Odeleder	meshes	1:35543:0:2	capture
+N55A	Alvin Odeleder	textures	1:9613 2:9619 3:9606 4:9626	capture
+N55B	William Robert	textures	1:248886 2:248887 3:248885 4:248888	capture
+N568	General Freewheeler	meshes	0:20106:0:2|1:35564:0:2	capture
+N568	General Freewheeler	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+N5AD	Black Hat	meshes	0:20109:245921:2|1:264704:0:2	capture
+N5AD	Black Hat	textures	0:245920 1:245918 2:245919 3:245917 4:245922	capture
+N5AE	Crypto Cracker	meshes	0:20033:163339:2|1:233252:0:2	capture
+N5AE	Crypto Cracker	textures	0:163338 1:163336 2:163337 3:163335 4:163340	capture
+NAHC	Nanobot Hacker	meshes	0:20047:164807:2|1:264712:0:2	capture
+NAHC	Nanobot Hacker	textures	0:164805 1:164803 2:164804 3:164802 4:164806	capture
+NDIM	Guard	stat:64	40111	capture
+NDIM	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+NEBG	Guard	stat:64	40111	capture
+NEBG	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+NEGD	Guide	textures	1:42239 2:42260 3:42240 4:42261	capture
+NEOT	Neophyte OT Bureaucrat	meshes	0:204956:0:0|1:29082:0:2	capture
+NEOT	Neophyte OT Bureaucrat	stat:64	40667	capture
+NEOT	Neophyte OT Bureaucrat	textures	1:247933 2:247977 3:247887 4:248016	capture
+NETH	Neleb the Deranged	meshes	1:30238:0:2	capture
+NETH	Neleb the Deranged	textures	1:151901 3:151902 4:151900	capture
+NGSQ	Guard	stat:64	40111	capture
+NGSQ	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+NGUA	Guard	stat:64	40111	capture
+NGUA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+NJDI	Ninja Droid Outfit	meshes	0:20070:35590:2	capture
+NJDI	Ninja Droid Outfit	textures	0:35585 1:35589 2:35587 3:35586 4:35588	capture
+NNPR	Notum Profundis	meshes	0:20108:22653:2	capture
+NNPR	Notum Profundis	textures	1:27463 2:55956 3:22536 4:22617	capture
+NOTC	Robin Raag	textures	1:21825 2:15807 3:21820 4:21832	capture
+NPPU	Primus Outlaw	meshes	0:20086:0:2|1:7777:0:2	capture
+NPPU	Primus Outlaw	textures	0:15810 1:15813 2:15811 3:15812 4:15804	capture
+NREO	Guard	stat:64	40111	capture
+NREO	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+NSFJ	Erlinda Caldon	textures	1:42244 2:42260 3:42246 4:42234	capture
+NUXK	Hal Goliday	textures	1:118176 2:118177 3:118179 4:118178	capture
+NVOT	Novice OT Engineer	meshes	0:218195:213883:2|5:214714:213786:0	capture
+NVOT	Novice OT Engineer	stat:64	40172	capture
+NVOT	Novice OT Engineer	textures	0:213847 1:213747 2:213803 3:213704 4:213921	capture
+OAAN	Guard	stat:64	40111	capture
+OAAN	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OATO	Omni-AF Trooper	meshes	0:20037:0:2|1:35566:0:2	capture
+OATO	Omni-AF Trooper	stat:64	40171	capture
+OATO	Omni-AF Trooper	textures	0:9620 1:9612 2:9618 3:9605 4:9625	capture
+OBCE	OT Bronto Chef	meshes	1:7777:0:2	capture
+OBCE	OT Bronto Chef	stat:64	40629	capture
+OBCE	OT Bronto Chef	textures	1:22579 2:9619 3:22550 4:22638	capture
+OBE_	Olevia Fecat	textures	1:42244 2:42260 3:42246 4:42234	capture
+OBOO	Guard	stat:64	40111	capture
+OBOO	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OBQD	OT Bartender	meshes	1:7777:0:2	capture
+OBQD	OT Bartender	textures	1:22579 2:9619 3:22550 4:22638	capture
+OCCO	OT Container Supplier	meshes	1:7777:0:2	capture
+OCCO	OT Container Supplier	textures	1:22579 2:9619 3:22550 4:22638	capture
+OCCP	OT Computer Merchant	meshes	1:7777:0:2	capture
+OCCP	OT Computer Merchant	textures	1:22579 2:9619 3:22550 4:22638	capture
+OEWG	Guard	stat:64	40111	capture
+OEWG	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OFMS	OT Furniture Merchant	meshes	1:7777:0:2	capture
+OFMS	OT Furniture Merchant	textures	1:22579 2:9619 3:22550 4:22638	capture
+OFPO	OT Food Provider	meshes	1:7777:0:2	capture
+OFPO	OT Food Provider	textures	1:22579 2:9619 3:22550 4:22638	capture
+OFSS	OT Special Forces	meshes	0:265775:0:2|1:264763:0:2	capture
+OFSS	OT Special Forces	stat:64	40691	capture
+OFSS	OT Special Forces	textures	0:265643 1:265639 2:265641 3:265647 4:265645	capture
+OHSD	OT Shade	meshes	0:214559:216791:2|1:160969:0:2	capture
+OHSD	OT Shade	textures	0:216755 1:216777 2:216748 3:216731 4:216763	capture
+OIME	Dr. Hercules Lincoln	meshes	3:214667:0:0|4:214667:0:0|5:214696:0:0	capture
+OIME	Dr. Hercules Lincoln	stat:64	40667	capture
+OIME	Dr. Hercules Lincoln	textures	0:213839 1:213741 2:213796 3:213694 4:213914	capture
+OISC	Omni-Pol Shock Trooper FI677-339	meshes	1:21126:0:2	capture
+OKKV	Burning Prisoner	stat:64	116711	capture
+OKKV	Burning Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+OLEU	Omni-Pol Elite Guard	meshes	0:20106:0:2|1:96307:0:2	capture
+OLEU	Omni-Pol Elite Guard	stat:64	40686	capture
+OLEU	Omni-Pol Elite Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+OLLL	OT Basic Quality Weaponsdealer	meshes	1:7777:0:2	capture
+OLLL	OT Basic Quality Weaponsdealer	textures	1:22579 2:9619 3:22550 4:22638	capture
+OLLO	OT Basic Quality Pharmacist	meshes	1:7777:0:2	capture
+OLLO	OT Basic Quality Pharmacist	stat:64	40687	capture
+OLLO	OT Basic Quality Pharmacist	textures	1:22579 2:9619 3:22550 4:22638	capture
+OLSF	Guard	stat:64	40111	capture
+OLSF	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OMCI	Guard	stat:64	40111	capture
+OMCI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OMSM	Guard	stat:64	40111	capture
+OMSM	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OMUA	Omni-AF Urban Trooper	meshes	0:20055:0:2|1:209529:0:2|3:20715:206969:0|4:20715:206969:0|5:20714:206969:0	capture
+OMUA	Omni-AF Urban Trooper	stat:64	40209	capture
+ONUR	Omni-AF Urban Trooper	meshes	0:20055:0:2|1:209529:0:2|3:20715:206969:0|4:20715:206969:0|5:20714:206969:0	capture
+ONUR	Omni-AF Urban Trooper	stat:64	40209	capture
+OOOG	OT Organization Items Merchant	meshes	1:7777:0:2	capture
+OOOG	OT Organization Items Merchant	stat:64	40111	capture
+OOOG	OT Organization Items Merchant	textures	1:22579 2:9619 3:22550 4:22638	capture
+OOSA	Guard	stat:64	40111	capture
+OOSA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OOSF	Omni Special Forces	meshes	0:20106:0:2|1:209529:0:2|3:11499:206969:0|4:11499:206969:0|5:11507:206969:0	capture
+OOSF	Omni Special Forces	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+OPCI	Guard	stat:64	40111	capture
+OPCI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OPMU	Guard	stat:64	40111	capture
+OPMU	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OPXU	Omni Pol XS	meshes	0:20106:0:2|1:35566:0:2	capture
+OPXU	Omni Pol XS	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+OSPR	Obsidian Personal Mechanized Vehicle	meshes	0:300684:0:2|5:300671:0:0	capture
+OSPR	Obsidian Personal Mechanized Vehicle	textures	0:300686 1:300688 2:300685 3:300687 4:300689	capture
+OTBG	Guard	stat:64	40111	capture
+OTBG	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OTCM	Guard	stat:64	40111	capture
+OTCM	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OTGD	Guard	stat:64	40111	capture
+OTGD	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OTLQ	OT Basic Quality Augmenter	meshes	1:7777:0:2	capture
+OTLQ	OT Basic Quality Augmenter	stat:64	40635	capture
+OTLQ	OT Basic Quality Augmenter	textures	1:22579 2:9619 3:22550 4:22638	capture
+OTLW	OT Basic Quality Armorer	meshes	1:7777:0:2	capture
+OTLW	OT Basic Quality Armorer	textures	1:22579 2:9619 3:22550 4:22638	capture
+OTPA	Guard	stat:64	40111	capture
+OTPA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+OTRG	Cur-Afa, The Custodian	meshes	1:234636:0:2	capture
+OTTA	OT Tailor	meshes	1:7777:0:2	capture
+OTTA	OT Tailor	textures	1:22579 2:9619 3:22550 4:22638	capture
+OUSN	Outpost Sentry	meshes	0:265775:0:2|1:264763:0:2	capture
+OUSN	Outpost Sentry	stat:64	40691	capture
+OUSN	Outpost Sentry	textures	0:265643 1:265639 2:265641 3:265647 4:265645	capture
+OVSO	Perk-Reset Service Provider	textures	1:213751 2:9424 3:14049 4:22626	capture
+PA1S	1st Class Defense Patroller	meshes	0:19997:31719:2|1:254902:0:2	capture
+PA1S	1st Class Defense Patroller	stat:64	40111	capture
+PA1S	1st Class Defense Patroller	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+PABH	Phasefront Banshee - Black	meshes	0:272337:272255:2	capture
+PABH	Phasefront Banshee - Black	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PABN	Phasefront Banshee - Red	meshes	0:272337:272255:2	capture
+PABN	Phasefront Banshee - Red	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PACY	Guard	stat:64	40111	capture
+PACY	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+PAGH	Phasefront Ghost - White	meshes	0:272337:272255:2	capture
+PAGH	Phasefront Ghost - White	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PAGU	Patrick Gustavel	meshes	1:264763:0:2	capture
+PAGU	Patrick Gustavel	stat:64	223803	capture
+PAGU	Patrick Gustavel	textures	0:265644 1:265640 2:265642 3:265648 4:265646	capture
+PASC	Phasefront Spectre - Flames	meshes	0:272337:272255:2	capture
+PASC	Phasefront Spectre - Flames	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PAWX	Phasefront Wraith - Desert	meshes	0:272337:272255:2	capture
+PAWX	Phasefront Wraith - Desert	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PCSE	Phasefront Spectre - Green	meshes	0:272337:272255:2	capture
+PCSE	Phasefront Spectre - Green	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PELN	Loungemaster - The Executive	meshes	0:300684:0:2|5:300671:0:0	capture
+PELN	Loungemaster - The Executive	textures	0:300686 1:300688 2:300685 3:300687 4:300689	capture
+PEW2	Phasefront Wraith - Camo	meshes	0:272337:272255:2	capture
+PEW2	Phasefront Wraith - Camo	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFBA	Phasefront Banshee - Cream	meshes	0:272337:272255:2	capture
+PFBA	Phasefront Banshee - Cream	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFCM	Phasefront Chimera - Violet	meshes	0:272337:272255:2	capture
+PFCM	Phasefront Chimera - Violet	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFDD	Professor Dedlock	meshes	0:204955:0:0	capture
+PFDD	Professor Dedlock	textures	0:99764 1:213751 2:9424 3:14049 4:22626	capture
+PFGH	Phasefront Ghost - Black	meshes	0:272337:272255:2	capture
+PFGH	Phasefront Ghost - Black	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFSC	Phasefront Spectre - Urban Camo	meshes	0:272337:272255:2	capture
+PFSC	Phasefront Spectre - Urban Camo	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFSE	Phasefront Spectre - Black	meshes	0:272337:272255:2	capture
+PFSE	Phasefront Spectre - Black	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFWI	Phasefront Wraith - Grey Camo	meshes	0:272337:272255:2	capture
+PFWI	Phasefront Wraith - Grey Camo	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PFWX	Phasefront Wraith - White	meshes	0:272337:272255:2	capture
+PFWX	Phasefront Wraith - White	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHBH	Phasefront Banshee - Yellow	meshes	0:272337:272255:2	capture
+PHBH	Phasefront Banshee - Yellow	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHBN	Phasefront Banshee - White	meshes	0:272337:272255:2	capture
+PHBN	Phasefront Banshee - White	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHBS	Phasefront Banshee - Flames	meshes	0:272337:272255:2	capture
+PHBS	Phasefront Banshee - Flames	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHCE	Phasefront Chimera - Standard	meshes	0:272337:272255:2	capture
+PHCE	Phasefront Chimera - Standard	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHGH	Phasefront Ghost - Green	meshes	0:272337:272255:2	capture
+PHGH	Phasefront Ghost - Green	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHGO	Phasefront Ghost - Camo	meshes	0:272337:272255:2	capture
+PHGO	Phasefront Ghost - Camo	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHGS	Phasefront Ghost - Blue	meshes	0:272337:272255:2	capture
+PHGS	Phasefront Ghost - Blue	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHPA	Phasefront Phantom - Camo	meshes	0:272337:272255:2	capture
+PHPA	Phasefront Phantom - Camo	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHPH	Phasefront Phantom - Grey	meshes	0:272337:272255:2	capture
+PHPH	Phasefront Phantom - Grey	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHPN	Phasefront Phantom - Beige	meshes	0:272337:272255:2	capture
+PHPN	Phasefront Phantom - Beige	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHSE	Phasefront Spectre - White	meshes	0:272337:272255:2	capture
+PHSE	Phasefront Spectre - White	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PHTI	Portal Technician	meshes	0:20007:215300:2	capture
+PHTI	Portal Technician	textures	0:215295 1:213751 2:213807 3:215296 4:213925	capture
+PLME	Penley Meer	textures	0:248006 1:247939 2:247978 3:247893 4:248018	capture
+PLMN	Personal Mechanized Vehicle	meshes	0:300684:0:2|5:300671:0:0	capture
+PLMN	Personal Mechanized Vehicle	textures	0:300686 1:300688 2:300685 3:300687 4:300689	capture
+PLTU	Guard	stat:64	40111	capture
+PLTU	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+PNCH	Guard	stat:64	40111	capture
+PNCH	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+PNES	Phasefront Kananmuna	meshes	0:300684:0:2|5:300671:0:0	capture
+PNES	Phasefront Kananmuna	textures	0:300686 1:300688 2:300685 3:300687 4:300689	capture
+PNPM	Phasefront Phantom - Yellow	meshes	0:272337:272255:2	capture
+PNPM	Phasefront Phantom - Yellow	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PNWG	Bridal Collection - Pearl	meshes	1:290995:0:2	capture
+PNWG	Bridal Collection - Pearl	textures	1:291240 2:291034 3:291242 4:291241	capture
+POTN	Portal Technician	meshes	0:20007:215300:2	capture
+POTN	Portal Technician	textures	0:215295 1:213751 2:213807 3:215296 4:213925	capture
+POWX	Phasefront Wraith - Red	meshes	0:272337:272255:2	capture
+POWX	Phasefront Wraith - Red	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PSGH	Phasefront Ghost - Yellow	meshes	0:272337:272255:2	capture
+PSGH	Phasefront Ghost - Yellow	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PSPI	Poisonous Prisoner	stat:64	116711	capture
+PSPI	Poisonous Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+PSPN	Phasefront Phantom - White	meshes	0:272337:272255:2	capture
+PSPN	Phasefront Phantom - White	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PSPT	Phasefront Phantom - Black	meshes	0:272337:272255:2	capture
+PSPT	Phasefront Phantom - Black	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PSSC	Phasefront Spectre - Yellow	meshes	0:272337:272255:2	capture
+PSSC	Phasefront Spectre - Yellow	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+PWW4	Phasefront Wraith - Black	meshes	0:272337:272255:2	capture
+PWW4	Phasefront Wraith - Black	textures	0:272254 1:272258 2:272253 3:272257 4:272256	capture
+Q001	Veteran Male Knight Patroller	meshes	0:32153:0:2|1:7814:0:2|3:32185:0:0|4:32185:0:0	capture
+Q001	Veteran Male Knight Patroller	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+Q002	Female Veteran Knight Guard	meshes	0:32152:0:2|1:7814:0:2|3:32184:0:0|4:32184:0:0	capture
+Q002	Female Veteran Knight Guard	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+Q007	Clan Gridcourier	meshes	0:266608:0:2|1:281597:0:2	capture
+Q007	Clan Gridcourier	textures	0:256244 1:256242 2:265578 3:265584 4:265582	capture
+Q033	Thin Bernice	textures	1:22587 3:22558 4:22646	capture
+Q034	Seasoned Adventurer	meshes	0:20107:0:2|1:7777:0:2	capture
+Q035	Primus Nanoaddict	meshes	0:22279:31745:2|1:35550:0:2	capture
+Q035	Primus Nanoaddict	textures	0:22603 1:22564 2:22590 3:22539 4:22620	capture
+Q037	Primus Techwrecker	meshes	1:30238:0:2	capture
+Q037	Primus Techwrecker	textures	0:9452 1:9611 2:9617 3:9604 4:9624	capture
+Q03A	Primus Scrap Pillager	meshes	0:20081:31719:2|1:7777:0:2	capture
+Q03A	Primus Scrap Pillager	textures	0:9454 1:8731 2:22592 3:22541 4:22622	capture
+Q03B	Primus Diversionist	meshes	0:20048:0:2|1:15839:0:2	capture
+Q03B	Primus Diversionist	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+Q03E	Tertius Nanorobber	meshes	0:20075:0:2|1:99154:0:2	capture
+Q03E	Tertius Nanorobber	textures	0:8816 1:8740 2:8814 3:8815 4:42245	capture
+Q03F	Tertius Sharper	meshes	0:20061:0:2|1:15839:0:2	capture
+Q03F	Tertius Sharper	textures	0:9418 1:8729 2:9420 3:9419 4:9421	capture
+Q042	Rookie Highwayman	meshes	1:15839:0:2	capture
+Q042	Rookie Highwayman	textures	1:9404 2:40903 3:42241 4:42242	capture
+Q04B	Irish Fahrni	meshes	1:258990:0:2	capture
+Q04B	Irish Fahrni	stat:64	40651	capture
+Q04B	Irish Fahrni	textures	0:155947 1:155944 2:155945 3:155946 4:155943	capture
+Q04C	Sol McCullors	meshes	1:29084:0:2	capture
+Q04C	Sol McCullors	stat:64	40110	capture
+Q04C	Sol McCullors	textures	1:245696 2:155955 3:245697 4:296305	capture
+Q04D	Roberto Belote	meshes	1:29084:0:2	capture
+Q04D	Roberto Belote	stat:64	40256	capture
+Q04D	Roberto Belote	textures	1:245696 2:155955 3:245697 4:296305	capture
+Q04E	Wilburn Brockmeyer	meshes	1:258990:0:2	capture
+Q04E	Wilburn Brockmeyer	stat:64	223889	capture
+Q04E	Wilburn Brockmeyer	textures	0:155947 1:155944 2:155945 3:155946 4:155943	capture
+Q050	Sylvie Giscombe	meshes	1:29084:0:2	capture
+Q050	Sylvie Giscombe	stat:64	40644	capture
+Q050	Sylvie Giscombe	textures	0:155947 1:155944 2:155945 3:155946 4:155943	capture
+Q051	Josef Pippin	meshes	1:258990:0:2	capture
+Q051	Josef Pippin	stat:64	40102	capture
+Q051	Josef Pippin	textures	0:155947 1:155944 2:155945 3:155946 4:155943	capture
+Q05B	Seasoned Bandit	meshes	1:30238:0:2	capture
+Q05B	Seasoned Bandit	textures	0:9452 1:8732 2:9617 3:9604 4:9453	capture
+Q05E	Rookie Clan Martial Artist	meshes	1:30238:0:2	capture
+Q05E	Rookie Clan Martial Artist	textures	1:8732 2:9450 3:9607 4:9453	capture
+Q060	Rookie Clan Adventurer	meshes	0:20103:0:2|1:7777:0:2	capture
+Q060	Rookie Clan Adventurer	textures	0:9402 1:9404 2:15811 3:27422 4:9401	capture
+Q06A	OT Advanced Tradeskills Merchant	meshes	1:7777:0:2	capture
+Q06A	OT Advanced Tradeskills Merchant	textures	1:22579 2:9619 3:22550 4:22638	capture
+Q06B	Rookie Con Man	meshes	1:99154:0:2	capture
+Q06C	OT Basic Tradeskills Merchant	meshes	1:7777:0:2	capture
+Q06C	OT Basic Tradeskills Merchant	textures	1:22579 2:9619 3:22550 4:22638	capture
+Q06E	Novice OT Sharpshooter	textures	0:9402 1:8729 2:22595 3:9405 4:22633	capture
+Q075	Female Guard	meshes	0:20089:0:2|1:35566:0:2	capture
+Q075	Female Guard	textures	0:15806 1:15809 2:15807 3:15808 4:15805	capture
+Q076	OT Bronto Chef	meshes	1:7777:0:2	capture
+Q076	OT Bronto Chef	textures	1:22579 2:9619 3:22550 4:22638	capture
+Q079	Soft Lunatic	meshes	1:30238:0:2	capture
+Q079	Soft Lunatic	textures	0:85939 1:30840 2:30864 3:30835 4:30870	capture
+Q07B	Soft Sharper	meshes	1:15839:0:2	capture
+Q07B	Soft Sharper	textures	1:9404 2:40903 3:42241 4:42242	capture
+Q07F	Daft Bully	meshes	1:7826:0:2	capture
+Q07F	Daft Bully	textures	1:22586 2:9619 3:22557 4:22645	capture
+Q085	Daft Clan Informer	meshes	1:35542:0:2	capture
+Q085	Daft Clan Informer	textures	0:40975 2:40903 3:40892 4:40907	capture
+Q08A	Daft Criminal	meshes	1:30238:0:2	capture
+Q08A	Daft Criminal	textures	0:85939 1:30840 2:30864 3:30835 4:30870	capture
+Q092	Sergeant Major Sovic	textures	0:15806 1:204160 2:15807 3:15808 4:15805	capture
+Q093	Rookie Clan Fixer	meshes	1:35542:0:2	capture
+Q093	Rookie Clan Fixer	stat:64	40209	capture
+Q093	Rookie Clan Fixer	textures	0:9452 1:8732 2:14025 3:9451 4:40907	capture
+Q096	Rookie Clan Mercenary	meshes	0:20004:40993:2|1:15839:0:2	capture
+Q097	Rookie Clan Spy	meshes	0:20091:17998:2|1:15839:0:2	capture
+Q0AB	Fresh Fixer	meshes	1:35542:0:2	capture
+Q0AB	Fresh Fixer	textures	0:40975 1:8732 2:40903 3:40892 4:40907	capture
+Q0AC	Fresh Soldier	meshes	1:15839:0:2	capture
+Q0AC	Fresh Soldier	textures	1:9404 2:40903 3:42241 4:42242	capture
+Q0AD	Fresh Engineer	meshes	1:7777:0:2	capture
+Q0AD	Fresh Engineer	textures	1:9610 2:9615 3:9607 4:9622	capture
+Q0AE	Fresh Bureaucrat	meshes	1:7777:0:2	capture
+Q0AE	Fresh Bureaucrat	textures	1:8732 2:14040 3:14044 4:14033	capture
+Q0B0	Fresh Agent	meshes	0:20057:17998:2|1:15839:0:2	capture
+Q0B0	Fresh Agent	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+Q0B1	Levon Karubian	stat:64	40666	capture
+Q0B1	Levon Karubian	textures	1:265597 2:265598 3:265606 4:245681	capture
+Q0B2	Hologram of Hephas Derringer	stat:64	40188	capture
+Q0B2	Hologram of Hephas Derringer	textures	1:161708 2:161713 3:161703 4:161723	capture
+Q0B3	Hologram of Xeavier Humbold	stat:64	40681	capture
+Q0B3	Hologram of Xeavier Humbold	textures	0:155952 1:155949 2:9615 3:155950 4:155951	capture
+Q0B4	Careless Citizen	meshes	0:204895:0:0|1:258983:0:2	capture
+Q0B4	Careless Citizen	textures	1:247939 2:247978 3:247893 4:248018	capture
+Q0B7	El-Korat	meshes	1:234632:0:2	capture
+Q0C2	Auram-Cur	meshes	1:233207:0:2	capture
+QBQD	Guard	stat:64	40111	capture
+QBQD	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+QQQA	Guard	stat:64	40111	capture
+QQQA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+QRBL	Quartus Bully	stat:64	40105	capture
+QRMI	Quartus Diversionist	meshes	0:20048:0:2|1:15839:0:2	capture
+QRMI	Quartus Diversionist	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+QRNA	Quartus Techwrecker	meshes	1:30238:0:2	capture
+QRNA	Quartus Techwrecker	textures	0:9452 1:9611 2:9617 3:9451 4:9453	capture
+QUAT	Guard	stat:64	40111	capture
+QUAT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+QUOV	1st Class Scout Patroller	meshes	0:20047:31719:2|1:254900:0:2	capture
+QUOV	1st Class Scout Patroller	textures	0:22605 1:22568 2:22592 3:22541 4:22622	capture
+QWJW	Jane Simmons	textures	1:42244 2:42260 3:42246 4:42245	capture
+RAMO	Raggie Monaghan	meshes	0:20074:56000:2	capture
+RAMO	Raggie Monaghan	textures	1:45759 2:40903 3:45758 4:45760	capture
+RECF	Rookie Clan Fixer	meshes	0:154529:0:2|1:264716:0:2	capture
+RECF	Rookie Clan Fixer	stat:64	40687	capture
+RECF	Rookie Clan Fixer	textures	0:154516 1:154514 2:154517 3:154515 4:154518	capture
+RJIS	Guard	stat:64	40111	capture
+RJIS	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+RSSH	Resurrecting Swamp Hag	meshes	0:20023:22652:2	capture
+RSSH	Resurrecting Swamp Hag	textures	1:22560 3:22534 4:22616	capture
+RUMA	Guard	stat:64	40111	capture
+RUMA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+RYOO	Eron-Cur	meshes	1:233207:0:2	capture
+SATL	Sally Tall	meshes	0:20059:0:0	capture
+SATL	Sally Tall	textures	1:22587 3:22558 4:22646	capture
+SCNN	Secundus Felon	meshes	0:19997:0:2|1:7777:0:2	capture
+SCNN	Secundus Felon	textures	0:9454 1:8731 2:9457 3:9455 4:9456	capture
+SCPN	Silenced Prisoner	stat:64	116711	capture
+SCPN	Silenced Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+SCTG	Secundus Informer	meshes	0:20109:0:2|1:35542:0:2	capture
+SCTG	Secundus Informer	textures	0:8816 1:8740 2:8814 3:8815 4:8813	capture
+SDDL	Guard	stat:64	40111	capture
+SDDL	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+SEKI	Sergeant Kingdon	meshes	0:265709:0:2|1:264752:0:2	capture
+SEKI	Sergeant Kingdon	stat:64	40111	capture
+SEKI	Sergeant Kingdon	textures	0:265589 1:265595 2:265587 3:265593 4:265591	capture
+SEMX	Secundus Scrap Pillager	meshes	0:20081:31719:2|1:7777:0:2	capture
+SEMX	Secundus Scrap Pillager	textures	0:22605 1:8731 2:22592 3:9455 4:22622	capture
+SENN	Secundus Nanoaddict	meshes	0:22279:31745:2|1:35550:0:2	capture
+SENN	Secundus Nanoaddict	stat:64	40694	capture
+SENN	Secundus Nanoaddict	textures	0:9452 1:22564 2:9450 3:22539 4:22620	capture
+SGBR	Sergeant Brad	meshes	0:20036:0:2|1:7820:0:2	capture
+SGBR	Sergeant Brad	stat:64	40173	capture
+SGBR	Sergeant Brad	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+SGFR	Sergeant Frank	meshes	0:20003:0:2|1:35554:0:2	capture
+SGFR	Sergeant Frank	stat:64	40111	capture
+SGFR	Sergeant Frank	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+SGJA	Sergeant Janet	meshes	0:20053:0:2|1:35547:0:2	capture
+SGJA	Sergeant Janet	stat:64	40215	capture
+SGJA	Sergeant Janet	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+SGMA	Sergeant Magenta	meshes	0:20104:0:2|1:35564:0:2	capture
+SGMA	Sergeant Magenta	stat:64	40694	capture
+SGMA	Sergeant Magenta	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+SGRI	Sergeant Riff	meshes	0:20036:0:2|1:20720:0:2	capture
+SGRI	Sergeant Riff	stat:64	40173	capture
+SGRI	Sergeant Riff	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+SGRO	Sergeant Rocky	meshes	0:20087:0:2|1:35564:0:2	capture
+SGRO	Sergeant Rocky	stat:64	40629	capture
+SGRO	Sergeant Rocky	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+SIBE	Sir Bedivere	meshes	0:32148:0:2|3:32186:0:0|4:32186:0:0	capture
+SIBE	Sir Bedivere	stat:64	40105	capture
+SIBE	Sir Bedivere	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SIDE	Master Deiros Goldbane	meshes	0:20040:215300:2	capture
+SIDE	Master Deiros Goldbane	textures	0:215295 1:213751 2:213807 3:215296 4:215294	capture
+SIGR	Sir Gareth	meshes	0:32153:0:2|3:32185:0:0|4:32185:0:0	capture
+SIGR	Sir Gareth	stat:64	40249	capture
+SIGR	Sir Gareth	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SIKA	Sir Kay	meshes	0:32151:0:2|3:32182:0:0|4:32182:0:0	capture
+SIKA	Sir Kay	stat:64	40174	capture
+SIKA	Sir Kay	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SILM	Sir Lamorak	meshes	0:32148:0:2|3:32186:0:0|4:32186:0:0	capture
+SILM	Sir Lamorak	stat:64	40103	capture
+SILM	Sir Lamorak	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SIMU	Guard	stat:64	40111	capture
+SIMU	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+SIRE	Master Remin	meshes	0:20007:215300:2	capture
+SIRE	Master Remin	textures	0:215295 1:213751 2:213807 3:215296 4:213925	capture
+SKTC	Suir-Katan, The Custodian	meshes	1:234632:0:2	capture
+SLCT	Master Cuthulas	textures	0:213851 1:213751 2:213807 3:213708 4:215294	capture
+SLQU	Guard	stat:64	40111	capture
+SLQU	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+SMCS	Guard	stat:64	40111	capture
+SMCS	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+SNAG	Guard	stat:64	40111	capture
+SNAG	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+SOAE	Senior Agency Handler	textures	1:247966 2:247977 3:247920 4:248016	capture
+SPGA	Sipius Gal Wei-Zean	meshes	1:234634:0:2	capture
+SRBS	Sir Bors	meshes	0:32153:0:2|3:32185:0:0|4:32185:0:0	capture
+SRBS	Sir Bors	stat:64	40249	capture
+SRBS	Sir Bors	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SRGA	Sir Gaheris	meshes	0:32153:0:2|3:32185:0:0|4:32185:0:0	capture
+SRGA	Sir Gaheris	stat:64	40271	capture
+SRGA	Sir Gaheris	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SRGW	Sir Gawain	meshes	0:32153:0:2|3:32185:0:0|4:32185:0:0	capture
+SRGW	Sir Gawain	stat:64	40249	capture
+SRGW	Sir Gawain	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SRMH	Clan Trader	meshes	0:205080:0:2|1:99154:0:2|3:32189:229622:0|4:32189:229622:0	capture
+SRMH	Clan Trader	stat:64	40651	capture
+SRMH	Clan Trader	textures	0:245840 1:245836 2:245838 3:245834 4:245842	capture
+SRPR	Sir Percival	meshes	0:32155:0:2|3:32187:0:0|4:32187:0:0	capture
+SRPR	Sir Percival	stat:64	40694	capture
+SRPR	Sir Percival	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SRTR	Sir Tristan	meshes	0:32155:0:2|3:32187:0:0|4:32187:0:0	capture
+SRTR	Sir Tristan	stat:64	40687	capture
+SRTR	Sir Tristan	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+SSAW	Guard	stat:64	40111	capture
+SSAW	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+STGU	Stern Guard	meshes	0:20070:0:2|1:35566:0:2	capture
+STGU	Stern Guard	textures	0:8744 1:8738 2:8742 3:8735 4:8746	capture
+STJE	Stolt Jensenberg	meshes	0:45745:0:0	capture
+SUGD	Sipius Gal Kald-Ruth	meshes	1:234634:0:2	capture
+SUMS	Supply Master Eel	meshes	1:15827:0:2	capture
+SUMS	Supply Master Eel	stat:64	40271	capture
+SUMS	Supply Master Eel	textures	0:245920 1:245918 2:245919 3:245917 4:245922	capture
+SUPI	Spiritual Prisoner	stat:64	116711	capture
+SUPI	Spiritual Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+SUPR	Scout Patroller	meshes	0:20064:31718:2	capture
+SUPR	Scout Patroller	stat:64	40249	capture
+SUPR	Scout Patroller	textures	0:22606 1:22569 2:22593 3:22542 4:27608	capture
+TAKI	Guard	stat:64	40111	capture
+TAKI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+TAZR	Hologram of Tarkhan Zora	meshes	0:204953:0:0|1:29084:0:2	capture
+TAZR	Hologram of Tarkhan Zora	stat:64	259463	capture
+TAZR	Hologram of Tarkhan Zora	textures	0:14037 1:14038 2:14035 3:14036 4:9626	capture
+TEBU	Tertius Bully	stat:64	40105	capture
+TEFE	Tertius Felon	meshes	0:19997:0:2|1:7777:0:2	capture
+TEFE	Tertius Felon	stat:64	40111	capture
+TEFE	Tertius Felon	textures	0:9454 1:8731 2:9457 3:9455 4:9456	capture
+TFOC	Guard	stat:64	40111	capture
+TFOC	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+THBN	Thin Bernice	textures	1:22587 3:22558 4:22646	capture
+THRN	The Ring Guard	meshes	0:19996:256239:2|1:264763:0:2	capture
+THRN	The Ring Guard	textures	0:256232 1:256236 2:256237 3:256235 4:256240	capture
+TJZI	Sir Gareth	meshes	0:32153:0:2|3:32185:0:0|4:32185:0:0	capture
+TJZI	Sir Gareth	stat:64	40249	capture
+TJZI	Sir Gareth	textures	0:32143 1:32147 2:32144 3:32141 4:32146	capture
+TMPI	Temporal Prisoner	stat:64	116711	capture
+TMPI	Temporal Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+TNRN	The Ring Ticket Salesman	stat:64	40178	capture
+TNRN	The Ring Ticket Salesman	textures	1:285081 2:285079 3:285077 4:285078	capture
+TOAL	Toni Akseli	stat:64	40219	capture
+TOAL	Toni Akseli	textures	0:265527 1:265533 2:265535 3:265531 4:265529	capture
+TOAS	Tattoo Artist	stat:64	223809	capture
+TOAS	Tattoo Artist	textures	1:275247 2:247992 3:87439 4:248031	capture
+TRKI	Guard	stat:64	40111	capture
+TRKI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+TTNA	Tertius Nanogun	meshes	0:20080:0:2|1:7777:0:2	capture
+TTNA	Tertius Nanogun	textures	0:9409 1:9410 2:9413 3:9603 4:9411	capture
+TWMA	Two-Time Maloney	meshes	0:234535:0:0	capture
+TWMA	Two-Time Maloney	stat:64	40112	capture
+TWMA	Two-Time Maloney	textures	1:247969 2:248878 3:247923 4:248036	capture
+TXOF	Guard	stat:64	40111	capture
+TXOF	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+TXOI	Guard	stat:64	40111	capture
+TXOI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+UAPR	Umbral Prisoner	stat:64	116711	capture
+UAPR	Umbral Prisoner	textures	0:117653 1:21824 2:9619 3:21819 4:21831	capture
+UCAA	Unicorn Advance Sentry	meshes	1:244838:0:2	capture
+UCCO	Unicorn Coordinator Magnum Blaine	stat:64	40682	capture
+UCCO	Unicorn Coordinator Magnum Blaine	textures	0:246867 1:247096 2:40968 3:246864 4:246869	capture
+UICO	Unicorn Commander	meshes	0:234530:0:0|1:244840:0:2	capture
+UNDT	Unicorn Duty Sergeant	meshes	0:234530:0:0|1:244840:0:2	capture
+UNSQ	Unicorn Squadleader	meshes	1:244838:0:2	capture
+UOPE	Dr.Hestyia - Archaeologist	meshes	5:214688:0:0	capture
+UOPE	Dr.Hestyia - Archaeologist	stat:64	40635	capture
+UOPE	Dr.Hestyia - Archaeologist	textures	0:213851 1:213751 2:213807 3:213708 4:213925	capture
+VIUE	Guard	stat:64	40111	capture
+VIUE	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+WACM	Watcher Cama Mara-Path	meshes	1:234632:0:2	capture
+WAYS	Guard	stat:64	40111	capture
+WAYS	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+WAYT	Guard	stat:64	40111	capture
+WAYT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+WCGL	Watcher Gal Nuir-Jha	meshes	1:234634:0:2	capture
+WGWA	Angus McDuff	textures	1:42243 2:42260 3:42241 4:42233	capture
+WIBN	Guard	stat:64	40111	capture
+WIBN	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+WIRB	William Robert	stat:64	40124	capture
+WIRB	William Robert	textures	1:248886 2:248887 3:248885 4:248888	capture
+WLST	Guard	stat:64	40111	capture
+WLST	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+WRYS	Guard	stat:64	40111	capture
+WRYS	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+X05A	Fresh Fixer	meshes	1:35542:0:2	capture
+X05A	Fresh Fixer	textures	0:40975 1:8732 2:40903 3:40892 4:40907	capture
+X05B	Fresh Soldier	meshes	1:15839:0:2	capture
+X05B	Fresh Soldier	textures	1:9404 2:40903 3:42241 4:42242	capture
+X05C	Effie Depaolo	textures	1:30849 2:9615 3:87441 4:22627	capture
+X05D	Rookie OT Nano-Technician	meshes	1:7777:0:2	capture
+X05D	Rookie OT Nano-Technician	textures	0:40975 1:9610 2:9616 3:42247 4:9623	capture
+X05E	Hardened Nanogun	meshes	1:7777:0:2	capture
+X060	Rookie Nano-Technician	meshes	1:7777:0:2	capture
+X061	Rookie Soldier	meshes	0:20105:40993:2|1:15839:0:2	capture
+X062	Seasoned OT Bureaucrat	meshes	0:20014:0:2|1:7777:0:2	capture
+X062	Seasoned OT Bureaucrat	textures	0:9452 1:9610 2:9450 3:9451 4:9623	capture
+X063	Seasoned Adventurer	meshes	0:20107:0:2|1:7777:0:2	capture
+X063	Seasoned Adventurer	textures	0:15810 1:15813 2:15811 3:15812 4:15804	capture
+X064	Seasoned Agent	meshes	0:20048:0:2|1:15839:0:2	capture
+X064	Seasoned Agent	textures	0:9452 1:8732 2:22594 3:9451 4:22625	capture
+X065	Seasoned Engineer	meshes	0:19997:0:2|1:7777:0:2	capture
+X067	Seasoned Martial Artist	meshes	1:30238:0:2	capture
+X068	Seasoned Soldier	meshes	0:19994:0:2|1:15839:0:2	capture
+X069	Seasoned Trader	meshes	0:20092:0:2|1:99154:0:2	capture
+X06B	Novice OT Robotbuilder	meshes	1:7777:0:2	capture
+X06B	Novice OT Robotbuilder	textures	0:22605 1:22568 2:9616 3:9602 4:22622	capture
+X06C	OT Specialist Tradesman	meshes	1:7777:0:2	capture
+X06C	OT Specialist Tradesman	textures	1:22579 2:9619 3:22550 4:22638	capture
+X06D	Rookie Martial Artist	meshes	1:30238:0:2	capture
+X06D	Rookie Martial Artist	textures	1:9609 2:9450 3:9607 4:9622	capture
+X06E	Chi Clyburn	textures	1:14039 2:14040 3:14044 4:14033	capture
+X06F	Cierra Thompon	meshes	1:29084:0:2	capture
+X070	Cyrus Cervenak	textures	1:40898 2:40903 3:40892 4:22641	capture
+X071	Fresh OT Bureaucrat	meshes	1:7777:0:2	capture
+X071	Fresh OT Bureaucrat	textures	1:8732 2:14040 3:14044 4:14033	capture
+X072	Fresh OT Functionary	meshes	1:7777:0:2	capture
+X072	Fresh OT Functionary	textures	1:8732 2:14040 3:14044 4:14033	capture
+X073	Master OT Lab Assistant	meshes	0:20075:0:2|1:35542:0:2	capture
+X073	Master OT Lab Assistant	textures	0:14037 1:9613 2:9619 3:9606 4:9626	capture
+X075	Hardened OT Techwrecker	meshes	1:30238:0:2	capture
+X076	Seasoned OT Enforcer	meshes	0:20005:0:2|1:7826:0:2	capture
+X076	Seasoned OT Enforcer	textures	0:9418 1:8729 2:9420 3:9419 4:9421	capture
+X077	Seasoned OT Exterminator	meshes	1:7777:0:2	capture
+X078	Seasoned OT Meta-Physicist	meshes	0:20080:31745:2|1:35550:0:2	capture
+X078	Seasoned OT Meta-Physicist	textures	0:22603 1:22564 2:22590 3:9451 4:22620	capture
+X079	Fresh Agent	meshes	0:20057:17998:2|1:15839:0:2	capture
+X079	Fresh Agent	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X07A	Soft Scrap Pillager	meshes	1:7777:0:2	capture
+X07A	Soft Scrap Pillager	textures	1:9610 2:9615 3:9607 4:9622	capture
+X07B	Hardened Desperado	meshes	0:20086:0:2|1:7777:0:2	capture
+X07B	Hardened Desperado	textures	0:15810 1:22571 2:15811 3:27422 4:22626	capture
+X07C	Seasoned Assembler	meshes	1:7777:0:2	capture
+X07D	Seasoned Contrabandist	meshes	0:20048:0:2|1:35542:0:2	capture
+X07D	Seasoned Contrabandist	textures	0:8816 1:8732 2:9450 3:8815 4:8813	capture
+X07E	Seasoned Doctor	meshes	0:20013:0:2|1:7777:0:2	capture
+X07E	Seasoned Doctor	textures	0:14048 1:8731 2:9457 3:9455 4:9456	capture
+X07F	Seasoned Embezzler	meshes	0:20082:0:2|1:99154:0:2	capture
+X07F	Seasoned Embezzler	textures	0:8816 1:8740 2:9450 3:42246 4:42245	capture
+X081	Seasoned Exterminator	meshes	0:20029:0:2|1:7777:0:2	capture
+X081	Seasoned Exterminator	textures	0:40975 1:9610 2:9413 3:9603 4:9411	capture
+X082	Seasoned Nano-Technician	meshes	0:20029:0:2|1:7777:0:2	capture
+X082	Seasoned Nano-Technician	textures	0:40975 1:9410 2:9413 3:9603 4:9411	capture
+X083	Skilled Assassin	meshes	0:20082:0:2|1:15839:0:2	capture
+X083	Skilled Assassin	textures	0:9452 1:22570 2:22594 3:22543 4:22625	capture
+X084	Skilled Bothacker	meshes	1:7777:0:2	capture
+X084	Skilled Bothacker	textures	0:40975 1:42253 2:9616 3:42247 4:42248	capture
+X085	Skilled Botrunner	meshes	1:7777:0:2	capture
+X085	Skilled Botrunner	textures	0:40975 1:42249 2:42260 3:42247 4:42250	capture
+X086	Seasoned OT Diplomat	meshes	0:20099:0:2|1:7777:0:2	capture
+X086	Seasoned OT Diplomat	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X087	Veteran OT Attache	meshes	0:20082:0:2|1:7777:0:2	capture
+X087	Veteran OT Attache	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X088	Veteran OT Bureaucrat	meshes	0:19998:0:2|1:7777:0:2	capture
+X088	Veteran OT Bureaucrat	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X089	Veteran OT Official	meshes	0:20014:0:2|1:7777:0:2	capture
+X089	Veteran OT Official	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X08A	Fresh Clan Enforcer	meshes	1:7826:0:2	capture
+X08A	Fresh Clan Enforcer	textures	1:22586 2:9619 3:22557 4:22645	capture
+X08B	Rookie Doctor	meshes	1:7777:0:2	capture
+X08B	Rookie Doctor	textures	0:14048 1:9610 2:9616 3:14044 4:9623	capture
+X08C	Rookie Hitman	meshes	0:20004:40993:2|1:15839:0:2	capture
+X08D	Rookie Manhunter	meshes	1:7777:0:2	capture
+X08E	Amateur Assassin	meshes	0:20007:17998:2|1:15839:0:2	capture
+X08E	Amateur Assassin	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X08F	Amateur Clan Assassin	meshes	1:15839:0:2|1:15839:0:2|1:15839:0:2|0:20074:17998:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2|1:15839:0:2	capture
+X08F	Amateur Clan Assassin	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X090	Amateur Lasersniper	textures	1:9404 2:40903 3:42241 4:42242	capture
+X091	Amateur OT Assassin	meshes	0:20074:17998:2|1:15839:0:2	capture
+X091	Amateur OT Assassin	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X092	Daft Nanohoarder	meshes	1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2	capture
+X092	Daft Nanohoarder	textures	1:42249 2:42260 3:42252 4:42248	capture
+X093	Daft Nanoplaguer	meshes	1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2	capture
+X093	Daft Nanoplaguer	textures	1:22562 2:14040 3:22537 4:22618	capture
+X094	Fresh Bountyhunter	meshes	1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2	capture
+X094	Fresh Bountyhunter	textures	1:22571 2:45792 3:42254 4:42251	capture
+X095	Fresh Clan Exterminator	meshes	1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2|1:7777:0:2	capture
+X095	Fresh Clan Exterminator	textures	1:42249 2:42260 3:42247 4:42250	capture
+X096	Fresh Hired Killer	meshes	0:20057:17998:2|1:15839:0:2	capture
+X096	Fresh Hired Killer	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X097	Fresh OT Bountyhunter	meshes	1:7777:0:2	capture
+X097	Fresh OT Bountyhunter	textures	1:22571 2:45792 3:42254 4:42251	capture
+X098	Fresh OT Exterminator	meshes	1:7777:0:2	capture
+X098	Fresh OT Exterminator	textures	1:42253 2:42260 3:42252 4:42250	capture
+X099	Fresh OT Hitman	meshes	1:15839:0:2	capture
+X099	Fresh OT Hitman	textures	1:9404 2:40903 3:42241 4:42242	capture
+X09A	Fresh Rogue	meshes	1:30238:0:2	capture
+X09A	Fresh Rogue	textures	0:85939 1:30840 2:30864 3:30835 4:30870	capture
+X09B	Fresh Saboteur	meshes	0:20057:17998:2|1:15839:0:2	capture
+X09B	Fresh Saboteur	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X09D	Rookie Clan Huntsman	meshes	0:20083:0:2|1:7777:0:2	capture
+X09D	Rookie Clan Huntsman	textures	0:15810 1:9404 2:9407 3:27422 4:22626	capture
+X09E	Rookie Clan Techhunter	meshes	1:7777:0:2	capture
+X09E	Rookie Clan Techhunter	textures	0:22605 1:9610 2:22592 3:9602 4:9623	capture
+X09F	Rookie OT Exterminator	meshes	1:7777:0:2	capture
+X09F	Rookie OT Exterminator	textures	0:40975 1:42253 2:42260 3:42247 4:9623	capture
+X0A0	Rookie OT Manhunter	meshes	1:7777:0:2	capture
+X0A1	Rookie OT Mercenary	textures	0:9402 1:9404 2:22595 3:9405 4:22633	capture
+X0A2	Soft Desperado	meshes	0:20100:0:2|1:7777:0:2	capture
+X0A2	Soft Desperado	textures	0:15810 1:22571 2:15811 3:9405 4:22626	capture
+X0A3	Soft Felon	meshes	1:7777:0:2	capture
+X0A4	Soft Nanoplaguer	meshes	1:7777:0:2	capture
+X0A4	Soft Nanoplaguer	textures	0:14048 1:9610 2:14040 3:9602 4:14033	capture
+X0A5	Soft OT Techwrecker	meshes	1:30238:0:2	capture
+X0A6	Novice OT Assassin	meshes	0:20023:17998:2|1:15839:0:2	capture
+X0A6	Novice OT Assassin	textures	0:22607 1:9609 2:22594 3:22543 4:22625	capture
+X0A7	Novice OT Lasersniper	meshes	0:20004:40993:2|1:15839:0:2	capture
+X0A8	Novice OT Nanoshifter	meshes	1:99154:0:2	capture
+X0AA	Veteran OT Bountyhunter	meshes	0:20090:0:2|1:7777:0:2	capture
+X0AB	Veteran OT Diplomat	meshes	0:20099:0:2|1:7777:0:2	capture
+X0AB	Veteran OT Diplomat	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X0AC	Veteran OT Exterminator	meshes	0:22279:0:2|1:7777:0:2	capture
+X0AC	Veteran OT Exterminator	textures	0:9409 1:9410 2:9413 3:9603 4:9411	capture
+X0AD	Veteran OT Hired Killer	meshes	0:20082:0:2|1:15839:0:2	capture
+X0AD	Veteran OT Hired Killer	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X0AE	Veteran OT Hitman	meshes	0:20088:0:2|1:15839:0:2	capture
+X0AE	Veteran OT Hitman	textures	0:9418 1:8729 2:9420 3:9419 4:9421	capture
+X0B0	Fresh OT Attache	meshes	1:7777:0:2	capture
+X0B0	Fresh OT Attache	textures	1:8732 2:14040 3:14044 4:14033	capture
+X0B1	Daft Clan Informer	meshes	1:35542:0:2	capture
+X0B1	Daft Clan Informer	textures	0:40975 2:40903 3:40892 4:40907	capture
+X0B2	Daft Clan Techwrecker	meshes	1:30238:0:2	capture
+X0B2	Daft Clan Techwrecker	textures	0:85939 1:30840 2:30864 3:30835 4:30870	capture
+X0B4	Daft Nanoaddict	meshes	1:35550:0:2	capture
+X0B4	Daft Nanoaddict	textures	0:40975 1:40898 2:40903 3:40890 4:40907	capture
+X0B5	Daft Outlaw	meshes	1:7777:0:2	capture
+X0B5	Daft Outlaw	textures	1:22571 2:45792 3:42254 4:42251	capture
+X0B6	Daft Raider	meshes	1:7777:0:2	capture
+X0B6	Daft Raider	textures	1:22571 2:45792 3:42254 4:42251	capture
+X0B7	Fresh Bandit	meshes	1:30238:0:2	capture
+X0B7	Fresh Bandit	textures	0:85939 1:30840 2:30864 3:30835 4:30870	capture
+X0B8	Rookie Clan Bodyguard	meshes	1:7826:0:2	capture
+X0B8	Rookie Clan Bodyguard	textures	0:9418 1:22571 2:9619 3:9606 4:22626	capture
+X0B9	Rookie Clan Bountyhunter	meshes	0:20086:0:2|1:7777:0:2	capture
+X0B9	Rookie Clan Bountyhunter	textures	0:9402 1:9404 2:9407 3:27422 4:9401	capture
+X0BB	Novice Bothacker	meshes	1:7777:0:2	capture
+X0BC	Novice Botrunner	meshes	1:7777:0:2	capture
+X0BD	Novice Programthief	meshes	1:99154:0:2	capture
+X0BE	Novice Techdabbler	meshes	1:7777:0:2	capture
+X0BE	Novice Techdabbler	textures	0:22605 1:22568 2:9616 3:22541 4:9623	capture
+X0BF	Novice OT Contract Killer	meshes	0:20065:31720:2|1:15839:0:2	capture
+X0C0	Novice OT Sharpshooter	meshes	0:20105:40993:2|1:15839:0:2	capture
+X0C0	Novice OT Sharpshooter	textures	0:9402 1:8729 2:22595 3:9405 4:22633	capture
+X0C4	Amateur OT Lasersniper	meshes	1:15839:0:2	capture
+X0C4	Amateur OT Lasersniper	textures	1:9404 2:40903 3:42241 4:42242	capture
+X0C5	Fresh Disavowed Medic	meshes	1:7777:0:2	capture
+X0C5	Fresh Disavowed Medic	textures	1:22562 2:14040 3:22537 4:22618	capture
+X0C6	Fresh OT Manhunter	meshes	1:7777:0:2	capture
+X0C6	Fresh OT Manhunter	textures	1:22562 2:14040 3:22537 4:22618	capture
+X0C7	Rookie OT Bountyhunter	meshes	0:20100:0:2|1:7777:0:2	capture
+X0C7	Rookie OT Bountyhunter	textures	0:15810 1:9404 2:9407 3:9405 4:9401	capture
+X0C8	Rookie OT Huntsman	meshes	0:20086:0:2|1:7777:0:2	capture
+X0C8	Rookie OT Huntsman	textures	0:9402 1:9404 2:15811 3:9405 4:9401	capture
+X0C9	Rookie OT Lookout	meshes	1:7777:0:2	capture
+X0C9	Rookie OT Lookout	textures	1:22571 2:45792 3:42254 4:42251	capture
+X0CB	Daft Convict	meshes	1:7826:0:2	capture
+X0CB	Daft Convict	textures	1:22586 2:9619 3:22557 4:22645	capture
+X0CC	Fresh Dealer	meshes	1:99154:0:2	capture
+X0CC	Fresh Dealer	textures	1:42244 2:45792 3:42246 4:42245	capture
+X0CD	Rookie OT Keeper	meshes	1:158278:0:2	capture
+X0CD	Rookie OT Keeper	textures	0:215433 1:215434 2:215430 3:215439 4:215439	capture
+X0CF	Soft Techrejecter	meshes	1:30238:0:2	capture
+X0D0	Fresh Contrabandist	meshes	1:35542:0:2	capture
+X0D0	Fresh Contrabandist	textures	0:40975 1:8732 2:40903 3:40892 4:40907	capture
+X0D1	Fresh OT Huntsman	meshes	1:7777:0:2	capture
+X0D1	Fresh OT Huntsman	textures	1:22571 2:45792 3:42254 4:42251	capture
+X0D2	Novice Laseraim	meshes	0:20100:0:2|1:15839:0:2	capture
+X0D2	Novice Laseraim	textures	0:9402 1:9404 2:9407 3:9405 4:22633	capture
+X0D3	Novice Sharpshooter	meshes	0:20049:0:2|1:15839:0:2	capture
+X0D3	Novice Sharpshooter	textures	0:9402 1:9404 2:9407 3:9405 4:22633	capture
+X0D4	Rookie Clan Manhunter	meshes	1:7777:0:2	capture
+X0D8	Novice Rebooter	meshes	1:35550:0:2	capture
+X0D8	Novice Rebooter	textures	0:9452 1:9610 2:9450 3:40890 4:9453	capture
+X0D9	Novice Virusbuilder	meshes	1:7777:0:2	capture
+X0D9	Novice Virusbuilder	textures	1:22562 2:14040 3:22537 4:22618	capture
+X0DA	Seasoned OT Hired Killer	meshes	0:20065:0:2|1:15839:0:2	capture
+X0DA	Seasoned OT Hired Killer	textures	0:9452 1:22570 2:22594 3:9451 4:9453	capture
+X0DB	Seasoned OT Saboteur	meshes	0:20099:31720:2|1:15839:0:2	capture
+X0DC	Seasoned OT Secretary	meshes	0:20027:0:2|1:7777:0:2	capture
+X0DD	Seasoned OT Techhunter	meshes	0:20030:31719:2|1:7777:0:2	capture
+X0E0	Rookie Ruffian	meshes	1:7826:0:2	capture
+X0E0	Rookie Ruffian	textures	1:22586 2:9619 3:22557 4:22645	capture
+X0E1	Soft Lunatic	meshes	1:30238:0:2	capture
+X0E1	Soft Lunatic	textures	0:85939 1:30840 2:30864 3:30835 4:30870	capture
+X0E3	Amateur Gridrunner	meshes	0:20057:17998:2|1:15839:0:2	capture
+X0E3	Amateur Gridrunner	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X0E4	Soft OT Diversionist	meshes	0:20108:17998:2|1:15839:0:2	capture
+X0E4	Soft OT Diversionist	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X0E5	Daft Clan Diversionist	meshes	0:20074:17998:2|1:15839:0:2	capture
+X0E5	Daft Clan Diversionist	textures	0:40975 1:21824 2:9615 3:21819 4:21831	capture
+X0E6	Rookie OT Spy	meshes	0:20007:17998:2|1:15839:0:2	capture
+X0E7	Novice Nanomanipulator	meshes	1:35550:0:2	capture
+X0E7	Novice Nanomanipulator	textures	0:40975 1:8732 2:9616 3:9602 4:40907	capture
+X0E8	Novice Nanoshifter	meshes	1:99154:0:2	capture
+X0E8	Novice Nanoshifter	textures	0:9452 1:8732 2:9450 3:9451 4:9453	capture
+X0E9	Seasoned OT Huntsman	meshes	0:20107:0:2|1:7777:0:2	capture
+X0E9	Seasoned OT Huntsman	textures	0:15810 1:8739 2:15811 3:15812 4:15804	capture
+X0EA	Daft Scoundrel	meshes	1:7826:0:2	capture
+X0EA	Daft Scoundrel	textures	1:22586 2:9619 3:22557 4:22645	capture
+X0EB	Fresh OT Mercenary	meshes	1:15839:0:2	capture
+X0EB	Fresh OT Mercenary	textures	1:9404 2:40903 3:42241 4:42242	capture
+X0EC	Seasoned OT Mercenary	meshes	0:20004:0:2|1:15839:0:2	capture
+X0EC	Seasoned OT Mercenary	textures	0:9422 1:8729 2:9420 3:9419 4:9421	capture
+X0ED	Soft Rascal	meshes	1:7826:0:2	capture
+X0ED	Soft Rascal	textures	1:22586 2:9619 3:22557 4:22645	capture
+X0EE	Rookie Nanorobber	meshes	1:99154:0:2	capture
+X0EF	Soft Nanohoarder	meshes	1:7777:0:2	capture
+X0F0	Soft Techwrecker	meshes	1:30238:0:2	capture
+X0F1	Daft Scrap Pillager	meshes	1:7777:0:2	capture
+X0F1	Daft Scrap Pillager	textures	1:9610 2:9615 3:9607 4:9622	capture
+X0F2	Aldo Wittbrodt	textures	1:81911 2:81913 3:81908 4:81916	capture
+X0F3	Alphonso Stych	textures	1:40898 2:40903 3:40892 4:22641	capture
+X0F4	Gail Somani	meshes	0:20007:22650:2	capture
+X0F4	Gail Somani	textures	1:22562 2:81913 3:22537 4:22618	capture
+X0F5	Ken Russi	textures	1:22580 2:9615 3:22551 4:22639	capture
+X0F6	Kirby Schatz	textures	1:22582 2:9615 3:22553 4:22641	capture
+X0F7	Louie Demesa	textures	1:22586 2:40903 3:22557 4:22645	capture
+X0F8	Myra Pillot	stat:64	40635	capture
+X0F9	Alta Fuchs	textures	1:296306 2:81914 3:81909 4:81917	capture
+X0FA	Lashon Timas	textures	1:42255 2:42260 3:42254 4:42251	capture
+X0FB	Pamela Borroel	textures	1:40897 2:40902 3:40895 4:40906	capture
+X0FC	Roosevelt Swanzy	textures	1:42253 2:42260 3:42252 4:42250	capture
+XEPA	Guard	stat:64	40111	capture
+XEPA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+XEPR	Guard	stat:64	40111	capture
+XEPR	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+XOPT	Guard	stat:64	40111	capture
+XOPT	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+XSQW	El-Karat	meshes	1:234632:0:2	capture
+XXMQ	Arul Saba	textures	1:42262 2:42260 3:42263 4:42261	capture
+YAYA	Yasuhiro Yamashita	meshes	0:20007:56000:2	capture
+YAYA	Yasuhiro Yamashita	textures	1:45759 2:40903 3:45758 4:45760	capture
+YBHN	Suir-Afat, The Custodian	meshes	1:234632:0:2	capture
+YOKJ	Yorick Kjarval	textures	1:42253 2:42260 3:42252 4:42250	capture
+YXTY	Brian Slominski	textures	1:265586 2:265578 3:265584 4:256245	capture
+ZHLT	El-Farat	meshes	1:234632:0:2	capture
+ZNSA	Guard	stat:64	40111	capture
+ZNSA	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+ZNSH	Guard	stat:64	40111	capture
+ZNSH	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
+01V1	Dockworker	meshes	0:205118:0:2|1:264730:0:2	capture
+01V1	Dockworker	stat:64	40137	capture
+1SCA	1st Class Guard Patroller	meshes	0:19997:31719:2|1:254902:0:2	capture
+1SCS	1st Class Scout Private	meshes	0:20047:31719:2|1:254900:0:2	capture
+DEBG	1st Class Guard Patroller	meshes	0:19997:31719:2|1:254902:0:2	capture
+DESM	Den Smuggler Thug	meshes	0:20068:0:2|1:7820:0:2	capture
+DESM	Den Smuggler Thug	stat:64	40249	capture
+DESM	Den Smuggler Thug	textures	0:96096 1:8741 2:9617 3:9266 4:96097	capture
+DEVT	Den Veteran Smuggler	meshes	0:20102:0:2|1:7832:0:2	capture
+DEVT	Den Veteran Smuggler	stat:64	40694	capture
+DEVT	Den Veteran Smuggler	textures	0:96096 1:9611 2:96098 3:9266 4:9417	capture
+DNSG	Den Smuggler Brute	meshes	0:20001:0:2|1:7835:0:2	capture
+DNSG	Den Smuggler Brute	textures	0:96096 1:9611 2:96098 3:9266 4:9267	capture
+DNSM	Den Smuggler Thug	meshes	0:20068:0:2|1:7820:0:2	capture
+DNSM	Den Smuggler Thug	textures	0:96096 1:8741 2:9617 3:9266 4:96097	capture
+DNVE	Den Veteran Smuggler	meshes	0:20102:0:2|1:7832:0:2	capture
+DNVE	Den Veteran Smuggler	textures	0:96096 1:9611 2:96098 3:9266 4:9417	capture
+FEOF	Figment of Imagination	meshes	1:35547:0:2	capture
+FEOF	Figment of Imagination	stat:64	223863	capture
+FEOF	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+FEPA	ICC Peacekeeper	stat:64	40634	capture
+FGOF	Figment of Imagination	meshes	1:35547:0:2	capture
+FGOF	Figment of Imagination	stat:64	223863	capture
+FGOF	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+FGOI	Figment of Imagination	meshes	1:35547:0:2	capture
+FGOI	Figment of Imagination	stat:64	223863	capture
+FGOI	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+FIOF	Figment of Imagination	meshes	1:35547:0:2	capture
+FIOF	Figment of Imagination	stat:64	223863	capture
+FIOF	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+FIOI	Figment of Imagination	meshes	1:35547:0:2	capture
+FIOI	Figment of Imagination	stat:64	223863	capture
+FIOI	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+FMOF	Figment of Imagination	meshes	1:35547:0:2	capture
+FMOF	Figment of Imagination	stat:64	223863	capture
+FMOF	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+FMOI	Figment of Imagination	meshes	1:35547:0:2	capture
+FMOI	Figment of Imagination	stat:64	223863	capture
+FMOI	Figment of Imagination	textures	1:270302 3:270291 4:270323	capture
+H450	Rookie OT Hunter	meshes	0:20066:0:2|1:7777:0:2	capture
+LTMD	Research Analyst	meshes	0:265748:0:2|1:264692:0:2	capture
+N48D	Den Smuggler Brute	meshes	0:20001:0:2|1:7835:0:2	capture
+N48D	Den Smuggler Brute	textures	0:96096 1:9611 2:96098 3:9266 4:9267	capture
+N490	Den Smuggler Thug	meshes	0:20068:0:2|1:7820:0:2	capture
+N490	Den Smuggler Thug	stat:64	40249	capture
+N490	Den Smuggler Thug	textures	0:96096 1:8741 2:9617 3:9266 4:96097	capture
+NLMI	Newland Militia Guard	meshes	1:247494:0:2	capture
+NLMI	Newland Militia Guard	textures	0:226858 1:226860 2:226859 3:226861 4:226857	capture
+Q034	Seasoned Adventurer	textures	0:15810 1:15813 2:15811 3:15812 4:15804	capture
+Q06E	Novice OT Sharpshooter	meshes	0:20100:0:2|1:15839:0:2	capture
+X065	Seasoned Engineer	textures	0:9454 1:8731 2:22592 3:22541 4:22622	capture
+X066	Seasoned Fixer	meshes	0:20082:0:2|1:35542:0:2	capture
+X066	Seasoned Fixer	textures	0:9452 1:8740 2:8814 3:9451 4:9453	capture
+X067	Seasoned Martial Artist	textures	0:9452 1:8732 2:9617 3:9604 4:9453	capture
+X0A5	Soft OT Techwrecker	textures	1:8732 2:9450 3:9607 4:9453	capture
+X0A8	Novice OT Nanoshifter	textures	0:9452 1:8732 2:9450 3:42246 4:42245	capture
+X0DE	Skilled OT Contract Killer	meshes	0:20082:0:2|1:15839:0:2	capture
+X0DE	Skilled OT Contract Killer	textures	0:9452 1:8732 2:9450 3:9451 4:22625	capture
+X0EE	Rookie Nanorobber	textures	0:9452 1:42244 2:45792 3:9451 4:42245	capture
+X0EF	Soft Nanohoarder	textures	0:40975 1:42253 2:9616 3:9602 4:42248	capture

@@ -1,0 +1,219 @@
+kind	playfield	name	hashes	instances	loadouts (low,high item ids; + = both hands; xN = instances)	source
+pool	120	Ghasap's Minion	GHMI	46	158322,158322 x18;158295,158296 x14;125429,125430 x5;125431,125432 x4;125427,125428 x4;125426,125426 x1	capture
+single	4320	El-Korat	Q0B7	1	234641,234642 x1	capture
+dual	4321	Aile-Len	RCTX	7	214161,214162+238960,238961 x7	capture
+single	4321	Craig-Or of Flaming Barrels	CIOM	1	214166,214167 x1	capture
+single	4321	Craig-Or of Gear & Ammo	CROM	1	214161,214162 x1	capture
+single	4321	Craig-Or of Protection	CIOO	1	214161,214162 x1	capture
+single	4321	Craig-Or of the Furious Fists	CIOU	1	214163,214164 x1	capture
+dual	4321	Eile-Len - Coordinator - Coordinator	BWJU	4	214161,214162+238960,238961 x4	capture
+dual	4321	Sun-Len	TEYJ	12	214161,214162+238960,238961 x12	capture
+pool	4542	Craz-Or	UWXO	3	214166,214166 x1;214168,214168 x1;214163,214163 x1	capture
+pool	4542	Cron-Or	CRON	2	214161,214161 x1;214163,214163 x1	capture
+dual	4542	Dach-Len	WSTN	1	214161,214161+238958,238959 x1	capture
+single	4543	Craig-Or of Gear & Ammo	CIOR	1	214161,214161 x1	capture
+single	4543	Craig-Or of Protection	CIOC	1	214168,214168 x1	capture
+pool	4543	Cron-Or	CRON	8	214161,214161 x3;214166,214166 x3;214163,214163 x2	capture
+dual-pool	4543	Sun-Len	ELGE	5	214161,214161+238958,238959 x4;214163,214163+238957,238957 x1	capture
+single	4680	Craig-Or of Flaming Barrels	CFOI	1	214163,214163 x1	capture
+single	4680	Craig-Or of Gear & Ammo	CIOR	1	214166,214166 x1	capture
+single	4680	Craig-Or of Protection	CIOC	1	214163,214163 x1	capture
+single	4680	Craig-Or of the Furious Fists	CIOP	1	214163,214163 x1	capture
+dual	4686	Visionist Bhotaar-Hes Dal	N25F	1	122331,122331+214197,214198 x1	capture
+pool	4697	Barad-Or	XIUI	2	214166,214167 x1;214163,214164 x1	capture
+pool	4697	Orad-Or	BVMG	2	214168,214169 x1;214161,214162 x1	capture
+pool	4872	Craig-Or	YUVV	4	214161,214162 x3;214166,214167 x1	capture
+pool	4880	Nen-Or	QWXP	11	214161,214162 x3;214161,214161 x3;214163,214163 x2;214166,214167 x2;214166,214166 x1	capture
+dual	4880	Sun-Len	RDLK	2	214161,214162+238960,238961 x2	capture
+pool	505	1st Class Scout Private	1SCS	27	254518,254519 x5;254488,254489 x5;254595,254596 x5;254516,254517 x5;254490,254491 x3;254593,254594 x3;254595,254595 x1	capture
+single	550	Andrea Machioni	N026	1	160111,160111 x1	capture
+dual	551	Apprentice Clan Meta-Physicist	APCM	7	154898,154898+154930,154930 x7	capture
+single	615	Female Corporal	FECO	1	122590,122590 x1	capture
+pool	615	Female Guard	FEGU	2	122585,122586 x1;122587,122587 x1	capture
+single	615	Male Corporal	MACO	1	122589,122590 x1	capture
+pool	615	Male Guard	MAGU	14	122587,122588 x7;122585,122586 x7	capture
+pool	620	Female Guard	FEGU	3	122585,122585 x1;122585,122586 x1;122583,122584 x1	capture
+pool	620	Male Guard	MAGU	23	122585,122586 x10;122587,122588 x9;122583,122584 x2;122588,122588 x1;122586,122586 x1	capture
+pool	620	Perimeter Enforcement	LTM2,N43E	8	275420,275421 x2;265197,265198 x1;265215,265215 x1;265213,265214 x1;265220,265221 x1;265227,265228 x1;265229,265229 x1	capture
+pool	620	Research Analyst	LTMD	8	265024,265025 x3;265038,265039 x2;265031,265032 x2;265045,265046 x1	capture
+pool	625	Cyborg Aggressor	CYAE,N533	7	122591,122592 x2;144117,144118 x2;123663,123664 x1;122589,122590 x1;122230,122231 x1	capture
+pool	625	Cyborg Constructor	CBCO,N534	5	122230,122231 x1;123663,123664 x1;144117,144118 x1;122589,122590 x1;123245,123246 x1	capture
+pool	625	Cyborg Nanobiologist	CYNN,N535	6	123206,123207 x2;123202,123203 x1;123204,123205 x1;144117,144118 x1;123090,123091 x1	capture
+single	625	Female Corporal	FECO	1	122587,122588 x1	capture
+single	625	Male Corporal	MACO	1	122589,122590 x1	capture
+single	630	Female Guard	FEGU	1	122585,122586 x1	capture
+single	655	Annoying Dude	KRAD	1	130623,130623 x1	capture
+pool	655	Dockworker	01V1	8	123362,123363 x3;122829,122830 x2;258818,258818 x2;264957,264958 x1	capture
+single	655	Food Provider	Q052	1	121567,121567 x1	capture
+single	655	Maddy Cardile	KRMC	1	290575,290575 x1	capture
+single	665	Female Sergeant	FMSE	1	122592,122592 x1	capture
+single	665	Rookie Clan Adventurer	Q060	1	121567,121567 x1	capture
+single	695	Female Corporal	FECO	1	122589,122589 x1	capture
+pool	695	Female Elite Guard	FEEL	2	122580,122580 x1;122593,122594 x1	capture
+single	695	Male Corporal	MACO	2	122587,122588 x2	capture
+single	695	Male Guard	MAGU	2	122585,122586 x2	capture
+pool	700	Male Omni-Pol Supreme	MLOM	13	122594,122594 x4;122592,122592 x3;122580,122580 x2;122588,122588 x1;122584,122584 x1;122590,122590 x1;122578,122578 x1	capture
+pool	700	Omni-AF Trooper	OATO	4	122594,122594 x2;122584,122584 x1;122590,122590 x1	capture
+dual	710	Lieutenant Antonio Neal	N1F3	1	214208,214209+265292,265292 x1	capture
+single	710	OT Bronto Chef	Q076	1	121567,121567 x1	capture
+single	710	OT Party Mixer	N4D2	1	130607,130607 x1	capture
+pool	735	Male Lieutenant	MALI	5	122591,122592 x4;122593,122594 x1	capture
+pool	740	Male Lieutenant	MALI	4	122591,122592 x3;122592,122592 x1	capture
+single	800	Fresh Agent	Q0B0	1	121568,121568 x1	capture
+pool	2161303	Den Smuggler Brute	DNSG,N48D	16	123111,123112 x4;123202,123203 x2;122270,122271 x2;123206,123207 x2;123183,123184 x2;123187,123188 x2;123185,123186 x2	capture
+pool	2161303	Den Smuggler Pilot	DNSL,N181	14	122171,122172 x6;122175,122176 x6;122174,122174 x2	capture
+pool	2161303	Den Smuggler Technician	DNSU,N48F	20	122993,122994 x8;122995,122996 x6;122997,122998 x4;122991,122992 x2	capture
+pool	2161303	Den Smuggler Thug	DESM,DNSM,N490	22	122268,122269 x6;123111,123112 x4;123106,123106 x2;123107,123108 x2;122266,122267 x2;123109,123110 x2;122270,122271 x2;123187,123188 x2	capture
+pool	2161303	Den Veteran Smuggler	DEVT,DNVE	22	122266,122267 x6;122270,122271 x4;123206,123207 x4;123111,123112 x2;123188,123188 x2;123187,123188 x2;123201,123201 x2	capture
+single	505	Hardened OT Techwrecker	X075	8	121565,121565 x8	capture
+single	505	Seasoned OT Enforcer	X076	2	121564,121564 x2	capture
+single	505	Seasoned OT Exterminator	X077	4	121567,121567 x4	capture
+single	505	Seasoned OT Meta-Physicist	X078	2	121566,121566 x2	capture
+single	550	Andrea Machioni	N026	2	160111,160111 x2	capture
+single	560	Clan Advanced Tradeskills Merchant	CATM	2	121567,121567 x2	capture
+pool	560	Male Sentinel	MSOS	6	254581,254582 x4;254565,254566 x2	capture
+single	560	Seasoned Adventurer	Q034,X063	4	121567,121567 x4	capture
+single	560	Seasoned Agent	X064	4	121568,121568 x4	capture
+single	560	Seasoned Engineer	X065	6	121567,121567 x6	capture
+single	560	Seasoned Fixer	X066	6	121571,121571 x6	capture
+single	560	Seasoned Martial Artist	X067	6	121565,121565 x6	capture
+single	560	Seasoned Soldier	X068	6	121569,121569 x6	capture
+single	560	Seasoned Trader	X069	4	121570,121570 x4	capture
+single	560	Skilled Contract Killer	X06A	4	121568,121568 x4	capture
+single	567	Amateur Assassin	X08E	6	121568,121568 x6	capture
+single	567	Amateur OT Assassin	X091	10	121568,121568 x10	capture
+single	567	Fresh Hired Killer	X096	10	121568,121568 x10	capture
+single	567	Fresh OT Bountyhunter	X097	10	121567,121567 x10	capture
+single	567	Fresh OT Exterminator	X098	10	121567,121567 x10	capture
+single	567	Fresh OT Hitman	X099	6	121569,121569 x6	capture
+single	567	Fresh Rogue	X09A	16	121565,121565 x16	capture
+single	567	Fresh Saboteur	X09B	12	121568,121568 x12	capture
+single	600	Amateur OT Lasersniper	X0C4	2	121569,121569 x2	capture
+single	600	Fresh OT Huntsman	X0D1	2	121567,121567 x2	capture
+single	600	Novice Clan Contract Killer	X09C	2	121568,121568 x2	capture
+single	600	Novice Laseraim	X0D2	2	121569,121569 x2	capture
+single	600	Novice Nanomanipulator	X0E7	6	121566,121566 x6	capture
+single	600	Novice Nanoshifter	X0E8	4	121570,121570 x4	capture
+single	600	Novice OT Assassin	X0A6	14	121568,121568 x14	capture
+single	600	Novice OT Lasersniper	X0A7	14	121569,121569 x14	capture
+single	600	Novice OT Nanoshifter	X0A8	10	121570,121570 x10	capture
+single	600	Novice OT Robotbuilder	X06B	18	121567,121567 x18	capture
+single	600	Novice OT Sharpshooter	Q06E,X0C0	4	121569,121569 x4	capture
+single	600	Novice Sharpshooter	X0D3	2	121569,121569 x2	capture
+single	600	Rookie Clan Bodyguard	X0B8	2	121564,121564 x2	capture
+single	600	Rookie Clan Bountyhunter	X0B9	2	121567,121567 x2	capture
+single	600	Rookie Clan Exterminator	X0BA	4	121567,121567 x4	capture
+single	600	Rookie Clan Huntsman	X09D	2	121567,121567 x2	capture
+single	600	Rookie Clan Techhunter	X09E	2	121567,121567 x2	capture
+single	600	Rookie Doctor	X08B	2	121567,121567 x2	capture
+single	600	Rookie Hitman	X08C	6	121569,121569 x6	capture
+single	600	Rookie Hunter	X05F	4	121567,121567 x4	capture
+single	600	Rookie Manhunter	X08D	4	121567,121567 x4	capture
+single	600	Rookie OT Bountyhunter	X0C7	4	121567,121567 x4	capture
+single	600	Rookie OT Exterminator	X09F	2	121567,121567 x2	capture
+single	600	Rookie OT Huntsman	X0C8	2	121567,121567 x2	capture
+single	600	Rookie OT Lookout	X0C9	4	121567,121567 x4	capture
+single	600	Rookie OT Manhunter	X0A0	6	121567,121567 x6	capture
+single	600	Rookie OT Mercenary	X0A1	4	121569,121569 x4	capture
+single	600	Soft Desperado	X0A2	2	121567,121567 x2	capture
+single	600	Soft Felon	X0A3	2	121567,121567 x2	capture
+single	600	Soft Nanoplaguer	X0A4	2	121567,121567 x2	capture
+single	600	Soft OT Techwrecker	X0A5	2	121565,121565 x2	capture
+single	630	Hardened Bully	X0CE	4	121564,121564 x4	capture
+single	647	Amateur Gridrunner	X0E3	6	121568,121568 x6	capture
+single	647	Amateur Lasersniper	X090	2	121569,121569 x2	capture
+single	647	Amateur OT Lasersniper	X0C4	4	121569,121569 x4	capture
+single	647	Fresh Disavowed Medic	X0C5	4	121567,121567 x4	capture
+single	647	Fresh OT Bountyhunter	X097	6	121567,121567 x6	capture
+single	647	Fresh OT Hitman	X099	6	121569,121569 x6	capture
+single	647	Fresh OT Manhunter	X0C6	12	121567,121567 x12	capture
+single	647	Novice Bothacker	X0BB	4	121567,121567 x4	capture
+single	647	Novice Botrunner	X0BC	8	121567,121567 x8	capture
+single	647	Novice Nanomanipulator	X0E7	12	121566,121566 x12	capture
+single	647	Novice Nanoshifter	X0E8	20	121570,121570 x20	capture
+single	647	Novice OT Contract Killer	X0BF	6	121568,121568 x6	capture
+single	647	Novice OT Sharpshooter	Q06E,X0C0	4	121569,121569 x4	capture
+single	647	Novice Programthief	X0BD	4	121570,121570 x4	capture
+single	647	Novice Rebooter	X0D8	2	121566,121566 x2	capture
+single	647	Novice Techdabbler	X0BE	2	121567,121567 x2	capture
+single	647	Novice Virusbuilder	X0D9	6	121567,121567 x6	capture
+single	647	Rookie Nanorobber	X0EE	20	121570,121570 x20	capture
+single	647	Rookie OT Huntsman	X0C8	4	121567,121567 x4	capture
+single	647	Rookie OT Lookout	X0C9	4	121567,121567 x4	capture
+single	647	Soft Nanohoarder	X0EF	18	121567,121567 x18	capture
+single	647	Soft Nanoplaguer	X0A4	14	121567,121567 x14	capture
+single	647	Soft OT Diversionist	X0E4	2	121568,121568 x2	capture
+single	647	Soft Rascal	X0ED	4	121564,121564 x4	capture
+single	647	Soft Scrap Pillager	X07A	4	121567,121567 x4	capture
+single	647	Soft Techrejecter	X0CF	26	121565,121565 x26	capture
+single	647	Soft Techwrecker	X0F0	12	121565,121565 x12	capture
+single	655	Cierra Thompon	X06F	2	253353,253353 x2	capture
+single	655	Maddy Cardile	KRMC	4	290575,290575 x4	capture
+single	665	Rookie OT Bountyhunter	X0C7	2	121567,121567 x2	capture
+single	665	Rookie OT Mercenary	X0A1	2	121569,121569 x2	capture
+single	665	Rookie OT Spy	X0E6	2	121568,121568 x2	capture
+single	695	Amateur Lasersniper	X090	2	121569,121569 x2	capture
+single	695	Fresh Fixer	Q0AB,X05A	4	121571,121571 x4	capture
+single	695	Novice OT Sharpshooter	Q06E,X0C0	2	121569,121569 x2	capture
+single	695	Soft Lunatic	Q079,X0E1	6	121565,121565 x6	capture
+single	696	Amateur Lasersniper	X090	4	121569,121569 x4	capture
+single	696	Daft Clan Informer	Q085,X0B1	2	121571,121571 x2	capture
+single	696	Soft Lunatic	Q079,X0E1	6	121565,121565 x6	capture
+single	700	Seasoned OT Diplomat	X086	2	121567,121567 x2	capture
+single	700	Veteran OT Attache	X087	2	121567,121567 x2	capture
+single	700	Veteran OT Bureaucrat	X088	2	121567,121567 x2	capture
+single	700	Veteran OT Official	X089	2	121567,121567 x2	capture
+single	735	Fresh OT Mercenary	X0EB	6	121569,121569 x6	capture
+single	735	Seasoned OT Mercenary	X0EC	4	121569,121569 x4	capture
+single	740	Fresh OT Functionary	X072	2	121567,121567 x2	capture
+single	740	Rookie OT Doctor	X074	2	121567,121567 x2	capture
+single	791	Fresh Clan Enforcer	X08A	2	121564,121564 x2	capture
+single	800	Fresh Fixer	Q0AB	2	121571,121571 x2	capture
+single	800	Fresh Soldier	Q0AC	2	121569,121569 x2	capture
+dual	4697	Aile-Len	LGEJ	14	214161,214162+238960,238961 x14	capture (inferred from the same name elsewhere)
+single	695	Alvin Odeleder	N55A	2	124597,124597 x2	capture
+pool	1833	Augmented Cyborg Devastator	AUCB	4	124632,124633 x2;123737,123738 x2	capture (inferred from the same name elsewhere)
+pool	1833	Augmented Cyborg Eradicator	AUCY	4	124552,124553 x2;124649,124650 x2	capture (inferred from the same name elsewhere)
+pool	4872	Auram-Cur	Q0C2	18	233349,233350 x12;233347,233348 x6	capture (inferred from the same name elsewhere)
+single	1902	Bartender	BART	8	121567,121567 x8	capture (inferred from the same name elsewhere)
+single	566	Bartender	N426	8	121567,121567 x8	capture (inferred from the same name elsewhere)
+single	600	Black Hat	N5AD	10	265302,265302 x10	capture
+single	4543	Calan-Cur	Q0BC	4	233347,233348 x4	capture
+single	800	Careless Citizen	Q0B4	1	258819,258819 x1	capture
+pool	4697	Craig-Or	RTXY	8	214161,214162 x6;214166,214167 x2	capture (inferred from the same name elsewhere)
+pool	4543	Cron-Or	Q0BB	16	214161,214161 x6;214166,214166 x6;214163,214163 x4	capture
+single	600	Crypto Cracker	N5AE	10	302458,302458 x10	capture
+pool	560	Cyborg Brigadier General	N4E1	14	121815,121815 x2;123204,123205 x2;122443,122443 x2;144116,144116 x2;123661,123662 x2;121812,121813 x2;123208,123208 x2	capture
+pool	570	Cyborg Brigadier General	Q025	14	121815,121815 x2;123204,123205 x2;122443,122443 x2;144116,144116 x2;123661,123662 x2;121812,121813 x2;123208,123208 x2	capture (inferred from the same name elsewhere)
+pool	1833	Cyborg Devastator	CYDE	6	123194,123195 x2;152112,152112 x2;123780,123781 x2	capture (inferred from the same name elsewhere)
+pool	570	Cyborg General	Q02B	6	123663,123664 x2;123149,123150 x2;121816,121816 x2	capture (inferred from the same name elsewhere)
+pool	570	Cyborg General	Q02D	6	123663,123664 x2;123149,123150 x2;121816,121816 x2	capture (inferred from the same name elsewhere)
+pool	570	Cyborg General	Q031	6	123663,123664 x2;123149,123150 x2;121816,121816 x2	capture (inferred from the same name elsewhere)
+pool	570	Cyborg General	SCGU	6	123663,123664 x2;123149,123150 x2;121816,121816 x2	capture (inferred from the same name elsewhere)
+pool	-	Cyborg General	X044	6	123663,123664 x2;123149,123150 x2;121816,121816 x2	capture (inferred from the same name elsewhere)
+pool	1833	Cyborg Guardian	CYGA	20	123594,123595 x2;124954,124954 x2;124514,124515 x2;124918,124918 x2;152098,152099 x2;124334,124335 x2;124168,124169 x2;124189,124190 x2;128916,128917 x2;122718,122719 x2	capture (inferred from the same name elsewhere)
+pool	1833	Cyborg Guardian	CYGU	20	123594,123595 x2;124954,124954 x2;124514,124515 x2;124918,124918 x2;152098,152099 x2;124334,124335 x2;124168,124169 x2;124189,124190 x2;128916,128917 x2;122718,122719 x2	capture (inferred from the same name elsewhere)
+pool	560	Cyborg Lieutenant Colonel	N4E2	24	123092,123093 x2;121814,121815 x2;123663,123664 x2;123149,123150 x2;122441,122442 x2;122228,122229 x2;122437,122438 x2;123090,123091 x2;123206,123207 x2;123094,123094 x2;122234,122234 x2;122230,122231 x2	capture
+pool	570	Cyborg Lieutenant Colonel	Q01B	24	123092,123093 x2;121814,121815 x2;123663,123664 x2;123149,123150 x2;122441,122442 x2;122228,122229 x2;122437,122438 x2;123090,123091 x2;123206,123207 x2;123094,123094 x2;122234,122234 x2;122230,122231 x2	capture (inferred from the same name elsewhere)
+pool	570	Cyborg Lieutenant Colonel	Q027	24	123092,123093 x2;121814,121815 x2;123663,123664 x2;123149,123150 x2;122441,122442 x2;122228,122229 x2;122437,122438 x2;123090,123091 x2;123206,123207 x2;123094,123094 x2;122234,122234 x2;122230,122231 x2	capture (inferred from the same name elsewhere)
+pool	570	Cyborg Major	Q022	16	123151,123151 x2;122595,122595 x2;123239,123240 x2;122230,122231 x2;122232,122233 x2;123241,123242 x2;123206,123207 x2;122234,122234 x2	capture (inferred from the same name elsewhere)
+single	710	Female Guard	Q075	2	122589,122590 x2	capture
+single	505	Female Veteran Knight Guard	Q002	2	121983,121984 x2	capture
+single	-	Fresh Soldier	X05B	2	121569,121569 x2	capture (inferred from the same name elsewhere)
+single	4680	Garboil Chi Shere	N57E	2	233347,233348 x2	capture
+single	505	General Freewheeler	N568	2	123285,123285 x2	capture
+dual	1833	General Severus	GEXL	2	153979,153979+153980,153980 x2	capture (inferred from the same name elsewhere)
+single	655	ICC Peacekeeper	Q053	64	265091,265091 x64	capture
+single	655	ICC Peacekeeper	Q056	64	265091,265091 x64	capture
+pool	600	Nanobot Hacker	N537	10	264880,264880 x8;264880,264881 x2	capture
+pool	695	Nanobot Hacker	NANO	10	264880,264880 x8;264880,264881 x2	capture (inferred from the same name elsewhere)
+single	695	OT Party Mixer	N5D2	2	130607,130607 x2	capture (inferred from the same name elsewhere)
+single	700	Omni-Pol Elite Guard	N51B	4	211215,211216 x4	capture
+single	4696	Or-Mada	TTIB	2	214168,214168 x2	capture (inferred from the same name elsewhere)
+pool	550	Outpost Sentry	N447	12	265101,265102 x10;265099,265100 x2	capture
+single	795	Rookie Clan Fixer	Q093	2	265153,265154 x2	capture (inferred from the same name elsewhere)
+pool	565	Senior ICC Representative	FMSN	8	265091,265091 x6;265090,265091 x2	capture
+dual-pool	4543	Sun-Len	Q0B9	10	214161,214161+238958,238959 x8;214163,214163+238957,238957 x2	capture
+single	505	Supply Master Eel	N54B	2	203574,203574 x2	capture
+single	4370	Unicorn Access Supervisor	N41D	2	244843,244843 x2	capture (inferred from the same name elsewhere)
+single	4374	Unicorn Duty Sergeant	N406	2	244914,244914 x2	capture (inferred from the same name elsewhere)
