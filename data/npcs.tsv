@@ -246,7 +246,6 @@ Gilitrutt Amacione	215030	100	4001	capture
 Gnarl the Roller	17687	7	6553,478032,1044525	capture
 Grammarr	218695,218928	220	579662	capture
 Grass Snake	30252	1,2	544770,794626,1044495,1108028	capture
-Gravejinx	30377	20	565	capture
 Greedy Desert Reet	30365	7	1044525	capture
 Guard	26097	200	477920,1044495,1044500,1108028,1218560	capture
 Guard Mechdog	17720	27	695	capture
@@ -461,10 +460,6 @@ Reverend Julaan	26151	40	938000	capture
 Reverend Oluay	26088	31,32,33	477565,938000	capture
 Reverend Saxx	26074	42,44,45	938000	capture
 Rex Larsson	26074	15	6553,478032,1044525,1277953,1304579	capture
-Rhinoman Apprentice	17664	25,26,29,30	565	capture
-Rhinoman Beater	17664	22,23,24,25	565	capture
-Rhinoman Grunt	17664	12,13,14,15,17	565	capture
-Rhinoman Mother	31114	16,17,18,21	565	capture
 Ricki Denick	26149	15	478032	capture
 Right Hand	258209	220	1077254	capture
 Robin Marksward	26101	20	655	capture
@@ -938,7 +933,6 @@ Nyame's Drudge	214479	250	4005	capture
 Obsolete Soul Dredge	209215	215	4605	capture
 Offal Larva	40486	47	670	capture
 Olevia Fecat	26143	5	4531	capture
-Olm Salamander	30354	25,26	685	capture
 Omathon	209196	15	4310	capture
 Omni Pol XS	26092	119,120	635	capture
 Omni-Tek Observer	26088	250	4364	capture
@@ -1059,7 +1053,6 @@ Stinger	95357	130,131,132,133,134,135,136,137	4873	capture
 Stray dog	209173	160	4872	capture
 Suir-Katan, The Custodian	214121	210	4605	capture
 Sun Tzu	26074	200	550	capture
-Supa Leet	17655	33	550	capture
 Swamp Flea	17657	27,28,29	550,685	capture
 Swiftwind	208922	10	4310	capture
 Sydney Finn	258346	150	687	capture
@@ -1172,7 +1165,6 @@ Dust Brigade Commando	26092	190,191,198,199,202,205,207,208,217,219,224	620	capt
 Dust Brigade Drone - Omega	209712	300	615	capture
 Dust Brigade Security Drone	209712	280	615	capture
 Enigma Sapling	38383	155,156,157,159	620	capture
-Eye-Q93 Fugitive	17653	30	630	capture
 Fearspinner	30379	68,74	630	capture
 Fossegrim	30358	127	620	capture
 Fresh Contrabandist	26137	4,5	716	capture
@@ -1321,9 +1313,7 @@ OT Basic Quality Armorer	26097	196,200		capture
 OT Food Provider	26092	184,186,189,198		capture
 OT Party Mixer	26137	181,188		capture
 OT Tailor	26097	180,193		capture
-Parspalum	30377	12,15	716	capture
 Rejected Claw-C22	38387	8,9,10		capture
-Rhinoman Smasher	17664	30,31,33,34,36,38,40,41,43		capture
 Robust Chirop	17699	7,8,9		capture
 Rookie Hunter	26074	55,57,60	630	capture
 Rookie OT Hitman	26076	50,52,53,55		capture
@@ -1365,7 +1355,6 @@ Omni-Pol Commissioner Lee	262966	225	700	capture
 Omni-Pol Peacekeeper	22821	241,245	700	capture
 OT Basic Quality Pharmacist	26088	195	710	capture
 OT Organization Items Merchant	26097	196	710	capture
-Rhinoman Basher	17664	44,45,46,47,49,50,51,52,56,57	600	capture
 Rhinoman Berserker	17664	79	600	capture
 Rhinoman Matriarch	31114	62,63,64,65	600	capture
 Rhinoman Mystic	17664	83	600	capture
@@ -1388,11 +1377,9 @@ Skilled OT Lab Supervisor	26149	147	700	capture
 Soft Desperado	26092	32	600	capture
 Soul Swapper	85351	136,142	600	capture
 Stanley Adams	26092	140	600	capture
-Sylvabane	30377	32	600	capture
 Veteran OT Attache	26076	176	700	capture
 Veteran OT Bureaucrat	26097	194	700	capture
 Veteran OT Official	26149	184	700	capture
-Waterhog Salamander	30354	15	647	capture
 Novice Bothacker	26082	34	647	capture
 Novice Techdabbler	26088	35	647	capture
 Alpha Female	30352	32,33,34,35	551,685	capture
@@ -1406,7 +1393,6 @@ Amateur Gridrunner	26125	8,9	647	capture
 Cyborg Biotechnician	17643	70	647	capture
 Cyborg Technician	17647	67	647	capture
 Eye-Q93 Escapee	17653	22,24	647	capture
-Mudpuppy Salamander	30354	14,15	647	capture
 Soft OT Diversionist	26088	16	647	capture
 Tac-V85 Escapee	17695	22,23,24,25	647	capture
 Tac-V85 Runaway	17695	18,19,20,21	647	capture
@@ -1426,8 +1412,6 @@ Vulture Quibbler	30363	74,75,76,77,78	505	capture
 Pixie	38414	40,42,43	670	capture
 Prickler Scorpiod	17693	26,27,28,29,30	551	capture
 Rookie Clan Fixer	26088,26137	44,54	795	capture
-Stone Blubbag	40075	9,10,11,12,13,14,15	551,685	capture
-Bio-X39 Fugitive	30258	26,28,29	647	capture
 Bio-X39 Outlaw	30258	32,34	647	capture
 Bio-X39 Public Enemy	30258	37,38,39		capture
 Eye-Q93 Outlaw	17653	31,32	630	capture
@@ -1477,21 +1461,14 @@ Novice Clan Agent	26133	48	551	capture
 Sweet Dunethorn	30377	66,71	505	capture
 VolcanoCrunch Mountainslinger	40075	42	551	capture
 Claw-C22 Runaway	38387	18	551	capture
-Control Tower - Omni	201635,201636	14,21,80,247	570,635,687	capture
-Female Watcher	26090	99,100,120,122,129		capture
 Large Chirop	17699	24,25,26,27		capture
 Minibull	30360	30,31,32		capture
 Minibull Calf	30360	11,12,13		capture
 Pestilence Rollerrat	17687	11,12,13,14,15		capture
 Probe 4000-1	20614	26,27,28	550	capture
-Rock Blubbag	40075	18,19,20,21,22,23,24,25,26,27,28	550,551	capture
 Scourge Rollerrat	17687	8,9,10		capture
 Tac-V85 Fugitive	17695	26,29,30	630	capture
-Tickler Scorpiod	17693	20,22	647	capture
-Tingler Scorpiod	17693	22,23	647	capture
 Young Minibull	30360	21,22,23		capture
-Asphalt Adder	30252	11,12,14,15	685,716	capture
-Basic Quality Weaponsdealer	26092	27,45,180,185		capture
 Discontinued Bio-X39	30258	11,12,13		capture
 Discontinued Claw-C22	38387	11,12,13	716	capture
 Discontinued Eye-Q93	17653	11,13		capture
@@ -1503,12 +1480,8 @@ Female Senior Watcher	26082	123,126	551	capture
 Igruana	22794	5,6		capture
 Notum Viper	30252	28,29,30,31,32,33,34,35	670	capture
 Pareet	30365	11,12,13	550,716	capture
-Phear Leet	17655	17,19	647	capture
 Rejected Bio-X39	30258	8,9,10	647	capture
-Sand Flea	17657	17,18		capture
-Steel Adder	30252	21,22,23,24	647	capture
 Tailor	26076	45,49,122,180,193		capture
-Tree Stalker	17708	25,29,30	600	capture
 Rollerrat Matriarch	40063	37,38,39,40,41		capture
 Rollerrat Queen	40063	43,44,45		capture
 Bio-X39 Outcast	30258	14,15,17	551,790,791	capture
@@ -1516,15 +1489,12 @@ Eye-Q93 Outcast	17653	14,15	551,791	capture
 Probe 4000-2	20614	27	551	capture
 Trash King	45873	145	550	capture
 Adolescent Malle	17660	8,10	550	capture
-Adult Malle	17660	22	550	capture
 Claw-C22 Outcast	38387	14,17	790,791	capture
 Computer Merchant	26088	45	790	capture
-Discontinued Tac-V85	17695	11	791	capture
 Eddie	26097	45	790	capture
 Fresh Enforcer	26103	8	790	capture
 Gianna Molla	254445	160	790	capture
 Nihana Fincher	26137	192	790	capture
-Rust Viper	30252	26	790	capture
 Sam Cadena	26092	125	550	capture
 Tattoo Artist	26092	89	790	capture
 William Robert	265985	300	790	capture
@@ -1542,7 +1512,6 @@ Bronto Chef	26139	188,194		capture
 Brontocatcher	17714	30,31		capture
 Claw-C27 Fugitive	38387	71,72,73,75		capture
 Claw-C27 Outlaw	38387	81,82,83,84,85	635	capture
-Concrete Adder	30252	16,18,19		capture
 Container Supplier	26082	45,180,190,194,200		capture
 Coral Snake	30252	5,6,7,8,9		capture
 Cyborg Colonel	17645	181,184,185	570	capture
@@ -1598,7 +1567,6 @@ Seasoned OT Agent	26137	126,127		capture
 Shade-Y42 Fugitive	30464	26,27,28,29,30		capture
 Shade-Y44 Fugitive	30464	71,72,74,75		capture
 Shirl Daken	26149	27,77		capture
-Simple Missile Turret	201533	10,50,97,103		capture
 Slack Tentaclemutant	17695	3,4		capture
 Slayer Python	32419	116,117,118,119,120		capture
 Slitter Scorpiod	17693	41,42,43,44,45		capture
@@ -2018,7 +1986,6 @@ SAM Battery	262331	22,23,45,48	647	capture
 Sand Fiend	40515	91,93,94	551	capture
 Sand Incubus	40515	97,99,100	570	capture
 Seasoned OT Marksman	26082	103,104,106,107,108	635	capture
-Senior ICC Representative	26076,26088	115,118,123,128		capture
 Shade-Y42 Outlaw	30464	31,32,33,34,35	630	capture
 Shade-Y44 Outlaw	30464	81,82,83,84,85		capture
 Shimmering Malle	17660	47,48,49,50	630	capture
@@ -2225,7 +2192,6 @@ Fresh Fixer	26133	7,8,9		capture
 Home Guard	116714	12,66,86,125,153		capture
 Home Priest	116713	34,56,72,129,137		capture
 Male Sergeant	26097	71,110,130,134,142,148		capture
-Massive Cannon Turret	201634	47,60,108,143,148,250	570,635,685	capture
 Myra Pillot	26076,26137	6,57	685	capture
 Offal Maggot	40486	103,104,105,106,107,108	620	capture
 Rashida Ardman	26076,26149	20,120		capture
@@ -2234,7 +2200,6 @@ Rookie OT Bountyhunter	26088	47,48,49,50		capture
 Rookie OT Diplomat	26151	52,53		capture
 Rookie OT Martial Artist	26076	53,54,55,57,58		capture
 Rookie OT Soldier	26097	50,52,53,54		capture
-Solar Turret	201533	44,58,60,62,90,92,105,144,147,150		capture
 Amado Scheer	26088	54	4532	capture
 Breiflabb Floater	17704	91,92,93,94,95	665	capture
 David Meyers	26159	200	665	capture
@@ -2255,3 +2220,67 @@ Scientist Maud Stevens	40814	160	800	capture
 Seasoned Bandit	26090	117	665	capture
 Seasoned Bountyhunter	26097	141	665	capture
 Seasoned OT Bodyguard	26101	131	665	capture
+Adult Malle	17660	20,21,22,23	550	capture
+Asphalt Adder	30252	11,12,13,14,15	685,716	capture
+Basic Quality Weaponsdealer	26092	27,45,180,185,200		capture
+Bio-X39 Fugitive	30258	26,28,29,30	647	capture
+Buzzsaw Technoscavenger	45874	22,23,24		capture
+Concrete Adder	30252	16,17,18,19		capture
+Control Tower - Omni	201635,201636	14,21,35,80,247	570,635,687	capture
+Discontinued Tac-V85	17695	11,12	791	capture
+Eye-Q93 Fugitive	17653	27,29,30	630	capture
+Female Watcher	26090	90,99,100,101,102,120,122,129		capture
+Gravejinx	30377	18,19,20		capture
+Massive Cannon Turret	201634	40,47,60,108,143,148,250	570,635,685	capture
+Mudpuppy Salamander	30354	13,14,15	647	capture
+Olm Salamander	30354	24,25,26	685	capture
+Parspalum	30377	11,12,13,14,15	716	capture
+Phear Leet	17655	17,18,19	647	capture
+Rhinoman Apprentice	17664	25,26,27,28,29,30		capture
+Rhinoman Basher	17664	44,45,46,47,48,49,50,51,52,56,57	600	capture
+Rhinoman Beater	17664	20,21,22,23,24,25		capture
+Rhinoman Grunt	17664	12,13,14,15,16,17		capture
+Rhinoman Mother	31114	16,17,18,19,20,21		capture
+Rhinoman Smasher	17664	30,31,32,33,34,35,36,37,38,39,40,41,42,43		capture
+Rock Blubbag	40075	17,18,19,20,21,22,23,24,25,26,27,28	550,551	capture
+Rust Viper	30252	26,28,29	790	capture
+Sand Flea	17657	17,18,19		capture
+Senior ICC Representative	26076,26088	115,118,121,123,124,128		capture
+Simple Missile Turret	201533	10,33,35,37,50,97,103		capture
+Solar Turret	201533	40,44,58,60,62,90,92,105,144,147,150		capture
+Steel Adder	30252	20,21,22,23,24	647	capture
+Stone Blubbag	40075	9,10,11,12,13,14,15,16	551,685	capture
+Supa Leet	17655	33,34,35	550	capture
+Sylvabane	30377	28,29,31,32,33,34	600	capture
+Tickler Scorpiod	17693	20,21,22	647	capture
+Tingler Scorpiod	17693	22,23,24	647	capture
+Tree Stalker	17708	25,26,28,29,30	600	capture
+Waterhog Salamander	30354	15,16,17	647	capture
+Breed-B37 Fugitive	44143	26,27	565	capture
+Breed-B37 Outcast	44143	15,16,17	565	capture
+Chief Backgrabber the Destroyer	17664	56	565	capture
+Chief Ribsmasher Stonethews	17664	12	565	capture
+Chief Spinesnapper Rumbleguts	17664	13	565	capture
+Cleanscale the Bearded Grecko	22794	30	565	capture
+Cryptthorn	30377	24,25	565	capture
+Discontinued Shade-Y42	30464	13	567	capture
+Flametooth the Burning Salamander	30354	37	565	capture
+Goldhorns	45871	19	565	capture
+Hole Salamander	30354	17,18,19,20,21,22,23	565	capture
+Luke Jefferson	26092	106	565	capture
+Miss Nella the Tall	30346	28	565	capture
+Poisonslidder Venomscale	30252	39	565	capture
+Quickpinch of the Brood	17693	40	565	capture
+Quicksting the Desert Prowler	17693	37	565	capture
+Redeye of the Phat Loot	17655	38	565	capture
+Redeye the Jolly Wrecker	17655	40	565	capture
+Reditch the Diseased Stabber	17657	35	565	capture
+Rockflower	30377	21,22,23,24	565	capture
+Scurryflutter of the Phat Loot	17655	38	565	capture
+Shade-Y42 Outcast	30464	14,15,17	565,567	capture
+Spring Salamander	30354	13	567	capture
+Stomper Maulhoof	30360	53	565	capture
+Warchief Backsmasher Steelhands	17664	39	565	capture
+Warchief Bonesmasher Steelhead	17664	50	565	capture
+Warlord Bonecrusher the Ruthless	17664	40	565	capture
+Young Gofle	17691	17,18,19,20	565	capture

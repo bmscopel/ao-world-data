@@ -520,7 +520,6 @@ playfield	hash	name	monsterdata	sightings	source
 545	MIRO	Guard	26097	4	capture
 1902	NDIM	Guard	26097	4	capture
 954	NEBG	Guard	26097	4	capture
-954,955,3060,3061,3062,3063,3064,3065,3066,3067,3068,3069,3070,3071,3080,3081,3082,3083,3084,3085,3086,3087,3088,3089	NEGD	Guard	26097	4	capture
 640	NGSQ	Guard	26097	4	capture
 7012	NREO	Guard	26097	4	capture
 625,1887,2040	OAAN	Guard	26097	4	capture
@@ -962,6 +961,10 @@ playfield	hash	name	monsterdata	sightings	source
 -	X0C1	Rookie Con Man	26088	4	capture
 4577	MIOE	Shade of IPS	26159	3	capture
 4577	MION	Trader of IPS	26143	3	capture
+3085	NEGD	Guide	26076	3	capture
+565	RH04	Rhinoman Apprentice	17664	48	capture
+-	X079	Fresh Agent	26123	5	capture
+120	TJZI	Sir Gareth	26139	8	capture
 610	N443	Assault Commander Pax	26090	1	capture
 550	N44F	Assault Commander Sleek	26090	1	capture
 4872	N395	Brisk Dryad	209082	3	capture

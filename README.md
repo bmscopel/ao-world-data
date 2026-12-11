@@ -13,14 +13,14 @@ All files are UTF-8, tab-separated, with one header line.
 | data/spawn-names.tsv | 3255 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
 | data/spawn-groups.tsv | 84 | Spawn points named from Live sightings; several names = the point spawns a group, weighted by sightings. |
 | data/mission-npcs.tsv | 16 | NPCs seen inside missions on Live, by mission type (Master of Silence = the Alien Mothership boss). |
-| data/spawn-bodies.tsv | 1133 | Body (MonsterData) seen for a spawn hash. |
-| data/npcs.tsv | 2256 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
-| data/npc-size-speed.tsv | 5843 | Scale (percent) and run speed by name and level. |
-| data/npc-stats.tsv | 5676 | Other stats by name (stat number = AO stat id). |
+| data/spawn-bodies.tsv | 1136 | Body (MonsterData) seen for a spawn hash. |
+| data/npcs.tsv | 2285 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
+| data/npc-size-speed.tsv | 5966 | Scale (percent) and run speed by name and level. |
+| data/npc-stats.tsv | 5778 | Other stats by name (stat number = AO stat id). |
 | data/npc-health.tsv | 745 | Health by name and level. |
 | data/npc-credits.tsv | 181 | Credits on corpses. |
 | data/npc-weapons.tsv | 112 | Weapon items NPCs attacked with, by name. |
-| data/spawn-weapons.tsv | 385 | Weapons per spawn hash. |
+| data/spawn-weapons.tsv | 407 | Weapons per spawn hash. |
 | data/named-spots.tsv | 83 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |
