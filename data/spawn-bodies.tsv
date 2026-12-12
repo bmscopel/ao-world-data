@@ -965,6 +965,111 @@ playfield	hash	name	monsterdata	sightings	source
 565	RH04	Rhinoman Apprentice	17664	48	capture
 -	X079	Fresh Agent	26123	5	capture
 120	TJZI	Sir Gareth	26139	8	capture
+2154532	ACTR	Archdeacon Treed	40818	2	capture
+2154532	AHTI	Archdeacon Tarrius	40810	2	capture
+6011	AITY	Kamikaze Duster	262933	1	capture
+6011	ALF4	Brittle Ilari	253915	1	capture
+6011	ANFP	Combat Medic - Xoch'Uri	251776	10	capture
+2154532	ARJR	Archdeacon Jerid	26082	2	capture
+2154532	ARWN	Archdeacon Wynna	40816	2	capture
+610	BI2W	Biodome 2 Warden	252172	1	capture
+560	CATM	Clan Advanced Tradeskills Merchant	26092	3	capture
+2154532	CESU	Corrupted Soul	95356	20	capture
+560	CN10	Carte Blanche Liberator MK II	40073	2	capture
+2154532	CPSO	Jeuru the Defiler	26074	2	capture
+2161329	CSOO	Croaker of Solitude	209326	11	capture
+6011	FUGR	Ensign - Jaax'Sinuh	253920	11	capture
+2154532	FZTE	Fezael the Watcher	26101	2	capture
+760	GAUN	Militant Unionist	249667	2	capture
+2154532	HEEH	High Exarch Hannah	40816	2	capture
+2154532	HEEN	High Exarch Niaf	40810	2	capture
+2154532	HGEA	Iskop the Idolator	26151	1	capture
+2154532	HGER	Dominus Facut the Bloodless	40818	1	capture
+2154532	HHEA	Elzek the Confessor	26088	2	capture
+2154532	HHEX	Dominus Jiannu	26078	2	capture
+2154532	HXEC	High Exarch Izbel	26084	2	capture
+2154532	HXEH	High Exarch Netole	26086	2	capture
+2154532	HXEM	High Exarch Mellou	26086	2	capture
+2154532	HXER	High Exarch Leonard	40805	2	capture
+6011	ICWG	Ensign - Rimah'Sinuh	251786	4	capture
+2154532	INTH	Inobak the Gelid	17710	1	capture
+760	JOBE	Prince Creehan	26088	2	capture
+2154775	LE75	Monsters Spawned	40059	4	capture
+560	MSOS	Male Sentinel	26097	5	capture
+6011	MUAL	Evolved Alien Entity	279990	3	capture
+2154775	N2C7	Collector	251772	105	capture
+2161329	N3B4	Wailing Spirit	217022	39	capture
+6011	N3BF	Arenae Leader	247728	1	capture
+6011	N3C1	Cloaked Squadron Leader	251772	2	capture
+2154775	N3C3	Curator - Rimah'Uri	254028	1	capture
+6011	N3D1	Andrine Richard	26153	2	capture
+6011	N3D3	Stockton Bass	276913	2	capture
+6011	N3DB	Lindsay Wriste	40816	1	capture
+6011	N3DC	Professor Raji Masoud	40810	2	capture
+6011	N3DE	Professor Morgan Parser	40810	1	capture
+6011	N3E0	Unicorn Commander Ryker	257305	1	capture
+2154532	N510	Lingering Soul	95356	2	capture
+2154532	N514	Hezak the Immortal	159966	1	capture
+760	NION	Unionist	26092	24	capture
+700	OGEE	Omni-Pol Guard	249667	15	capture
+2154532	OGEL	Dominus Ummoh the Pedagogue	26078	1	capture
+610	OIHQ	OT Superior Quality Pharmacist	26092	2	capture
+2154775	OLJA	Ole Jacob	26139	14	capture
+2154532	PCJO	Preceptor Jorick	40805	2	capture
+2154532	PEAN	Preceptor Andrew	26095	2	capture
+2154532	PEBR	Preceptor Brell	40818	2	capture
+2154532	PECH	Preceptor Coshi	26095	2	capture
+2154532	PEMH	Preceptor Mephast	26099	2	capture
+2154532	PESH	Preceptor Shaum	40816	2	capture
+6011	PGLX	Assault Force Sergeant - Cha'Nakthi	256462	5	capture
+6011	PIVL	Field Operator - Cha'Ra	256472	9	capture
+6011	PTRU	Ensign - Iian	276976	29	capture
+6011	RQYE	Technician Grade III - Ankari'Ra	256026	3	capture
+2154532	UHSU	Unhallowed Soul	95356	7	capture
+760	UIFR	Unionist Foreman	258938	5	capture
+6011	UITE	Unicorn Technician	257305	1	capture
+2154532	UKOW	Archdeacon Sisto	26084	2	capture
+760	UNRL	Unionist Ringleader	26139	14	capture
+6011	USSH	Unicorn Commander Stretcher	275726	2	capture
+760	VINI	Virologist Niskala	26135	1	capture
+6011	VLQU	Specialist - Rimah'Khaz	254084	9	capture
+6011	WESF	Ensign - Ilari'Ra	256462	10	capture
+760	X070	Cyrus Cervenak	26088	5	capture
+760	X0F6	Kirby Schatz	26101	4	capture
+-	QDD9	Bound Dryad	209082	2	capture
+9042	BGSA	Burning Shadow	209136	19	capture
+6011	N3C8	Combat Medic - Xoch'Uri	251776	16	capture
+6011	N3C6	Ensign - Iian	276976	29	capture
+4370	CHMH	Ensign - Ilari'Heru	254028	2	capture
+4365,4367	FWFB	Ensign - Ilari'Heru	254028	2	capture
+4370	HWDU	Ensign - Jaax'Sinuh	253920	11	capture
+4365,4367	MHKB	Ensign - Jaax'Sinuh	253920	11	capture
+4370	SVPF	Ensign - Jaax'Sinuh	253920	11	capture
+4370	WHPC	Ensign - Jaax'Sinuh	253920	11	capture
+4367	WHLB	Ensign - Rimah'Sinuh	251786	4	capture
+4370	XMTC	Ensign - Rimah'Sinuh	251786	4	capture
+6011	N3C5	Kamikaze Duster	262933	1	capture
+566	N4C2	Nolan Deslandes	26149	1	capture
+6553	LUSN	Omni-Pol Guard	249667	15	capture
+700	N518	Omni-Pol Guard	249667	15	capture
+6553	ONGA	Omni-Pol Guard	249667	15	capture
+9042	N3B5	One Who Obeys Precepts	22802	2	capture
+9042	N3B6	One Who Obeys Precepts	22802	2	capture
+9042	N3B7	One Who Obeys Precepts	22802	2	capture
+9042	N3B8	One Who Obeys Precepts	22802	2	capture
+9042	N3B9	One Who Obeys Precepts	22802	2	capture
+9042	N3BA	One Who Obeys Precepts	22802	2	capture
+9042	N3BB	One Who Obeys Precepts	22802	2	capture
+9042	N3BC	One Who Obeys Precepts	22802	2	capture
+9042	N3BD	One Who Obeys Precepts	22802	2	capture
+4689	N5D2	Or-Mada of the Furious Fists	214067	2	capture
+6011	N3C9	Protector - Jaax'Sinuh	256026	11	capture
+6041	N3CB	Protector - Jaax'Sinuh	256026	11	capture
+615	N4C9	Robin Raag	165195	8	capture
+6011	N3CC	Specialist - Rimah'Khaz	254084	10	capture
+6011	N3CE	Technician Grade III - Ankari'Ra	256026	4	capture
+760	N4D2	Unionist Ringleader	26139	14	capture
+560	N50C	Virologist Niskala	26135	1	capture
 610	N443	Assault Commander Pax	26090	1	capture
 550	N44F	Assault Commander Sleek	26090	1	capture
 4872	N395	Brisk Dryad	209082	3	capture
@@ -1135,3 +1240,24 @@ playfield	hash	name	monsterdata	sightings	source
 800	N1E3	Peter Roland	165187	1	capture
 800	N206	Scientist Maud Stevens	40814	1	capture
 665	N4E4	Vulture Feuder	30363	29	capture
+6011	N3D1	Andrine Richard	26153	1	capture
+6011	N3BF	Arenae Leader	247728	1	capture
+6011	N3C1	Cloaked Squadron Leader	251772	1	capture
+6011	N3C8	Combat Medic - Xoch'Uri	251776	8	capture
+560	N4DE	Cyborg Brigadier General	17637	7	capture
+560	N4DF	Cyborg Lieutenant Colonel	17645	12	capture
+6011	N3D8	Dr. Hugo Hernandez	275449	1	capture
+6011	N3C6	Ensign - Iian	276976	18	capture
+6011	N3C5	Kamikaze Duster	262933	1	capture
+6011	N3DB	Lindsay Wriste	40816	1	capture
+760	N4D0	Militant Unionist	249667	2	capture
+700	N518	Omni-Pol Guard	249667	6	capture
+6011	N3DE	Professor Morgan Parser	40810	1	capture
+6011	N3DC	Professor Raji Masoud	40810	1	capture
+6011	N3E1	Sheri Tater	275450	1	capture
+6011	N3CC	Specialist - Rimah'Khaz	254084	5	capture
+6011	N3D3	Stockton Bass	276913	1	capture
+6011	N3CE	Technician Grade III - Ankari'Ra	256026	2	capture
+6011	N3E0	Unicorn Commander Ryker	257305	1	capture
+760	N4D1	Unionist Agitator Scarpese	262966	1	capture
+760	N4D2	Unionist Ringleader	26139	6	capture

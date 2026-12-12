@@ -392,10 +392,13 @@ playfield	hash	name	monsterdata	levels	source
 610	NF05	Mind Harvester	38394	151-155	capture
 610	NF06	Soulstepper	38394	155-159	capture
 610	OFSS	OT Special Forces		250	documented
+610	OHHH	OT Superior Quality Weaponsdealer	26137	180-180	capture
 610	OIHQ	OT Superior Quality Pharmacist		180	documented
 610	OIME	Dr. Hercules Lincoln		50	documented
+610	OTHG	OT Superior Quality Armorer	26092	180-180	capture
 610	RSSH	Resurrecting Swamp Hag	252056	250-250	capture
 610	SG05	Marsh Warden	30260	191-200	capture
+610	SSSY	Security System Deletion Turret	209712	300-300	capture
 610	ST52	Soul Snatcher	85351	131-149	capture
 610	TUSI	Tsunayoshi Smith	273477	150	game client
 610	ZATH	Zaal The Immortal		300-300	documented
@@ -587,6 +590,7 @@ playfield	hash	name	monsterdata	levels	source
 655	FECA	Female Captain	26137	163-175	capture
 655	FECO	Female Corporal	26090	110-129	capture
 655	FEGU	Female Guard	26090	90-109	capture
+655	FPBY	Food Provider	26090	190-200	capture
 655	H292	Hardened Criminal		84-90	documented
 655	H527	Hardened Lunatic		83-89	documented
 655	H558	Seasoned OT Marksman		103-110	documented
@@ -761,6 +765,7 @@ playfield	hash	name	monsterdata	levels	source
 710	DRAC	Draculeet		1	documented
 710	ELFA	Elliot Fairlane	26097	200	capture
 710	FEGU	Female Guard	26090	91,96,105	capture
+710	FELI	Male Lieutenant	26088	150-162	capture
 710	MAGU	Male Guard	26139	108	capture
 710	MALI	Male Lieutenant	26088	152	capture
 710	N041	Iziris Agathon		180	documented
@@ -1082,8 +1087,10 @@ playfield	hash	name	monsterdata	levels	source
 1941	TXBA	Toxic Bloater		60-70	documented
 1941	TXFO	Toxic Floater		46,50-60	documented
 1943	AASU	Hezak the Immortal		245	documented
+1943	ACDR	Archdeacon Drepp	26157	205	capture
 1943	ACTR	Archdeacon Treed		205	documented
 1943	AHTI	Archdeacon Tarrius		205	documented
+1943	AOSS	Archdeacon Saemus	26092	205	capture
 1943	ARJR	Archdeacon Jerid		205	documented
 1943	ARWN	Archdeacon Wynna		205	documented
 1943	CESU	Corrupted Soul		185	documented
@@ -2970,8 +2977,10 @@ playfield	hash	name	monsterdata	levels	source
 6011	DTTI	Dr. Torgrim Ness	275514	220	game client
 6011	EMZX	Alien Scoutship	275575	275	game client
 6011	FUGR	Ensign - Jaax'Sinuh		250-260	documented
+6011	GRAL	Araneae Vector	247728	250-260	capture
 6011	HWEU	Alien Dropship		280	documented
 6011	ICWG	Ensign - Rimah'Sinuh		250-260	documented
+6011	JUCY	Ensign - Ilari'Heru	254028	250-260	capture
 6011	LAFN	Alien Spot Tower		280	documented
 6011	LIWR	Lindsay Wriste		210-210	documented
 6011	MUAL	Evolved Alien Entity		275-290	documented
@@ -3043,6 +3052,8 @@ playfield	hash	name	monsterdata	levels	source
 6035	CBCE	Climbing Creeper		180-200	documented
 6035	JOIV	Jobe Investigator George		200-200	documented
 6035	NMSD	Notum Saturated Rafter		200-200	documented
+6041	EAPN	Specialist - Rimah'Khaz	254084	280	capture
+6041	KPKW	Protector - Jaax'Sinuh	256026	250	capture
 6041	OLJA	Ole Jacob		220-220	documented
 6050	BDRL	Badgering Rollerrat		100	documented
 6050	ROEX	Rookie Exterminator		100	documented

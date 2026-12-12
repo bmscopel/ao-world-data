@@ -102,17 +102,12 @@ Dion Giscombe	59	1	1
 Dion Giscombe	455	103	1
 Dion Giscombe	466	0	1
 Dockworker	466	0	8
-Douglass Guynes	4	2	1
-Douglass Guynes	59	2	1
-Douglass Guynes	455	103	1
 Douglass Guynes	466	0	1
 Dr. Mason	4	3	1
 Dr. Mason	59	2	1
 Dr. Mason	455	137	1
 Dr. Mason	466	0	1
-Eliseo Ye	4	2	1
 Eliseo Ye	59	2	1
-Eliseo Ye	455	103	1
 Eliseo Ye	466	0	1
 Engineer Automaton I	4	7	1
 Engineer Automaton I	59	1	1
@@ -408,9 +403,7 @@ Traveller	4	1	1
 Traveller	59	3	1
 Traveller	455	100	1
 Traveller	466	0	1
-Trinh Alsaqri	4	3	1
 Trinh Alsaqri	59	3	1
-Trinh Alsaqri	455	103	1
 Trinh Alsaqri	466	0	1
 Vaughn Hammond	4	1	1
 Vaughn Hammond	59	1	1
@@ -1069,9 +1062,7 @@ Cyborg Sergeant Major	455	19	5
 Cyborg Staff Sergeant	4	7	7
 Cyborg Staff Sergeant	59	2	7
 Cyborg Staff Sergeant	455	19	7
-Cyrus Cervenak	4	3	1
 Cyrus Cervenak	59	2	1
-Cyrus Cervenak	455	105	1
 Daft Clan Informer	4	1	1
 Daft Clan Informer	59	3	1
 Daft Clan Informer	455	101	1
@@ -1587,9 +1578,6 @@ Ken Russi	455	105	1
 Killer Mechdog	4	6	30
 Killer Mechdog	59	1	30
 Killer Mechdog	455	40	30
-Kirby Schatz	4	2	1
-Kirby Schatz	59	2	1
-Kirby Schatz	455	105	1
 Kuir-Afat, The Custodian	4	1	2
 Kuir-Afat, The Custodian	59	3	2
 Kuir-Afat, The Custodian	455	201	2
@@ -1782,9 +1770,7 @@ Meerek-Suir	455	202	6
 Menacing Spirit	4	1	1
 Menacing Spirit	59	3	1
 Menacing Spirit	455	170	1
-Merle Vein	4	3	1
 Merle Vein	59	2	1
-Merle Vein	455	105	1
 Mia Munro	4	2	1
 Mia Munro	59	3	1
 Mia Munro	455	158	1
@@ -5777,3 +5763,538 @@ Warlord Bonecrusher the Ruthless	455	54	1
 Young Gofle	4	6	10
 Young Gofle	59	2	10
 Young Gofle	455	28	10
+Cyrus Cervenak	4	1	1
+Cyrus Cervenak	455	104	1
+Douglass Guynes	4	4	1
+Douglass Guynes	59	1	1
+Douglass Guynes	455	104	1
+Eliseo Ye	4	3	1
+Eliseo Ye	455	104	1
+Kirby Schatz	4	4	1
+Kirby Schatz	59	1	1
+Kirby Schatz	455	104	1
+Merle Vein	4	1	1
+Merle Vein	455	104	1
+Trinh Alsaqri	4	1	1
+Trinh Alsaqri	455	104	1
+Adriene Bolieu	4	3	1
+Adriene Bolieu	59	3	1
+Adriene Bolieu	455	104	1
+Alien Scoutship	4	6	1
+Alien Scoutship	59	0	1
+Alien Scoutship	455	1000	1
+Amateur Clan Nanoshifter	4	2	2
+Amateur Clan Nanoshifter	59	2	2
+Amateur Clan Nanoshifter	455	101	2
+Andrine Richard	4	3	1
+Andrine Richard	59	3	1
+Andrine Richard	455	104	1
+Araneae Vector	4	1	8
+Araneae Vector	59	0	8
+Araneae Vector	455	220	8
+Arenae Leader	4	6	1
+Arenae Leader	59	0	1
+Arenae Leader	455	220	1
+Assault Force Sergeant - Cha'Nakthi	4	6	2
+Assault Force Sergeant - Cha'Nakthi	59	0	2
+Assault Force Sergeant - Cha'Nakthi	455	220	2
+Aubrey Kaba	4	2	1
+Aubrey Kaba	59	2	1
+Aubrey Kaba	455	104	1
+Banerider	4	6	1
+Banerider	59	1	1
+Banerider	455	79	1
+Basalt Pit Lizard	4	6	1
+Basalt Pit Lizard	59	1	1
+Basalt Pit Lizard	455	50	1
+Bernardo Sandine	4	1	1
+Bernardo Sandine	59	2	1
+Bernardo Sandine	455	104	1
+Biodome 2 Warden	4	3	1
+Biodome 2 Warden	59	2	1
+Biodome 2 Warden	455	137	1
+Blast Lizard	4	6	1
+Blast Lizard	59	1	1
+Blast Lizard	455	26	1
+Bonamortem	4	6	6
+Bonamortem	59	1	6
+Bonamortem	455	66	6
+Brendan Fladger	4	1	1
+Brendan Fladger	59	2	1
+Brendan Fladger	455	104	1
+Brian Horn	4	1	1
+Brian Horn	59	2	1
+Brian Horn	455	2	1
+Britni Annunziata	4	3	1
+Britni Annunziata	59	3	1
+Britni Annunziata	455	104	1
+Brittle Ilari	4	6	1
+Brittle Ilari	59	0	1
+Brittle Ilari	455	220	1
+Buford Shelling	4	1	1
+Buford Shelling	59	2	1
+Buford Shelling	455	104	1
+Bula Siwinski	59	3	2
+Bula Siwinski	455	104	2
+Burt Brownwood	4	4	1
+Burt Brownwood	59	1	1
+Burt Brownwood	455	104	1
+Burt Craddock	4	4	1
+Burt Craddock	59	1	1
+Burt Craddock	455	104	1
+Carmen Svancara	4	3	1
+Carmen Svancara	59	2	1
+Carmen Svancara	455	104	1
+Carte Blanche Liberator MK II	4	6	2
+Carte Blanche Liberator MK II	59	1	2
+Carte Blanche Liberator MK II	455	16	2
+Charlene Swicord	4	1	1
+Charlene Swicord	59	3	1
+Charlene Swicord	455	104	1
+Chelsey Botos	4	2	1
+Chelsey Botos	59	3	1
+Chelsey Botos	455	104	1
+Chris Depaolo	4	2	1
+Chris Depaolo	59	2	1
+Chris Depaolo	455	104	1
+Clan Advanced Tradeskills Merchant	4	1	1
+Clan Advanced Tradeskills Merchant	59	2	1
+Clan Advanced Tradeskills Merchant	455	1	1
+Cloaked Scout	4	6	3
+Cloaked Scout	59	0	3
+Cloaked Scout	455	220	3
+Cloaked Squadron Leader	4	6	1
+Cloaked Squadron Leader	59	0	1
+Cloaked Squadron Leader	455	1000	1
+Combat Medic - Xoch'Uri	4	6	8
+Combat Medic - Xoch'Uri	59	0	8
+Combat Medic - Xoch'Uri	455	220	8
+Damon Jurik	4	4	1
+Damon Jurik	59	1	1
+Damon Jurik	455	104	1
+Davis Kuiper	4	2	1
+Davis Kuiper	59	2	1
+Davis Kuiper	455	104	1
+Delaine Conmy	4	1	1
+Delaine Conmy	59	3	1
+Delaine Conmy	455	104	1
+Devin Ramagano	4	3	1
+Devin Ramagano	59	2	1
+Devin Ramagano	455	104	1
+Dino Pillot	4	4	1
+Dino Pillot	59	1	1
+Dino Pillot	455	104	1
+Doreen Griffel	4	3	1
+Doreen Griffel	59	3	1
+Doreen Griffel	455	104	1
+Dr. Hugo Hernandez	4	1	1
+Dr. Hugo Hernandez	59	2	1
+Dr. Hugo Hernandez	455	88	1
+Drop Trooper - Ilari'Ra	4	6	2
+Drop Trooper - Ilari'Ra	59	0	2
+Drop Trooper - Ilari'Ra	455	220	2
+Dustin Fornataro	4	3	1
+Dustin Fornataro	59	2	1
+Dustin Fornataro	455	104	1
+Edward Bacarella	59	2	2
+Edward Bacarella	455	104	2
+Edwin Sotto	4	4	1
+Edwin Sotto	59	1	1
+Edwin Sotto	455	104	1
+Elisha Kiewiet	4	2	1
+Elisha Kiewiet	59	2	1
+Elisha Kiewiet	455	104	1
+Ellan Bourgoin	4	3	1
+Ellan Bourgoin	59	3	1
+Ellan Bourgoin	455	104	1
+Elvia Mustache	59	3	2
+Elvia Mustache	455	104	2
+Emma Ye	4	3	1
+Emma Ye	59	3	1
+Emma Ye	455	104	1
+Ensign - Iian	4	6	18
+Ensign - Iian	59	0	18
+Ensign - Iian	455	220	18
+Ensign - Ilari'Heru	4	6	1
+Ensign - Ilari'Heru	59	0	1
+Ensign - Ilari'Heru	455	220	1
+Ensign - Ilari'Ra	4	6	7
+Ensign - Ilari'Ra	59	0	7
+Ensign - Ilari'Ra	455	220	7
+Ensign - Jaax'Sinuh	4	6	8
+Ensign - Jaax'Sinuh	59	0	8
+Ensign - Jaax'Sinuh	455	220	8
+Ensign - Rimah'Sinuh	4	6	3
+Ensign - Rimah'Sinuh	59	0	3
+Ensign - Rimah'Sinuh	455	220	3
+Evolved Alien Entity	4	6	1
+Evolved Alien Entity	59	0	1
+Evolved Alien Entity	455	220	1
+Fausto Keppler	4	3	1
+Fausto Keppler	59	2	1
+Fausto Keppler	455	104	1
+Female Sentinel	4	1	2
+Female Sentinel	59	3	2
+Female Sentinel	455	1	2
+Fidel Timmer	4	2	1
+Fidel Timmer	59	2	1
+Fidel Timmer	455	104	1
+Field Operator - Cha'Ra	4	6	5
+Field Operator - Cha'Ra	59	0	5
+Field Operator - Cha'Ra	455	220	5
+Florentino Delenick	4	2	1
+Florentino Delenick	59	2	1
+Florentino Delenick	455	104	1
+Frank Timas	4	1	1
+Frank Timas	59	2	1
+Frank Timas	455	104	1
+Franklyn Age	4	1	1
+Franklyn Age	59	2	1
+Franklyn Age	455	104	1
+Fresh Clan Adventurer	4	1	2
+Fresh Clan Adventurer	59	3	2
+Fresh Clan Adventurer	455	112	2
+Fresh OT Martial Artist	4	1	2
+Fresh OT Martial Artist	59	2	2
+Fresh OT Martial Artist	455	106	2
+Fresh OT Soldier	4	1	40
+Fresh OT Soldier	59	2	40
+Fresh OT Soldier	455	106	40
+Garfield Barnaby	4	2	1
+Garfield Barnaby	59	2	1
+Garfield Barnaby	455	104	1
+Garry Tapanes	4	1	1
+Garry Tapanes	59	2	1
+Garry Tapanes	455	104	1
+Georgianne Kozar	59	3	2
+Georgianne Kozar	455	104	2
+Geri Rhees	4	1	1
+Geri Rhees	59	3	1
+Geri Rhees	455	104	1
+Giant Cryptthorn	4	6	1
+Giant Cryptthorn	59	1	1
+Giant Cryptthorn	455	66	1
+Gneiss Pit Lizard	4	6	1
+Gneiss Pit Lizard	59	1	1
+Gneiss Pit Lizard	455	50	1
+Hans Cardinal	4	3	1
+Hans Cardinal	59	2	1
+Hans Cardinal	455	104	1
+Harlan Clancy	4	4	1
+Harlan Clancy	59	1	1
+Harlan Clancy	455	104	1
+Ignacio Cavasos	4	4	1
+Ignacio Cavasos	59	1	1
+Ignacio Cavasos	455	104	1
+Jayne Freud	4	1	1
+Jayne Freud	59	3	1
+Jayne Freud	455	89	1
+Jeanelle Cifuentes	59	3	2
+Jeanelle Cifuentes	455	104	2
+Kamikaze Duster	4	6	1
+Kamikaze Duster	59	0	1
+Kamikaze Duster	455	10	1
+Karolyn Saar	59	3	2
+Karolyn Saar	455	104	2
+Kristopher Catt	4	2	1
+Kristopher Catt	59	2	1
+Kristopher Catt	455	104	1
+Lanny Marsalis	4	2	1
+Lanny Marsalis	59	2	1
+Lanny Marsalis	455	104	1
+Lauretta Delaet	4	2	1
+Lauretta Delaet	59	3	1
+Lauretta Delaet	455	104	1
+Le Bichrest	4	1	1
+Le Bichrest	59	3	1
+Le Bichrest	455	104	1
+Life Snatcher	4	7	9
+Life Snatcher	59	1	9
+Life Snatcher	455	78	9
+Lindsay Wriste	4	1	1
+Lindsay Wriste	59	3	1
+Lindsay Wriste	455	137	1
+Loria Cicali	4	2	1
+Loria Cicali	59	3	1
+Loria Cicali	455	104	1
+Love Locknane	4	1	1
+Love Locknane	59	3	1
+Love Locknane	455	104	1
+Ma Vallone	4	2	1
+Ma Vallone	59	3	1
+Ma Vallone	455	104	1
+Mack Dartt	4	1	1
+Mack Dartt	59	2	1
+Mack Dartt	455	104	1
+Malcom Thompon	4	4	1
+Malcom Thompon	59	1	1
+Malcom Thompon	455	104	1
+Male Sentinel	4	4	3
+Male Sentinel	59	1	3
+Male Sentinel	455	1	3
+Mandie Browman	4	1	1
+Mandie Browman	59	3	1
+Mandie Browman	455	104	1
+Manteze Lookout	4	7	10
+Manteze Lookout	59	1	10
+Manteze Lookout	455	33	10
+Manteze Preyfinder	4	7	8
+Manteze Preyfinder	59	1	8
+Manteze Preyfinder	455	33	8
+Manteze Scout	4	7	33
+Manteze Scout	59	1	33
+Manteze Scout	455	33	33
+Manteze Warrior	4	7	10
+Manteze Warrior	59	1	10
+Manteze Warrior	455	33	10
+Marlon Fukuda	4	1	1
+Marlon Fukuda	59	2	1
+Marlon Fukuda	455	104	1
+Master Clan Techno-Architect	4	3	1
+Master Clan Techno-Architect	59	2	1
+Master Clan Techno-Architect	455	101	1
+Master OT Techno-Architect	4	3	1
+Master OT Techno-Architect	59	2	1
+Master OT Techno-Architect	455	102	1
+Mattie Gomey	4	3	1
+Mattie Gomey	59	3	1
+Mattie Gomey	455	104	1
+Melany Barnaby	4	2	1
+Melany Barnaby	59	3	1
+Melany Barnaby	455	104	1
+Militant Unionist	4	1	2
+Militant Unionist	59	2	2
+Militant Unionist	455	1	2
+Mohammad Ciafardoni	4	3	1
+Mohammad Ciafardoni	59	2	1
+Mohammad Ciafardoni	455	104	1
+Novice Clan Robotbuilder	4	3	2
+Novice Clan Robotbuilder	59	3	2
+Novice Clan Robotbuilder	455	101	2
+Omni-Pol Guard	4	1	6
+Omni-Pol Guard	59	2	6
+OT Superior Quality Armorer	4	1	1
+OT Superior Quality Armorer	59	2	1
+OT Superior Quality Armorer	455	2	1
+OT Superior Quality Pharmacist	4	1	1
+OT Superior Quality Pharmacist	59	2	1
+OT Superior Quality Pharmacist	455	2	1
+OT Superior Quality Weaponsdealer	4	2	1
+OT Superior Quality Weaponsdealer	59	3	1
+OT Superior Quality Weaponsdealer	455	2	1
+Pendpod Lurer	4	6	1
+Pendpod Lurer	59	2	1
+Pendpod Lurer	455	48	1
+Penelope Babilonia	4	3	1
+Penelope Babilonia	59	3	1
+Penelope Babilonia	455	104	1
+Pox Omus	4	6	5
+Pox Omus	59	1	5
+Pox Omus	455	71	5
+Prince Creehan	4	1	1
+Prince Creehan	59	2	1
+Prince Creehan	455	104	1
+Professor Morgan Parser	4	3	1
+Professor Morgan Parser	59	2	1
+Professor Morgan Parser	455	88	1
+Professor Raji Masoud	4	3	1
+Professor Raji Masoud	59	2	1
+Professor Raji Masoud	455	88	1
+Quinn Buhlig	4	2	1
+Quinn Buhlig	59	2	1
+Quinn Buhlig	455	104	1
+Quinn Woolley	4	1	1
+Quinn Woolley	59	2	1
+Quinn Woolley	455	104	1
+Ragescale	4	6	3
+Ragescale	59	0	3
+Ragescale	455	79	3
+Raymond Orbin	4	2	1
+Raymond Orbin	59	2	1
+Raymond Orbin	455	104	1
+Renato Kenley	4	2	1
+Renato Kenley	59	2	1
+Renato Kenley	455	104	1
+Roberto Dinnen	4	3	1
+Roberto Dinnen	59	2	1
+Roberto Dinnen	455	104	1
+Rodrick Branscomb	4	4	1
+Rodrick Branscomb	59	1	1
+Rodrick Branscomb	455	104	1
+Roland Caris	4	4	1
+Roland Caris	59	1	1
+Roland Caris	455	104	1
+Rookie Freebooter	4	1	5
+Rookie Freebooter	59	2	5
+Rookie Freebooter	455	119	5
+Rookie Hired Killer	4	1	4
+Rookie Hired Killer	59	3	4
+Rookie Hired Killer	455	119	4
+Rookie OT Marksman	4	1	1
+Rookie OT Marksman	59	3	1
+Rookie OT Marksman	455	107	1
+Rookie OT Scout	4	1	4
+Rookie OT Scout	59	3	4
+Rookie OT Scout	455	107	4
+Rookie OT Trader	4	4	1
+Rookie OT Trader	59	1	1
+Rookie OT Trader	455	107	1
+Rookie Saboteur	4	3	2
+Rookie Saboteur	59	2	2
+Rookie Saboteur	455	119	2
+Sadye Washko	4	2	1
+Sadye Washko	59	3	1
+Sadye Washko	455	104	1
+Sallie Clemente	4	1	1
+Sallie Clemente	59	3	1
+Sallie Clemente	455	104	1
+Sand Mantis Ravager	4	6	8
+Sand Mantis Ravager	59	1	8
+Sand Mantis Ravager	455	39	8
+Sandworm	4	6	3
+Sandworm	59	1	3
+Sandworm	455	58	3
+Scarlatina Omus	4	6	8
+Scarlatina Omus	59	1	8
+Scarlatina Omus	455	71	8
+Seasoned Clan Hunter	4	1	1
+Seasoned Clan Hunter	59	3	1
+Seasoned Clan Hunter	455	114	1
+Seasoned Clan Soldier	4	1	1
+Seasoned Clan Soldier	59	2	1
+Seasoned Clan Soldier	455	114	1
+Seasoned Con Man	4	2	1
+Seasoned Con Man	59	2	1
+Seasoned Con Man	455	120	1
+Seasoned OT Lookout	4	1	1
+Seasoned OT Lookout	59	2	1
+Seasoned OT Lookout	455	108	1
+Seasoned OT Spy	4	1	1
+Seasoned OT Spy	59	3	1
+Seasoned OT Spy	455	108	1
+Security System Deletion Turret	4	6	4
+Security System Deletion Turret	59	0	4
+Security System Deletion Turret	455	3	4
+Sepsis Omus	4	6	2
+Sepsis Omus	59	1	2
+Sepsis Omus	455	71	2
+Sergio Zembower	4	1	1
+Sergio Zembower	59	2	1
+Sergio Zembower	455	104	1
+Shala Rouse	4	1	1
+Shala Rouse	59	3	1
+Shala Rouse	455	104	1
+Sheri Tater	4	1	1
+Sheri Tater	59	3	1
+Sheri Tater	455	88	1
+Sid Basso	59	2	2
+Sid Basso	455	104	2
+Sindy Schatz	4	2	1
+Sindy Schatz	59	3	1
+Sindy Schatz	455	104	1
+Skilled Clan Contract Killer	4	2	1
+Skilled Clan Contract Killer	59	2	1
+Skilled Clan Contract Killer	455	101	1
+Skilled OT Lasersniper	4	2	1
+Skilled OT Lasersniper	59	3	1
+Skilled OT Lasersniper	455	102	1
+Slimy Alien Plant	4	6	5
+Slimy Alien Plant	59	0	5
+Slimy Alien Plant	455	220	5
+Soft OT Informer	4	2	28
+Soft OT Informer	59	2	28
+Soft OT Informer	455	102	28
+Soft Scoundrel	4	1	3
+Soft Scoundrel	59	2	3
+Soft Scoundrel	455	100	3
+Sonny Strimple	4	1	1
+Sonny Strimple	59	2	1
+Sonny Strimple	455	104	1
+Specialist - Rimah'Khaz	4	6	5
+Specialist - Rimah'Khaz	59	0	5
+Specialist - Rimah'Khaz	455	220	5
+Steven "The Running Man" Rogne	4	1	1
+Steven "The Running Man" Rogne	59	2	1
+Steven "The Running Man" Rogne	455	137	1
+Stockton Bass	4	3	1
+Stockton Bass	59	2	1
+Stockton Bass	455	88	1
+Stuart Skabo	4	1	1
+Stuart Skabo	59	2	1
+Stuart Skabo	455	104	1
+Swift Silvertail - Marked by Vanya	4	6	7
+Swift Silvertail - Marked by Vanya	59	0	7
+Swift Silvertail - Marked by Vanya	455	172	7
+Technician Grade III - Ankari'Ra	4	6	2
+Technician Grade III - Ankari'Ra	59	0	2
+Technician Grade III - Ankari'Ra	455	220	2
+Tom McClymonds	4	2	1
+Tom McClymonds	59	2	1
+Tom McClymonds	455	104	1
+Tough Clan Diversionist	4	2	2
+Tough Clan Diversionist	59	3	2
+Tough Clan Diversionist	455	101	2
+Tough Clan Techwrecker	4	1	1
+Tough Clan Techwrecker	59	2	1
+Tough Clan Techwrecker	455	101	1
+Typhoid Omus	4	6	5
+Typhoid Omus	59	1	5
+Typhoid Omus	455	71	5
+Unicorn Commander Ryker	4	1	1
+Unicorn Commander Ryker	59	2	1
+Unicorn Commander Ryker	455	219	1
+Unicorn Commander Stretcher	4	1	1
+Unicorn Commander Stretcher	59	2	1
+Unicorn Commander Stretcher	455	219	1
+Unicorn Technician	4	1	1
+Unicorn Technician	59	2	1
+Unicorn Technician	455	219	1
+Unionist	455	1	48
+Unionist Agitator Scarpese	4	4	1
+Unionist Agitator Scarpese	59	1	1
+Unionist Agitator Scarpese	455	1	1
+Unionist Foreman	4	4	1
+Unionist Foreman	59	1	1
+Unionist Foreman	455	1	1
+Unionist Ringleader	4	2	6
+Unionist Ringleader	59	2	6
+Unionist Ringleader	455	1	6
+Vern Capo	4	1	1
+Vern Capo	59	2	1
+Vern Capo	455	104	1
+Veteran Clan Bodyguard	4	4	1
+Veteran Clan Bodyguard	59	1	1
+Veteran Clan Bodyguard	455	115	1
+Veteran Clan Lookout	4	1	2
+Veteran Clan Lookout	59	2	2
+Veteran Clan Lookout	455	115	2
+Veteran Clan Manhunter	4	3	2
+Veteran Clan Manhunter	59	2	2
+Veteran Clan Manhunter	455	115	2
+Veteran Clan Martial Artist	4	1	1
+Veteran Clan Martial Artist	59	3	1
+Veteran Clan Martial Artist	455	115	1
+Veteran Clan Scout	4	1	1
+Veteran Clan Scout	59	2	1
+Veteran Clan Scout	455	115	1
+Veteran Clan Soldier	4	1	1
+Veteran Clan Soldier	59	2	1
+Veteran Clan Soldier	455	115	1
+Virologist Niskala	4	2	1
+Virologist Niskala	59	2	1
+Virologist Niskala	455	88	1
+Wastelayer Beetle	4	6	1
+Wastelayer Beetle	59	1	1
+Wastelayer Beetle	455	29	1
+Winston Shone	4	3	1
+Winston Shone	59	2	1
+Winston Shone	455	104	1
+Wrathspouter	4	6	3
+Wrathspouter	59	1	3
+Wrathspouter	455	66	3
+Young Sylvan Mantis	4	6	33
+Young Sylvan Mantis	59	1	33
+Young Sylvan Mantis	455	39	33
+Zena Jurik	4	1	1
+Zena Jurik	59	3	1
+Zena Jurik	455	104	1

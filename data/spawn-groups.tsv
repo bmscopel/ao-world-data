@@ -8,6 +8,12 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 551	SP03	one name	Claw-C22 Runaway:1	1	25.9	capture
 551	SS01	group	Eye-Q93 Escapee:2, Tac-V85 Outlaw:1, Bloodcreeper:1, Eye-Q93 Runaway:1	5	12.4	capture
 551	SS03	group	Boneheaded Bloodcreeper:1, Claw-C22 Escapee:1	2	10.5	capture
+560	FSHQ	one name	Female Sentinel:1	1	1.3	capture
+565	BEMN	one name	Cleanscale the Bearded Grecko:1	1	0.2	capture
+565	BGMG	group	Notum Viper:3, Poisonslidder Venomscale:1	4	0.4	capture
+565	BMMN	group	Supa Leet:9, Scurryflutter of the Phat Loot:1, Redeye the Jolly Wrecker:1, Redeye of the Phat Loot:1	12	0.0	capture
+565	BOMS	group	Rhinoman Smasher:6, Rhinoman Grunt:2, Rhinoman Basher:2, Chief Ribsmasher Stonethews:1, Chief Spinesnapper Rumbleguts:1, Warlord Bonecrusher the Ruthless:1, Warchief Backsmasher Steelhands:1, Warchief Bonesmasher Steelhead:1, Chief Backgrabber the Destroyer:1	16	0.1	capture
+565	BRMS	group	Stabber Scorpiod:6, Pinner Scorpiod:2, Piercer Scorpiod:1, Quickpinch of the Brood:1, Quicksting the Desert Prowler:1	11	0.2	capture
 570	ALSL	one name	Sand Mantis Scout:1	1	9.7	capture
 570	BIRU	one name	Sand Mantis Scout:1	1	1.3	capture
 570	BNMS	one name	Greater Anun Shredder:3	3	9.9	capture
@@ -20,6 +26,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 570	SCGU	one name	Cyborg General:1	1	25.6	capture
 570	SMGN	group	Cyborg Major General:7, Cyborg Lieutenant General:4, Cyborg General:3	14	7.2	capture
 570	THBN	group	Thin Bernice:1, Seasoned Adventurer:1	2	0.7	capture
+610	SSSY	one name	Security System Deletion Turret:4	4	0.0	capture
 620	OTPL	one name	Primus Nanoaddict:1	1	0.2	capture
 620	PITH	group	Primus Techwrecker:1, Primus Bully:1	2	0.0	capture
 620	PSMI	group	Primus Scrap Pillager:1, Primus Diversionist:1	2	0.1	capture
@@ -49,6 +56,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 685	PAMO	group	Info Disk:1, Stout Chirop:1	2	1.0	capture
 695	CIRA	one name	Communications Relay Tower:1	1	2.1	capture
 710	AUPU	one name	Waste Collector:1	1	17.5	capture
+710	FELI	one name	Male Lieutenant:1	1	2.8	capture
 710	JRES	one name	Female Guard:1	1	9.4	capture
 710	OBCE	one name	OT Bronto Chef:1	1	0.1	capture
 716	ALSL	group	Nighthowler:6, Soft Lunatic:2, Pestilence Rollerrat:2, Soft Sharper:1	11	1.8	capture
@@ -61,6 +69,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 716	SKME	group	Young Malle:1, Ailing Chirop:1, Minibronto:1	3	7.9	capture
 716	TEME	one name	Igruana:2	2	0.6	capture
 750	SGMO	one name	Sergeant Major Sovic:1	1	0.4	capture
+760	CARO	group	Rookie OT Soldier:12, Rock Blubbag:11, Rookie Clan Saboteur:11, Probe 3000-1:11, Soft Bully:9, Fresh OT Soldier:9, Vulture Squabbler:7, Grila Monster:5, Probe 5000-1:5, Soft OT Informer:5, Agrama:5, Boulder Blubbag:4, Massive Cannon Turret:4, Old Gofle:4, Probe 4000-1:2, Bloodcreeper:2, Ancient Nightcrawler:2, Simple Missile Turret:2, Solar Turret:2, Hammer Beast:2, Manteze Scout:2, Rookie Clan Adventurer:1, Giant Cryptthorn:1, Tombberry:1, Fresh OT Martial Artist:1, Rookie OT Trader:1, Kea Reet:1, Bio-X39 Escapee:1, Young Sylvan Mantis:1, Prickler Scorpiod:1, Rookie OT Martial Artist:1, Control Tower - Clan:1, Enhanced 34-I:1	128	3.1	capture
 795	H019	one name	Rookie Clan Fixer:1	1	21.9	capture
 795	MAWT	group	Male Watcher:2, Rookie Clan Mercenary:1, Rookie Clan Spy:1	4	9.6	capture
 800	2CIE	group	Tiny Stalker:10, Grecko:10, Eleet:10, Reet Warbler:9, Contagious Rollerrat:9, Chirop:8, Blight Rollerrat:6, Leetas:5, Young Malle:4, Igruana:4, Flea:4, Failed Bio-X39:3, Pebble Blubbag:3, Chiffchaff Reet:3, Failed Tac-V85:2, Rejected Bio-X39:2, Robust Chirop:2, Reet of Paradise:1, Fresh Fixer:1, Fresh Soldier:1, Fresh Engineer:1, Fresh Bureaucrat:1, Failed Claw-C22:1	100	0.6	capture
@@ -71,6 +80,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 800	THIL	one name	Careless Citizen:1	1	13.1	capture
 800	WDAH	one name	Leet:1	1	12.5	capture
 4005	AHVI	one name	Ashen Viper:2	2	20.4	capture
+4320	MXUM	one name	El-Karat:1	1	0.3	capture
 4320	TVJS	one name	El-Korat:1	1	26.0	capture
 4543	BCHS	group	Sun-Len:3, Kolaana:1, Cron-Or:1, Calan-Cur:1	6	19.6	capture
 4605	HSZL	one name	Anansi Serf:3	3	10.5	capture
@@ -83,3 +93,11 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4880	CIIO	group	Croaker of Light:1, Vortexoid:1	2	12.8	capture
 4880	CLIG	group	Arcorash:1, Granite Spider:1	2	13.5	capture
 4880	SHFF	one name	Ercorash:4	4	7.7	capture
+6011	COIN	group	Cloaked Scout:1, Cloaked Squadron Leader:1	2	4.7	capture
+6011	DHPZ	one name	Arenae Leader:1	1	0.7	capture
+6011	GRAL	one name	Araneae Vector:8	8	0.2	capture
+6011	JUCY	one name	Ensign - Ilari'Heru:1	1	0.8	capture
+6011	SLAE	group	Cloaked Scout:1, Slimy Alien Plant:1	2	0.6	capture
+6011	SLAI	one name	Slimy Alien Plant:1	1	0.5	capture
+6011	SMAL	one name	Slimy Alien Plant:1	1	2.9	capture
+6011	SMAN	one name	Slimy Alien Plant:1	1	0.3	capture
