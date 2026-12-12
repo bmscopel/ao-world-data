@@ -1,5 +1,11 @@
 playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 505	MAKN	group	Veteran Male Knight Patroller:1, Female Veteran Knight Guard:1	2	13.9	capture
+540	2CIE	group	Probe 2000-1:3, Buckethead Technoscavenger:2, Waste Collector:1, Fresh Clan Bodyguard:1, 34-II Handyman:1	8	5.6	capture
+540	DPJT	one name	Stella Barnes:1	1	0.5	capture
+540	FEHI	one name	Female High Commander:1	1	0.8	capture
+540	MAHI	one name	Male High Commander:1	1	0.4	capture
+545	2CIE	one name	Reet of Paradise:1	1	15.1	capture
+545	WAYS	one name	Warden Ystanes:1	1	0.4	capture
 551	CRAN	one name	Monolith Blubbag:1	1	7.3	capture
 551	EFSP	group	Slitter Scorpiod:1, Sand Fiend:1, Clan Gridcourier:1	3	14.5	capture
 551	JUME	group	Hammer Herd Protector:2, Monolith Blubbag:2	4	6.4	capture
@@ -26,6 +32,18 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 570	SCGU	one name	Cyborg General:1	1	25.6	capture
 570	SMGN	group	Cyborg Major General:7, Cyborg Lieutenant General:4, Cyborg General:3	14	7.2	capture
 570	THBN	group	Thin Bernice:1, Seasoned Adventurer:1	2	0.7	capture
+585	BMMN	group	Supa Leet:1, Swiftflutter the Supa Pheared:1	2	0.3	capture
+585	BMMO	one name	Impaler Beza the Heartless Gutter:1	1	0.5	capture
+585	BNMD	group	Enhanced 34-I:6, Servohead Hyper-ZX177-T5:1, Chipbot ElectroStor-5K006-T7:1	8	0.4	capture
+585	BNMT	group	Rollerrat Queen:3, Rollerrat Matriarch:1, Spiteshriek the Screaming Roller:1	5	0.4	capture
+585	BOMF	group	Swamp Flea:1, Bitterbite the Plagued Biter:1, Bloodbite the Virulent Stabber:1	3	0.1	capture
+585	BSMB	group	Rock Blubbag:9, Stone Blubbag:2, VolcanoBite Mountainheaver:1, VolcanoGnaw Rubbleslinger:1, CliffMunch Mountainflinger:1	14	0.2	capture
+585	BSMV	group	Scab Hyena:4, Young Scab Hyena:4, Voracious Scab Hyena:2, Scruffy the Voracious:1, Scruffy of the Pack:1, Rabidfang the Hungry:1	13	0.1	capture
+585	BSMZ	group	Zutumi'Hyestan Zam'Krastipus:1, Manteze Lookout:1, Gartange'Kew Arig'Gustorpat:1, Manteze Preyfinder:1, Nokata'Kew A'Golanrit:1	5	0.0	capture
+585	CBTM	one name	Clan Basic Tradeskills Merchant:1	1	0.7	capture
+585	H079	one name	Rookie Clan Adventurer:1	1	0.5	capture
+585	H124	one name	Rookie Clan Enforcer:3	3	0.8	capture
+586	BZME	one name	Buzzsaw Metal Grinder:1	1	0.5	capture
 610	SSSY	one name	Security System Deletion Turret:4	4	0.0	capture
 620	OTPL	one name	Primus Nanoaddict:1	1	0.2	capture
 620	PITH	group	Primus Techwrecker:1, Primus Bully:1	2	0.0	capture
@@ -79,6 +97,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 800	HOOX	one name	Hologram of Xeavier Humbold:1	1	0.0	capture
 800	THIL	one name	Careless Citizen:1	1	13.1	capture
 800	WDAH	one name	Leet:1	1	12.5	capture
+1943	SMGA	one name	Sempiternal Guardian:2	2	0.6	capture
 4005	AHVI	one name	Ashen Viper:2	2	20.4	capture
 4320	MXUM	one name	El-Karat:1	1	0.3	capture
 4320	TVJS	one name	El-Korat:1	1	26.0	capture

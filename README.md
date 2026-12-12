@@ -11,9 +11,9 @@ All files are UTF-8, tab-separated, with one header line.
 | File | Rows | What it holds |
 |---|---|---|
 | data/spawn-names.tsv | 3266 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
-| data/spawn-groups.tsv | 102 | Spawn points named from Live sightings; several names = the point spawns a group, weighted by sightings. |
+| data/spawn-groups.tsv | 121 | Spawn points named from Live sightings; several names = the point spawns a group, weighted by sightings. |
 | data/mission-npcs.tsv | 16 | NPCs seen inside missions on Live, by mission type (Master of Silence = the Alien Mothership boss). |
-| data/spawn-bodies.tsv | 1262 | Body (MonsterData) seen for a spawn hash. |
+| data/spawn-bodies.tsv | 1263 | Body (MonsterData) seen for a spawn hash. |
 | data/npcs.tsv | 2450 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
 | data/npc-size-speed.tsv | 6388 | Scale (percent) and run speed by name and level. |
 | data/npc-stats.tsv | 6299 | Other stats by name (stat number = AO stat id). |
@@ -23,6 +23,7 @@ All files are UTF-8, tab-separated, with one header line.
 | data/spawn-weapons.tsv | 449 | Weapons per spawn hash. |
 | data/weapon-pools.tsv | 218 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
 | data/npc-looks.tsv | 1565 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
+| data/missing-spawns.tsv | 3915 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels). Summary in MISSING.md. |
 | data/named-spots.tsv | 92 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |
