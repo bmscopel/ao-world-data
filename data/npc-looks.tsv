@@ -1564,3 +1564,28 @@ X0DE	Skilled OT Contract Killer	meshes	0:20082:0:2|1:15839:0:2	capture
 X0DE	Skilled OT Contract Killer	textures	0:9452 1:8732 2:9450 3:9451 4:22625	capture
 X0EE	Rookie Nanorobber	textures	0:9452 1:42244 2:45792 3:9451 4:42245	capture
 X0EF	Soft Nanohoarder	textures	0:40975 1:42253 2:9616 3:9602 4:42248	capture
+WAND	An Observer	meshes	0:20091:161719:2|1:268617:0:2|4:31546:0:0|5:267441:0:0	capture
+BESK	Baron Skullfaccia	textures	1:21827 3:21822 4:19698	capture
+BESK	Baron Skullfaccia	meshes	0:20110:0:0|1:96312:0:2	capture
+CYEX	Cyborg Executioner	meshes	1:99144:0:2	capture
+EVCN	Entvined Colonel	meshes	0:293406:0:2	capture
+Q14E	Entvined First Sergeant	meshes	0:293406:0:2|1:35566:0:2	capture
+ETGE	Entvined General	textures	0:18223 1:18221 2:18222 3:18224 4:18220	capture
+ETGE	Entvined General	meshes	0:293406:0:2|1:35566:0:2	capture
+ETGE	Entvined General	stat:64	40209	capture
+ENLI	Entvined Lieutenant	meshes	0:293406:0:2	capture
+EVPR	Entvined Private	meshes	0:293405:0:2	capture
+Q14D	Entvined Specialist	meshes	0:293406:0:2	capture
+HGCJ	High Commander Jameson	textures	0:15810 1:31605 2:31607 3:31606 4:31608	capture
+HGCJ	High Commander Jameson	meshes	3:31548:0:0|4:31548:0:0	capture
+HGCJ	High Commander Jameson	stat:64	40634	capture
+RPRY	High Commander Riker	meshes	0:31601:0:2|1:35564:0:2|3:31551:0:0|4:31551:0:0	capture
+LNCR	Lance Corporal DeGeus	meshes	1:268617:0:2	capture
+LNCR	Lance Corporal DeGeus	stat:64	223835	capture
+IOVA	SANDSTORM Bruiser	meshes	0:20103:289967:2|0:20086:289967:2|4:290166:0:0|5:214691:289969:0|5:163247:289969:0	capture
+SDLG	SANDSTORM Longbow	meshes	0:20103:289967:2|0:20086:289967:2|4:290165:0:0|5:214691:289969:0|5:163247:289969:0	capture
+SAMG	SANDSTORM Metal Grinder	meshes	0:293392:0:2|1:264083:0:2|3:303024:0:0|4:303024:0:0|5:11561:303017:0	capture
+SNGU	Sentinel Guard	textures	1:31605 2:31607 3:31606 4:31608	capture
+SNGU	Sentinel Guard	meshes	0:31604:0:2|1:96307:0:2	capture
+SNGU	Sentinel Guard	stat:64	40694	capture
+KMZU	Sentinel Sharpshooter	meshes	0:31604:0:2|1:96307:0:2	capture
