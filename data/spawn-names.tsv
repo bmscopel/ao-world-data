@@ -140,11 +140,14 @@ playfield	hash	name	monsterdata	levels	source
 540	CNHW	Captain Cante Hawk		220-220	documented
 540	CPMD	Clan Party Mixer		180-200	documented
 540	CSEP	Clan Organization Items Merchant	26137	180-200	capture
+540	DPJT	Stella Barnes	26137	200-200	capture
 540	DRAC	Draculeet		1	documented
 540	ELKI	Eleanor Kiamarli	262965	220	capture
 540	FEBL	Female Blade		170-198	documented
+540	FEHI	Female High Commander	26090	199-200	capture
 540	FEWT	Female Watcher	26090	90-109	capture
 540	MABL	Male Blade		170-198	documented
+540	MAHI	Male High Commander	26092	199-200	capture
 540	MAWT	Male Watcher	26139	100	capture
 540	NGUA	Ramon Bauer	246449	250	documented
 540	RANK	Frankenleet		1	documented
@@ -155,10 +158,12 @@ playfield	hash	name	monsterdata	levels	source
 540	VAWA	Vanguard Watcher	206794	250	capture
 545	ANKI	Annie Kingsglade	258661	150-150	game client
 545	GHSI	Graham Simmonds	165187	95-95	documented
+545	MIRO	Maike Ro	26076	202-202	capture
 545	N020	Mr. Gibs		50	documented
 545	RORY	Robert Ryan	258663	40	documented
 545	TIRT	Tirbo Ratcatcher		30-30	documented
 545	UNPU	Uncle Pumpkin-Head		1-15	documented
+545	VACO	Vanguard Watcher	206794	200-200	capture
 545	VAWA	Vanguard Watcher	206794	200	capture
 545	WAYS	Warden Ystanes		177	documented
 550	AACE	Assault Commander Sleek		300-300	documented
@@ -314,6 +319,7 @@ playfield	hash	name	monsterdata	levels	source
 570	THBN	Thin Bernice	26076	195	capture
 570	UNPU	Uncle Pumpkin-Head		200-250	documented
 585	BCTX	Bronto Chef	26139	190-200	capture
+585	BMMO	Impaler Beza the Heartless Gutter	38387	72-78	capture
 585	CBAT	Clan Basic Attack Trainer		190-200	documented
 585	CBQA	Clan Basic Quality Armorer		190-200	documented
 585	CBQE	Clan Basic Quantum Engineer		190-200	documented
@@ -321,8 +327,10 @@ playfield	hash	name	monsterdata	levels	source
 585	CIEC	Clan Basic Quality Augmenter		190-200	documented
 585	DODE	Dodga Demercel		200-200	documented
 585	H094	Rookie Clan Trader		53-58	documented
+585	H124	Rookie Clan Enforcer	26103	54-59	capture
 585	N057	Eco Red	274289	100	game client
 585	PIML	Pietro Molla		160-160	documented
+586	BZME	Buzzsaw Metal Grinder	45874	13-25	capture
 586	CBQA	Clan Basic Quality Armorer		10-20	documented
 586	CBQP	Clan Basic Quality Pharmacist		10-20	documented
 586	CBQW	Clan Basic Quality Weaponsdealer		10-20	documented
@@ -819,24 +827,60 @@ playfield	hash	name	monsterdata	levels	source
 740	ONUR	Omni-AF Urban Trooper	26137	250	capture
 740	WNCR	Windcaller Cerrak		200	documented
 750	AAHO	Abandoned Hope		225	documented
+750	ACHN	Arachnobot	40069	175-210	capture
+750	APDE	Lord of Sand	31762	160-160	capture
+750	BEMJ	Sentient 71-Theta Ninjadroid	17627	140-160	capture
+750	BESK	Baron Skullfaccia	41690	220-220	capture
 750	BGGO	Bog Golem		140-190	documented
+750	BMME	Mistress Joli of the Council	26048	130-160	capture
+750	BPKR	Wardog	26103	165-165	capture
+750	CCOI	Corrections Officer	17637	115-125	capture
 750	CN19	GalacTech Pacifier MK III		170	documented
 750	COWL	Commander Williams		200-200	documented
 750	CYEX	Cyborg Executioner		140-140	documented
 750	DACT	Dragonclaw Knight		150-180	documented
 750	DRKN	Dragonclaw Knight		125-215	documented
 750	EISE	Entvined soldier		105-110	documented
+750	ELSR	E.L.E. Sa-RR MK I	17720	140-140	capture
+750	ENLI	Entvined Lieutenant	26137	125-160	capture
+750	EOSH	Lesser EVO Amalgam	45603	95-100	capture
 750	ETGE	Entvined General		210-210	documented
+750	EVAS	EVO Assassin	30464	150-160	capture
+750	EVBE	EVO Berserker	17695	140-160	capture
+750	EVCN	Entvined Colonel	26137	150-180	capture
+750	EVMA	EVO Marauder	30258	130-150	capture
+750	EVPR	Entvined Private	26097	95-105	capture
+750	EVSA	EVO Scavenger	17695	100-110	capture
+750	FCCT	Field Commander Tettle	26097	220-220	capture
 750	HGCJ	High Commander Jameson		200-200	documented
+750	IOVA	SANDSTORM Bruiser	26151	110-130	capture
+750	KMZU	Sentinel Sharpshooter	303002	150-150	capture
+750	LEEV	Lesser EVO Failed Creation	41692	100-105	capture
+750	LSEO	Lesser EVO Experiment	30258	95-110	capture
 750	ME06	Medusa Astrologer Initiate		121-125	documented
 750	MEEL	Medusa Elite		215	documented
 750	OBCE	OT Bronto Chef	26090	150-200	capture
 750	OOSF	Omni Special Forces	26092	150-150	capture
+750	PDQM	Hungry Scorpiod	17693	125-140	capture
+750	PILO	Pain Lord	38385	160-200	capture
+750	PNSY	Prison Sentry	17645	120-130	capture
 750	PREU	Prime Evolution Huzzum		120-120	documented
+750	RPRY	High Commander Riker	26137	200-200	capture
+750	SAMG	SANDSTORM Metal Grinder	26097	110-150	capture
+750	SAMV	SANDSTORM Massive Cannon Turret	201634	125-125	capture
 750	SAWM	Sand Worm		135-150	documented
+750	SDAT	Super-Charged Abomination	17695	95-105	capture
+750	SDLG	SANDSTORM Longbow	303002	110-125	capture
 750	SGMO	Sergeant Major Sovic	26074	220-220	capture
+750	SHCV	Super-Charged Cadaver	30258	105-110	capture
+750	SILZ	Seismic Lizard	17710	170-200	capture
+750	SISW	SANDSTORM Surveying Tower	201904	120-120	capture
 750	SLDT	Silent Death	209050	100-110	capture
 750	SNGU	Sentinel Guard		150-150	documented
+750	SNRD	SANDSTORM Raider		110-150	capture
+750	SRVI	Super-Charged Visionary	17653	115-125	capture
+750	SWCN	SANDSTORM Control Tower	200894	150-150	capture
+750	WAND	An Observer	26090	220-220	capture
 750	WASK	Warcheif Skawt		170	documented
 750	WASV	Wasteland Scavenger		125-140	documented
 750	WPPN	M.A.G.S.	22821	200-200	capture
@@ -3005,6 +3049,7 @@ playfield	hash	name	monsterdata	levels	source
 6012	CIVI	Chief Virologist		300-300	documented
 6012	CMCD	Chief Commando Leonson		270	documented
 6012	CNCD	Chief Commando Bergmark		270	documented
+6012	DEBY	Dust Brigade Security Drone	209712	250-275	capture
 6012	DGBB	Dust Brigade Barrier Generator		300	documented
 6012	DLBT	Dust Brigade Exo-Suited Commando		250-260	documented
 6012	DNBI	Dust Brigade Barrier Generator		300	documented
@@ -3021,6 +3066,7 @@ playfield	hash	name	monsterdata	levels	source
 6013	AILV	Alien Larva		210-210	documented
 6013	AURL	Outzone Supplier	26092	220	capture
 6013	PAGU	Patrick Gustavel	26092	205	capture
+6013	SJOE	Spirit of Judgement	217007	1-1	capture
 6013	SPOX	Watchful Spirit	217022	250-250	capture
 6013	UCAA	Unicorn Advance Sentry	278577	220	capture
 6013	UCGU	Unicorn Guard	163003	210-210	capture
@@ -3251,14 +3297,18 @@ playfield	hash	name	monsterdata	levels	source
 9061	THIM	The Immortal Summoner		300	documented
 9061	TMTF	Faithful Cultist		230-250	documented
 9061	WITM	Turbulent Windcaller		230-250	documented
+9070	BUYM	Mugger	203734	243-258	capture
 9070	ELSH	Eliminator Shiro		285-285	documented
 9070	ENID	Eumenides	203726	300	capture
 9070	EYSH	Empty Shell	203731	250-280	capture
 9070	FDSU	Fragmented Soul	203729	250-280	capture
+9070	FSXD	Discarded Pet	17720	243-248	capture
 9070	IFAA	Infected Attendant	96056	240-270	capture
 9070	INRU	Incomplete Rebuild	203728	250-280	capture
+9070	JBZB	Shadow	30464	264	capture
 9070	LSTH	Lost Thought	96193	240-270	capture
 9070	MLPN	Melded Pattern		250-280	documented
+9070	NMNV	Filth Flea	17657	226-250	capture
 9070	PPTN	Premature Pattern	203727	2	capture
 9070	QEOF	Queen of the Slums		285-285	documented
 9070	RASA	Redundant Scan	204178	250-280	capture

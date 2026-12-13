@@ -1071,6 +1071,60 @@ playfield	hash	name	monsterdata	sightings	source
 760	N4D2	Unionist Ringleader	26139	14	capture
 560	N50C	Virologist Niskala	26135	1	capture
 1943	Q116	Sempiternal Guardian	42981	2	capture
+585	CBAT	Clan Basic Attack Trainer	26151	3	capture
+540,585,586	CBQA	Clan Basic Quality Armorer	26139	5	capture
+585	CBQE	Clan Basic Quantum Engineer	26090	1	capture
+540,585	CBQP	Clan Basic Quality Pharmacist	26088	7	capture
+586	CBQW	Clan Basic Quality Weaponsdealer	26090	2	capture
+540	CCMB	Clan Computer Merchant	26088	3	capture
+540	CCSO	Clan Container Supplier	26090	2	capture
+585,586	CIEC	Clan Basic Quality Augmenter	26097	3	capture
+540	CLTA	Clan Tailor	26139	3	capture
+540	CNHW	Captain Cante Hawk	267320	2	capture
+540	CPMD	Clan Party Mixer	26092	4	capture
+540	FEBL	Female Blade	26090	1	capture
+540	FEHI	Female High Commander	26090	3	capture
+586	H236	Fresh Clan Bountyhunter	26088	2	capture
+540	MABL	Male Blade	26097	3	capture
+585	N1EA	Pietro Molla	165186	2	capture
+585	N1EB	Dodga Demercel	26084	1	capture
+540	N1FD	Sirocco	40818	1	capture
+586	N4CA	Bjorn Krax	26074	2	capture
+586	N4DB	Nuts & Bolts	43352	2	capture
+540	Q11B	Fresh Clan Bodyguard	26101	2	capture
+585	Q123	Swiftflutter the Supa Pheared	17655	1	capture
+585	Q124	Impaler Beza the Heartless Gutter	38387	4	capture
+585	Q127	Servohead Hyper-ZX177-T5	17649	2	capture
+585	Q128	Chipbot ElectroStor-5K006-T7	17649	1	capture
+585	Q12C	Spiteshriek the Screaming Roller	17687	2	capture
+585	Q12F	Bitterbite the Plagued Biter	17657	1	capture
+585	Q130	Bloodbite the Virulent Stabber	17657	1	capture
+585	Q13B	Scruffy the Voracious	30352	2	capture
+585	Q13C	Scruffy of the Pack	30352	1	capture
+585	Q13D	Rabidfang the Hungry	30352	1	capture
+585	Q13F	Zutumi'Hyestan Zam'Krastipus	41369	2	capture
+585	Q141	Gartange'Kew Arig'Gustorpat	41369	1	capture
+585	Q143	Nokata'Kew A'Golanrit	41369	2	capture
+585	Q144	Clan Basic Tradeskills Merchant	26139	1	capture
+586	REWR	Reprogrammed Warbot	273570	11	capture
+545	TIRT	Tirbo Ratcatcher	26092	4	capture
+560	N4EC	Buzzsaw Metal Grinder	45874	12	capture
+586	Q147	Buzzsaw Metal Grinder	45874	12	capture
+540	Q11E	Female High Commander	26090	3	capture
+750	AAHO	Abandoned Hope	260513	1	capture
+800	ARES	Arbiter's Herald	165194	1	capture
+750	CYEX	Cyborg Executioner	17639	3	capture
+750	DRKN	Dragonclaw Knight	95352	27	capture
+2161296	ELSH	Eliminator Shiro	26135	3	capture
+750	ETGE	Entvined General	26137	1	capture
+750	HGCJ	High Commander Jameson	26082	2	capture
+6012	LNCR	Lance Corporal DeGeus	26076	2	capture
+750	MEEL	Medusa Elite	26048	6	capture
+750	PREU	Prime Evolution Huzzum	42981	1	capture
+750	SAWM	Sand Worm	17712	11	capture
+750	SNGU	Sentinel Guard	26092	32	capture
+750	WASV	Wasteland Scavenger	30352	11	capture
+750	DACT	Dragonclaw Knight	95352	27	capture
 610	N443	Assault Commander Pax	26090	1	capture
 550	N44F	Assault Commander Sleek	26090	1	capture
 4872	N395	Brisk Dryad	209082	3	capture
@@ -1262,3 +1316,17 @@ playfield	hash	name	monsterdata	sightings	source
 6011	N3E0	Unicorn Commander Ryker	257305	1	capture
 760	N4D1	Unionist Agitator Scarpese	262966	1	capture
 760	N4D2	Unionist Ringleader	26139	6	capture
+545	N1D8	Annie Kingsglade	258661	1	capture
+586	N4CA	Bjorn Krax	26074	1	capture
+540	N1DA	Calista Zazzera	274388	1	capture
+585	N1EB	Dodga Demercel	26084	1	capture
+585	N1FF	Eco Red	274289	1	capture
+540	N1F0	Eleanor Kiamarli	262965	1	capture
+585	N4E0	Hammer Beast	30383	3	capture
+586	N4DB	Nuts & Bolts	43352	1	capture
+585	N1EA	Pietro Molla	165186	1	capture
+540	N1FC	Ramon Bauer	246449	1	capture
+545	N1D9	Robert Ryan	258663	1	capture
+540	N1FD	Sirocco	40818	1	capture
+540	N303	Stella Barnes	26137	1	capture
+545	N1F2	Warden Ystanes	26097	1	capture

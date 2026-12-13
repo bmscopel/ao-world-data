@@ -5,16 +5,15 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
-| Rubi-Ka | 1062 | 7164 | 14.8% |
+| Rubi-Ka | 809 | 7164 | 11.3% |
 | Shadowlands | 2233 | 15329 | 14.6% |
-| Dungeons / instances | 620 | 2181 | 28.4% |
-| **All** | **3915** | **24674** | **15.9%** |
+| Dungeons / instances | 556 | 2181 | 25.5% |
+| **All** | **3598** | **24674** | **14.6%** |
 
 ## Rubi-Ka
 
 | Playfield | Unnamed points | Biggest spawn codes (points) |
 |---|---|---|
-| The Reck (750) | 262 | ENLI (22), PDQM (16), EVPR (15), EVAS (14) |
 | Central Artery Valley (590) | 135 | CARO (54), EI06 (33), EI07 (27), BRME (6) |
 | Greater Tir County (647) | 111 | VU04 (90), SW03 (21) |
 | Southern Artery Valley (610) | 68 | CARO (49), NF07 (8), SMSY (4), SUSY (4) |
@@ -30,11 +29,12 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Omni Forest (716) | 16 | BZME (7), BTMS (2), BSMS (1), BOML (1) |
 | Clondyke (670) | 14 | SS03 (4), SS01 (4), HA03 (3), BRDR (2) |
 | Andromeda (655) | 13 | BMMS (2), BGMG (2), BHMH (2), ARES (1) |
+| The Reck (750) | 10 | RR08 (5), RR07 (4), RR10 (1) |
 | The Longest Road (795) | 9 | NF03 (2), NF04 (2), H124 (1), H049 (1) |
 | Camelot (120) | 7 | SCLI (4), RILI (2), ARLI (1) |
-| Wartorn Valley (586) | 7 | H551 (1), H136 (1), H151 (1), H446 (1) |
 | Mutant Domain (696) | 7 | OIGA (7) |
 | Newland Desert (565) | 6 | TTTK (4), RH07 (1), BRMB (1) |
+| Wartorn Valley (586) | 6 | H551 (1), H136 (1), H446 (1), H801 (1) |
 | Aegean (585) | 5 | H019 (1), H049 (1), BOMS (1), BEMC (1) |
 | Pleasant Meadows (630) | 5 | LAGU (4), FECO (1) |
 | Borealis (800) | 5 | RUMA (1), ALGR (1), SSAW (1), QQQA (1) |
@@ -118,9 +118,9 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Playfield | Unnamed points | Biggest spawn codes (points) |
 |---|---|---|
-| Neretva Canyons (6012) | 206 | DEBY (64), DSBP (61), LHKD (35), DIBP (24) |
 | Condemned Subway (9070) | 169 | SMRN (23), BUYM (22), NMNV (21), KGLT (15) |
 | The Smugglers Den (1862) | 145 | MN15 (19), MN18 (13), MN08 (13), MN19 (12) |
+| Neretva Canyons (6012) | 142 | DSBP (61), LHKD (35), DIBP (24), DRBP (18) |
 | Arid Rift (6011) | 39 | AJFM (10), AKFL (9), HNQO (9), ARLA (6) |
 | Dark Ruins Team (6035) | 19 | SWMA (18), SPGD (1) |
 | Inside the Ruin (6041) | 12 | AKFL (9), KPKW (3) |
