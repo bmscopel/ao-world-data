@@ -5,19 +5,17 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
-| Rubi-Ka | 809 | 7164 | 11.3% |
+| Rubi-Ka | 642 | 6588 | 9.7% |
 | Shadowlands | 2233 | 15329 | 14.6% |
 | Dungeons / instances | 556 | 2181 | 25.5% |
-| **All** | **3598** | **24674** | **14.6%** |
+| **All** | **3431** | **24098** | **14.2%** |
 
 ## Rubi-Ka
 
 | Playfield | Unnamed points | Biggest spawn codes (points) |
 |---|---|---|
-| Central Artery Valley (590) | 135 | CARO (54), EI06 (33), EI07 (27), BRME (6) |
 | Greater Tir County (647) | 111 | VU04 (90), SW03 (21) |
-| Southern Artery Valley (610) | 68 | CARO (49), NF07 (8), SMSY (4), SUSY (4) |
-| Deep Artery Valley (595) | 67 | CARO (64), EI06 (3) |
+| Central Artery Valley (590) | 81 | EI06 (33), EI07 (27), BRME (6), BGMG (5) |
 | Milky Way (625) | 67 | DTBE (38), PNCH (11), ABYF (8), ARPL (7) |
 | Avalon (505) | 52 | PRMF (15), GAPO (14), CY23 (4), CY24 (4) |
 | Belial Forest (605) | 49 | ENDG (13), BGMG (5), SCSM (4), SESD (4) |
@@ -26,6 +24,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Broken Shores (665) | 22 | LFG9 (17), H049 (4), CMRA (1) |
 | The Perpetual Wastelands (570) | 19 | ALPO (15), BMMY (2), CMRY (1), BNMW (1) |
 | Varmint Woods (600) | 19 | BOMS (7), BSMZ (5), BSMB (2), BSMU (2) |
+| Southern Artery Valley (610) | 19 | NF07 (8), SMSY (4), SUSY (4), SG02 (1) |
 | Omni Forest (716) | 16 | BZME (7), BTMS (2), BSMS (1), BOML (1) |
 | Clondyke (670) | 14 | SS03 (4), SS01 (4), HA03 (3), BRDR (2) |
 | Andromeda (655) | 13 | BMMS (2), BGMG (2), BHMH (2), ARES (1) |
@@ -40,6 +39,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Borealis (800) | 5 | RUMA (1), ALGR (1), SSAW (1), QQQA (1) |
 | Newland (567) | 4 | RH04 (4) |
 | Southern Fouls Hills (615) | 4 | H146 (1), H158 (1), H026 (1), H509 (1) |
+| Deep Artery Valley (595) | 3 | EI06 (3) |
 | Eastern Fouls Plains (620) | 3 | PINO (1), NPPF (1), HEFA (1) |
 | Lush Fields (695) | 3 | LOJN (1), OPMU (1), OBCE (1) |
 | Omni-1 Trade (710) | 3 | IDSC (1), WRYS (1), OMCI (1) |

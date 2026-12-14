@@ -54,7 +54,6 @@ playfield	hash	name	monsterdata	levels	source
 127	BQPW	Basic Quality Pharmacist	26151	180	capture
 127	BQWR	Basic Quality Weaponsdealer	26092	180	capture
 127	BTMV	Basic Tools Merchant	26137	180	capture
-127	CARO	Filth Flea	17657	4,5,6,7,8,10,11,12,13,14,15,16,19,20,21,22	capture
 127	CSBI	Container Supplier	26082	180	capture
 127	DCQV	Looter	203745	9,10	capture
 127	DIPE	Discarded Pet	17720	5,6,7,8,9,10	capture
@@ -88,7 +87,6 @@ playfield	hash	name	monsterdata	levels	source
 127	WOST	Workman Striker	203854	13,14,15,16,17,18,25	capture
 505	1SCS	1st Class Scout Private	26137	200	capture
 505	AEFC	Sergeant Eddy	26092	220	capture
-505	CARO	Fearplanter	38394	76	capture
 505	CBTR	Cerubin The Reborn	304926	300-300	game client
 505	CLMO	Clan Modified A-4000	17697	190	capture
 505	DCRA	Sandcrawler		100-135	documented
@@ -638,7 +636,6 @@ playfield	hash	name	monsterdata	levels	source
 655	WIKA	Windcaller Karrec	40818	200	capture
 655	YOWO	Young Woman	165181	38,48,82,142	capture
 665	AOSE	Brenda Diamond		200	documented
-665	CARO	Offal Grub	40486	40-110	capture
 665	DSNA	Desert Nomad		100-150	documented
 665	DVME	David Meyers		200	documented
 665	FMSE	Female Sergeant	26149	73	capture
