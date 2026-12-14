@@ -12,7 +12,7 @@ All files are UTF-8, tab-separated, with one header line.
 |---|---|---|
 | data/spawn-names.tsv | 3316 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
 | data/spawn-groups.tsv | 126 | Spawn points named from Live sightings; several names = the point spawns a group, weighted by sightings. |
-| data/mission-npcs.tsv | 16 | NPCs seen inside missions on Live, by mission type (Master of Silence = the Alien Mothership boss). |
+| data/mission-npcs.tsv | 27 | NPCs seen inside missions, by mission type (Master of Silence and Master of Nanovoid = Alien Mothership bosses). |
 | data/spawn-bodies.tsv | 1331 | Body (MonsterData) seen for a spawn hash. |
 | data/npcs.tsv | 2588 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
 | data/npc-size-speed.tsv | 6877 | Scale (percent) and run speed by name and level. |
