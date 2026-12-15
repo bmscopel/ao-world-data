@@ -1329,3 +1329,210 @@ playfield	hash	name	monsterdata	sightings	source
 540	N1FD	Sirocco	40818	1	capture
 540	N303	Stella Barnes	26137	1	capture
 545	N1F2	Warden Ystanes	26097	1	capture
+4322	OUWV	Adumbrate Shadow	209136	0	inferred
+4320	ACSX	Anticipating Six	22802	0	inferred
+4541	ARIM	Archbile Imp	209319	0	inferred
+4541	ASIM	Asperous Imp	209319	0	inferred
+4544	ASIM	Asperous Imp	209319	0	inferred
+4605	STYP	Astypalia	214982	0	inferred
+6211	AGCG	Augmented Cyborg Ransacker	17639	0	inferred
+4605	CDAW	Beast	40515	0	inferred
+4313	BEGR	Beit Gras	17691	0	inferred
+4541	CCIM	Cacophonous Imp	209319	0	inferred
+4544	CCIM	Cacophonous Imp	209319	0	inferred
+1941	CAHL	Cargo Haul Bot	45873	0	inferred
+4541	CEMN	Catervauling Minx	28513	0	inferred
+4544	CEMN	Catervauling Minx	28513	0	inferred
+4880	CFMN	Chafed Minx	28513	0	inferred
+4322	CHGU	Chilly Gust	209136	0	inferred
+4005	CIDR	Chimera Driver	209136	0	inferred
+4005	CIMO	Chimera Monitor	209136	0	inferred
+4005	CITR	Chimera Trainer	209136	0	inferred
+4880	CTTU	Clear Thought Three	22802	0	inferred
+646	CODU	Commander Dunn	26159	0	inferred
+646	CESL	Commander Steel	26159	0	inferred
+4676	CNAB	Conserver Aban Mara-Shan	214067	0	inferred
+4689	CNCA	Conserver Cama Jha-Kald	214087	0	inferred
+4688	COCM	Conserver Cama Jha-Lux	214087	0	inferred
+4678	COEE	Conserver Enel Gil-Cama	214067	0	inferred
+4679	CNEN	Conserver Enel Yeol-Nuir	214067	0	inferred
+4685	CNGL	Conserver Gil Duna-Hume	214083	0	inferred
+4872	CNGG	Conserver Gil Gala-Hume	214087	0	inferred
+4684	COGL	Conserver Gil Ilad-Kald	214083	0	inferred
+4605	LQKD	Crete	214982	0	inferred
+625	DGPS	Dangerous Prisoner	116713	0	inferred
+4311	DEBE	Deep Breath Nine	22802	0	inferred
+4312	DEAA	Devoted Aban Path-Fala	214072	0	inferred
+4320	DVCA	Devoted Cama Hume-Zean	214087	0	inferred
+4320	DOCM	Devoted Cama Mea-Mara	214087	0	inferred
+4320	DVCM	Devoted Cama Zean-Mara	214087	0	inferred
+4540	DOEL	Devoted Enel Cama-Lux	214072	0	inferred
+4543	DVEI	Devoted Enel Ilad-Ulma	214072	0	inferred
+4625	DEGL	Devoted Gil Nuir-Hume	214083	0	inferred
+4872	DVGL	Devoted Gil Path-Nuir	214083	0	inferred
+4625	DVGI	Devoted Gil Wei-Wei	214083	0	inferred
+4881	DIRA	Disconsulate Rage	217022	0	inferred
+4881	DIGE	Disembodied Grief	217022	0	inferred
+4541	DSIM	Disturbing Imp	209319	0	inferred
+4544	DSIM	Disturbing Imp	209319	0	inferred
+4676	DIAA	Diviner Aban Gil-Yeol	214067	0	inferred
+4688	DECM	Diviner Cama Gil-Ilad	214087	0	inferred
+4320	DICM	Diviner Cama Yeol-Ocra	214083	0	inferred
+4696	DIDL	Diviner Dan Ulma-Yeol	214087	0	inferred
+4678	DIEE	Diviner Enel Ilad-Hume	214067	0	inferred
+4540	DIEN	Diviner Enel Thar-Thar	214067	0	inferred
+4684	DNGL	Diviner Gil Yeol-Ulma	214083	0	inferred
+4880	DNOC	Diviner Ocra Path-Yeol	214072	0	inferred
+605	DCEI	Doctor Ellingsen	267084	0	inferred
+4625	ECGI	Ecclesiast Gil Jha	214087	0	inferred
+4696	NWYJ	El-Afat	214083	0	inferred
+4313	EDTH	El-Domo, the Forest Ranger	214083	0	inferred
+4696	UFBF	El-Doro	214083	0	inferred
+4540	FPDB	El-Mada	214083	0	inferred
+4696	EAOA	El-Mada, Official of Order	214083	0	inferred
+4696	RETD	El-Moro	214083	0	inferred
+4872	WUDV	El-Moro, The Custodian	214083	0	inferred
+4540	YQSI	El-Nodor	214083	0	inferred
+4542	YQSI	El-Nodor	214083	0	inferred
+4543	YQSI	El-Nodor	214083	0	inferred
+4544	YQSI	El-Nodor	214083	0	inferred
+551	ELUN	Electro Unique	43352	0	inferred
+4321	EVTE	Environmental Test Unit 1	259253	0	inferred
+4321	EITS	Environmental Test Unit 2	259253	0	inferred
+4320	EISI	Exiguous Spirit - Marked by Vanya	217007	0	inferred
+551	FMWT	Female Watch Captain	26090	0	inferred
+4872	FDST	Finding Serenity	22802	0	inferred
+640	FIZZ	Fizzban	26139	0	inferred
+4685	FEGI	Forrester Gil Mara	214087	0	inferred
+4684	FOGI	Forrester Gil Ruth	214087	0	inferred
+4682	FOOC	Forrester Ocra Cama	214083	0	inferred
+4698	FROC	Forrester Ocra Ulma	214083	0	inferred
+4321	FUGI	Founding Glacier Five	22802	0	inferred
+717	GALV	Galvano	43352	0	inferred
+4880	GRBE	Grazing Beit	17691	0	inferred
+1941	HVCR	Heavy Cargo Haul Bot	45873	0	inferred
+4541	HOMI	Howling Minx	28513	0	inferred
+4313	IMDR	Imp Disruptor	40515	0	inferred
+4540	ISSP	Insidious Spirit	217022	0	inferred
+4543	ISSP	Insidious Spirit	217022	0	inferred
+4544	ISSP	Insidious Spirit	217022	0	inferred
+4881	ISDE	Island Demon	40515	0	inferred
+4605	ITHA	Ithaki	214982	0	inferred
+4881	ALYM	Kalymnos	214982	0	inferred
+4696	PKOF	Kuir-Afat	214087	0	inferred
+4696	PYEQ	Kuir-Maleth	214087	0	inferred
+4696	QVFN	Kuir-Oman	214087	0	inferred
+4880	FTQB	Laki	17691	0	inferred
+4881	LEBL	Leading Blossom	22802	0	inferred
+4696	KDGT	Len-Afat	214072	0	inferred
+4696	GOYZ	Len-Berat	214072	0	inferred
+4696	JBND	Len-Dukat	214072	0	inferred
+4540	OCHQ	Len-Lochquid	214072	0	inferred
+4541	OCHQ	Len-Lochquid	214072	0	inferred
+4542	OCHQ	Len-Lochquid	214072	0	inferred
+4881	IBFV	Lesvos	214982	0	inferred
+4605	LIMN	Limnos	214982	0	inferred
+647	LIME	Live Metal	43352	0	inferred
+4312	LSSR	Long Stare At Danger	22802	0	inferred
+551	MLSN	Male Senior Watcher	26092	0	inferred
+4320	MPST	Meager Spirit	217007	0	inferred
+4872	ILLI	Milliner	22802	0	inferred
+4872	MICI	Mourning Calamity Five	22802	0	inferred
+4881	YKON	Mykonos	40515	0	inferred
+4881	CVQB	Naxos	214982	0	inferred
+4881	QSWQ	Neferu	209319	0	inferred
+6012	NERL	Neretva Relay Station 2	273577	0	inferred
+6012	NVRA	Neretva Relay Station 3	273577	0	inferred
+4543	ONWH	One Who Gives Light	22802	0	inferred
+4872	OWWV	One Who Gives Warnings	22802	0	inferred
+4541	ONWO	One Who Has Achieved Glory	22802	0	inferred
+4543	OHWH	One Who Has Taken Vow Of Truth	22802	0	inferred
+4880	OWWF	One Who Is Full Of Compassion	22802	0	inferred
+4880	OIWL	One Who Is Like The Other	22802	0	inferred
+4880	OWWO	One Who Is The Same	22802	0	inferred
+4880	OWWE	One Who Never Stops Looking	22802	0	inferred
+4544	OEWV	One Who Overcomes Enemies	22802	0	inferred
+4320	OWWT	One Who Tinkers With Gadgets	22802	0	inferred
+4320	OEWL	One Who Walks The Night	22802	0	inferred
+4543	TOOW	One Who Wins Over Mind	22802	0	inferred
+4320	OEWM	One Whose Mind Is Riddled	22802	0	inferred
+4543	ONWI	One With A Graceful Neck	22802	0	inferred
+4880	ONWT	One With Developing Words	22802	0	inferred
+4696	ZVGM	Or-Afat	214067	0	inferred
+4540	NFQF	Or-Karat	214067	0	inferred
+4541	NFQF	Or-Karat	214067	0	inferred
+4542	NFQF	Or-Karat	214067	0	inferred
+4540	KVDT	Or-Nodor	214067	0	inferred
+4543	KVDT	Or-Nodor	214067	0	inferred
+4544	KVDT	Or-Nodor	214067	0	inferred
+710	OMPG	OT Male Prison Guard	26097	0	inferred
+4605	UOAN	Paxos	214982	0	inferred
+4881	OMQC	Penkha	209319	0	inferred
+665	PRAT	Priest Atalas	116713	0	inferred
+4881	TAHM	Ptahmose	209319	0	inferred
+4605	PYSH	Pyiininnik's Shadow	209136	0	inferred
+1941	REBT	Refuse Bot	17714	0	inferred
+4320	RMSE	Ruminating Strife	22802	0	inferred
+4872	BWEN	Scintillated Spirit	217022	0	inferred
+4541	SCIM	Screeching Imp	209319	0	inferred
+4544	SCIM	Screeching Imp	209319	0	inferred
+4881	BTIT	Sebtitis	209319	0	inferred
+1941	SEDD	Security Droid	17697	0	inferred
+605	SGBL	Sergeant Billowitz	26097	0	inferred
+505	SETO	Sergeant Tom	26092	0	inferred
+4540	SGOR	Shades Of Grey	22802	0	inferred
+4881	WPPO	Shet	209319	0	inferred
+4540	SFSP	Shifty Spirit	217022	0	inferred
+4544	SFSP	Shifty Spirit	217022	0	inferred
+4676	SUAA	Sipius Aban Lux-Wei	214067	0	inferred
+4320	SACF	Sipius Cama Fala-Thar	214083	0	inferred
+4320	EDQS	Sipius Cama Ilad-Lux	214083	0	inferred
+4689	SCCD	Sipius Cama Path-Kald	214087	0	inferred
+4688	SSCZ	Sipius Cama Shan-Zean	214087	0	inferred
+4696	SPDA	Sipius Dan Ilad-Enel	214087	0	inferred
+4696	SUDT	Sipius Dan Thar-Zean	214087	0	inferred
+4678	SIED	Sipius Enel Duna-Path	214067	0	inferred
+4540	SIEE	Sipius Enel Gil-Gil	214067	0	inferred
+4543	SUEL	Sipius Enel Lux-Mara	214067	0	inferred
+4679	SIET	Sipius Enel Thar-Path	214067	0	inferred
+4684	SUGL	Sipius Gil Aban-Ruth	214083	0	inferred
+4685	SPGI	Sipius Gil Cama-Bela	214083	0	inferred
+4880	SPOR	Sipius Ocra Lux-Enel	214072	0	inferred
+4880	SIOR	Sipius Ocra Mara-Zean	214072	0	inferred
+4005	KILF	Spirit of Coercion	217007	0	inferred
+4881	WFHW	Tcheser	209319	0	inferred
+4544	TELN	The Long One Making Sounds	22802	0	inferred
+9061	TEKP	The Loremaster	22802	0	inferred
+4005	TLLO	The Loving One	22802	0	inferred
+4544	TEOL	The One Loved By The Sun	22802	0	inferred
+4005	TNOO	The One Out Of The Cave	22802	0	inferred
+4312	TWOL	The One Who Walks In Circles	22802	0	inferred
+4605	XWIF	Tinos	214982	0	inferred
+4005	TUSO	Tiunissik's Shadow	209136	0	inferred
+4005	TDSR	Torrid Spirit	217022	0	inferred
+795	LCME	Underground Soldier	267084	0	inferred
+640	URGU	Urban Guard Patroller	26097	0	inferred
+646	URGU	Urban Guard Patroller	26097	0	inferred
+4541	VUSH	Vulgar Shadow	209136	0	inferred
+4310	AKHE	Wakhent	209319	0	inferred
+4540	WASU	Waning Soul	217022	0	inferred
+4543	WASU	Waning Soul	217022	0	inferred
+4312	WAAB	Watcher Aban Kald-Wei	214067	0	inferred
+4320	WCCM	Watcher Cama Mara-Thar - Leader	214083	0	inferred
+4320	WHCM	Watcher Cama Shan-Kald	214083	0	inferred
+4696	WCDN	Watcher Dan Cama-Thar	214087	0	inferred
+4696	WCDA	Watcher Dan Jha-Aban	214087	0	inferred
+4540	WAEL	Watcher Enel Hume-Yeol	214067	0	inferred
+4543	WTEL	Watcher Enel Ulma-Thar	214067	0	inferred
+4629	WTGA	Watcher Gal Hume-Ruth	214087	0	inferred
+4629	WAGA	Watcher Gal Path-Mara	214087	0	inferred
+4629	WCGA	Watcher Gal Zean-Path	214087	0	inferred
+4880	WCOC	Watcher Ocra Enel-Path	214072	0	inferred
+4880	WTOR	Watcher Ocra Lux-Duna	214072	0	inferred
+4313	WAOW	Watcher of Woods	214083	0	inferred
+6015	XRSI	Xan Spirit of Redemption	217022	0	inferred
+4542	YUME	Yuttos Metals	22802	0	inferred
+4543	YUME	Yuttos Metals	22802	0	inferred
+4544	YUME	Yuttos Metals	22802	0	inferred
+4872	YTME	Yuttos Metals	22802	0	inferred
+4321	ZAKY	Zakynthos	214982	0	inferred
