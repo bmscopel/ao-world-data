@@ -5,10 +5,10 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
-| Rubi-Ka | 586 | 6588 | 8.9% |
-| Shadowlands | 2089 | 15329 | 13.6% |
-| Dungeons / instances | 556 | 2181 | 25.5% |
-| **All** | **3231** | **24098** | **13.4%** |
+| Rubi-Ka | 583 | 6588 | 8.8% |
+| Shadowlands | 2086 | 15329 | 13.6% |
+| Dungeons / instances | 490 | 2181 | 22.5% |
+| **All** | **3159** | **24098** | **13.1%** |
 
 ## Rubi-Ka
 
@@ -17,7 +17,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Greater Tir County (647) | 111 | VU04 (90), SW03 (21) |
 | Milky Way (625) | 67 | DTBE (38), PNCH (11), ABYF (8), ARPL (7) |
 | Avalon (505) | 51 | PRMF (15), GAPO (14), CY23 (4), CY24 (4) |
-| Belial Forest (605) | 49 | ENDG (13), BGMG (5), SCSM (4), SESD (4) |
+| Belial Forest (605) | 48 | ENDG (13), BGMG (5), SCSM (4), SESD (4) |
 | Wailing Wastes (551) | 47 | HO02 (9), PX01 (7), HA02 (6), SP06 (4) |
 | Andromeda (655) | 25 | 3846 (13), BMMS (2), BGMG (2), BHMH (2) |
 | Mort (560) | 23 | BUMT (22), CURO (1) |
@@ -33,16 +33,16 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Mutant Domain (696) | 7 | OIGA (7) |
 | Newland Desert (565) | 6 | TTTK (4), RH07 (1), BRMB (1) |
 | Wartorn Valley (586) | 6 | H551 (1), H136 (1), H446 (1), H801 (1) |
-| Borealis (800) | 6 | RUMA (1), ALGR (1), SSAW (1), ANLB (1) |
 | Aegean (585) | 5 | H019 (1), H049 (1), BOMS (1), BEMC (1) |
 | Pleasant Meadows (630) | 5 | LAGU (4), FECO (1) |
+| Borealis (800) | 5 | RUMA (1), ALGR (1), SSAW (1), QQQA (1) |
 | Newland (567) | 4 | RH04 (4) |
 | Southern Fouls Hills (615) | 4 | H146 (1), H158 (1), H026 (1), H509 (1) |
 | Camelot (120) | 3 | RILI (2), ARLI (1) |
 | Deep Artery Valley (595) | 3 | EI06 (3) |
 | Lush Fields (695) | 3 | LOJN (1), OPMU (1), OBCE (1) |
-| Omni-1 Trade (710) | 3 | IDSC (1), WRYS (1), OMCI (1) |
 | Old Athen (540) | 2 | ARES (1), CZCT (1) |
+| Omni-1 Trade (710) | 2 | IDSC (1), OMCI (1) |
 | West Athens (545) | 1 | RUMA (1) |
 | Eastern Fouls Plains (620) | 1 | NPPF (1) |
 | Tir (640) | 1 | NGSQ (1) |
@@ -57,7 +57,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | South of Elysium (4540) | 208 | LMEM (48), KGMM (44), CDSI (34), LABR (24) |
 | Inferno (4605) | 167 | NOSC (16), TYHT (14), MRLI (13), HRSN (10) |
 | Unredeemed Temple (ELysium) (4622) | 162 | SLSI (76), QBSU (41), ZDGY (23), PGUS (22) |
-| Adonis City (4872) | 150 | RPSP (30), MRJP (28), MOFX (25), CSIE (18) |
+| Adonis City (4872) | 147 | RPSP (30), MRJP (28), MOFX (25), CSIE (18) |
 | Redeemed Temple (Elysium) (4621) | 113 | SLSI (76), VNGW (37) |
 | Unredeemed Temple (Adonis) (4626) | 110 | CHYC (41), XQUG (23), TFTO (23), YUVV (22) |
 | Sector 42 (4370) | 104 | KRME (104) |
@@ -119,13 +119,13 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Playfield | Unnamed points | Biggest spawn codes (points) |
 |---|---|---|
-| Condemned Subway (9070) | 169 | SMRN (23), BUYM (22), NMNV (21), KGLT (15) |
 | The Smugglers Den (1862) | 145 | MN15 (19), MN18 (13), MN08 (13), MN19 (12) |
 | Neretva Canyons (6012) | 142 | DSBP (61), LHKD (35), DIBP (24), DRBP (18) |
+| Condemned Subway (9070) | 106 | SMRN (23), KGLT (15), YIDR (14), CUIS (9) |
 | Arid Rift (6011) | 39 | AJFM (10), AKFL (9), HNQO (9), ARLA (6) |
 | Dark Ruins Team (6035) | 19 | SWMA (18), SPGD (1) |
-| Inside the Ruin (6041) | 12 | AKFL (9), KPKW (3) |
 | Dng: High Level ToTW (1943) | 9 | RBSO (8), TCRN (1) |
+| Inside the Ruin (6041) | 9 | AKFL (9) |
 | Bio MARE (1941) | 8 | LAZR (3), CDBD (2), SDSD (2), CUHB (1) |
 | Xan Hub Tower Room 1 (6020) | 5 | UCGU (5) |
 | Temple of Three Winds (9061) | 5 | SLVT (5) |
