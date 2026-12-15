@@ -89,6 +89,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 1862	CL15	one name	Evolved Clawfinger:1	0		capture
 1862	CL16	one name	Ancient Clawfinger:1	0		capture
 1862	HO08	one name	Frother:1	0		capture
+1941	CUHB	one name	Captain "Rik-Rak" Jones:1	0		documented
 1943	SMGA	one name	Sempiternal Guardian:2	2	0.6	capture
 4005	AHVI	group	Ashen Viper:2, Chimera Crawler:1	3	20.4	capture
 4005	BZST	one name	Blazing Spirit:27	27	2.0	capture
@@ -96,6 +97,10 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4320	FYRF	one name	Frosty Rafter - Marked by Vanya:10	10	203.0	capture
 4320	MXUM	one name	El-Karat:1	1	0.3	capture
 4320	TVJS	group	El-Korat:1, El-Feret - Marked by Vanya:1	2	26.0	capture
+4328	PAZD	group	Capricorn:1,Sagittarius:1,Scorpio:1	0		documented
+4328	PAZO	group	Aquarius:1,Cancer:1,Gemini:1	0		documented
+4328	PNZD	group	Libra:1,Pisces:1,Taurus:1	0		documented
+4328	PNZO	group	Aries:1,Leo:1,Virgo:1	0		documented
 4543	BCHS	group	Sun-Len:4, Yuttos Elysium Geosurvey Dog:1	5	19.6	capture
 4543	CDSI	one name	Cascading Spirit:5	5	0.2	capture
 4543	CIOC	one name	Craig-Or of Protection:3	3	161.3	capture
@@ -118,13 +123,21 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4880	CRET	one name	Crinkling Eremite:4	4	150.8	capture
 4880	SHFF	group	Ercorash:4, Granite Spider:1, Arcorash:1	6	7.7	capture
 4881	GSSE	one name	Gross Spider:2	2	70.5	capture
+6011	AGF4	one name	Vicar Leader:1	0		documented
+6011	AGFP	one name	Brittle Cha:1	0		documented
 6011	AKFL	one name	Collector:1	0		documented
+6011	ANF2	one name	Collector Leader:1	0		documented
 6011	COIN	group	Cloaked Scout:1, Kamikaze Duster:1	2	4.7	capture
 6011	DHPZ	one name	Arenae Leader:1	1	0.7	capture
 6011	GRAL	one name	Araneae Vector:8	8	0.2	capture
+6011	IGAH	one name	Aime Jet:1	0		documented
 6011	JUCY	one name	Ensign - Ilari'Heru:1	1	0.8	capture
 6011	SLAE	one name	Slimy Alien Plant:1	1	0.6	capture
 6011	SLAI	one name	Slimy Alien Plant:1	1	0.5	capture
 6011	SMAL	one name	Slimy Alien Plant:1	1	2.9	capture
 6011	SMAN	one name	Slimy Alien Plant:1	1	0.3	capture
+6011	THPV	one name	Steven Rogne:1	0		documented
+6035	SPGD	one name	Spirit Goddess:1	0		documented
 6041	AKFL	one name	Collector:6	6	0.4-1.1	capture
+9070	OGOQ	one name	Abmouth Supremus:1	0		documented
+9070	VLAN	one name	Vergil Aeneid:1	0		documented

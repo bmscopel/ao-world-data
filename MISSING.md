@@ -6,9 +6,9 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
 | Rubi-Ka | 583 | 7000 | 8.3% |
-| Shadowlands | 2086 | 18000 | 11.6% |
-| Dungeons / instances | 1344 | 3798 | 35.4% |
-| **All** | **4013** | **28798** | **13.9%** |
+| Shadowlands | 2082 | 18000 | 11.6% |
+| Dungeons / instances | 1335 | 3798 | 35.2% |
+| **All** | **4000** | **28798** | **13.9%** |
 
 ## Rubi-Ka
 
@@ -93,7 +93,6 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Garden of Redeemed Penumbra (4688) | 6 | ODOF (1), OMOU (1), ODOP (1), OMOR (1) |
 | Garden of Redeemed Inferno2 (4693) | 6 | OAOP (1), OAOF (1), OAOR (1), ODOS (1) |
 | Garden of Unredeemed Inferno (4694) | 6 | CPOS (1), CEOA (1), COOI (1), CROC (1) |
-| Pandemonium Caina (4328) | 5 | PAZO (1), JHBL (1), PNZO (1), PAZD (1) |
 | Garden of Redeemed Elysium (4678) | 5 | OMOI (1), OAOE (1), OMOE (1), OPOO (1) |
 | Garden of Redeemed Elysium2 (4679) | 5 | OMOI (1), OAOE (1), OMOE (1), OPOO (1) |
 | Garden_of_unredeemed Elysium2 (4681) | 5 | CIOC (1), CIOP (1), CFOI (1), CIOR (1) |
@@ -111,6 +110,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Jobe Plaza (4533) | 2 | PTTI (1), ME_N (1) |
 | Nascense Frontier (4310) | 1 | JHBL (1) |
 | Penumbra Valley (4321) | 1 | JHBL (1) |
+| Pandemonium Caina (4328) | 1 | JHBL (1) |
 | Unicorn Outpost to sector 7 (4468) | 1 | 0GCQ (1) |
 | Jobe Harbor (4531) | 1 | JOKJ (1) |
 | Garden of unredeemed Pandemonium (4697) | 1 | EKIP (1) |
@@ -124,21 +124,21 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Neretva Canyons (6012) | 138 | DSBP (61), LHKD (35), DIBP (24), DRBP (18) |
 | The Smugglers Den (1862) | 123 | MN15 (19), MN18 (13), MN08 (13), MN19 (12) |
 | Uturn Forest (6551) | 88 | SL20 (39), SHOU (33), SHFU (16) |
-| Condemned Subway (9070) | 81 | KGLT (15), YIDR (14), CUIS (9), NRBN (7) |
+| Condemned Subway (9070) | 79 | KGLT (15), YIDR (14), CUIS (9), NRBN (7) |
 | Uturn Canyon (6550) | 75 | SL20 (43), SHFU (32) |
 | The Pyramid of Home (8020) | 46 | CUSC (10), BFBU (8), ANVF (7), CTSN (6) |
 | Alien ship 3 crashed (dng) (6123) | 38 | 1KSD (38) |
-| Arid Rift (6011) | 30 | AJFM (10), HNQO (9), ARLA (6), AGFP (1) |
-| Dark Ruins Team (6035) | 19 | SWMA (18), SPGD (1) |
+| Arid Rift (6011) | 25 | AJFM (10), HNQO (9), ARLA (6) |
+| Dark Ruins Team (6035) | 18 | SWMA (18) |
 | Alien Scoutship 2 (dng) (6112) | 16 | KCEI (12), KZSG (3), KZSL (1) |
 | Alien Scoutship 3 (dng) (6113) | 16 | KCEI (12), KZSG (3), KZSL (1) |
 | Unicorn Dungeon (7092) | 14 | UOSN (1), UINA (1), UTSN (1), UIMR (1) |
 | Inside the Ruin (6014) | 13 | AKFL (9), KPKW (3), OLJA (1) |
 | Baboons Nightclub (1836) | 11 | DCO6 (2), DC02 (2), DCO5 (1), DC01 (1) |
 | Dng: High Level ToTW (1943) | 9 | RBSO (8), TCRN (1) |
-| Bio MARE (1941) | 8 | LAZR (3), CDBD (2), SDSD (2), CUHB (1) |
 | BS Signup (dng) (6007) | 8 | 17TO (1), 15T2 (1), 10T1 (1), 20TO (1) |
 | Space Nightclub (6071) | 8 | RJIS (6), BOBJ (1), OBOO (1) |
+| Bio MARE (1941) | 7 | LAZR (3), CDBD (2), SDSD (2) |
 | Cyborg Citadel (dng) (6211) | 7 | COTC (7) |
 | Desert Fortress (9050) | 7 | THDS (6), DSAP (1) |
 | Rompa Bar (1840) | 6 | DC02 (2), QBQD (1), OPMU (1), DC01 (1) |

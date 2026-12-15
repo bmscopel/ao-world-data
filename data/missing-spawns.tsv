@@ -155,7 +155,6 @@ Dungeons / instances	1913	Reet Retreat (dng)	BWCM	143	193	100	100
 Dungeons / instances	1913	Reet Retreat (dng)	SLQU	167	139	160	160	
 Dungeons / instances	1941	Bio MARE	CDBD	105	178	54	54	
 Dungeons / instances	1941	Bio MARE	CDBD	206	163	54	54	
-Dungeons / instances	1941	Bio MARE	CUHB	379	295	80	80	
 Dungeons / instances	1941	Bio MARE	LAZR	424	235	80	80	
 Dungeons / instances	1941	Bio MARE	LAZR	433	265	80	80	
 Dungeons / instances	1941	Bio MARE	LAZR	439	266	80	80	
@@ -265,8 +264,6 @@ Dungeons / instances	6007	BS Signup (dng)	20TO	231	189	220	220
 Dungeons / instances	6007	BS Signup (dng)	31TO	241	196	60	60	
 Dungeons / instances	6007	BS Signup (dng)	60T1	241	181	100	100	
 Dungeons / instances	6007	BS Signup (dng)	MGOS	235	189	214	214	
-Dungeons / instances	6011	Arid Rift	AGF4	765	228	275	275	
-Dungeons / instances	6011	Arid Rift	AGFP	509	842	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	362	469	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	381	467	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	384	439	250	260	
@@ -277,7 +274,6 @@ Dungeons / instances	6011	Arid Rift	AJFM	414	405	250	260
 Dungeons / instances	6011	Arid Rift	AJFM	419	452	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	420	462	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	440	448	250	260	
-Dungeons / instances	6011	Arid Rift	ANF2	230	570	275	275	
 Dungeons / instances	6011	Arid Rift	ARLA	769	962	240	240	
 Dungeons / instances	6011	Arid Rift	ARLA	774	931	240	240	
 Dungeons / instances	6011	Arid Rift	ARLA	784	949	240	240	
@@ -293,8 +289,6 @@ Dungeons / instances	6011	Arid Rift	HNQO	712	255	250	260
 Dungeons / instances	6011	Arid Rift	HNQO	724	278	250	260	
 Dungeons / instances	6011	Arid Rift	HNQO	736	264	250	260	
 Dungeons / instances	6011	Arid Rift	HNQO	745	240	250	260	
-Dungeons / instances	6011	Arid Rift	IGAH	640	749	215	215	
-Dungeons / instances	6011	Arid Rift	THPV	425	707	210	210	
 Dungeons / instances	6012	Neretva Canyons	DIBP	250	762	250	260	
 Dungeons / instances	6012	Neretva Canyons	DIBP	307	551	250	260	
 Dungeons / instances	6012	Neretva Canyons	DIBP	322	808	250	260	
@@ -462,7 +456,6 @@ Dungeons / instances	6026	Pegrama Medical Facility (dng)	SAC1	164	226	300	300
 Dungeons / instances	6026	Pegrama Medical Facility (dng)	SAC4	178	226	300	300	
 Dungeons / instances	6026	Pegrama Medical Facility (dng)	SMC2	164	242	300	300	
 Dungeons / instances	6026	Pegrama Medical Facility (dng)	TECN	140	203	300	300	
-Dungeons / instances	6035	Dark Ruins Team	SPGD	295	355	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	250	491	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	266	524	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	276	467	200	200	
@@ -1313,7 +1306,6 @@ Dungeons / instances	9070	Condemned Subway	NTAQ	134	294	250	280
 Dungeons / instances	9070	Condemned Subway	NTAQ	196	319	250	280	
 Dungeons / instances	9070	Condemned Subway	NTAQ	236	301	250	280	
 Dungeons / instances	9070	Condemned Subway	NTAQ	254	61	250	280	
-Dungeons / instances	9070	Condemned Subway	OGOQ	218	127	300	300	
 Dungeons / instances	9070	Condemned Subway	PFFC	47	79	6	6	
 Dungeons / instances	9070	Condemned Subway	PFFC	73	151	2	2	
 Dungeons / instances	9070	Condemned Subway	PFFC	183	355	8	8	
@@ -1324,7 +1316,6 @@ Dungeons / instances	9070	Condemned Subway	QYLE	155	128	300	300
 Dungeons / instances	9070	Condemned Subway	QYLE	166	98	300	300	
 Dungeons / instances	9070	Condemned Subway	QYLE	166	116	300	300	
 Dungeons / instances	9070	Condemned Subway	QYLE	182	109	300	300	
-Dungeons / instances	9070	Condemned Subway	VLAN	259	123	300	300	
 Dungeons / instances	9070	Condemned Subway	WFLL	73	219	240	270	
 Dungeons / instances	9070	Condemned Subway	WFLL	80	211	240	270	
 Dungeons / instances	9070	Condemned Subway	WFLL	81	247	240	270	
@@ -2207,10 +2198,6 @@ Shadowlands	4322	Penumbra Hollows	WEDY	1904	1303	160	170
 Shadowlands	4322	Penumbra Hollows	WEDY	1907	1308	160	170	
 Shadowlands	4322	Penumbra Hollows	WEDY	1913	1308	160	170	
 Shadowlands	4328	Pandemonium Caina	JHBL	239	59	270	270	
-Shadowlands	4328	Pandemonium Caina	PAZD	401	386	240	240	
-Shadowlands	4328	Pandemonium Caina	PAZO	480	147	240	240	
-Shadowlands	4328	Pandemonium Caina	PNZD	390	255	240	240	
-Shadowlands	4328	Pandemonium Caina	PNZO	151	282	240	240	
 Shadowlands	4330	Pandemonium Ptolemea	TCCK	542	377	1	200	
 Shadowlands	4330	Pandemonium Ptolemea	TCCK	542	400	1	200	
 Shadowlands	4330	Pandemonium Ptolemea	TCCK	544	389	1	200	
