@@ -11,7 +11,7 @@ All files are UTF-8, tab-separated, with one header line.
 | File | Rows | What it holds |
 |---|---|---|
 | data/spawn-names.tsv | 3320 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
-| data/spawn-groups.tsv | 270 | Spawn points named from Live sightings or guides (documented, 0 sightings); `inferred` = not seen on this map; several names = the point spawns a group, weighted by sightings. |
+| data/spawn-groups.tsv | 604 | Spawn points named from Live sightings or guides (documented, 0 sightings); `database` and `inferred` = not seen on this map; several names = the point spawns a group, weighted by sightings. |
 | data/mission-npcs.tsv | 27 | NPCs seen inside missions, by mission type (Master of Silence and Master of Nanovoid = Alien Mothership bosses). |
 | data/spawn-bodies.tsv | 1330 | Body (MonsterData) seen for a spawn hash. |
 | data/npcs.tsv | 2588 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
@@ -23,14 +23,14 @@ All files are UTF-8, tab-separated, with one header line.
 | data/spawn-weapons.tsv | 491 | Weapons per spawn hash. |
 | data/weapon-pools.tsv | 233 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
 | data/npc-looks.tsv | 1590 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
-| data/missing-spawns.tsv | 3157 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
+| data/missing-spawns.tsv | 2221 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
 | data/named-spots.tsv | 93 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/dyna-boss-names.tsv | 10 | Dyna-camp boss names seen on Live per family. The camp keeps its boss, but its name changes at each spawn. These are not the full name lists. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |
 | data/drops.tsv | 291 | Loot by mob. |
 | data/documented-stats.tsv | 41 | Documented boss values. |
-| data/passive-families.tsv | 19 | Families that do not aggro, up to a level. |
+| data/passive-families.tsv | 21 | Families that do not aggro, up to a level. |
 | data/monsterdata.tsv | 1470 | Body records (MonsterData) in the game client, with their names. |
 | data/template-looks.tsv | 655 | Look stats per NPC template. |
 
@@ -56,6 +56,7 @@ See `recovered/README.md`: NPC dialogue packs, recorded NPC behaviour and server
 - `capture`: seen in network data from the official game servers.
 - `game client`: read from the game client's own data files.
 - `documented`: taken from published player documentation.
+- `database`: the name comes from another mob database, matched by spawn code or by spawn position. Not seen by this project. Up to 2026-12-15 these rows were wrongly labelled `documented`, or `capture` / `game client` when only the body came from there.
 - `inferred`: not seen on that map. Deduced from the same spawn code on another map, or from a guide that fits only one code there. Least certain.
 
 Rows tagged `capture` beat the others where they disagree. When a value is unknown, the cell is empty.
