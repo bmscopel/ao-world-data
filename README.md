@@ -23,7 +23,7 @@ All files are UTF-8, tab-separated, with one header line.
 | data/spawn-weapons.tsv | 491 | Weapons per spawn hash. |
 | data/weapon-pools.tsv | 233 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
 | data/npc-looks.tsv | 1590 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
-| data/missing-spawns.tsv | 3313 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels). Summary in MISSING.md. |
+| data/missing-spawns.tsv | 3349 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
 | data/named-spots.tsv | 93 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |

@@ -5,10 +5,10 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
-| Rubi-Ka | 577 | 6588 | 8.8% |
-| Shadowlands | 2180 | 15329 | 14.2% |
+| Rubi-Ka | 599 | 6588 | 9.1% |
+| Shadowlands | 2194 | 15329 | 14.3% |
 | Dungeons / instances | 556 | 2181 | 25.5% |
-| **All** | **3313** | **24098** | **13.7%** |
+| **All** | **3349** | **24098** | **13.9%** |
 
 ## Rubi-Ka
 
@@ -19,24 +19,24 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Avalon (505) | 52 | PRMF (15), GAPO (14), CY23 (4), CY24 (4) |
 | Belial Forest (605) | 49 | ENDG (13), BGMG (5), SCSM (4), SESD (4) |
 | Wailing Wastes (551) | 47 | HO02 (9), PX01 (7), HA02 (6), SP06 (4) |
+| Andromeda (655) | 26 | 3846 (13), BMMS (2), BGMG (2), BHMH (2) |
 | Mort (560) | 23 | BUMT (22), CURO (1) |
 | Broken Shores (665) | 22 | LFG9 (17), H049 (4), CMRA (1) |
+| The Perpetual Wastelands (570) | 21 | ALPO (15), BMMC (2), BMMY (2), CMRY (1) |
+| Varmint Woods (600) | 21 | BOMS (7), BSMZ (5), BEMN (2), BSMB (2) |
 | Central Artery Valley (590) | 20 | BRME (6), BGMG (5), BTMN (5), BNMS (2) |
-| The Perpetual Wastelands (570) | 19 | ALPO (15), BMMY (2), CMRY (1), BNMW (1) |
-| Varmint Woods (600) | 19 | BOMS (7), BSMZ (5), BSMB (2), BSMU (2) |
-| Omni Forest (716) | 16 | BZME (7), BTMS (2), BSMS (1), BOML (1) |
+| Omni Forest (716) | 20 | BZME (7), BSMB (2), BTMS (2), BEMN (1) |
 | Southern Artery Valley (610) | 15 | NF07 (8), SMSY (4), SG02 (1), RTST (1) |
 | Clondyke (670) | 14 | SS03 (4), SS01 (4), HA03 (3), BRDR (2) |
-| Andromeda (655) | 13 | BMMS (2), BGMG (2), BHMH (2), ARES (1) |
 | The Reck (750) | 10 | RR08 (5), RR07 (4), RR10 (1) |
 | The Longest Road (795) | 9 | NF03 (2), NF04 (2), H124 (1), H049 (1) |
 | Camelot (120) | 7 | SCLI (4), RILI (2), ARLI (1) |
 | Mutant Domain (696) | 7 | OIGA (7) |
 | Newland Desert (565) | 6 | TTTK (4), RH07 (1), BRMB (1) |
 | Wartorn Valley (586) | 6 | H551 (1), H136 (1), H446 (1), H801 (1) |
+| Borealis (800) | 6 | RUMA (1), ALGR (1), SSAW (1), ANLB (1) |
 | Aegean (585) | 5 | H019 (1), H049 (1), BOMS (1), BEMC (1) |
 | Pleasant Meadows (630) | 5 | LAGU (4), FECO (1) |
-| Borealis (800) | 5 | RUMA (1), ALGR (1), SSAW (1), QQQA (1) |
 | Newland (567) | 4 | RH04 (4) |
 | Southern Fouls Hills (615) | 4 | H146 (1), H158 (1), H026 (1), H509 (1) |
 | Deep Artery Valley (595) | 3 | EI06 (3) |
@@ -85,6 +85,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Garden of Redeemed Pandemonium (4696) | 11 | SCKY (3), KAQM (2), PJBD (1), OMOF (1) |
 | Adonis Abyss (4873) | 11 | POEE (9), PIAE (1), PIAM (1) |
 | Arrival Hall (4604) | 10 | ACCO (1), ARTV (1), ACCI (1), CETE (1) |
+| Pandemonium Ptolemea (4330) | 9 | TCCK (9) |
 | ICC Shuttleport (4582) | 7 | BDML (1), BSMG (1), BEML (1), BTMO (1) |
 | Garden of Redeemed Adonis (4684) | 7 | OOOP (1), OMOP (1), OROE (1), OROP (1) |
 | Garden of Redeemed Inferno (4692) | 7 | OAOP (1), OAOF (1), OAOR (1), ODOS (1) |
@@ -93,6 +94,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Garden of Redeemed Penumbra (4688) | 6 | ODOF (1), OMOU (1), ODOP (1), OMOR (1) |
 | Garden of Redeemed Inferno2 (4693) | 6 | OAOP (1), OAOF (1), OAOR (1), ODOS (1) |
 | Garden of Unredeemed Inferno (4694) | 6 | CPOS (1), CEOA (1), COOI (1), CROC (1) |
+| Pandemonium Caina (4328) | 5 | PAZO (1), JHBL (1), PNZO (1), PAZD (1) |
 | Garden of Redeemed Elysium (4678) | 5 | OMOI (1), OAOE (1), OMOE (1), OPOO (1) |
 | Garden of Redeemed Elysium2 (4679) | 5 | OMOI (1), OAOE (1), OMOE (1), OPOO (1) |
 | Garden_of_unredeemed Elysium2 (4681) | 5 | CIOC (1), CIOP (1), CFOI (1), CIOR (1) |
