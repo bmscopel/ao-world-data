@@ -5,27 +5,27 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
-| Rubi-Ka | 642 | 6588 | 9.7% |
-| Shadowlands | 2233 | 15329 | 14.6% |
+| Rubi-Ka | 577 | 6588 | 8.8% |
+| Shadowlands | 2180 | 15329 | 14.2% |
 | Dungeons / instances | 556 | 2181 | 25.5% |
-| **All** | **3431** | **24098** | **14.2%** |
+| **All** | **3313** | **24098** | **13.7%** |
 
 ## Rubi-Ka
 
 | Playfield | Unnamed points | Biggest spawn codes (points) |
 |---|---|---|
 | Greater Tir County (647) | 111 | VU04 (90), SW03 (21) |
-| Central Artery Valley (590) | 81 | EI06 (33), EI07 (27), BRME (6), BGMG (5) |
 | Milky Way (625) | 67 | DTBE (38), PNCH (11), ABYF (8), ARPL (7) |
 | Avalon (505) | 52 | PRMF (15), GAPO (14), CY23 (4), CY24 (4) |
 | Belial Forest (605) | 49 | ENDG (13), BGMG (5), SCSM (4), SESD (4) |
 | Wailing Wastes (551) | 47 | HO02 (9), PX01 (7), HA02 (6), SP06 (4) |
 | Mort (560) | 23 | BUMT (22), CURO (1) |
 | Broken Shores (665) | 22 | LFG9 (17), H049 (4), CMRA (1) |
+| Central Artery Valley (590) | 20 | BRME (6), BGMG (5), BTMN (5), BNMS (2) |
 | The Perpetual Wastelands (570) | 19 | ALPO (15), BMMY (2), CMRY (1), BNMW (1) |
 | Varmint Woods (600) | 19 | BOMS (7), BSMZ (5), BSMB (2), BSMU (2) |
-| Southern Artery Valley (610) | 19 | NF07 (8), SMSY (4), SUSY (4), SG02 (1) |
 | Omni Forest (716) | 16 | BZME (7), BTMS (2), BSMS (1), BOML (1) |
+| Southern Artery Valley (610) | 15 | NF07 (8), SMSY (4), SG02 (1), RTST (1) |
 | Clondyke (670) | 14 | SS03 (4), SS01 (4), HA03 (3), BRDR (2) |
 | Andromeda (655) | 13 | BMMS (2), BGMG (2), BHMH (2), ARES (1) |
 | The Reck (750) | 10 | RR08 (5), RR07 (4), RR10 (1) |
@@ -65,7 +65,6 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Nascense Swamp (4312) | 101 | XAIY (101) |
 | Upper Scheol (4880) | 98 | CICA (63), IUIR (16), UTJE (2), JHBL (2) |
 | Redeemed Temple (Adonis) (4625) | 89 | KKKE (37), KEQN (34), NRYN (17), HCES (1) |
-| East of Elysium (4543) | 83 | PGUS (33), QBSU (15), ICSH (13), KGMM (10) |
 | Burning Marshes (4005) | 81 | FEMT (32), AHVE (20), BZSI (10), WCSA (9) |
 | Redeemed Temple (Inferno) (4629) | 73 | JOXC (37), OLCL (34), DIGA (1), ECGL (1) |
 | Albtraum (4337) | 70 | VAHO (25), SHWN (22), KGBP (15), SKEE (7) |
@@ -76,6 +75,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Penumbra Hollows (4322) | 36 | WEDY (20), HIRA (14), PAJA (1), CXQU (1) |
 | Lower Scheol (4881) | 36 | CEOF (28), SHLE (7), GSSE (1) |
 | Sector 13 (4365) | 32 | KRME (32) |
+| East of Elysium (4543) | 30 | ICSH (13), KGMM (10), ZDGY (2), OAOE (1) |
 | Unredeemed Temple (Penumbra) (4628) | 23 | INHT (23) |
 | North of Elysium (4544) | 21 | KMEG (10), GDVN (2), NKEN (2), COER (1) |
 | Unredeemed Temple (Inferno) (4630) | 21 | ZDGY (17), QBSU (3), FLMN (1) |

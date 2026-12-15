@@ -45,7 +45,11 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 585	H124	one name	Rookie Clan Enforcer:3	3	0.8	capture
 586	BZME	one name	Buzzsaw Metal Grinder:1	1	0.5	capture
 586	H151	one name	Probe 2000-2:1	1	17.7	capture
+590	BMMT	one name	Nanohead Geniom the Corrupt:1	1	0.1	capture
+590	EI06	one name	Enigma Tree:12	12	0.0	capture
+590	EI07	one name	Enigma Root:20	20	0.0	capture
 610	SSSY	one name	Security System Deletion Turret:4	4	0.0	capture
+610	SUSY	one name	Security System Deletion Turret:4	4	0.0	capture
 620	OTPL	one name	Primus Nanoaddict:1	1	0.2	capture
 620	PITH	group	Primus Techwrecker:1, Primus Bully:1	2	0.0	capture
 620	PSMI	group	Primus Scrap Pillager:1, Primus Diversionist:1	2	0.1	capture
@@ -105,6 +109,9 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4320	MXUM	one name	El-Karat:1	1	0.3	capture
 4320	TVJS	one name	El-Korat:1	1	26.0	capture
 4543	BCHS	group	Sun-Len:3, Kolaana:1, Cron-Or:1, Calan-Cur:1	6	19.6	capture
+4543	CDSI	one name	Cascading Spirit:5	5	0.2	capture
+4543	PGUS	one name	Craig-Or:2	2	0.2	capture
+4543	QBSU	group	Cama-El:4, Sun-Len:3, Cron-Or:1	8	0.0	capture
 4605	HSZL	one name	Anansi Serf:3	3	10.5	capture
 4697	SROL	one name	Sun-Len:1	1	9.7	capture
 4872	CIIT	one name	White Dryad:1	1	8.8	capture
