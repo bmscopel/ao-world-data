@@ -49,7 +49,7 @@ playfield	hash	name	monsterdata	levels	source
 125	LEET	Leet	17655	1	capture
 125	NOTC	Robin Raag	165195	160	capture
 125	SLMN	Den Mantis Burrower	30375	100-110	capture
-127	ASSU	Abmouth Supremus	155962	30	capture
+127	ASSU	Abmouth Supremus	155962	30	inferred
 127	BQAU	Basic Quality Armorer	26097	180	capture
 127	BQPW	Basic Quality Pharmacist	26151	180	capture
 127	BQWR	Basic Quality Weaponsdealer	26092	180	capture

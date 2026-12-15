@@ -3,8 +3,6 @@ Dungeons / instances	1136	Mir shop clan	CMSL	159	193	1	200
 Dungeons / instances	1136	Mir shop clan	OMSM	143	193	1	200	
 Dungeons / instances	1137	mir shop omni	CMSL	159	187	1	200	
 Dungeons / instances	1137	mir shop omni	OMSM	143	187	1	200	
-Dungeons / instances	1186	Neutral Supermarket Basic	BWCM	129	112	180	200	
-Dungeons / instances	1187	Neutral Supermarket Advanced	BWCM	159	124	180	200	
 Dungeons / instances	1826	Dancing Atrox Bar	DC00	220	174	1	200	
 Dungeons / instances	1836	Baboons Nightclub	ADDA	310	60	200	200	
 Dungeons / instances	1836	Baboons Nightclub	DC00	296	91	1	200	
@@ -21,7 +19,6 @@ Dungeons / instances	1840	Rompa Bar	DC01	236	141	1	200
 Dungeons / instances	1840	Rompa Bar	DC02	236	137	1	200	
 Dungeons / instances	1840	Rompa Bar	DC02	239	142	1	200	
 Dungeons / instances	1840	Rompa Bar	DC03	238	139	1	200	
-Dungeons / instances	1840	Rompa Bar	OPMU	246	149	1	200	
 Dungeons / instances	1840	Rompa Bar	QBQD	245	152	100	100	
 Dungeons / instances	1846	McRiid's Office	N024	163	76	175	175	
 Dungeons / instances	1862	The Smugglers Den	CL14	241	212	1	200	
@@ -151,7 +148,6 @@ Dungeons / instances	1886	Versailles Tower	MIAT	170	170	160	160
 Dungeons / instances	1892	Enjoy it While it Lasts	N032	213	208	49	50	
 Dungeons / instances	1892	Enjoy it While it Lasts	OPBW	212	209	49	50	
 Dungeons / instances	1893	The Cup	VIUE	208	210	200	200	
-Dungeons / instances	1913	Reet Retreat (dng)	BWCM	143	193	100	100	
 Dungeons / instances	1913	Reet Retreat (dng)	SLQU	167	139	160	160	
 Dungeons / instances	1941	Bio MARE	CDBD	105	178	54	54	
 Dungeons / instances	1941	Bio MARE	CDBD	206	163	54	54	
@@ -169,8 +165,6 @@ Dungeons / instances	1943	Dng: High Level ToTW	RBSO	107	131	165	195
 Dungeons / instances	1943	Dng: High Level ToTW	RBSO	112	105	165	195	
 Dungeons / instances	1943	Dng: High Level ToTW	RBSO	130	156	165	195	
 Dungeons / instances	1943	Dng: High Level ToTW	TCRN	124	143	210	210	
-Dungeons / instances	2020	clan_sup_weapons_shop	CSQW	215	225	180	200	
-Dungeons / instances	2021	clan_sup_armor_shop	CSQA	211	219	180	200	
 Dungeons / instances	2022	clan_sup_pharmacist_shop	CSQP	224	210	180	200	
 Dungeons / instances	2023	clan_sup_implants_shop	CUAE	209	210	180	200	
 Dungeons / instances	2053	omni_sup_implants_shop	OIHG	199	198	180	200	
@@ -235,27 +229,6 @@ Dungeons / instances	3056	Rome Green Backyard 7	OTGD	114	150	200	200
 Dungeons / instances	3057	Rome Green Backyard 8	OTGD	114	150	200	200	
 Dungeons / instances	3058	Rome Green Backyard 9	OTGD	114	150	200	200	
 Dungeons / instances	3059	Rome Green Backyard 10	OTGD	114	150	200	200	
-Dungeons / instances	3060	Newland Backyard 1	NEGD	106	117	200	200	
-Dungeons / instances	3061	Newland Backyard 2	NEGD	106	117	200	200	
-Dungeons / instances	3062	Newland Backyard 3	NEGD	106	117	200	200	
-Dungeons / instances	3063	Newland Backyard 4	NEGD	106	117	200	200	
-Dungeons / instances	3064	Newland Backyard 5	NEGD	106	117	200	200	
-Dungeons / instances	3065	Newland Backyard 6	NEGD	106	117	200	200	
-Dungeons / instances	3066	Newland Backyard 7	NEGD	106	117	200	200	
-Dungeons / instances	3067	Newland Backyard 8	NEGD	106	117	200	200	
-Dungeons / instances	3068	Newland Backyard 9	NEGD	106	117	200	200	
-Dungeons / instances	3069	Newland Backyard 10	NEGD	106	117	200	200	
-Dungeons / instances	3070	Newland Backyard 11	NEGD	106	117	200	200	
-Dungeons / instances	3071	Newland Backyard 12	NEGD	106	117	200	200	
-Dungeons / instances	3080	Borealis Backyard 1	NEGD	106	117	200	200	
-Dungeons / instances	3081	Borealis Backyard 2	NEGD	106	117	200	200	
-Dungeons / instances	3082	Borealis Backyard 3	NEGD	106	117	200	200	
-Dungeons / instances	3083	Borealis Backyard 4	NEGD	106	117	200	200	
-Dungeons / instances	3084	Borealis Backyard 5	NEGD	106	117	200	200	
-Dungeons / instances	3086	Borealis Backyard 7	NEGD	106	117	200	200	
-Dungeons / instances	3087	Borealis Backyard 8	NEGD	106	117	200	200	
-Dungeons / instances	3088	Borealis Backyard 9	NEGD	106	117	200	200	
-Dungeons / instances	3089	Borealis Backyard 10	NEGD	106	117	200	200	
 Dungeons / instances	6007	BS Signup (dng)	10T1	225	196	150	150	
 Dungeons / instances	6007	BS Signup (dng)	15T2	218	189	200	200	
 Dungeons / instances	6007	BS Signup (dng)	17TO	225	182	214	214	
@@ -427,30 +400,9 @@ Dungeons / instances	6012	Neretva Canyons	LHKD	967	532	250	260
 Dungeons / instances	6012	Neretva Canyons	LHKD	982	506	250	260	
 Dungeons / instances	6012	Neretva Canyons	LHKD	996	546	250	260	
 Dungeons / instances	6012	Neretva Canyons	LHKD	1111	644	250	260	
-Dungeons / instances	6014	Inside the Ruin	AKFL	182	148	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	183	250	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	200	130	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	200	270	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	216	149	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	216	251	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	251	184	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	251	215	250	250	
-Dungeons / instances	6014	Inside the Ruin	AKFL	267	200	250	250	
-Dungeons / instances	6014	Inside the Ruin	KPKW	200	231	250	250	
-Dungeons / instances	6014	Inside the Ruin	KPKW	201	170	250	250	
-Dungeons / instances	6014	Inside the Ruin	KPKW	233	200	250	250	
 Dungeons / instances	6014	Inside the Ruin	OLJA	197	127	250	250	
 Dungeons / instances	6017	Teachers' Chamber	TCKA	100	94	300	300	
-Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	430	640	210	210	
-Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	554	786	220	220	
-Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	561	768	220	220	
-Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	578	778	220	220	
-Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	701	592	220	220	
 Dungeons / instances	6021	Xan Tower	ABXV	568	583	1	200	
-Dungeons / instances	6021	Xan Tower	UCGU	430	640	210	210	
-Dungeons / instances	6021	Xan Tower	UCGU	554	786	220	220	
-Dungeons / instances	6021	Xan Tower	UCGU	561	768	220	220	
-Dungeons / instances	6021	Xan Tower	UCGU	578	778	220	220	
 Dungeons / instances	6026	Pegrama Medical Facility (dng)	S3CE	178	242	300	300	
 Dungeons / instances	6026	Pegrama Medical Facility (dng)	SAC1	164	226	300	300	
 Dungeons / instances	6026	Pegrama Medical Facility (dng)	SAC4	178	226	300	300	
@@ -1041,136 +993,18 @@ Dungeons / instances	6553	Arete Landing	IPPC	3379	814	40	40
 Dungeons / instances	6553	Arete Landing	IPPC	3422	781	40	40	
 Dungeons / instances	6553	Arete Landing	IPPC	3443	902	40	40	
 Dungeons / instances	6553	Arete Landing	IPPC	3467	782	40	40	
-Dungeons / instances	6553	Arete Landing	JNME	3493	866	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3499	918	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3507	931	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3508	892	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3511	864	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3512	924	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3520	940	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3527	952	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3539	942	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3543	890	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3544	889	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3550	906	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3556	916	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3559	926	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3567	919	2	2	
-Dungeons / instances	6553	Arete Landing	JNME	3586	922	2	2	
 Dungeons / instances	6553	Arete Landing	MYCE	3423	846	1	30	
 Dungeons / instances	6553	Arete Landing	ODDD	3370	884	20	20	
 Dungeons / instances	6553	Arete Landing	PO51	3515	904	4	4	
-Dungeons / instances	6553	Arete Landing	PRC2	3545	865	2	2	
 Dungeons / instances	6553	Arete Landing	REGD	3769	565	10	10	
 Dungeons / instances	6553	Arete Landing	REPT	3335	611	10	10	
 Dungeons / instances	6553	Arete Landing	SOCW	4067	667	13	13	
 Dungeons / instances	6553	Arete Landing	STCW	4061	701	13	13	
-Dungeons / instances	6553	Arete Landing	VUFL	3422	866	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3424	856	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3425	818	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3437	803	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3450	812	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3452	865	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3454	874	5	6	
-Dungeons / instances	6553	Arete Landing	VUFL	3501	908	1	2	
-Dungeons / instances	6553	Arete Landing	VUFL	3529	933	1	2	
-Dungeons / instances	6553	Arete Landing	VUFL	3532	908	1	2	
-Dungeons / instances	6553	Arete Landing	VUFL	3552	936	1	2	
-Dungeons / instances	6553	Arete Landing	VUFL	3553	887	1	2	
-Dungeons / instances	6553	Arete Landing	VUFL	3566	862	1	2	
-Dungeons / instances	6553	Arete Landing	VUFL	3568	913	1	2	
-Dungeons / instances	6553	Arete Landing	WSSC	3380	663	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3385	640	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3387	744	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3392	680	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3418	718	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3423	691	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3432	665	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3457	747	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3458	568	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3467	699	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3493	544	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3494	693	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3507	577	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3515	692	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3525	469	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3525	528	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3527	505	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3534	674	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3556	485	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3563	654	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3569	697	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3573	500	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3578	371	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3596	705	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3608	535	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3612	724	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3736	383	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3806	768	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3816	368	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3828	726	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3866	585	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3869	475	5	6	
-Dungeons / instances	6553	Arete Landing	WSSC	3970	668	5	6	
-Dungeons / instances	6553	Arete Landing	WTSO	3536	339	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3553	403	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3559	585	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3566	532	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3579	329	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3582	397	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3590	454	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3616	282	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3617	430	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3621	399	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3622	351	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3650	398	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3662	331	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3676	456	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3697	383	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3697	518	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3716	258	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3731	485	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3733	520	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3738	341	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3765	555	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3767	415	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3783	304	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3835	398	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3839	749	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3854	688	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3857	426	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3880	638	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3885	703	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3911	739	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3913	556	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3931	673	8	13	
-Dungeons / instances	6553	Arete Landing	WTSO	3943	619	8	13	
 Dungeons / instances	6553	Arete Landing	XUDP	3466	629	13	13	
 Dungeons / instances	6553	Arete Landing	YBSH	3426	748	7	7	
-Dungeons / instances	6553	Arete Landing	YODE	3650	715	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3661	688	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3678	714	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3681	665	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3686	698	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3695	576	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3697	612	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3697	674	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3700	742	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3706	712	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3710	662	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3718	577	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3726	728	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3730	684	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3737	635	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3753	692	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3783	581	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3786	666	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3797	615	10	13	
-Dungeons / instances	6553	Arete Landing	YODE	3820	648	10	13	
 Dungeons / instances	7001	Palmiero's Office (dng)	ARVI	228	197	220	220	
 Dungeons / instances	7001	Palmiero's Office (dng)	ARVN	229	202	220	220	
 Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	JUAG	141	87	150	150	
-Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	MLCR	88	78	70	70	
 Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	NREO	100	77	150	150	
 Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	SNAG	105	57	220	220	
 Dungeons / instances	7018	Tax office lobby [dng]	TFOC	223	90	300	300	
@@ -1205,37 +1039,12 @@ Dungeons / instances	8020	The Pyramid of Home	AWWR	98	70	300	300
 Dungeons / instances	8020	The Pyramid of Home	AWWR	207	267	300	300	
 Dungeons / instances	8020	The Pyramid of Home	AWWR	225	266	300	300	
 Dungeons / instances	8020	The Pyramid of Home	AWWR	279	92	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	61	70	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	216	246	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	222	89	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	223	225	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	287	82	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	297	228	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	298	201	300	300	
-Dungeons / instances	8020	The Pyramid of Home	BFBU	317	92	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CTSN	49	97	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CTSN	228	115	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CTSN	283	140	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CTSN	297	82	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CTSN	300	51	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CTSN	307	217	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUEL	209	225	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUEL	287	201	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUEL	336	51	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	96	86	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	125	64	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	192	243	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	211	83	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	240	243	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	283	117	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	291	135	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	304	60	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	306	227	300	300	
-Dungeons / instances	8020	The Pyramid of Home	CUSC	346	124	300	300	
-Dungeons / instances	8020	The Pyramid of Home	SAHO	63	47	300	300	
-Dungeons / instances	8020	The Pyramid of Home	SAHO	309	190	300	300	
-Dungeons / instances	8020	The Pyramid of Home	SAHO	313	213	300	300	
-Dungeons / instances	8020	The Pyramid of Home	SAHO	315	225	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	49	97	300	300	maybe Cultist Shaman or Cultist Silencer: fits guides or a video of this area (not confirmed)
+Dungeons / instances	8020	The Pyramid of Home	CTSN	228	115	300	300	maybe Cultist Shaman or Cultist Silencer: fits guides or a video of this area (not confirmed)
+Dungeons / instances	8020	The Pyramid of Home	CTSN	283	140	300	300	maybe Cultist Shaman or Cultist Silencer: fits guides or a video of this area (not confirmed)
+Dungeons / instances	8020	The Pyramid of Home	CTSN	297	82	300	300	maybe Cultist Shaman or Cultist Silencer: fits guides or a video of this area (not confirmed)
+Dungeons / instances	8020	The Pyramid of Home	CTSN	300	51	300	300	maybe Cultist Shaman or Cultist Silencer: fits guides or a video of this area (not confirmed)
+Dungeons / instances	8020	The Pyramid of Home	CTSN	307	217	300	300	maybe Cultist Shaman or Cultist Silencer: fits guides or a video of this area (not confirmed)
 Dungeons / instances	8020	The Pyramid of Home	TAGN	216	332	300	300	
 Dungeons / instances	8020	The Pyramid of Home	THCY	273	352	300	300	
 Dungeons / instances	8046	Foundry of Nightmares	TENM	101	163	300	300	
@@ -1406,34 +1215,9 @@ Rubi-Ka	551	Wailing Wastes	BRMS	540	1459	54	60	dyna-camp boss: Scorpiods, boss l
 Rubi-Ka	551	Wailing Wastes	BSMV	1379	1380	48	54	dyna-camp boss: Hounds, boss level 50 (AO-Universe guide)
 Rubi-Ka	551	Wailing Wastes	BSMV	1421	1138	48	54	dyna-camp boss: Hounds, boss level 50 (AO-Universe guide)
 Rubi-Ka	551	Wailing Wastes	BSMV	1581	1139	48	54	dyna-camp boss: Hounds, boss level 50 (AO-Universe guide)
-Rubi-Ka	551	Wailing Wastes	HA02	511	2103	37	40	
-Rubi-Ka	551	Wailing Wastes	HA02	527	2155	37	40	
-Rubi-Ka	551	Wailing Wastes	HA02	539	2129	37	40	
-Rubi-Ka	551	Wailing Wastes	HA02	560	2179	37	40	
-Rubi-Ka	551	Wailing Wastes	HA02	583	2155	37	40	
-Rubi-Ka	551	Wailing Wastes	HA02	603	2188	37	40	
 Rubi-Ka	551	Wailing Wastes	HA03	566	2104	48	52	
 Rubi-Ka	551	Wailing Wastes	HA03	605	2122	48	52	
 Rubi-Ka	551	Wailing Wastes	HA03	625	2154	48	52	
-Rubi-Ka	551	Wailing Wastes	HO02	729	2106	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	738	2073	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	755	2167	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	769	2063	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	781	2134	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	782	2083	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	792	2014	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	814	2115	23	26	
-Rubi-Ka	551	Wailing Wastes	HO02	837	2086	23	26	
-Rubi-Ka	551	Wailing Wastes	PX01	427	1988	28	32	
-Rubi-Ka	551	Wailing Wastes	PX01	440	1954	28	32	
-Rubi-Ka	551	Wailing Wastes	PX01	458	1984	28	32	
-Rubi-Ka	551	Wailing Wastes	PX01	466	2020	28	32	
-Rubi-Ka	551	Wailing Wastes	PX01	473	1968	28	32	
-Rubi-Ka	551	Wailing Wastes	PX01	475	2048	28	32	
-Rubi-Ka	551	Wailing Wastes	PX01	490	1978	28	32	
-Rubi-Ka	551	Wailing Wastes	PX02	445	2003	40	46	
-Rubi-Ka	551	Wailing Wastes	PX02	452	2049	40	46	
-Rubi-Ka	551	Wailing Wastes	PX02	491	2029	40	46	
 Rubi-Ka	551	Wailing Wastes	SP06	762	1834	32	36	
 Rubi-Ka	551	Wailing Wastes	SP06	789	1827	32	36	
 Rubi-Ka	551	Wailing Wastes	SP06	801	1896	32	36	
@@ -1467,10 +1251,6 @@ Rubi-Ka	565	Newland Desert	TTTK	2230	1583	150	150
 Rubi-Ka	565	Newland Desert	TTTK	2230	1583	175	175	
 Rubi-Ka	565	Newland Desert	TTTK	2230	1583	200	200	
 Rubi-Ka	565	Newland Desert	TTTK	2230	1583	220	220	
-Rubi-Ka	567	Newland	RH04	1438	971	25	30	
-Rubi-Ka	567	Newland	RH04	1441	966	25	30	
-Rubi-Ka	567	Newland	RH04	1443	975	25	30	
-Rubi-Ka	567	Newland	RH04	1446	972	25	30	
 Rubi-Ka	570	The Perpetual Wastelands	ALPO	262	1723	200	220	
 Rubi-Ka	570	The Perpetual Wastelands	ALPO	266	1625	200	220	
 Rubi-Ka	570	The Perpetual Wastelands	ALPO	286	1674	200	220	
@@ -1523,9 +1303,6 @@ Rubi-Ka	590	Central Artery Valley	BTMN	1340	858	162	168	dyna-camp boss: Enigmas,
 Rubi-Ka	590	Central Artery Valley	BTMN	1702	2498	120	126	dyna-camp boss: Enigmas, boss level 120 (AO-Universe guide)
 Rubi-Ka	590	Central Artery Valley	BTMN	2381	2339	156	162	dyna-camp boss: Enigmas, boss level 155 (AO-Universe guide)
 Rubi-Ka	590	Central Artery Valley	BTMN	2622	2818	156	162	dyna-camp boss: Enigmas, boss level 160 (AO-Universe guide)
-Rubi-Ka	595	Deep Artery Valley	EI06	1224	1958	165	169	
-Rubi-Ka	595	Deep Artery Valley	EI06	1228	1946	165	169	
-Rubi-Ka	595	Deep Artery Valley	EI06	1228	1970	165	169	
 Rubi-Ka	600	Varmint Woods	BMMB	1700	819	126	132	dyna-camp boss: Bileswarms, boss level 130 (AO-Universe guide)
 Rubi-Ka	600	Varmint Woods	BMMN	3342	2858	36	42	dyna-camp boss: Leets, boss level 40 (AO-Universe guide)
 Rubi-Ka	600	Varmint Woods	BOMS	1021	299	54	60	dyna-camp boss: Rhinomen, boss level 60 (AO-Universe guide)
@@ -1629,46 +1406,6 @@ Rubi-Ka	625	Milky Way	ARPL	3404	900	76	79
 Rubi-Ka	625	Milky Way	ARPL	3407	847	76	79	
 Rubi-Ka	625	Milky Way	ARPL	3423	793	76	79	
 Rubi-Ka	625	Milky Way	CURA	4308	2073	200	200	
-Rubi-Ka	625	Milky Way	DTBE	4350	2051	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4369	2023	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4370	2044	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4372	2032	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4372	2045	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4373	2022	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4376	2010	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4379	2008	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4382	2041	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4383	2031	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4384	1993	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4387	2005	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4389	2040	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4390	2027	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4391	1992	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4396	1982	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4398	2042	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4403	1969	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4408	1984	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4413	1958	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4415	1979	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4417	1935	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4429	1974	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4431	2042	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4432	1961	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4437	1964	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4439	2047	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4441	1995	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4444	2024	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4445	2040	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4447	2006	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4447	2027	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4447	2031	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4448	1979	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4451	2045	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4454	1991	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4454	2010	210	240	
-Rubi-Ka	625	Milky Way	DTBE	4455	2023	210	240	
-Rubi-Ka	625	Milky Way	MACA	2384	1036	163	175	
-Rubi-Ka	625	Milky Way	MACA	2779	500	163	175	
 Rubi-Ka	625	Milky Way	PNCH	1583	2554	1	200	
 Rubi-Ka	625	Milky Way	PNCH	1593	2580	1	200	
 Rubi-Ka	625	Milky Way	PNCH	1606	2604	1	200	
@@ -1680,7 +1417,6 @@ Rubi-Ka	625	Milky Way	PNCH	1682	2653	1	200
 Rubi-Ka	625	Milky Way	PNCH	1692	2552	1	200	
 Rubi-Ka	625	Milky Way	PNCH	1693	2629	1	200	
 Rubi-Ka	625	Milky Way	PNCH	1701	2589	1	200	
-Rubi-Ka	630	Pleasant Meadows	FECO	2611	2276	110	129	
 Rubi-Ka	630	Pleasant Meadows	LAGU	2322	660	135	135	
 Rubi-Ka	630	Pleasant Meadows	LAGU	2356	569	135	135	
 Rubi-Ka	630	Pleasant Meadows	LAGU	3074	553	135	135	
@@ -1854,14 +1590,8 @@ Rubi-Ka	670	Clondyke	SS01	956	4216	24	31
 Rubi-Ka	670	Clondyke	SS01	983	4241	24	31	
 Rubi-Ka	670	Clondyke	SS01	985	4219	24	31	
 Rubi-Ka	670	Clondyke	SS01	987	4198	24	31	
-Rubi-Ka	670	Clondyke	SS03	887	4173	38	43	
-Rubi-Ka	670	Clondyke	SS03	907	4159	38	43	
-Rubi-Ka	670	Clondyke	SS03	931	4183	38	43	
-Rubi-Ka	670	Clondyke	SS03	939	4218	38	43	
 Rubi-Ka	685	Galway County	RUMA	2454	1318	150	150	
 Rubi-Ka	695	Lush Fields	LOJN	2821	2808	180	200	
-Rubi-Ka	695	Lush Fields	OBCE	1576	507	180	200	
-Rubi-Ka	695	Lush Fields	OPMU	1528	507	180	200	
 Rubi-Ka	696	Mutant Domain	OIGA	314	1330	40	40	
 Rubi-Ka	696	Mutant Domain	OIGA	322	1352	40	40	
 Rubi-Ka	696	Mutant Domain	OIGA	330	1315	40	40	
@@ -1884,13 +1614,6 @@ Rubi-Ka	716	Omni Forest	BSMS	854	3259	14	16	dyna-camp boss: Tentacle Mutants, bo
 Rubi-Ka	716	Omni Forest	BSMV	656	1348	16	17	dyna-camp boss: Nighthowler, boss level 15 (AO-Universe guide)
 Rubi-Ka	716	Omni Forest	BTMS	297	623	14	15	dyna-camp boss: Pareets, boss level 15 (AO-Universe guide)
 Rubi-Ka	716	Omni Forest	BTMS	656	2543	5	7	dyna-camp boss: Reets, boss level 5 (AO-Universe guide)
-Rubi-Ka	716	Omni Forest	BZME	505	2458	13	25	
-Rubi-Ka	716	Omni Forest	BZME	520	2455	13	25	
-Rubi-Ka	716	Omni Forest	BZME	526	2477	13	25	
-Rubi-Ka	716	Omni Forest	BZME	590	1057	13	25	
-Rubi-Ka	716	Omni Forest	BZME	780	2964	13	25	
-Rubi-Ka	716	Omni Forest	BZME	816	2961	13	25	
-Rubi-Ka	716	Omni Forest	BZME	849	2983	13	25	
 Rubi-Ka	717	Greater Omni Forest	AUON	1229	2760	200	200	
 Rubi-Ka	750	The Reck	RR07	1511	1886	16	18	
 Rubi-Ka	750	The Reck	RR07	1513	1905	16	18	
@@ -1904,7 +1627,6 @@ Rubi-Ka	750	The Reck	RR08	1518	1897	21	23
 Rubi-Ka	750	The Reck	RR10	1510	1901	43	47	
 Rubi-Ka	791	Holes in the Wall	NNVR	908	1461	200	200	
 Rubi-Ka	795	The Longest Road	H049	1743	1230	54	54	
-Rubi-Ka	795	The Longest Road	H124	1913	1196	54	54	
 Rubi-Ka	795	The Longest Road	NF03	1547	1502	81	85	
 Rubi-Ka	795	The Longest Road	NF03	1560	1368	81	85	
 Rubi-Ka	795	The Longest Road	NF04	1130	1527	86	90	
@@ -1919,43 +1641,36 @@ Rubi-Ka	800	Borealis	SSAW	684	530	220	220
 Rubi-Ka	800	Borealis	WIBN	637	427	100	100	
 Shadowlands	4001	Jobe Research	E_NA	878	823	100	100	
 Shadowlands	4001	Jobe Research	_NAS	877	819	100	100	
-Shadowlands	4005	Burning Marshes	AHVE	1318	2485	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1338	2470	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1347	2490	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1375	2438	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1380	2469	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1400	2322	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1405	2436	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1415	2246	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1422	2379	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1446	2237	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1447	2336	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1456	2410	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1470	2238	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1475	2313	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1476	2208	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1477	2271	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1484	2189	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1487	2335	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1493	2247	195	205	
-Shadowlands	4005	Burning Marshes	AHVE	1530	2247	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1433	2188	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1440	2189	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1445	2131	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1446	2128	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1469	2143	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1473	2129	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1474	2136	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1474	2148	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1479	2138	195	205	
-Shadowlands	4005	Burning Marshes	BZSI	1480	2143	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1312	578	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1316	596	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1333	589	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1353	636	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1373	566	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1381	628	195	205	
-Shadowlands	4005	Burning Marshes	FECH	1403	582	195	205	
+Shadowlands	4005	Burning Marshes	AHVE	1318	2485	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1338	2470	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1347	2490	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1375	2438	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1380	2469	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1400	2322	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1405	2436	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1415	2246	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1422	2379	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1446	2237	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1447	2336	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1456	2410	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1470	2238	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1475	2313	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1476	2208	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1477	2271	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1484	2189	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1487	2335	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1493	2247	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	AHVE	1530	2247	195	205	maybe Ashen Viper: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1433	2188	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1440	2189	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1445	2131	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1446	2128	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1469	2143	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1473	2129	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1474	2136	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1474	2148	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1479	2138	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
+Shadowlands	4005	Burning Marshes	BZSI	1480	2143	195	205	maybe Blazing Spirit: fits guides or a video of this area (not confirmed)
 Shadowlands	4005	Burning Marshes	FEMT	1513	2009	230	240	
 Shadowlands	4005	Burning Marshes	FEMT	1519	2033	230	240	
 Shadowlands	4005	Burning Marshes	FEMT	1520	1945	230	240	
@@ -1989,7 +1704,6 @@ Shadowlands	4005	Burning Marshes	FEMT	1671	2009	230	240
 Shadowlands	4005	Burning Marshes	FEMT	1675	2068	230	240	
 Shadowlands	4005	Burning Marshes	FEMT	1676	2021	230	240	
 Shadowlands	4005	Burning Marshes	OAOL	1254	1586	200	200	
-Shadowlands	4005	Burning Marshes	OAOP	1241	1580	200	200	
 Shadowlands	4005	Burning Marshes	ODOS	1264	1576	200	200	
 Shadowlands	4005	Burning Marshes	WCSA	1542	1974	195	205	
 Shadowlands	4005	Burning Marshes	WCSA	1547	1912	195	205	
@@ -2104,8 +1818,6 @@ Shadowlands	4312	Nascense Swamp	XAIY	1847	925	32	35
 Shadowlands	4312	Nascense Swamp	XAIY	1848	1016	32	35	
 Shadowlands	4313	Nascense Training Ground	E_RE	279	459	50	50	
 Shadowlands	4313	Nascense Training Ground	E_RE	418	357	50	50	
-Shadowlands	4313	Nascense Training Ground	KMEG	342	427	200	200	
-Shadowlands	4313	Nascense Training Ground	KMEG	349	433	200	200	
 Shadowlands	4313	Nascense Training Ground	_RES	296	474	50	50	
 Shadowlands	4313	Nascense Training Ground	_RES	433	349	50	50	
 Shadowlands	4320	Penumbra Forest	ECPG	983	199	163	163	
@@ -2137,15 +1849,6 @@ Shadowlands	4320	Penumbra Forest	IXXQ	998	319	163	163
 Shadowlands	4320	Penumbra Forest	IXXQ	1013	167	163	163	
 Shadowlands	4320	Penumbra Forest	JHBL	811	1070	200	200	
 Shadowlands	4320	Penumbra Forest	LGCI	1033	130	180	180	
-Shadowlands	4320	Penumbra Forest	MHCL	936	201	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	942	197	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	942	209	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	945	215	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	992	309	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	1005	302	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	1029	128	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	1032	156	163	163	
-Shadowlands	4320	Penumbra Forest	MHCL	1035	135	163	163	
 Shadowlands	4320	Penumbra Forest	ODOP	990	162	170	170	
 Shadowlands	4320	Penumbra Forest	ODOP	1836	2597	170	170	
 Shadowlands	4320	Penumbra Forest	OUWG	1036	186	160	160	
@@ -2338,162 +2041,162 @@ Shadowlands	4337	Albtraum	VAHO	512	583	260	260
 Shadowlands	4337	Albtraum	VAHO	514	569	260	260	
 Shadowlands	4354	Uncle Bazzits Workshop (Dng)	IMMI	181	146	50	50	
 Shadowlands	4354	Uncle Bazzits Workshop (Dng)	UBBZ	183	146	50	50	
-Shadowlands	4365	Sector 13	KRME	70	80	300	300	
-Shadowlands	4365	Sector 13	KRME	75	76	300	300	
-Shadowlands	4365	Sector 13	KRME	81	73	300	300	
-Shadowlands	4365	Sector 13	KRME	83	74	300	300	
-Shadowlands	4365	Sector 13	KRME	83	77	300	300	
-Shadowlands	4365	Sector 13	KRME	85	86	300	300	
-Shadowlands	4365	Sector 13	KRME	85	91	300	300	
-Shadowlands	4365	Sector 13	KRME	87	68	300	300	
-Shadowlands	4365	Sector 13	KRME	87	87	300	300	
-Shadowlands	4365	Sector 13	KRME	87	91	300	300	
-Shadowlands	4365	Sector 13	KRME	89	70	300	300	
-Shadowlands	4365	Sector 13	KRME	89	79	300	300	
-Shadowlands	4365	Sector 13	KRME	89	93	300	300	
-Shadowlands	4365	Sector 13	KRME	91	59	300	300	
-Shadowlands	4365	Sector 13	KRME	91	73	300	300	
-Shadowlands	4365	Sector 13	KRME	91	79	300	300	
-Shadowlands	4365	Sector 13	KRME	92	83	300	300	
-Shadowlands	4365	Sector 13	KRME	93	74	300	300	
-Shadowlands	4365	Sector 13	KRME	95	65	300	300	
-Shadowlands	4365	Sector 13	KRME	95	79	300	300	
-Shadowlands	4365	Sector 13	KRME	99	60	300	300	
-Shadowlands	4365	Sector 13	KRME	101	62	300	300	
-Shadowlands	4365	Sector 13	KRME	101	66	300	300	
-Shadowlands	4365	Sector 13	KRME	101	71	300	300	
-Shadowlands	4365	Sector 13	KRME	102	51	300	300	
-Shadowlands	4365	Sector 13	KRME	102	56	300	300	
-Shadowlands	4365	Sector 13	KRME	102	67	300	300	
-Shadowlands	4365	Sector 13	KRME	104	61	300	300	
-Shadowlands	4365	Sector 13	KRME	107	55	300	300	
-Shadowlands	4365	Sector 13	KRME	107	64	300	300	
-Shadowlands	4365	Sector 13	KRME	108	61	300	300	
-Shadowlands	4365	Sector 13	KRME	109	65	300	300	
-Shadowlands	4367	Sector 35	KRME	465	88	300	300	
-Shadowlands	4367	Sector 35	KRME	469	79	300	300	
-Shadowlands	4367	Sector 35	KRME	469	84	300	300	
-Shadowlands	4367	Sector 35	KRME	470	84	300	300	
-Shadowlands	4367	Sector 35	KRME	471	79	300	300	
-Shadowlands	4367	Sector 35	KRME	473	79	300	300	
-Shadowlands	4367	Sector 35	KRME	473	88	300	300	
-Shadowlands	4367	Sector 35	KRME	474	76	300	300	
-Shadowlands	4367	Sector 35	KRME	474	92	300	300	
-Shadowlands	4367	Sector 35	KRME	476	77	300	300	
-Shadowlands	4367	Sector 35	KRME	476	88	300	300	
-Shadowlands	4367	Sector 35	KRME	477	82	300	300	
-Shadowlands	4367	Sector 35	KRME	478	76	300	300	
-Shadowlands	4367	Sector 35	KRME	481	84	300	300	
-Shadowlands	4367	Sector 35	KRME	481	87	300	300	
-Shadowlands	4367	Sector 35	KRME	483	77	300	300	
-Shadowlands	4367	Sector 35	KRME	483	90	300	300	
-Shadowlands	4367	Sector 35	KRME	484	72	300	300	
-Shadowlands	4367	Sector 35	KRME	487	86	300	300	
-Shadowlands	4367	Sector 35	KRME	488	90	300	300	
-Shadowlands	4370	Sector 42	KRME	94	394	300	300	
-Shadowlands	4370	Sector 42	KRME	126	489	300	300	
-Shadowlands	4370	Sector 42	KRME	132	496	300	300	
-Shadowlands	4370	Sector 42	KRME	137	491	300	300	
-Shadowlands	4370	Sector 42	KRME	139	497	300	300	
-Shadowlands	4370	Sector 42	KRME	140	503	300	300	
-Shadowlands	4370	Sector 42	KRME	140	506	300	300	
-Shadowlands	4370	Sector 42	KRME	141	496	300	300	
-Shadowlands	4370	Sector 42	KRME	144	344	300	300	
-Shadowlands	4370	Sector 42	KRME	151	512	300	300	
-Shadowlands	4370	Sector 42	KRME	153	516	300	300	
-Shadowlands	4370	Sector 42	KRME	155	508	300	300	
-Shadowlands	4370	Sector 42	KRME	157	516	300	300	
-Shadowlands	4370	Sector 42	KRME	159	517	300	300	
-Shadowlands	4370	Sector 42	KRME	162	520	300	300	
-Shadowlands	4370	Sector 42	KRME	162	533	300	300	
-Shadowlands	4370	Sector 42	KRME	163	512	300	300	
-Shadowlands	4370	Sector 42	KRME	163	525	300	300	
-Shadowlands	4370	Sector 42	KRME	163	530	300	300	
-Shadowlands	4370	Sector 42	KRME	165	322	300	300	
-Shadowlands	4370	Sector 42	KRME	165	519	300	300	
-Shadowlands	4370	Sector 42	KRME	166	540	300	300	
-Shadowlands	4370	Sector 42	KRME	168	526	300	300	
-Shadowlands	4370	Sector 42	KRME	170	530	300	300	
-Shadowlands	4370	Sector 42	KRME	170	536	300	300	
-Shadowlands	4370	Sector 42	KRME	170	541	300	300	
-Shadowlands	4370	Sector 42	KRME	226	335	300	300	
-Shadowlands	4370	Sector 42	KRME	250	378	300	300	
-Shadowlands	4370	Sector 42	KRME	315	436	300	300	
-Shadowlands	4370	Sector 42	KRME	329	402	300	300	
-Shadowlands	4370	Sector 42	KRME	338	225	300	300	
-Shadowlands	4370	Sector 42	KRME	367	415	300	300	
-Shadowlands	4370	Sector 42	KRME	377	112	300	300	
-Shadowlands	4370	Sector 42	KRME	385	159	300	300	
-Shadowlands	4370	Sector 42	KRME	386	107	300	300	
-Shadowlands	4370	Sector 42	KRME	391	358	300	300	
-Shadowlands	4370	Sector 42	KRME	392	286	300	300	
-Shadowlands	4370	Sector 42	KRME	400	163	300	300	
-Shadowlands	4370	Sector 42	KRME	405	452	300	300	
-Shadowlands	4370	Sector 42	KRME	408	672	300	300	
-Shadowlands	4370	Sector 42	KRME	412	667	300	300	
-Shadowlands	4370	Sector 42	KRME	416	688	300	300	
-Shadowlands	4370	Sector 42	KRME	417	393	300	300	
-Shadowlands	4370	Sector 42	KRME	417	675	300	300	
-Shadowlands	4370	Sector 42	KRME	418	671	300	300	
-Shadowlands	4370	Sector 42	KRME	419	681	300	300	
-Shadowlands	4370	Sector 42	KRME	419	684	300	300	
-Shadowlands	4370	Sector 42	KRME	423	672	300	300	
-Shadowlands	4370	Sector 42	KRME	427	677	300	300	
-Shadowlands	4370	Sector 42	KRME	428	435	300	300	
-Shadowlands	4370	Sector 42	KRME	431	672	300	300	
-Shadowlands	4370	Sector 42	KRME	437	680	300	300	
-Shadowlands	4370	Sector 42	KRME	439	670	300	300	
-Shadowlands	4370	Sector 42	KRME	439	682	300	300	
-Shadowlands	4370	Sector 42	KRME	440	676	300	300	
-Shadowlands	4370	Sector 42	KRME	442	672	300	300	
-Shadowlands	4370	Sector 42	KRME	446	672	300	300	
-Shadowlands	4370	Sector 42	KRME	446	677	300	300	
-Shadowlands	4370	Sector 42	KRME	448	675	300	300	
-Shadowlands	4370	Sector 42	KRME	449	408	300	300	
-Shadowlands	4370	Sector 42	KRME	450	670	300	300	
-Shadowlands	4370	Sector 42	KRME	452	671	300	300	
-Shadowlands	4370	Sector 42	KRME	453	679	300	300	
-Shadowlands	4370	Sector 42	KRME	456	672	300	300	
-Shadowlands	4370	Sector 42	KRME	464	672	300	300	
-Shadowlands	4370	Sector 42	KRME	470	672	300	300	
-Shadowlands	4370	Sector 42	KRME	470	677	300	300	
-Shadowlands	4370	Sector 42	KRME	473	670	300	300	
-Shadowlands	4370	Sector 42	KRME	475	677	300	300	
-Shadowlands	4370	Sector 42	KRME	476	676	300	300	
-Shadowlands	4370	Sector 42	KRME	477	670	300	300	
-Shadowlands	4370	Sector 42	KRME	480	667	300	300	
-Shadowlands	4370	Sector 42	KRME	481	675	300	300	
-Shadowlands	4370	Sector 42	KRME	613	427	300	300	
-Shadowlands	4370	Sector 42	KRME	616	436	300	300	
-Shadowlands	4370	Sector 42	KRME	617	282	300	300	
-Shadowlands	4370	Sector 42	KRME	624	427	300	300	
-Shadowlands	4370	Sector 42	KRME	626	421	300	300	
-Shadowlands	4370	Sector 42	KRME	628	439	300	300	
-Shadowlands	4370	Sector 42	KRME	633	440	300	300	
-Shadowlands	4370	Sector 42	KRME	634	418	300	300	
-Shadowlands	4370	Sector 42	KRME	638	431	300	300	
-Shadowlands	4370	Sector 42	KRME	640	421	300	300	
-Shadowlands	4370	Sector 42	KRME	642	427	300	300	
-Shadowlands	4370	Sector 42	KRME	643	418	300	300	
-Shadowlands	4370	Sector 42	KRME	645	425	300	300	
-Shadowlands	4370	Sector 42	KRME	646	439	300	300	
-Shadowlands	4370	Sector 42	KRME	650	411	300	300	
-Shadowlands	4370	Sector 42	KRME	652	443	300	300	
-Shadowlands	4370	Sector 42	KRME	656	340	300	300	
-Shadowlands	4370	Sector 42	KRME	657	398	300	300	
-Shadowlands	4370	Sector 42	KRME	659	384	300	300	
-Shadowlands	4370	Sector 42	KRME	659	427	300	300	
-Shadowlands	4370	Sector 42	KRME	660	400	300	300	
-Shadowlands	4370	Sector 42	KRME	660	415	300	300	
-Shadowlands	4370	Sector 42	KRME	660	440	300	300	
-Shadowlands	4370	Sector 42	KRME	662	435	300	300	
-Shadowlands	4370	Sector 42	KRME	663	411	300	300	
-Shadowlands	4370	Sector 42	KRME	663	422	300	300	
-Shadowlands	4370	Sector 42	KRME	663	430	300	300	
-Shadowlands	4370	Sector 42	KRME	664	384	300	300	
-Shadowlands	4370	Sector 42	KRME	667	387	300	300	
-Shadowlands	4370	Sector 42	KRME	670	279	300	300	
-Shadowlands	4370	Sector 42	KRME	673	441	300	300	
+Shadowlands	4365	Sector 13	KRME	70	80	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	75	76	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	81	73	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	83	74	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	83	77	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	85	86	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	85	91	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	87	68	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	87	87	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	87	91	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	89	70	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	89	79	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	89	93	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	91	59	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	91	73	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	91	79	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	92	83	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	93	74	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	95	65	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	95	79	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	99	60	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	101	62	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	101	66	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	101	71	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	102	51	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	102	56	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	102	67	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	104	61	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	107	55	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	107	64	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	108	61	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4365	Sector 13	KRME	109	65	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	465	88	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	469	79	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	469	84	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	470	84	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	471	79	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	473	79	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	473	88	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	474	76	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	474	92	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	476	77	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	476	88	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	477	82	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	478	76	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	481	84	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	481	87	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	483	77	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	483	90	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	484	72	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	487	86	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4367	Sector 35	KRME	488	90	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	94	394	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	126	489	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	132	496	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	137	491	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	139	497	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	140	503	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	140	506	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	141	496	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	144	344	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	151	512	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	153	516	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	155	508	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	157	516	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	159	517	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	162	520	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	162	533	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	163	512	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	163	525	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	163	530	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	165	322	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	165	519	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	166	540	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	168	526	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	170	530	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	170	536	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	170	541	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	226	335	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	250	378	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	315	436	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	329	402	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	338	225	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	367	415	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	377	112	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	385	159	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	386	107	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	391	358	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	392	286	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	400	163	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	405	452	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	408	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	412	667	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	416	688	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	417	393	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	417	675	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	418	671	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	419	681	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	419	684	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	423	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	427	677	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	428	435	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	431	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	437	680	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	439	670	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	439	682	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	440	676	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	442	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	446	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	446	677	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	448	675	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	449	408	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	450	670	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	452	671	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	453	679	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	456	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	464	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	470	672	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	470	677	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	473	670	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	475	677	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	476	676	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	477	670	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	480	667	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	481	675	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	613	427	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	616	436	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	617	282	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	624	427	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	626	421	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	628	439	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	633	440	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	634	418	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	638	431	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	640	421	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	642	427	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	643	418	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	645	425	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	646	439	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	650	411	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	652	443	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	656	340	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	657	398	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	659	384	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	659	427	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	660	400	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	660	415	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	660	440	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	662	435	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	663	411	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	663	422	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	663	430	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	664	384	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	667	387	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	670	279	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
+Shadowlands	4370	Sector 42	KRME	673	441	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
 Shadowlands	4374	Sector 10	AEMD	98	429	130	170	
 Shadowlands	4374	Sector 10	AEMD	175	321	130	170	
 Shadowlands	4374	Sector 10	AEMD	207	627	130	170	
@@ -2531,7 +2234,7 @@ Shadowlands	4374	Sector 10	IUAI	534	350	130	170
 Shadowlands	4374	Sector 10	IUAI	541	377	130	170	
 Shadowlands	4374	Sector 10	IUAI	557	412	130	170	
 Shadowlands	4374	Sector 10	IUAI	707	464	130	170	
-Shadowlands	4374	Sector 10	KRME	168	526	300	300	
+Shadowlands	4374	Sector 10	KRME	168	526	300	300	maybe Kyr'Ozch Mine: fits guides or a video of this area (not confirmed)
 Shadowlands	4374	Sector 10	TPFY	152	514	130	170	
 Shadowlands	4374	Sector 10	TPFY	188	329	130	170	
 Shadowlands	4374	Sector 10	TPFY	328	464	130	170	
@@ -2554,40 +2257,6 @@ Shadowlands	4540	South of Elysium	AXDQ	894	1229	70	74
 Shadowlands	4540	South of Elysium	AXDQ	895	1218	70	73	
 Shadowlands	4540	South of Elysium	BCHS	1966	1324	58	64	maybe Sun-Len (seen near here in another client, not confirmed)
 Shadowlands	4540	South of Elysium	BCHS	2280	1337	58	64	maybe Sun-Len (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1564	936	64	64	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1629	937	61	65	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1794	401	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1795	396	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1807	406	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1809	408	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1819	405	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1820	405	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1840	417	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1842	478	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1844	427	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1844	469	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1852	431	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1855	425	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1856	426	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1856	470	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1874	429	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1875	432	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1876	429	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1878	470	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1879	458	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1880	447	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1896	462	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1897	459	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1900	459	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1900	463	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1901	462	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1909	445	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1911	445	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1920	470	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1922	469	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1932	449	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1934	456	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	CDSI	1936	449	50	55	maybe Cascading Spirit (seen near here in another client, not confirmed)
 Shadowlands	4540	South of Elysium	GDVN	1169	816	95	95	
 Shadowlands	4540	South of Elysium	JHBL	1446	950	115	115	
 Shadowlands	4540	South of Elysium	KGMM	770	1150	70	70	maybe El-Karat (seen near here in another client, not confirmed)
@@ -2710,26 +2379,6 @@ Shadowlands	4540	South of Elysium	NKEN	1164	811	100	100
 Shadowlands	4540	South of Elysium	OAOE	867	1253	60	65	
 Shadowlands	4540	South of Elysium	OMOE	874	1252	60	65	
 Shadowlands	4540	South of Elysium	OPOO	866	1245	60	65	
-Shadowlands	4540	South of Elysium	PGUS	1250	441	51	54	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1251	480	51	53	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1254	447	51	53	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1259	443	51	54	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1319	424	51	53	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1326	420	51	53	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1330	442	51	54	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1336	438	51	54	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1347	473	51	53	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1709	1556	62	65	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1779	1480	62	65	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1931	980	58	64	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	1976	1377	58	64	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2060	1423	58	62	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2066	1417	58	62	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2077	1406	56	62	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2083	1401	58	62	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2240	1215	58	62	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2246	1215	58	62	maybe Craig-Or (seen near here in another client, not confirmed)
-Shadowlands	4540	South of Elysium	PGUS	2292	1216	58	62	maybe Craig-Or (seen near here in another client, not confirmed)
 Shadowlands	4540	South of Elysium	QBSU	2068	1408	66	66	maybe Cama-El (seen near here in another client, not confirmed)
 Shadowlands	4540	South of Elysium	QBSU	2314	1345	66	66	maybe Cama-El (seen near here in another client, not confirmed)
 Shadowlands	4540	South of Elysium	SASY	1573	796	61	66	
@@ -2748,23 +2397,13 @@ Shadowlands	4540	South of Elysium	SASY	1758	638	60	64
 Shadowlands	4540	South of Elysium	SASY	1773	649	61	66	
 Shadowlands	4540	South of Elysium	SASY	1774	673	60	64	
 Shadowlands	4540	South of Elysium	SASY	1788	619	61	66	
-Shadowlands	4540	South of Elysium	SLSI	1564	945	64	64	
 Shadowlands	4540	South of Elysium	VNGW	1056	1100	71	72	
 Shadowlands	4540	South of Elysium	VNGW	1059	1119	71	72	
 Shadowlands	4540	South of Elysium	VNGW	1454	1575	60	65	
 Shadowlands	4540	South of Elysium	VNGW	1562	1400	62	66	
-Shadowlands	4541	West of Elysium	CRON	826	1142	66	69	
-Shadowlands	4541	West of Elysium	CRON	851	1123	66	69	
-Shadowlands	4541	West of Elysium	CRON	898	1198	66	69	
-Shadowlands	4541	West of Elysium	CRON	901	1185	66	69	
-Shadowlands	4541	West of Elysium	CRON	911	1192	66	69	
 Shadowlands	4541	West of Elysium	LABR	758	1791	64	65	
 Shadowlands	4541	West of Elysium	QBSU	826	1118	66	70	
 Shadowlands	4541	West of Elysium	RIEM	415	1758	78	82	
-Shadowlands	4541	West of Elysium	VOHO	239	1210	160	160	
-Shadowlands	4541	West of Elysium	VOHO	287	995	160	160	
-Shadowlands	4541	West of Elysium	VOHO	454	2054	160	160	
-Shadowlands	4541	West of Elysium	VOHO	523	2066	160	160	
 Shadowlands	4542	Central Elysium	CRON	1091	885	64	68	
 Shadowlands	4542	Central Elysium	KGMM	848	879	70	72	
 Shadowlands	4542	Central Elysium	KGMM	933	1057	68	72	
@@ -2808,22 +2447,10 @@ Shadowlands	4543	East of Elysium	ZDGY	584	813	69	75	maybe Son-Len (seen near her
 Shadowlands	4543	East of Elysium	ZDGY	624	576	64	68	maybe Son-Len (seen near here in another client, not confirmed)
 Shadowlands	4544	North of Elysium	BEER	469	704	85	85	
 Shadowlands	4544	North of Elysium	CAOS	1551	695	60	65	
-Shadowlands	4544	North of Elysium	CFOI	1539	710	60	65	
-Shadowlands	4544	North of Elysium	CIOP	1538	706	60	65	
 Shadowlands	4544	North of Elysium	COER	305	1260	85	85	
 Shadowlands	4544	North of Elysium	GDVN	574	304	95	95	
 Shadowlands	4544	North of Elysium	GDVN	597	474	95	95	
 Shadowlands	4544	North of Elysium	JHBL	1100	980	130	130	
-Shadowlands	4544	North of Elysium	KMEG	1477	1296	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1482	1297	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1508	1146	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1514	1147	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1613	1248	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1617	1249	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1642	1150	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1644	1148	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1646	1149	200	200	
-Shadowlands	4544	North of Elysium	KMEG	1647	1151	200	200	
 Shadowlands	4544	North of Elysium	NKEN	575	296	100	100	
 Shadowlands	4544	North of Elysium	NKEN	598	473	100	100	
 Shadowlands	4544	North of Elysium	NOEY	1514	1136	1	200	
@@ -2834,9 +2461,6 @@ Shadowlands	4582	ICC Shuttleport	BJMR	1031	1011	5	5	dyna-camp boss: Gladiatorbot
 Shadowlands	4582	ICC Shuttleport	BLMM	603	792	3	3	dyna-camp boss: Malle, camp QL 3 (Nadybot dyna list)
 Shadowlands	4582	ICC Shuttleport	BSMG	1000	786	2	2	dyna-camp boss: Snake, camp QL 2 (Nadybot dyna list)
 Shadowlands	4582	ICC Shuttleport	BTMO	639	867	4	4	dyna-camp boss: Rollerrat, camp QL 4 (Nadybot dyna list)
-Shadowlands	4604	Arrival Hall	ACCI	190	218	50	200	
-Shadowlands	4604	Arrival Hall	ACCO	194	224	1	30	
-Shadowlands	4604	Arrival Hall	ARTV	207	228	20	200	
 Shadowlands	4604	Arrival Hall	CETE	222	228	100	200	
 Shadowlands	4604	Arrival Hall	CLRE	205	162	50	50	
 Shadowlands	4604	Arrival Hall	CLTC	220	233	100	200	
@@ -2854,7 +2478,6 @@ Shadowlands	4605	Inferno	BGSI	3253	3229	195	205
 Shadowlands	4605	Inferno	BGSI	3259	3241	195	205	
 Shadowlands	4605	Inferno	CNWS	1925	2631	195	205	
 Shadowlands	4605	Inferno	COOI	3158	938	200	200	
-Shadowlands	4605	Inferno	CPOS	3149	944	200	200	
 Shadowlands	4605	Inferno	CROC	3167	943	200	200	
 Shadowlands	4605	Inferno	FIMO	3202	1786	230	240	
 Shadowlands	4605	Inferno	FIMO	3298	1768	230	240	
@@ -2990,14 +2613,6 @@ Shadowlands	4605	Inferno	VYLS	3069	1351	195	205
 Shadowlands	4605	Inferno	VYLS	3078	1379	195	205	
 Shadowlands	4605	Inferno	VYLS	3101	1453	195	205	
 Shadowlands	4605	Inferno	VYXY	2883	2015	195	205	
-Shadowlands	4605	Inferno	WISH	3220	1726	195	205	
-Shadowlands	4605	Inferno	WISH	3234	1693	195	205	
-Shadowlands	4605	Inferno	WISH	3235	1703	195	205	
-Shadowlands	4605	Inferno	WISH	3242	1690	195	205	
-Shadowlands	4605	Inferno	WISH	3245	1700	195	205	
-Shadowlands	4605	Inferno	WISH	3253	1694	195	205	
-Shadowlands	4605	Inferno	WISH	3254	1689	195	205	
-Shadowlands	4605	Inferno	WISH	3283	1617	195	205	
 Shadowlands	4605	Inferno	XBUC	1932	2581	195	205	
 Shadowlands	4605	Inferno	ZJGQ	3021	852	190	192	
 Shadowlands	4605	Inferno	ZJGQ	3065	749	190	192	
@@ -3011,82 +2626,6 @@ Shadowlands	4605	Inferno	ZPTC	3585	2248	230	240
 Shadowlands	4605	Inferno	ZPTC	3591	2141	230	240	
 Shadowlands	4605	Inferno	ZPTC	3600	2213	230	240	
 Shadowlands	4605	Inferno	ZPTC	3615	2154	230	240	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	298	187	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	313	201	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	316	201	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	317	187	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	320	197	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	331	192	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	341	196	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	355	192	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	361	184	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	361	196	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	369	182	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	371	219	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	371	220	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	372	218	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	373	220	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	374	179	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	415	166	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	420	212	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	426	169	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	430	136	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	436	207	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	437	211	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	440	93	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	441	212	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	442	91	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	446	169	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	446	211	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	451	135	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	452	157	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	455	165	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	455	189	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	456	157	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	459	36	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	459	211	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	460	177	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	460	207	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	463	26	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	464	18	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	464	80	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	465	50	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	466	19	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	467	79	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	467	211	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	468	63	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	472	27	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	478	174	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	478	190	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	482	95	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	488	202	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	516	248	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	520	250	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	522	239	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	522	257	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	529	252	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	530	222	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	532	176	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	533	172	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	542	246	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	542	251	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	546	218	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	549	218	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	549	221	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	555	166	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	559	248	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	561	165	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	562	182	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	564	218	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	564	222	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	565	246	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	566	165	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	567	231	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	571	169	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	571	179	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	571	232	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	574	167	70	75	
-Shadowlands	4621	Redeemed Temple (Elysium)	SLSI	574	181	70	75	
 Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	49	191	65	66	
 Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	50	131	65	66	
 Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	68	37	65	66	
@@ -3124,28 +2663,6 @@ Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	242	51	65	66
 Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	246	29	65	66	
 Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	246	48	65	66	
 Shadowlands	4621	Redeemed Temple (Elysium)	VNGW	251	38	65	66	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	31	147	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	31	350	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	33	150	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	52	222	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	55	226	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	58	228	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	60	128	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	65	228	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	72	225	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	74	220	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	75	269	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	75	302	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	78	114	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	104	153	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	108	151	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	259	271	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	260	291	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	263	385	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	264	364	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	301	322	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	302	335	62	64	
-Shadowlands	4622	Unredeemed Temple (ELysium)	PGUS	319	328	62	64	
 Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	15	319	65	65	
 Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	23	320	65	65	
 Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	23	330	65	65	
@@ -3187,82 +2704,6 @@ Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	367	278	65	65
 Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	369	377	65	65	
 Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	369	381	65	65	
 Shadowlands	4622	Unredeemed Temple (ELysium)	QBSU	372	379	65	65	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	324	105	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	324	119	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	327	54	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	327	107	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	327	117	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	331	55	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	332	121	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	333	40	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	334	64	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	334	68	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	336	104	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	337	121	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	339	38	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	343	120	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	349	65	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	349	68	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	352	68	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	356	35	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	356	40	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	365	114	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	366	110	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	368	64	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	369	34	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	376	29	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	376	47	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	378	36	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	382	38	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	410	84	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	416	191	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	420	96	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	420	112	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	426	259	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	430	223	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	431	75	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	431	207	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	432	267	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	433	236	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	434	206	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	434	268	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	435	260	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	438	79	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	438	109	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	439	75	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	439	250	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	442	129	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	443	97	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	443	121	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	446	129	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	447	151	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	452	75	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	452	117	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	456	195	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	457	74	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	458	193	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	461	75	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	462	79	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	468	150	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	472	117	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	478	74	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	483	120	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	524	107	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	525	66	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	526	68	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	527	66	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	527	67	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	529	104	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	537	90	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	537	102	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	543	94	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	557	90	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	567	94	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	578	89	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	581	99	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	582	85	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	585	85	70	75	
-Shadowlands	4622	Unredeemed Temple (ELysium)	SLSI	600	99	70	75	
 Shadowlands	4622	Unredeemed Temple (ELysium)	ZDGY	35	265	70	70	
 Shadowlands	4622	Unredeemed Temple (ELysium)	ZDGY	35	284	70	70	
 Shadowlands	4622	Unredeemed Temple (ELysium)	ZDGY	35	303	70	70	
@@ -3310,47 +2751,6 @@ Shadowlands	4624	Unredeemed Temple (Scheol)	EDKU	130	425	92	102
 Shadowlands	4624	Unredeemed Temple (Scheol)	EDKU	133	445	92	102	
 Shadowlands	4624	Unredeemed Temple (Scheol)	EDKU	133	453	92	102	
 Shadowlands	4624	Unredeemed Temple (Scheol)	FOJR	272	374	120	130	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	15	319	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	23	320	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	23	330	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	41	62	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	41	100	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	52	460	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	61	457	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	96	62	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	96	100	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	101	321	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	103	330	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	105	346	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	106	352	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	110	319	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	131	439	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	256	267	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	256	295	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	256	354	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	256	360	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	256	388	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	269	302	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	277	313	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	277	344	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	279	354	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	286	302	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	301	267	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	302	313	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	302	344	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	303	302	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	306	354	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	321	313	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	321	344	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	323	302	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	328	354	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	329	386	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	364	277	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	365	280	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	367	278	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	369	377	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	369	381	115	125	
-Shadowlands	4624	Unredeemed Temple (Scheol)	USRR	372	379	115	125	
 Shadowlands	4625	Redeemed Temple (Adonis)	HCES	171	38	160	160	
 Shadowlands	4625	Redeemed Temple (Adonis)	KEQN	34	150	147	150	
 Shadowlands	4625	Redeemed Temple (Adonis)	KEQN	34	172	147	150	
@@ -3386,43 +2786,6 @@ Shadowlands	4625	Redeemed Temple (Adonis)	KEQN	239	47	147	150
 Shadowlands	4625	Redeemed Temple (Adonis)	KEQN	240	29	147	150	
 Shadowlands	4625	Redeemed Temple (Adonis)	KEQN	243	42	147	150	
 Shadowlands	4625	Redeemed Temple (Adonis)	KEQN	244	32	147	150	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	49	191	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	50	131	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	68	37	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	71	17	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	74	18	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	75	42	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	75	118	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	75	205	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	103	331	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	104	322	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	105	340	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	113	107	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	113	215	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	113	318	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	116	158	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	116	344	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	117	169	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	123	168	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	124	156	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	148	104	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	148	219	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	168	217	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	169	107	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	175	32	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	180	44	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	183	35	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	185	209	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	186	115	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	199	127	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	199	196	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	203	20	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	215	22	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	242	25	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	242	51	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	246	29	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	246	48	135	140	
-Shadowlands	4625	Redeemed Temple (Adonis)	KKKE	251	38	135	140	
 Shadowlands	4625	Redeemed Temple (Adonis)	NRYN	41	35	130	133	
 Shadowlands	4625	Redeemed Temple (Adonis)	NRYN	42	43	130	133	
 Shadowlands	4625	Redeemed Temple (Adonis)	NRYN	54	313	130	133	
@@ -3482,170 +2845,8 @@ Shadowlands	4626	Unredeemed Temple (Adonis)	CHYC	369	377	144	148
 Shadowlands	4626	Unredeemed Temple (Adonis)	CHYC	369	381	144	148	
 Shadowlands	4626	Unredeemed Temple (Adonis)	CHYC	372	379	144	148	
 Shadowlands	4626	Unredeemed Temple (Adonis)	SNPP	350	328	160	160	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	35	265	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	35	284	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	35	303	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	35	322	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	48	422	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	48	477	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	52	417	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	52	482	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	54	448	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	54	451	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	85	401	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	86	497	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	91	401	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	92	497	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	103	351	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	113	446	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	113	452	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	125	419	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	126	478	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	129	472	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	130	425	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	133	445	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	TFTO	133	453	134	138	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	41	81	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	41	119	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	63	312	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	65	271	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	70	143	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	90	266	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	90	285	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	90	304	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	90	323	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	96	81	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	96	119	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	107	350	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	345	299	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	345	299	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	345	317	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	345	357	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	346	339	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	353	314	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	353	341	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	358	346	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	359	310	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	367	320	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	XQUG	367	336	135	140	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	31	147	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	31	350	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	33	150	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	52	222	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	55	226	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	58	228	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	60	128	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	65	228	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	72	225	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	74	220	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	75	269	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	75	302	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	78	114	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	104	153	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	108	151	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	259	271	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	260	291	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	263	385	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	264	364	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	301	322	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	302	335	130	133	
-Shadowlands	4626	Unredeemed Temple (Adonis)	YUVV	319	328	130	133	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	41	81	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	41	119	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	63	312	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	65	271	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	70	143	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	90	266	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	90	285	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	90	304	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	90	323	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	96	81	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	96	119	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	107	350	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	345	299	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	345	299	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	345	317	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	345	357	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	346	339	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	353	314	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	353	341	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	358	346	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	359	310	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	367	320	163	163	
-Shadowlands	4628	Unredeemed Temple (Penumbra)	INHT	367	336	163	163	
 Shadowlands	4629	Redeemed Temple (Inferno)	DIGA	40	329	200	210	
 Shadowlands	4629	Redeemed Temple (Inferno)	ECGL	87	307	215	215	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	49	191	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	50	131	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	68	37	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	71	17	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	74	18	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	75	42	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	75	118	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	75	205	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	103	331	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	104	322	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	105	340	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	113	107	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	113	215	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	113	318	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	116	158	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	116	344	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	117	169	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	123	168	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	124	156	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	148	104	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	148	219	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	168	217	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	169	107	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	175	32	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	180	44	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	183	35	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	185	209	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	186	115	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	199	127	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	199	196	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	203	20	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	215	22	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	242	25	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	242	51	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	246	29	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	246	48	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	JOXC	251	38	190	190	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	34	150	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	34	172	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	34	329	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	34	334	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	39	320	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	39	340	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	42	317	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	43	343	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	59	156	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	68	43	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	70	60	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	73	63	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	74	35	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	78	330	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	80	327	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	82	329	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	92	21	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	118	156	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	118	166	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	150	106	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	150	217	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	159	106	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	159	217	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	175	44	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	180	32	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	184	39	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	184	158	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	184	165	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	202	144	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	202	179	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	239	47	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	240	29	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	243	42	192	192	
-Shadowlands	4629	Redeemed Temple (Inferno)	OLCL	244	32	192	192	
 Shadowlands	4630	Unredeemed Temple (Inferno)	FLMN	272	374	200	210	
 Shadowlands	4630	Unredeemed Temple (Inferno)	QBSU	52	460	65	65	
 Shadowlands	4630	Unredeemed Temple (Inferno)	QBSU	61	457	65	65	
@@ -3678,13 +2879,8 @@ Shadowlands	4679	Garden of Redeemed Elysium2	OMOE	501	225	65	65
 Shadowlands	4679	Garden of Redeemed Elysium2	OMOI	513	220	65	65	
 Shadowlands	4679	Garden of Redeemed Elysium2	OPOO	507	256	65	65	
 Shadowlands	4681	Garden_of_unredeemed Elysium2	CAOS	646	398	65	65	
-Shadowlands	4681	Garden_of_unredeemed Elysium2	CFOI	646	416	65	65	
-Shadowlands	4681	Garden_of_unredeemed Elysium2	CIOC	639	431	65	65	
-Shadowlands	4681	Garden_of_unredeemed Elysium2	CIOP	643	426	65	65	
 Shadowlands	4681	Garden_of_unredeemed Elysium2	CIOR	646	406	65	65	
 Shadowlands	4682	Garden of Redeemed Scheol	EAOI	493	262	110	110	
-Shadowlands	4682	Garden of Redeemed Scheol	OAOG	513	220	105	105	
-Shadowlands	4682	Garden of Redeemed Scheol	OROU	510	251	105	105	
 Shadowlands	4683	Garden_of_unredeemed Scheol	CAOU	639	431	105	105	
 Shadowlands	4683	Garden_of_unredeemed Scheol	CFOR	646	416	105	105	
 Shadowlands	4683	Garden_of_unredeemed Scheol	CGOM	646	398	105	105	
@@ -3693,21 +2889,10 @@ Shadowlands	4683	Garden_of_unredeemed Scheol	CROA	643	426	105	105
 Shadowlands	4684	Garden of Redeemed Adonis	EMOC	493	262	140	140	
 Shadowlands	4684	Garden of Redeemed Adonis	ESHN	378	426	200	200	
 Shadowlands	4684	Garden of Redeemed Adonis	ODOL	507	256	135	135	
-Shadowlands	4684	Garden of Redeemed Adonis	OMOP	506	221	135	135	
 Shadowlands	4684	Garden of Redeemed Adonis	OOOP	513	220	135	135	
-Shadowlands	4684	Garden of Redeemed Adonis	OROE	501	225	135	135	
-Shadowlands	4684	Garden of Redeemed Adonis	OROP	510	251	135	135	
 Shadowlands	4685	Garden of Redeemed Adonis2	EDOI	493	262	140	140	
 Shadowlands	4685	Garden of Redeemed Adonis2	ODOL	507	256	135	135	
-Shadowlands	4685	Garden of Redeemed Adonis2	OMOP	506	221	135	135	
 Shadowlands	4685	Garden of Redeemed Adonis2	OOOP	513	220	135	135	
-Shadowlands	4685	Garden of Redeemed Adonis2	OROE	501	225	135	135	
-Shadowlands	4685	Garden of Redeemed Adonis2	OROP	510	251	135	135	
-Shadowlands	4687	Garden_of_unredeemed Adonis2	CAOA	643	426	135	135	
-Shadowlands	4687	Garden_of_unredeemed Adonis2	CFOT	646	406	135	135	
-Shadowlands	4687	Garden_of_unredeemed Adonis2	CFOU	639	431	135	135	
-Shadowlands	4687	Garden_of_unredeemed Adonis2	CGOA	646	398	135	135	
-Shadowlands	4687	Garden_of_unredeemed Adonis2	CPOE	646	416	135	135	
 Shadowlands	4688	Garden of Redeemed Penumbra	EAOE	493	262	180	180	
 Shadowlands	4688	Garden of Redeemed Penumbra	EEHN	378	426	200	200	
 Shadowlands	4688	Garden of Redeemed Penumbra	ODOF	506	221	170	170	
@@ -3719,41 +2904,22 @@ Shadowlands	4689	Garden of Redeemed Penumbra2	ODOF	506	221	170	170
 Shadowlands	4689	Garden of Redeemed Penumbra2	ODOP	510	251	170	170	
 Shadowlands	4689	Garden of Redeemed Penumbra2	OMOR	507	256	170	170	
 Shadowlands	4689	Garden of Redeemed Penumbra2	OMOU	501	225	170	170	
-Shadowlands	4690	Garden_of_unredeemed Penumbra	CFOE	646	398	170	170	
-Shadowlands	4690	Garden_of_unredeemed Penumbra	CIOM	646	416	170	170	
-Shadowlands	4690	Garden_of_unredeemed Penumbra	CIOU	643	426	170	170	
-Shadowlands	4690	Garden_of_unredeemed Penumbra	CROM	646	406	170	170	
 Shadowlands	4690	Garden_of_unredeemed Penumbra	SAOI	623	444	180	180	
-Shadowlands	4691	Garden_of_unredeemed Penumbra2	CFOE	646	398	170	170	
-Shadowlands	4691	Garden_of_unredeemed Penumbra2	CIOM	646	416	170	170	
-Shadowlands	4691	Garden_of_unredeemed Penumbra2	CIOU	643	426	170	170	
-Shadowlands	4691	Garden_of_unredeemed Penumbra2	CROM	646	406	170	170	
 Shadowlands	4691	Garden_of_unredeemed Penumbra2	SNOL	623	444	180	180	
 Shadowlands	4692	Garden of Redeemed Inferno	ELOI	493	262	200	200	
 Shadowlands	4692	Garden of Redeemed Inferno	ESHT	378	426	200	200	
-Shadowlands	4692	Garden of Redeemed Inferno	OAOF	506	221	200	200	
 Shadowlands	4692	Garden of Redeemed Inferno	OAOL	507	256	200	200	
-Shadowlands	4692	Garden of Redeemed Inferno	OAOP	513	220	200	200	
-Shadowlands	4692	Garden of Redeemed Inferno	OAOR	501	225	200	200	
 Shadowlands	4692	Garden of Redeemed Inferno	ODOS	510	251	200	200	
 Shadowlands	4693	Garden of Redeemed Inferno2	EAOL	493	262	200	200	
-Shadowlands	4693	Garden of Redeemed Inferno2	OAOF	506	221	200	200	
 Shadowlands	4693	Garden of Redeemed Inferno2	OAOL	507	256	200	200	
-Shadowlands	4693	Garden of Redeemed Inferno2	OAOP	513	220	200	200	
-Shadowlands	4693	Garden of Redeemed Inferno2	OAOR	501	225	200	200	
 Shadowlands	4693	Garden of Redeemed Inferno2	ODOS	510	251	200	200	
-Shadowlands	4694	Garden of Unredeemed Inferno	CEOA	643	426	200	200	
 Shadowlands	4694	Garden of Unredeemed Inferno	COOI	646	406	200	200	
-Shadowlands	4694	Garden of Unredeemed Inferno	CPOS	639	431	200	200	
 Shadowlands	4694	Garden of Unredeemed Inferno	CROC	646	398	200	200	
 Shadowlands	4694	Garden of Unredeemed Inferno	SFOX	623	444	200	200	
 Shadowlands	4694	Garden of Unredeemed Inferno	SUDV	430	341	200	200	
-Shadowlands	4695	Garden_of_unredeemed Inferno2	CEOA	643	426	200	200	
 Shadowlands	4695	Garden_of_unredeemed Inferno2	COOI	646	406	200	200	
-Shadowlands	4695	Garden_of_unredeemed Inferno2	CPOS	639	431	200	200	
 Shadowlands	4695	Garden_of_unredeemed Inferno2	CROC	646	398	200	200	
 Shadowlands	4695	Garden_of_unredeemed Inferno2	SXOU	623	444	200	200	
-Shadowlands	4696	Garden of Redeemed Pandemonium	IEPP	327	391	220	220	
 Shadowlands	4696	Garden of Redeemed Pandemonium	KAQM	560	547	240	240	
 Shadowlands	4696	Garden of Redeemed Pandemonium	KAQM	568	546	240	240	
 Shadowlands	4696	Garden of Redeemed Pandemonium	OMOF	513	220	235	235	
@@ -3766,26 +2932,18 @@ Shadowlands	4696	Garden of Redeemed Pandemonium	SCKY	303	185	240	240
 Shadowlands	4696	Garden of Redeemed Pandemonium	SCKY	305	191	240	240	
 Shadowlands	4697	Garden of unredeemed Pandemonium	EKIP	377	313	225	230	
 Shadowlands	4698	Garden of Redeemed Scheol2	EAOF	493	262	110	110	
-Shadowlands	4698	Garden of Redeemed Scheol2	OAOG	513	220	105	105	
-Shadowlands	4698	Garden of Redeemed Scheol2	OROU	510	251	105	105	
 Shadowlands	4699	Garden_of_unredeemed Scheol2	CAOU	639	431	105	105	
 Shadowlands	4699	Garden_of_unredeemed Scheol2	CFOR	646	416	105	105	
 Shadowlands	4699	Garden_of_unredeemed Scheol2	CGOM	646	398	105	105	
 Shadowlands	4699	Garden_of_unredeemed Scheol2	CGOP	646	406	105	105	
 Shadowlands	4699	Garden_of_unredeemed Scheol2	CROA	643	426	105	105	
 Shadowlands	4872	Adonis City	AXIS	1524	463	155	155	
-Shadowlands	4872	Adonis City	CAOA	1393	936	135	135	
-Shadowlands	4872	Adonis City	CFOT	1394	884	135	135	
-Shadowlands	4872	Adonis City	CFOU	1196	2404	135	135	
-Shadowlands	4872	Adonis City	CGOA	1215	2385	135	135	
 Shadowlands	4872	Adonis City	CHYC	1398	867	144	148	
 Shadowlands	4872	Adonis City	CHYC	1519	986	144	148	
 Shadowlands	4872	Adonis City	CHYC	1520	983	144	148	
 Shadowlands	4872	Adonis City	CHYC	1522	985	144	148	
 Shadowlands	4872	Adonis City	CIIE	1950	2301	140	140	
 Shadowlands	4872	Adonis City	CIIE	1979	2271	140	140	
-Shadowlands	4872	Adonis City	CPOE	1222	2385	135	135	
-Shadowlands	4872	Adonis City	CPOE	1390	910	135	135	
 Shadowlands	4872	Adonis City	CSIE	760	932	190	190	
 Shadowlands	4872	Adonis City	CSIE	774	909	190	190	
 Shadowlands	4872	Adonis City	CSIE	775	979	190	190	
@@ -3963,7 +3121,6 @@ Shadowlands	4880	Upper Scheol	SZEY	930	1572	92	102
 Shadowlands	4880	Upper Scheol	TREM	757	895	130	130	
 Shadowlands	4880	Upper Scheol	UTJE	926	1574	95	105	
 Shadowlands	4880	Upper Scheol	UTJE	934	1586	95	105	
-Shadowlands	4880	Upper Scheol	WLJY	897	1582	108	118	
 Shadowlands	4881	Lower Scheol	CEOF	1644	1239	115	120	
 Shadowlands	4881	Lower Scheol	CEOF	1651	1218	115	120	
 Shadowlands	4881	Lower Scheol	CEOF	1659	1223	115	120	

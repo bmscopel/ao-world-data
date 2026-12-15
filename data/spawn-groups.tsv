@@ -16,7 +16,11 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 545	WAYS	one name	Warden Ystanes:1	1	0.4	capture
 551	BSPZ	one name	Guard Patroller:1	1	2.0	capture
 551	CUET	one name	Scout Patroller:1	1	2.0	capture
+551	HA02	one name	Hammer Breeder:1	0		inferred
+551	HO02	one name	Wasteprowler:1	0		inferred
 551	MFKH	group	Guard Patroller:6, Scout Patroller:3, Defense Patroller:3	12	2.0	capture
+551	PX01	one name	Frail Pixie:1	0		inferred
+551	PX02	one name	Pixie:1	0		inferred
 551	SS01	group	Tac-V85 Outlaw:1, Bloodcreeper:1, Claw-C22 Fugitive:1, Tac-V85 Fugitive:1	4	12.4	capture
 551	SS03	one name	Boneheaded Bloodcreeper:1	1	10.5	capture
 551	TDKU	one name	Defense Patroller:1	1	2.0	capture
@@ -26,6 +30,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 565	BMMN	group	Scurryflutter of the Phat Loot:1, Redeye the Jolly Wrecker:1, Redeye of the Phat Loot:1	3	0.0	capture
 565	BOMS	group	Rhinoman Grunt:5, Chief Ribsmasher Stonethews:1, Chief Spinesnapper Rumbleguts:1, Warlord Bonecrusher the Ruthless:1, Warchief Backsmasher Steelhands:1, Warchief Bonesmasher Steelhead:1, Chief Backgrabber the Destroyer:1	11	0.1	capture
 565	BRMS	group	Quickpinch of the Brood:1, Quicksting the Desert Prowler:1	2	0.2	capture
+567	RH04	one name	Rhinoman Apprentice:1	0		inferred
 570	THBN	one name	Thin Bernice:1	1	0.7	capture
 585	BMMN	one name	Swiftflutter the Supa Pheared:1	1	0.3	capture
 585	BMMO	one name	Impaler Beza the Heartless Gutter:1	1	0.5	capture
@@ -43,6 +48,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 590	BMMT	one name	Nanohead Geniom the Corrupt:1	1	0.1	capture
 590	EI06	one name	Enigma Tree:12	12	0.0	capture
 590	EI07	one name	Enigma Root:20	20	0.0	capture
+595	EI06	one name	Enigma Tree:1	0		inferred
 600	BEMN	one name	Brightscale the Tormented Agrama:1	1	0.2	capture
 610	SSSY	one name	Security System Deletion Turret:4	4	0.0	capture
 610	SUSY	one name	Security System Deletion Turret:4	4	0.0	capture
@@ -53,6 +59,9 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 620	PSMI	group	Primus Scrap Pillager:1, Primus Diversionist:1	2	0.1	capture
 620	TEMX	group	Tertius Scrap Pillager:2, Tertius Nanorobber:1, Tertius Felon:1, Tertius Sharper:1	5	0.2	capture
 620	TETH	one name	Tertius Sharper:1	1	0.4	capture
+625	DTBE	one name	Dust Brigade Commando:1	0		inferred
+625	MACA	one name	Male Captain:1	0		inferred
+630	FECO	one name	Female Corporal:1	0		inferred
 630	GOSC	one name	Gouger Scorpiod:1	1	7.6	capture
 630	PNTP	one name	Pendpod Trapper:1	1	21.1	capture
 655	ARES	one name	Arbiter's Guardian:131	131	86.6	capture
@@ -65,10 +74,14 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 670	HO02	one name	Wasteprowler:1	1	13.6	capture
 670	OAAE	one name	OT Advanced Tradeskills Merchant:1	1	2.1	capture
 670	OBBS	one name	OT Basic Tradeskills Merchant:1	1	1.1	capture
+670	SS03	one name	Boneheaded Bloodcreeper:1	0		inferred
 685	PAMO	one name	Info Disk:1	1	1.0	capture
 695	CIRA	one name	Communications Relay Tower:1	1	2.1	capture
+695	OBCE	one name	OT Bronto Chef:1	0		inferred
+695	OPMU	one name	OT Party Mixer:1	0		inferred
 710	FELI	group	Male Lieutenant:1, Female Lieutenant:1	2	2.8	capture
 710	OBCE	one name	OT Bronto Chef:1	1	0.1	capture
+716	BZME	one name	Buzzsaw Metal Grinder:1	0		inferred
 716	N006	one name	Alex Diminov:1	1	0.8	capture
 740	OMUA	one name	Omni-AF Urban Trooper:13	13	61.9	capture
 750	BMMS	one name	Darkvortex the Lightkiller:1	1	0.8	capture
@@ -79,39 +92,137 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 750	ENFR	one name	Entvined First Sergeant:1	1	0.1	capture
 750	SGMO	one name	Sergeant Major Sovic:1	1	0.4	capture
 795	H019	group	Rookie Clan Martial Artist:2, Rookie Clan Fixer:1	3	21.9	capture
+795	H124	one name	Rookie Clan Enforcer:1	0		inferred
 795	MAWT	group	Male Watcher:1, Rookie Clan Spy:1	2	9.6	capture
 800	2CIE	group	Tiny Stalker:10, Grecko:10, Eleet:10, Reet Warbler:9, Contagious Rollerrat:9, Chirop:8, Blight Rollerrat:6, Leetas:5, Young Malle:4, Igruana:4, Flea:4, Failed Bio-X39:3, Pebble Blubbag:3, Chiffchaff Reet:3, Failed Tac-V85:2, Rejected Bio-X39:2, Robust Chirop:2, Reet of Paradise:1, Fresh Fixer:1, Fresh Soldier:1, Fresh Engineer:1, Fresh Bureaucrat:1, Failed Claw-C22:1	100	0.6	capture
 800	HEVR	one name	Hologram of Hephas Derringer:1	1	0.0	capture
 800	HOOX	one name	Hologram of Xeavier Humbold:1	1	0.0	capture
 800	WDAH	one name	Leet:1	1	12.5	capture
+1186	BWCM	one name	Bartender:1	0		inferred
+1187	BWCM	one name	Bartender:1	0		inferred
+1840	OPMU	one name	OT Party Mixer:1	0		inferred
 1862	BI15	one name	Evolved Outcast:1	0		capture
 1862	BI16	one name	Ancient Outcast:1	0		capture
 1862	CL15	one name	Evolved Clawfinger:1	0		capture
 1862	CL16	one name	Ancient Clawfinger:1	0		capture
 1862	HO08	one name	Frother:1	0		capture
+1913	BWCM	one name	Bartender:1	0		inferred
 1941	CUHB	one name	Captain "Rik-Rak" Jones:1	0		documented
 1943	SMGA	one name	Sempiternal Guardian:2	2	0.6	capture
+2020	CSQW	one name	Clan Superior Quality Weaponsdealer:1	0		inferred
+2021	CSQA	one name	Clan Superior Quality Armorer:1	0		inferred
+3060	NEGD	one name	Guide:1	0		inferred
+3061	NEGD	one name	Guide:1	0		inferred
+3062	NEGD	one name	Guide:1	0		inferred
+3063	NEGD	one name	Guide:1	0		inferred
+3064	NEGD	one name	Guide:1	0		inferred
+3065	NEGD	one name	Guide:1	0		inferred
+3066	NEGD	one name	Guide:1	0		inferred
+3067	NEGD	one name	Guide:1	0		inferred
+3068	NEGD	one name	Guide:1	0		inferred
+3069	NEGD	one name	Guide:1	0		inferred
+3070	NEGD	one name	Guide:1	0		inferred
+3071	NEGD	one name	Guide:1	0		inferred
+3080	NEGD	one name	Guide:1	0		inferred
+3081	NEGD	one name	Guide:1	0		inferred
+3082	NEGD	one name	Guide:1	0		inferred
+3083	NEGD	one name	Guide:1	0		inferred
+3084	NEGD	one name	Guide:1	0		inferred
+3086	NEGD	one name	Guide:1	0		inferred
+3087	NEGD	one name	Guide:1	0		inferred
+3088	NEGD	one name	Guide:1	0		inferred
+3089	NEGD	one name	Guide:1	0		inferred
 4005	AHVI	group	Ashen Viper:2, Chimera Crawler:1	3	20.4	capture
 4005	BZST	one name	Blazing Spirit:27	27	2.0	capture
+4005	FECH	one name	Fiery Chimera:1	0		inferred
+4005	OAOP	one name	Or-Mada of Preservation:1	0		inferred
 4310	SPHT	one name	Spinetooth Hatchling:1	1	39.1	capture
+4313	KMEG	one name	Guard:1	0		inferred
 4320	FYRF	one name	Frosty Rafter - Marked by Vanya:10	10	203.0	capture
+4320	MHCL	one name	Cur-Baat:1	0		inferred
 4320	MXUM	one name	El-Karat:1	1	0.3	capture
 4320	TVJS	group	El-Korat:1, El-Feret - Marked by Vanya:1	2	26.0	capture
 4328	PAZD	group	Capricorn:1,Sagittarius:1,Scorpio:1	0		documented
 4328	PAZO	group	Aquarius:1,Cancer:1,Gemini:1	0		documented
 4328	PNZD	group	Libra:1,Pisces:1,Taurus:1	0		documented
 4328	PNZO	group	Aries:1,Leo:1,Virgo:1	0		documented
+4540	CDSI	one name	Cascading Spirit:1	0		inferred
+4540	PGUS	one name	Craig-Or:1	0		inferred
+4540	SLSI	one name	Slinking Spirit:1	0		inferred
+4541	CRON	one name	Cron-Or:1	0		inferred
+4541	VOHO	one name	Voracious Horror:1	0		inferred
 4543	BCHS	group	Sun-Len:4, Yuttos Elysium Geosurvey Dog:1	5	19.6	capture
 4543	CDSI	one name	Cascading Spirit:5	5	0.2	capture
 4543	CIOC	one name	Craig-Or of Protection:3	3	161.3	capture
 4543	CIOR	one name	Craig-Or:2	2	83.8	capture
 4543	PGUS	one name	Craig-Or:2	2	0.2	capture
 4543	QBSU	group	Cama-El:4, Sun-Len:3, Cron-Or:1	8	0.0	capture
+4544	CFOI	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4544	CIOP	one name	Craig-Or of the Furious Fists:1	0		inferred
+4544	KMEG	one name	Guard:1	0		inferred
+4604	ACCI	one name	Colonist:1	0		inferred
+4604	ACCO	one name	Confused Colonist:1	0		inferred
+4604	ARTV	one name	Colonist:1	0		inferred
 4605	ANGA	one name	Anansi Guardian:54	54	55.0	capture
+4605	CPOS	one name	Craig-Or of Preservation:1	0		inferred
 4605	GDOD	one name	Guardian of Discord:1	1	24.8	capture
 4605	HSZL	one name	Anansi Serf:3	3	10.5	capture
 4605	MSLI	one name	Marsh Lizard:60	60	6.2	capture
+4605	WISH	one name	Wicked Shadow:1	0		inferred
+4621	SLSI	one name	Slinking Spirit:1	0		inferred
+4622	PGUS	one name	Craig-Or:1	0		inferred
+4622	SLSI	one name	Slinking Spirit:1	0		inferred
+4624	USRR	one name	Cama-El:1	0		inferred
+4625	KKKE	one name	Cur-Baat:1	0		inferred
+4626	TFTO	one name	Son-Len:1	0		inferred
+4626	XQUG	one name	Calan-Cur:1	0		inferred
+4626	YUVV	one name	Craig-Or:1	0		inferred
+4628	INHT	one name	Calan-Cur:1	0		inferred
+4629	JOXC	one name	Cur-Baat:1	0		inferred
+4629	OLCL	one name	El-Korat:1	0		inferred
+4681	CFOI	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4681	CIOC	one name	Craig-Or of Protection:1	0		inferred
+4681	CIOP	one name	Craig-Or of the Furious Fists:1	0		inferred
+4682	OAOG	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4682	OROU	one name	Or-Mada of the Furious Fists:1	0		inferred
+4684	OMOP	one name	Or-Mada of Protection:1	0		inferred
+4684	OROE	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4684	OROP	one name	Or-Mada of Preservation:1	0		inferred
+4685	OMOP	one name	Or-Mada of Protection:1	0		inferred
+4685	OROE	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4685	OROP	one name	Or-Mada of Preservation:1	0		inferred
+4687	CAOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4687	CFOT	one name	Craig-Or of Protection:1	0		inferred
+4687	CFOU	one name	Craig-Or of the Furious Fists:1	0		inferred
+4687	CGOA	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4687	CPOE	one name	Craig-Or of Preservation:1	0		inferred
+4690	CFOE	one name	Craig-Or of Preservation:1	0		inferred
+4690	CIOM	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4690	CIOU	one name	Craig-Or of the Furious Fists:1	0		inferred
+4690	CROM	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4691	CFOE	one name	Craig-Or of Preservation:1	0		inferred
+4691	CIOM	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4691	CIOU	one name	Craig-Or of the Furious Fists:1	0		inferred
+4691	CROM	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4692	OAOF	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4692	OAOP	one name	Or-Mada of Preservation:1	0		inferred
+4692	OAOR	one name	Or-Mada of Protection:1	0		inferred
+4693	OAOF	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4693	OAOP	one name	Or-Mada of Preservation:1	0		inferred
+4693	OAOR	one name	Or-Mada of Protection:1	0		inferred
+4694	CEOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4694	CPOS	one name	Craig-Or of Preservation:1	0		inferred
+4695	CEOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4695	CPOS	one name	Craig-Or of Preservation:1	0		inferred
+4696	IEPP	one name	Greedy Shade:1	0		inferred
 4697	SROL	one name	Sun-Len:1	1	9.7	capture
+4698	OAOG	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4698	OROU	one name	Or-Mada of the Furious Fists:1	0		inferred
+4872	CAOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4872	CFOT	one name	Craig-Or of Protection:1	0		inferred
+4872	CFOU	one name	Craig-Or of the Furious Fists:1	0		inferred
+4872	CGOA	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4872	CPOE	one name	Craig-Or of Preservation:1	0		inferred
 4872	CYGM	one name	Crabby Golem:1	1	0.8	capture
 4872	LRDR	one name	Lurking Dryad:3	3	47.9	capture
 4872	LRDY	one name	Lurking Dryad:1	1	0.2	capture
@@ -122,6 +233,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4880	CNEI	one name	Crinkling Eremite:4	4	155.1	capture
 4880	CRET	one name	Crinkling Eremite:4	4	150.8	capture
 4880	SHFF	group	Ercorash:4, Granite Spider:1, Arcorash:1	6	7.7	capture
+4880	WLJY	one name	Cur-Baat:1	0		inferred
 4881	GSSE	one name	Gross Spider:2	2	70.5	capture
 6011	AGF4	one name	Vicar Leader:1	0		documented
 6011	AGFP	one name	Brittle Cha:1	0		documented
@@ -137,7 +249,23 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 6011	SMAL	one name	Slimy Alien Plant:1	1	2.9	capture
 6011	SMAN	one name	Slimy Alien Plant:1	1	0.3	capture
 6011	THPV	one name	Steven Rogne:1	0		documented
+6014	AKFL	one name	Collector:1	0		inferred
+6014	KPKW	one name	Protector - Jaax'Sinuh:1	0		inferred
+6020	UCGU	one name	Unicorn Guard:1	0		inferred
+6021	UCGU	one name	Unicorn Guard:1	0		inferred
 6035	SPGD	one name	Spirit Goddess:1	0		documented
 6041	AKFL	one name	Collector:6	6	0.4-1.1	capture
+6553	JNME	one name	Waste Collector:1	0		capture
+6553	JUCO	one name	Cleaning Robot:1	0		capture
+6553	PRC2	one name	Cleanmeister Intelligence Robot:1	0		capture
+6553	VUFL	one name	Garbage Flea:1	0		capture
+6553	WSSC	one name	Rollerrat:1	0		inferred
+6553	WTSO	one name	Angry Minibull:1	0		inferred
+6553	YODE	one name	Leet:1	0		inferred
+7012	MLCR	one name	Mr Carlsberg:1	0		inferred
+8020	BFBU	one name	Breiflabb Blumbo:1	0		inferred
+8020	CUEL	one name	Cultist Elder:1	0		inferred
+8020	CUSC	one name	Cultist Silencer:1	0		inferred
+8020	SAHO	one name	Shambling Horror:1	0		inferred
 9070	OGOQ	one name	Abmouth Supremus:1	0		documented
 9070	VLAN	one name	Vergil Aeneid:1	0		documented
