@@ -43,19 +43,19 @@ playfield	hash	name	monsterdata	sightings	source
 670	MCTH	Mick 'Nugget' McMullet	26101	1	capture
 570	MSCA	Masked Commando	26092	20	capture
 570	MSCM	Masked Commando Elite	26092	11	capture
-795	N1EF	Quintus Romulus	26139	4	capture
-4873	N3A4	Stinger	95357	104	capture
-670	N441	Force Recon Commander 191	267048	2	capture
-610	N443	Assault Commander Pax	26090	5	capture
-550	N44F	Assault Commander Sleek	26090	4	capture
-551	N4B7	High Commander Fielding	26092	2	capture
-551	N4BA	High Commander Fredrickson	26092	1	capture
-2161079	N4C5	Nolan Deslandes	26149	1	capture
-550	N4E0	Trash King Lackey	43352	1	capture
-570	N4E1	Cyborg Brigadier General	17637	2	capture
-570	N4E2	Cyborg Lieutenant Colonel	17645	2	capture
-4872	N54D	White Dryad	209068	95	capture
-4310	N5CA	Hwall	209354	2	capture
+795		Quintus Romulus	26139	4	capture
+4873		Stinger	95357	104	capture
+670		Force Recon Commander 191	267048	2	capture
+610		Assault Commander Pax	26090	5	capture
+550		Assault Commander Sleek	26090	4	capture
+551		High Commander Fielding	26092	2	capture
+551		High Commander Fredrickson	26092	1	capture
+2161079		Nolan Deslandes	26149	1	capture
+550		Trash King Lackey	43352	1	capture
+570		Cyborg Brigadier General	17637	2	capture
+570		Cyborg Lieutenant Colonel	17645	2	capture
+4872		White Dryad	209068	95	capture
+4310		Hwall	209354	2	capture
 670	NEOT	Neophyte OT Bureaucrat	258744	1	capture
 670	NVOT	Novice OT Engineer	26147	1	capture
 4605	OAOF	Or-Mada of Gear & Ammo	214067	2	capture
@@ -105,13 +105,13 @@ playfield	hash	name	monsterdata	sightings	source
 620	MKCD	Drill Sergeant Estare	273427	1	capture
 630	MLPA	ICC Peacekeeper	26139	2	capture
 620	MRRY	Primary Computer Terminal	273577	3	capture
-615	N1F9	Sean Powell	40810	6	capture
-620	N434	Drill Sergeant Nortin	273427	3	capture
-620	N436	Data Encryption terminal	273577	6	capture
-630	N445	Major Woon	267170	1	capture
-615	N4E4	Vulture Feuder	30363	1	capture
-615	N503	Dust Brigade Drone - Omega	209712	1	capture
-615	N504	Dust Brigade Security Drone	209712	12	capture
+615		Sean Powell	40810	6	capture
+620		Drill Sergeant Nortin	273427	3	capture
+620		Data Encryption terminal	273577	6	capture
+630		Major Woon	267170	1	capture
+615		Vulture Feuder	30363	1	capture
+615		Dust Brigade Drone - Omega	209712	1	capture
+615		Dust Brigade Security Drone	209712	12	capture
 1933	NETH	Neleb the Deranged	26157	2	capture
 1933	NOHA	Notum Habit	85351	7	capture
 620	OIRX	Secondary Computer Terminal	273577	3	capture
@@ -170,41 +170,38 @@ playfield	hash	name	monsterdata	sightings	source
 4605	HOOO	Heckler of Hope	214982	0	capture
 4881	ISHE	Island Heckler	214982	0	capture
 4872	MSOD	Heckler of Dreams	214982	0	capture
-4881	N275	Brink Heckler	214982	0	capture
-4872	N39A	Heckler of Dreams	214982	0	capture
-4313	N5BB	Heckler of Evolution	214982	0	capture
+4881		Brink Heckler	214982	0	capture
+4313		Heckler of Evolution	214982	0	capture
 4005	FRFL	Fire Flea	17657	0	capture
 6012	MTFL	Mutant Flea	17657	0	capture
 6050	BDRL	Badgering Rollerrat	17687	0	capture
-4694	N2A1	Ardent Nar Mord	208746	0	capture
-4694	N2A2	Ardent Nar Mord	208746	0	capture
-	LTAN	Ardent Nar Mord	208746	0	capture
+4694		Ardent Nar Mord	208746	0	capture
+		Ardent Nar Mord	208746	0	capture
 4605	FLGB	Follower Gulu-Abad Mord	208746	0	capture
 4005	FTDC	Fortuitous Dom-Chi Mord	208746	0	capture
 4605	FRMN	Fortuitous Man-Lum Mord	208746	0	capture
-4605	N52D	Fortuitous Man-Lum Mord	208746	0	capture
-4694	N237	Garboil Hes Mord	208746	0	capture
+4694		Garboil Hes Mord	208746	0	capture
 4695	GRIM	Garboil Ixi Mord	208746	0	capture
 4605	HYDO	Hypnagogic Dom-Abad Mord	208746	0	capture
 4695	HYDM	Hypnagogic Dom-Wox Mord	208746	0	capture
 4694	HYOR	Hypnagogic Orma-Lum Mord	208746	0	capture
 4005	HYPI	Hypnagogic Pi-Pi Mord	208746	0	capture
-4630	N260	Immortal Hypnagogic Yutt-Chi Mord	208746	0	capture
+4630		Immortal Hypnagogic Yutt-Chi Mord	208746	0	capture
 4695	OPHE	Operator Hes-Pi Mord	208746	0	capture
 4694	OPNA	Operator Nar-Chi Mord	208746	0	capture
 4630	SEPP	Patriarch Prophet Man Mord	208746	0	capture
 4630	PRAB	Prophet Abad Mord	208746	0	capture
 4005	VIDH	Visionist Dom-Hes Mord	208746	0	capture
 4694	VSNR	Visionist Nar-Man Mord	208746	0	capture
-	QB70	Blessed Silvertail	208922	0	capture
-	Q0F0	Cursed Silvertail	208922	0	capture
+		Blessed Silvertail	208922	0	capture
+		Cursed Silvertail	208922	0	capture
 4505,4540,4543,4544	TQSI	Tranquil Silvertail	208922	0	capture
 4313	ESSI	Young Silvertail	208922	0	capture
 4872	YUGO	Yuttos Adonis Geosurvey Dog	209173	0	capture
-	SODR	Brutal Soul Dredge	209215	0	capture
+		Brutal Soul Dredge	209215	0	capture
 4881	CDSD	Cordial Soul Dredge	209215	0	capture
 4881	DSSU	Dismal Soul Dredge	209215	0	capture
-	EISO	Eidolean Soul Dredge	209215	0	capture
+		Eidolean Soul Dredge	209215	0	capture
 4872	GHSD	Gashing Soul Dredge	209215	0	capture
 4881	GESL	Gentle Soul Dredge	209215	0	capture
 4881	HOSD	Harrowing Soul Dredge	209215	0	capture
@@ -215,11 +212,11 @@ playfield	hash	name	monsterdata	sightings	source
 4540,4543	SASU	Sadistic Soul Dredge	209215	0	capture
 4872	SGSR	Scratching Soul Dredge	209215	0	capture
 4872	SISD	Snatching Soul Dredge	209215	0	capture
-	SLSD	Spiritless Soul Dredge	209215	0	capture
+		Spiritless Soul Dredge	209215	0	capture
 4872	TESU	Tearing Soul Dredge	209215	0	capture
-	THEY	The Elysian Soul Dredge	209215	0	capture
-	IMWX	The Infernal Soul Dredge	209215	0	capture
-	TSSE	The Scheolian Soul Dredge	209215	0	capture
+		The Elysian Soul Dredge	209215	0	capture
+		The Infernal Soul Dredge	209215	0	capture
+		The Scheolian Soul Dredge	209215	0	capture
 4505,4540,4544	CPSP	Chill Spider	209347	0	capture
 4605	LRAN	Silent Spider	209347	0	capture
 4312,4676	OOOA	Or-Mada of Flaming Barrels	214067	0	capture
@@ -227,15 +224,14 @@ playfield	hash	name	monsterdata	sightings	source
 4320,4688,4689	OMOR	Or-Mada of the Furious Fists	214067	0	capture
 4312,4676	OMOS	Or-Mada of the Furious Fists	214067	0	capture
 4320,4688,4689	OMOU	Or-Mada of the Furious Fists	214067	0	capture
-4688	N5D7	Or-Mada of the Furious Fists	214067	0	capture
+4688		Or-Mada of the Furious Fists	214067	0	capture
 750	BGGO	Bog Golem	214982	0	capture
 4872	CYGE	Cranky Golem	214982	0	capture
 4872	CYGL	Cranky Golem	214982	0	capture
 4872	DOGE	Dormant Golem	214982	0	capture
-4872	N398	Dormant Golem	214982	0	capture
-4321	N326	Great Ice Golem	214982	0	capture
-	TAGI	The Great Ice Golem	214982	0	capture
-	LTAO	Ardent Orma Dal	247042	0	capture
+4321		Great Ice Golem	214982	0	capture
+		The Great Ice Golem	214982	0	capture
+		Ardent Orma Dal	247042	0	capture
 4872	FOMN	Follower Man-Hes Dal	247042	0	capture
 4872	FLNR	Follower Nar-Urga Dal	247042	0	capture
 4626	FRDO	Fortuitous Dom-Roch Dal	247042	0	capture
@@ -248,67 +244,46 @@ playfield	hash	name	monsterdata	sightings	source
 4626	HYLU	Hypnagogic Lum-Orma Dal	247042	0	capture
 4687	IGLH	Operator Pi-Nar Dal	247042	0	capture
 4624	SRPH	Patriarch Prophet Dom Dal	247042	0	capture
-4880	N35A	Patriarch Prophet Dom Dal	247042	0	capture
-4626	N1C1	Patriarch Prophet Man Dal	247042	0	capture
-4626	N29D	Prophet Man Dal	247042	0	capture
+4880		Patriarch Prophet Dom Dal	247042	0	capture
+4626		Patriarch Prophet Man Dal	247042	0	capture
+4626		Prophet Man Dal	247042	0	capture
 4872	VILU	Visionist Lum-Bhotaar Dal	247042	0	capture
 4626	VIUR	Visionist Urga-Wox Dal	247042	0	capture
-	Q479	Primary Terminal	273577	0	capture
-	Q96C	Secondary terminal	273577	0	capture
+		Primary Terminal	273577	0	capture
+		Secondary terminal	273577	0	capture
 605	LIM3	Clan Panther	30356	0	capture
-605	N448	Clan Panther	30356	0	capture
-1862	N495	Den Nano-Mantis	30375	0	capture
-646	N4FD	Mutilated Claw-C22	38387	0	capture
-585	N00A	Blubbag Dyna Boss	40075	0	game client
-585	N00F	Android Dyna Boss	17649	0	game client
-585	N01B	Manteze Dyna Boss	41369	0	capture
-585	N01C	Manteze Dyna Boss	41369	0	capture
-585	N01D	Mechdog Dyna Boss	17720	0	capture
-585	N01E	Android Dyna Boss	17649	0	game client
-585	N025	Android Dyna Boss	17649	0	game client
-585	N02B	Anun Slicer Dyna Boss	38389	0	game client
-585	N02C	Manteze Dyna Boss	41369	0	capture
-655	N02F	Hammerbeast Dyna Boss	30383	0	game client
-655	N036	Shadow Mutant Dyna Boss	30464	0	game client
-655	N03F	Shadow Mutant Dyna Boss	30464	0	game client
-605	N049	Ottou Dyna Boss	22790	0	game client
-605	N05A	Nanofreak Dyna Boss	38394	0	game client
-605	N060	Nanofreak Dyna Boss	38394	0	game client
-605	N061	Biledrinker Dyna Boss	30260	0	capture
-605	N062	Biledrinker Dyna Boss	30260	0	capture
-590	N067	Anun Slicer Dyna Boss	38389	0	game client
-590	N070	Anun Slicer Dyna Boss	38389	0	game client
-590	N073	Nanofreak Dyna Boss	38394	0	game client
-565	N079	Blind Eyemutant Dyna Boss	17653	0	game client
-716	N08F	Blubbag Dyna Boss	40075	0	game client
-716	N091	Igruana Dyna Boss	22794	0	capture
-716	N095	Shadow Mutant Dyna Boss	30464	0	game client
-716	N099	Nighthowler Dyna Boss	30352	0	capture
-570	N09F	Anun Slicer Dyna Boss	38389	0	game client
-570	N0A2	Anun Slicer Dyna Boss	38389	0	game client
-570	N0A3	Anun Slicer Dyna Boss	38389	0	game client
-570	N0A4	Anun Slicer Dyna Boss	38389	0	game client
-570	N0A5	Anun Slicer Dyna Boss	38389	0	game client
-570	N0A6	Anun Slicer Dyna Boss	38389	0	game client
-570	N0A7	Anun Slicer Dyna Boss	38389	0	game client
-570	N0AE	Anun Slicer Dyna Boss	38389	0	game client
-570	N0B0	Sand Demon Dyna Boss	40515	0	capture
-600	N0BB	Manteze Dyna Boss	41369	0	capture
-600	N0BD	Manteze Dyna Boss	41369	0	capture
-600	N0BE	Manteze Dyna Boss	41369	0	capture
-600	N0BF	Manteze Dyna Boss	41369	0	capture
-600	N0C2	Unfinished Breed Dyna Boss	45603	0	game client
-600	N0C3	Unfinished Breed Dyna Boss	45603	0	game client
-600	N0C4	Manteze Dyna Boss	41369	0	capture
-551	N0CB	Clawfinger Forefather Dyna Boss	38387	0	game client
-750	N0DC	Medusa Dyna Boss	26048	0	game client
+1862		Den Nano-Mantis	30375	0	capture
+646		Mutilated Claw-C22	38387	0	capture
+585		Blubbag Dyna Boss	40075	0	game client
+585		Android Dyna Boss	17649	0	game client
+585		Manteze Dyna Boss	41369	0	capture
+585		Mechdog Dyna Boss	17720	0	capture
+585		Anun Slicer Dyna Boss	38389	0	game client
+655		Hammerbeast Dyna Boss	30383	0	game client
+655		Shadow Mutant Dyna Boss	30464	0	game client
+605		Ottou Dyna Boss	22790	0	game client
+605		Nanofreak Dyna Boss	38394	0	game client
+605		Biledrinker Dyna Boss	30260	0	capture
+590		Anun Slicer Dyna Boss	38389	0	game client
+590		Nanofreak Dyna Boss	38394	0	game client
+565		Blind Eyemutant Dyna Boss	17653	0	game client
+716		Blubbag Dyna Boss	40075	0	game client
+716		Igruana Dyna Boss	22794	0	capture
+716		Shadow Mutant Dyna Boss	30464	0	game client
+716		Nighthowler Dyna Boss	30352	0	capture
+570		Anun Slicer Dyna Boss	38389	0	game client
+570		Sand Demon Dyna Boss	40515	0	capture
+600		Manteze Dyna Boss	41369	0	capture
+600		Unfinished Breed Dyna Boss	45603	0	game client
+551		Clawfinger Forefather Dyna Boss	38387	0	game client
+750		Medusa Dyna Boss	26048	0	game client
 647	R2RA	R-2000 Vermin Disposal Unit	17714	2	capture
 600	BLHT	Black Hat	26092	6	capture
 750	CN19	GalacTech Pacifier MK III	40073	13	capture
 600	CPCC	Crypto Cracker	26151	5	capture
 600	JALG	Soul Swapper	85351	3	capture
-700	N51A	Omni-Pol Commissioner Lee	262966	2	capture
-750	N51D	Omni Special Forces	26092	27	capture
+700		Omni-Pol Commissioner Lee	262966	2	capture
+750		Omni Special Forces	26092	27	capture
 700	OATO	Omni-AF Trooper	26151	5	capture
 700	OLEU	Omni-Pol Elite Guard	249667	2	capture
 710	OLLO	OT Basic Quality Pharmacist	26088	6	capture
@@ -332,8 +307,8 @@ playfield	hash	name	monsterdata	sightings	source
 505	EECN	Eel's Control Tower	205627	12	capture
 505	GEFE	General Freewheeler	26092	3	capture
 505	H008	Seasoned OT Soldier	26155	1	capture
-505	N4D0	Dr. Henrik Stevenson	26092	1	capture
-505	N4E3	Hammer Beast	30383	3	capture
+505		Dr. Henrik Stevenson	26092	1	capture
+505		Hammer Beast	30383	3	capture
 505	OMSL	Omni-Pol Slayerdroid DZ890-7113-809N	22821	9	capture
 505	SGBR	Sergeant Brad	26159	1	capture
 505	SGFR	Sergeant Frank	26097	3	capture
@@ -355,12 +330,8 @@ playfield	hash	name	monsterdata	sightings	source
 551	IVFP	Novice Clan Agent	26133	1	capture
 551	RECF	Rookie Clan Fixer	26088	1	capture
 551	SRMH	Clan Trader	40816	3	capture
--	Q8AE	Alien Agency Handler	283531	2	capture
-505	N568	General Freewheeler	26092	6	capture
+-		Alien Agency Handler	283531	2	capture
 695	NANO	Nanobot Hacker	26137	5	capture
-505	N5B5	Nanomutant	38394	19	capture
-505	N538	Sandcrawler	205934	17	capture
-505	N54B	Supply Master Eel	26135	2	capture
 4872	AXIS	Bronto Mama	30346	1	capture
 551,565,655	BRMS	Bronto Mama	30346	1	capture
 4213,4222	CGDQ	Bronto Mama	30346	1	capture
@@ -373,20 +344,20 @@ playfield	hash	name	monsterdata	sightings	source
 4872	VESI	Bronto Mama	30346	1	capture
 4872	WKSO	Bronto Mama	30346	1	capture
 1833	EIQU	Janella Gheron	26123	1	capture
-647	N4C7	Janella Gheron	26123	1	capture
-550	N4DF	Trash King	45873	1	capture
+647		Janella Gheron	26123	1	capture
+550		Trash King	45873	1	capture
 655	AALV	Leet	17655	25	capture
 1862	DS02	Leet	17655	25	capture
 111	EXDP	Leet	17655	25	capture
 750	SILZ	Leet	17655	25	capture
-790	N1EC	Eddie	26097	2	capture
+790		Eddie	26097	2	capture
 790	TOAS	Tattoo Artist	26092	2	capture
 790	WIRB	William Robert	265985	1	capture
 565	TTTK	Mornitor	22794	12	capture
 1862	DS06	Nightcrawler	30379	25	capture
 1862	DS06	Young Malle	17660	28	capture
 2161196	KHSA	Kyr'Ozch Specialist	251778	4	capture
-2161196	N3F4	Kyr'Ozch Technician	251785	3	capture
+2161196		Kyr'Ozch Technician	251785	3	capture
 2161135	AQPY	Advanced Quality Pharmacist	26149	2	capture
 4881	BHSR	Blah Spirit	217019	2	capture
 4543	BSJY	Kolaana-Ana	209215	13	capture
@@ -429,12 +400,12 @@ playfield	hash	name	monsterdata	sightings	source
 4881	MEHI	Snaamehiel	209196	1	capture
 4881	MPMX	Mephitic Minx	28513	3	capture
 4881	MTSP	Mirthful Spirit	217019	2	capture
-4881	N218	Vanward Four	22802	1	capture
-4872	N225	One Who Points the Way	22802	1	capture
-4877	N239	One Who Greets Wanderers	22802	1	capture
-4542	N342	El-Karat	214083	2	capture
-4543	N383	Hiathlin Lookout	209203	5	capture
-4872	N3A5	Tower Keeper Tagnat	208912	1	capture
+4881		Vanward Four	22802	1	capture
+4872		One Who Points the Way	22802	1	capture
+4877		One Who Greets Wanderers	22802	1	capture
+4542		El-Karat	214083	2	capture
+4543		Hiathlin Lookout	209203	5	capture
+4872		Tower Keeper Tagnat	208912	1	capture
 4881	NUQL	Poros	214973	4	capture
 4881	NXMN	Noxious Minx	28513	1	capture
 4881	PAAG	Passive Aggressive Spirit	260844	3	capture
@@ -465,15 +436,11 @@ playfield	hash	name	monsterdata	sightings	source
 4881	WQQR	Coah	209196	2	capture
 4542	WSTN	Dach-Len	208647	2	capture
 4542	WTEE	Watcher Enel Mara-Cama	214067	3	capture
-4541	N0EC	Brutish Dryad	209082	4	capture
-4540	N380	Coral Rafter	212846	15	capture
-4540	N381	Crystal Rafter	212846	9	capture
-4313	N5BA	Deceitful Weaver	209361	8	capture
-4542	N563	Devoted Enel Thar-Ilad	214072	1	capture
-4542	N5A0	Diviner Enel Wei-Nuir	214072	1	capture
-4542	N562	Ecclesiast Enel Gil	214078	1	capture
-4544	N382	Flux Rafter	212186	42	capture
-4680	N57E	Garboil Chi Shere	208635	1	capture
+4541		Brutish Dryad	209082	4	capture
+4540		Coral Rafter	212846	15	capture
+4540		Crystal Rafter	212846	9	capture
+4313		Deceitful Weaver	209361	8	capture
+4544		Flux Rafter	212186	42	capture
 6007	10T1	Guard	26097	4	capture
 6007	15T2	Guard	26097	4	capture
 6007	17TO	Guard	26097	4	capture
@@ -560,7 +527,6 @@ playfield	hash	name	monsterdata	sightings	source
 4212,4221	METI	Kolaana-Behn	209215	1	capture
 4505,4540,4543,4622	PGUS	Kolaana-Behn	209215	1	capture
 4880	RRLU	Kolaana-Behn	209215	1	capture
--	YE03	Kolaana-Behn	209215	1	capture
 4504,4541,4543,4544	YTLA	Kolaana-Behn	209215	1	capture
 4214,4223	ERLO	Malah-Dren	209229	8	capture
 4320	FLPE	Malah-Dren	209229	8	capture
@@ -568,10 +534,7 @@ playfield	hash	name	monsterdata	sightings	source
 4320	MRR3	Malah-Dren	209229	8	capture
 4320	MSRV	Malah-Dren	209229	8	capture
 4320,4321	YUGE	Malah-Dren	209229	8	capture
-4880	N349	Or-Moda	214067	9	capture
-4543	N386	Shiver Spider	209354	8	capture
-4542	N581	Sipius Enel Mara-Ilad	214072	1	capture
-4542	N573	Watcher Enel Mara-Cama	214067	3	capture
+4880		Or-Moda	214067	9	capture
 4320	FBKR	Len-Wu	236640	3	capture
 4320	EWGD	El-Afat, The Custodian	214083	1	capture
 4880	COOD	Croaker of Dawn	209319	2	capture
@@ -596,9 +559,9 @@ playfield	hash	name	monsterdata	sightings	source
 4880	LIBT	Limping Beit	17691	17	capture
 4880	MOGI	Mossy Girder	212186	36	capture
 4881	MUGR	Mutant Granite Spider	209354	25	capture
-4881	N217	One Who Fears Corruption	22802	2	capture
-4880	N24E	Scouting Panorama	22802	1	capture
-4880	N274	Boulder Rafter	212842	2	capture
+4881		One Who Fears Corruption	22802	2	capture
+4880		Scouting Panorama	22802	1	capture
+4880		Boulder Rafter	212842	2	capture
 4881	OBSD	Obese Spider	209354	3	capture
 4880	OMTK	Or-Moda Torka	214067	7	capture
 4880	ORTA	Or-Moda Taka	214067	6	capture
@@ -617,23 +580,11 @@ playfield	hash	name	monsterdata	sightings	source
 4623	WTOC	Watcher Ocra Path-Jha	214072	4	capture
 4880	WYBS	Keppur	17691	1	capture
 4623	XDQL	El-Korat	236640	9	capture
-4880	N330	Aggressive Beit	17691	21	capture
 4880	BFSP	Beefy Spider	209354	2	capture
-4880	N331	Beit	17691	60	capture
-4881	N333	Canine Mongrel	40071	5	capture
-4880	N335	Crusty Eremite	209143	3	capture
-4880	N222	Ecclesiast Ocra Lux	214083	1	capture
-4881	N336	Girder Runt	212842	29	capture
-4880	N344	Gluarash	208904	18	capture
+4880		Ecclesiast Ocra Lux	214083	1	capture
 4880	GSSP	Gross Spider	209354	2	capture
 4880	HESD	Heavy Spider	209354	2	capture
-4880	N279	Highlands Spider	209354	6	capture
-4880	N339	Limping Beit	17691	17	capture
-4880	N348	Mossy Girder	212186	36	capture
-4881	N33A	Mutant Granite Spider	209354	25	capture
 4880	OBSR	Obese Spider	209354	3	capture
-4880	N33C	Or-Moda Torka	214067	7	capture
-4880	N34F	Valirash	208904	9	capture
 4621	HGES	Venerable Ecclesiast Ocra Lum	214083	1	capture
 4880	CRMX	Corroded Minx	28513	1	capture
 4880	CRSA	Corrupted Shadowleet	226880	20	capture
@@ -646,14 +597,14 @@ playfield	hash	name	monsterdata	sightings	source
 4880	HRDU	Harijay Durjand	208912	1	capture
 4880	KABR	Karl Berth	263581	1	capture
 4880	MDVI	Madanda Vishudr	213108	1	capture
-4880	N219	Laila Saleem	26090	2	capture
-4880	N21E	Technologist Frank Jobin	263581	1	capture
-4880	N24F	One Whose Words are Jumbled	22802	1	capture
-4880	N250	One Who Will Always Listen	22802	1	capture
-4880	N257	Miya Okuma	165179	2	capture
-4880	N259	Shawn Ramsey	263052	1	capture
-4880	N27A	Moor Spider	209354	6	capture
-4880	N334	Coma-Eltah	208565	2	capture
+4880		Laila Saleem	26090	2	capture
+4880		Technologist Frank Jobin	263581	1	capture
+4880		One Whose Words are Jumbled	22802	1	capture
+4880		One Who Will Always Listen	22802	1	capture
+4880		Miya Okuma	165179	2	capture
+4880		Shawn Ramsey	263052	1	capture
+4880		Moor Spider	209354	6	capture
+4880		Coma-Eltah	208565	2	capture
 4880	RXGY	Sa-en-ankh	209319	2	capture
 4880	SHEM	Shell Eremite	209143	52	capture
 4880	SIZP	Nebamun	209319	5	capture
@@ -661,12 +612,12 @@ playfield	hash	name	monsterdata	sightings	source
 4880	SWEM	Swirling Eremite	209158	6	capture
 4880	TMKG	Nabur	209319	4	capture
 4540,4544	BEER	Bending Eremite	209143	3	capture
--	N276	Canyon Spider	209354	21	capture
+-		Canyon Spider	209354	21	capture
 4540,4544	COER	Coiling Eremite	209158	11	capture
--	N277	Corrupted Shadowleet	226880	20	capture
--	N2A0	Karl Berth	263581	1	capture
--	N5D6	Or-Mada of the Furious Fists	214067	2	capture
--	N350	Shell Eremite	209143	52	capture
+-		Corrupted Shadowleet	226880	20	capture
+-		Karl Berth	263581	1	capture
+-		Or-Mada of the Furious Fists	214067	2	capture
+-		Shell Eremite	209143	52	capture
 4540,4544	SHER	Shell Eremite	209143	52	capture
 4540,4544	SWER	Swirling Eremite	209158	6	capture
 4005	AADE	Anansi Dreamkeeper	208842	2	capture
@@ -703,10 +654,10 @@ playfield	hash	name	monsterdata	sightings	source
 4005	KFBM	Suir-Dara	214121	5	capture
 4005	LIOX	Anansi Speaker	209347	4	capture
 4005	MDSP	Meditating Spirit	217008	4	capture
-4005	N23F	One Who talks with the Past	22802	5	capture
-4005	N240	One Who Asks The Unasked	22802	6	capture
-4005	N284	Acolyte Gal Bela	214067	2	capture
-4005	N2B4	Guardian of Dissent	214973	19	capture
+4005		One Who talks with the Past	22802	5	capture
+4005		One Who Asks The Unasked	22802	6	capture
+4005		Acolyte Gal Bela	214067	2	capture
+4005		Guardian of Dissent	214973	19	capture
 4005	NDJB	Somphos Sorlivet	209090	2	capture
 4005	NYAB	Nyame's Abettor	208842	2	capture
 4880	OAOG	Or-Mada of Gear & Ammo	214067	2	capture
@@ -728,17 +679,17 @@ playfield	hash	name	monsterdata	sightings	source
 4321	WXMU	Ergo, Penumbra Guardian of Shadows	236599	1	capture
 4005	XYOR	Cur-Men	214078	9	capture
 4005	YBHN	Suir-Afat, The Custodian	214119	2	capture
-4605	N241	Anansi Gopher	209347	1	capture
-4605	N2B5	Anansi Zealot	209347	16	capture
-4605	N328	Chimera Crusher	209180	33	capture
-4605	N32A	Embodiment of Sorrow	209252	1	capture
-4605	N23D	One Who Learns the Past	22802	1	capture
-4605	N23E	One Whose Words Happen to Rhyme	22802	1	capture
-640	N509	Shy Eremite	226823	7	capture
-4605	N36D	Somphos Argeele	209090	62	capture
-4605	N36E	Somphos Argef	209090	62	capture
-4605	N36F	Somphos Sorlivet	209090	2	capture
-4605	N32D	Weakened Chimera	209180	34	capture
+4605		Anansi Gopher	209347	1	capture
+4605		Anansi Zealot	209347	16	capture
+4605		Chimera Crusher	209180	33	capture
+4605		Embodiment of Sorrow	209252	1	capture
+4605		One Who Learns the Past	22802	1	capture
+4605		One Whose Words Happen to Rhyme	22802	1	capture
+640		Shy Eremite	226823	7	capture
+4605		Somphos Argeele	209090	62	capture
+4605		Somphos Argef	209090	62	capture
+4605		Somphos Sorlivet	209090	2	capture
+4605		Weakened Chimera	209180	34	capture
 4320	AADA	A Daring Dryad	209082	1	capture
 4321	ABNO	Abnoba	213108	1	capture
 4320	ADDU	A Dauntless Dryad	209082	1	capture
@@ -788,31 +739,31 @@ playfield	hash	name	monsterdata	sightings	source
 4321	MMCT	Memorial Caretaker	22802	1	capture
 4321	MRSK	Meager Stalker	209022	2	capture
 625	MUPS	Murderous Prisoner	116713	2	capture
-2161303	N181	Den Smuggler Pilot	159084	14	capture
-565	N204	Investigator Marciello	26086	1	capture
-4321	N232	Miska Verone	26082	2	capture
-4321	N233	Zaven Areyan	40805	1	capture
-4320	N235	Jaden Next	26084	2	capture
-4321	N376	Frosty Rafter	212846	43	capture
-2161303	N480	Den Mantis Bantling	30375	32	capture
-2161303	N481	Den Mantis Burrower	30375	120	capture
-2161303	N482	Den Mantis Digger	30375	20	capture
-2161303	N483	Den Mantis Drone	30375	59	capture
-2161303	N485	Den Mantis Forager	30375	60	capture
-2161303	N486	Den Mantis Runner	30375	133	capture
-2161303	N487	Den Mantis Scout	30375	92	capture
-2161303	N488	Den Mantis Worker	30375	41	capture
-2161303	N489	Den Adamant Hound	17720	39	capture
-2161303	N48A	Den Loot Controller	20614	51	capture
-2161303	N48B	Den Loot Warden	45873	86	capture
-2161303	N48C	Den Protector Mk II	40073	46	capture
-2161303	N48D	Den Smuggler Brute	159085	77	capture
-2161303	N48F	Den Smuggler Technician	26133	39	capture
-2161303	N492	Den Hive Guardian	30375	63	capture
-2161303	N494	Den Mantis Ravager	30375	38	capture
-2161303	N4CC	Robin Raag	165195	8	capture
-695	N4DD	Metalomania	43352	3	capture
-4320	N5A5	Hiisi Runner	159966	5	capture
+2161303		Den Smuggler Pilot	159084	14	capture
+565		Investigator Marciello	26086	1	capture
+4321		Miska Verone	26082	2	capture
+4321		Zaven Areyan	40805	1	capture
+4320		Jaden Next	26084	2	capture
+4321		Frosty Rafter	212846	43	capture
+2161303		Den Mantis Bantling	30375	32	capture
+2161303		Den Mantis Burrower	30375	120	capture
+2161303		Den Mantis Digger	30375	20	capture
+2161303		Den Mantis Drone	30375	59	capture
+2161303		Den Mantis Forager	30375	60	capture
+2161303		Den Mantis Runner	30375	133	capture
+2161303		Den Mantis Scout	30375	92	capture
+2161303		Den Mantis Worker	30375	41	capture
+2161303		Den Adamant Hound	17720	39	capture
+2161303		Den Loot Controller	20614	51	capture
+2161303		Den Loot Warden	45873	86	capture
+2161303		Den Protector Mk II	40073	46	capture
+2161303		Den Smuggler Brute	159085	77	capture
+2161303		Den Smuggler Technician	26133	39	capture
+2161303		Den Hive Guardian	30375	63	capture
+2161303		Den Mantis Ravager	30375	38	capture
+2161303		Robin Raag	165195	8	capture
+695		Metalomania	43352	3	capture
+4320		Hiisi Runner	159966	5	capture
 4321	NISK	Nimble Stalker	209022	4	capture
 4320	OHWL	One Who Lights The Way	22802	2	capture
 625	OKKV	Burning Prisoner	116713	1	capture
@@ -821,7 +772,7 @@ playfield	hash	name	monsterdata	sightings	source
 4321	PNSP	Penumbral Spirit Hunter	209215	94	capture
 696	PRJU	The Iron Reet	22798	4	capture
 625	PSPI	Poisonous Prisoner	116713	2	capture
-625	QADD	Spiritual Destroyer	96194	7	capture
+625		Spiritual Destroyer	96194	7	capture
 4320	RIRA	Riven Rafter	212846	2	capture
 4321	RURA	Rugged Rafter	212846	1	capture
 4321	SGSP	Magnanimous Spirit	217008	13	capture
@@ -847,10 +798,8 @@ playfield	hash	name	monsterdata	sightings	source
 4321	XJNO	Coma-El - Marked by Vanya	208565	25	capture
 4321	XWQV	Calun-Cur - Leader	208636	13	capture
 4320	YNUK	Hiisian Steed - Tainted	208929	5	capture
-695	N55A	Alvin Odeleder	26135	7	capture
-665	N437	Communications Relay Tower	201533	3	capture
-560	N505	Communications Relay Tower	201533	3	capture
-4321	N554	Danny Sawyer	26139	1	capture
+665		Communications Relay Tower	201533	3	capture
+560		Communications Relay Tower	201533	3	capture
 4365	JXIW	Ensign - Ankari'Uri	253899	1	capture
 4370	NCSQ	Ensign - Ankari'Uri	253899	1	capture
 4370	GLVR	Ensign - Cha'Uri	253893	1	capture
@@ -866,20 +815,12 @@ playfield	hash	name	monsterdata	sightings	source
 6123	CKRG	Ensign - Xoch'Uri	253649	3	capture
 4370	HRBJ	Ensign - Xoch'Uri	253649	3	capture
 4365,4367	NMQP	Ensign - Xoch'Uri	253649	3	capture
-4321	N5A9	Environmental Test Unit 3	259253	2	capture
-4321	N5AA	Environmental Test Unit 4	259253	2	capture
-4320	N54C	Frost Demon	209434	6	capture
-4320	N53D	Frosty Rafter - Marked by Vanya	212846	10	capture
 9042	ICSA	Icy Shadow	209125	21	capture
--	Q8FD	Malah-Ea	209245	20	capture
+-		Malah-Ea	209245	20	capture
 4321	MECR	Memorial Caretaker	22802	3	capture
 4320	MRCR	Memorial Caretaker	22802	3	capture
-4320	N555	One Who Lights the Way	22802	2	capture
-620	N43E	Perimeter Enforcement	26097	19	capture
-4320	N37A	Savvy Spinetooth	226557	43	capture
-4321	N362	Taigan Razorclaw	209022	63	capture
-4321	N5B1	Taigan Stalker - Marked by Vanya	209022	20	capture
-4321	N558	Two-Time Maloney	26097	6	capture
+4320		One Who Lights the Way	22802	2	capture
+4320		Savvy Spinetooth	226557	43	capture
 4320	BYWS	Wandering Metalworker	22802	1	capture
 4627	DE2C	Devoted Cama Thar-Yeol	214087	1	capture
 4627	DECA	Devoted Cama Gil-Lux	214087	1	capture
@@ -888,34 +829,33 @@ playfield	hash	name	monsterdata	sightings	source
 4627	HHEL	Venerable Ecclesiast Cama Bela	214119	1	capture
 4320	JASL	Jagged Slither	214479	16	capture
 4320	LNMC	Wandering Chemist - Blessed by Cama	22802	1	capture
-4320	N234	Baxter Graves	26157	2	capture
-4627	N263	Sipius Cama Path-Ilad	214083	1	capture
-4627	N264	Ecclesiast Cama Thar	214119	1	capture
-4627	N38F	Watcher Cama Hume-Ulma	214083	2	capture
-2161303	N484	Den Mantis Earthmelder	30375	58	capture
+4320		Baxter Graves	26157	2	capture
+4627		Sipius Cama Path-Ilad	214083	1	capture
+4627		Ecclesiast Cama Thar	214119	1	capture
+4627		Watcher Cama Hume-Ulma	214083	2	capture
+2161303		Den Mantis Earthmelder	30375	58	capture
 4320	OFNA	Wandering  Pharmacist	22802	1	capture
 4627	SPGA	Sipius Gal Wei-Zean	214087	1	capture
 4627	WACM	Watcher Cama Mara-Path	214083	1	capture
 4320	XBCU	Kuir-Kaleth, The Custodian	214087	2	capture
 4320	XJUX	Maar	214479	1	capture
-4320	N53F	Devoted Cama Gil-Lux	214087	1	capture
-4320	N360	Jagged Slither	214479	16	capture
-4629	N59E	Sipius Gal Wei-Zean	214087	1	capture
+4320		Devoted Cama Gil-Lux	214087	1	capture
+4629		Sipius Gal Wei-Zean	214087	1	capture
 4605	OAOP	Or-Mada of Preservation	214067	1	capture
 4605	OAOR	Or-Mada of Protection	214067	1	capture
 665	H094	Rookie Clan Trader	26090	1	capture
 665	H139	Rookie Clan Doctor	26159	1	capture
-665	N1F8	David Meyers	26159	2	capture
-800	N206	Scientist Maud Stevens	40814	2	capture
-665	N435	Jon Solare	26097	2	capture
-665	X0F8	Myra Pillot	26076	1	capture
+665		David Meyers	26159	2	capture
+800		Scientist Maud Stevens	40814	2	capture
+665		Jon Solare	26097	2	capture
+665		Myra Pillot	26076	1	capture
 4576	MNOE	Agent of IPS	26137	3	capture
 -	DRAL	Bronto Mama	30346	66	capture
 -	MUDY	Bronto Mama	30346	66	capture
 4575	MEOI	Bureaucrat of IPS	26137	3	capture
 1833	CYGA	Cyborg Guardian	17643	16	capture
 1833	CYGU	Cyborg Guardian	17643	16	capture
--	X0B3	Daft Criminal	26139	28	capture
+-		Daft Criminal	26139	28	capture
 4576	MMOI	Doctor of IPS	26092	3	capture
 4576	MNOS	Enforcer of IPS	26074	3	capture
 4576	MIOR	Engineer of IPS	26074	3	capture
@@ -956,13 +896,12 @@ playfield	hash	name	monsterdata	sightings	source
 -	LKZJ	Kolaana-Behn	209215	1	capture
 4577	MIOS	Meta-Physicist of IPS	26149	3	capture
 4577	MRON	Nano-Technician of IPS	26151	3	capture
--	Q058	Rookie Con Man	26088	4	capture
--	X0C1	Rookie Con Man	26088	4	capture
+-		Rookie Con Man	26088	4	capture
 4577	MIOE	Shade of IPS	26159	3	capture
 4577	MION	Trader of IPS	26143	3	capture
 3085	NEGD	Guide	26076	3	capture
 565	RH04	Rhinoman Apprentice	17664	48	capture
--	X079	Fresh Agent	26123	5	capture
+-		Fresh Agent	26123	5	capture
 120	TJZI	Sir Gareth	26139	8	capture
 2154532	ACTR	Archdeacon Treed	40818	2	capture
 2154532	AHTI	Archdeacon Tarrius	40810	2	capture
@@ -996,19 +935,19 @@ playfield	hash	name	monsterdata	sightings	source
 2154775	LE75	Monsters Spawned	40059	4	capture
 560	MSOS	Male Sentinel	26097	5	capture
 6011	MUAL	Evolved Alien Entity	279990	3	capture
-2154775	N2C7	Collector	251772	105	capture
-2161329	N3B4	Wailing Spirit	217022	39	capture
-6011	N3BF	Arenae Leader	247728	1	capture
-6011	N3C1	Cloaked Squadron Leader	251772	2	capture
-2154775	N3C3	Curator - Rimah'Uri	254028	1	capture
-6011	N3D1	Andrine Richard	26153	2	capture
-6011	N3D3	Stockton Bass	276913	2	capture
-6011	N3DB	Lindsay Wriste	40816	1	capture
-6011	N3DC	Professor Raji Masoud	40810	2	capture
-6011	N3DE	Professor Morgan Parser	40810	1	capture
-6011	N3E0	Unicorn Commander Ryker	257305	1	capture
-2154532	N510	Lingering Soul	95356	2	capture
-2154532	N514	Hezak the Immortal	159966	1	capture
+2154775		Collector	251772	105	capture
+2161329		Wailing Spirit	217022	39	capture
+6011		Arenae Leader	247728	1	capture
+6011		Cloaked Squadron Leader	251772	2	capture
+2154775		Curator - Rimah'Uri	254028	1	capture
+6011		Andrine Richard	26153	2	capture
+6011		Stockton Bass	276913	2	capture
+6011		Lindsay Wriste	40816	1	capture
+6011		Professor Raji Masoud	40810	2	capture
+6011		Professor Morgan Parser	40810	1	capture
+6011		Unicorn Commander Ryker	257305	1	capture
+2154532		Lingering Soul	95356	2	capture
+2154532		Hezak the Immortal	159966	1	capture
 760	NION	Unionist	26092	24	capture
 700	OGEE	Omni-Pol Guard	249667	15	capture
 2154532	OGEL	Dominus Ummoh the Pedagogue	26078	1	capture
@@ -1033,12 +972,10 @@ playfield	hash	name	monsterdata	sightings	source
 760	VINI	Virologist Niskala	26135	1	capture
 6011	VLQU	Specialist - Rimah'Khaz	254084	9	capture
 6011	WESF	Ensign - Ilari'Ra	256462	10	capture
-760	X070	Cyrus Cervenak	26088	5	capture
-760	X0F6	Kirby Schatz	26101	4	capture
--	QDD9	Bound Dryad	209082	2	capture
+760		Cyrus Cervenak	26088	5	capture
+760		Kirby Schatz	26101	4	capture
+-		Bound Dryad	209082	2	capture
 9042	BGSA	Burning Shadow	209136	19	capture
-6011	N3C8	Combat Medic - Xoch'Uri	251776	16	capture
-6011	N3C6	Ensign - Iian	276976	29	capture
 4370	CHMH	Ensign - Ilari'Heru	254028	2	capture
 4365,4367	FWFB	Ensign - Ilari'Heru	254028	2	capture
 4370	HWDU	Ensign - Jaax'Sinuh	253920	11	capture
@@ -1047,29 +984,16 @@ playfield	hash	name	monsterdata	sightings	source
 4370	WHPC	Ensign - Jaax'Sinuh	253920	11	capture
 4367	WHLB	Ensign - Rimah'Sinuh	251786	4	capture
 4370	XMTC	Ensign - Rimah'Sinuh	251786	4	capture
-6011	N3C5	Kamikaze Duster	262933	1	capture
-566	N4C2	Nolan Deslandes	26149	1	capture
+566		Nolan Deslandes	26149	1	capture
 6553	LUSN	Omni-Pol Guard	249667	15	capture
-700	N518	Omni-Pol Guard	249667	15	capture
 6553	ONGA	Omni-Pol Guard	249667	15	capture
-9042	N3B5	One Who Obeys Precepts	22802	2	capture
-9042	N3B6	One Who Obeys Precepts	22802	2	capture
-9042	N3B7	One Who Obeys Precepts	22802	2	capture
-9042	N3B8	One Who Obeys Precepts	22802	2	capture
-9042	N3B9	One Who Obeys Precepts	22802	2	capture
-9042	N3BA	One Who Obeys Precepts	22802	2	capture
-9042	N3BB	One Who Obeys Precepts	22802	2	capture
-9042	N3BC	One Who Obeys Precepts	22802	2	capture
-9042	N3BD	One Who Obeys Precepts	22802	2	capture
-4689	N5D2	Or-Mada of the Furious Fists	214067	2	capture
-6011	N3C9	Protector - Jaax'Sinuh	256026	11	capture
-6041	N3CB	Protector - Jaax'Sinuh	256026	11	capture
-615	N4C9	Robin Raag	165195	8	capture
-6011	N3CC	Specialist - Rimah'Khaz	254084	10	capture
-6011	N3CE	Technician Grade III - Ankari'Ra	256026	4	capture
-760	N4D2	Unionist Ringleader	26139	14	capture
-560	N50C	Virologist Niskala	26135	1	capture
-1943	Q116	Sempiternal Guardian	42981	2	capture
+9042		One Who Obeys Precepts	22802	2	capture
+4689		Or-Mada of the Furious Fists	214067	2	capture
+6011		Protector - Jaax'Sinuh	256026	11	capture
+6041		Protector - Jaax'Sinuh	256026	11	capture
+615		Robin Raag	165195	8	capture
+560		Virologist Niskala	26135	1	capture
+1943		Sempiternal Guardian	42981	2	capture
 585	CBAT	Clan Basic Attack Trainer	26151	3	capture
 540,585,586	CBQA	Clan Basic Quality Armorer	26139	5	capture
 585	CBQE	Clan Basic Quantum Engineer	26090	1	capture
@@ -1085,31 +1009,30 @@ playfield	hash	name	monsterdata	sightings	source
 540	FEHI	Female High Commander	26090	3	capture
 586	H236	Fresh Clan Bountyhunter	26088	2	capture
 540	MABL	Male Blade	26097	3	capture
-585	N1EA	Pietro Molla	165186	2	capture
-585	N1EB	Dodga Demercel	26084	1	capture
-540	N1FD	Sirocco	40818	1	capture
-586	N4CA	Bjorn Krax	26074	2	capture
-586	N4DB	Nuts & Bolts	43352	2	capture
-540	Q11B	Fresh Clan Bodyguard	26101	2	capture
-585	Q123	Swiftflutter the Supa Pheared	17655	1	capture
-585	Q124	Impaler Beza the Heartless Gutter	38387	4	capture
-585	Q127	Servohead Hyper-ZX177-T5	17649	2	capture
-585	Q128	Chipbot ElectroStor-5K006-T7	17649	1	capture
-585	Q12C	Spiteshriek the Screaming Roller	17687	2	capture
-585	Q12F	Bitterbite the Plagued Biter	17657	1	capture
-585	Q130	Bloodbite the Virulent Stabber	17657	1	capture
-585	Q13B	Scruffy the Voracious	30352	2	capture
-585	Q13C	Scruffy of the Pack	30352	1	capture
-585	Q13D	Rabidfang the Hungry	30352	1	capture
-585	Q13F	Zutumi'Hyestan Zam'Krastipus	41369	2	capture
-585	Q141	Gartange'Kew Arig'Gustorpat	41369	1	capture
-585	Q143	Nokata'Kew A'Golanrit	41369	2	capture
-585	Q144	Clan Basic Tradeskills Merchant	26139	1	capture
+585		Pietro Molla	165186	2	capture
+585		Dodga Demercel	26084	1	capture
+540		Sirocco	40818	1	capture
+586		Bjorn Krax	26074	2	capture
+586		Nuts & Bolts	43352	2	capture
+540		Fresh Clan Bodyguard	26101	2	capture
+585		Swiftflutter the Supa Pheared	17655	1	capture
+585		Impaler Beza the Heartless Gutter	38387	4	capture
+585		Servohead Hyper-ZX177-T5	17649	2	capture
+585		Chipbot ElectroStor-5K006-T7	17649	1	capture
+585		Spiteshriek the Screaming Roller	17687	2	capture
+585		Bitterbite the Plagued Biter	17657	1	capture
+585		Bloodbite the Virulent Stabber	17657	1	capture
+585		Scruffy the Voracious	30352	2	capture
+585		Scruffy of the Pack	30352	1	capture
+585		Rabidfang the Hungry	30352	1	capture
+585		Zutumi'Hyestan Zam'Krastipus	41369	2	capture
+585		Gartange'Kew Arig'Gustorpat	41369	1	capture
+585		Nokata'Kew A'Golanrit	41369	2	capture
+585		Clan Basic Tradeskills Merchant	26139	1	capture
 586	REWR	Reprogrammed Warbot	273570	11	capture
 545	TIRT	Tirbo Ratcatcher	26092	4	capture
-560	N4EC	Buzzsaw Metal Grinder	45874	12	capture
-586	Q147	Buzzsaw Metal Grinder	45874	12	capture
-540	Q11E	Female High Commander	26090	3	capture
+560		Buzzsaw Metal Grinder	45874	12	capture
+586		Buzzsaw Metal Grinder	45874	12	capture
 750	AAHO	Abandoned Hope	260513	1	capture
 800	ARES	Arbiter's Herald	165194	1	capture
 750	CYEX	Cyborg Executioner	17639	3	capture
@@ -1124,82 +1047,45 @@ playfield	hash	name	monsterdata	sightings	source
 750	SNGU	Sentinel Guard	26092	32	capture
 750	WASV	Wasteland Scavenger	30352	11	capture
 750	DACT	Dragonclaw Knight	95352	27	capture
-610	N443	Assault Commander Pax	26090	1	capture
-550	N44F	Assault Commander Sleek	26090	1	capture
-4872	N395	Brisk Dryad	209082	3	capture
-4364	N40E	Clan Liaison	257054	6	capture
-610	N548	Cyborg Fixer	17647	1	capture
-670	N43D	Death Squad	267084	18	capture
-610	N52F	Dr. Hercules Lincoln	258744	1	capture
-4872	N22A	Dr. Marko Steffensen	268104	1	capture
-687	N1A4	Elian Zuwadza	258744	1	capture
-565	N208	Ethel Anthony	248060	1	capture
-655	N4C1	Fia Lou	26090	3	capture
-670	N441	Force Recon Commander 191	267048	1	capture
-4872	N226	Fourth Watch Down	22802	1	capture
-566	N1E2	Good Time Party Mixer	26151	1	capture
-551	N4B7	High Commander Fielding	26092	1	capture
-551	N4BA	High Commander Fredrickson	26092	1	capture
-551	N4B9	High Commander Hoover	203724	1	capture
-4310	N5CA	Hwall	209354	1	capture
-4872	N23A	Jackson Turnfloat	268105	1	capture
-6013	N3E2	Julia DeSilva	26076	2	capture
-735	N1D6	Mr. Blake	245897	1	capture
-610	N43C	OT Special Forces	267084	5	capture
-566	N1FE	Ofoz	26139	2	capture
-4364	N40F	Omni-Tek Observer	26088	6	capture
-4872	N22C	One Who Remembers The Past	22802	2	capture
-4872	N227	Operator Xum-Nar Dal	247042	1	capture
-550	N447	Outpost Sentry	267084	6	capture
-6013	N470	Outzone Supplier	26092	2	capture
-655	N1F6	Peacekeeper Constad	26092	3	capture
-795	N1EF	Quintus Romulus	26139	1	capture
-566	N1E6	Sprysi D'Lere	274389	2	capture
-4005	N245	Stephen Richards	26131	1	capture
-687	N1D5	Sydney Finn	258346	1	capture
-4605	N243	The Retainer Of Ergo	22802	2	capture
-550	N4E0	Trash King Lackey	43352	1	capture
-6013	N3DA	Unicorn Commander Labbe	257305	3	capture
-6013	N3D5	Unicorn Coordinator	40818	4	capture
-4364	N410	Unicorn Security Administrator	247033	6	capture
-4605	N370	Victor Nonya	26092	1	capture
-4686	N25F	Visionist Bhotaar-Hes Dal	247042	1	capture
-4310	N299	Weaver of Malice	209354	12	capture
-630	N43F	Assault Trooper	249667	6	capture
-625	N454	Babyface	40065	1	capture
-625	N455	Bileswarm Worker	31909	10	capture
-625	N533	Cyborg Aggressor	17639	9	capture
-625	N534	Cyborg Constructor	17641	8	capture
-625	N536	Cyborg Techwrecker	17639	1	capture
-620	N436	Data Encryption Terminal	273577	1	capture
-620	N434	Drill Sergeant Nortin	273427	1	capture
-625	N457	Drill Surgeon	38385	1	capture
-625	N458	Fearplanter	38394	2	capture
-716	N4D1	Lieutenant Echholt	245898	1	capture
-630	N445	Major Woon	267170	1	capture
-615	N1F9	Sean Powell	40810	1	capture
-566	N4B3	Warden Ystanes	26097	1	capture
-600	N5AD	Black Hat	26092	5	capture
-710	N1F5	Commander Kend Ash	246862	1	capture
-600	N5AE	Crypto Cracker	26151	5	capture
-710	N301	Elliot Fairlane	26097	1	capture
-567	N1E8	Leona	254460	1	capture
-710	N1F3	Lieutenant Antonio Neal	26092	1	capture
-567	N205	Mary-Ann	248078	1	capture
-600	N537	Nanobot Hacker	26137	5	capture
-710	N4D2	OT Party Mixer	26137	1	capture
-700	N51A	Omni-Pol Commissioner Lee	262966	1	capture
-700	N51B	Omni-Pol Elite Guard	249667	2	capture
-505	N532	Anun Slicer	38389	12	capture
-505	N4D0	Dr. Henrik Stevenson	26092	1	capture
-505	N568	General Freewheeler	26092	1	capture
-505	N5B5	Nanomutant	38394	16	capture
-505	N538	Sandcrawler	205934	14	capture
-505	N54B	Supply Master Eel	26135	1	capture
-790	N1FB	Deidre Lux	26076	1	capture
-790	N1EC	Eddie	26097	1	capture
-790	N1E9	Gianna Molla	254445	1	capture
-550	N4DF	Trash King	45873	1	capture
+4364		Clan Liaison	257054	6	capture
+4872		Dr. Marko Steffensen	268104	1	capture
+687		Elian Zuwadza	258744	1	capture
+565		Ethel Anthony	248060	1	capture
+655		Fia Lou	26090	3	capture
+4872		Fourth Watch Down	22802	1	capture
+566		Good Time Party Mixer	26151	1	capture
+551		High Commander Hoover	203724	1	capture
+4872		Jackson Turnfloat	268105	1	capture
+735		Mr. Blake	245897	1	capture
+566		Ofoz	26139	2	capture
+4364		Omni-Tek Observer	26088	6	capture
+4872		One Who Remembers The Past	22802	2	capture
+4872		Operator Xum-Nar Dal	247042	1	capture
+655		Peacekeeper Constad	26092	3	capture
+566		Sprysi D'Lere	274389	2	capture
+4005		Stephen Richards	26131	1	capture
+687		Sydney Finn	258346	1	capture
+4605		The Retainer Of Ergo	22802	2	capture
+6013		Unicorn Commander Labbe	257305	3	capture
+4364		Unicorn Security Administrator	247033	6	capture
+4605		Victor Nonya	26092	1	capture
+4686		Visionist Bhotaar-Hes Dal	247042	1	capture
+4310		Weaver of Malice	209354	12	capture
+625		Babyface	40065	1	capture
+625		Bileswarm Worker	31909	10	capture
+620		Data Encryption Terminal	273577	1	capture
+625		Fearplanter	38394	2	capture
+716		Lieutenant Echholt	245898	1	capture
+566		Warden Ystanes	26097	1	capture
+710		Commander Kend Ash	246862	1	capture
+710		Elliot Fairlane	26097	1	capture
+567		Leona	254460	1	capture
+710		Lieutenant Antonio Neal	26092	1	capture
+567		Mary-Ann	248078	1	capture
+600		Nanobot Hacker	26137	5	capture
+710		OT Party Mixer	26137	1	capture
+790		Deidre Lux	26076	1	capture
+790		Gianna Molla	254445	1	capture
 111	EXDP	Bronto Mama	30346	1	capture
 111	EXDP	Leet	17655	25	capture
 1862	DS02	Leet	17655	25	capture
@@ -1213,122 +1099,38 @@ playfield	hash	name	monsterdata	sightings	source
 565	TTTK	Mornitor	22794	12	capture
 655	BRMS	Bronto Mama	30346	1	capture
 750	SILZ	Leet	17655	25	capture
-4542	N563	Devoted Enel Thar-Ilad	214072	1	capture
-4542	N5A0	Diviner Enel Wei-Nuir	214072	1	capture
-4542	N562	Ecclesiast Enel Gil	214078	1	capture
-4680	N57E	Garboil Chi Shere	208635	1	capture
-4543	N383	Hiathlin Lookout	209203	1	capture
-4877	N239	One Who Greets Wanderers	22802	1	capture
-4872	N225	One Who Points The Way	22802	1	capture
-4532	N5D6	Portal Technician	26103	1	capture
-4881	N5D3	Rugged Girder	212842	1	capture
-4543	N386	Shiver Spider	209354	6	capture
-4542	N581	Sipius Enel Mara-Ilad	214072	1	capture
-4542	N2A7	Somphos Brunee	209082	1	capture
-4872	N3A5	Tower Keeper Tagnat	208912	1	capture
-4881	N218	Vanward Four	22802	1	capture
-4542	N573	Watcher Enel Mara-Cama	214067	1	capture
-4880	N330	Aggressive Beit	17691	8	capture
-4880	N331	Beit	17691	38	capture
-4880	N274	Boulder Rafter	212842	2	capture
-4881	N333	Canine Mongrel	40071	5	capture
-4880	N335	Crusty Eremite	209143	2	capture
-4881	N336	Girder Runt	212842	5	capture
-4880	N344	Gluarash	208904	14	capture
-4881	N110	Gross Spider	209354	2	capture
-4880	N279	Highlands Spider	209354	6	capture
-4880	N339	Limping Beit	17691	7	capture
-4880	N348	Mossy Girder	212186	32	capture
-4881	N33A	Mutant Granite Spider	209354	5	capture
-4881	N217	One Who Fears Corruption	22802	1	capture
-4880	N349	Or-Moda	214067	13	capture
-4880	N33C	Or-Moda Torka	214067	5	capture
-4880	N24E	Scouting Panorama	22802	1	capture
-4880	N34F	Valirash	208904	9	capture
-4880	N0F7	Bending Eremite	209143	1	capture
-4880	N276	Canyon Spider	209354	6	capture
-4880	N0F8	Coiling Eremite	209158	3	capture
-4880	N334	Coma-Eltah	208565	2	capture
-4880	N277	Corrupted Shadowleet	226880	10	capture
-4880	N0F9	Crinkling Eremite	209158	2	capture
-4880	N219	Laila Saleem	26090	1	capture
-4880	N257	Miya Okuma	165179	1	capture
-4880	N250	One Who Will Always Listen	22802	1	capture
-4880	N24F	One Whose Words Are Jumbled	22802	1	capture
-4880	N259	Shawn Ramsey	263052	1	capture
-4880	N21E	Technologist Frank Jobin	263581	1	capture
-4005	N240	One Who Asks The Unasked	22802	1	capture
-4005	N23F	One Who Talks With The Past	22802	1	capture
-695	N55A	Alvin Odeleder	26135	1	capture
-4321	N59F	Craig-Or of Preservation	208640	1	capture
-4321	N554	Danny Sawyer	26139	1	capture
-4321	N375	Demon of Water	209434	9	capture
-4321	N5A9	Environmental Test Unit 3	259253	1	capture
-4321	N5AA	Environmental Test Unit 4	259253	1	capture
-4320	N54C	Frost Demon	209434	6	capture
-4321	N376	Frosty Rafter	212846	20	capture
-4320	N53D	Frosty Rafter - Marked by Vanya	212846	6	capture
-4321	N35F	Frozen Rafter	212846	13	capture
-4320	N5A5	Hiisi Runner	159966	5	capture
-565	N204	Investigator Marciello	26086	1	capture
-4320	N235	Jaden Next	26084	1	capture
-695	N4DD	Metalomania	43352	1	capture
-4321	N232	Miska Verone	26082	1	capture
-4320	N555	One Who Lights The Way	22802	1	capture
-620	N43E	Perimeter Enforcement	26097	8	capture
-4321	N5CF	Spirit Trapper	209361	1	capture
-4321	N362	Taigan Razorclaw	209022	20	capture
-4321	N5B1	Taigan Stalker - Marked by Vanya	209022	11	capture
-4321	N558	Two-Time Maloney	26097	1	capture
-4320	N54D	White Dryad	209082	25	capture
-4321	N233	Zaven Areyan	40805	1	capture
-4320	N234	Baxter Graves	26157	1	capture
-4627	N264	Ecclesiast Cama Thar	214119	1	capture
-4320	N360	Jagged Slither	214479	10	capture
-4627	N263	Sipius Cama Path-Ilad	214083	1	capture
-4627	N38F	Watcher Cama Hume-Ulma	214083	1	capture
-800	N1E4	Aleksei Innokenti	258669	1	capture
-665	N1F8	David Meyers	26159	1	capture
-800	N1E5	Ina Charlotta Kern	258667	1	capture
-665	N435	Jon Solare	26097	1	capture
-800	N1E3	Peter Roland	165187	1	capture
-800	N206	Scientist Maud Stevens	40814	1	capture
-665	N4E4	Vulture Feuder	30363	29	capture
-6011	N3D1	Andrine Richard	26153	1	capture
-6011	N3BF	Arenae Leader	247728	1	capture
-6011	N3C1	Cloaked Squadron Leader	251772	1	capture
-6011	N3C8	Combat Medic - Xoch'Uri	251776	8	capture
-560	N4DE	Cyborg Brigadier General	17637	7	capture
-560	N4DF	Cyborg Lieutenant Colonel	17645	12	capture
-6011	N3D8	Dr. Hugo Hernandez	275449	1	capture
-6011	N3C6	Ensign - Iian	276976	18	capture
-6011	N3C5	Kamikaze Duster	262933	1	capture
-6011	N3DB	Lindsay Wriste	40816	1	capture
-760	N4D0	Militant Unionist	249667	2	capture
-700	N518	Omni-Pol Guard	249667	6	capture
-6011	N3DE	Professor Morgan Parser	40810	1	capture
-6011	N3DC	Professor Raji Masoud	40810	1	capture
-6011	N3E1	Sheri Tater	275450	1	capture
-6011	N3CC	Specialist - Rimah'Khaz	254084	5	capture
-6011	N3D3	Stockton Bass	276913	1	capture
-6011	N3CE	Technician Grade III - Ankari'Ra	256026	2	capture
-6011	N3E0	Unicorn Commander Ryker	257305	1	capture
-760	N4D1	Unionist Agitator Scarpese	262966	1	capture
-760	N4D2	Unionist Ringleader	26139	6	capture
-545	N1D8	Annie Kingsglade	258661	1	capture
-586	N4CA	Bjorn Krax	26074	1	capture
-540	N1DA	Calista Zazzera	274388	1	capture
-585	N1EB	Dodga Demercel	26084	1	capture
-585	N1FF	Eco Red	274289	1	capture
-540	N1F0	Eleanor Kiamarli	262965	1	capture
-585	N4E0	Hammer Beast	30383	3	capture
-586	N4DB	Nuts & Bolts	43352	1	capture
-585	N1EA	Pietro Molla	165186	1	capture
-540	N1FC	Ramon Bauer	246449	1	capture
-545	N1D9	Robert Ryan	258663	1	capture
-540	N1FD	Sirocco	40818	1	capture
-540	N303	Stella Barnes	26137	1	capture
-545	N1F2	Warden Ystanes	26097	1	capture
+4872		One Who Points The Way	22802	1	capture
+4881		Rugged Girder	212842	1	capture
+4542		Somphos Brunee	209082	1	capture
+4881		Gross Spider	209354	2	capture
+4880		Bending Eremite	209143	1	capture
+4880		Coiling Eremite	209158	3	capture
+4880		Crinkling Eremite	209158	2	capture
+4880		One Whose Words Are Jumbled	22802	1	capture
+4005		One Who Talks With The Past	22802	1	capture
+4321		Craig-Or of Preservation	208640	1	capture
+4321		Demon of Water	209434	9	capture
+4321		Frozen Rafter	212846	13	capture
+4321		Spirit Trapper	209361	1	capture
+4320		White Dryad	209082	25	capture
+800		Aleksei Innokenti	258669	1	capture
+800		Ina Charlotta Kern	258667	1	capture
+800		Peter Roland	165187	1	capture
+665		Vulture Feuder	30363	29	capture
+560		Cyborg Brigadier General	17637	7	capture
+560		Cyborg Lieutenant Colonel	17645	12	capture
+6011		Dr. Hugo Hernandez	275449	1	capture
+6011		Sheri Tater	275450	1	capture
+760		Unionist Agitator Scarpese	262966	1	capture
+545		Annie Kingsglade	258661	1	capture
+540		Calista Zazzera	274388	1	capture
+585		Eco Red	274289	1	capture
+540		Eleanor Kiamarli	262965	1	capture
+585		Hammer Beast	30383	3	capture
+540		Ramon Bauer	246449	1	capture
+545		Robert Ryan	258663	1	capture
+540		Stella Barnes	26137	1	capture
+545		Warden Ystanes	26097	1	capture
 4322	OUWV	Adumbrate Shadow	209136	0	inferred
 4320	ACSX	Anticipating Six	22802	0	inferred
 4541	ARIM	Archbile Imp	209319	0	inferred

@@ -13,7 +13,7 @@ All files are UTF-8, tab-separated, with one header line.
 | data/spawn-names.tsv | 3320 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
 | data/spawn-groups.tsv | 611 | Spawn points named from Live sightings or guides (documented, 0 sightings); `database` and `inferred` = not seen on this map; several names = the point spawns a group, weighted by sightings. |
 | data/mission-npcs.tsv | 27 | NPCs seen inside missions, by mission type (Master of Silence and Master of Nanovoid = Alien Mothership bosses). |
-| data/spawn-bodies.tsv | 1537 | Body (MonsterData) seen for a spawn hash; `inferred` = not seen, deduced from identical mob pictures (0 sightings). |
+| data/spawn-bodies.tsv | 1339 | Body (MonsterData) seen for a spawn hash; `inferred` = not seen, deduced from identical mob pictures (0 sightings). |
 | data/npcs.tsv | 2588 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
 | data/npc-size-speed.tsv | 6877 | Scale (percent) and run speed by name and level. |
 | data/npc-stats.tsv | 6751 | Other stats by name (stat number = AO stat id). |
@@ -22,7 +22,7 @@ All files are UTF-8, tab-separated, with one header line.
 | data/npc-weapons.tsv | 112 | Weapon items NPCs attacked with, by name. |
 | data/spawn-weapons.tsv | 491 | Weapons per spawn hash. |
 | data/weapon-pools.tsv | 233 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
-| data/npc-looks.tsv | 1590 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
+| data/npc-looks.tsv | 1514 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
 | data/missing-spawns.tsv | 2163 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
 | data/named-spots.tsv | 93 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
@@ -47,6 +47,7 @@ See `recovered/README.md`: NPC dialogue packs, recorded NPC behaviour and server
 - **playfield**: the zone id as the game uses it. Ids of 1,000,000 and above are dungeon instances.
 - **hash**: the 4-letter id of a spawn point in the game data. The same hash can appear in several playfields.
 - **monsterdata**: the body record id (stat 359). `monsterdata.tsv` names each one as the game client does.
+- **empty hash** (`spawn-bodies.tsv`, `npc-looks.tsv`, `weapon-pools.tsv`): the NPC is known by name, but no stock spawn code is known for it. `spawn-weapons.tsv` and `template-looks.tsv` still have some codes that are not in the game client's spawn records.
 - **levels**: comma-separated levels seen. `playfields` is a comma-separated list.
 - **stat**: the game's stat number, e.g. 360 = scale.
 - **x z**: map coordinates in the playfield, in metres.
