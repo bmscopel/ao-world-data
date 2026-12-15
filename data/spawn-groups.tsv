@@ -27,10 +27,12 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 551	BSPZ	one name	Guard Patroller:1	1	2.0	capture
 551	CUET	one name	Scout Patroller:1	1	2.0	capture
 551	HA02	one name	Hammer Breeder:1	0		inferred
+551	HA03	one name	Hammer Bull:1	0		inferred
 551	HO02	one name	Wasteprowler:1	0		inferred
 551	MFKH	group	Guard Patroller:6, Scout Patroller:3, Defense Patroller:3	12	2.0	capture
 551	PX01	one name	Frail Pixie:1	0		inferred
 551	PX02	one name	Pixie:1	0		inferred
+551	SP06	one name	Stabber Scorpiod:1	0		inferred
 551	SS01	group	Tac-V85 Outlaw:1, Bloodcreeper:1, Claw-C22 Fugitive:1, Tac-V85 Fugitive:1	4	12.4	capture
 551	SS03	one name	Boneheaded Bloodcreeper:1	1	10.5	capture
 551	TDKU	one name	Defense Patroller:1	1	2.0	capture
@@ -43,6 +45,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 565	BRMS	group	Quickpinch of the Brood:1, Quicksting the Desert Prowler:1	2	0.2	capture
 565	TTTK	one name	The Tinker:1	0		inferred
 567	RH04	one name	Rhinoman Apprentice:1	0		inferred
+570	CMRY	one name	Communications Relay Tower:1	0		database
 570	THBN	one name	Thin Bernice:1	1	0.7	capture
 585	BMMN	one name	Swiftflutter the Supa Pheared:1	1	0.3	capture
 585	BMMO	one name	Impaler Beza the Heartless Gutter:1	1	0.5	capture
@@ -114,9 +117,12 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 665	H238	one name	Rookie Bountyhunter:1	0		database
 665	H780	one name	Rookie OT Spy:1	0		database
 670	HA02	one name	Hammer Breeder:1	1	8.2	capture
+670	HA03	one name	Hammer Bull:1	0		database
 670	HO02	one name	Wasteprowler:1	1	13.6	capture
 670	OAAE	one name	OT Advanced Tradeskills Merchant:1	1	2.1	capture
 670	OBBS	one name	OT Basic Tradeskills Merchant:1	1	1.1	capture
+670	SP06	one name	Stabber Scorpiod:1	0		database
+670	SS01	one name	Bloodcreeper:1	0		database
 670	SS03	one name	Boneheaded Bloodcreeper:1	0		inferred
 685	PAMO	one name	Info Disk:1	1	1.0	capture
 685	RUMA	one name	RKMR Representative:1	0		inferred
@@ -138,8 +144,11 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 750	DACT	one name	Dream Catcher:23	23	2.0	capture
 750	EISE	one name	Entvined Specialist:4	4	2.0	capture
 750	ENFR	one name	Entvined First Sergeant:1	1	0.1	capture
+750	RR07	one name	Epidemic Rollerrat:1	0		database
+750	RR08	one name	Plague Rollerrat:1	0		database
 750	SGMO	one name	Sergeant Major Sovic:1	1	0.4	capture
 790	AUON	one name	Auxiliary One-Third:1	0		database
+791	NNVR	group	Rashida Ardman:1, Melissia Toussand:1	0		database
 795	H019	group	Rookie Clan Martial Artist:2, Rookie Clan Fixer:1	3	21.9	capture
 795	H124	one name	Rookie Clan Enforcer:1	0		inferred
 795	MAWT	group	Male Watcher:1, Rookie Clan Spy:1	2	9.6	capture
@@ -152,8 +161,10 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 800	RUMA	one name	RKMR Representative:1	0		inferred
 800	WDAH	one name	Leet:1	1	12.5	capture
 800	WIBN	one name	William Barnes:1	0		inferred
+950	OTGD	one name	Guide:1	0		database
 1186	BWCM	one name	Bartender:1	0		inferred
 1187	BWCM	one name	Bartender:1	0		inferred
+1836	ADDA	one name	A Dancing Fool:1	0		database
 1840	H919	one name	OT Citizen - Adult Solitus Female:1	0		database
 1840	H921	one name	OT Citizen - Adult Opifex Female:1	0		database
 1840	OPMU	one name	OT Party Mixer:1	0		inferred
@@ -165,13 +176,75 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 1862	CL16	one name	Ancient Clawfinger:1	0		capture
 1862	HO08	one name	Frother:1	0		capture
 1862	N051	one name	Dragor Krupp:1	0		database
+1893	VIUE	one name	Coco:1	0		database
 1913	BWCM	one name	Bartender:1	0		inferred
+1913	SLQU	one name	Captain Lewison:1	0		database
 1941	CUHB	one name	Captain "Rik-Rak" Jones:1	0		documented
 1943	RBSO	one name	Reborn Soldier:1	0		inferred
 1943	SMGA	one name	Sempiternal Guardian:2	2	0.6	capture
 2020	CSQW	one name	Clan Superior Quality Weaponsdealer:1	0		inferred
 2021	CSQA	one name	Clan Superior Quality Armorer:1	0		inferred
 2043	OAAA	one name	OT Advanced Quality Augmenter:1	0		database
+3000	OTGD	one name	Guide:1	0		inferred
+3001	OTGD	one name	Guide:1	0		inferred
+3002	OTGD	one name	Guide:1	0		inferred
+3003	OTGD	one name	Guide:1	0		inferred
+3004	OTGD	one name	Guide:1	0		inferred
+3005	OTGD	one name	Guide:1	0		inferred
+3006	OTGD	one name	Guide:1	0		inferred
+3007	OTGD	one name	Guide:1	0		inferred
+3008	OTGD	one name	Guide:1	0		inferred
+3009	OTGD	one name	Guide:1	0		inferred
+3010	OTGD	one name	Guide:1	0		inferred
+3011	OTGD	one name	Guide:1	0		inferred
+3012	OTGD	one name	Guide:1	0		inferred
+3013	OTGD	one name	Guide:1	0		inferred
+3014	OTGD	one name	Guide:1	0		inferred
+3015	OTGD	one name	Guide:1	0		inferred
+3016	OTGD	one name	Guide:1	0		inferred
+3017	OTGD	one name	Guide:1	0		inferred
+3018	OTGD	one name	Guide:1	0		inferred
+3019	OTGD	one name	Guide:1	0		inferred
+3020	OTGD	one name	Guide:1	0		inferred
+3021	OTGD	one name	Guide:1	0		inferred
+3022	OTGD	one name	Guide:1	0		inferred
+3023	OTGD	one name	Guide:1	0		inferred
+3024	OTGD	one name	Guide:1	0		inferred
+3025	OTGD	one name	Guide:1	0		inferred
+3026	OTGD	one name	Guide:1	0		inferred
+3027	OTGD	one name	Guide:1	0		inferred
+3028	OTGD	one name	Guide:1	0		inferred
+3029	OTGD	one name	Guide:1	0		inferred
+3030	OTGD	one name	Guide:1	0		inferred
+3031	OTGD	one name	Guide:1	0		inferred
+3032	OTGD	one name	Guide:1	0		inferred
+3033	OTGD	one name	Guide:1	0		inferred
+3034	OTGD	one name	Guide:1	0		inferred
+3035	OTGD	one name	Guide:1	0		inferred
+3036	OTGD	one name	Guide:1	0		inferred
+3037	OTGD	one name	Guide:1	0		inferred
+3038	OTGD	one name	Guide:1	0		inferred
+3039	OTGD	one name	Guide:1	0		inferred
+3040	OTGD	one name	Guide:1	0		inferred
+3041	OTGD	one name	Guide:1	0		inferred
+3042	OTGD	one name	Guide:1	0		inferred
+3043	OTGD	one name	Guide:1	0		inferred
+3044	OTGD	one name	Guide:1	0		inferred
+3045	OTGD	one name	Guide:1	0		inferred
+3046	OTGD	one name	Guide:1	0		inferred
+3047	OTGD	one name	Guide:1	0		inferred
+3048	OTGD	one name	Guide:1	0		inferred
+3049	OTGD	one name	Guide:1	0		inferred
+3050	OTGD	one name	Guide:1	0		inferred
+3051	OTGD	one name	Guide:1	0		inferred
+3052	OTGD	one name	Guide:1	0		inferred
+3053	OTGD	one name	Guide:1	0		inferred
+3054	OTGD	one name	Guide:1	0		inferred
+3055	OTGD	one name	Guide:1	0		inferred
+3056	OTGD	one name	Guide:1	0		inferred
+3057	OTGD	one name	Guide:1	0		inferred
+3058	OTGD	one name	Guide:1	0		inferred
+3059	OTGD	one name	Guide:1	0		inferred
 3060	NEGD	one name	Guide:1	0		inferred
 3061	NEGD	one name	Guide:1	0		inferred
 3062	NEGD	one name	Guide:1	0		inferred
@@ -195,11 +268,14 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 3089	NEGD	one name	Guide:1	0		inferred
 4005	AHVE	one name	Ashen Viper:1	0		inferred
 4005	AHVI	group	Ashen Viper:2, Chimera Crawler:1	3	20.4	capture
+4005	BZSI	one name	Blazing Spirit:1	0		database
 4005	BZST	one name	Blazing Spirit:27	27	2.0	capture
 4005	CAEM	one name	Calamity Eremite:1	0		inferred
 4005	FECH	one name	Fiery Chimera:1	0		inferred
 4005	FEMT	one name	Fiendish Mortiig:1	0		inferred
+4005	OAOL	one name	Or-Mada of Flaming Barrels:1	0		inferred
 4005	OAOP	one name	Or-Mada of Preservation:1	0		inferred
+4005	ODOS	one name	Or-Mada of the Furious Fists:1	0		inferred
 4005	SKER	one name	Sparkling Eremite:1	0		database
 4005	WCSA	one name	Wicked Shadow:1	0		inferred
 4021	UVPT	one name	Colonel Christie Wamala:1	0		database
@@ -369,11 +445,13 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4313	KMEG	one name	Guard:1	0		inferred
 4313	NURS	one name	Nurse Rosemary James:1	0		inferred
 4313	SCDR	one name	Scientist Drake Rodriguez:1	0		inferred
+4320	FLPE	one name	Len-Dasa:1	0		database
 4320	FYRF	one name	Frosty Rafter - Marked by Vanya:10	10	203.0	capture
 4320	JHBL	one name	Incarnator:1	0		inferred
 4320	LGCI	one name	Kuir-Kaleth, The Custodian:1	0		inferred
 4320	MHCL	one name	Cur-Baat:1	0		inferred
 4320	MXUM	one name	El-Karat:1	1	0.3	capture
+4320	ODOP	one name	Or-Mada of Protection:1	0		database
 4320	TVJS	group	El-Korat:1, El-Feret - Marked by Vanya:1	2	26.0	capture
 4320	UIBY	one name	El-Feret - Marked by Vanya:1	0		database
 4320	YUGE	one name	Yuttos Penumbra Geosurvey Dog:1	0		database
@@ -399,7 +477,12 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4337	SHWN	one name	Shadowy Wings:1	0		inferred
 4337	SKEE	one name	Shadow Eremite:1	0		database
 4337	VAHO	one name	Voracious Horror:1	0		inferred
+4354	UBBZ	one name	Uncle Bazzit:1	0		database
 4374	AEMD	one name	Alien Medic:1	0		inferred
+4374	IUAI	one name	Immature Alien Vector:1	0		database
+4374	TPFY	one name	General - Jaax'Uri:1	0		database
+4374	UITR	one name	Unicorn Trooper:1	0		database
+4374	UOTP	one name	Unicorn Trooper:1	0		database
 4380	HEMO	one name	Decontamination Unit:1	0		database
 4381	HEMO	one name	Decontamination Unit:1	0		database
 4382	HEMO	one name	Decontamination Unit:1	0		database
@@ -414,13 +497,18 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4540	BCHS	one name	Sun-Len:1	0		inferred
 4540	CDSI	one name	Cascading Spirit:1	0		inferred
 4540	JHBL	one name	Incarnator:1	0		inferred
+4540	LABR	one name	Len-Dosa:1	0		database
 4540	LEND	one name	Len-Lendar:1	0		inferred
+4540	OAOE	one name	Or-Mada of Preservation:1	0		inferred
+4540	OMOE	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4540	OPOO	one name	Or-Mada of Protection:1	0		inferred
 4540	PGUS	one name	Craig-Or:1	0		inferred
 4540	QBSU	one name	Cama-El:1	0		inferred
 4540	SASY	one name	Stalking Slayer:1	0		inferred
 4540	SLSI	one name	Slinking Spirit:1	0		inferred
 4540	VNGW	one name	Cur-Baat:1	0		inferred
 4541	CRON	one name	Cron-Or:1	0		inferred
+4541	LABR	one name	Len-Dosa:1	0		inferred
 4541	QBSU	one name	Cama-El:1	0		inferred
 4541	VOHO	one name	Voracious Horror:1	0		inferred
 4542	LEND	one name	Len-Lendar:1	0		inferred
@@ -432,7 +520,9 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4543	CIOR	one name	Craig-Or:2	2	83.8	capture
 4543	ICSH	one name	Icy Shadow:1	0		inferred
 4543	LEND	one name	Len-Lendar:1	0		inferred
+4543	OAOE	one name	Or-Mada of Preservation:1	0		inferred
 4543	OAOU	one name	Or-Mada of the Furious Fists:1	0		database
+4543	OMOI	one name	Or-Mada of Flaming Barrels:1	0		inferred
 4543	PGUS	one name	Craig-Or:2	2	0.2	capture
 4543	QBSU	group	Cama-El:4, Sun-Len:3, Cron-Or:1	8	0.0	capture
 4543	ZDGY	one name	Son-Len:1	0		inferred
@@ -447,14 +537,36 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4604	ACCO	one name	Confused Colonist:1	0		inferred
 4604	ARTV	one name	Colonist:1	0		inferred
 4605	ANGA	one name	Anansi Guardian:54	54	55.0	capture
+4605	BGSI	one name	Blazing Spirit:1	0		database
+4605	CNWS	group	Antediluvian Spinetooth:1, Hoary Spinetooth:1	0		database
+4605	COOI	one name	Craig-Or of Flaming Barrels:1	0		database
 4605	CPOS	one name	Craig-Or of Preservation:1	0		inferred
+4605	CROC	one name	Craig-Or of Protection:1	0		database
 4605	FIMO	one name	Fiendish Mortiig:1	0		inferred
 4605	GDOD	one name	Guardian of Discord:1	1	24.8	capture
+4605	HLOH	one name	Heckler of Harmony:1	0		database
+4605	HRSN	group	Hoary Spinetooth:7, Antediluvian Spinetooth:1, Marsh Lizard:1	0		database
 4605	HSZL	one name	Anansi Serf:3	3	10.5	capture
+4605	INVO	group	Infernal Vortexoid:2, Marsh Lizard:1	0		database
 4605	JHBL	one name	Incarnator:1	0		inferred
+4605	KOQL	one name	Antediluvian Spinetooth:1	0		database
+4605	KTGT	group	Hoary Spinetooth:1, Marsh Lizard:1	0		database
+4605	MRLZ	group	Marsh Lizard:4, Antediluvian Spinetooth:1	0		database
 4605	MSLI	one name	Marsh Lizard:60	60	6.2	capture
+4605	MSLZ	group	Marsh Lizard:5, Hoary Spinetooth:1	0		database
+4605	NGYR	one name	Hoary Spinetooth:1	0		database
+4605	NISP	one name	Noxious Spinetooth:1	0		database
 4605	NOSC	one name	Notum Scourge:1	0		inferred
+4605	NXSP	one name	Noxious Spinetooth:1	0		database
+4605	PISN	one name	Primeval Spinetooth:1	0		database
+4605	PMSN	one name	Antediluvian Spinetooth:1	0		database
+4605	RPFF	group	Antediluvian Spinetooth:4, Hoary Spinetooth:1	0		database
+4605	VRVQ	group	Antediluvian Spinetooth:4, Marsh Lizard:1	0		database
+4605	VYLS	one name	Hoary Spinetooth:1	0		database
+4605	VYXY	group	Antediluvian Spinetooth:1, Hoary Spinetooth:1	0		database
 4605	WISH	one name	Wicked Shadow:1	0		inferred
+4605	XBUC	one name	Hoary Spinetooth:1	0		database
+4605	ZPTC	one name	Antediluvian Spinetooth:1	0		database
 4621	SLSI	one name	Slinking Spirit:1	0		inferred
 4621	VNGW	one name	Cur-Baat:1	0		inferred
 4622	PGUS	one name	Craig-Or:1	0		inferred
@@ -479,17 +591,38 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4630	FLEC	one name	Follower Eckel-Wox Mord:1	0		database
 4630	QBSU	one name	Cama-El:1	0		inferred
 4630	ZDGY	one name	Son-Len:1	0		inferred
+4678	EMOI	one name	El-Mada, Official of Contention:1	0		database
+4678	OAOE	one name	Or-Mada of Preservation:1	0		database
 4678	OAOU	one name	Or-Mada of the Furious Fists:1	0		database
+4678	OMOE	one name	Or-Mada of Gear & Ammo:1	0		database
+4678	OMOI	one name	Or-Mada of Flaming Barrels:1	0		database
+4678	OPOO	one name	Or-Mada of Protection:1	0		database
+4679	EAOC	one name	El-Mada, Official of Contention:1	0		database
+4679	OAOE	one name	Or-Mada of Preservation:1	0		database
 4679	OAOU	one name	Or-Mada of the Furious Fists:1	0		database
+4679	OMOE	one name	Or-Mada of Gear & Ammo:1	0		database
+4679	OMOI	one name	Or-Mada of Flaming Barrels:1	0		database
+4679	OPOO	one name	Or-Mada of Protection:1	0		database
 4681	CFOI	one name	Craig-Or of Flaming Barrels:1	0		inferred
 4681	CIOC	one name	Craig-Or of Protection:1	0		inferred
 4681	CIOP	one name	Craig-Or of the Furious Fists:1	0		inferred
+4682	EAOI	one name	El-Mada, Official of Composure:1	0		database
+4682	OAOA	one name	Or-Mada of Flaming Barrels:1	0		database
 4682	OAOG	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4682	OOOE	one name	Or-Mada of Protection:1	0		database
 4682	OROU	one name	Or-Mada of the Furious Fists:1	0		inferred
+4683	CAOU	one name	Craig-Or of the Furious Fists:1	0		inferred
+4683	CROA	one name	Craig-Or of Flaming Barrels:1	0		inferred
+4684	EMOC	one name	El-Mada, Official of Humility:1	0		database
+4684	ODOL	one name	Or-Mada of Flaming Barrels:1	0		database
 4684	OMOP	one name	Or-Mada of Protection:1	0		inferred
+4684	OOOP	one name	Or-Mada of the Furious Fists:1	0		database
 4684	OROE	one name	Or-Mada of Gear & Ammo:1	0		inferred
 4684	OROP	one name	Or-Mada of Preservation:1	0		inferred
+4685	EDOI	one name	El-Mada, Official of Humility:1	0		database
+4685	ODOL	one name	Or-Mada of Flaming Barrels:1	0		database
 4685	OMOP	one name	Or-Mada of Protection:1	0		inferred
+4685	OOOP	one name	Or-Mada of the Furious Fists:1	0		database
 4685	OROE	one name	Or-Mada of Gear & Ammo:1	0		inferred
 4685	OROP	one name	Or-Mada of Preservation:1	0		inferred
 4687	CAOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
@@ -497,29 +630,66 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4687	CFOU	one name	Craig-Or of the Furious Fists:1	0		inferred
 4687	CGOA	one name	Craig-Or of Flaming Barrels:1	0		inferred
 4687	CPOE	one name	Craig-Or of Preservation:1	0		inferred
+4688	EAOE	one name	El-Mada, Official of Sequence:1	0		database
+4688	ODOF	one name	Or-Mada of Flaming Barrels:1	0		database
+4688	ODOP	one name	Or-Mada of Protection:1	0		database
+4688	OMOR	one name	Or-Mada of Preservation:1	0		database
+4688	OMOU	one name	Or-Mada of the Furious Fists:1	0		database
+4689	EDOC	one name	El-Mada, Official of Sequence:1	0		database
+4689	ODOF	one name	Or-Mada of Flaming Barrels:1	0		database
+4689	ODOP	one name	Or-Mada of Protection:1	0		database
+4689	OMOR	one name	Or-Mada of Preservation:1	0		database
+4689	OMOU	one name	Or-Mada of the Furious Fists:1	0		database
 4690	CFOE	one name	Craig-Or of Preservation:1	0		inferred
 4690	CIOM	one name	Craig-Or of Flaming Barrels:1	0		inferred
 4690	CIOU	one name	Craig-Or of the Furious Fists:1	0		inferred
 4690	CROM	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4690	SAOI	one name	Son-Len, Official of Accomplishment:1	0		database
 4691	CFOE	one name	Craig-Or of Preservation:1	0		inferred
 4691	CIOM	one name	Craig-Or of Flaming Barrels:1	0		inferred
 4691	CIOU	one name	Craig-Or of the Furious Fists:1	0		inferred
 4691	CROM	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4691	SNOL	one name	Son-Len, Official of Accomplishment:1	0		database
+4692	ELOI	one name	El-Mada, Official of Vitality:1	0		database
 4692	OAOF	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4692	OAOL	one name	Or-Mada of Flaming Barrels:1	0		database
 4692	OAOP	one name	Or-Mada of Preservation:1	0		inferred
 4692	OAOR	one name	Or-Mada of Protection:1	0		inferred
+4692	ODOS	one name	Or-Mada of the Furious Fists:1	0		database
+4693	EAOL	one name	El-Mada, Official of Vitality:1	0		database
 4693	OAOF	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4693	OAOL	one name	Or-Mada of Flaming Barrels:1	0		database
 4693	OAOP	one name	Or-Mada of Preservation:1	0		inferred
 4693	OAOR	one name	Or-Mada of Protection:1	0		inferred
+4693	ODOS	one name	Or-Mada of the Furious Fists:1	0		database
 4694	CEOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4694	COOI	one name	Craig-Or of Flaming Barrels:1	0		database
 4694	CPOS	one name	Craig-Or of Preservation:1	0		inferred
+4694	CROC	one name	Craig-Or of Protection:1	0		database
+4694	SFOX	one name	Son-Len, Official of Execution:1	0		database
+4694	SUDV	one name	Soul Devourer:1	0		database
 4695	CEOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
+4695	COOI	one name	Craig-Or of Flaming Barrels:1	0		database
 4695	CPOS	one name	Craig-Or of Preservation:1	0		inferred
+4695	CROC	one name	Craig-Or of Protection:1	0		database
+4695	SXOU	one name	Son-Len, Official of Execution:1	0		database
 4696	IEPP	one name	Greedy Shade:1	0		inferred
+4696	KAQM	one name	Cur-Men:1	0		database
 4696	MCCG	one name	Or-Iga:1	0		database
+4696	OMOF	one name	Or-Mada of the Furious Fists:1	0		database
+4696	OMOO	one name	Or-Mada of Protection:1	0		database
+4696	OROG	one name	Or-Mada of Gear & Ammo:1	0		database
+4696	OROL	one name	Or-Mada of Flaming Barrels:1	0		database
+4696	PJBD	one name	El-Korat:1	0		database
+4696	SCKY	one name	El-Karat:1	0		database
 4697	SROL	one name	Sun-Len:1	1	9.7	capture
+4698	EAOF	one name	El-Mada, Official of Composure:1	0		database
+4698	OAOA	one name	Or-Mada of Flaming Barrels:1	0		database
 4698	OAOG	one name	Or-Mada of Gear & Ammo:1	0		inferred
+4698	OOOE	one name	Or-Mada of Protection:1	0		database
 4698	OROU	one name	Or-Mada of the Furious Fists:1	0		inferred
+4699	CAOU	one name	Craig-Or of the Furious Fists:1	0		inferred
+4699	CROA	one name	Craig-Or of Flaming Barrels:1	0		inferred
 4805	CBSD	one name	Cenobite Shadow:1	0		inferred
 4805	CRGU	one name	Crypt Guardian:1	0		inferred
 4805	DACE	one name	Dark Cenobite:1	0		inferred
@@ -529,6 +699,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4805	NECR	one name	Necromancer:1	0		inferred
 4805	SKIN	one name	Skincrawler:1	0		inferred
 4805	XNQA	one name	Abyss Serpent:1	0		inferred
+4872	AXIS	one name	Corrupt Spirit:1	0		database
 4872	CAOA	one name	Craig-Or of Gear & Ammo:1	0		inferred
 4872	CFOT	one name	Craig-Or of Protection:1	0		inferred
 4872	CFOU	one name	Craig-Or of the Furious Fists:1	0		inferred
@@ -542,21 +713,36 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 4872	LRDR	one name	Lurking Dryad:3	3	47.9	capture
 4872	LRDY	one name	Lurking Dryad:1	1	0.2	capture
 4872	NRYN	one name	Or-Moda:1	0		inferred
+4872	ODOL	one name	Or-Mada of Flaming Barrels:1	0		database
+4872	OOOP	one name	Or-Mada of the Furious Fists:1	0		database
 4872	RPSP	one name	Reprobate Spirit:1	0		inferred
 4872	SKDY	one name	Skulking Dryad:2	2	67.6	capture
+4872	TWKE	one name	Nen-Or:1	0		database
 4872	URAM	one name	Auram-Cur:1	1	6.0	capture
 4872	VESI	one name	Vile Spirit:1	0		inferred
+4872	WBJE	one name	Sun-Len:1	0		database
 4872	XQUG	one name	Calan-Cur:1	1	3.7	capture
+4872	XVDY	one name	Cron-Or:1	0		database
+4872	YKNS	one name	Eile-Len:1	0		database
 4873	PIAE	one name	Peristaltic Aversion:1	0		inferred
 4873	PIAM	one name	Peristaltic Abomination:1	0		inferred
+4873	POEE	one name	Pothole Eremite:1	0		database
+4880	BGER	one name	Bending Eremite:1	0		database
 4880	BNEM	one name	Bending Eremite:1	0		inferred
 4880	BURR	one name	Boulder Rafter:1	0		inferred
+4880	CAOU	one name	Craig-Or of the Furious Fists:1	0		database
 4880	CICA	one name	Chimeran Canine:11	11	201.3	capture
 4880	CNEI	one name	Crinkling Eremite:4	4	155.1	capture
 4880	CRET	one name	Crinkling Eremite:4	4	150.8	capture
+4880	CROA	one name	Craig-Or of Flaming Barrels:1	0		database
+4880	IUIR	one name	Craig-Or:1	0		database
 4880	JHBL	one name	Incarnator:1	0		inferred
 4880	MDAC	one name	Coma-Eltah:1	0		database
+4880	OAOA	one name	Or-Mada of Flaming Barrels:1	0		inferred
+4880	OOOE	one name	Or-Mada of Protection:1	0		inferred
+4880	RRLU	one name	Len-We:1	0		database
 4880	SHFF	group	Ercorash:4, Granite Spider:1, Arcorash:1	6	7.7	capture
+4880	SZEY	one name	Len-Dasa:1	0		database
 4880	TREM	one name	Twirling Eremite:1	0		inferred
 4880	WLJY	one name	Cur-Baat:1	0		inferred
 4881	GSSE	one name	Gross Spider:2	2	70.5	capture
@@ -576,6 +762,9 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 6011	SMAL	one name	Slimy Alien Plant:1	1	2.9	capture
 6011	SMAN	one name	Slimy Alien Plant:1	1	0.3	capture
 6011	THPV	one name	Steven Rogne:1	0		documented
+6012	DRBP	one name	Dust Brigade Superior Commando:1	0		database
+6012	DSBP	one name	Dust Brigade Commando:1	0		database
+6012	LHKD	one name	Dust Brigade Technician:1	0		database
 6014	AKFL	one name	Collector:1	0		inferred
 6014	KPKW	one name	Protector - Jaax'Sinuh:1	0		inferred
 6020	UCGU	one name	Unicorn Guard:1	0		inferred
@@ -594,11 +783,16 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 6553	WSSC	one name	Rollerrat:1	0		inferred
 6553	WTSO	one name	Angry Minibull:1	0		inferred
 6553	YODE	one name	Leet:1	0		inferred
+7001	ARVI	one name	Arbiter Vincenzo Palmiero:1	0		database
+7012	JUAG	one name	Alien Agency Handler:1	0		database
 7012	MLCR	one name	Mr Carlsberg:1	0		inferred
+7012	SNAG	one name	Senior Agency Handler:1	0		database
 8020	BFBU	one name	Breiflabb Blumbo:1	0		inferred
 8020	CUEL	one name	Cultist Elder:1	0		inferred
 8020	CUSC	one name	Cultist Silencer:1	0		inferred
 8020	SAHO	one name	Shambling Horror:1	0		inferred
+9042	KFQM	one name	Kolaana:1	0		database
+9042	LDNI	one name	Malah-Fama:1	0		database
 9070	CUIS	one name	Architect Striker:1	0		database
 9070	DDSH	one name	Deranged Shopper:1	0		inferred
 9070	KGLT	one name	Stim Fiend:1	0		database

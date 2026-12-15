@@ -224,7 +224,7 @@ playfield	hash	name	monsterdata	sightings	source
 4320,4688,4689	OMOR	Or-Mada of the Furious Fists	214067	0	capture
 4312,4676	OMOS	Or-Mada of the Furious Fists	214067	0	capture
 4320,4688,4689	OMOU	Or-Mada of the Furious Fists	214067	0	capture
-4688		Or-Mada of the Furious Fists	214067	0	capture
+4688	OMOU	Or-Mada of the Furious Fists	214067	0	capture
 750	BGGO	Bog Golem	214982	0	capture
 4872	CYGE	Cranky Golem	214982	0	capture
 4872	CYGL	Cranky Golem	214982	0	capture
@@ -988,7 +988,7 @@ playfield	hash	name	monsterdata	sightings	source
 6553	LUSN	Omni-Pol Guard	249667	15	capture
 6553	ONGA	Omni-Pol Guard	249667	15	capture
 9042		One Who Obeys Precepts	22802	2	capture
-4689		Or-Mada of the Furious Fists	214067	2	capture
+4689	OMOU	Or-Mada of the Furious Fists	214067	2	capture
 6011		Protector - Jaax'Sinuh	256026	11	capture
 6041	KPKW	Protector - Jaax'Sinuh	256026	11	capture
 615		Robin Raag	165195	8	capture

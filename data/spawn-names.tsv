@@ -423,7 +423,7 @@ playfield	hash	name	monsterdata	levels	source
 615	MAGU	Male Guard	26139	90-109	database
 615	MALI	Male Lieutenant	26088	150-162	database
 615	N050	Rob Mackey		200	database
-615	N051	Dragor Krupp		200	database
+615	N051	Dragor Krupp	26139	200	capture
 615	SEPW	Sean Powell		200-200	documented
 615	TNOR	Harbinger of The One		186-200	database
 620	DAEC	Data Encryption Terminal		200	database

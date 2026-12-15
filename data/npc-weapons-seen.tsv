@@ -1,0 +1,1785 @@
+playfield	name	levels	kind	weapons	item_names	instances	source
+120	De'Valos' Attendant	250-250	hand	157855,157855@6	Edge of the Tarasque	1	capture
+120	Ghasap's Minion	106-106	hand	125426,125426@6	Birch Torch	1	capture
+120	Ghasap's Minion	103-110	hand	125427,125428@6	Quality Torch	4	capture
+120	Ghasap's Minion	100-109	hand	125429,125430@6	Outstanding Torch	5	capture
+120	Ghasap's Minion	104-109	hand	125431,125432@6	Engraved Torch	4	capture
+120	Ghasap's Minion	103-110	hand	158295,158296@6	Well-Worn Antiquated Sword	14	capture
+120	Ghasap's Minion	101-110	hand	158322,158322@6	Corroded Blade	18	capture
+120	Ghasap's Minion	101-110	natural	GSW1:158309,158310	GhasapMinion2ndAtk_001	21	capture
+120	Jaded Lizard	108-119	natural	PZW3:121015,121016+PZW2:121012,121013+PZW1:121009,121010	PitlizardFlyfirebreath_001+PitlizardFirebreath_001+PitlizardBite_001	2	capture
+120	Man-At-Arms	250-250	hand	130169,130170@6	Polished MTI Sword	3	capture
+120	Man-At-Arms	250-250	hand	130170,130170@6	Polished MTI Sword	65	capture
+120	Scarred Lizard	109-109	natural	PZW3:121015,121016+PZW2:121012,121013+PZW1:121009,121010	PitlizardFlyfirebreath_001+PitlizardFirebreath_001+PitlizardBite_001	1	capture
+505	1st Class Defense Private	200-217	hand	254488,254489@6	Kyr'Ozch Carbine	6	capture
+505	1st Class Defense Private	200-219	hand	254490,254491@6	Kyr'Ozch Carbine	3	capture
+505	1st Class Defense Private	201-210	hand	254516,254517@6	Kyr'Ozch Submachine Gun	3	capture
+505	1st Class Defense Private	200-230	hand	254518,254519@6	Kyr'Ozch Submachine Gun	12	capture
+505	1st Class Defense Private	200-231	hand	254593,254594@6	Kyr'Ozch Crossbow	8	capture
+505	1st Class Defense Private	219-219	hand	254595,254595@6	Kyr'Ozch Crossbow	1	capture
+505	1st Class Defense Private	200-225	hand	254595,254596@6	Kyr'Ozch Crossbow	7	capture
+505	1st Class Guard Private	200-229	hand	254488,254489@6	Kyr'Ozch Carbine	4	capture
+505	1st Class Guard Private	200-214	hand	254490,254491@6	Kyr'Ozch Carbine	6	capture
+505	1st Class Guard Private	200-200	hand	254516,254517@6	Kyr'Ozch Submachine Gun	1	capture
+505	1st Class Guard Private	200-200	hand	254518,254519@6	Kyr'Ozch Submachine Gun	2	capture
+505	1st Class Guard Private	200-231	hand	254593,254594@6	Kyr'Ozch Crossbow	5	capture
+505	1st Class Guard Private	200-212	hand	254595,254596@6	Kyr'Ozch Crossbow	4	capture
+505	1st Class Scout Private	200-200	hand	254488,254489@6	Kyr'Ozch Carbine	5	capture
+505	1st Class Scout Private	203-220	hand	254490,254491@6	Kyr'Ozch Carbine	3	capture
+505	1st Class Scout Private	200-208	hand	254516,254517@6	Kyr'Ozch Submachine Gun	5	capture
+505	1st Class Scout Private	200-231	hand	254518,254519@6	Kyr'Ozch Submachine Gun	5	capture
+505	1st Class Scout Private	200-225	hand	254593,254594@6	Kyr'Ozch Crossbow	3	capture
+505	1st Class Scout Private	218-218	hand	254595,254595@6	Kyr'Ozch Crossbow	1	capture
+505	1st Class Scout Private	200-221	hand	254595,254596@6	Kyr'Ozch Crossbow	5	capture
+505	Anun Slicer	109-134	natural	AUW2:120688,120689+AUW1:120685,120686	AnunFeet_001+AnunClaw_001	2	capture
+505	Female Knight Guard	160-160	hand	122798,122799@6	Sharp Sword of Sir Galahad	1	capture
+505	Female Veteran Knight Guard	180-180	hand	121983,121984@6	Senior Katana	1	capture
+505	General Freewheeler	250-250	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+505	General Kaehler Jr.	300-300	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+505	Hardened OT Techwrecker	93-97	hand	121565,121565@6	Worn Oak Bo	4	capture
+505	Information Officer Stiller	250-250	hand	122291,122291@6	Premium Kolt PDW-37	1	capture
+505	Male Veteran Knight Guard	185-185	hand	121985,121986@6	Professional Katana	3	capture
+505	Seasoned OT Enforcer	140-140	hand	121564,121564@6	Worn Baseball Bat	1	capture
+505	Seasoned OT Exterminator	95-101	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+505	Seasoned OT Meta-Physicist	140-140	hand	121566,121566@6	Meta Shield	1	capture
+505	Seasoned OT Soldier	126-126	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+505	Sergeant Brad	220-220	hand	122904,122904@6	Premium Minielectronium	1	capture
+505	Sergeant Eddy	220-220	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+505	Sergeant Frank	220-220	hand	122804,122804@6	Premium Sword of Sir Galahad	1	capture
+505	Sergeant Janet	220-220	hand	122234,122234@6	Premium Stigma Rifle	1	capture
+505	Sergeant Magenta	220-220	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+505	Sergeant Riff	220-220	hand	124262,124262@6	Vektor ND DRAGON Shotgun	1	capture
+505	Sergeant Rocky	220-220	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+505	Supply Master Eel	300-300	hand	203574,203574@6	Longshot	1	capture
+505	Veteran Male Knight Patroller	172-172	hand	121981,121982@6	Sharp Katana	1	capture
+540	Captain Cante Hawk	220-220	hand	214201,214201@6	Metropolis Blaster	2	capture
+540	Clan Basic Quality Armorer	196-196	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+540	Clan Basic Quality Pharmacist	192-192	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+540	Clan Computer Merchant	191-191	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+540	Clan Container Supplier	198-198	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+540	Clan Food Provider	183-183	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+540	Clan Male Prison Guard	185-185	hand	125037,125037@6	Balanced Joint Clans Patriot	1	capture
+540	Clan Male Prison Guard	192-192	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+540	Clan Organization Items Merchant	182-182	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+540	Clan Party Mixer	185-185	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+540	Clan Tailor	185-185	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+540	Eleanor Kiamarli	220-220	hand	121801,121801@6	Cast-Off Disaffiliation Sniper	1	capture
+540	Female Blade	188-188	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	2	capture
+540	Female High Commander	199-199	hand	125037,125037@6	Balanced Joint Clans Patriot	1	capture
+540	Female Watcher	104-104	hand	125036,125037@6	Balanced Joint Clans Patriot	2	capture
+540	Female Watcher	99-99	hand	153976,153976@6	Hellspinner Shock Cannon	2	capture
+540	Fresh Clan Agent	7-7	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+540	Fresh Clan Bodyguard	10-10	hand	121564,121564@6	Worn Baseball Bat	1	capture
+540	Fresh Clan Bureaucrat	8-8	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+540	Fresh Clan Doctor	9-9	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+540	Male Blade	194-194	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	2	capture
+540	Male High Commander	200-200	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	1	capture
+540	Male Watcher	98-98	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	1	capture
+540	Male Watcher	91-91	hand	125036,125036@6	Balanced Joint Clans Patriot	1	capture
+540	Male Watcher	95-95	hand	153976,153976@6	Hellspinner Shock Cannon	2	capture
+540	Ramon Bauer	250-250	hand	121807,121807@6	Disaffiliation Sniper	1	capture
+540	Vanguard Commander	250-250	hand	121801,121801@6	Cast-Off Disaffiliation Sniper	2	capture
+540	Vanguard Commander	250-250	hand	121811,121811@6	Balanced Disaffiliation Sniper	1	capture
+540	Vanguard Watcher	250-250	hand	121801,121801@6	Cast-Off Disaffiliation Sniper	1	capture
+540	Vanguard Watcher	250-250	hand	121803,121803@6	Over-Tuned Disaffiliation Sniper	4	capture
+540	Vanguard Watcher	250-250	hand	121807,121807@6	Disaffiliation Sniper	1	capture
+540	Vanguard Watcher	250-250	hand	121811,121811@6	Balanced Disaffiliation Sniper	1	capture
+540	Vanguard Watcher	250-250	hand	121813,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+540	Vanguard Watcher	250-250	hand	121814,121815@6	Deluxe Disaffiliation Sniper	1	capture
+540	Vanguard Watcher	250-250	hand	121816,121816@6	Premium Disaffiliation Sniper	1	capture
+545	Mr. Gibs	50-50	hand	253883,253883@6	Briefcase with Hidden Compartment	1	capture
+545	Tirbo Ratcatcher	30-30	hand	130607,130607@6	XXX-Plumbo Beer Can	1	capture
+545	Vanguard Commander	200-200	hand	121813,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+545	Vanguard Watcher	200-200	hand	121799,121799@6	Ill-Treated Disaffiliation Sniper	1	capture
+545	Vanguard Watcher	200-200	hand	121801,121801@6	Cast-Off Disaffiliation Sniper	1	capture
+545	Vanguard Watcher	200-200	hand	121811,121811@6	Balanced Disaffiliation Sniper	2	capture
+545	Vanguard Watcher	200-200	hand	121812,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+545	Vanguard Watcher	200-200	hand	121814,121815@6	Deluxe Disaffiliation Sniper	2	capture
+545	Warden Ystanes	177-177	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	1	capture
+550	Andrea Machioni	200-200	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	2	capture
+550	Assault Commander Sleek	300-300	hand	265040,265040@6	Ofab Peregrine Mk 3	2	capture
+550	Assault Commander Sleek	300-300	natural	KKQQ:267095,267096	KickMoveProc_001	1	capture
+550	Clan Advanced Quality Pharmacist	197-197	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+550	Clan Superior Quality Armorer	186-186	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+550	Clan Superior Quality Weaponsdealer	175-175	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+550	Female Senior Watcher	126-126	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+550	Female Watcher	99-99	hand	125036,125036@6	Balanced Joint Clans Patriot	2	capture
+550	Female Watcher	100-100	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+550	Male Watcher	97-97	hand	125036,125036@6	Balanced Joint Clans Patriot	1	capture
+550	Male Watcher	100-100	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	2	capture
+550	Outpost Sentry	250-250	hand	265099,265100@6	Ofab Shark Mk 6	2	capture
+550	Outpost Sentry	250-250	hand	265101,265102@6	Ofab Shark Mk 6	10	capture
+550	Outpost Sentry	250-250	natural	KKQQ:267095,267096	KickMoveProc_001	7	capture
+550	Virulent Minibull	37-37	natural	MIW7:120964,120965+MIW6:120961,120962	MinibullKick_001+MinibullHeadbutt_001	1	capture
+551	1st Class Defense Patroller	200-200	hand	254518,254519@6	Kyr'Ozch Submachine Gun	1	capture
+551	1st Class Defense Patroller	200-200	hand	254593,254594@6	Kyr'Ozch Crossbow	3	capture
+551	1st Class Defense Patroller	200-200	hand	254595,254595@6	Kyr'Ozch Crossbow	1	capture
+551	1st Class Defense Patroller	231-231	hand	254595,254596@6	Kyr'Ozch Crossbow	1	capture
+551	1st Class Guard Patroller	200-200	hand	254488,254489@6	Kyr'Ozch Carbine	2	capture
+551	1st Class Guard Patroller	200-200	hand	254516,254517@6	Kyr'Ozch Submachine Gun	1	capture
+551	1st Class Guard Patroller	200-200	hand	254593,254594@6	Kyr'Ozch Crossbow	2	capture
+551	1st Class Guard Patroller	226-226	hand	254595,254596@6	Kyr'Ozch Crossbow	1	capture
+551	1st Class Scout Patroller	200-226	hand	254518,254519@6	Kyr'Ozch Submachine Gun	2	capture
+551	1st Class Scout Patroller	200-200	hand	254595,254596@6	Kyr'Ozch Crossbow	1	capture
+551	Apprentice Clan Meta-Physicist	20-26	hand	154898,154898@6+154930,154930@8	The Crotalus+Solar Guard	7	capture
+551	Clan Gridcourier	184-184	hand	280724,280724@6	Envy of the Xan	1	capture
+551	Clan Trader	28-31	hand	124315,124315@6	Ithaca Ki-8	3	capture
+551	Commander Bart	220-220	hand	124262,124262@6	Vektor ND DRAGON Shotgun	1	capture
+551	Commander Bo	160-160	hand	121890,121891@6	Deluxe Plasmaprojector	1	capture
+551	Commander Charm	220-220	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+551	Commander Cunning	220-220	hand	122904,122904@6	Premium Minielectronium	1	capture
+551	Commander Finch	220-220	hand	123285,123285@6	Premium Nova Flow - Mk IV	1	capture
+551	Commander Grieg	220-220	hand	122804,122804@6	Premium Sword of Sir Galahad	1	capture
+551	Commander Joe	160-160	hand	121890,121891@6	Deluxe Plasmaprojector	1	capture
+551	Commander Lang	220-220	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+551	Commander Mo	160-160	hand	121888,121889@6	Fine-Tuned Plasmaprojector	1	capture
+551	Coordinator Staple	250-250	hand	122291,122291@6	Premium Kolt PDW-37	1	capture
+551	Defense Patroller	162-162	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+551	Defense Patroller	150-150	hand	122592,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+551	Defense Patroller	157-165	hand	122593,122594@6	Deluxe Supernova Mk VI	3	capture
+551	Female Senior Watcher	123-123	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	1	capture
+551	Field Commander Lock	170-170	hand	159113,159114@6	Quality MTI - Russian Good Day	1	capture
+551	Field Commander Stock	234-234	natural	LBHE:202267,202268	ResistSpecificAttacks_001	1	capture
+551	Field Commander Wock	238-238	hand	124262,124262@6	Vektor ND DRAGON Shotgun	1	capture
+551	Freshman Clan Doctor	32-32	hand	206016,206016@6	Unhallowed Chalice	1	capture
+551	Guard Patroller	155-159	hand	122589,122590@6	Balanced Supernova Mk VI	4	capture
+551	Guard Patroller	151-151	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+551	Guard Patroller	152-152	hand	122592,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+551	Guard Patroller	150-164	hand	122593,122594@6	Deluxe Supernova Mk VI	2	capture
+551	High Commander Fielding	250-250	hand	123276,123276@6	Nova Flow - Mk IV	1	capture
+551	High Commander Fredrickson	300-300	hand	254492,254492@6	Kyr'Ozch Carbine	1	capture
+551	Lesser Anun Tearer	69-69	natural	AUW2:120688,120689+AUW1:120685,120686	AnunFeet_001+AnunClaw_001	1	capture
+551	Male Watch Leader	132-132	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	1	capture
+551	Neophyte Clan Adventurer	28-28	hand	267618,267618@8+274977,274977@6	Doctor's Left Hand of Grace+Reflex Pistol	1	capture
+551	Novice Clan Agent	48-48	hand	265283,265283@6	Ofab Cobra Mk 1	1	capture
+551	Rookie Clan Fixer	44-44	hand	265153,265154@6	Ofab Hawk Mk 1	1	capture
+551	Smug's Control Tower	200-200	natural	SBYM:202458,202459+DQQL:203470,201447	EnergyAttack2_001+EnergyAttack1_001	1	capture
+551	Stabber Scorpiod	33-36	natural	SCW3:121082,121083+SCW2:121078,121079+SCW1:121075,121076	ScorpiodHead_001+ScorpiodFeet_001+ScorpiodClaw_001	2	capture
+560	Amateur Clan Nanoshifter	10-10	hand	121570,121570@6	Solar-Powered Shotgun	2	capture
+560	Carte Blanche Liberator MK II	197-197	natural	CAW2:120780,120781+CAW1:120777,120778	CannonShot2_001+CannonShot1_001	1	capture
+560	Clan Advanced Quality Pharmacist	187-187	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+560	Clan Advanced Tradeskills Merchant	191-191	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+560	Cyborg 1st Lieutenant	161-161	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+560	Cyborg 2nd Lieutenant	152-152	hand	121810,121811@6	Balanced Disaffiliation Sniper	1	capture
+560	Cyborg 2nd Lieutenant	156-156	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+560	Cyborg Brigadier General	187-187	hand	121812,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+560	Cyborg Brigadier General	188-188	hand	121815,121815@6	Deluxe Disaffiliation Sniper	1	capture
+560	Cyborg Brigadier General	188-188	hand	122443,122443@6	Premium Mausser Particle Streamer	1	capture
+560	Cyborg Brigadier General	190-190	hand	123204,123205@6	Fine-Tuned Suppressor	1	capture
+560	Cyborg Brigadier General	186-186	hand	123208,123208@6	Premium Suppressor	1	capture
+560	Cyborg Brigadier General	189-189	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	1	capture
+560	Cyborg Brigadier General	187-187	hand	144116,144116@6	Senior Freedom Arms 4200	1	capture
+560	Cyborg Captain	170-170	hand	122441,122442@6	Deluxe Mausser Particle Streamer	1	capture
+560	Cyborg Captain	170-170	hand	144117,144118@6	First rate Freedom Arms 4200	1	capture
+560	Cyborg Captain	170-170	hand	144119,144119@6	Premium Freedom Arms 4200	1	capture
+560	Cyborg Colonel	185-185	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+560	Cyborg Colonel	183-183	hand	122595,122595@6	Premium Supernova Mk VI	1	capture
+560	Cyborg Colonel	181-181	hand	123090,123090@6	Senior Sleekblaster Major	1	capture
+560	Cyborg Colonel	183-183	hand	123243,123243@6	Fine-Tuned Nano-Charged Rifle	1	capture
+560	Cyborg Colonel	183-183	hand	123245,123246@6	Deluxe Nano-Charged Rifle	1	capture
+560	Cyborg Colonel	181-181	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	1	capture
+560	Cyborg Colonel	181-181	hand	144119,144119@6	Premium Freedom Arms 4200	1	capture
+560	Cyborg Corporal	101-101	hand	144109,144110@6	Freedom Arms 4200	1	capture
+560	Cyborg Corporal	106-106	hand	144111,144112@6	Quality Freedom Arms 4200	1	capture
+560	Cyborg Corporal	108-108	hand	144113,144114@6	Improved Freedom Arms 4200	1	capture
+560	Cyborg General	200-200	hand	121816,121816@6	Premium Disaffiliation Sniper	1	capture
+560	Cyborg General	200-200	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	1	capture
+560	Cyborg General	200-200	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+560	Cyborg General	200-200	natural	BRW3:120703,120704+BRW2:120700,120701	BreedmonsterKick_001+BreedmonsterLeftfist_001	1	capture
+560	Cyborg Lieutenant Colonel	180-180	hand	121814,121815@6	Deluxe Disaffiliation Sniper	1	capture
+560	Cyborg Lieutenant Colonel	180-180	hand	122228,122229@6	Balanced Stigma Rifle	1	capture
+560	Cyborg Lieutenant Colonel	176-176	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+560	Cyborg Lieutenant Colonel	176-176	hand	122234,122234@6	Premium Stigma Rifle	1	capture
+560	Cyborg Lieutenant Colonel	176-176	hand	122437,122438@6	Balanced Mausser Particle Streamer	1	capture
+560	Cyborg Lieutenant Colonel	179-179	hand	122441,122442@6	Deluxe Mausser Particle Streamer	1	capture
+560	Cyborg Lieutenant Colonel	178-178	hand	123090,123091@6	Senior Sleekblaster Major	1	capture
+560	Cyborg Lieutenant Colonel	179-179	hand	123092,123093@6	First-Rate Sleekblaster Major	1	capture
+560	Cyborg Lieutenant Colonel	179-179	hand	123094,123094@6	Premium Sleekblaster Major	1	capture
+560	Cyborg Lieutenant Colonel	179-179	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	1	capture
+560	Cyborg Lieutenant Colonel	178-178	hand	123206,123207@6	Deluxe Suppressor	1	capture
+560	Cyborg Lieutenant Colonel	176-176	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+560	Cyborg Major	172-172	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+560	Cyborg Major	171-171	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+560	Cyborg Major	175-175	hand	122234,122234@6	Premium Stigma Rifle	1	capture
+560	Cyborg Major	175-175	hand	122595,122595@6	Premium Supernova Mk VI	1	capture
+560	Cyborg Major	175-175	hand	123151,123151@6	Premium Heavy Gamma-Beamer	1	capture
+560	Cyborg Major	172-172	hand	123206,123207@6	Deluxe Suppressor	1	capture
+560	Cyborg Major	173-173	hand	123239,123240@6	Quality Nano-Charged Rifle	1	capture
+560	Cyborg Major	173-173	hand	123241,123242@6	Balanced Nano-Charged Rifle	1	capture
+560	Cyborg Master Sergeant	140-140	hand	122226,122227@6	Quality Stigma Rifle	1	capture
+560	Cyborg Master Sergeant	141-141	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+560	Cyborg Sergeant	125-125	hand	123143,123144@6	Quality Heavy Gamma-Beamer	1	capture
+560	Cyborg Staff Sergeant	130-130	hand	122226,122227@6	Quality Stigma Rifle	1	capture
+560	Female Protector	171-171	hand	124135,124135@6	ICC Arms SB21 Pale Winter Green Edition	3	capture
+560	Female Sentinel	150-150	hand	254565,254566@6	Kyr'Ozch Grenade Gun	1	capture
+560	Female Sentinel	160-160	hand	254579,254580@6	Kyr'Ozch Shotgun	1	capture
+560	Fresh Clan Adventurer	9-9	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+560	Greater Anun Tearer	145-145	natural	AUW2:120688,120689+AUW1:120685,120686	AnunFeet_001+AnunClaw_001	1	capture
+560	Male Prison Guard	175-175	hand	124134,124134@6	ICC Arms SB21 Orange Edition	3	capture
+560	Male Prison Guard	200-200	hand	124135,124135@6	ICC Arms SB21 Pale Winter Green Edition	3	capture
+560	Male Protector	181-181	hand	124133,124134@6	ICC Arms SB21 Orange Edition	3	capture
+560	Male Sentinel	199-199	hand	254565,254566@6	Kyr'Ozch Grenade Gun	1	capture
+560	Male Sentinel	190-200	hand	254581,254582@6	Kyr'Ozch Shotgun	2	capture
+560	Master Clan Techno-Architect	176-176	hand	121566,121566@6	Meta Shield	1	capture
+560	Novice Clan Robotbuilder	48-50	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+560	Rookie Clan Doctor	50-50	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+560	Rookie Clan Soldier	51-51	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+560	Seasoned Adventurer	125-127	hand	121567,121567@6	Solar-Powered Pistol	5	capture
+560	Seasoned Agent	141-143	hand	121568,121568@6	Solar-Powered Rifle	5	capture
+560	Seasoned Clan Hunter	127-127	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+560	Seasoned Clan Soldier	144-144	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+560	Seasoned Con Man	100-100	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+560	Seasoned Engineer	138-140	hand	121567,121567@6	Solar-Powered Pistol	7	capture
+560	Seasoned Fixer	132-135	hand	121571,121571@6	Solar-Powered Submachine Gun	7	capture
+560	Seasoned Martial Artist	125-129	hand	121565,121565@6	Worn Oak Bo	7	capture
+560	Seasoned OT Spy	137-137	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+560	Seasoned Soldier	133-135	hand	121569,121569@6	Solar-Powered Assault Rifle	6	capture
+560	Seasoned Trader	142-147	hand	121570,121570@6	Solar-Powered Shotgun	6	capture
+560	Skilled Clan Contract Killer	102-102	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+560	Skilled Contract Killer	106-110	hand	121568,121568@6	Solar-Powered Rifle	4	capture
+560	Skilled OT Lasersniper	125-125	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+560	Tough Clan Diversionist	158-161	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+560	Tough Clan Techwrecker	177-177	hand	121565,121565@6	Worn Oak Bo	1	capture
+560	Veteran Clan Bodyguard	192-192	hand	121564,121564@6	Worn Baseball Bat	1	capture
+560	Veteran Clan Lookout	173-179	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+560	Veteran Clan Manhunter	189-189	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+560	Veteran Clan Martial Artist	196-196	hand	121565,121565@6	Worn Oak Bo	1	capture
+560	Veteran Clan Scout	188-188	hand	121565,121565@6	Worn Oak Bo	1	capture
+560	Veteran Clan Soldier	194-194	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+565	Bartender	106-106	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+565	Basic Quality Weaponsdealer	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+565	Female Watcher	101-101	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	1	capture
+565	Female Watcher	90-90	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+565	Female Watcher	102-102	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	1	capture
+565	Food Provider	188-188	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+565	ICC Peacekeeper	91-103	hand	265090,265091@6	Ofab Shark Mk 5	15	capture
+565	ICC Peacekeeper	90-107	hand	265091,265091@6	Ofab Shark Mk 5	9	capture
+565	Investigator Marciello	190-190	hand	253353,253353@6	The briefcase of Gilbert Glove	2	capture
+565	Male Watcher	97-97	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	1	capture
+565	Senior ICC Representative	123-123	hand	265090,265091@6	Ofab Shark Mk 5	1	capture
+565	Senior ICC Representative	121-128	hand	265091,265091@6	Ofab Shark Mk 5	3	capture
+566	Food Provider	190-197	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+566	Furniture Merchant	187-187	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+566	Good Time Party Mixer	198-198	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+566	Male Prison Guard	200-200	hand	124134,124134@6	ICC Arms SB21 Orange Edition	1	capture
+566	Male Prison Guard	196-196	hand	124135,124135@6	ICC Arms SB21 Pale Winter Green Edition	1	capture
+566	Newland Militia Guard	203-220	hand	254588,254588@6	Kyr'Ozch Shotgun - Type 1	7	capture
+566	Newland Militia Guard	201-220	hand	254588,254589@6	Kyr'Ozch Shotgun - Type 1	18	capture
+566	Peacekeeper Coursey	250-250	hand	268701,268701@6	Wrist Datapad	1	capture
+566	The Ring Guard	220-220	hand	267158,267158@6	Dreadloch Modified Shark	4	capture
+566	Warden Ystanes	177-177	hand	124135,124135@6	ICC Arms SB21 Pale Winter Green Edition	1	capture
+567	Amateur Assassin	7-8	hand	121568,121568@6	Solar-Powered Rifle	3	capture
+567	Amateur OT Assassin	8-8	hand	121568,121568@6	Solar-Powered Rifle	5	capture
+567	Basic Quality Weaponsdealer	27-27	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+567	Food Provider	194-194	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+567	Fresh Hired Killer	6-6	hand	121568,121568@6	Solar-Powered Rifle	5	capture
+567	Fresh OT Bountyhunter	7-8	hand	121567,121567@6	Solar-Powered Pistol	5	capture
+567	Fresh OT Exterminator	6-6	hand	121567,121567@6	Solar-Powered Pistol	5	capture
+567	Fresh OT Hitman	7-8	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+567	Fresh Rogue	6-6	hand	121565,121565@6	Worn Oak Bo	8	capture
+567	Fresh Saboteur	6-6	hand	121568,121568@6	Solar-Powered Rifle	6	capture
+567	Newland Militia Guard	200-209	hand	254588,254589@6	Kyr'Ozch Shotgun - Type 1	4	capture
+570	Avenger Zshoron of the Fathomless Brood	199-199	natural	GLW4:163866,163867	GoldenBossSpecial_001	1	capture
+570	Cyborg Brigadier General	187-187	hand	122234,122234@6	Premium Stigma Rifle	1	capture
+570	Cyborg Brigadier General	188-188	hand	123094,123094@6	Premium Sleekblaster Major	1	capture
+570	Cyborg Colonel	181-181	hand	122443,122443@6	Premium Mausser Particle Streamer	1	capture
+570	Cyborg General	199-199	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+570	Cyborg General	199-200	hand	122232,122233@6	Deluxe Stigma Rifle	4	capture
+570	Cyborg General	200-200	hand	122234,122234@6	Premium Stigma Rifle	1	capture
+570	Cyborg General	199-199	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+570	Cyborg General	199-200	hand	122443,122443@6	Premium Mausser Particle Streamer	2	capture
+570	Cyborg General	200-200	hand	123090,123091@6	Senior Sleekblaster Major	1	capture
+570	Cyborg General	200-200	hand	123092,123093@6	First-Rate Sleekblaster Major	1	capture
+570	Cyborg General	199-199	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	1	capture
+570	Cyborg General	200-200	hand	123151,123151@6	Premium Heavy Gamma-Beamer	1	capture
+570	Cyborg General	199-200	hand	123206,123207@6	Deluxe Suppressor	2	capture
+570	Cyborg General	199-200	hand	123208,123208@6	Premium Suppressor	2	capture
+570	Cyborg General	199-199	hand	123245,123245@6	Deluxe Nano-Charged Rifle	1	capture
+570	Cyborg General	199-199	hand	123245,123246@6	Deluxe Nano-Charged Rifle	1	capture
+570	Cyborg General	199-199	hand	123247,123247@6	Premium Nano-Charged Rifle	1	capture
+570	Cyborg General	200-200	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	1	capture
+570	Cyborg General	200-200	hand	123665,123665@6	Premium Sentinels ETE Strike Gun	3	capture
+570	Cyborg General	199-199	hand	144116,144116@6	Senior Freedom Arms 4200	1	capture
+570	Cyborg General	200-200	hand	144119,144119@6	Premium Freedom Arms 4200	1	capture
+570	Cyborg General	199-200	natural	BRW3:120703,120704+BRW2:120700,120701	BreedmonsterKick_001+BreedmonsterLeftfist_001	3	capture
+570	Cyborg Lieutenant Colonel	176-176	hand	123151,123151@6	Premium Heavy Gamma-Beamer	1	capture
+570	Cyborg Lieutenant Colonel	178-178	hand	123247,123247@6	Premium Nano-Charged Rifle	1	capture
+570	Cyborg Lieutenant General	197-197	hand	121816,121816@6	Premium Disaffiliation Sniper	1	capture
+570	Cyborg Lieutenant General	196-198	hand	122232,122233@6	Deluxe Stigma Rifle	2	capture
+570	Cyborg Lieutenant General	195-195	hand	122441,122442@6	Deluxe Mausser Particle Streamer	1	capture
+570	Cyborg Lieutenant General	196-198	hand	122443,122443@6	Premium Mausser Particle Streamer	3	capture
+570	Cyborg Lieutenant General	196-196	hand	122595,122595@6	Premium Supernova Mk VI	1	capture
+570	Cyborg Lieutenant General	195-195	hand	123092,123093@6	First-Rate Sleekblaster Major	1	capture
+570	Cyborg Lieutenant General	195-195	hand	123094,123094@6	Premium Sleekblaster Major	1	capture
+570	Cyborg Lieutenant General	196-197	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	2	capture
+570	Cyborg Lieutenant General	196-196	hand	123206,123207@6	Deluxe Suppressor	1	capture
+570	Cyborg Lieutenant General	196-196	hand	123245,123246@6	Deluxe Nano-Charged Rifle	1	capture
+570	Cyborg Lieutenant General	195-195	hand	123247,123247@6	Premium Nano-Charged Rifle	1	capture
+570	Cyborg Lieutenant General	195-196	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	2	capture
+570	Cyborg Lieutenant General	196-196	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+570	Cyborg Lieutenant General	195-197	hand	123665,123665@6	Premium Sentinels ETE Strike Gun	3	capture
+570	Cyborg Lieutenant General	197-197	hand	144115,144116@6	Senior Freedom Arms 4200	1	capture
+570	Cyborg Lieutenant General	196-198	hand	144119,144119@6	Premium Freedom Arms 4200	6	capture
+570	Cyborg Lieutenant General	195-197	natural	BRW3:120703,120704+BRW2:120700,120701	BreedmonsterKick_001+BreedmonsterLeftfist_001	5	capture
+570	Cyborg Major	171-171	hand	123206,123207@6	Deluxe Suppressor	1	capture
+570	Cyborg Major General	193-193	hand	121814,121814@6	Deluxe Disaffiliation Sniper	2	capture
+570	Cyborg Major General	194-194	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+570	Cyborg Major General	191-191	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+570	Cyborg Major General	192-192	hand	122441,122442@6	Deluxe Mausser Particle Streamer	1	capture
+570	Cyborg Major General	192-192	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+570	Cyborg Major General	191-191	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+570	Cyborg Major General	192-192	hand	122595,122595@6	Premium Supernova Mk VI	2	capture
+570	Cyborg Major General	192-192	hand	123092,123093@6	First-Rate Sleekblaster Major	1	capture
+570	Cyborg Major General	191-193	hand	123094,123094@6	Premium Sleekblaster Major	3	capture
+570	Cyborg Major General	191-194	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	3	capture
+570	Cyborg Major General	193-193	hand	123151,123151@6	Premium Heavy Gamma-Beamer	1	capture
+570	Cyborg Major General	192-192	hand	123205,123205@6	Fine-Tuned Suppressor	1	capture
+570	Cyborg Major General	194-194	hand	123208,123208@6	Premium Suppressor	1	capture
+570	Cyborg Major General	192-192	hand	123245,123246@6	Deluxe Nano-Charged Rifle	2	capture
+570	Cyborg Major General	192-192	hand	123247,123247@6	Premium Nano-Charged Rifle	1	capture
+570	Cyborg Major General	192-192	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	1	capture
+570	Cyborg Major General	191-194	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	2	capture
+570	Cyborg Major General	192-192	hand	123665,123665@6	Premium Sentinels ETE Strike Gun	1	capture
+570	Cyborg Major General	192-192	hand	144118,144118@6	First rate Freedom Arms 4200	1	capture
+570	Cyborg Major General	194-194	hand	144119,144119@6	Premium Freedom Arms 4200	2	capture
+570	Cyborg Master Sergeant	141-141	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+570	Cyborg Master Sergeant	142-142	hand	122437,122438@6	Balanced Mausser Particle Streamer	1	capture
+570	Cyborg Master Sergeant	141-141	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+570	Cyborg Master Sergeant	142-142	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+570	Cyborg Master Sergeant	141-141	hand	123145,123146@6	Balanced Heavy Gamma-Beamer	1	capture
+570	Cyborg Master Sergeant	141-141	hand	123200,123201@6	Quality Suppressor	1	capture
+570	Cyborg Master Sergeant	140-140	hand	123202,123203@6	Balanced Suppressor	1	capture
+570	Cyborg Master Sergeant	139-139	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+570	Cyborg Master Sergeant	139-140	hand	144113,144114@6	Improved Freedom Arms 4200	2	capture
+570	Cyborg Sergeant 1st Class	138-138	hand	121812,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+570	Cyborg Sergeant 1st Class	138-138	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+570	Cyborg Sergeant 1st Class	138-138	hand	122437,122437@6	Balanced Mausser Particle Streamer	1	capture
+570	Cyborg Sergeant 1st Class	137-137	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+570	Cyborg Sergeant 1st Class	135-135	hand	123090,123091@6	Senior Sleekblaster Major	1	capture
+570	Cyborg Sergeant 1st Class	133-133	hand	123145,123146@6	Balanced Heavy Gamma-Beamer	1	capture
+570	Cyborg Sergeant 1st Class	134-134	hand	123240,123240@6	Quality Nano-Charged Rifle	1	capture
+570	Cyborg Sergeant 1st Class	136-136	hand	123243,123244@6	Fine-Tuned Nano-Charged Rifle	1	capture
+570	Cyborg Sergeant 1st Class	134-134	hand	144113,144114@6	Improved Freedom Arms 4200	1	capture
+570	Cyborg Sergeant 1st Class	135-135	hand	144115,144116@6	Senior Freedom Arms 4200	1	capture
+570	Cyborg Sergeant 1st Class	133-133	hand	144117,144117@6	First rate Freedom Arms 4200	1	capture
+570	Cyborg Sergeant Major	149-149	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+570	Cyborg Sergeant Major	145-145	hand	122436,122436@6	Quality Mausser Particle Streamer	1	capture
+570	Cyborg Sergeant Major	149-149	hand	122437,122438@6	Balanced Mausser Particle Streamer	1	capture
+570	Cyborg Sergeant Major	147-147	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+570	Cyborg Sergeant Major	147-147	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+570	Cyborg Sergeant Major	148-148	hand	123088,123089@6	Balanced Sleekblaster Major	1	capture
+570	Cyborg Sergeant Major	150-150	hand	123092,123093@6	First-Rate Sleekblaster Major	1	capture
+570	Cyborg Sergeant Major	150-150	hand	123204,123204@6	Fine-Tuned Suppressor	1	capture
+570	Cyborg Sergeant Major	150-150	hand	123204,123205@6	Fine-Tuned Suppressor	1	capture
+570	Cyborg Sergeant Major	150-150	hand	123206,123207@6	Deluxe Suppressor	1	capture
+570	Cyborg Sergeant Major	148-148	hand	123241,123242@6	Balanced Nano-Charged Rifle	1	capture
+570	Cyborg Sergeant Major	145-145	hand	144115,144116@6	Senior Freedom Arms 4200	1	capture
+570	Cyborg Staff Sergeant	129-129	hand	121810,121811@6	Balanced Disaffiliation Sniper	1	capture
+570	Cyborg Staff Sergeant	129-129	hand	122230,122230@6	Fine-Tuned Stigma Rifle	1	capture
+570	Cyborg Staff Sergeant	131-131	hand	122441,122441@6	Deluxe Mausser Particle Streamer	1	capture
+570	Cyborg Staff Sergeant	130-130	hand	122587,122587@6	Quality Supernova Mk VI	1	capture
+570	Cyborg Staff Sergeant	129-129	hand	123086,123086@6	Quality Sleekblaster Major	1	capture
+570	Cyborg Staff Sergeant	129-129	hand	123147,123148@6	Fine-Tuned Heavy Gamma-Beamer	1	capture
+570	Cyborg Staff Sergeant	131-131	hand	123200,123201@6	Quality Suppressor	1	capture
+570	Cyborg Staff Sergeant	131-131	hand	123240,123240@6	Quality Nano-Charged Rifle	1	capture
+570	Cyborg Staff Sergeant	127-127	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	1	capture
+570	Cyborg Staff Sergeant	130-130	hand	144112,144112@6	Quality Freedom Arms 4200	1	capture
+570	General Nirtox	300-300	natural	MCRG:205821,205822+CTTL:205819,205820+DRVV:205817,205818+TQSK:205815,205816+VEDA:168607,168608	KronillisUppercut_001+KronillisTwopunch_001+KronillisLeftHand_001+KronillisKick_001+KronillisRightHand_001	1	capture
+570	Greater Anun Tearer	144-147	natural	AUW2:120688,120689+AUW1:120685,120686	AnunFeet_001+AnunClaw_001	2	capture
+570	Hardened Criminal	85-87	hand	121565,121565@6	Worn Oak Bo	2	capture
+570	Hardened Desperado	106-110	hand	121567,121567@6	Solar-Powered Pistol	4	capture
+570	Major Trobin Minnoha	250-250	natural	GLW4:163866,163867	GoldenBossSpecial_001	1	capture
+570	Masked Commando	250-250	natural	SIW1:144742,144743	SingleBreedMonsterWeapon_001	1	capture
+570	Masked Commando Elite	250-250	hand	156719,156719@6	Exceptional Mother Nitrogena	6	capture
+570	Seasoned Adventurer	132-132	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+570	Seasoned Assembler	101-104	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+570	Seasoned Contrabandist	113-113	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+570	Seasoned Doctor	123-129	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+570	Seasoned Embezzler	112-112	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+570	Seasoned Enforcer	129-132	hand	121564,121564@6	Worn Baseball Bat	4	capture
+570	Seasoned Exterminator	110-110	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+570	Seasoned Nano-Technician	129-131	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+570	Skilled Assassin	143-144	hand	121568,121568@6	Solar-Powered Rifle	3	capture
+570	Skilled Bothacker	94-98	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+570	Skilled Botrunner	103-103	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Bronto Chef	190-190	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Clan Basic Attack Trainer	196-196	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+585	Clan Basic Quality Armorer	199-199	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Clan Basic Quality Augmenter	199-199	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Clan Basic Quality Pharmacist	192-192	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Clan Basic Quantum Engineer	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Clan Basic Tradeskills Merchant	197-197	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+585	Dodga Demercel	200-200	hand	129013,129013@6	Premium Protector Warblade	1	capture
+585	Rookie Clan Adventurer	56-56	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+585	Rookie Clan Enforcer	56-59	hand	121564,121564@6	Worn Baseball Bat	3	capture
+585	Rookie Clan Fixer	57-57	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+585	Rookie Clan Martial Artist	59-59	hand	121565,121565@6	Worn Oak Bo	1	capture
+585	Rookie Clan Trader	54-54	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+586	Clan Basic Quality Armorer	16-16	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+586	Clan Basic Quality Augmenter	16-16	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+586	Clan Basic Quality Weaponsdealer	18-18	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+586	Daft Criminal	3-3	hand	121565,121565@6	Worn Oak Bo	3	capture
+586	Daft Plunderer	3-3	hand	121571,121571@6	Solar-Powered Submachine Gun	3	capture
+586	Daft Techwrecker	5-5	hand	121565,121565@6	Worn Oak Bo	2	capture
+586	Fresh Bandit	4-5	hand	121565,121565@6	Worn Oak Bo	7	capture
+586	Fresh Clan Bountyhunter	7-7	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+586	Fresh Clan Doctor	7-7	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+586	Fresh Clan Gridcourier	5-5	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+586	Fresh Clan Hunter	8-8	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+586	Fresh Clan Nano-Technician	9-9	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+586	Fresh Clan Techhunter	5-5	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+586	Fresh Highwayman	5-5	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+586	Fresh Techhunter	6-6	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+590	Female Blade	197-197	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	1	capture
+590	Female Blade	175-195	hand	125037,125037@6	Balanced Joint Clans Patriot	2	capture
+590	Female Blade	179-184	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	2	capture
+590	Male Blade	178-184	hand	124327,124327@6	Ithaca Ki-8 Snakemaster	3	capture
+590	Male Blade	189-195	hand	125037,125037@6	Balanced Joint Clans Patriot	3	capture
+590	Male Blade	181-181	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+590	Male Blade	177-185	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	3	capture
+590	Zibell the Wanderer	190-190	hand	154901,154901@6	Bitis Striker	1	capture
+600	Amateur OT Lasersniper	9-9	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+600	Black Hat	85-88	hand	265302,265302@6	Ofab Cobra Mk 4	5	capture
+600	Crypto Cracker	80-82	hand	302458,302458@6	Ancient Cyberdeck	5	capture
+600	Female Protector	174-174	hand	124133,124134@6	ICC Arms SB21 Orange Edition	1	capture
+600	Fresh OT Huntsman	5-5	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Nanobot Hacker	82-88	hand	264880,264880@6	Ofab Silverback Mk 4	4	capture
+600	Nanobot Hacker	85-85	hand	264880,264881@6	Ofab Silverback Mk 4	1	capture
+600	Novice Clan Contract Killer	34-34	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+600	Novice Laseraim	39-39	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+600	Novice Nanomanipulator	57-57	hand	121566,121566@6	Meta Shield	3	capture
+600	Novice Nanoshifter	52-52	hand	121570,121570@6	Solar-Powered Shotgun	2	capture
+600	Novice OT Assassin	48-51	hand	121568,121568@6	Solar-Powered Rifle	7	capture
+600	Novice OT Lasersniper	53-58	hand	121569,121569@6	Solar-Powered Assault Rifle	7	capture
+600	Novice OT Nanoshifter	55-60	hand	121570,121570@6	Solar-Powered Shotgun	5	capture
+600	Novice OT Robotbuilder	46-51	hand	121567,121567@6	Solar-Powered Pistol	9	capture
+600	Novice OT Sharpshooter	31-31	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+600	Novice Sharpshooter	42-42	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+600	Rookie Clan Bodyguard	50-50	hand	121564,121564@6	Worn Baseball Bat	1	capture
+600	Rookie Clan Bountyhunter	49-49	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Rookie Clan Exterminator	33-33	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+600	Rookie Clan Hired Killer	34-40	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+600	Rookie Clan Huntsman	33-33	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Rookie Clan Techhunter	30-30	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Rookie Doctor	52-52	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Rookie Hitman	48-53	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+600	Rookie Hunter	55-57	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+600	Rookie Manhunter	55-55	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+600	Rookie OT Bountyhunter	47-49	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+600	Rookie OT Exterminator	32-32	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Rookie OT Hitman	50-55	hand	121569,121569@6	Solar-Powered Assault Rifle	8	capture
+600	Rookie OT Hunter	50-54	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+600	Rookie OT Huntsman	40-40	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Rookie OT Lookout	30-30	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+600	Rookie OT Manhunter	48-52	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+600	Rookie OT Mercenary	46-51	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+600	Rookie OT Saboteur	36-36	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+600	Soft Desperado	32-32	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Soft Felon	33-33	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Soft Nanoplaguer	38-38	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+600	Soft OT Techwrecker	40-40	hand	121565,121565@6	Worn Oak Bo	1	capture
+610	Assault Commander Pax	300-300	hand	265047,265047@6	Ofab Peregrine Mk 4	1	capture
+610	Biodome 1 Warden	300-300	hand	154897,154897@6+154927,154927@8	Viper Staff+Mocham's Guard	1	capture
+610	Biodome 2 Warden	300-300	hand	154897,154897@6+154927,154927@8	Viper Staff+Mocham's Guard	1	capture
+610	Cyborg Fixer	130-130	hand	124450,124451@6	Kalinkalov Mz-99 Canary	1	capture
+610	Male Elite Guard	185-185	hand	122584,122584@6	Second-Hand Supernova Mk VI	3	capture
+610	Male Elite Guard	193-193	hand	122588,122588@6	Quality Supernova Mk VI	3	capture
+610	Male Elite Guard	179-196	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	2	capture
+610	Male Elite Guard	172-191	hand	122593,122594@6	Deluxe Supernova Mk VI	7	capture
+610	Marsh Warden	195-195	natural	SWW2:121128,121129+SWW1:121125,121126	SwampghoulTwoarmslash_001+SwampghoulOverheadslash_001	1	capture
+610	OT Special Forces	250-250	hand	265101,265102@6	Ofab Shark Mk 6	5	capture
+610	OT Superior Quality Armorer	180-180	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+610	OT Superior Quality Pharmacist	180-180	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+610	OT Superior Quality Weaponsdealer	180-180	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+610	Resurrecting Swamp Hag	250-250	natural	EXPF:251984,251985	BD_Resurrecting_Swamp_Witch_1_001	1	capture
+615	Ace OT Lasersniper	242-242	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+615	Ace OT Mercenary	237-237	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+615	Ace OT Spy	248-248	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+615	Dust Brigade Drone - Omega	300-300	natural	MFPP:274038,274039+YWJL:274035,274036+NWNX:274032,274033+EOFL:274028,274029	DB_Turret_Wipe_T5_001+DB_Turret_Snare_T5_001+DB_Turret_Nanodrain_T5_001+DB_Turret_Blind_T5_001	1	capture
+615	Dust Brigade Security Drone	280-280	natural	POHC:274056,274057+XXJX:274053,274054+PYPX:274050,274051+WJTY:274047,274048	DB_Turret_Wipe_TB_001+DB_Turret_Snare_TB_001+DB_Turret_Nanodrain_TB_001+DB_Turret_Blind_TB_001	3	capture
+615	Dust Brigade Sniper	230-230	hand	265292,265292@6	Ofab Cobra Mk 2	3	capture
+615	Female Corporal	115-115	hand	122590,122590@6	Balanced Supernova Mk VI	1	capture
+615	Female Guard	97-97	hand	122585,122586@6	Supernova Mk VI	1	capture
+615	Female Guard	99-99	hand	122587,122587@6	Quality Supernova Mk VI	1	capture
+615	Female Sergeant	139-139	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+615	Male Corporal	124-124	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+615	Male Guard	92-109	hand	122585,122586@6	Supernova Mk VI	7	capture
+615	Male Guard	92-108	hand	122587,122588@6	Quality Supernova Mk VI	7	capture
+615	Sean Powell	200-200	hand	233267,233267@6	Basic Cyberdeck	2	capture
+615	Seasoned OT Marksman	107-107	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+615	Seasoned OT Nano-Technician	141-141	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+615	Veteran OT Doctor	199-199	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Cyborg Colonel	184-184	hand	122234,122234@6	Premium Stigma Rifle	1	capture
+620	Cyborg Colonel	185-185	hand	123151,123151@6	Premium Heavy Gamma-Beamer	1	capture
+620	Cyborg Colonel	184-184	hand	123245,123246@6	Deluxe Nano-Charged Rifle	1	capture
+620	Cyborg General	199-199	hand	121814,121815@6	Deluxe Disaffiliation Sniper	1	capture
+620	Diamondine Trainee	263-263	hand	122442,122442@6	Deluxe Mausser Particle Streamer	1	capture
+620	Drill Sergeant Estare	250-250	hand	156719,156719@6	Exceptional Mother Nitrogena	1	capture
+620	Drill Sergeant Nortin	250-250	hand	156719,156719@6	Exceptional Mother Nitrogena	1	capture
+620	Drill Sergeant Sotoh	250-250	hand	156719,156719@6	Exceptional Mother Nitrogena	1	capture
+620	Drill Sergeant Sotoh	250-250	natural	QONV:273458,273459+SSJY:273455,273456	Copyofdust_brigade_south_miniboss_weapon3_001+Copyofdust_brigade_south_miniboss_weapon2_001	1	capture
+620	Drill Sergeant Weston	250-250	hand	156719,156719@6	Exceptional Mother Nitrogena	1	capture
+620	Dust Brigade Commando	199-219	natural	YTPN:276442,276443+AYOO:273522,273523	dust_brigade_standard_attack_2_001+dust_brigade_standard_attack_1_001	5	capture
+620	Female Guard	90-90	hand	122583,122584@6	Second-Hand Supernova Mk VI	1	capture
+620	Female Guard	103-103	hand	122585,122585@6	Supernova Mk VI	1	capture
+620	Female Guard	92-107	hand	122585,122586@6	Supernova Mk VI	3	capture
+620	Male Guard	92-94	hand	122583,122584@6	Second-Hand Supernova Mk VI	3	capture
+620	Male Guard	90-106	hand	122585,122586@6	Supernova Mk VI	17	capture
+620	Male Guard	109-109	hand	122586,122586@6	Supernova Mk VI	1	capture
+620	Male Guard	90-108	hand	122587,122588@6	Quality Supernova Mk VI	9	capture
+620	Male Guard	97-97	hand	122588,122588@6	Quality Supernova Mk VI	1	capture
+620	Male Guard	107-109	hand	122589,122590@6	Balanced Supernova Mk VI	2	capture
+620	Obediency Inspector	253-253	natural	NCQI:168906,168907	NormalAtttack_001	1	capture
+620	Perimeter Enforcement	250-250	hand	265197,265198@6	Ofab Wolf Mk 1	1	capture
+620	Perimeter Enforcement	250-250	hand	265213,265214@6	Ofab Wolf Mk 3	1	capture
+620	Perimeter Enforcement	250-250	hand	265215,265215@6	Ofab Wolf Mk 3	1	capture
+620	Perimeter Enforcement	250-250	hand	265220,265221@6	Ofab Wolf Mk 4	1	capture
+620	Perimeter Enforcement	250-250	hand	265227,265228@6	Ofab Wolf Mk 5	1	capture
+620	Perimeter Enforcement	250-250	hand	265229,265229@6	Ofab Wolf Mk 5	1	capture
+620	Perimeter Enforcement	250-250	hand	275420,275421@6	Honed Edge of Tarasque	2	capture
+620	Primus Bully	236-236	hand	121564,121564@6	Worn Baseball Bat	1	capture
+620	Primus Diversionist	242-242	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+620	Primus Nanoaddict	237-243	hand	121566,121566@6	Meta Shield	2	capture
+620	Primus Outlaw	243-243	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Primus Scrap Pillager	244-244	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Primus Techwrecker	245-245	hand	121565,121565@6	Worn Oak Bo	1	capture
+620	Quartus Bully	178-184	hand	121564,121564@6	Worn Baseball Bat	2	capture
+620	Quartus Diversionist	176-182	hand	121568,121568@6	Solar-Powered Rifle	3	capture
+620	Quartus Outlaw	179-179	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+620	Quartus Techwrecker	183-183	hand	121565,121565@6	Worn Oak Bo	1	capture
+620	Research Analyst	250-250	hand	265024,265025@6	Ofab Peregrine Mk 1	3	capture
+620	Research Analyst	250-250	hand	265031,265032@6	Ofab Peregrine Mk 2	2	capture
+620	Research Analyst	250-250	hand	265038,265039@6	Ofab Peregrine Mk 3	2	capture
+620	Research Analyst	250-250	hand	265045,265046@6	Ofab Peregrine Mk 4	1	capture
+620	Sand Mantis Hive Guardian	188-193	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	3	capture
+620	Secundus Felon	216-216	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Secundus Informer	220-221	hand	121571,121571@6	Solar-Powered Submachine Gun	2	capture
+620	Secundus Nanoaddict	224-224	hand	121566,121566@6	Meta Shield	1	capture
+620	Secundus Scrap Pillager	219-219	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Secundus Techwrecker	223-223	hand	121565,121565@6	Worn Oak Bo	1	capture
+620	Tertius Bully	201-201	hand	121564,121564@6	Worn Baseball Bat	1	capture
+620	Tertius Felon	204-204	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Tertius Nanogun	202-202	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+620	Tertius Nanorobber	199-199	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+620	Tertius Scrap Pillager	197-197	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+620	Tertius Sharper	203-203	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+620	Valkyrie of the Triumvirate	203-203	hand	152106,152107@6	Professional Fiddle Rifle	1	capture
+620	Valkyrie of the Triumvirate	204-204	hand	152108,152108@6	Superior Fiddle Rifle	1	capture
+625	Black Death	85-85	natural	SBW2:121060,121061+SBW1:121056,121057	SabretoothTwoclaws_001+SabretoothBite_001	1	capture
+625	Cyborg 1st Lieutenant	160-160	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+625	Cyborg 1st Lieutenant	162-162	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+625	Cyborg 1st Lieutenant	157-157	hand	123237,123238@6	Nano-Charged Rifle	1	capture
+625	Cyborg 2nd Lieutenant	153-153	hand	122228,122229@6	Balanced Stigma Rifle	1	capture
+625	Cyborg 2nd Lieutenant	156-156	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+625	Cyborg 2nd Lieutenant	153-153	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+625	Cyborg 2nd Lieutenant	151-151	hand	123145,123146@6	Balanced Heavy Gamma-Beamer	1	capture
+625	Cyborg 2nd Lieutenant	153-153	hand	123659,123660@6	Balanced Sentinels ETE Strike Gun	1	capture
+625	Cyborg Aggressor	167-167	hand	121816,121816@6	Premium Disaffiliation Sniper	1	capture
+625	Cyborg Aggressor	155-156	hand	122228,122229@6	Balanced Stigma Rifle	2	capture
+625	Cyborg Aggressor	173-173	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+625	Cyborg Aggressor	154-154	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+625	Cyborg Aggressor	154-174	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	4	capture
+625	Cyborg Aggressor	169-169	hand	123147,123148@6	Fine-Tuned Heavy Gamma-Beamer	1	capture
+625	Cyborg Aggressor	167-167	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	1	capture
+625	Cyborg Aggressor	173-173	hand	123206,123207@6	Deluxe Suppressor	1	capture
+625	Cyborg Aggressor	152-164	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	2	capture
+625	Cyborg Aggressor	169-175	hand	144117,144118@6	First rate Freedom Arms 4200	2	capture
+625	Cyborg Captain	164-164	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+625	Cyborg Captain	169-169	hand	123208,123208@6	Premium Suppressor	1	capture
+625	Cyborg Constructor	158-158	hand	121812,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+625	Cyborg Constructor	155-155	hand	122228,122229@6	Balanced Stigma Rifle	1	capture
+625	Cyborg Constructor	173-173	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+625	Cyborg Constructor	154-154	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+625	Cyborg Constructor	162-162	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+625	Cyborg Constructor	155-160	hand	122593,122594@6	Deluxe Supernova Mk VI	2	capture
+625	Cyborg Constructor	155-155	hand	123202,123202@6	Balanced Suppressor	1	capture
+625	Cyborg Constructor	163-163	hand	123243,123244@6	Fine-Tuned Nano-Charged Rifle	1	capture
+625	Cyborg Constructor	171-171	hand	123245,123246@6	Deluxe Nano-Charged Rifle	1	capture
+625	Cyborg Constructor	164-164	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+625	Cyborg Constructor	150-150	hand	144112,144112@6	Quality Freedom Arms 4200	1	capture
+625	Cyborg Constructor	157-157	hand	144117,144118@6	First rate Freedom Arms 4200	1	capture
+625	Cyborg Corporal	102-102	hand	122433,122434@6	Mausser Particle Streamer	1	capture
+625	Cyborg Corporal	111-111	hand	144113,144114@6	Improved Freedom Arms 4200	1	capture
+625	Cyborg Master Sergeant	143-143	hand	122441,122442@6	Deluxe Mausser Particle Streamer	1	capture
+625	Cyborg Master Sergeant	142-142	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+625	Cyborg Master Sergeant	144-144	hand	123091,123091@6	Senior Sleekblaster Major	1	capture
+625	Cyborg Master Sergeant	139-139	hand	123200,123201@6	Quality Suppressor	1	capture
+625	Cyborg Master Sergeant	140-140	hand	123202,123203@6	Balanced Suppressor	1	capture
+625	Cyborg Master Sergeant	142-142	hand	123241,123242@6	Balanced Nano-Charged Rifle	1	capture
+625	Cyborg Nanobiologist	168-168	hand	121816,121816@6	Premium Disaffiliation Sniper	1	capture
+625	Cyborg Nanobiologist	158-159	hand	122232,122233@6	Deluxe Stigma Rifle	2	capture
+625	Cyborg Nanobiologist	168-168	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+625	Cyborg Nanobiologist	165-165	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+625	Cyborg Nanobiologist	155-167	hand	123090,123091@6	Senior Sleekblaster Major	2	capture
+625	Cyborg Nanobiologist	170-172	hand	123092,123093@6	First-Rate Sleekblaster Major	2	capture
+625	Cyborg Nanobiologist	167-167	hand	123202,123203@6	Balanced Suppressor	1	capture
+625	Cyborg Nanobiologist	155-165	hand	123204,123205@6	Fine-Tuned Suppressor	2	capture
+625	Cyborg Nanobiologist	154-167	hand	123206,123207@6	Deluxe Suppressor	2	capture
+625	Cyborg Nanobiologist	153-163	hand	144117,144118@6	First rate Freedom Arms 4200	2	capture
+625	Cyborg Nanobiologist	165-165	hand	144119,144119@6	Premium Freedom Arms 4200	1	capture
+625	Cyborg Private	86-86	hand	123233,123234@6	Over-Tuned Nano-Charged Rifle	1	capture
+625	Cyborg Private	86-86	hand	123655,123656@6	Worn Sentinels ETE Strike Gun	2	capture
+625	Cyborg Private	86-86	hand	144109,144110@6	Freedom Arms 4200	1	capture
+625	Cyborg Private 1st Class	92-92	hand	123234,123234@6	Over-Tuned Nano-Charged Rifle	1	capture
+625	Cyborg Private 1st Class	91-91	hand	123653,123654@6	Second-Hand Sentinels ETE Strike Gun	1	capture
+625	Cyborg Private 1st Class	91-91	hand	123655,123656@6	Worn Sentinels ETE Strike Gun	1	capture
+625	Cyborg Recruit	66-66	hand	122431,122432@6	Second-Hand Mausser Particle Streamer	1	capture
+625	Cyborg Recruit	63-63	hand	123082,123083@6	Second-Hand Sleekblaster Major	1	capture
+625	Cyborg Sergeant	125-125	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+625	Cyborg Sergeant	123-123	hand	123086,123087@6	Quality Sleekblaster Major	1	capture
+625	Cyborg Sergeant	125-125	hand	123202,123203@6	Balanced Suppressor	1	capture
+625	Cyborg Sergeant	121-121	hand	123204,123205@6	Fine-Tuned Suppressor	1	capture
+625	Cyborg Sergeant 1st Class	136-137	hand	121810,121811@6	Balanced Disaffiliation Sniper	2	capture
+625	Cyborg Sergeant 1st Class	138-138	hand	121814,121815@6	Deluxe Disaffiliation Sniper	1	capture
+625	Cyborg Sergeant 1st Class	135-138	hand	122435,122436@6	Quality Mausser Particle Streamer	4	capture
+625	Cyborg Sergeant 1st Class	138-138	hand	122439,122440@6	Fine-Tuned Mausser Particle Streamer	1	capture
+625	Cyborg Sergeant 1st Class	136-136	hand	122441,122442@6	Deluxe Mausser Particle Streamer	1	capture
+625	Cyborg Sergeant 1st Class	133-133	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+625	Cyborg Sergeant 1st Class	137-137	hand	123241,123242@6	Balanced Nano-Charged Rifle	1	capture
+625	Cyborg Sergeant 1st Class	136-136	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+625	Cyborg Sergeant 1st Class	133-133	hand	144111,144112@6	Quality Freedom Arms 4200	1	capture
+625	Cyborg Sergeant 1st Class	137-137	hand	144113,144114@6	Improved Freedom Arms 4200	1	capture
+625	Cyborg Sergeant Major	150-150	hand	123204,123204@6	Fine-Tuned Suppressor	1	capture
+625	Cyborg Sergeant Major	146-146	hand	144115,144116@6	Senior Freedom Arms 4200	1	capture
+625	Cyborg Staff Sergeant	128-128	hand	122585,122586@6	Supernova Mk VI	1	capture
+625	Cyborg Staff Sergeant	129-131	hand	122587,122588@6	Quality Supernova Mk VI	3	capture
+625	Cyborg Staff Sergeant	129-129	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+625	Cyborg Staff Sergeant	128-128	hand	123086,123087@6	Quality Sleekblaster Major	1	capture
+625	Cyborg Staff Sergeant	129-129	hand	123088,123089@6	Balanced Sleekblaster Major	1	capture
+625	Cyborg Staff Sergeant	131-131	hand	123090,123091@6	Senior Sleekblaster Major	1	capture
+625	Cyborg Staff Sergeant	130-130	hand	123655,123656@6	Worn Sentinels ETE Strike Gun	1	capture
+625	Cyborg Techwrecker	175-175	hand	153977,153977@6	Hellfury Assault Cannon	1	capture
+625	Female Corporal	124-124	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+625	Male Corporal	116-116	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+630	Basic Quality Pharmacist	180-180	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+630	Bronto Chef	194-194	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+630	Bronto Drover Apprentice	98-98	hand	124133,124133@6	ICC Arms SB21 Orange Edition	1	capture
+630	Container Supplier	190-190	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+630	Corporal Morrisson	275-275	hand	266337,266337@6	Stripped Cyberdeck	1	capture
+630	Doctor Neraal	275-275	hand	265031,265032@6	Ofab Peregrine Mk 2	1	capture
+630	Female Guard	102-102	hand	122585,122586@6	Supernova Mk VI	1	capture
+630	Fresh Agent	7-7	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+630	Fresh Fixer	7-8	hand	121571,121571@6	Solar-Powered Submachine Gun	3	capture
+630	Fresh Soldier	8-8	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+630	Fresh Trader	8-10	hand	121570,121570@6	Solar-Powered Shotgun	2	capture
+630	Hardened Bully	72-77	hand	121564,121564@6	Worn Baseball Bat	4	capture
+630	Hardened Convict	70-70	hand	121564,121564@6	Worn Baseball Bat	3	capture
+630	Hardened Nanogun	69-69	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+630	ICC Peacekeeper	97-97	hand	265090,265091@6	Ofab Shark Mk 5	1	capture
+630	ICC Peacekeeper	93-93	hand	265091,265091@6	Ofab Shark Mk 5	1	capture
+630	Major Woon	300-300	hand	265243,265243@6	Ofab Bear Mk 1	1	capture
+630	Novice OT Assassin	49-51	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+630	Rookie Highwayman	26-28	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+630	Rookie Hunter	60-60	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+630	Rookie Manhunter	55-55	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+630	Rookie Nano-Technician	60-60	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+630	Rookie OT Spy	46-50	hand	121568,121568@6	Solar-Powered Rifle	3	capture
+630	Rookie Soldier	60-60	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+630	Seasoned OT Agent	127-127	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+630	Seasoned OT Bureaucrat	142-142	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+630	Seasoned Poacher	80-80	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+630	Seasoned Ruffian	86-86	hand	121564,121564@6	Worn Baseball Bat	2	capture
+630	Seasoned Rustler	71-73	hand	121571,121571@6	Solar-Powered Submachine Gun	3	capture
+630	Sergeant Kingdon	275-275	hand	265208,265208@6	Ofab Wolf Mk 2	1	capture
+630	Skilled Virusbuilder	69-79	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+630	Soft Felon	31-31	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+630	Soft OT Techwrecker	39-40	hand	121565,121565@6	Worn Oak Bo	3	capture
+630	Soft Scrap Pillager	25-25	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+630	Soft Techrejecter	56-58	hand	121565,121565@6	Worn Oak Bo	3	capture
+635	Female Corporal	92-113	hand	122585,122586@6	Supernova Mk VI	2	capture
+635	Female Corporal	111-113	hand	122587,122588@6	Quality Supernova Mk VI	3	capture
+635	Female Corporal	113-125	hand	122589,122590@6	Balanced Supernova Mk VI	2	capture
+635	Female Corporal	125-125	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+635	Male Corporal	101-101	hand	122585,122586@6	Supernova Mk VI	1	capture
+635	Male Corporal	116-116	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+635	Novice OT Robotbuilder	50-50	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+635	OT Advanced Attack Trainer	92-92	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+635	OT Attack Specialist	80-80	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+635	OT Bartender	181-195	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+635	OT Basic Attack Trainer	80-80	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+635	OT Food Provider	189-189	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+635	OT Specialist Tradesman	57-57	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+635	Omni Pol XS	119-119	hand	122585,122586@6	Supernova Mk VI	1	capture
+635	Omni Pol XS	119-119	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+635	Omni Pol XS	120-120	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+635	Rookie Clan Soldier	50-50	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+635	Rookie Martial Artist	50-50	hand	121565,121565@6	Worn Oak Bo	1	capture
+635	Seasoned OT Exterminator	100-102	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+635	Seasoned OT Hired Killer	115-115	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+635	Seasoned OT Huntsman	116-116	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+635	Seasoned OT Marksman	103-108	hand	121569,121569@6	Solar-Powered Assault Rifle	5	capture
+635	Seasoned OT Saboteur	107-113	hand	121568,121568@6	Solar-Powered Rifle	5	capture
+635	Seasoned OT Secretary	115-116	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+635	Seasoned OT Techhunter	110-117	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+635	Skilled OT Contract Killer	115-117	hand	121568,121568@6	Solar-Powered Rifle	4	capture
+635	Skilled OT Sharpshooter	111-116	hand	121569,121569@6	Solar-Powered Assault Rifle	4	capture
+647	Amateur Gridrunner	8-9	hand	121568,121568@6	Solar-Powered Rifle	3	capture
+647	Amateur Lasersniper	8-8	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+647	Amateur OT Lasersniper	7-7	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+647	Arbiter's Guardian	220-220	hand	124137,124137@6	ICC Arms 2Q2B Gun Bag	3	capture
+647	Cyborg Biotechnician	70-70	hand	123139,123140@6	Second-Hand Heavy Gamma-Beamer	1	capture
+647	Cyborg Private	85-85	hand	122222,122223@6	Second-Hand Stigma Rifle	1	capture
+647	Cyborg Private	85-85	hand	123139,123140@6	Second-Hand Heavy Gamma-Beamer	1	capture
+647	Cyborg Private	84-84	hand	123198,123199@6	Suppressor	1	capture
+647	Cyborg Private	85-85	hand	123231,123232@6	Cast-Off Nano-Charged Rifle	1	capture
+647	Cyborg Private	84-84	hand	144109,144110@6	Freedom Arms 4200	1	capture
+647	Cyborg Private 1st Class	99-99	hand	122585,122586@6	Supernova Mk VI	1	capture
+647	Cyborg Private 1st Class	95-95	hand	123196,123197@6	Second-Hand Suppressor	1	capture
+647	Cyborg Recruit	66-66	hand	123653,123654@6	Second-Hand Sentinels ETE Strike Gun	1	capture
+647	Cyborg Technician	67-67	hand	123196,123197@6	Second-Hand Suppressor	1	capture
+647	Fresh Disavowed Medic	6-6	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+647	Fresh OT Bountyhunter	7-7	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+647	Fresh OT Hitman	7-9	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+647	Fresh OT Manhunter	9-9	hand	121567,121567@6	Solar-Powered Pistol	6	capture
+647	Hologram of Adeline Guerra	200-200	hand	258219,258219@6	The Briefcase	3	capture
+647	ICC Peacekeeper	100-100	hand	265091,265091@6	Ofab Shark Mk 5	6	capture
+647	Novice Bothacker	34-34	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+647	Novice Botrunner	28-31	hand	121567,121567@6	Solar-Powered Pistol	4	capture
+647	Novice Nanomanipulator	56-59	hand	121566,121566@6	Meta Shield	9	capture
+647	Novice Nanoshifter	52-53	hand	121570,121570@6	Solar-Powered Shotgun	13	capture
+647	Novice OT Contract Killer	29-31	hand	121568,121568@6	Solar-Powered Rifle	3	capture
+647	Novice OT Sharpshooter	28-31	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+647	Novice Programthief	29-31	hand	121570,121570@6	Solar-Powered Shotgun	2	capture
+647	Novice Rebooter	29-29	hand	121566,121566@6	Meta Shield	1	capture
+647	Novice Techdabbler	35-35	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+647	Novice Virusbuilder	20-22	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+647	Rookie Nanorobber	37-40	hand	121570,121570@6	Solar-Powered Shotgun	14	capture
+647	Rookie OT Huntsman	36-40	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+647	Rookie OT Lookout	30-30	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+647	Soft Nanogun	12-14	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+647	Soft Nanohoarder	50-54	hand	121567,121567@6	Solar-Powered Pistol	13	capture
+647	Soft Nanoplaguer	37-38	hand	121567,121567@6	Solar-Powered Pistol	9	capture
+647	Soft OT Diversionist	16-16	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+647	Soft Rascal	13-15	hand	121564,121564@6	Worn Baseball Bat	2	capture
+647	Soft Scrap Pillager	23-23	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+647	Soft Techrejecter	53-58	hand	121565,121565@6	Worn Oak Bo	17	capture
+647	Soft Techwrecker	37-37	hand	121565,121565@6	Worn Oak Bo	9	capture
+655	Annoying Dude	45-45	hand	130623,130623@6	Bronto Burger	11	capture
+655	Arbiter's Guardian	220-220	hand	124137,124137@6	ICC Arms 2Q2B Gun Bag	30	capture
+655	Arlean Cervenak	14-14	hand	253353,253353@6	The briefcase of Gilbert Glove	1	capture
+655	Cierra Thompon	43-43	hand	253353,253353@6	The briefcase of Gilbert Glove	1	capture
+655	Dockworker	5-5	hand	122829,122830@6	Unbalanced Titanium Crowbar	11	capture
+655	Dockworker	5-5	hand	123362,123363@6	Unbalanced Lead Pipe	24	capture
+655	Dockworker	5-5	hand	258818,258818@6	Flashlight	18	capture
+655	Dockworker	5-5	hand	258819,258819@6	Shovel	3	capture
+655	Dockworker	5-5	hand	264957,264958@6	Ofab Panther Mk 4	19	capture
+655	Evan Baytos	71-71	hand	253353,253353@6	The briefcase of Gilbert Glove	3	capture
+655	Fia Lou	10-10	hand	125445,125446@8	Tear-soaked Pillow with Important Stripes	9	capture
+655	Food Provider	194-194	hand	121567,121567@6	Solar-Powered Pistol	4	capture
+655	Hologram of Adeline Guerra	200-200	hand	258219,258219@6	The Briefcase	10	capture
+655	ICC Peacekeeper	250-250	hand	265091,265091@6	Ofab Shark Mk 5	96	capture
+655	ICC Peacekeeper Commander	250-250	hand	265056,265056@6	Ofab Peregrine Mk 6	15	capture
+655	Irish Fahrni	103-103	hand	258820,258820@6	Multifunction Analysis Device	17	capture
+655	Josef Pippin	75-75	hand	258820,258820@6	Multifunction Analysis Device	10	capture
+655	Karly Shorts	140-140	hand	253353,253353@6	The briefcase of Gilbert Glove	4	capture
+655	Maddy Cardile	200-200	hand	290575,290575@6	Miiir Handbags - Anarchaic Collection	6	capture
+655	Nestor Magistrale	20-20	hand	258820,258820@6	Multifunction Analysis Device	1	capture
+655	Peacekeeper Constad	200-200	hand	268700,268700@6	Wrist Datapad	10	capture
+655	Roberto Belote	143-143	hand	253353,253353@6	The briefcase of Gilbert Glove	11	capture
+655	Robin Marksward	20-20	hand	288658,288659@8	Kyr'Ozch Nunchacko	17	capture
+655	Sarita Dinnen	155-155	hand	253353,253353@6	The briefcase of Gilbert Glove	4	capture
+655	Shirl Daken	77-77	hand	258820,258820@6	Multifunction Analysis Device	4	capture
+655	Sol McCullors	115-115	hand	253353,253353@6	The briefcase of Gilbert Glove	17	capture
+655	Sylvie Giscombe	52-52	hand	253353,253353@6	The briefcase of Gilbert Glove	10	capture
+655	Transportation Officer Darren Plush	220-220	hand	268700,268700@6	Wrist Datapad	17	capture
+655	Wilburn Brockmeyer	148-148	hand	258820,258820@6	Multifunction Analysis Device	11	capture
+665	David Meyers	200-200	hand	265035,265035@6	Ofab Peregrine Mk 3	1	capture
+665	Female Sergeant	137-137	hand	122592,122592@6	Fine-Tuned Supernova Mk VI	2	capture
+665	Jon Solare	250-250	hand	267158,267158@6	Dreadloch Modified Shark	1	capture
+665	Male Sergeant	110-110	hand	122585,122586@6	Supernova Mk VI	2	capture
+665	Offal Grub	91-95	natural	CRW2:120786,120787+CRW1:120783,120784	CarrionTailshot_001+CarrionBite_001	2	capture
+665	Offal Maggot	105-106	natural	CRW2:120786,120787+CRW1:120783,120784	CarrionTailshot_001+CarrionBite_001	2	capture
+665	Rookie Clan Adventurer	57-57	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+665	Rookie Clan Doctor	49-49	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+665	Rookie Clan Enforcer	58-58	hand	121564,121564@6	Worn Baseball Bat	1	capture
+665	Rookie Clan Martial Artist	57-57	hand	121565,121565@6	Worn Oak Bo	1	capture
+665	Rookie Clan Soldier	48-48	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+665	Rookie Clan Trader	58-58	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+665	Rookie OT Adventurer	50-55	hand	121567,121567@6	Solar-Powered Pistol	10	capture
+665	Rookie OT Bountyhunter	48-48	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+665	Rookie OT Bureaucrat	46-46	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+665	Rookie OT Diplomat	53-53	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+665	Rookie OT Engineer	54-57	hand	121567,121567@6	Solar-Powered Pistol	8	capture
+665	Rookie OT Hitman	50-53	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+665	Rookie OT Hunter	54-54	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+665	Rookie OT Martial Artist	53-57	hand	121565,121565@6	Worn Oak Bo	6	capture
+665	Rookie OT Mercenary	51-51	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+665	Rookie OT Soldier	52-54	hand	121569,121569@6	Solar-Powered Assault Rifle	6	capture
+665	Rookie OT Spy	50-50	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+665	Seasoned Bandit	117-118	hand	121565,121565@6	Worn Oak Bo	3	capture
+665	Seasoned Bountyhunter	141-141	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+665	Seasoned Clan Adventurer	125-131	hand	121567,121567@6	Solar-Powered Pistol	5	capture
+665	Seasoned Clan Enforcer	132-132	hand	121564,121564@6	Worn Baseball Bat	1	capture
+665	Seasoned Meta-Physicist	135-139	hand	121566,121566@6	Meta Shield	3	capture
+665	Seasoned Nano-Technician	127-133	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+665	Seasoned OT Bodyguard	131-131	hand	121564,121564@6	Worn Baseball Bat	1	capture
+665	Vulture Feuder	92-93	natural	KIW2:120907,120908+KIW1:120904,120905	KitevultureClaws2_001+KitevultureClaws1_001	5	capture
+665	Vulture Quibbler	78-78	natural	KIW2:120907,120908+KIW1:120904,120905	KitevultureClaws2_001+KitevultureClaws1_001	1	capture
+670	Apprentice OT Nano-Technician	28-28	hand	233438,233438@6	Augmented Cyberdeck	1	capture
+670	Death Squad	250-250	hand	265099,265100@6	Ofab Shark Mk 6	3	capture
+670	Death Squad	250-250	hand	265101,265102@6	Ofab Shark Mk 6	15	capture
+670	Freshman OT Adventurer	11-12	hand	267618,267618@8+274977,274977@6	Doctor's Left Hand of Grace+Reflex Pistol	2	capture
+670	Male Corporal	123-123	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+670	Male Elite Guard	114-117	hand	122589,122590@6	Balanced Supernova Mk VI	2	capture
+670	Male Lieutenant	151-151	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+670	Male Lieutenant	161-161	hand	122593,122593@6	Deluxe Supernova Mk VI	1	capture
+670	Male Omni-Pol Supreme	200-200	hand	122580,122580@6	Cast-Off Supernova Mk VI	1	capture
+670	Male Omni-Pol Supreme	199-199	hand	122588,122588@6	Quality Supernova Mk VI	1	capture
+670	Male Omni-Pol Supreme	199-199	hand	122594,122594@6	Deluxe Supernova Mk VI	1	capture
+670	Mick 'Nugget' McMullet	165-165	hand	121794,121794@6	Fine-Tuned Subturbine	1	capture
+670	Neophyte OT Bureaucrat	11-11	hand	205736,205736@6	Briefcase of Holding	1	capture
+670	Novice Botrunner	28-30	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+670	Novice OT Assassin	51-51	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+670	Novice OT Contract Killer	27-30	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+670	Novice OT Engineer	29-29	hand	164497,164497@0	Solar-Powered Mender Pistol	1	capture
+670	Novice OT Engineer	29-29	natural	SIW1:144742,144743	SingleBreedMonsterWeapon_001	1	capture
+670	Novice OT Lasersniper	54-58	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+670	Novice OT Sharpshooter	28-29	hand	121569,121569@6	Solar-Powered Assault Rifle	5	capture
+670	OT Advanced Tradeskills Merchant	126-126	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Basic Quality Augmenter	121-121	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Basic Quality Weaponsdealer	120-120	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Basic Tools Merchant	123-123	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Basic Tradeskills Merchant	141-141	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Bronto Chef	184-184	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Computer Merchant	147-147	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	OT Shade	33-41	hand	247070,247070@6	Spear of Forbidden Ceremonies	3	capture
+670	Rookie Con Man	29-30	hand	121570,121570@6	Solar-Powered Shotgun	4	capture
+670	Rookie OT Functionary	20-22	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+670	Rookie OT Keeper	11-12	hand	157854,157855@6	Edge of the Tarasque	2	capture
+670	Rookie OT Nano-Technician	55-55	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	Soft Bully	20-22	hand	121564,121564@6	Worn Baseball Bat	3	capture
+670	Soft Torpedo	21-23	hand	121564,121564@6	Worn Baseball Bat	2	capture
+670	Veteran OT Bodyguard	193-195	hand	121564,121564@6	Worn Baseball Bat	2	capture
+670	Veteran OT Bountyhunter	197-198	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+670	Veteran OT Diplomat	195-195	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	Veteran OT Exterminator	177-177	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+670	Veteran OT Hired Killer	174-174	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+670	Veteran OT Hitman	187-192	hand	121569,121569@6	Solar-Powered Assault Rifle	4	capture
+670	Veteran OT Scout	197-198	hand	121565,121565@6	Worn Oak Bo	2	capture
+670	Wasteprowler	23-23	natural	HOW2:125235,125236+HOW1:125232,125233	HoundClaw_001+HoundBite_001	1	capture
+685	Bronto Drover	133-143	hand	122589,122590@6	Balanced Supernova Mk VI	3	capture
+685	Bronto Drover	169-169	hand	122590,122590@6	Balanced Supernova Mk VI	1	capture
+685	Bronto Drover	130-179	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	3	capture
+685	Bronto Drover	161-178	hand	122593,122594@6	Deluxe Supernova Mk VI	4	capture
+685	Galway County Ranger	90-90	hand	122583,122584@6	Second-Hand Supernova Mk VI	4	capture
+685	Galway County Ranger	168-168	hand	122588,122588@6	Quality Supernova Mk VI	1	capture
+685	Galway County Ranger	173-173	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+685	Galway County Ranger	125-125	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+685	Male Factory Guard	124-124	hand	122585,122586@6	Supernova Mk VI	1	capture
+685	Male Factory Guard	130-130	hand	122587,122587@6	Quality Supernova Mk VI	1	capture
+685	Male Factory Guard	123-123	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+685	Male Factory Guard	146-146	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+685	OT Bartender	185-185	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+685	OT Bronto Chef	184-189	hand	121567,121567@6	Solar-Powered Pistol	9	capture
+685	OT Food Provider	189-189	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+685	OT Furniture Merchant	183-183	hand	121567,121567@6	Solar-Powered Pistol	5	capture
+687	Burger Bar Guard	160-160	hand	124133,124134@6	ICC Arms SB21 Orange Edition	2	capture
+687	Elian Zuwadza	110-110	hand	152042,152043@6	Cheeping Flamethrower of Zuwadza	1	capture
+687	Fresh Clan Enforcer	7-9	hand	121564,121564@6	Worn Baseball Bat	6	capture
+687	Male Captain	174-174	hand	122580,122580@6	Cast-Off Supernova Mk VI	1	capture
+687	Male Captain	169-169	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+687	Male Captain	169-169	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+687	Male Captain	170-171	hand	122593,122594@6	Deluxe Supernova Mk VI	2	capture
+687	Male Lieutenant	161-161	hand	122593,122593@6	Deluxe Supernova Mk VI	2	capture
+687	OT Bartender	191-191	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+687	OT Bronto Chef	200-200	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+687	OT Furniture Merchant	183-183	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+695	Alvin Odeleder	200-200	hand	124597,124597@6	Premium OT Viper IX	1	capture
+695	Amateur Botrunner	6-6	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+695	Amateur Laseraim	4-5	hand	121569,121569@6	Solar-Powered Assault Rifle	3	capture
+695	Amateur Lasersniper	9-9	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+695	Amateur Nanomanipulator	9-10	hand	121566,121566@6	Meta Shield	2	capture
+695	Amateur Robotbuilder	10-10	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+695	Amateur Sharpshooter	4-5	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+695	Bartender	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+695	Basic Quality Armorer	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+695	Bronto Drover Apprentice	110-110	hand	124129,124130@6	ICC Arms SB21 Lemon Edition	1	capture
+695	Female Corporal	121-121	hand	122589,122589@6	Balanced Supernova Mk VI	1	capture
+695	Female Elite Guard	183-183	hand	122580,122580@6	Cast-Off Supernova Mk VI	1	capture
+695	Female Elite Guard	179-179	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+695	Fresh Fixer	7-7	hand	121571,121571@6	Solar-Powered Submachine Gun	2	capture
+695	Fresh Martial Artist	8-8	hand	121565,121565@6	Worn Oak Bo	1	capture
+695	ICC Peacekeeper	106-106	hand	265091,265091@6	Ofab Shark Mk 5	1	capture
+695	Male Corporal	118-118	hand	122587,122588@6	Quality Supernova Mk VI	2	capture
+695	Male Elite Guard	177-192	hand	122593,122594@6	Deluxe Supernova Mk VI	2	capture
+695	Male Guard	98-105	hand	122585,122586@6	Supernova Mk VI	2	capture
+695	Novice OT Sharpshooter	30-30	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+695	Novice OT Techno-Architect	41-42	hand	121566,121566@6	Meta Shield	2	capture
+695	Rookie OT Techhunter	44-44	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+695	Soft Lunatic	14-15	hand	121565,121565@6	Worn Oak Bo	3	capture
+696	Amateur Laseraim	4-5	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+696	Amateur Lasersniper	8-10	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+696	Amateur Nanomanipulator	8-8	hand	121566,121566@6	Meta Shield	2	capture
+696	Daft Clan Informer	2-2	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+696	Soft Clan Informer	11-11	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+696	Soft Lunatic	12-15	hand	121565,121565@6	Worn Oak Bo	3	capture
+700	Male Omni-Pol Supreme	250-250	hand	122578,122578@6	Ill-Treated Supernova Mk VI	3	capture
+700	Male Omni-Pol Supreme	250-250	hand	122580,122580@6	Cast-Off Supernova Mk VI	4	capture
+700	Male Omni-Pol Supreme	250-250	hand	122584,122584@6	Second-Hand Supernova Mk VI	1	capture
+700	Male Omni-Pol Supreme	250-250	hand	122588,122588@6	Quality Supernova Mk VI	2	capture
+700	Male Omni-Pol Supreme	250-250	hand	122590,122590@6	Balanced Supernova Mk VI	2	capture
+700	Male Omni-Pol Supreme	250-250	hand	122592,122592@6	Fine-Tuned Supernova Mk VI	5	capture
+700	Male Omni-Pol Supreme	250-250	hand	122594,122594@6	Deluxe Supernova Mk VI	8	capture
+700	Master OT Techno-Architect	182-182	hand	121566,121566@6	Meta Shield	1	capture
+700	Omni-AF Trooper	250-250	hand	122584,122584@6	Second-Hand Supernova Mk VI	1	capture
+700	Omni-AF Trooper	250-250	hand	122590,122590@6	Balanced Supernova Mk VI	2	capture
+700	Omni-AF Trooper	250-250	hand	122594,122594@6	Deluxe Supernova Mk VI	3	capture
+700	Omni-Pol Commissioner Lee	225-225	hand	211215,211216@6	Bulwark Blaster	2	capture
+700	Omni-Pol Elite Guard	205-210	hand	211215,211216@6	Bulwark Blaster	8	capture
+700	Omni-Pol Guard	175-175	hand	211215,211216@6	Bulwark Blaster	6	capture
+700	Seasoned OT Diplomat	145-145	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+700	Skilled OT Lab Supervisor	147-147	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+700	Veteran OT Attache	176-176	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+700	Veteran OT Bureaucrat	194-194	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+700	Veteran OT Official	184-184	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+710	Commander Kend Ash	250-250	hand	124261,124261@6	Vektor ND LIZARD Shotgun	1	capture
+710	Female Guard	107-107	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+710	Female Lieutenant	156-156	hand	122588,122588@6	Quality Supernova Mk VI	1	capture
+710	Lieutenant Antonio Neal	220-220	hand	214208,214209@6+265292,265292@6	Spastic Assault Rifle+Ofab Cobra Mk 2	1	capture
+710	Male Lieutenant	159-159	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	2	capture
+710	OT Basic Quality Armorer	200-200	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+710	OT Basic Quality Pharmacist	195-195	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+710	OT Bronto Chef	184-184	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+710	OT Computer Merchant	187-187	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+710	OT Container Supplier	192-192	hand	121567,121567@6	Solar-Powered Pistol	3	capture
+710	OT Food Provider	189-198	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+710	OT Organization Items Merchant	196-196	hand	121567,121567@6	Solar-Powered Pistol	4	capture
+710	OT Party Mixer	181-181	hand	130607,130607@6	XXX-Plumbo Beer Can	2	capture
+710	OT Tailor	180-180	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+710	Unicorn Commander	250-250	hand	244914,244914@6	Lord of Lust	8	capture
+710	Unicorn Squadleader	250-250	hand	244843,244843@6	Lord of Envy	3	capture
+716	Ailing Chirop	4-4	natural	WIW2:125150,125151+WIW1:125147,125148	WingbagPeck2_001+WingbagPeck1_001	1	capture
+716	Amateur Bothacker	5-5	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Amateur Clan Assassin	9-9	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+716	Amateur Lasersniper	8-8	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+716	Colonel Frank Kaehler	200-200	hand	150954,150955@6	Mendix Biomech AR-2	1	capture
+716	Daft Bully	2-2	hand	121564,121564@6	Worn Baseball Bat	7	capture
+716	Daft Clan Diversionist	3-3	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+716	Daft Clan Informer	2-3	hand	121571,121571@6	Solar-Powered Submachine Gun	11	capture
+716	Daft Clan Techwrecker	4-5	hand	121565,121565@6	Worn Oak Bo	15	capture
+716	Daft Convict	2-2	hand	121564,121564@6	Worn Baseball Bat	6	capture
+716	Daft Criminal	2-3	hand	121565,121565@6	Worn Oak Bo	23	capture
+716	Daft Nanoaddict	2-3	hand	121566,121566@6	Meta Shield	18	capture
+716	Daft Nanohoarder	10-10	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Daft Nanoplaguer	6-6	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Daft Outlaw	4-5	hand	121567,121567@6	Solar-Powered Pistol	4	capture
+716	Daft Raider	2-3	hand	121567,121567@6	Solar-Powered Pistol	7	capture
+716	Daft Scoundrel	2-2	hand	121564,121564@6	Worn Baseball Bat	1	capture
+716	Daft Scrap Pillager	2-2	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Eyemutant Ruffian	4-4	natural	EYW2:120831,120832+EYW1:120828,120829	EyemutantEyestare_001+EyemutantEyebite_001	2	capture
+716	Female Guard	90-90	hand	122583,122584@6	Second-Hand Supernova Mk VI	1	capture
+716	Female Sergeant	130-130	hand	122586,122586@6	Supernova Mk VI	1	capture
+716	Female Sergeant	136-136	hand	122588,122588@6	Quality Supernova Mk VI	1	capture
+716	Female Sergeant	131-132	hand	122589,122590@6	Balanced Supernova Mk VI	2	capture
+716	Female Sergeant	130-130	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+716	Fresh Bandit	4-5	hand	121565,121565@6	Worn Oak Bo	8	capture
+716	Fresh Bountyhunter	10-10	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Fresh Clan Exterminator	6-6	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Fresh Contrabandist	4-5	hand	121571,121571@6	Solar-Powered Submachine Gun	5	capture
+716	Fresh Dealer	2-2	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+716	Fresh OT Attache	4-4	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+716	Male Corporal	114-114	hand	122589,122590@6	Balanced Supernova Mk VI	1	capture
+716	Male Sergeant	148-148	hand	122589,122589@6	Balanced Supernova Mk VI	1	capture
+716	Male Sergeant	134-142	hand	122589,122590@6	Balanced Supernova Mk VI	2	capture
+716	Male Sergeant	130-130	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+716	Male Sergeant	142-142	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+716	Omni-Pol Shock Trooper FI677-339	191-191	hand	122139,122139@6	Premium E-Beamer	1	capture
+716	Polly	3-3	natural	REW2:121041,121042+REW1:121038,121039	ReetFacepeck_001+ReetPeck_001	1	capture
+716	Rookie Ruffian	12-12	hand	121564,121564@6	Worn Baseball Bat	1	capture
+716	Soft Lunatic	12-13	hand	121565,121565@6	Worn Oak Bo	7	capture
+716	Soft Rascal	13-13	hand	121564,121564@6	Worn Baseball Bat	1	capture
+716	Soft Sharper	13-13	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+730	Omni-AF Urban Trooper	250-250	hand	214210,214211@6	Spastic Assault Rifle	28	capture
+730	Omni-AF Urban Trooper	250-250	hand	214211,214211@6	Spastic Assault Rifle	2	capture
+730	Unicorn Commander	255-255	hand	244914,244914@6	Lord of Lust	7	capture
+730	Unicorn Squadleader	250-250	hand	244843,244843@6	Lord of Envy	10	capture
+735	Fresh OT Mercenary	10-10	hand	121569,121569@6	Solar-Powered Assault Rifle	4	capture
+735	Male Captain	163-163	hand	122590,122590@6	Balanced Supernova Mk VI	1	capture
+735	Male Lieutenant	150-159	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	17	capture
+735	Male Lieutenant	162-162	hand	122593,122594@6	Deluxe Supernova Mk VI	3	capture
+735	Omni-AF Urban Trooper	250-250	hand	214210,214210@6	Spastic Assault Rifle	1	capture
+735	Omni-AF Urban Trooper	250-250	hand	214210,214211@6	Spastic Assault Rifle	6	capture
+735	Omni-AF Urban Trooper	250-250	hand	214211,214211@6	Spastic Assault Rifle	3	capture
+735	Seasoned OT Mercenary	128-128	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+740	Amateur OT Nanoshifter	10-10	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+740	Fresh OT Bureaucrat	9-9	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+740	Fresh OT Functionary	3-3	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+740	Lindalu	100-100	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+740	Male Lieutenant	150-154	hand	122591,122592@6	Fine-Tuned Supernova Mk VI	6	capture
+740	Male Lieutenant	160-160	hand	122592,122592@6	Fine-Tuned Supernova Mk VI	1	capture
+740	Master OT Lab Assistant	152-152	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+740	Master OT Lab Supervisor	198-198	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+740	Omni-AF Urban Trooper	250-250	hand	214210,214211@6	Spastic Assault Rifle	10	capture
+740	Rookie OT Doctor	49-49	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+750	Abandoned Hope	225-225	natural	ZTVW:238522,238523+VWFO:238519,238520+LDYT:238516,238517+ZKQR:238513,238514+UABM:238510,238511	Penumbra_XLange_MRange_SL_Average2punch_001+Penumbra_XLange_MRange_SL_AverageUpcut_001+Penumbra_XLange_MRange_SL_AverageKick_001+Penumbra_XLange_MRange_SL_Averagelswing_001+Penumbra_XLange_MRange_SL_Averagerswing_001	1	capture
+750	An Observer	220-220	hand	268701,268701@6	Wrist Datapad	1	capture
+750	Arachnobot	196-196	natural	UIWO:251384,251385+DKIH:251381,251382+PBIV:251378,251379+VSKB:251375,251376	AI_Cha_Nakthi_Major_1_4_001+AI_Cha_Nakthi_Major_1_3_001+AI_Cha_Nakthi_Major_1_2_001+AI_Cha_Nakthi_Major_1_1_001	1	capture
+750	Baron Skullfaccia	220-220	hand	129011,129012@6	Professional Protector Warblade	1	capture
+750	Corrections Officer	122-122	hand	122228,122229@6	Balanced Stigma Rifle	1	capture
+750	Corrections Officer	116-116	hand	122437,122438@6	Balanced Mausser Particle Streamer	1	capture
+750	Corrections Officer	118-124	hand	122589,122590@6	Balanced Supernova Mk VI	2	capture
+750	Corrections Officer	115-115	hand	123088,123089@6	Balanced Sleekblaster Major	2	capture
+750	Corrections Officer	121-121	hand	123198,123199@6	Suppressor	1	capture
+750	Corrections Officer	118-118	hand	144110,144110@6	Freedom Arms 4200	1	capture
+750	Cyborg Executioner	140-140	hand	144111,144112@6	Quality Freedom Arms 4200	1	capture
+750	Entvined Colonel	166-166	hand	121813,121813@6	Fine-Tuned Disaffiliation Sniper	1	capture
+750	Entvined Colonel	168-168	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+750	Entvined Colonel	158-162	hand	123206,123207@6	Deluxe Suppressor	2	capture
+750	Entvined Colonel	159-159	hand	123663,123664@6	First-Rate Sentinels ETE Strike Gun	1	capture
+750	Entvined Colonel	155-155	hand	144117,144118@6	First rate Freedom Arms 4200	1	capture
+750	Entvined Colonel	158-158	natural	UIWO:251384,251385+DKIH:251381,251382+PBIV:251378,251379	AI_Cha_Nakthi_Major_1_4_001+AI_Cha_Nakthi_Major_1_3_001+AI_Cha_Nakthi_Major_1_2_001	1	capture
+750	Entvined First Sergeant	130-130	hand	122587,122588@6	Quality Supernova Mk VI	1	capture
+750	Entvined First Sergeant	130-130	natural	DGOT:267519,267520	17.4_Alien_Vector_attack2_001	1	capture
+750	Entvined General	210-210	hand	122593,122594@6	Deluxe Supernova Mk VI	1	capture
+750	Entvined Lieutenant	158-158	hand	121814,121815@6	Deluxe Disaffiliation Sniper	1	capture
+750	Entvined Lieutenant	125-125	hand	122230,122231@6	Fine-Tuned Stigma Rifle	1	capture
+750	Entvined Lieutenant	147-147	hand	122232,122233@6	Deluxe Stigma Rifle	1	capture
+750	Entvined Lieutenant	145-148	hand	122593,122594@6	Deluxe Supernova Mk VI	2	capture
+750	Entvined Lieutenant	163-163	hand	123090,123091@6	Senior Sleekblaster Major	1	capture
+750	Entvined Lieutenant	137-137	hand	123143,123144@6	Quality Heavy Gamma-Beamer	1	capture
+750	Entvined Lieutenant	149-149	hand	123149,123150@6	Deluxe Heavy Gamma-Beamer	1	capture
+750	Entvined Lieutenant	141-142	hand	123202,123203@6	Balanced Suppressor	2	capture
+750	Entvined Lieutenant	156-156	hand	123204,123205@6	Fine-Tuned Suppressor	1	capture
+750	Entvined Lieutenant	144-159	hand	123239,123240@6	Quality Nano-Charged Rifle	3	capture
+750	Entvined Lieutenant	137-159	hand	123243,123244@6	Fine-Tuned Nano-Charged Rifle	2	capture
+750	Entvined Lieutenant	157-157	hand	123245,123246@6	Deluxe Nano-Charged Rifle	1	capture
+750	Entvined Lieutenant	130-156	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	2	capture
+750	Entvined Lieutenant	129-129	hand	144113,144114@6	Improved Freedom Arms 4200	1	capture
+750	Entvined Lieutenant	148-151	hand	144115,144116@6	Senior Freedom Arms 4200	2	capture
+750	Entvined Lieutenant	141-158	natural	IYAY:237647,237648+BYHG:237644,237645+WKOI:237641,237642+GBDF:237638,237639	Elysium_MRange_SL_VeryLow_Kick_001+Elysium_MRange_SL_VeryLow_Punch_001+Elysium_MRange_SL_VeryLow_Ucut_001+Elysium_MRange_SL_VeryLow_lswing_001	6	capture
+750	Entvined Private	102-102	hand	121804,121805@6	Second-Hand Disaffiliation Sniper	1	capture
+750	Entvined Private	119-119	hand	122228,122229@6	Balanced Stigma Rifle	1	capture
+750	Entvined Private	98-98	hand	122585,122586@6	Supernova Mk VI	2	capture
+750	Entvined Private	97-97	hand	123082,123083@6	Second-Hand Sleekblaster Major	1	capture
+750	Entvined Private	101-101	hand	123086,123087@6	Quality Sleekblaster Major	1	capture
+750	Entvined Private	100-100	hand	123088,123088@6	Balanced Sleekblaster Major	1	capture
+750	Entvined Private	105-105	hand	123088,123089@6	Balanced Sleekblaster Major	1	capture
+750	Entvined Private	104-104	hand	123141,123142@6	Heavy Gamma-Beamer	1	capture
+750	Entvined Private	104-104	hand	123657,123658@6	Quality Sentinels ETE Strike Gun	1	capture
+750	Entvined Private	99-99	hand	144109,144110@6	Freedom Arms 4200	1	capture
+750	Entvined Private	104-104	hand	144111,144112@6	Quality Freedom Arms 4200	1	capture
+750	Entvined Private	120-120	hand	144113,144114@6	Improved Freedom Arms 4200	1	capture
+750	Entvined Private	120-120	hand	144115,144116@6	Senior Freedom Arms 4200	1	capture
+750	Entvined Private	97-97	natural	IYAY:237647,237648+BYHG:237644,237645+WKOI:237641,237642+GBDF:237638,237639	Elysium_MRange_SL_VeryLow_Kick_001+Elysium_MRange_SL_VeryLow_Punch_001+Elysium_MRange_SL_VeryLow_Ucut_001+Elysium_MRange_SL_VeryLow_lswing_001	1	capture
+750	Entvined Specialist	105-105	hand	122433,122434@6	Mausser Particle Streamer	1	capture
+750	Entvined Specialist	108-108	hand	122437,122438@6	Balanced Mausser Particle Streamer	1	capture
+750	Entvined Specialist	108-109	hand	123143,123144@6	Quality Heavy Gamma-Beamer	2	capture
+750	Entvined Specialist	110-110	hand	144111,144112@6	Quality Freedom Arms 4200	1	capture
+750	Entvined Specialist	109-110	natural	BRW3:120703,120704+BRW2:120700,120701	BreedmonsterKick_001+BreedmonsterLeftfist_001	2	capture
+750	High Commander Jameson	200-200	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881+GPMU:236877,236878	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001+Elysium_SL_Weapon_Low_rswing_001	1	capture
+750	High Commander Riker	200-200	hand	123283,123284@6	Deluxe Nova Flow - Mk IV	1	capture
+750	High Commander Riker	200-200	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001	1	capture
+750	Medusa Elite	215-215	natural	MDW2:120946,120947+MDW1:120943,120944	MedusaSlap2_001+MedusaSlap1_001	1	capture
+750	OT Bronto Chef	176-176	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+750	Omni Special Forces	150-150	hand	214210,214210@6	Spastic Assault Rifle	29	capture
+750	Pain Lord	196-209	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	2	capture
+750	Prison Sentry	124-124	hand	122434,122434@6	Mausser Particle Streamer	1	capture
+750	Prison Sentry	120-120	hand	123661,123662@6	Senior Sentinels ETE Strike Gun	1	capture
+750	Prison Sentry	129-129	hand	144111,144111@6	Quality Freedom Arms 4200	1	capture
+750	SANDSTORM Bruiser	128-130	hand	121810,121811@6	Balanced Disaffiliation Sniper	2	capture
+750	SANDSTORM Bruiser	130-130	hand	122226,122227@6	Quality Stigma Rifle	1	capture
+750	SANDSTORM Bruiser	111-111	hand	123088,123089@6	Balanced Sleekblaster Major	1	capture
+750	SANDSTORM Bruiser	130-130	hand	123143,123144@6	Quality Heavy Gamma-Beamer	1	capture
+750	SANDSTORM Bruiser	110-110	hand	123145,123145@6	Balanced Heavy Gamma-Beamer	1	capture
+750	SANDSTORM Bruiser	127-130	hand	123147,123148@6	Fine-Tuned Heavy Gamma-Beamer	2	capture
+750	SANDSTORM Bruiser	130-130	hand	123200,123201@6	Quality Suppressor	1	capture
+750	SANDSTORM Bruiser	129-130	hand	123237,123238@6	Nano-Charged Rifle	2	capture
+750	SANDSTORM Bruiser	124-124	hand	123239,123240@6	Quality Nano-Charged Rifle	1	capture
+750	SANDSTORM Bruiser	130-130	natural	DGOT:267519,267520	17.4_Alien_Vector_attack2_001	6	capture
+750	SANDSTORM Longbow	124-124	hand	122435,122436@6	Quality Mausser Particle Streamer	1	capture
+750	SANDSTORM Longbow	113-113	hand	122437,122438@6	Balanced Mausser Particle Streamer	1	capture
+750	SANDSTORM Longbow	113-124	natural	DGOT:267519,267520	17.4_Alien_Vector_attack2_001	2	capture
+750	SANDSTORM Massive Cannon Turret	125-125	natural	SIW1:144742,144743	SingleBreedMonsterWeapon_001	1	capture
+750	SANDSTORM Metal Grinder	116-147	hand	266992,266993@6	Anti-Mech Rocket Launcher	5	capture
+750	SANDSTORM Metal Grinder	122-147	natural	UIWO:251384,251385+DKIH:251381,251382+PBIV:251378,251379	AI_Cha_Nakthi_Major_1_4_001+AI_Cha_Nakthi_Major_1_3_001+AI_Cha_Nakthi_Major_1_2_001	2	capture
+750	Sand Worm	147-149	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881+GPMU:236877,236878	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001+Elysium_SL_Weapon_Low_rswing_001	3	capture
+750	Seismic Lizard	197-214	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	2	capture
+750	Sentinel Guard	150-150	hand	211215,211216@6	Bulwark Blaster	11	capture
+750	Sentinel Guard	150-150	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001	5	capture
+750	Sentinel Sharpshooter	150-150	hand	211215,211216@6	Bulwark Blaster	13	capture
+750	Sentinel Sharpshooter	150-150	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001	4	capture
+750	Silent Death	105-108	natural	DAW2:125192,125193+DAW1:125189,125190	DragonclawEnergybolt_001+DragonclawClaw_001	3	capture
+750	Wardog	165-165	hand	121810,121811@6	Balanced Disaffiliation Sniper	1	capture
+750	Wardog	165-165	natural	HVJP:250345,250346+VQHW:250342,250343+KLGZ:250339,250340+PQEA:250336,250337	Shuttle_5_001+Shuttle_4_001+Shuttle_3_001+Shuttle_2_001	1	capture
+760	Fresh OT Martial Artist	10-10	hand	121565,121565@6	Worn Oak Bo	2	capture
+760	Fresh OT Soldier	10-10	hand	121569,121569@6	Solar-Powered Assault Rifle	40	capture
+760	Militant Unionist	175-175	hand	211215,211216@6	Bulwark Blaster	2	capture
+760	Rookie Clan Adventurer	53-58	hand	121567,121567@6	Solar-Powered Pistol	6	capture
+760	Rookie Clan Saboteur	39-43	hand	121568,121568@6	Solar-Powered Rifle	45	capture
+760	Rookie Clan Spy	50-50	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+760	Rookie Freebooter	35-39	hand	121571,121571@6	Solar-Powered Submachine Gun	5	capture
+760	Rookie Hired Killer	37-40	hand	121568,121568@6	Solar-Powered Rifle	4	capture
+760	Rookie OT Manhunter	51-53	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+760	Rookie OT Marksman	29-29	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+760	Rookie OT Martial Artist	53-57	hand	121565,121565@6	Worn Oak Bo	2	capture
+760	Rookie OT Mercenary	47-47	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+760	Rookie OT Scout	52-55	hand	121565,121565@6	Worn Oak Bo	4	capture
+760	Rookie OT Soldier	49-54	hand	121569,121569@6	Solar-Powered Assault Rifle	45	capture
+760	Rookie OT Trader	53-53	hand	121570,121570@6	Solar-Powered Shotgun	1	capture
+760	Rookie Saboteur	35-37	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+760	Seasoned OT Lookout	92-92	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+760	Soft Bully	19-22	hand	121564,121564@6	Worn Baseball Bat	30	capture
+760	Soft OT Informer	15-18	hand	121571,121571@6	Solar-Powered Submachine Gun	28	capture
+760	Soft Scoundrel	22-24	hand	121564,121564@6	Worn Baseball Bat	3	capture
+760	Unionist	200-200	hand	211215,211216@6	Bulwark Blaster	47	capture
+760	Unionist	200-200	hand	258819,258819@6	Shovel	1	capture
+760	Unionist Agitator Scarpese	200-200	hand	254588,254589@6	Kyr'Ozch Shotgun - Type 1	1	capture
+760	Unionist Foreman	300-300	hand	254588,254589@6	Kyr'Ozch Shotgun - Type 1	1	capture
+760	Unionist Ringleader	205-209	hand	211215,211216@6	Bulwark Blaster	6	capture
+760	Unionist Ringleader	205-209	natural	HVJP:250345,250346+VQHW:250342,250343+KLGZ:250339,250340+PQEA:250336,250337	Shuttle_5_001+Shuttle_4_001+Shuttle_3_001+Shuttle_2_001	5	capture
+790	Basic Quality Armorer	45-45	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+790	Basic Quality Weaponsdealer	45-45	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+790	Computer Merchant	45-45	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+790	Container Supplier	45-45	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+790	Deidre Lux	50-50	hand	123507,123507@6	Balanced IMI Desert Reet 1000	1	capture
+790	Fresh Enforcer	8-8	hand	121564,121564@6	Worn Baseball Bat	1	capture
+790	ICC Peacekeeper	92-92	hand	265090,265091@6	Ofab Shark Mk 5	1	capture
+790	ICC Peacekeeper	99-99	hand	265091,265091@6	Ofab Shark Mk 5	1	capture
+790	Male Prison Guard	173-186	hand	124133,124134@6	ICC Arms SB21 Orange Edition	2	capture
+790	Tailor	45-45	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+791	Fresh Clan Enforcer	9-9	hand	121564,121564@6	Worn Baseball Bat	1	capture
+795	Clan Advanced Quality Armorer	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+795	Clan Basic Tools Merchant	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+795	Clan Food Provider	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+795	Container Supplier	200-200	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+795	Male Lieutenant	45-50	hand	122581,122582@6	Over-Tuned Supernova Mk VI	4	capture
+795	Male Lieutenant	60-60	hand	122582,122582@6	Over-Tuned Supernova Mk VI	1	capture
+795	Male Watcher	35-61	hand	125036,125036@6	Balanced Joint Clans Patriot	2	capture
+795	Male Watcher	47-47	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+795	Male Watcher	45-47	hand	160111,160111@6	Zastaba Velocity SX - Special Forces	2	capture
+795	Novice Clan Contract Killer	35-35	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+795	Rookie Clan Fixer	54-54	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+795	Rookie Clan Manhunter	47-47	hand	121567,121567@6	Solar-Powered Pistol	2	capture
+795	Rookie Clan Martial Artist	54-57	hand	121565,121565@6	Worn Oak Bo	3	capture
+795	Rookie Clan Mercenary	47-47	hand	121569,121569@6	Solar-Powered Assault Rifle	2	capture
+795	Rookie Clan Saboteur	42-43	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+795	Rookie Clan Spy	47-47	hand	121568,121568@6	Solar-Powered Rifle	2	capture
+795	Rookie OT Hunter	50-50	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+795	Skilled Clan Sharpshooter	107-107	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+795	Stern Guard	40-40	hand	122580,122580@6	Cast-Off Supernova Mk VI	3	capture
+800	Arbiter's Herald	220-220	hand	124137,124137@6	ICC Arms 2Q2B Gun Bag	1	capture
+800	Careless Citizen	50-50	hand	258819,258819@6	Shovel	2	capture
+800	Fresh Agent	7-7	hand	121568,121568@6	Solar-Powered Rifle	1	capture
+800	Fresh Bureaucrat	8-8	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+800	Fresh Engineer	7-7	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+800	Fresh Fixer	9-9	hand	121571,121571@6	Solar-Powered Submachine Gun	1	capture
+800	Fresh Soldier	8-8	hand	121569,121569@6	Solar-Powered Assault Rifle	1	capture
+800	Hologram of Lt. Gen.  Rosuma	250-250	hand	214209,214209@6	Spastic Assault Rifle	1	capture
+800	Hologram of Tarkhan Zora	250-250	hand	253883,253883@6	Briefcase with Hidden Compartment	1	capture
+800	ICC Peacekeeper	250-250	hand	265091,265091@6	Ofab Shark Mk 5	18	capture
+800	Male Prison Guard	173-173	hand	124133,124134@6	ICC Arms SB21 Orange Edition	2	capture
+800	Unicorn Duty Sergeant	220-220	hand	244914,244914@6	Lord of Lust	2	capture
+4005	Acolyte Gal Bela	200-200	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4005	Anansi Cosset	204-204	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	1	capture
+4005	Anansi Devotee	210-210	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	2	capture
+4005	Anansi Disciple	200-200	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	8	capture
+4005	Anansi Dreamkeeper	205-205	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	1	capture
+4005	Anansi Guardian	220-225	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	8	capture
+4005	Anansi Protector	210-210	natural	WVJK:262280,262281+GDSJ:262277,262278+CVGH:262274,262275+IVFX:262271,262272+EPZR:262268,262269	AnansiStun_High2punch_001+AnansiStun_HighUpcut_001+AnansiStun_Highkick_001+AnansiStun_Highlswing_001+AnansiStun_High_Stun_001	2	capture
+4005	Anansi Zealot	200-200	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	5	capture
+4005	Anansi's Child	232-232	natural	FCYW:236865,236866+ZCXD:236862,236863+NNEQ:236859,236860+BRHK:236856,236857+PRWV:236853,236854	Inferno_XLange_MRange_SL_BossWeapon2punch_001+Inferno_XLange_MRange_SL_BossWeaponUpcut_001+Inferno_XLange_MRange_SL_BossWeaponKick_001+Inferno_XLange_MRange_SL_BossWeaponLswing_001+Inferno_XLange_MRange_SL_BossWeaponrswing_001	1	capture
+4005	Anansi's Right Hand	250-250	natural	FCYW:236865,236866+ZCXD:236862,236863+NNEQ:236859,236860+BRHK:236856,236857+PRWV:236853,236854	Inferno_XLange_MRange_SL_BossWeapon2punch_001+Inferno_XLange_MRange_SL_BossWeaponUpcut_001+Inferno_XLange_MRange_SL_BossWeaponKick_001+Inferno_XLange_MRange_SL_BossWeaponLswing_001+Inferno_XLange_MRange_SL_BossWeaponrswing_001	1	capture
+4005	Asase's Child	233-233	natural	FCYW:236865,236866+ZCXD:236862,236863+NNEQ:236859,236860+BRHK:236856,236857+PRWV:236853,236854	Inferno_XLange_MRange_SL_BossWeapon2punch_001+Inferno_XLange_MRange_SL_BossWeaponUpcut_001+Inferno_XLange_MRange_SL_BossWeaponKick_001+Inferno_XLange_MRange_SL_BossWeaponLswing_001+Inferno_XLange_MRange_SL_BossWeaponrswing_001	1	capture
+4005	Asase's Drudge	247-247	natural	OZFI:238657,238658+VJQX:238654,238655+GGPE:238651,238652+GSQP:238648,238649+RGEW:238645,238646	Inferno_XLange_MRange_SL_High2punch_001+Inferno_XLange_MRange_SL_HighUpcut_001+Inferno_XLange_MRange_SL_Highkick_001+Inferno_XLange_MRange_SL_Highlswing_001+Inferno_XLange_MRange_SL_High_001	1	capture
+4005	Asase's Guardian	220-225	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	7	capture
+4005	Ashen Viper	198-198	natural	SGML:238177,238178+EDLI:238174,238175+DJPS:238171,238172+MHXB:238168,238169+VBJW:238165,238166	Inferno_MRange_SL_XtraLow_2Punch_001+Inferno_MRange_SL_XtraLow_Ucut_001+Inferno_MRange_SL_XtraLow_kick_001+Inferno_MRange_SL_XtraLow_lswing_001+Inferno_MRange_SL_XtraLow_rswing_001	2	capture
+4005	Auram-Cur	190-190	hand	233347,233348@6	Minion Fire Spouter	2	capture
+4005	Auram-Cur	190-190	hand	233349,233350@6	Minion Fire Spouter	3	capture
+4005	Bigot Inmodeah	250-250	natural	OIVT:238660,238661+WMOC:236835,236836+CTYF:236832,236833+TSEW:236829,236830+RXSY:236826,236827	Inferno_XLange_MRange_SL_VeryHighrswing_001+Inferno_XLange_MRange_SL_VeryHigh2punch_001+Inferno_XLange_MRange_SL_VeryHighUpcut_001+Inferno_XLange_MRange_SL_VeryHighkick_001+Inferno_XLange_MRange_SL_VeryHighlswing_001	1	capture
+4005	Blazing Spirit	195-205	natural	WKWC:238841,238842+ZHQT:238838,238839+KBNB:238835,238836+OCJL:238832,238833+MFOV:238829,238830	Inferno_spirit_MRange_SL_Weapon_Low_Uppercut_001+Inferno_spirit_MRange_SL_Weapon_Low_2punch_001+Inferno_spirit_MRange_SL_Weapon_Low_Kick_001+Inferno_spirit_MRange_SL_Weapon_Low_lswing_001+Inferno_spirit_MRange_SL_Weapon_Low_rswing_001	29	capture
+4005	Brimstone Demon	195-209	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	4	capture
+4005	Calan-Cur	190-190	hand	233348,233348@6	Minion Fire Spouter	1	capture
+4005	Calan-Cur	190-190	hand	233349,233350@6	Minion Fire Spouter	10	capture
+4005	Cama-El	192-192	hand	214343,214344@6	Double Sword of Counteraction	4	capture
+4005	Cama-El	192-192	hand	214344,214344@6	Double Sword of Counteraction	6	capture
+4005	Chaotic Heckler	230-230	natural	OZFI:238657,238658+VJQX:238654,238655+GGPE:238651,238652+GSQP:238648,238649+RGEW:238645,238646	Inferno_XLange_MRange_SL_High2punch_001+Inferno_XLange_MRange_SL_HighUpcut_001+Inferno_XLange_MRange_SL_Highkick_001+Inferno_XLange_MRange_SL_Highlswing_001+Inferno_XLange_MRange_SL_High_001	3	capture
+4005	Chimera Aberrant	205-205	natural	BKEB:237584,237591+ORXD:237558,237564+XKKX:237555,237556+SUBZ:237552,237553+DEKD:237549,237550	Inferno_SL_XtrHigh2punch_001+Inferno_SL_XtrHighUpcut_001+Inferno_SL_XtrHighKick_001+Inferno_SL_XtrHighlswing_001+Inferno_SL_XtrHigh_001	1	capture
+4005	Chimera Crawler	196-200	natural	BKEB:237584,237591+ORXD:237558,237564+XKKX:237555,237556+SUBZ:237552,237553+DEKD:237549,237550	Inferno_SL_XtrHigh2punch_001+Inferno_SL_XtrHighUpcut_001+Inferno_SL_XtrHighKick_001+Inferno_SL_XtrHighlswing_001+Inferno_SL_XtrHigh_001	6	capture
+4005	Chimera Crusher	200-200	natural	BKEB:237584,237591+ORXD:237558,237564+XKKX:237555,237556+SUBZ:237552,237553+DEKD:237549,237550	Inferno_SL_XtrHigh2punch_001+Inferno_SL_XtrHighUpcut_001+Inferno_SL_XtrHighKick_001+Inferno_SL_XtrHighlswing_001+Inferno_SL_XtrHigh_001	6	capture
+4005	Coal Lizard	198-207	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	4	capture
+4005	Conflagrant Spirit	215-215	natural	GVZO:238694,238695+HDMW:238691,238692+VYMN:238688,238689+KMSD:238685,238686+OBSM:238907,238683	Inferno_Spirit__XLange_MRange_SL_Average2punch_001+Inferno_Spirit__XLange_MRange_SL_AverageUpcut_001+Inferno_Spirit__XLange_MRange_SL_AverageKick_001+Inferno_Spirit__XLange_MRange_SL_Averagelswing_001+Inferno_Spirit__XLange_MRange_SL_Averagerswing_001	1	capture
+4005	Contemplating Spirit	200-200	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	8	capture
+4005	Craig-Or of Gear & Ammo	200-200	hand	214163,214164@6	Trick Poker	1	capture
+4005	Craig-Or of Preservation	200-200	hand	214166,214167@6	Skull Smasher	1	capture
+4005	Craig-Or of the Furious Fists	200-200	hand	214161,214162@6	Trick Poker	1	capture
+4005	Cur-Beat	190-190	hand	234638,234639@6	Uriel Staff - Monster	4	capture
+4005	Cur-Men	190-192	hand	234638,234639@6	Uriel Staff - Monster	4	capture
+4005	Demon of Shadow	210-215	natural	WUVR:237516,237517+REVW:237513,237514+QEDI:237510,237511+WCEQ:237507,237508+GXAQ:237504,237505	Inferno_SL_Average2punch_001+Inferno_SL_AverageUpcut_001+Inferno_SL_AverageKick_001+Inferno_SL_Averagelswing_001+Inferno_SL_Averagerswing_001	19	capture
+4005	Devoted Gal Kald-Zean	200-200	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4005	El-Feret	192-192	hand	234641,234642@6	Uriel Sword Staff - Monster	7	capture
+4005	El-Karat	192-192	hand	234641,234642@6	Uriel Sword Staff - Monster	6	capture
+4005	Ember Chimera	197-202	natural	XFIU:236904,236905+QIAV:236901,236902+EURZ:236898,236899+ABBH:236895,236896+WCPJ:236892,236893	Elysium_SL_Average2punch_001+Elysium_SL_AverageUpcut_001+Elysium_SL_AverageKick_001+Elysium_SL_Averagelswing_001+Elysium_SL_Averagerswing_001	2	capture
+4005	Enthralled Molock	238-238	natural	OZFI:238657,238658+VJQX:238654,238655+GGPE:238651,238652+GSQP:238648,238649+RGEW:238645,238646	Inferno_XLange_MRange_SL_High2punch_001+Inferno_XLange_MRange_SL_HighUpcut_001+Inferno_XLange_MRange_SL_Highkick_001+Inferno_XLange_MRange_SL_Highlswing_001+Inferno_XLange_MRange_SL_High_001	1	capture
+4005	Feral Vortexoid	210-210	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	1	capture
+4005	Feral Vortexoid Mindbreaker	215-215	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	1	capture
+4005	Feral Vortexoid Soother	210-210	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	8	capture
+4005	Feral Vortexoid Striker	210-210	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	5	capture
+4005	Fiery Chimera	196-196	natural	BKEB:237584,237591+ORXD:237558,237564+XKKX:237555,237556+SUBZ:237552,237553+DEKD:237549,237550	Inferno_SL_XtrHigh2punch_001+Inferno_SL_XtrHighUpcut_001+Inferno_SL_XtrHighKick_001+Inferno_SL_XtrHighlswing_001+Inferno_SL_XtrHigh_001	1	capture
+4005	Guardian of Dissent	210-210	natural	XFIU:236904,236905+QIAV:236901,236902+EURZ:236898,236899+ABBH:236895,236896+WCPJ:236892,236893	Elysium_SL_Average2punch_001+Elysium_SL_AverageUpcut_001+Elysium_SL_AverageKick_001+Elysium_SL_Averagelswing_001+Elysium_SL_Averagerswing_001	1	capture
+4005	Hai-Tempterus	195-195	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	1	capture
+4005	Hoathlan	195-195	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	1	capture
+4005	Kuir-Mare	195-195	hand	234644,234645@6	Uriel Blade - Monster	2	capture
+4005	Kuir-Mare	195-195	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001	1	capture
+4005	Kuir-Mare	195-195	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	2	capture
+4005	Kuir-Moor	195-195	hand	234644,234645@6	Uriel Blade - Monster	1	capture
+4005	Kuir-Moor	195-195	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	1	capture
+4005	Mortiig Predator	210-219	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	9	capture
+4005	Pursued Spirit	215-215	natural	NSEX:237211,237215+YZGW:237195,237196+QDWP:237191,237192+DCOD:237188,237189+UTOM:237185,237186	Inferno_spirit_SL_XtraLow_2Punch_001+Inferno_spirit_SL_XtraLow_Ucut_001+Inferno_spirit_SL_XtraLow_kick_001+Inferno_spirit_SL_XtraLow_lswing_001+Inferno_spirit_SL_XtraLow_rswing_001	1	capture
+4005	Rawa-El	192-192	hand	214199,214200@6	City Blaster	1	capture
+4005	Ruminating Spirit	205-205	natural	BTJW:261037,261038+IPJY:261034,261035+UCYF:261031,261032+PTRW:261028,261029+WGRM:261025,261026	NoCalmSpirit_SL_Weapon_Low_Uppercut_001+NoCalmSpirit_SL_Weapon_Low_2punch_001+NoCalmSpirit_SL_Weapon_Low_Kick_001+NoCalmSpirit_SL_Weapon_Low_lswing_001+NoCalmSpirit_SL_Weapon_Low_rswing_001	6	capture
+4005	Scalding Weaver	203-209	natural	XFIU:236904,236905+QIAV:236901,236902+EURZ:236898,236899+ABBH:236895,236896+WCPJ:236892,236893	Elysium_SL_Average2punch_001+Elysium_SL_AverageUpcut_001+Elysium_SL_AverageKick_001+Elysium_SL_Averagelswing_001+Elysium_SL_Averagerswing_001	3	capture
+4005	Sipius Gal Kald-Ruth	200-200	hand	234644,234645@6	Uriel Blade - Monster	1	capture
+4005	Sipius Gal Kald-Ruth	200-200	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001	1	capture
+4005	Smoky Salamander	195-207	natural	XFIU:236904,236905+QIAV:236901,236902+EURZ:236898,236899+ABBH:236895,236896+WCPJ:236892,236893	Elysium_SL_Average2punch_001+Elysium_SL_AverageUpcut_001+Elysium_SL_AverageKick_001+Elysium_SL_Averagelswing_001+Elysium_SL_Averagerswing_001	8	capture
+4005	Smoldering Shadow	204-219	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	4	capture
+4005	Somphos Argeele	210-210	natural	ICWH:260866,260867+SWUZ:260863,260864+VRBR:260860,260861	CopyofSomphosBoss_proc_001+CopyofSomphosBoss2_001+CopyofSomphosBoss1_001	6	capture
+4005	Somphos Argef	210-210	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	6	capture
+4005	Somphos Logee	195-200	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	19	capture
+4005	Somphos Sorlivet	215-215	natural	XOVB:260856,260857+XKUE:260853,260854+ISMT:260850,260851	SomphosBoss_proc_001+SomphosBoss2_001+SomphosBoss1_001	1	capture
+4005	Spirit of Disruption	205-205	natural	JIPL:238874,238875+QPRQ:238871,238872+OKFE:238868,238869+SGFL:238865,238866+VPTY:238862,238863	Inferno_spirit_SL_Weapon_Low_Uppercut_001+Inferno_spirit_SL_Weapon_Low_2punch_001+Inferno_spirit_SL_Weapon_Low_Kick_001+Inferno_spirit_SL_Weapon_Low_lswing_001+Inferno_spirit_SL_Weapon_Low_rswing_001	1	capture
+4005	Suir-Afat, The Custodian	215-215	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4005	Suir-Afat, The Custodian	215-215	natural	USDS:236850,236851+YUQS:236847,236848+CMIK:236844,236845+RHVD:236841,236842	Inferno_XLange_MRange_SL_XtrHigh2punch_001+Inferno_XLange_MRange_SL_XtrHighUpcut_001+Inferno_XLange_MRange_SL_XtrHighKick_001+Inferno_XLange_MRange_SL_XtrHighlswing_001	1	capture
+4005	Suir-Dara	200-200	hand	234641,234642@6	Uriel Sword Staff - Monster	3	capture
+4005	Suir-Dara	200-200	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001	3	capture
+4005	Suir-Dura	198-199	hand	234641,234642@6	Uriel Sword Staff - Monster	3	capture
+4005	Suir-Dura	198-198	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001	1	capture
+4005	Suir-Shelet, The Custodian	210-210	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4005	Unrepentant Spirit	200-200	natural	JIPL:238874,238875+QPRQ:238871,238872+OKFE:238868,238869+SGFL:238865,238866+VPTY:238862,238863	Inferno_spirit_SL_Weapon_Low_Uppercut_001+Inferno_spirit_SL_Weapon_Low_2punch_001+Inferno_spirit_SL_Weapon_Low_Kick_001+Inferno_spirit_SL_Weapon_Low_lswing_001+Inferno_spirit_SL_Weapon_Low_rswing_001	9	capture
+4005	Unyielding Spirit	205-205	natural	BTJW:261037,261038+IPJY:261034,261035+UCYF:261031,261032+PTRW:261028,261029+WGRM:261025,261026	NoCalmSpirit_SL_Weapon_Low_Uppercut_001+NoCalmSpirit_SL_Weapon_Low_2punch_001+NoCalmSpirit_SL_Weapon_Low_Kick_001+NoCalmSpirit_SL_Weapon_Low_lswing_001+NoCalmSpirit_SL_Weapon_Low_rswing_001	5	capture
+4005	Weakened Chimera	200-200	natural	BKEB:237584,237591+ORXD:237558,237564+XKKX:237555,237556+SUBZ:237552,237553+DEKD:237549,237550	Inferno_SL_XtrHigh2punch_001+Inferno_SL_XtrHighUpcut_001+Inferno_SL_XtrHighKick_001+Inferno_SL_XtrHighlswing_001+Inferno_SL_XtrHigh_001	6	capture
+4005	Weaver of Shadow	213-213	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	1	capture
+4320	Baxter Graves	191-191	hand	233267,233267@6	Basic Cyberdeck	1	capture
+4320	El-Farat	166-166	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4320	El-Feret - Marked by Vanya	165-165	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4320	El-Karat	165-165	hand	234641,234642@6	Uriel Sword Staff - Monster	6	capture
+4320	El-Korat	165-165	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4320	Guardian of Strife	196-199	natural	ZTVW:238522,238523+VWFO:238519,238520+LDYT:238516,238517+ZKQR:238513,238514+UABM:238510,238511	Penumbra_XLange_MRange_SL_Average2punch_001+Penumbra_XLange_MRange_SL_AverageUpcut_001+Penumbra_XLange_MRange_SL_AverageKick_001+Penumbra_XLange_MRange_SL_Averagelswing_001+Penumbra_XLange_MRange_SL_Averagerswing_001	3	capture
+4320	Heckler of Harmony	230-230	natural	OZFI:238657,238658+VJQX:238654,238655+GGPE:238651,238652+GSQP:238648,238649+RGEW:238645,238646	Inferno_XLange_MRange_SL_High2punch_001+Inferno_XLange_MRange_SL_HighUpcut_001+Inferno_XLange_MRange_SL_Highkick_001+Inferno_XLange_MRange_SL_Highlswing_001+Inferno_XLange_MRange_SL_High_001	1	capture
+4320	Heckler of Harmony	197-220	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	3	capture
+4320	Kuir-Mare	168-168	hand	234644,234645@6	Uriel Blade - Monster	2	capture
+4320	Kuir-Mare	168-168	natural	FQHR:237396,237397+HFTM:237393,237394+JYCQ:237390,237391+SJKF:237387,237388	Penumbra_SL_High2punch_001+Penumbra_SL_HighUpcut_001+Penumbra_SL_Highkick_001+Penumbra_SL_Highlswing_001	1	capture
+4320	Kuir-Mare	168-168	natural	FQHR:237396,237397+HFTM:237393,237394+JYCQ:237390,237391+SJKF:237387,237388+ILOY:237384,237385	Penumbra_SL_High2punch_001+Penumbra_SL_HighUpcut_001+Penumbra_SL_Highkick_001+Penumbra_SL_Highlswing_001+Penumbra_SL_High_001	1	capture
+4320	Kuir-Moor	169-169	hand	234644,234645@6	Uriel Blade - Monster	9	capture
+4320	Lefkada	200-200	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	1	capture
+4320	Notum Scourge	220-220	natural	QWVT:238552,238553+LMFQ:238549,238550+PNXO:238546,238547+WCRD:238543,238544+PDPV:238540,238541	Penumbra_XLange_MRange_SL_VeryHigh2punch_001+Penumbra_XLange_MRange_SL_VeryHighUpcut_001+Penumbra_XLange_MRange_SL_VeryHighkick_001+Penumbra_XLange_MRange_SL_VeryHighlswing_001+Penumbra_XLange_MRange_SL_VeryHighrswing_001	7	capture
+4321	Aile-Len	160-163	hand	214161,214162@6+238960,238961@6	Trick Poker+Shank of Maze	7	capture
+4321	Auram-Cur	163-163	hand	233347,233348@6	Minion Fire Spouter	1	capture
+4321	Auram-Cur	163-163	hand	233349,233350@6	Minion Fire Spouter	3	capture
+4321	Calan-Cur	163-163	hand	233349,233349@6	Minion Fire Spouter	1	capture
+4321	Calan-Cur	163-163	hand	233349,233350@6	Minion Fire Spouter	1	capture
+4321	Calun-Cur - Leader	163-163	hand	233349,233350@6	Minion Fire Spouter	2	capture
+4321	Cama-El - Marked by Vanya	165-165	hand	214343,214344@6	Double Sword of Counteraction	3	capture
+4321	Cama-El - Marked by Vanya	165-165	hand	214344,214344@6	Double Sword of Counteraction	2	capture
+4321	Celeth-El, The Custodian	175-175	hand	214197,214198@6	City Blaster	1	capture
+4321	Coma-El - Marked by Vanya	165-165	hand	214197,214198@6	City Blaster	5	capture
+4321	Craig-Or of Flaming Barrels	166-166	hand	214166,214167@6	Skull Smasher	1	capture
+4321	Craig-Or of Gear & Ammo	170-170	hand	214161,214162@6	Trick Poker	1	capture
+4321	Craig-Or of Preservation	170-170	hand	214161,214162@6	Trick Poker	1	capture
+4321	Craig-Or of Protection	164-164	hand	214161,214162@6	Trick Poker	1	capture
+4321	Craig-Or of the Furious Fists	168-168	hand	214163,214164@6	Trick Poker	1	capture
+4321	Eile-Len - Coordinator - Coordinator	160-160	hand	214161,214162@6+238960,238961@6	Trick Poker+Shank of Maze	4	capture
+4321	Eron-Cur - Leader	165-165	hand	233347,233348@6	Minion Fire Spouter	1	capture
+4321	Eron-Cur - Leader	164-164	hand	233349,233350@6	Minion Fire Spouter	1	capture
+4321	Folegandros	200-200	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	1	capture
+4321	Guardian of Discord	199-199	natural	ZTVW:238522,238523+VWFO:238519,238520+LDYT:238516,238517+ZKQR:238513,238514+UABM:238510,238511	Penumbra_XLange_MRange_SL_Average2punch_001+Penumbra_XLange_MRange_SL_AverageUpcut_001+Penumbra_XLange_MRange_SL_AverageKick_001+Penumbra_XLange_MRange_SL_Averagelswing_001+Penumbra_XLange_MRange_SL_Averagerswing_001	1	capture
+4321	Heckler of Amity	195-200	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	2	capture
+4321	Ikaria	204-204	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	1	capture
+4321	Miska Verone	190-190	hand	231124,231124@6	Apprentice Sword of Sir Tristram	1	capture
+4321	Rawa-El - Marked!	165-165	hand	214197,214198@6	City Blaster	7	capture
+4321	Rawa-El - Marked!	165-165	hand	214199,214200@6	City Blaster	1	capture
+4321	Rowa-El	166-167	hand	214197,214198@6	City Blaster	7	capture
+4321	Rowa-El	166-166	hand	214199,214200@6	City Blaster	1	capture
+4321	Skyros	200-200	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	1	capture
+4321	Son-Len - Blessed by Cama	160-160	hand	238960,238961@6	Shank of Maze	4	capture
+4321	Sun-Len	160-160	hand	214161,214162@6+238960,238961@6	Trick Poker+Shank of Maze	12	capture
+4321	The Heckler's Vindicator	200-210	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	7	capture
+4321	The Mortiig's Vindicator	202-210	natural	VRIY:238537,238538+LNDI:238534,238535+XYUH:238531,238532+CVBC:238528,238529+YYND:238525,238526	Penumbra_XLange_MRange_SL_High2punch_001+Penumbra_XLange_MRange_SL_HighUpcut_001+Penumbra_XLange_MRange_SL_Highkick_001+Penumbra_XLange_MRange_SL_Highlswing_001+Penumbra_XLange_MRange_SL_High_001	7	capture
+4321	Visionist Man-Bhotaar Van	170-170	hand	214197,214198@6	City Blaster	1	capture
+4328	Corrupted Hiisi Berserker	221-240	hand	160031,160031@6	Energy Atrox Sword	20	capture
+4328	Corrupted Hiisi Berserker	234-234	natural	JWNA:244856,244857+GEBT:244853,244854+WSKB:244850,244851+OFIJ:244847,244848	Pandemonium_Grunt1_SL_VeryHigh2punch_001+Pandemonium_Grunt1_SL_VeryHighUpcut_001+Pandemonium_Grunt1_SL_VeryHighkick_001+Pandemonium_Grunt1_SL_VeryHighlswing_001	1	capture
+4328	Corrupted Xan-Cur	222-240	hand	233349,233350@6	Minion Fire Spouter	33	capture
+4328	Corrupted Xan-Len	228-237	hand	234644,234645@6	Uriel Blade - Monster	7	capture
+4328	Zodiac	250-250	natural	FCYW:236865,236866+ZCXD:236862,236863+NNEQ:236859,236860+BRHK:236856,236857+PRWV:236853,236854	Inferno_XLange_MRange_SL_BossWeapon2punch_001+Inferno_XLange_MRange_SL_BossWeaponUpcut_001+Inferno_XLange_MRange_SL_BossWeaponKick_001+Inferno_XLange_MRange_SL_BossWeaponLswing_001+Inferno_XLange_MRange_SL_BossWeaponrswing_001	1	capture
+4364	Chatty OT Bartender	100-100	hand	121567,121567@6	Solar-Powered Pistol	12	capture
+4364	Clan Liaison	200-200	hand	129013,129013@6	Premium Protector Warblade	12	capture
+4364	Omni-Tek Observer	250-250	hand	253353,253353@6	The briefcase of Gilbert Glove	12	capture
+4364	Unicorn Access Supervisor	220-220	hand	244843,244843@6	Lord of Envy	2	capture
+4364	Unicorn Recruiter	250-250	hand	244843,244843@6	Lord of Envy	12	capture
+4364	Unicorn Security Administrator	250-250	hand	244914,244914@6	Lord of Lust	12	capture
+4542	Brutish Dryad	75-75	natural	HQDN:237677,237678+PXKO:237674,237675+IODH:237671,237672+GSUH:237668,237669+NNWF:237665,237666	Elysium_MRange_SL_Weapon_Low_Uppercut_001+Elysium_MRange_SL_Weapon_Low_2punch_001+Elysium_MRange_SL_Weapon_Low_Kick_001+Elysium_MRange_SL_Weapon_Low_lswing_001+Elysium_MRange_SL_Weapon_Low_rswing_001	1	capture
+4542	Craz-Cur	79-79	hand	233347,233348@6	Minion Fire Spouter	1	capture
+4542	Craz-Or	78-78	hand	214163,214163@6	Trick Poker	1	capture
+4542	Craz-Or	75-75	hand	214166,214166@6	Skull Smasher	1	capture
+4542	Craz-Or	72-72	hand	214168,214168@6	Skull Smasher	1	capture
+4542	Cron-Or	70-70	hand	214161,214161@6	Trick Poker	1	capture
+4542	Cron-Or	71-71	hand	214163,214163@6	Trick Poker	1	capture
+4542	Dach-Len	72-72	hand	214161,214161@6+238958,238959@6	Trick Poker+Shank of Maze	1	capture
+4542	Ecclesiast Enel Gil	85-85	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4542	El-Karat	72-72	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4542	El-Moda	68-70	hand	234641,234642@6	Uriel Sword Staff - Monster	15	capture
+4542	Limber Dryad	75-75	natural	HQDN:237677,237678+PXKO:237674,237675+IODH:237671,237672+GSUH:237668,237669+NNWF:237665,237666	Elysium_MRange_SL_Weapon_Low_Uppercut_001+Elysium_MRange_SL_Weapon_Low_2punch_001+Elysium_MRange_SL_Weapon_Low_Kick_001+Elysium_MRange_SL_Weapon_Low_lswing_001+Elysium_MRange_SL_Weapon_Low_rswing_001	1	capture
+4542	Or-Mada	63-63	hand	214168,214168@6	Skull Smasher	1	capture
+4542	Or-Moda	66-69	hand	234647,234648@6	Uriel Short Sword - Monster	3	capture
+4542	Splintered Girder	75-75	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	2	capture
+4542	Watcher Enel Fala-Path	70-70	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4542	Watcher Enel Gil-Wei	70-70	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4542	Watcher Enel Mara-Cama	70-70	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4543	Calan-Cur	61-61	hand	233347,233348@6	Minion Fire Spouter	2	capture
+4543	Calan-El	62-65	hand	214199,214199@6	City Blaster	2	capture
+4543	Cama-El	64-73	hand	214343,214343@6	Double Sword of Counteraction	5	capture
+4543	Craig-Or	64-64	hand	214166,214166@6	Skull Smasher	1	capture
+4543	Craig-Or	61-61	hand	214168,214168@6	Skull Smasher	1	capture
+4543	Craig-Or of Gear & Ammo	63-63	hand	214161,214161@6	Trick Poker	1	capture
+4543	Craig-Or of Preservation	63-63	hand	214161,214161@6	Trick Poker	1	capture
+4543	Craig-Or of Protection	65-65	hand	214168,214168@6	Skull Smasher	1	capture
+4543	Craz-Cur	70-75	hand	233347,233348@6	Minion Fire Spouter	14	capture
+4543	Craz-Or	71-75	hand	214161,214161@6	Trick Poker	6	capture
+4543	Craz-Or	70-76	hand	214163,214163@6	Trick Poker	4	capture
+4543	Craz-Or	70-74	hand	214166,214166@6	Skull Smasher	5	capture
+4543	Craz-Or	70-76	hand	214168,214168@6	Skull Smasher	7	capture
+4543	Cron-Or	71-73	hand	214161,214161@6	Trick Poker	4	capture
+4543	Cron-Or	70-73	hand	214163,214163@6	Trick Poker	2	capture
+4543	Cron-Or	72-73	hand	214166,214166@6	Skull Smasher	3	capture
+4543	Dachu-Cur	82-84	hand	233347,233348@6	Minion Fire Spouter	2	capture
+4543	El-Moda	64-66	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4543	Fortuitous Hes-Man Shere	70-70	hand	214163,214163@6	Trick Poker	1	capture
+4543	Kolaana-Behn	76-80	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881+GPMU:236877,236878	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001+Elysium_SL_Weapon_Low_rswing_001	6	capture
+4543	Or-Moda	65-67	hand	234647,234648@6	Uriel Short Sword - Monster	4	capture
+4543	Son-Len	69-71	hand	214163,214163@6+238958,238959@6	Trick Poker+Shank of Maze	3	capture
+4543	Sun-Len	56-56	hand	214161,214161@6+238956,238957@6	Trick Poker+Shank of Maze	1	capture
+4543	Sun-Len	65-65	hand	214161,214161@6+238958,238958@6	Trick Poker+Shank of Maze	1	capture
+4543	Sun-Len	58-60	hand	214161,214161@6+238958,238959@6	Trick Poker+Shank of Maze	5	capture
+4543	Sun-Len	61-61	hand	214163,214163@6+238956,238957@6	Trick Poker+Shank of Maze	1	capture
+4543	Sun-Len	64-64	hand	214163,214163@6+238957,238957@6	Trick Poker+Shank of Maze	1	capture
+4543	Sun-Len	61-61	hand	214163,214163@6+238958,238959@6	Trick Poker+Shank of Maze	1	capture
+4605	Afflicted Eremite	195-205	natural	PIBX:238267,238268+YFKC:238264,238265+CTDH:238261,238262+VGTO:238258,238259+LJBI:238255,238256	Inferno_MRange_SL_XtrHigh2punch_001+Inferno_MRange_SL_XtrHighUpcut_001+Inferno_MRange_SL_XtrHighKick_001+Inferno_MRange_SL_XtrHighlswing_001+Inferno_MRange_SL_XtrHigh_001	6	capture
+4605	Anansi Cosset	202-202	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	1	capture
+4605	Anansi Guardian	222-224	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	8	capture
+4605	Anansi Serf	195-205	natural	PIBX:238267,238268+YFKC:238264,238265+CTDH:238261,238262+VGTO:238258,238259+LJBI:238255,238256	Inferno_MRange_SL_XtrHigh2punch_001+Inferno_MRange_SL_XtrHighUpcut_001+Inferno_MRange_SL_XtrHighKick_001+Inferno_MRange_SL_XtrHighlswing_001+Inferno_MRange_SL_XtrHigh_001	12	capture
+4605	Antediluvian Spinetooth	195-201	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	6	capture
+4605	Calun-Cur	190-190	hand	233347,233348@6	Minion Fire Spouter	1	capture
+4605	Calun-Cur	190-190	hand	233349,233350@6	Minion Fire Spouter	5	capture
+4605	Cama-El	192-192	hand	214343,214344@6	Double Sword of Counteraction	5	capture
+4605	Cama-El	192-192	hand	214344,214344@6	Double Sword of Counteraction	8	capture
+4605	Cur-Baat	190-190	hand	234638,234639@6	Uriel Staff - Monster	17	capture
+4605	Cur-Man	190-190	hand	234638,234639@6	Uriel Staff - Monster	11	capture
+4605	Devoted Gal Nuir-Fala	200-200	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4605	El-Farat	193-195	hand	234641,234642@6	Uriel Sword Staff - Monster	15	capture
+4605	El-Farat	195-195	natural	WUVR:237516,237517+REVW:237513,237514+QEDI:237510,237511+WCEQ:237507,237508	Inferno_SL_Average2punch_001+Inferno_SL_AverageUpcut_001+Inferno_SL_AverageKick_001+Inferno_SL_Averagelswing_001	2	capture
+4605	El-Korat	192-192	hand	234641,234642@6	Uriel Sword Staff - Monster	13	capture
+4605	Fiendish Mortiig	231-234	natural	OZFI:238657,238658+VJQX:238654,238655+GGPE:238651,238652+GSQP:238648,238649+RGEW:238645,238646	Inferno_XLange_MRange_SL_High2punch_001+Inferno_XLange_MRange_SL_HighUpcut_001+Inferno_XLange_MRange_SL_Highkick_001+Inferno_XLange_MRange_SL_Highlswing_001+Inferno_XLange_MRange_SL_High_001	2	capture
+4605	Fiery Minx	198-205	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	4	capture
+4605	Hai-Tempterus	195-195	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	1	capture
+4605	Hoary Spinetooth	198-200	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	5	capture
+4605	Hoathlan	195-200	natural	HEMN:237546,237547+LQGW:237543,237544+KLWI:237540,237541+NZIL:237537,237538+FNLT:237534,237535	Inferno_SL_VeryHigh2punch_001+Inferno_SL_VeryHighUpcut_001+Inferno_SL_VeryHighkick_001+Inferno_SL_VeryHighlswing_001+Inferno_SL_VeryHighrswing_001	6	capture
+4605	Infernal Vortexoid	220-224	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	8	capture
+4605	Isham	213-213	natural	OIVT:238660,238661+WMOC:236835,236836+CTYF:236832,236833+TSEW:236829,236830+RXSY:236826,236827	Inferno_XLange_MRange_SL_VeryHighrswing_001+Inferno_XLange_MRange_SL_VeryHigh2punch_001+Inferno_XLange_MRange_SL_VeryHighUpcut_001+Inferno_XLange_MRange_SL_VeryHighkick_001+Inferno_XLange_MRange_SL_VeryHighlswing_001	1	capture
+4605	Kuir-Afat, The Custodian	205-205	natural	OIVT:238660,238661+WMOC:236835,236836+CTYF:236832,236833+TSEW:236829,236830+RXSY:236826,236827	Inferno_XLange_MRange_SL_VeryHighrswing_001+Inferno_XLange_MRange_SL_VeryHigh2punch_001+Inferno_XLange_MRange_SL_VeryHighUpcut_001+Inferno_XLange_MRange_SL_VeryHighkick_001+Inferno_XLange_MRange_SL_VeryHighlswing_001	2	capture
+4605	Kuir-Aman	197-197	hand	234644,234645@6	Uriel Blade - Monster	2	capture
+4605	Kuir-Aman	196-196	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	2	capture
+4605	Kuir-Moor	195-195	hand	234644,234645@6	Uriel Blade - Monster	12	capture
+4605	Kuir-Moor	195-195	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001	5	capture
+4605	Kuir-Moor	195-195	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	4	capture
+4605	Malah-Fama	195-203	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	7	capture
+4605	Malah-Furcifera	215-215	natural	OIVT:238660,238661+WMOC:236835,236836+CTYF:236832,236833+TSEW:236829,236830+RXSY:236826,236827	Inferno_XLange_MRange_SL_VeryHighrswing_001+Inferno_XLange_MRange_SL_VeryHigh2punch_001+Inferno_XLange_MRange_SL_VeryHighUpcut_001+Inferno_XLange_MRange_SL_VeryHighkick_001+Inferno_XLange_MRange_SL_VeryHighlswing_001	1	capture
+4605	Marsh Lizard	196-203	natural	UWEW:238237,238238+OXQM:238234,238235+ELBR:238231,238232+PDFV:238228,238229+LMWK:238225,238226	Inferno_MRange_SL_High2punch_001+Inferno_MRange_SL_HighUpcut_001+Inferno_MRange_SL_Highkick_001+Inferno_MRange_SL_Highlswing_001+Inferno_MRange_SL_High_001	6	capture
+4605	Mortiig Predator	212-218	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	4	capture
+4605	Noxious Eremite	215-215	natural	OIVT:238660,238661+WMOC:236835,236836+CTYF:236832,236833+TSEW:236829,236830+RXSY:236826,236827	Inferno_XLange_MRange_SL_VeryHighrswing_001+Inferno_XLange_MRange_SL_VeryHigh2punch_001+Inferno_XLange_MRange_SL_VeryHighUpcut_001+Inferno_XLange_MRange_SL_VeryHighkick_001+Inferno_XLange_MRange_SL_VeryHighlswing_001	1	capture
+4605	Or-Mada of Gear & Ammo	200-200	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4605	Or-Mada of Preservation	200-200	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4605	Or-Mada of Protection	200-200	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4605	Relentless Spirit	215-215	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	6	capture
+4605	Sipius Gal Jha-Hume	200-200	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	2	capture
+4605	Steele Filar	230-230	natural	OIVT:238660,238661+WMOC:236835,236836+CTYF:236832,236833+TSEW:236829,236830+RXSY:236826,236827	Inferno_XLange_MRange_SL_VeryHighrswing_001+Inferno_XLange_MRange_SL_VeryHigh2punch_001+Inferno_XLange_MRange_SL_VeryHighUpcut_001+Inferno_XLange_MRange_SL_VeryHighkick_001+Inferno_XLange_MRange_SL_VeryHighlswing_001	2	capture
+4605	Suir-Katan, The Custodian	210-210	hand	234641,234642@6	Uriel Sword Staff - Monster	3	capture
+4605	Suir-Katan, The Custodian	210-210	natural	USDS:236850,236851+YUQS:236847,236848+CMIK:236844,236845+RHVD:236841,236842	Inferno_XLange_MRange_SL_XtrHigh2punch_001+Inferno_XLange_MRange_SL_XtrHighUpcut_001+Inferno_XLange_MRange_SL_XtrHighKick_001+Inferno_XLange_MRange_SL_XtrHighlswing_001	2	capture
+4605	Vehement Demon	224-225	natural	FQMV:238222,238223+FPAP:238219,238220+UXYN:238216,238217+BBDQ:238213,238214+NTWJ:238210,238211	Inferno_MRange_SL_Average2punch_001+Inferno_MRange_SL_AverageUpcut_001+Inferno_MRange_SL_AverageKick_001+Inferno_MRange_SL_Averagelswing_001+Inferno_MRange_SL_Averagerswing_001	4	capture
+4605	Vehement Hiathlin	199-205	natural	PIBX:238267,238268+YFKC:238264,238265+CTDH:238261,238262+VGTO:238258,238259+LJBI:238255,238256	Inferno_MRange_SL_XtrHigh2punch_001+Inferno_MRange_SL_XtrHighUpcut_001+Inferno_MRange_SL_XtrHighKick_001+Inferno_MRange_SL_XtrHighlswing_001+Inferno_MRange_SL_XtrHigh_001	8	capture
+4605	Watcher Gal Nuir-Jha	200-200	hand	234644,234645@6	Uriel Blade - Monster	3	capture
+4605	Watcher Gal Nuir-Jha	200-200	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001	1	capture
+4605	Weaver of Shadow	213-218	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	3	capture
+4605	Wicked Shadow	201-202	natural	PIBX:238267,238268+YFKC:238264,238265+CTDH:238261,238262+VGTO:238258,238259+LJBI:238255,238256	Inferno_MRange_SL_XtrHigh2punch_001+Inferno_MRange_SL_XtrHighUpcut_001+Inferno_MRange_SL_XtrHighKick_001+Inferno_MRange_SL_XtrHighlswing_001+Inferno_MRange_SL_XtrHigh_001	2	capture
+4623	Cur-Baat	109-118	hand	234638,234639@6	Uriel Staff - Monster	59	capture
+4623	Devoted Ocra Cama-Jha	127-127	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4623	Devoted Ocra Shan-Mara	126-126	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4623	Ecclesiast Ocra Lux	130-130	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4623	El-Karat	115-125	hand	234641,234642@6	Uriel Sword Staff - Monster	43	capture
+4623	Or-Moda	100-109	hand	234647,234648@6	Uriel Short Sword - Monster	27	capture
+4623	Slinking Spirit	100-107	natural	LUTC:238811,238812+ZNBS:238808,238809+DOMQ:238805,238806+QUEQ:238802,238803+JJPG:238799,238800	Scheol_spirit_MRange_SL_VeryLow_Kick_001+Scheol_spirit_MRange_SL_VeryLow_Punch_001+Scheol_spirit_MRange_SL_VeryLow_Ucut_001+Scheol_spirit_MRange_SL_VeryLow_lswing_001+Scheol_spirit_MRange_SL_VeryLow_rswing_001	3	capture
+4623	Venerable Ecclesiast Ocra Lum	130-130	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4627	Cur-Baat	163-163	hand	234638,234639@6	Uriel Staff - Monster	69	capture
+4627	Devoted Cama Gil-Lux	175-175	hand	234644,234645@6	Uriel Blade - Monster	1	capture
+4627	Diviner Cama Mara-Ruth	170-170	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4627	Ecclesiast Cama Thar	185-185	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4627	El-Karat	165-165	hand	234641,234642@6	Uriel Sword Staff - Monster	59	capture
+4627	Kuir-Mare	168-168	hand	234644,234645@6	Uriel Blade - Monster	19	capture
+4627	Sipius Cama Path-Ilad	178-178	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4627	Sipius Gal Wei-Zean	203-203	hand	234644,234645@6	Uriel Blade - Monster	1	capture
+4627	Venerable Ecclesiast Cama Bela	185-185	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4627	Watcher Cama Gil-Shan	175-178	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4627	Watcher Cama Hume-Ulma	173-176	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4627	Watcher Cama Mara-Path	176-180	hand	234641,234642@6	Uriel Sword Staff - Monster	2	capture
+4630	Calan-Cur	190-190	hand	233349,233350@6	Minion Fire Spouter	12	capture
+4630	Cama-El	192-192	hand	214343,214344@6	Double Sword of Counteraction	5	capture
+4630	Cama-El	192-192	hand	214344,214344@6	Double Sword of Counteraction	7	capture
+4630	Forgotten Beast	195-195	natural	JIPL:238874,238875+QPRQ:238871,238872+OKFE:238868,238869+SGFL:238865,238866+VPTY:238862,238863	Inferno_spirit_SL_Weapon_Low_Uppercut_001+Inferno_spirit_SL_Weapon_Low_2punch_001+Inferno_spirit_SL_Weapon_Low_Kick_001+Inferno_spirit_SL_Weapon_Low_lswing_001+Inferno_spirit_SL_Weapon_Low_rswing_001	1	capture
+4680	Craig-Or of Flaming Barrels	65-65	hand	214163,214163@6	Trick Poker	1	capture
+4680	Craig-Or of Gear & Ammo	65-65	hand	214166,214166@6	Skull Smasher	1	capture
+4680	Craig-Or of Preservation	65-65	hand	214161,214161@6	Trick Poker	1	capture
+4680	Craig-Or of Protection	65-65	hand	214163,214163@6	Trick Poker	1	capture
+4680	Craig-Or of the Furious Fists	65-65	hand	214163,214163@6	Trick Poker	1	capture
+4680	Garboil Chi Shere	70-70	hand	233347,233348@6	Minion Fire Spouter	1	capture
+4680	Son-Len, Official of Might	95-95	hand	214161,214162@6	Trick Poker	1	capture
+4680	Visionist Dom-Eckel Shere	70-70	hand	214166,214166@6	Skull Smasher	1	capture
+4683	Immortal Omega Eric Miller	135-135	hand	214277,214278@6	Shotgun of Noticeable Presence	3	capture
+4686	Craig-Or of Flaming Barrels	135-135	hand	214161,214162@6	Trick Poker	2	capture
+4686	Craig-Or of Gear & Ammo	135-135	hand	214166,214167@6	Skull Smasher	2	capture
+4686	Craig-Or of Preservation	135-135	hand	214161,214162@6	Trick Poker	2	capture
+4686	Craig-Or of Protection	135-135	hand	214161,214162@6	Trick Poker	2	capture
+4686	Craig-Or of the Furious Fists	135-135	hand	214161,214162@6	Trick Poker	2	capture
+4686	Garboil Eckel Dal	140-140	hand	122331,122331@6+214197,214198@6	Irreparable Minigrinner+City Blaster	1	capture
+4686	Hypnagogic Abad-Urga Dal	140-140	hand	122331,122331@6+214197,214198@6	Irreparable Minigrinner+City Blaster	1	capture
+4686	Operator Urga-Ixi Dal	140-140	hand	122331,122331@6+214197,214198@6	Irreparable Minigrinner+City Blaster	1	capture
+4686	Son-Len, Official of Energy	140-140	hand	214166,214167@6	Skull Smasher	1	capture
+4686	Visionist Bhotaar-Hes Dal	140-140	hand	122331,122331@6+214197,214198@6	Irreparable Minigrinner+City Blaster	2	capture
+4697	Aile-Len	232-232	hand	214161,214162@6+238960,238961@6	Trick Poker+Shank of Maze	2	capture
+4697	Aile-Len	232-232	hand	214163,214164@6+238960,238961@6	Trick Poker+Shank of Maze	6	capture
+4697	Barad-Or	228-228	hand	214161,214162@6	Trick Poker	2	capture
+4697	Barad-Or	228-228	hand	214163,214164@6	Trick Poker	11	capture
+4697	Barad-Or	228-228	hand	214166,214167@6	Skull Smasher	4	capture
+4697	Barad-Or	228-228	hand	214168,214169@6	Skull Smasher	2	capture
+4697	Calun-Cur	236-236	hand	233349,233350@6	Minion Fire Spouter	12	capture
+4697	Celeth-Cur	250-250	hand	233349,233350@6	Minion Fire Spouter	4	capture
+4697	Celeth-El	255-255	hand	214199,214200@6	City Blaster	2	capture
+4697	Celeth-Len	240-240	hand	214163,214164@6+238960,238961@6	Trick Poker+Shank of Maze	6	capture
+4697	Celeth-Len	240-240	hand	214164,214164@6+238961,238961@6	Trick Poker+Shank of Maze	3	capture
+4697	Celeth-Or	235-235	hand	214161,214162@6	Trick Poker	2	capture
+4697	Celeth-Or	235-235	hand	214163,214164@6	Trick Poker	2	capture
+4697	Celeth-Or	235-235	hand	214166,214167@6	Skull Smasher	6	capture
+4697	Celeth-Or	235-235	hand	214168,214169@6	Skull Smasher	8	capture
+4697	Coma-El	242-242	hand	214199,214200@6	City Blaster	2	capture
+4697	Cor-El	248-248	hand	214199,214200@6	City Blaster	7	capture
+4697	Craig-Or	220-220	hand	214161,214162@6	Trick Poker	2	capture
+4697	Craig-Or	220-220	hand	214163,214164@6	Trick Poker	2	capture
+4697	Craig-Or	220-220	hand	214166,214167@6	Skull Smasher	2	capture
+4697	Craig-Or	220-220	hand	214168,214169@6	Skull Smasher	2	capture
+4697	Craig-Or of Flaming Barrels	235-235	hand	214163,214164@6	Trick Poker	1	capture
+4697	Craig-Or of Gear & Ammo	235-235	hand	214168,214169@6	Skull Smasher	1	capture
+4697	Craig-Or of Preservation	235-235	hand	214163,214164@6	Trick Poker	1	capture
+4697	Craig-Or of Protection	235-235	hand	214168,214169@6	Skull Smasher	1	capture
+4697	Craig-Or of the Furious Fists	235-235	hand	214161,214162@6	Trick Poker	1	capture
+4697	Eron-Cur	240-240	hand	233349,233350@6	Minion Fire Spouter	4	capture
+4697	Felen-Cur	244-244	hand	233349,233350@6	Minion Fire Spouter	16	capture
+4697	Greedy Shade	220-220	hand	226475,226475@8+245606,245606@6	Die Kleine Nadel+Nippy John Stiletto	2	capture
+4697	Orad-Or	230-230	hand	214161,214162@6	Trick Poker	4	capture
+4697	Orad-Or	230-230	hand	214168,214169@6	Skull Smasher	4	capture
+4697	Rawa-El	244-244	hand	214197,214198@6	City Blaster	4	capture
+4697	Rawa-El	244-244	hand	214199,214200@6	City Blaster	4	capture
+4697	Rowa-El	246-246	hand	214198,214198@6	City Blaster	2	capture
+4697	Rowa-El	246-246	hand	214199,214200@6	City Blaster	6	capture
+4697	Son-Len	225-225	hand	214163,214164@6+238960,238961@6	Trick Poker+Shank of Maze	2	capture
+4697	Son-Len, Official of Chaos	230-230	hand	214163,214164@6	Trick Poker	1	capture
+4697	Sun-Len	226-226	hand	214163,214164@6+238960,238961@6	Trick Poker+Shank of Maze	2	capture
+4872	Amok Baraton	169-169	natural	BAW7:120742,120743+BAW6:120739,120740	BaratonBite2_001+BaratonBite1_001	1	capture
+4872	Auram-Cur	138-138	hand	233349,233350@6	Minion Fire Spouter	1	capture
+4872	Calan-Cur	136-136	hand	233347,233348@6	Minion Fire Spouter	1	capture
+4872	Cimi-El	156-175	hand	214197,214198@6	City Blaster	11	capture
+4872	Coma-El	144-148	hand	214197,214198@6	City Blaster	10	capture
+4872	Crabby Golem	195-195	natural	MGJN:238432,238433+JGPT:238429,238430+PVER:238426,238427+DRED:238423,238424+DWYM:238420,238421	Adonis_MRange_MRange_SL_Average2punch_001+Adonis_MRange_MRange_SL_AverageUpcut_001+Adonis_MRange_MRange_SL_AverageKick_001+Adonis_MRange_MRange_SL_Averagelswing_001+Adonis_MRange_MRange_SL_Averagerswing_001	1	capture
+4872	Craig-Or	130-132	hand	214161,214162@6	Trick Poker	14	capture
+4872	Craig-Or	130-130	hand	214166,214167@6	Skull Smasher	15	capture
+4872	Cron-Or	133-133	hand	214161,214162@6	Trick Poker	1	capture
+4872	Cur-Afa, The Custodian	155-155	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4872	Cur-Baat	135-135	hand	234638,234639@6	Uriel Staff - Monster	2	capture
+4872	Cur-Beat	140-143	hand	234638,234639@6	Uriel Staff - Monster	6	capture
+4872	Cur-Man	140-142	hand	234638,234639@6	Uriel Staff - Monster	2	capture
+4872	Devoted Gil Mara-Shan	140-140	hand	234641,234642@6	Uriel Sword Staff - Monster	1	capture
+4872	Diviner Gil Ulma-Duna	140-140	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4872	El-Feret	145-147	hand	234641,234642@6	Uriel Sword Staff - Monster	4	capture
+4872	El-Kael	159-171	hand	234641,234642@6	Uriel Sword Staff - Monster	5	capture
+4872	Lurking Dryad	150-160	natural	MGJN:238432,238433+JGPT:238429,238430+PVER:238426,238427+DRED:238423,238424+DWYM:238420,238421	Adonis_MRange_MRange_SL_Average2punch_001+Adonis_MRange_MRange_SL_AverageUpcut_001+Adonis_MRange_MRange_SL_AverageKick_001+Adonis_MRange_MRange_SL_Averagelswing_001+Adonis_MRange_MRange_SL_Averagerswing_001	2	capture
+4872	Or-Iga	130-133	hand	234647,234648@6	Uriel Short Sword - Monster	3	capture
+4872	Or-Mada	130-130	hand	234647,234648@6	Uriel Short Sword - Monster	5	capture
+4872	Or-Mada of Gear & Ammo	135-135	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4872	Or-Mada of Preservation	135-135	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4872	Or-Mada of Protection	135-135	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4872	Sipius Gil Ilad-Ilad	140-140	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4872	Sipius Gil Kald-Hume	140-140	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4872	Son-Len	135-137	hand	214161,214162@6+238960,238961@6	Trick Poker+Shank of Maze	2	capture
+4872	Watcher Gil Hume-Wei	140-140	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+4873	Evil Elasmobranch	180-180	natural	TMPO:237291,237292+EXUS:237288,237289+XVUZ:237285,237286+CWRJ:237282,237283+ZWFG:237279,237280	Adonis_SL_VeryHigh2punch_001+Adonis_SL_VeryHighUpcut_001+Adonis_SL_VeryHighkick_001+Adonis_SL_VeryHighlswing_001+Adonis_SL_VeryHighrswing_001	8	capture
+4873	Huge Shark	180-185	natural	ODWP:237276,237277+CCBM:237271,237272+CZAO:237268,237269+NYXA:237265,237266+QITH:237262,237263	Adonis_SL_High2punch_001+Adonis_SL_HighUpcut_001+Adonis_SL_Highkick_001+Adonis_SL_Highlswing_001+Adonis_SL_High_001	4	capture
+4873	Large Shark	175-180	natural	XZMO:237259,237260+OXEB:237256,237257+LPYF:237253,237254+XPNZ:237250,237251+GRSV:237247,237248	Adonis_SL_Average2punch_001+Adonis_SL_AverageUpcut_001+Adonis_SL_AverageKick_001+Adonis_SL_Averagelswing_001+Adonis_SL_Averagerswing_001	2	capture
+4873	Lone Shark	172-172	natural	MYOE:237244,237245+FNNQ:237241,237242+NJVO:237238,237239+PQFW:237235,237236+NKPG:237232,237233	Adonis_SL_Weapon_Low_Uppercut_001+Adonis_SL_Weapon_Low_2punch_001+Adonis_SL_Weapon_Low_Kick_001+Adonis_SL_Weapon_Low_lswing_001+Adonis_SL_Weapon_Low_rswing_001	1	capture
+4873	Peristaltic Aversion	160-160	natural	TIQV:238417,238418+AMXN:238414,238415+CJOR:238411,238412+FUVB:238408,238409+RSHS:238405,238406	Adonis_XLRange_SL_Weapon_Low_Uppercut_001+Adonis_XLRange_SL_Weapon_Low_2punch_001+Adonis_XLRange_SL_Weapon_Low_Kick_001+Adonis_XLRange_SL_Weapon_Low_lswing_001+Adonis_XLRange_SL_Weapon_Low_rswing_001	1	capture
+4877	Cascading Spirit	135-135	natural	ZTOP:238826,238827+BRKL:238823,238824+DNXQ:238820,238821+UVTI:238817,238818+JRGB:238814,238815	Adonis_spirit_MRange_SL_VeryLow_Kick_001+Adonis_spirit_MRange_SL_VeryLow_Punch_001+Adonis_spirit_MRange_SL_VeryLow_Ucut_001+Adonis_spirit_MRange_SL_VeryLow_lswing_001+Adonis_spirit_MRange_SL_VeryLow_rswing_001	2	capture
+4880	Calan-Cur	120-120	hand	233347,233348@6	Minion Fire Spouter	14	capture
+4880	Calun-Cur	115-115	hand	233347,233348@6	Minion Fire Spouter	4	capture
+4880	Cama-El	125-125	hand	214343,214343@6	Double Sword of Counteraction	1	capture
+4880	Cama-El	125-125	hand	214343,214344@6	Double Sword of Counteraction	11	capture
+4880	Coma-Eltah	130-130	hand	214197,214198@6	City Blaster	2	capture
+4880	Cur-Beat	120-120	hand	234638,234639@6	Uriel Staff - Monster	8	capture
+4880	Cur-Man	130-130	hand	234638,234639@6	Uriel Staff - Monster	16	capture
+4880	El-Karat	115-120	hand	234641,234642@6	Uriel Sword Staff - Monster	6	capture
+4880	Heckler of Earth	200-200	natural	SPYA:237832,237833+JOUR:237829,237830+LKSM:237826,237827+MQLX:237823,237824+CXBT:237820,237821	Scheol_XLRange_MRange_SL_Average2punch_001+Scheol_XLRange_MRange_SL_AverageUpcut_001+Scheol_XLRange_MRange_SL_AverageKick_001+Scheol_XLRange_MRange_SL_Averagelswing_001+Scheol_XLRange_MRange_SL_Averagerswing_001	15	capture
+4880	Heckler of Elements	200-200	natural	SPYA:237832,237833+JOUR:237829,237830+LKSM:237826,237827+MQLX:237823,237824+CXBT:237820,237821	Scheol_XLRange_MRange_SL_Average2punch_001+Scheol_XLRange_MRange_SL_AverageUpcut_001+Scheol_XLRange_MRange_SL_AverageKick_001+Scheol_XLRange_MRange_SL_Averagelswing_001+Scheol_XLRange_MRange_SL_Averagerswing_001	12	capture
+4880	Heckler of Harmony	200-200	natural	SPYA:237832,237833+JOUR:237829,237830+LKSM:237826,237827+MQLX:237823,237824+CXBT:237820,237821	Scheol_XLRange_MRange_SL_Average2punch_001+Scheol_XLRange_MRange_SL_AverageUpcut_001+Scheol_XLRange_MRange_SL_AverageKick_001+Scheol_XLRange_MRange_SL_Averagelswing_001+Scheol_XLRange_MRange_SL_Averagerswing_001	5	capture
+4880	Heckler of Metals	200-200	natural	SPYA:237832,237833+JOUR:237829,237830+LKSM:237826,237827+MQLX:237823,237824+CXBT:237820,237821	Scheol_XLRange_MRange_SL_Average2punch_001+Scheol_XLRange_MRange_SL_AverageUpcut_001+Scheol_XLRange_MRange_SL_AverageKick_001+Scheol_XLRange_MRange_SL_Averagelswing_001+Scheol_XLRange_MRange_SL_Averagerswing_001	14	capture
+4880	Nen-Or	110-110	hand	214161,214161@6	Trick Poker	5	capture
+4880	Nen-Or	110-110	hand	214161,214162@6	Trick Poker	5	capture
+4880	Nen-Or	110-110	hand	214163,214163@6	Trick Poker	3	capture
+4880	Nen-Or	110-110	hand	214166,214166@6	Skull Smasher	2	capture
+4880	Nen-Or	110-110	hand	214166,214167@6	Skull Smasher	3	capture
+4880	Or-Mada of Gear & Ammo	105-105	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4880	Or-Mada of the Furious Fists	105-105	hand	234647,234648@6	Uriel Short Sword - Monster	1	capture
+4880	Or-Moda	100-107	hand	234647,234648@6	Uriel Short Sword - Monster	25	capture
+4880	Or-Moda Taka	130-130	hand	234647,234648@6	Uriel Short Sword - Monster	10	capture
+4880	Or-Moda Torka	130-130	hand	234647,234648@6	Uriel Short Sword - Monster	9	capture
+4880	Sun-Len	130-130	hand	214161,214162@6+238960,238961@6	Trick Poker+Shank of Maze	2	capture
+4880	Twisted Horror	200-200	natural	TCKX:237862,237863+OJET:237859,237860+FOVA:237856,237857+COHW:237853,237854+DOGR:237850,237851	Scheol_XLRange_SL_High2punch_001+Scheol_XLRange_SL_HighUpcut_001+Scheol_XLRange_SL_Highkick_001+Scheol_XLRange_SL_Highlswing_001+Scheol_XLRange_SL_High_001	11	capture
+4880	Voracious Horror	200-200	natural	TCKX:237862,237863+OJET:237859,237860+FOVA:237856,237857+COHW:237853,237854+DOGR:237850,237851	Scheol_XLRange_SL_High2punch_001+Scheol_XLRange_SL_HighUpcut_001+Scheol_XLRange_SL_Highkick_001+Scheol_XLRange_SL_Highlswing_001+Scheol_XLRange_SL_High_001	52	capture
+4881	Coah	130-130	natural	SPYA:237832,237833+JOUR:237829,237830+LKSM:237826,237827+MQLX:237823,237824+CXBT:237820,237821	Scheol_XLRange_MRange_SL_Average2punch_001+Scheol_XLRange_MRange_SL_AverageUpcut_001+Scheol_XLRange_MRange_SL_AverageKick_001+Scheol_XLRange_MRange_SL_Averagelswing_001+Scheol_XLRange_MRange_SL_Averagerswing_001	1	capture
+4881	Snaamehiel	130-130	natural	SPYA:237832,237833+JOUR:237829,237830+LKSM:237826,237827+MQLX:237823,237824+CXBT:237820,237821	Scheol_XLRange_MRange_SL_Average2punch_001+Scheol_XLRange_MRange_SL_AverageUpcut_001+Scheol_XLRange_MRange_SL_AverageKick_001+Scheol_XLRange_MRange_SL_Averagelswing_001+Scheol_XLRange_MRange_SL_Averagerswing_001	1	capture
+6007	Tibor 'Rocketman' Nagy	220-220	hand	266994,266995@6	Anti-Mech Rocket Launcher	6	capture
+6011	Alien Scoutship	275-275	hand	275607,275607@6	Alien Vortex Spinning Weapon	1	capture
+6011	Combat Medic - Xoch'Uri	257-260	natural	MGCE:295776,295777+EEVY:295773,295774+GQOT:295770,295771	Arid_Rift_Medic_1_3_001+Arid_Rift_Medic_1_2_001+Arid_Rift_Medic_1_1_001	2	capture
+6011	Drop Trooper - Ilari'Ra	273-273	natural	VOXH:280700,280701+GEJQ:280678,280679+LQKP:276676,276677	idiediedie3_001+idiediedie2_001+idiediedie_001	2	capture
+6011	Ensign - Iian	251-260	natural	JIFE:263553,263554+HOYE:263550,263551+CRWO:263547,263548	CyathusCha_Mouthshoot_001+CyathusCha_AttackB_001+CyathusCha_AttackA_001	9	capture
+6011	Ensign - Ilari'Ra	257-257	natural	SPQO:280687,280688+JYUP:280684,280685+ZQOL:280681,280682	Arid_Rift_alien_charmableC_001+Arid_Rift_alien_charmableB_001+Arid_Rift_alien_charmableA_001	1	capture
+6011	Ensign - Jaax'Sinuh	257-260	natural	LWOY:279240,279241+PHRX:279237,279238+LXRV:279234,279235	Arid_Rift_Ensign_charmableC_001+Arid_Rift_Ensign_charmableB_001+Arid_Rift_Ensign_charmableA_001	2	capture
+6011	Ensign - Rimah'Sinuh	254-254	natural	LWOY:279240,279241+PHRX:279237,279238+LXRV:279234,279235	Arid_Rift_Ensign_charmableC_001+Arid_Rift_Ensign_charmableB_001+Arid_Rift_Ensign_charmableA_001	2	capture
+6011	Field Operator - Cha'Ra	253-258	natural	LCGX:278496,278497+ZOGL:276071,276072	18_0_ar_Expulsor_2_001+18_0_ar_Expulsor_1_001	3	capture
+6011	Specialist - Rimah'Khaz	250-250	natural	KXBS:295797,295798+UDYK:295794,295795+EVGI:295791,295792	Arid_Rift_Specialist_1_3_001+Arid_Rift_Specialist_1_2_001+Arid_Rift_Specialist_1_1_001	1	capture
+6011	Unicorn Advance Sentry	213-220	hand	244843,244843@6	Lord of Envy	2	capture
+6011	Unicorn Commander Ryker	220-220	hand	244843,244843@6	Lord of Envy	1	capture
+6011	Unicorn Technician	220-220	hand	244843,244843@6	Lord of Envy	1	capture
+6012	Lance Corporal DeGeus	300-300	hand	268701,268701@6	Wrist Datapad	1	capture
+6013	Alien Larvae	210-210	natural	LVHD:274568,274569+SWDR:274565,274566	arid_rift_larvae_two_001+arid_rift_larvae_one_001	4	capture
+6013	Patrick Gustavel	205-205	hand	267158,267158@6	Dreadloch Modified Shark	6	capture
+6013	Unicorn Advance Sentry	220-220	hand	244843,244843@6	Lord of Envy	32	capture
+6013	Unicorn Commander Labbe	220-220	hand	244843,244843@6	Lord of Envy	5	capture
+7001	Adeline Guerra [Freelancers Inc.]	210-210	hand	258219,258219@6	The Briefcase	3	capture
+7001	Arbiter's Guardian	220-220	hand	124137,124137@6	ICC Arms 2Q2B Gun Bag	12	capture
+7011	Mr Carlsberg	70-70	hand	258820,258820@6	Multifunction Analysis Device	4	capture
+2154532	Archdeacon Drepp	205-205	hand	123642,123643@6	Senior BBI Sigma III	1	capture
+2154532	Archdeacon Jerid	205-205	hand	124246,124246@6	OT M50-ACX Shotgun	1	capture
+2154532	Archdeacon Treed	205-205	hand	129043,129043@6	Professional Sledgehammer	1	capture
+2154532	Corrupted Soul	185-185	natural	MSDQ:206243,206244	totw_high_soul_001	7	capture
+2154532	Dominus Facut the Bloodless	235-235	hand	204750,204750@6	Howling Skull	1	capture
+2154532	Dominus Facut the Bloodless	235-235	natural	VTXN:207191,207192+LGJM:207188,207189	totwDominusThirdattack_001+totwDominusSecond_001	1	capture
+2154532	Dominus Jiannu	235-235	hand	124286,124286@6	Rusty OT-Windchaser SM30 Shotgun	1	capture
+2154532	Dominus Jiannu	235-235	hand	124288,124288@6	OT-Windchaser SM30 Shotgun	1	capture
+2154532	Dominus Jiannu	235-235	natural	VTXN:207191,207192+LGJM:207188,207189	totwDominusThirdattack_001+totwDominusSecond_001	2	capture
+2154532	Dominus Ummoh the Pedagogue	235-235	hand	204750,204750@6	Howling Skull	1	capture
+2154532	Dominus Ummoh the Pedagogue	235-235	natural	VTXN:207191,207192+LGJM:207188,207189	totwDominusThirdattack_001+totwDominusSecond_001	1	capture
+2154532	Fanatic	105-105	natural	SIW1:144742,144743	SingleBreedMonsterWeapon_001	4	capture
+2154532	Fezael the Watcher	225-225	hand	204746,204746@6	Frost Scythe of the Legionnaire	2	capture
+2154532	Fezael the Watcher	225-225	natural	VMPJ:207185,207186+ZROM:207182,207183	totwbossuppercut_001+totwBosskick_001	1	capture
+2154532	Hezak the Immortal	245-245	hand	160031,160031@6	Energy Atrox Sword	1	capture
+2154532	High Exarch Hannah	187-187	hand	124325,124326@6	Ithaca Ki-8 Snakeman	1	capture
+2154532	High Exarch Izbel	187-187	hand	122135,122136@6	Fine-Tuned E-Beamer	1	capture
+2154532	High Exarch Leonard	187-187	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+2154532	High Exarch Mellou	187-187	hand	124253,124254@6	OT M50bhq Shotgun	1	capture
+2154532	High Exarch Netole	187-187	hand	129042,129043@6	Professional Sledgehammer	1	capture
+2154532	High Exarch Niaf	187-187	hand	123168,123169@6	First-Rate Light Beamer Pistol	1	capture
+2154532	Inobak the Gelid	237-237	natural	VMPJ:207185,207186+ZROM:207182,207183+FMUC:207167,207168	totwbossuppercut_001+totwBosskick_001+totwBossMainAtk_001	1	capture
+2154532	Iskop the Idolator	235-235	hand	204750,204750@6	Howling Skull	1	capture
+2154532	Jeuru the Defiler	235-235	hand	204750,204750@6	Howling Skull	1	capture
+2154532	Lingering Soul	150-150	natural	MSDQ:206243,206244	totw_high_soul_001	1	capture
+2154532	Preceptor Andrew	215-215	hand	122921,122922@6	Professional Support Beam	1	capture
+2154532	Preceptor Brell	215-215	hand	124253,124254@6	OT M50bhq Shotgun	1	capture
+2154532	Preceptor Brell	215-215	hand	124254,124254@6	OT M50bhq Shotgun	1	capture
+2154532	Preceptor Brell	215-215	natural	BDTB:207210,207211+MLVF:207207,207208	PreceptorThirdAtk_001+PreceptorsSecondAtk_001	2	capture
+2154532	Preceptor Coshi	215-215	hand	204746,204746@6	Frost Scythe of the Legionnaire	2	capture
+2154532	Preceptor Coshi	215-215	natural	BDTB:207210,207211+MLVF:207207,207208	PreceptorThirdAtk_001+PreceptorsSecondAtk_001	2	capture
+2154532	Preceptor Jorick	215-215	hand	124244,124244@6	OT M50 Shotgun	1	capture
+2154532	Preceptor Mephast	215-215	hand	204746,204746@6	Frost Scythe of the Legionnaire	2	capture
+2154532	Preceptor Mephast	215-215	natural	BDTB:207210,207211+MLVF:207207,207208	PreceptorThirdAtk_001+PreceptorsSecondAtk_001	2	capture
+2154532	Preceptor Shaum	215-215	hand	124244,124244@6	OT M50 Shotgun	1	capture
+2154532	Preceptor Shaum	215-215	hand	124246,124246@6	OT M50-ACX Shotgun	1	capture
+2154532	Preceptor Shaum	215-215	natural	BDTB:207210,207211+MLVF:207207,207208	PreceptorThirdAtk_001+PreceptorsSecondAtk_001	2	capture
+2154532	Unhallowed Soul	205-205	natural	MSDQ:206243,206244	totw_high_soul_001	6	capture
+2154573	Baleful Eye	51-51	natural	BEW1:150530,150542	BalefulEyeAtk_001	1	capture
+2154573	Brain Splitter	41-45	natural	BIW3:150461,150462	BrainSplitterAtk_001	2	capture
+2154573	Childhood Horror	33-35	natural	CHW1:150452,150453	ChildHoodHorrorAtk_001	4	capture
+2154573	Detached Psyche	47-49	natural	DTW2:150483,150484	DetachedPsycheAtk_001	3	capture
+2154573	Figment of Imagination	42-55	hand	271397,271398@6	Sledgehammer - 850	4	capture
+2154573	Figment of Imagination	35-43	hand	271421,271422@6	E-Blade - 850	3	capture
+2154573	Figment of Imagination	43-55	hand	271503,271504@6	MTI SL70 - C02	15	capture
+2154573	Figment of Imagination	40-58	hand	271591,271592@6	MTI USP 21 - C01	3	capture
+2154573	Figment of Imagination	40-45	hand	271751,271752@6	Biogun - C01	4	capture
+2154573	Figment of Imagination	53-53	hand	271983,271984@6	E-Beamer - C05	2	capture
+2154573	Figment of Imagination	40-44	natural	FIW1:150471,150472	FigmentoIDoppelAtk_001	3	capture
+2154573	Foundation of Sanity	34-36	natural	FOW2:150617,150618+FOW1:150315,150316	FoundationofSanityAtk2_001+FoundationofSanityAtk_001	4	capture
+2154573	Fragment of Sanity	40-45	natural	FRW1:150458,150459	FragmentofSanityAtk_001	4	capture
+2154573	Frazzled Nerves	55-55	natural	FAW1:150547,150548	FrazzledNervesAtk_001	1	capture
+2154573	Guardian of Thought	55-60	natural	GRW2:150559,150560+GRW1:150556,150557	GuardianofThought2ndAtk_001+GuardianofThoughtAtk_001	6	capture
+2154573	Jealousy	60-60	natural	JEW1:150489,150490	JealousyAtk_001	1	capture
+2154573	Mind Fragment	51-51	natural	MFW3:150518,150519	MindFragmentAtk_001	1	capture
+2154573	Mind Shard	51-54	natural	MDW3:150515,150516	MindShardAtk_001	3	capture
+2154573	Nebulous Feeling	45-53	natural	NBW1:150486,150487	NebulousFeelingAtk_001	8	capture
+2154573	Neleb the Deranged	70-70	hand	152026,152026@6	Neleb's Notum Battlerod	1	capture
+2154573	Notum Habit	60-60	natural	NOW3:150512,150513	NotumHabitAtk_001	1	capture
+2154573	Pulsing Hatred	50-50	natural	PUW1:150474,150475	PulsingHatredAtk_001	1	capture
+2154573	Roving Eye	43-53	natural	RAW2:150464,150465	RoavingEyeAtk_001	7	capture
+2154573	Sanity's Edge	54-54	natural	SNW3:150550,150551	SanitysEdgeAtk_001	1	capture
+2154573	Suppressed Emotion	46-50	natural	SUW1:150480,150481	SuppressedEmotionAtk_001	2	capture
+2154573	Thief of Reason	65-65	natural	THW1:150568,150569	ThiefofReasonAtk_001	1	capture
+2154775	Collector	250-250	natural	VOXH:280700,280701+GEJQ:280678,280679+LQKP:276676,276677	idiediedie3_001+idiediedie2_001+idiediedie_001	8	capture
+2154775	Combat Medic - Xoch'Uri	280-280	natural	MGCE:295776,295777+EEVY:295773,295774+GQOT:295770,295771	Arid_Rift_Medic_1_3_001+Arid_Rift_Medic_1_2_001+Arid_Rift_Medic_1_1_001	1	capture
+2154775	Curator - Rimah'Uri	290-290	natural	LIIA:278934,278935+XTGJ:278931,278932+XWBK:278928,278929+YLOO:278925,278926+QCVX:278922,278923	CopyofAlienBattlesuitCentaur_5_001+CopyofAlienBattlesuitCentaur_4_001+CopyofAlienBattlesuitCentaur_3_001+CopyofAlienBattlesuitCentaur_2_001+CopyofAlienBattlesuitCentaur_1_taunt_001	1	capture
+2154775	Ole Jacob	250-250	hand	130074,130074@6	Bent Light Staff	1	capture
+2154775	Ole Jacob	250-250	natural	XHXF:280657,280658	18_0_npcs_2_001	1	capture
+2154775	Protector - Jaax'Sinuh	250-250	natural	CCFR:256543,256544+ILKT:256540,256541+ULLJ:256537,256538	AdvanceSentryJaax_Uri_1_3_001+AdvanceSentryJaax_Uri_1_2_001+AdvanceSentryJaax_Uri_1_1_001	3	capture
+2154775	Specialist - Rimah'Khaz	280-280	natural	KXBS:295797,295798+UDYK:295794,295795+EVGI:295791,295792	Arid_Rift_Specialist_1_3_001+Arid_Rift_Specialist_1_2_001+Arid_Rift_Specialist_1_1_001	1	capture
+2154775	Technician Grade III - Ankari'Ra	280-280	natural	YWQM:295779,295780	Arid_Rift_Technician_1_1_001	1	capture
+2154798	Bartender	181-181	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161073	Augmented Cyborg Devastator	77-77	hand	123737,123738@6	MTI M-3 Bipower Prototype	1	capture
+2161073	Augmented Cyborg Devastator	77-77	hand	124632,124633@6	Second-Hand MTI UMP22	1	capture
+2161073	Augmented Cyborg Eradicator	74-74	hand	124552,124553@6	Seburo M35 Rolig	1	capture
+2161073	Augmented Cyborg Eradicator	75-75	hand	124649,124650@6	Flawed Kalinkanov ZU-113 Security Weapon	1	capture
+2161073	Augmented Cyborg Hellfury	79-80	hand	153977,153977@6	Hellfury Assault Cannon	4	capture
+2161073	Commander Jocasta	90-90	hand	154503,154504@6	Immortal Katana	1	capture
+2161073	Cyborg Devastator	74-74	hand	123194,123195@6	Over-Tuned Suppressor	1	capture
+2161073	Cyborg Devastator	75-75	hand	123780,123781@6	MTI 97a Smokeless Match Pistol	1	capture
+2161073	Cyborg Devastator	75-75	hand	152112,152112@8	Simple Pow Bow	1	capture
+2161073	Cyborg Devastator	75-75	natural	CBW2:154473,154474	CyborgDevastatorAtk_001	1	capture
+2161073	Cyborg Eradicator	72-72	hand	123423,123424@6	Over-Tuned Netgun	1	capture
+2161073	Cyborg Guardian	73-73	hand	122718,122719@8	Kevlar Bow	1	capture
+2161073	Cyborg Guardian	70-70	hand	123594,123595@6	Over-Tuned Sentinel 20mm Snub Pistol	1	capture
+2161073	Cyborg Guardian	71-71	hand	124168,124169@6	MTI SL70 012803a	1	capture
+2161073	Cyborg Guardian	71-71	hand	124189,124190@6	OT-Windchaser RM70 Chapman	1	capture
+2161073	Cyborg Guardian	72-72	hand	124334,124335@6	Sako J21P-103-4 Response Rifle	1	capture
+2161073	Cyborg Guardian	70-70	hand	124514,124515@6	Sentinels Personal Edition G1-B	1	capture
+2161073	Cyborg Guardian	71-71	hand	124918,124918@6	Second-Hand Westinghouse IM-50 Plasma Burner	1	capture
+2161073	Cyborg Guardian	70-70	hand	124954,124954@6	Flawed Techtronica Neural Disruptor	1	capture
+2161073	Cyborg Guardian	70-70	hand	128916,128917@6	Water balloon	1	capture
+2161073	Cyborg Guardian	72-72	hand	152098,152099@6	Simple Fiddle Rifle	1	capture
+2161073	Cyborg Guardian	73-73	natural	CYW1:154453,154454	CyborgGuardianAtk_001	1	capture
+2161073	Cyborg Hellfury	77-78	natural	COW1:154479,154480	CyborgHellfuryAtk_001	3	capture
+2161073	Cyborg Technician	72-72	hand	122524,122525@6	Over-Tuned Omni-Flamer Strategic	1	capture
+2161073	Cyborg Technician	71-71	hand	123708,123709@6	Hurt OT Biomag	1	capture
+2161073	Cyborg Technician	72-72	hand	124369,124370@6	Barret M-00 Anti-Material Rifle	1	capture
+2161073	Cyborg Technician	73-73	hand	124757,124758@6	Second-Hand BBI WMMA CAW	1	capture
+2161073	Eradicator Deimos	79-79	hand	153981,153981@6	Deimos' Bio-Enhanced Feedback Rifle	1	capture
+2161073	General Severus	83-83	hand	153979,153979@6+153980,153980@8	Severus' Fusion Sprayer+Severus' Void Spinner	1	capture
+2161073	Prototype Inferno	85-85	hand	153976,153976@6	Hellspinner Shock Cannon	1	capture
+2161073	Techleader Praetor	86-86	hand	144109,144110@6	Freedom Arms 4200	1	capture
+2161128	Bileswarm Dominator	151-152	natural	BIW2:120736,120737+BIW1:132367,132368	BileswarmSpit_001+BileswarmSpit2_001	2	capture
+2161128	Fearplanter	143-147	natural	NAW2:120982,120983+NAW1:120979,120980	NanofreakEnergybolt_001+NanofreakNanobolt_001	2	capture
+2161128	Hellhound	145-145	natural	BRW3:120703,120704+BRW2:120700,120701+BRW1:120697,120698	BreedmonsterKick_001+BreedmonsterLeftfist_001+BreedmonsterRightfist_001	1	capture
+2161128	Mind Harvester	152-152	natural	NAW2:120982,120983+NAW1:120979,120980	NanofreakEnergybolt_001+NanofreakNanobolt_001	1	capture
+2161135	Advanced Quality Armorer	191-191	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161135	Advanced Quality Pharmacist	184-184	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161135	Basic Quality Armorer	193-193	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161135	Basic Quality Pharmacist	197-197	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161165	Maria	50-50	hand	156764,156764@6	Microphone	1	capture
+2161178	OT Bartender	186-186	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161196	Kyr'Ozch Assault Medic	232-232	natural	ZUCK:289628,289629+JAOW:289625,289626	dm_stealth_techno_2_001+dm_stealth_techno_1_001	1	capture
+2161196	Kyr'Ozch Ensign	232-232	natural	LWOY:279240,279241+PHRX:279237,279238+LXRV:279234,279235	Arid_Rift_Ensign_charmableC_001+Arid_Rift_Ensign_charmableB_001+Arid_Rift_Ensign_charmableA_001	3	capture
+2161196	Kyr'Ozch Specialist	232-232	natural	ZUCK:289628,289629+JAOW:289625,289626	dm_stealth_techno_2_001+dm_stealth_techno_1_001	2	capture
+2161196	Kyr'Ozch Technician	232-232	natural	OIVD:289634,289635	DM_TechnicianNoDMG_001	2	capture
+2161210	Bartender	186-186	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161296	Eliminator Shiro	285-285	hand	265320,265320@6	Ofab Cobra Mk 6	1	capture
+2161296	Filth Flea	226-250	natural	EODP:305715,305716+SNYR:305712,305713+QXKT:305709,305710+JHTP:305706,305707+ACPG:305703,305704	sub_grunts_mugger_VeryHigh2punch_001+sub_grunts_mugger_VeryHighUpcut_001+sub_grunts_mugger_VeryHighkick_001+sub_grunts_mugger_VeryHighlswing_001+sub_grunts_mugger_VeryHighrswing_001	4	capture
+2161296	Garbage Critter	220-220	natural	EODP:305715,305716+SNYR:305712,305713+QXKT:305709,305710+JHTP:305706,305707+ACPG:305703,305704	sub_grunts_mugger_VeryHigh2punch_001+sub_grunts_mugger_VeryHighUpcut_001+sub_grunts_mugger_VeryHighkick_001+sub_grunts_mugger_VeryHighlswing_001+sub_grunts_mugger_VeryHighrswing_001	6	capture
+2161296	Mugger	243-258	hand	121567,121567@6	Solar-Powered Pistol	4	capture
+2161296	Violent Vagabond	256-260	hand	130590,130590@6	Red Wine	2	capture
+2161296	Violent Vagabond	256-256	natural	EODP:305715,305716+SNYR:305712,305713+QXKT:305709,305710+JHTP:305706,305707	sub_grunts_mugger_VeryHigh2punch_001+sub_grunts_mugger_VeryHighUpcut_001+sub_grunts_mugger_VeryHighkick_001+sub_grunts_mugger_VeryHighlswing_001	1	capture
+2161302	Cha Cornuta	215-223	natural	QFMM:264049,264050+TSHG:264046,264047+FNNW:264043,264044	Cornuta_Attack_Shoot_001+Cornuta_Attack_B_001+Cornuta_Attack_A_001	6	capture
+2161302	Cha Esox	211-224	natural	IMLV:263535,263536+OJXH:263532,263533+OYKM:263529,263530	Esox-Cha_Shoot_001+Esox-Cha_Tail_001+Esox-Cha_Bite_001	7	capture
+2161302	Ensign - Cha'Uri	224-224	natural	KFIZ:251077,251078+VHRE:251074,251075+RUJW:251071,251072+SDEV:251068,251069	AI_Cha_Uri_Ensign_2_4_001+AI_Cha_Uri_Ensign_2_3_001+AI_Cha_Uri_Ensign_2_2_001+AI_Cha_Uri_Ensign_2_1_001	1	capture
+2161302	Ensign - Jaax'Heru	211-211	natural	KVBZ:250843,250844+WNWG:250840,250841+HCQQ:250837,250838+HPUR:250834,250835+PVED:250831,250832	AI_Jaax_Heru_Ensign_1_4_001+AI_Jaax_Heru_Ensign_1_3_001+AI_Jaax_Heru_Ensign_1_5_001+AI_Jaax_Heru_Ensign_1_2_001+AI_Jaax_Heru_Ensign_1_1_001	1	capture
+2161302	Ensign - Jaax'Heru	213-219	natural	QDGF:250858,250859+BENL:250855,250856+VVOT:250852,250853+FTLW:250849,250850+NXKV:250846,250847	AI_Jaax_Heru_Ensign_2_5_001+AI_Jaax_Heru_Ensign_2_4_001+AI_Jaax_Heru_Ensign_2_3_001+AI_Jaax_Heru_Ensign_2_2_001+AI_Jaax_Heru_Ensign_2_1_001	3	capture
+2161302	Ensign - Jaax'Uri	211-215	natural	LCLQ:250990,250991+BDFZ:250987,250988+ATUF:250984,250985	AI_Jaax_Uri_Ensign_1_3_001+AI_Jaax_Uri_Ensign_1_2_001+AI_Jaax_Uri_Ensign_1_1_001	2	capture
+2161302	Ensign - Rimah'Heru	215-218	natural	LYGL:250888,250889+UFDZ:250885,250886+LNHU:250882,250883+NPKX:250879,250880+ILMS:250876,250877	AI_Rimah_Heru_Ensign_2_5_001+AI_Rimah_Heru_Ensign_2_4_001+AI_Rimah_Heru_Ensign_2_3_001+AI_Rimah_Heru_Ensign_2_2_001+AI_Rimah_Heru_Ensign_2_1_001	3	capture
+2161302	Ensign - Rimah'Heru	223-223	natural	RKVI:250873,250874+NXII:250870,250871+NIZE:250867,250868+GSMG:250864,250865+KLPV:250861,250862	AI_Rimah_Heru_Ensign_1_5_001+AI_Rimah_Heru_Ensign_1_4_001+AI_Rimah_Heru_Ensign_1_3_001+AI_Rimah_Heru_Ensign_1_2_001+AI_Rimah_Heru_Ensign_1_1_001	1	capture
+2161302	Ensign - Xoch'Heru	219-219	natural	YQMW:250948,250949+MMHD:250945,250946+CPDJ:250942,250943+JLTI:250939,250940+HSGP:250936,250937	AI_Xoch_Heru_Ensign_2_5_001+AI_Xoch_Heru_Ensign_2_4_001+AI_Xoch_Heru_Ensign_2_3_001+AI_Xoch_Heru_Ensign_2_2_001+AI_Xoch_Heru_Ensign_2_1_001	1	capture
+2161302	Ensign - Xoch'Uri	211-211	natural	MKQO:251053,251054+XWBM:251050,251051+XJIU:251047,251048	AI_Xoch_Uri_Ensign_2_3_001+AI_Xoch_Uri_Ensign_2_2_001+AI_Xoch_Uri_Ensign_2_1_001	1	capture
+2161302	Jaax Cornuta	212-216	natural	RQIW:264055,264056+KFWW:264052,264053	Cornuta_Attack_BB_001+Cornuta_Attack_AA_001	3	capture
+2161302	Jaax Esox	211-220	natural	GGHW:263525,263526+FCOA:263522,263523+BPJH:263528,263520	Esox-Jaax_Tail2_001+Esox-Jaax_Tail_001+Esox-Jaax_Bite_001	3	capture
+2161302	Master of Silence	224-224	natural	NTWD:266983,266984+XEWE:262928,262929	MasterOfSilence_Shoot_001+MasterOfSilence_Proc_001	1	capture
+2161302	Nanovoider	185-185	natural	YWFF:262919,262920	Nanovoider_proc_001	2	capture
+2161302	Rimah Cornuta	213-221	natural	SQCB:264058,264059	Cornuta_Shoot2_001	5	capture
+2161302	Rimah Esox	216-222	natural	CXXV:263538,263539	Rimah_Esox_Shoot_001	5	capture
+2161303	Den Adamant Hound	117-123	natural	BRW3:120703,120704+BRW2:120700,120701+BRW1:120697,120698	BreedmonsterKick_001+BreedmonsterLeftfist_001+BreedmonsterRightfist_001	6	capture
+2161303	Den Loot Controller	107-115	natural	BRW3:120703,120704+BRW2:120700,120701+BRW1:120697,120698	BreedmonsterKick_001+BreedmonsterLeftfist_001+BreedmonsterRightfist_001	8	capture
+2161303	Den Loot Warden	116-120	natural	BRW3:120703,120704+BRW2:120700,120701+BRW1:120697,120698	BreedmonsterKick_001+BreedmonsterLeftfist_001+BreedmonsterRightfist_001	7	capture
+2161303	Den Mantis Bantling	121-121	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	1	capture
+2161303	Den Mantis Burrower	101-109	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	2	capture
+2161303	Den Mantis Digger	90-92	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	7	capture
+2161303	Den Mantis Forager	102-115	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	9	capture
+2161303	Den Mantis Ravager	180-184	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	6	capture
+2161303	Den Mantis Runner	98-103	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	7	capture
+2161303	Den Mantis Scout	104-104	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	1	capture
+2161303	Den Mantis Worker	118-118	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	1	capture
+2161303	Den Nano-Mantis	184-184	natural	MNW2:120934,120935+MNW1:120931,120932	MantisImpale_001+MantisSlash_001	1	capture
+2161303	Den Rookie Smuggler	122-122	hand	122266,122267@6	Balanced Eradicator XCI-52	1	capture
+2161303	Den Rookie Smuggler	120-124	hand	123105,123106@6	Quality DNA-Targeted Executioner Pistol	2	capture
+2161303	Den Rookie Smuggler	126-130	hand	123109,123110@6	Senior DNA-Targeted Executioner Pistol	2	capture
+2161303	Den Rookie Smuggler	121-125	hand	123181,123182@6	Quality Electron-Charged Pistol	2	capture
+2161303	Den Rookie Smuggler	126-126	hand	123185,123186@6	Senior Electron-Charged Pistol	1	capture
+2161303	Den Rookie Smuggler	126-126	hand	123198,123199@6	Suppressor	1	capture
+2161303	Den Rookie Smuggler	120-120	hand	123202,123203@6	Balanced Suppressor	1	capture
+2161303	Den Rookie Smuggler	123-123	hand	123203,123203@6	Balanced Suppressor	1	capture
+2161303	Den Rookie Smuggler	125-125	hand	123204,123205@6	Fine-Tuned Suppressor	1	capture
+2161303	Den Smuggler Broker	225-225	hand	122270,122271@6	Deluxe Eradicator XCI-52	1	capture
+2161303	Den Smuggler Brute	160-160	hand	122270,122271@6	Deluxe Eradicator XCI-52	1	capture
+2161303	Den Smuggler Brute	155-156	hand	123111,123112@6	First-Rate DNA-Targeted Executioner Pistol	2	capture
+2161303	Den Smuggler Brute	155-155	hand	123183,123184@6	Balanced Electron-Charged Pistol	1	capture
+2161303	Den Smuggler Brute	158-158	hand	123185,123186@6	Senior Electron-Charged Pistol	1	capture
+2161303	Den Smuggler Brute	155-155	hand	123187,123188@6	First-Rate Electron-Charged Pistol	1	capture
+2161303	Den Smuggler Brute	160-160	hand	123202,123203@6	Balanced Suppressor	1	capture
+2161303	Den Smuggler Brute	158-158	hand	123206,123207@6	Deluxe Suppressor	1	capture
+2161303	Den Smuggler Pilot	142-146	hand	122171,122172@6	Sharp E-Blade	3	capture
+2161303	Den Smuggler Pilot	148-148	hand	122174,122174@6	Senior E-Blade	1	capture
+2161303	Den Smuggler Pilot	143-150	hand	122175,122176@6	Professional E-Blade	3	capture
+2161303	Den Smuggler Technician	150-150	hand	122991,122992@6	Quality Kolt 58 Magnum	1	capture
+2161303	Den Smuggler Technician	145-155	hand	122993,122994@6	Balanced Kolt 58 Magnum	4	capture
+2161303	Den Smuggler Technician	147-150	hand	122995,122996@6	Senior Kolt 58 Magnum	3	capture
+2161303	Den Smuggler Technician	145-155	hand	122997,122998@6	First-Rate Kolt 58 Magnum	2	capture
+2161303	Den Smuggler Thug	150-150	hand	122266,122267@6	Balanced Eradicator XCI-52	1	capture
+2161303	Den Smuggler Thug	151-155	hand	122268,122269@6	Fine-Tuned Eradicator XCI-52	3	capture
+2161303	Den Smuggler Thug	155-155	hand	122270,122271@6	Deluxe Eradicator XCI-52	1	capture
+2161303	Den Smuggler Thug	150-150	hand	123106,123106@6	Quality DNA-Targeted Executioner Pistol	1	capture
+2161303	Den Smuggler Thug	152-152	hand	123107,123108@6	Balanced DNA-Targeted Executioner Pistol	1	capture
+2161303	Den Smuggler Thug	153-153	hand	123109,123110@6	Senior DNA-Targeted Executioner Pistol	1	capture
+2161303	Den Smuggler Thug	150-155	hand	123111,123112@6	First-Rate DNA-Targeted Executioner Pistol	2	capture
+2161303	Den Smuggler Thug	155-155	hand	123187,123188@6	First-Rate Electron-Charged Pistol	1	capture
+2161303	Den Veteran Smuggler	159-164	hand	122266,122267@6	Balanced Eradicator XCI-52	3	capture
+2161303	Den Veteran Smuggler	155-157	hand	122270,122271@6	Deluxe Eradicator XCI-52	2	capture
+2161303	Den Veteran Smuggler	164-164	hand	123111,123112@6	First-Rate DNA-Targeted Executioner Pistol	1	capture
+2161303	Den Veteran Smuggler	165-165	hand	123187,123188@6	First-Rate Electron-Charged Pistol	1	capture
+2161303	Den Veteran Smuggler	165-165	hand	123188,123188@6	First-Rate Electron-Charged Pistol	1	capture
+2161303	Den Veteran Smuggler	155-155	hand	123201,123201@6	Quality Suppressor	1	capture
+2161303	Den Veteran Smuggler	160-162	hand	123206,123207@6	Deluxe Suppressor	2	capture
+2161304	Abominus	115-115	natural	TBVW:236919,236920+CVXJ:236916,236917+HKNY:236913,236914+GNJW:236910,236911+OMBB:236907,236908	Elysium_SL_High2punch_001+Elysium_SL_HighUpcut_001+Elysium_SL_Highkick_001+Elysium_SL_Highlswing_001+Elysium_SL_High_001	1	capture
+2161304	Bound Dryad	91-102	natural	HQDN:237677,237678+PXKO:237674,237675+IODH:237671,237672+GSUH:237668,237669+NNWF:237665,237666	Elysium_MRange_SL_Weapon_Low_Uppercut_001+Elysium_MRange_SL_Weapon_Low_2punch_001+Elysium_MRange_SL_Weapon_Low_Kick_001+Elysium_MRange_SL_Weapon_Low_lswing_001+Elysium_MRange_SL_Weapon_Low_rswing_001	15	capture
+2161304	Crippler of Destiny	93-93	natural	TLKF:213204,213205+KTTQ:213201,213202+HCGC:213198,213199+GBGG:213195,213196+SEBD:210271,210272	SL_VeryHigh2punch_001+SL_VeryHighUpcut_001+SL_VeryHighkick_001+SL_VeryHighlswing_001+SL_VeryHigh_001	1	capture
+2161304	Guard Turret	100-100	natural	YMZR:207566,207575	Firstattack_001	1	capture
+2161304	Infernal Vortexoid	91-100	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	6	capture
+2161304	Kolaana	92-97	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881+GPMU:236877,236878	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001+Elysium_SL_Weapon_Low_rswing_001	6	capture
+2161304	Malah-Fama	93-97	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	4	capture
+2161304	Mortiig Predator	91-102	natural	QTCC:237531,237532+BHMI:237528,237529+DRNY:237525,237526+UVKM:237522,237523+VYDD:237519,237520	Inferno_SL_High2punch_001+Inferno_SL_HighUpcut_001+Inferno_SL_Highkick_001+Inferno_SL_Highlswing_001+Inferno_SL_High_001	14	capture
+2161304	Security Camera	100-100	natural	QRWS:210860,210861	securitycamera_001	3	capture
+2161314	Clan Advanced Quality Pharmacist	189-189	hand	121567,121567@6	Solar-Powered Pistol	1	capture
+2161329	Antediluvian Spinetooth	220-220	natural	SLFJ:237692,237693+GOVS:237689,237690+NLVY:237686,237687+RRSP:237683,237684+GYEU:237680,237681	Elysium_MRange_SL_Average2punch_001+Elysium_MRange_SL_AverageUpcut_001+Elysium_MRange_SL_AverageKick_001+Elysium_MRange_SL_Averagelswing_001+Elysium_MRange_SL_Averagerswing_001	5	capture
+2161329	Bound Dryad	220-220	natural	HQDN:237677,237678+PXKO:237674,237675+IODH:237671,237672+GSUH:237668,237669+NNWF:237665,237666	Elysium_MRange_SL_Weapon_Low_Uppercut_001+Elysium_MRange_SL_Weapon_Low_2punch_001+Elysium_MRange_SL_Weapon_Low_Kick_001+Elysium_MRange_SL_Weapon_Low_lswing_001+Elysium_MRange_SL_Weapon_Low_rswing_001	1	capture
+2161329	Burning Shadow	220-220	natural	RIJL:236699,236700+DATJ:236696,236697+UZBM:236693,236694+CHCF:211013,211014+IFOH:211010,211011	Nascence_SL_VeryLow_Kick_001+Nascence_SL_VeryLow_2Punch_001+Nascence_SL_VeryLow_Ucut_001+Nascence_SL_VeryLow2_lswing_001+Nascence_SL_VeryLow_rswing_001	1	capture
+2161329	Caravan Lizard	220-220	natural	JWHX:237486,237487+WBZP:237483,237484+BOIE:237480,237481+MCIU:237477,237478+VCSM:237474,237475	Inferno_SL_VeryLow_Kick_001+Inferno_SL_VeryLow_Punch_001+Inferno_SL_VeryLow_Ucut_001+Inferno_SL_VeryLow_lswing_001+Inferno_SL_VeryLow_rswing_001	1	capture
+2161329	Cave Lizard	220-220	natural	HQDN:237677,237678+PXKO:237674,237675+IODH:237671,237672+GSUH:237668,237669+NNWF:237665,237666	Elysium_MRange_SL_Weapon_Low_Uppercut_001+Elysium_MRange_SL_Weapon_Low_2punch_001+Elysium_MRange_SL_Weapon_Low_Kick_001+Elysium_MRange_SL_Weapon_Low_lswing_001+Elysium_MRange_SL_Weapon_Low_rswing_001	5	capture
+2161329	Cur-Man	220-220	hand	234638,234639@6	Uriel Staff - Monster	3	capture
+2161329	Cur-Man	220-220	natural	XFIU:236904,236905+QIAV:236901,236902+EURZ:236898,236899+ABBH:236895,236896	Elysium_SL_Average2punch_001+Elysium_SL_AverageUpcut_001+Elysium_SL_AverageKick_001+Elysium_SL_Averagelswing_001	3	capture
+2161329	Draconic Hiathlin	220-220	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881+GPMU:236877,236878	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001+Elysium_SL_Weapon_Low_rswing_001	5	capture
+2161329	Guardian Spirit of Purification	230-230	natural	KSMW:293122,293123+MZGM:293119,293120+QESC:293116,293117	EnigmaSageEnergyspell3_001+EnigmaSageEnergyspell2_001+EnigmaSageEnergyspell1_001	3	capture
+2161329	Hai-Tempterus	220-220	natural	IVEP:236817,236818+SDVF:236814,236815+XWWK:236811,236812+SFIB:236808,236809+FCLL:236805,236806	Elysium_SL_VeryLow_Kick_001+Elysium_SL_VeryLow_Punch_001+Elysium_SL_VeryLow_Ucut_001+Elysium_SL_VeryLow_lswing_001+Elysium_SL_VeryLow_rswing_001	6	capture
+2161329	Infernal Vortexoid	220-220	natural	NPVT:238252,238253+PEFD:238249,238250+HNDW:238246,238247+UVKJ:238243,238244+RSDG:238240,238241	Inferno_MRange_SL_VeryHigh2punch_001+Inferno_MRange_SL_VeryHighUpcut_001+Inferno_MRange_SL_VeryHighkick_001+Inferno_MRange_SL_VeryHighlswing_001+Inferno_MRange_SL_VeryHighrswing_001	1	capture
+2161329	Kolaana	220-220	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881+GPMU:236877,236878	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001+Elysium_SL_Weapon_Low_rswing_001	6	capture
+2161329	Or-Mada	220-220	hand	214166,214167@6	Skull Smasher	2	capture
+2161329	Or-Mada	220-220	natural	DTLH:236889,236890+QXXM:236886,236887+IHAK:236883,236884+WFEF:236880,236881	Elysium_SL_Weapon_Low_Uppercut_001+Elysium_SL_Weapon_Low_2punch_001+Elysium_SL_Weapon_Low_Kick_001+Elysium_SL_Weapon_Low_lswing_001	2	capture
+2161329	Primeval Spinetooth	220-220	natural	DHAS:238627,238628+DSAZ:238624,238625+IQYP:238621,238622+BIVN:238618,238619+OFBE:238615,238616	Inferno_XLange_SL_Weapon_Low_Uppercut_001+Inferno_XLange_SL_Weapon_Low_2punch_001+Inferno_XLange_SL_Weapon_Low_Kick_001+Inferno_XLange_SL_Weapon_Low_lswing_001+Inferno_XLange_SL_Weapon_Low_rswing_001	1	capture
+2161329	Relentless Spirit	220-220	natural	IRUN:238889,238890+VVHQ:238886,238887+JUBO:238883,238884+LRGD:238880,238881+NHRC:238877,238878	Elysium_spirit_SL_Weapon_Low_Uppercut_001+Elysium_spirit_SL_Weapon_Low_2punch_001+Elysium_spirit_SL_Weapon_Low_Kick_001+Elysium_spirit_SL_Weapon_Low_lswing_001+Elysium_spirit_SL_Weapon_Low_rswing_001	8	capture
+2161329	Somphos Logee	220-220	natural	XFIU:236904,236905+QIAV:236901,236902+EURZ:236898,236899+ABBH:236895,236896+WCPJ:236892,236893	Elysium_SL_Average2punch_001+Elysium_SL_AverageUpcut_001+Elysium_SL_AverageKick_001+Elysium_SL_Averagelswing_001+Elysium_SL_Averagerswing_001	3	capture
+2161329	Wailing Spirit	220-220	natural	OXZQ:238784,238785+XRNC:238781,238782+DVQM:238778,238779+FSYV:238775,238776+IJIW:238772,238773	Elysium_spirit_SL_VeryLow_Kick_001+Elysium_spirit_SL_VeryLow_Punch_001+Elysium_spirit_SL_VeryLow_Ucut_001+Elysium_spirit_SL_VeryLow_lswing_001+Elysium_spirit_SL_VeryLow_rswing_001	1	capture
+2161329	Watcher Gal Zean-Mara	220-220	hand	234638,234639@6	Uriel Staff - Monster	1	capture
+2161329	Watcher Gal Zean-Mara	220-220	natural	DHAS:238627,238628+DSAZ:238624,238625+IQYP:238621,238622+BIVN:238618,238619	Inferno_XLange_SL_Weapon_Low_Uppercut_001+Inferno_XLange_SL_Weapon_Low_2punch_001+Inferno_XLange_SL_Weapon_Low_Kick_001+Inferno_XLange_SL_Weapon_Low_lswing_001	1	capture
