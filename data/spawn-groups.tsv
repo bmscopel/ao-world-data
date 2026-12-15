@@ -599,7 +599,14 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 8020	CUEL	one name	Cultist Elder:1	0		inferred
 8020	CUSC	one name	Cultist Silencer:1	0		inferred
 8020	SAHO	one name	Shambling Horror:1	0		inferred
+9070	CUIS	one name	Architect Striker:1	0		database
 9070	DDSH	one name	Deranged Shopper:1	0		inferred
+9070	KGLT	one name	Stim Fiend:1	0		database
+9070	KKJC	one name	Looter:1	0		database
+9070	MCMO	one name	Molested Molecules:1	0		database
 9070	NRBN	one name	Neural Burnout:1	0		inferred
+9070	NTAQ	one name	Premature Pattern:1	0		database
 9070	OGOQ	one name	Abmouth Supremus:1	0		documented
 9070	VLAN	one name	Vergil Aeneid:1	0		documented
+9070	WFLL	one name	Shifty Shopkeeper:1	0		database
+9070	YIDR	one name	Infector:1	0		database

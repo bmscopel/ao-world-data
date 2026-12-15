@@ -7,8 +7,8 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 |---|---|---|---|
 | Rubi-Ka | 424 | 7000 | 6.1% |
 | Shadowlands | 978 | 18000 | 5.4% |
-| Dungeons / instances | 819 | 3798 | 21.6% |
-| **All** | **2221** | **28798** | **7.7%** |
+| Dungeons / instances | 761 | 3798 | 20.0% |
+| **All** | **2163** | **28798** | **7.5%** |
 
 ## Rubi-Ka
 
@@ -106,7 +106,6 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Neretva Canyons (6012) | 138 | DSBP (61), LHKD (35), DIBP (24), DRBP (18) |
 | The Smugglers Den (1862) | 123 | MN15 (19), MN18 (13), MN08 (13), MN19 (12) |
 | Uturn Forest (6551) | 72 | SL20 (39), SHOU (33) |
-| Condemned Subway (9070) | 68 | KGLT (15), YIDR (14), CUIS (9), NTAQ (6) |
 | Arete Landing (6553) | 64 | 3846 (14), CMDI (7), HX1V (7), IPPC (4) |
 | Uturn Canyon (6550) | 43 | SL20 (43) |
 | Alien ship 3 crashed (dng) (6123) | 38 | 1KSD (38) |
@@ -117,6 +116,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Alien Scoutship 3 (dng) (6113) | 16 | KCEI (12), KZSG (3), KZSL (1) |
 | Unicorn Dungeon (7092) | 14 | UOSN (1), UINA (1), UTSN (1), UIMR (1) |
 | Baboons Nightclub (1836) | 11 | DCO6 (2), DC02 (2), DCO5 (1), DC01 (1) |
+| Condemned Subway (9070) | 10 | PFFC (5), QYLE (5) |
 | BS Signup (dng) (6007) | 8 | 17TO (1), 15T2 (1), 10T1 (1), 20TO (1) |
 | Space Nightclub (6071) | 8 | RJIS (6), BOBJ (1), OBOO (1) |
 | Bio MARE (1941) | 7 | LAZR (3), CDBD (2), SDSD (2) |
