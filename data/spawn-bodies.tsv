@@ -305,7 +305,7 @@ playfield	hash	name	monsterdata	sightings	source
 505	FEKN	Female Knight Guard	40816	1	capture
 505	SCYW	Anun Slicer	38389	13	capture
 505	EECN	Eel's Control Tower	205627	12	capture
-505	GEFE	General Freewheeler	26092	6	capture
+505	GEFE	General Freewheeler	26092	6	inferred
 505	H008	Seasoned OT Soldier	26155	1	capture
 505	N005	Dr. Henrik Stevenson	26092	1	capture
 505		Hammer Beast	30383	3	capture
@@ -331,31 +331,31 @@ playfield	hash	name	monsterdata	sightings	source
 551	RECF	Rookie Clan Fixer	26088	1	capture
 551	SRMH	Clan Trader	40816	3	capture
 -		Alien Agency Handler	283531	2	capture
-695	NANO	Nanobot Hacker	26137	5	capture
-4872	AXIS	Bronto Mama	30346	1	capture
-551,565,655	BRMS	Bronto Mama	30346	1	capture
-4213,4222	CGDQ	Bronto Mama	30346	1	capture
-4872,4873	DAST	Bronto Mama	30346	1	capture
-4872	FOUR	Bronto Mama	30346	1	capture
-4213,4215,4222,4224	JIKI	Bronto Mama	30346	1	capture
-4872	LRDR	Bronto Mama	30346	1	capture
-1862	MN15	Bronto Mama	30346	1	capture
-4872	MRJP	Bronto Mama	30346	1	capture
-4872	VESI	Bronto Mama	30346	1	capture
-4872	WKSO	Bronto Mama	30346	1	capture
-1833	EIQU	Janella Gheron	26123	1	capture
-647		Janella Gheron	26123	1	capture
+695	NANO	Nanobot Hacker	26137	5	inferred
+4872	AXIS	Bronto Mama	30346	1	inferred
+551,565,655	BRMS	Bronto Mama	30346	1	inferred
+4213,4222	CGDQ	Bronto Mama	30346	1	inferred
+4872,4873	DAST	Bronto Mama	30346	1	inferred
+4872	FOUR	Bronto Mama	30346	1	inferred
+4213,4215,4222,4224	JIKI	Bronto Mama	30346	1	inferred
+4872	LRDR	Bronto Mama	30346	1	inferred
+1862	MN15	Bronto Mama	30346	1	inferred
+4872	MRJP	Bronto Mama	30346	1	inferred
+4872	VESI	Bronto Mama	30346	1	inferred
+4872	WKSO	Bronto Mama	30346	1	inferred
+1833	EIQU	Janella Gheron	26123	1	inferred
+647		Janella Gheron	26123	1	inferred
 550	TRKI	Trash King	45873	1	capture
-655	AALV	Leet	17655	25	capture
-1862	DS02	Leet	17655	25	capture
-111	EXDP	Leet	17655	25	capture
-750	SILZ	Leet	17655	25	capture
+655	AALV	Leet	17655	25	inferred
+1862	DS02	Leet	17655	25	inferred
+111	EXDP	Leet	17655	25	inferred
+750	SILZ	Leet	17655	25	inferred
 790	N046	Eddie	26097	2	capture
 790	TOAS	Tattoo Artist	26092	2	capture
 790	WIRB	William Robert	265985	1	capture
-565	TTTK	Mornitor	22794	12	capture
-1862	DS06	Nightcrawler	30379	25	capture
-1862	DS06	Young Malle	17660	28	capture
+565	TTTK	Mornitor	22794	12	inferred
+1862	DS06	Nightcrawler	30379	25	inferred
+1862	DS06	Young Malle	17660	28	inferred
 2161196	KHSA	Kyr'Ozch Specialist	251778	4	capture
 2161196		Kyr'Ozch Technician	251785	3	capture
 2161135	AQPY	Advanced Quality Pharmacist	26149	2	capture
@@ -436,104 +436,104 @@ playfield	hash	name	monsterdata	sightings	source
 4881	WQQR	Coah	209196	2	capture
 4542	WSTN	Dach-Len	208647	2	capture
 4542	WTEE	Watcher Enel Mara-Cama	214067	3	capture
-4541		Brutish Dryad	209082	4	capture
-4540	CRRA	Coral Rafter	212846	15	capture
-4540	FRGO	Crystal Rafter	212846	9	capture
-4313	DCWA	Deceitful Weaver	209361	8	capture
-4544		Flux Rafter	212186	42	capture
-6007	10T1	Guard	26097	4	capture
-6007	15T2	Guard	26097	4	capture
-6007	17TO	Guard	26097	4	capture
-6007	20TO	Guard	26097	4	capture
-6007	60T1	Guard	26097	4	capture
-110	7QGB	Guard	26097	4	capture
-1836	ADDA	Guard	26097	4	capture
-800	ALGR	Guard	26097	4	capture
-7001	ARVI	Guard	26097	4	capture
-7001	ARVN	Guard	26097	4	capture
-6071	BARL	Guard	26097	4	capture
-6071	BOBJ	Guard	26097	4	capture
-106,500	BSMF	Guard	26097	4	capture
-106,1893,6553	CBUT	Guard	26097	4	capture
-952	CLBG	Guard	26097	4	capture
-1136,1137	CMSL	Guard	26097	4	capture
-540	CZCT	Guard	26097	4	capture
-1826,1836	DC00	Guard	26097	4	capture
-1836,1840	DC01	Guard	26097	4	capture
-1836,1840	DC02	Guard	26097	4	capture
-1836,1840	DC03	Guard	26097	4	capture
-1836	DCO4	Guard	26097	4	capture
-1836	DCO5	Guard	26097	4	capture
-1836	DCO6	Guard	26097	4	capture
-540	DPJT	Guard	26097	4	capture
-7013	DQFQ	Guard	26097	4	capture
-4347,4348,4349	DRJE	Guard	26097	4	capture
-6300,6301,6302,6303,6304,6305,6306	DTND	Guard	26097	4	capture
-102	FAUN	Guard	26097	4	capture
-567	FOPV	Guard	26097	4	capture
-1846	H918	Guard	26097	4	capture
-1840	H919	Guard	26097	4	capture
-1840	H921	Guard	26097	4	capture
-800	HEVR	Guard	26097	4	capture
-800	HOOX	Guard	26097	4	capture
-710	IDSC	Guard	26097	4	capture
-7012	JUAG	Guard	26097	4	capture
-9042	KFQM	Guard	26097	4	capture
-9042	LDNI	Guard	26097	4	capture
-6131	LE25	Guard	26097	4	capture
-6131	LE50	Guard	26097	4	capture
-6007	MGOS	Guard	26097	4	capture
-1886	MIAT	Guard	26097	4	capture
-545	MIRO	Guard	26097	4	capture
-1902	NDIM	Guard	26097	4	capture
-954	NEBG	Guard	26097	4	capture
-640	NGSQ	Guard	26097	4	capture
-7012	NREO	Guard	26097	4	capture
-625,1887,2040	OAAN	Guard	26097	4	capture
-6071	OBOO	Guard	26097	4	capture
-9042	OEWG	Guard	26097	4	capture
-705	OLSF	Guard	26097	4	capture
-710	OMCI	Guard	26097	4	capture
-1136,1137,2096	OMSM	Guard	26097	4	capture
-695,1840	OPMU	Guard	26097	4	capture
-950	OTBG	Guard	26097	4	capture
-950,3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,3011,3012,3013,3014,3015,3016,3017,3018,3019,3020,3021,3022,3023,3024,3025,3026,3027,3028,3029,3030,3031,3032,3033,3034,3035,3036,3037,3038,3039,3040,3041,3042,3043,3044,3045,3046,3047,3048,3049,3050,3051,3052,3053,3054,3055,3056,3057,3058,3059	OTGD	Guard	26097	4	capture
-1836	OTPA	Guard	26097	4	capture
-567,625	PNCH	Guard	26097	4	capture
-1840	QBQD	Guard	26097	4	capture
-800	QQQA	Guard	26097	4	capture
-7013	QUAT	Guard	26097	4	capture
-6071	RJIS	Guard	26097	4	capture
-545,685,730,795,800	RUMA	Guard	26097	4	capture
-1913	SLQU	Guard	26097	4	capture
-7012	SNAG	Guard	26097	4	capture
-800	SSAW	Guard	26097	4	capture
-7018	TFOC	Guard	26097	4	capture
-7019	TXOF	Guard	26097	4	capture
-7020	TXOI	Guard	26097	4	capture
-1893	VIUE	Guard	26097	4	capture
-800	WIBN	Guard	26097	4	capture
-106	XEPA	Guard	26097	4	capture
-106	XEPR	Guard	26097	4	capture
-106	XOPT	Guard	26097	4	capture
-4347,4348,4349	ZNSA	Guard	26097	4	capture
-4347,4348,4349	ZNSH	Guard	26097	4	capture
-4212,4221	ARIS	Kolaana-Behn	209215	1	capture
-4880	BNEM	Kolaana-Behn	209215	1	capture
-4881	CEOF	Kolaana-Behn	209215	1	capture
-4881	DOAP	Kolaana-Behn	209215	1	capture
-4543	ICSH	Kolaana-Behn	209215	1	capture
-4872	LAAN	Kolaana-Behn	209215	1	capture
-4212,4221	METI	Kolaana-Behn	209215	1	capture
-4505,4540,4543,4622	PGUS	Kolaana-Behn	209215	1	capture
-4880	RRLU	Kolaana-Behn	209215	1	capture
-4504,4541,4543,4544	YTLA	Kolaana-Behn	209215	1	capture
-4214,4223	ERLO	Malah-Dren	209229	8	capture
-4320	FLPE	Malah-Dren	209229	8	capture
-4214,4223	HUMB	Malah-Dren	209229	8	capture
-4320	MRR3	Malah-Dren	209229	8	capture
-4320	MSRV	Malah-Dren	209229	8	capture
-4320,4321	YUGE	Malah-Dren	209229	8	capture
+4541		Brutish Dryad	209082	4	inferred
+4540	CRRA	Coral Rafter	212846	15	inferred
+4540	FRGO	Crystal Rafter	212846	9	inferred
+4313	DCWA	Deceitful Weaver	209361	8	inferred
+4544		Flux Rafter	212186	42	inferred
+6007	10T1	Guard	26097	4	inferred
+6007	15T2	Guard	26097	4	inferred
+6007	17TO	Guard	26097	4	inferred
+6007	20TO	Guard	26097	4	inferred
+6007	60T1	Guard	26097	4	inferred
+110	7QGB	Guard	26097	4	inferred
+1836	ADDA	Guard	26097	4	inferred
+800	ALGR	Guard	26097	4	inferred
+7001	ARVI	Guard	26097	4	inferred
+7001	ARVN	Guard	26097	4	inferred
+6071	BARL	Guard	26097	4	inferred
+6071	BOBJ	Guard	26097	4	inferred
+106,500	BSMF	Guard	26097	4	inferred
+106,1893,6553	CBUT	Guard	26097	4	inferred
+952	CLBG	Guard	26097	4	inferred
+1136,1137	CMSL	Guard	26097	4	inferred
+540	CZCT	Guard	26097	4	inferred
+1826,1836	DC00	Guard	26097	4	inferred
+1836,1840	DC01	Guard	26097	4	inferred
+1836,1840	DC02	Guard	26097	4	inferred
+1836,1840	DC03	Guard	26097	4	inferred
+1836	DCO4	Guard	26097	4	inferred
+1836	DCO5	Guard	26097	4	inferred
+1836	DCO6	Guard	26097	4	inferred
+540	DPJT	Guard	26097	4	inferred
+7013	DQFQ	Guard	26097	4	inferred
+4347,4348,4349	DRJE	Guard	26097	4	inferred
+6300,6301,6302,6303,6304,6305,6306	DTND	Guard	26097	4	inferred
+102	FAUN	Guard	26097	4	inferred
+567	FOPV	Guard	26097	4	inferred
+1846	H918	Guard	26097	4	inferred
+1840	H919	Guard	26097	4	inferred
+1840	H921	Guard	26097	4	inferred
+800	HEVR	Guard	26097	4	inferred
+800	HOOX	Guard	26097	4	inferred
+710	IDSC	Guard	26097	4	inferred
+7012	JUAG	Guard	26097	4	inferred
+9042	KFQM	Guard	26097	4	inferred
+9042	LDNI	Guard	26097	4	inferred
+6131	LE25	Guard	26097	4	inferred
+6131	LE50	Guard	26097	4	inferred
+6007	MGOS	Guard	26097	4	inferred
+1886	MIAT	Guard	26097	4	inferred
+545	MIRO	Guard	26097	4	inferred
+1902	NDIM	Guard	26097	4	inferred
+954	NEBG	Guard	26097	4	inferred
+640	NGSQ	Guard	26097	4	inferred
+7012	NREO	Guard	26097	4	inferred
+625,1887,2040	OAAN	Guard	26097	4	inferred
+6071	OBOO	Guard	26097	4	inferred
+9042	OEWG	Guard	26097	4	inferred
+705	OLSF	Guard	26097	4	inferred
+710	OMCI	Guard	26097	4	inferred
+1136,1137,2096	OMSM	Guard	26097	4	inferred
+695,1840	OPMU	Guard	26097	4	inferred
+950	OTBG	Guard	26097	4	inferred
+950,3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,3011,3012,3013,3014,3015,3016,3017,3018,3019,3020,3021,3022,3023,3024,3025,3026,3027,3028,3029,3030,3031,3032,3033,3034,3035,3036,3037,3038,3039,3040,3041,3042,3043,3044,3045,3046,3047,3048,3049,3050,3051,3052,3053,3054,3055,3056,3057,3058,3059	OTGD	Guard	26097	4	inferred
+1836	OTPA	Guard	26097	4	inferred
+567,625	PNCH	Guard	26097	4	inferred
+1840	QBQD	Guard	26097	4	inferred
+800	QQQA	Guard	26097	4	inferred
+7013	QUAT	Guard	26097	4	inferred
+6071	RJIS	Guard	26097	4	inferred
+545,685,730,795,800	RUMA	Guard	26097	4	inferred
+1913	SLQU	Guard	26097	4	inferred
+7012	SNAG	Guard	26097	4	inferred
+800	SSAW	Guard	26097	4	inferred
+7018	TFOC	Guard	26097	4	inferred
+7019	TXOF	Guard	26097	4	inferred
+7020	TXOI	Guard	26097	4	inferred
+1893	VIUE	Guard	26097	4	inferred
+800	WIBN	Guard	26097	4	inferred
+106	XEPA	Guard	26097	4	inferred
+106	XEPR	Guard	26097	4	inferred
+106	XOPT	Guard	26097	4	inferred
+4347,4348,4349	ZNSA	Guard	26097	4	inferred
+4347,4348,4349	ZNSH	Guard	26097	4	inferred
+4212,4221	ARIS	Kolaana-Behn	209215	1	inferred
+4880	BNEM	Kolaana-Behn	209215	1	inferred
+4881	CEOF	Kolaana-Behn	209215	1	inferred
+4881	DOAP	Kolaana-Behn	209215	1	inferred
+4543	ICSH	Kolaana-Behn	209215	1	inferred
+4872	LAAN	Kolaana-Behn	209215	1	inferred
+4212,4221	METI	Kolaana-Behn	209215	1	inferred
+4505,4540,4543,4622	PGUS	Kolaana-Behn	209215	1	inferred
+4880	RRLU	Kolaana-Behn	209215	1	inferred
+4504,4541,4543,4544	YTLA	Kolaana-Behn	209215	1	inferred
+4214,4223	ERLO	Malah-Dren	209229	8	inferred
+4320	FLPE	Malah-Dren	209229	8	inferred
+4214,4223	HUMB	Malah-Dren	209229	8	inferred
+4320	MRR3	Malah-Dren	209229	8	inferred
+4320	MSRV	Malah-Dren	209229	8	inferred
+4320,4321	YUGE	Malah-Dren	209229	8	inferred
 4880	KLSK	Or-Moda	214067	13	capture
 4320	FBKR	Len-Wu	236640	3	capture
 4320	EWGD	El-Afat, The Custodian	214083	1	capture
@@ -580,12 +580,12 @@ playfield	hash	name	monsterdata	sightings	source
 4623	WTOC	Watcher Ocra Path-Jha	214072	4	capture
 4880	WYBS	Keppur	17691	1	capture
 4623	XDQL	El-Korat	236640	9	capture
-4880	BFSP	Beefy Spider	209354	2	capture
-4880		Ecclesiast Ocra Lux	214083	1	capture
-4880	GSSP	Gross Spider	209354	2	capture
-4880	HESD	Heavy Spider	209354	2	capture
-4880	OBSR	Obese Spider	209354	3	capture
-4621	HGES	Venerable Ecclesiast Ocra Lum	214083	1	capture
+4880	BFSP	Beefy Spider	209354	2	inferred
+4880		Ecclesiast Ocra Lux	214083	1	inferred
+4880	GSSP	Gross Spider	209354	2	inferred
+4880	HESD	Heavy Spider	209354	2	inferred
+4880	OBSR	Obese Spider	209354	3	inferred
+4621	HGES	Venerable Ecclesiast Ocra Lum	214083	1	inferred
 4880	CRMX	Corroded Minx	28513	1	capture
 4880	CRSA	Corrupted Shadowleet	226880	20	capture
 4880	CYSD	Canyon Spider	209354	21	capture
@@ -611,15 +611,15 @@ playfield	hash	name	monsterdata	sightings	source
 4880	SURY	Saunik Ray	208912	2	capture
 4880	SWEM	Swirling Eremite	209158	6	capture
 4880	TMKG	Nabur	209319	4	capture
-4540,4544	BEER	Bending Eremite	209143	3	capture
+4540,4544	BEER	Bending Eremite	209143	3	inferred
 -		Canyon Spider	209354	21	capture
-4540,4544	COER	Coiling Eremite	209158	11	capture
+4540,4544	COER	Coiling Eremite	209158	11	inferred
 -		Corrupted Shadowleet	226880	20	capture
 -		Karl Berth	263581	1	capture
 -		Or-Mada of the Furious Fists	214067	2	capture
 -		Shell Eremite	209143	52	capture
-4540,4544	SHER	Shell Eremite	209143	52	capture
-4540,4544	SWER	Swirling Eremite	209158	6	capture
+4540,4544	SHER	Shell Eremite	209143	52	inferred
+4540,4544	SWER	Swirling Eremite	209158	6	inferred
 4005	AADE	Anansi Dreamkeeper	208842	2	capture
 4005	AADS	Anansi Disciple	209347	22	capture
 4005	ANDV	Anansi Devotee	209347	27	capture
@@ -679,17 +679,17 @@ playfield	hash	name	monsterdata	sightings	source
 4321	WXMU	Ergo, Penumbra Guardian of Shadows	236599	1	capture
 4005	XYOR	Cur-Men	214078	9	capture
 4005	YBHN	Suir-Afat, The Custodian	214119	2	capture
-4605		Anansi Gopher	209347	1	capture
-4605		Anansi Zealot	209347	16	capture
-4605		Chimera Crusher	209180	33	capture
-4605		Embodiment of Sorrow	209252	1	capture
-4605		One Who Learns the Past	22802	1	capture
-4605		One Whose Words Happen to Rhyme	22802	1	capture
-640		Shy Eremite	226823	7	capture
-4605		Somphos Argeele	209090	62	capture
-4605		Somphos Argef	209090	62	capture
-4605		Somphos Sorlivet	209090	2	capture
-4605		Weakened Chimera	209180	34	capture
+4605		Anansi Gopher	209347	1	inferred
+4605		Anansi Zealot	209347	16	inferred
+4605		Chimera Crusher	209180	33	inferred
+4605		Embodiment of Sorrow	209252	1	inferred
+4605		One Who Learns the Past	22802	1	inferred
+4605		One Whose Words Happen to Rhyme	22802	1	inferred
+640		Shy Eremite	226823	7	inferred
+4605		Somphos Argeele	209090	62	inferred
+4605		Somphos Argef	209090	62	inferred
+4605		Somphos Sorlivet	209090	2	inferred
+4605		Weakened Chimera	209180	34	inferred
 4320	AADA	A Daring Dryad	209082	1	capture
 4321	ABNO	Abnoba	213108	1	capture
 4320	ADDU	A Dauntless Dryad	209082	1	capture
@@ -798,29 +798,29 @@ playfield	hash	name	monsterdata	sightings	source
 4321	XJNO	Coma-El - Marked by Vanya	208565	25	capture
 4321	XWQV	Calun-Cur - Leader	208636	13	capture
 4320	YNUK	Hiisian Steed - Tainted	208929	5	capture
-665		Communications Relay Tower	201533	3	capture
-560	CURO	Communications Relay Tower	201533	3	capture
-4365	JXIW	Ensign - Ankari'Uri	253899	1	capture
-4370	NCSQ	Ensign - Ankari'Uri	253899	1	capture
-4370	GLVR	Ensign - Cha'Uri	253893	1	capture
-4365,4367	IDUO	Ensign - Cha'Uri	253893	1	capture
-4370	MNXF	Ensign - Jaax'Heru	254002	10	capture
-4365,4367	VPYC	Ensign - Jaax'Heru	254002	10	capture
-4370	IJRP	Ensign - Jaax'Uri	253649	3	capture
-4365,4367	NAUU	Ensign - Jaax'Uri	253649	3	capture
-4370	KGLO	Ensign - Rimah'Heru	254006	9	capture
-4365,4367	XGWR	Ensign - Rimah'Heru	254006	9	capture
-4370	OTUW	Ensign - Xoch'Heru	254002	1	capture
-4365,4367	XIGC	Ensign - Xoch'Heru	254002	1	capture
-6123	CKRG	Ensign - Xoch'Uri	253649	3	capture
-4370	HRBJ	Ensign - Xoch'Uri	253649	3	capture
-4365,4367	NMQP	Ensign - Xoch'Uri	253649	3	capture
-9042	ICSA	Icy Shadow	209125	21	capture
+665		Communications Relay Tower	201533	3	inferred
+560	CURO	Communications Relay Tower	201533	3	inferred
+4365	JXIW	Ensign - Ankari'Uri	253899	1	inferred
+4370	NCSQ	Ensign - Ankari'Uri	253899	1	inferred
+4370	GLVR	Ensign - Cha'Uri	253893	1	inferred
+4365,4367	IDUO	Ensign - Cha'Uri	253893	1	inferred
+4370	MNXF	Ensign - Jaax'Heru	254002	10	inferred
+4365,4367	VPYC	Ensign - Jaax'Heru	254002	10	inferred
+4370	IJRP	Ensign - Jaax'Uri	253649	3	inferred
+4365,4367	NAUU	Ensign - Jaax'Uri	253649	3	inferred
+4370	KGLO	Ensign - Rimah'Heru	254006	9	inferred
+4365,4367	XGWR	Ensign - Rimah'Heru	254006	9	inferred
+4370	OTUW	Ensign - Xoch'Heru	254002	1	inferred
+4365,4367	XIGC	Ensign - Xoch'Heru	254002	1	inferred
+6123	CKRG	Ensign - Xoch'Uri	253649	3	inferred
+4370	HRBJ	Ensign - Xoch'Uri	253649	3	inferred
+4365,4367	NMQP	Ensign - Xoch'Uri	253649	3	inferred
+9042	ICSA	Icy Shadow	209125	21	inferred
 -		Malah-Ea	209245	20	capture
-4321	MECR	Memorial Caretaker	22802	3	capture
-4320	MRCR	Memorial Caretaker	22802	3	capture
-4320	OHWL	One Who Lights the Way	22802	2	capture
-4320		Savvy Spinetooth	226557	43	capture
+4321	MECR	Memorial Caretaker	22802	3	inferred
+4320	MRCR	Memorial Caretaker	22802	3	inferred
+4320	OHWL	One Who Lights the Way	22802	2	inferred
+4320		Savvy Spinetooth	226557	43	inferred
 4320	BYWS	Wandering Metalworker	22802	1	capture
 4627	DE2C	Devoted Cama Thar-Yeol	214087	1	capture
 4627	DECA	Devoted Cama Gil-Lux	214087	1	capture
@@ -839,8 +839,8 @@ playfield	hash	name	monsterdata	sightings	source
 4627	WACM	Watcher Cama Mara-Path	214083	1	capture
 4320	XBCU	Kuir-Kaleth, The Custodian	214087	2	capture
 4320	XJUX	Maar	214479	1	capture
-4320		Devoted Cama Gil-Lux	214087	1	capture
-4629		Sipius Gal Wei-Zean	214087	1	capture
+4320		Devoted Cama Gil-Lux	214087	1	inferred
+4629		Sipius Gal Wei-Zean	214087	1	inferred
 4605	OAOP	Or-Mada of Preservation	214067	1	capture
 4605	OAOR	Or-Mada of Protection	214067	1	capture
 665	H094	Rookie Clan Trader	26090	1	capture
@@ -849,65 +849,65 @@ playfield	hash	name	monsterdata	sightings	source
 800	SIMU	Scientist Maud Stevens	40814	2	capture
 665	JOSO	Jon Solare	26097	2	capture
 665		Myra Pillot	26076	1	capture
-4576	MNOE	Agent of IPS	26137	3	capture
--	DRAL	Bronto Mama	30346	66	capture
--	MUDY	Bronto Mama	30346	66	capture
-4575	MEOI	Bureaucrat of IPS	26137	3	capture
-1833	CYGA	Cyborg Guardian	17643	16	capture
-1833	CYGU	Cyborg Guardian	17643	16	capture
+4576	MNOE	Agent of IPS	26137	3	inferred
+-	DRAL	Bronto Mama	30346	66	inferred
+-	MUDY	Bronto Mama	30346	66	inferred
+4575	MEOI	Bureaucrat of IPS	26137	3	inferred
+1833	CYGA	Cyborg Guardian	17643	16	inferred
+1833	CYGU	Cyborg Guardian	17643	16	inferred
 -		Daft Criminal	26139	28	capture
-4576	MMOI	Doctor of IPS	26092	3	capture
-4576	MNOS	Enforcer of IPS	26074	3	capture
-4576	MIOR	Engineer of IPS	26074	3	capture
-4576	MNOI	Fixer of IPS	26125	3	capture
--	AACE	Guard	26097	10	capture
--	AKIN	Guard	26097	10	capture
--	ANKI	Guard	26097	10	capture
--	BHSE	Guard	26097	10	capture
--	CIAD	Guard	26097	10	capture
--	CLZA	Guard	26097	10	capture
--	ELFA	Guard	26097	10	capture
--	ELKI	Guard	26097	10	capture
--	GRJO	Guard	26097	10	capture
--	GTPM	Guard	26097	10	capture
--	IACR	Guard	26097	10	capture
--	IEVR	Guard	26097	10	capture
--	IRKA	Guard	26097	10	capture
--	JOFE	Guard	26097	10	capture
--	JOIS	Guard	26097	10	capture
--	MADV	Guard	26097	10	capture
--	MARY	Guard	26097	10	capture
--	MLBL	Guard	26097	10	capture
--	NGUA	Guard	26097	10	capture
--	OOSA	Guard	26097	10	capture
--	OPCI	Guard	26097	10	capture
--	OTCM	Guard	26097	10	capture
--	PACY	Guard	26097	10	capture
--	PLTU	Guard	26097	10	capture
--	SDDL	Guard	26097	10	capture
--	SIMU	Guard	26097	10	capture
--	SMCS	Guard	26097	10	capture
--	TAKI	Guard	26097	10	capture
--	TRKI	Guard	26097	10	capture
--	WAYS	Guard	26097	10	capture
--	WAYT	Guard	26097	10	capture
--	WLST	Guard	26097	10	capture
--	WRYS	Guard	26097	10	capture
--	LKZJ	Kolaana-Behn	209215	1	capture
-4577	MIOS	Meta-Physicist of IPS	26149	3	capture
-4577	MRON	Nano-Technician of IPS	26151	3	capture
+4576	MMOI	Doctor of IPS	26092	3	inferred
+4576	MNOS	Enforcer of IPS	26074	3	inferred
+4576	MIOR	Engineer of IPS	26074	3	inferred
+4576	MNOI	Fixer of IPS	26125	3	inferred
+-	AACE	Guard	26097	10	inferred
+-	AKIN	Guard	26097	10	inferred
+-	ANKI	Guard	26097	10	inferred
+-	BHSE	Guard	26097	10	inferred
+-	CIAD	Guard	26097	10	inferred
+-	CLZA	Guard	26097	10	inferred
+-	ELFA	Guard	26097	10	inferred
+-	ELKI	Guard	26097	10	inferred
+-	GRJO	Guard	26097	10	inferred
+-	GTPM	Guard	26097	10	inferred
+-	IACR	Guard	26097	10	inferred
+-	IEVR	Guard	26097	10	inferred
+-	IRKA	Guard	26097	10	inferred
+-	JOFE	Guard	26097	10	inferred
+-	JOIS	Guard	26097	10	inferred
+-	MADV	Guard	26097	10	inferred
+-	MARY	Guard	26097	10	inferred
+-	MLBL	Guard	26097	10	inferred
+-	NGUA	Guard	26097	10	inferred
+-	OOSA	Guard	26097	10	inferred
+-	OPCI	Guard	26097	10	inferred
+-	OTCM	Guard	26097	10	inferred
+-	PACY	Guard	26097	10	inferred
+-	PLTU	Guard	26097	10	inferred
+-	SDDL	Guard	26097	10	inferred
+-	SIMU	Guard	26097	10	inferred
+-	SMCS	Guard	26097	10	inferred
+-	TAKI	Guard	26097	10	inferred
+-	TRKI	Guard	26097	10	inferred
+-	WAYS	Guard	26097	10	inferred
+-	WAYT	Guard	26097	10	inferred
+-	WLST	Guard	26097	10	inferred
+-	WRYS	Guard	26097	10	inferred
+-	LKZJ	Kolaana-Behn	209215	1	inferred
+4577	MIOS	Meta-Physicist of IPS	26149	3	inferred
+4577	MRON	Nano-Technician of IPS	26151	3	inferred
 -		Rookie Con Man	26088	4	capture
-4577	MIOE	Shade of IPS	26159	3	capture
-4577	MION	Trader of IPS	26143	3	capture
+4577	MIOE	Shade of IPS	26159	3	inferred
+4577	MION	Trader of IPS	26143	3	inferred
 3085	NEGD	Guide	26076	3	capture
 565	RH04	Rhinoman Apprentice	17664	48	capture
 -		Fresh Agent	26123	5	capture
-120	TJZI	Sir Gareth	26139	8	capture
+120	TJZI	Sir Gareth	26139	8	inferred
 2154532	ACTR	Archdeacon Treed	40818	2	capture
 2154532	AHTI	Archdeacon Tarrius	40810	2	capture
 6011	AITY	Kamikaze Duster	262933	1	capture
 6011	ALF4	Brittle Ilari	253915	1	capture
-6011	ANFP	Combat Medic - Xoch'Uri	251776	16	capture
+6011	ANFP	Combat Medic - Xoch'Uri	251776	16	inferred
 2154532	ARJR	Archdeacon Jerid	26082	2	capture
 2154532	ARWN	Archdeacon Wynna	40816	2	capture
 610	BI2W	Biodome 2 Warden	252172	1	capture
@@ -962,7 +962,7 @@ playfield	hash	name	monsterdata	sightings	source
 6011	PGLX	Assault Force Sergeant - Cha'Nakthi	256462	5	capture
 6011	PIVL	Field Operator - Cha'Ra	256472	9	capture
 6011	PTRU	Ensign - Iian	276976	29	capture
-6011	RQYE	Technician Grade III - Ankari'Ra	256026	4	capture
+6011	RQYE	Technician Grade III - Ankari'Ra	256026	4	inferred
 2154532	UHSU	Unhallowed Soul	95356	7	capture
 760	UIFR	Unionist Foreman	258938	5	capture
 6011	UITE	Unicorn Technician	257305	1	capture
@@ -970,29 +970,29 @@ playfield	hash	name	monsterdata	sightings	source
 760	UNRL	Unionist Ringleader	26139	14	capture
 6011	USSH	Unicorn Commander Stretcher	275726	2	capture
 760	VINI	Virologist Niskala	26135	1	capture
-6011	VLQU	Specialist - Rimah'Khaz	254084	10	capture
+6011	VLQU	Specialist - Rimah'Khaz	254084	10	inferred
 6011	WESF	Ensign - Ilari'Ra	256462	10	capture
 760		Cyrus Cervenak	26088	5	capture
 760		Kirby Schatz	26101	4	capture
 -		Bound Dryad	209082	2	capture
-9042	BGSA	Burning Shadow	209136	19	capture
-4370	CHMH	Ensign - Ilari'Heru	254028	2	capture
-4365,4367	FWFB	Ensign - Ilari'Heru	254028	2	capture
-4370	HWDU	Ensign - Jaax'Sinuh	253920	11	capture
-4365,4367	MHKB	Ensign - Jaax'Sinuh	253920	11	capture
-4370	SVPF	Ensign - Jaax'Sinuh	253920	11	capture
-4370	WHPC	Ensign - Jaax'Sinuh	253920	11	capture
-4367	WHLB	Ensign - Rimah'Sinuh	251786	4	capture
-4370	XMTC	Ensign - Rimah'Sinuh	251786	4	capture
-566		Nolan Deslandes	26149	1	capture
-6553	LUSN	Omni-Pol Guard	249667	15	capture
-6553	ONGA	Omni-Pol Guard	249667	15	capture
-9042		One Who Obeys Precepts	22802	2	capture
-4689	OMOU	Or-Mada of the Furious Fists	214067	2	capture
-6011		Protector - Jaax'Sinuh	256026	11	capture
-6041	KPKW	Protector - Jaax'Sinuh	256026	11	capture
-615		Robin Raag	165195	8	capture
-560		Virologist Niskala	26135	1	capture
+9042	BGSA	Burning Shadow	209136	19	inferred
+4370	CHMH	Ensign - Ilari'Heru	254028	2	inferred
+4365,4367	FWFB	Ensign - Ilari'Heru	254028	2	inferred
+4370	HWDU	Ensign - Jaax'Sinuh	253920	11	inferred
+4365,4367	MHKB	Ensign - Jaax'Sinuh	253920	11	inferred
+4370	SVPF	Ensign - Jaax'Sinuh	253920	11	inferred
+4370	WHPC	Ensign - Jaax'Sinuh	253920	11	inferred
+4367	WHLB	Ensign - Rimah'Sinuh	251786	4	inferred
+4370	XMTC	Ensign - Rimah'Sinuh	251786	4	inferred
+566		Nolan Deslandes	26149	1	inferred
+6553	LUSN	Omni-Pol Guard	249667	15	inferred
+6553	ONGA	Omni-Pol Guard	249667	15	inferred
+9042		One Who Obeys Precepts	22802	2	inferred
+4689	OMOU	Or-Mada of the Furious Fists	214067	2	inferred
+6011		Protector - Jaax'Sinuh	256026	11	inferred
+6041	KPKW	Protector - Jaax'Sinuh	256026	11	inferred
+615		Robin Raag	165195	8	inferred
+560		Virologist Niskala	26135	1	inferred
 1943	SMGA	Sempiternal Guardian	42981	2	capture
 585	CBAT	Clan Basic Attack Trainer	26151	3	capture
 540,585,586	CBQA	Clan Basic Quality Armorer	26139	5	capture
@@ -1031,8 +1031,8 @@ playfield	hash	name	monsterdata	sightings	source
 585	CBTM	Clan Basic Tradeskills Merchant	26139	1	capture
 586	REWR	Reprogrammed Warbot	273570	11	capture
 545	TIRT	Tirbo Ratcatcher	26092	4	capture
-560		Buzzsaw Metal Grinder	45874	12	capture
-586	BZME	Buzzsaw Metal Grinder	45874	12	capture
+560		Buzzsaw Metal Grinder	45874	12	inferred
+586	BZME	Buzzsaw Metal Grinder	45874	12	inferred
 750	AAHO	Abandoned Hope	260513	1	capture
 800	ARES	Arbiter's Herald	165194	1	capture
 750	CYEX	Cyborg Executioner	17639	3	capture
@@ -1046,7 +1046,7 @@ playfield	hash	name	monsterdata	sightings	source
 750	SAWM	Sand Worm	17712	11	capture
 750	SNGU	Sentinel Guard	26092	32	capture
 750	WASV	Wasteland Scavenger	30352	11	capture
-750	DACT	Dragonclaw Knight	95352	27	capture
+750	DACT	Dragonclaw Knight	95352	27	inferred
 4364	CLRS	Clan Liaison	257054	6	capture
 4872	DRMA	Dr. Marko Steffensen	268104	1	capture
 687	AYTH	Elian Zuwadza	258744	1	capture
@@ -1086,12 +1086,12 @@ playfield	hash	name	monsterdata	sightings	source
 710	OPMU	OT Party Mixer	26137	1	capture
 790	DILU	Deidre Lux	26076	1	capture
 790	GIMO	Gianna Molla	254445	1	capture
-111	EXDP	Bronto Mama	30346	1	capture
-1862	DS06	Bronto Mama	30346	1	capture
-551	BRMS	Bronto Mama	30346	1	capture
-565	BRMS	Bronto Mama	30346	1	capture
-565	TTTK	Bronto Mama	30346	1	capture
-655	BRMS	Bronto Mama	30346	1	capture
+111	EXDP	Bronto Mama	30346	1	inferred
+1862	DS06	Bronto Mama	30346	1	inferred
+551	BRMS	Bronto Mama	30346	1	inferred
+565	BRMS	Bronto Mama	30346	1	inferred
+565	TTTK	Bronto Mama	30346	1	inferred
+655	BRMS	Bronto Mama	30346	1	inferred
 4872	OWWN	One Who Points The Way	22802	1	capture
 4881	RUGR	Rugged Girder	212842	1	capture
 4542		Somphos Brunee	209082	1	capture

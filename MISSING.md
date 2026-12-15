@@ -7,8 +7,8 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 |---|---|---|---|
 | Rubi-Ka | 399 | 7000 | 5.7% |
 | Shadowlands | 729 | 18000 | 4.0% |
-| Dungeons / instances | 579 | 3798 | 15.2% |
-| **All** | **1707** | **28798** | **5.9%** |
+| Dungeons / instances | 580 | 3798 | 15.3% |
+| **All** | **1708** | **28798** | **5.9%** |
 
 ## Rubi-Ka
 
@@ -113,6 +113,7 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | Mir shop clan (1136) | 2 | OMSM (1), CMSL (1) |
 | mir shop omni (1137) | 2 | OMSM (1), CMSL (1) |
 | Enjoy it While it Lasts (1892) | 2 | N032 (1), OPBW (1) |
+| Palmiero's Office (dng) (7001) | 2 | ARVI (1), ARVN (1) |
 | Dancing Atrox Bar (1826) | 1 | DC00 (1) |
 | McRiid's Office (1846) | 1 | N024 (1) |
 | Versailles Tower (1886) | 1 | MIAT (1) |
@@ -136,7 +137,6 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 | SBC-Xpm Site Alpha Romeo 25 (6304) | 1 | DTND (1) |
 | SBC-Xpm Site Alpha Romeo 26 (6305) | 1 | DTND (1) |
 | SBC-Xpm Site Alpha Romeo 27 (6306) | 1 | DTND (1) |
-| Palmiero's Office (dng) (7001) | 1 | ARVN (1) |
 | Freelancers Inc. HQ - Old Athen (7012) | 1 | NREO (1) |
 | Tax office lobby [dng] (7018) | 1 | TFOC (1) |
 | Tax Office Clan (7019) | 1 | TXOF (1) |
