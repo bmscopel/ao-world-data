@@ -613,7 +613,7 @@ playfield	hash	name	monsterdata	levels	source
 655	HLCO	Helpful Colonist	165185	14,28,84,151	capture
 655	ICFM	ICC Peacekeeper	26090	250	capture
 655	ICJU	ICC Juggernaut	22798	220	capture
-655	ICPA	ICC Peacekeeper Commander	26092	250-250	capture
+655	ICPA	ICC Peacekeeper	26090	250-250	capture
 655	ICPK	ICC Peacekeeper	26090	200-200	capture
 655	IPPE	ICC Peacekeeper Commander	26092	250	capture
 655	IPPK	Annoying Dude	26103	45-45	capture
@@ -2010,7 +2010,7 @@ playfield	hash	name	monsterdata	levels	source
 4543	DVEI	Devoted Enel Ilad-Ulma		70-70	documented
 4543	DVOF	Devourer of Life	209409	100-110	game client
 4543	EHSI	Etheral Silvertail		62-66	documented
-4543	ELGE	Sun-Len	208647	58	capture
+4543	ELGE	Yuttos Elysium Geosurvey Dog	209173	54-57	capture
 4543	ELSP	Elysian Spirit Hunter		72-80	documented
 4543	FLAC	Flagging Arcorash	208904	71-83	documented
 4543	FLRA	Flux Rafter		75-85	documented
@@ -3057,6 +3057,10 @@ playfield	hash	name	monsterdata	levels	source
 6012	MTFL	Mutant Flea		250-275	documented
 6012	MZMA	Chief Xenobiologist Nicholson		275	documented
 6012	NERL	Neretva Relay Station 2		300	documented
+6012	NRRA	Neretva Relay Station 4		300	documented
+6012	NRRE	Neretva Relay Station 1		300	documented
+6012	NRRL	Neretva Relay Station 5		300	documented
+6012	NTRL	Neretva Relay Station 6		300	documented
 6012	NVRA	Neretva Relay Station 3		300	documented
 6012	SPSG	Supply Sergeant Korkowski		250-250	documented
 6012	WSOF	Chief Commando Baate		270	documented
@@ -3306,9 +3310,12 @@ playfield	hash	name	monsterdata	levels	source
 9070	LSTH	Lost Thought	96193	240-270	capture
 9070	MLPN	Melded Pattern		250-280	documented
 9070	NMNV	Filth Flea	17657	226-250	capture
+9070	ODCR	Primal Bloodcreeper		275	documented
 9070	PPTN	Premature Pattern	203727	2	capture
 9070	QEOF	Queen of the Slums		285-285	documented
 9070	RASA	Redundant Scan	204178	250-280	capture
+9070	SMRN	Slum Runner	55648	240-270	capture
+9070	TIPN	The Psion		285	documented
 9070	UOAR	Uncontrollable Anger	96195	240-270	capture
 9070	VIVA	Violent Vagabond	203733	240-270	capture
 9070	WMSI	Workman Striker	203854	240-270	capture

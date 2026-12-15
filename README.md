@@ -10,8 +10,8 @@ All files are UTF-8, tab-separated, with one header line.
 
 | File | Rows | What it holds |
 |---|---|---|
-| data/spawn-names.tsv | 3313 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
-| data/spawn-groups.tsv | 119 | Spawn points named from Live sightings; several names = the point spawns a group, weighted by sightings. |
+| data/spawn-names.tsv | 3320 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
+| data/spawn-groups.tsv | 129 | Spawn points named from Live sightings; several names = the point spawns a group, weighted by sightings. |
 | data/mission-npcs.tsv | 27 | NPCs seen inside missions, by mission type (Master of Silence and Master of Nanovoid = Alien Mothership bosses). |
 | data/spawn-bodies.tsv | 1330 | Body (MonsterData) seen for a spawn hash. |
 | data/npcs.tsv | 2588 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
@@ -23,7 +23,7 @@ All files are UTF-8, tab-separated, with one header line.
 | data/spawn-weapons.tsv | 491 | Weapons per spawn hash. |
 | data/weapon-pools.tsv | 233 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
 | data/npc-looks.tsv | 1590 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
-| data/missing-spawns.tsv | 3231 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
+| data/missing-spawns.tsv | 4013 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
 | data/named-spots.tsv | 93 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/map-pins.tsv | 701 | Map pins (dynas, bosses, NPCs). |

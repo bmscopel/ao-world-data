@@ -1,21 +1,30 @@
 region	playfield	playfield_name	hash	x	z	min_level	max_level	hint
-Dungeons / instances	1862	The Smugglers Den	BI15	229	192	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI15	232	198	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI15	234	207	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI15	238	192	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI15	239	195	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI16	235	190	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI16	236	236	1	200	
-Dungeons / instances	1862	The Smugglers Den	BI16	238	239	1	200	
+Dungeons / instances	1136	Mir shop clan	CMSL	159	193	1	200	
+Dungeons / instances	1136	Mir shop clan	OMSM	143	193	1	200	
+Dungeons / instances	1137	mir shop omni	CMSL	159	187	1	200	
+Dungeons / instances	1137	mir shop omni	OMSM	143	187	1	200	
+Dungeons / instances	1186	Neutral Supermarket Basic	BWCM	129	112	180	200	
+Dungeons / instances	1187	Neutral Supermarket Advanced	BWCM	159	124	180	200	
+Dungeons / instances	1826	Dancing Atrox Bar	DC00	220	174	1	200	
+Dungeons / instances	1836	Baboons Nightclub	ADDA	310	60	200	200	
+Dungeons / instances	1836	Baboons Nightclub	DC00	296	91	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DC01	293	72	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DC02	273	99	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DC02	287	55	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DC03	302	70	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DCO4	302	79	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DCO5	293	79	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DCO6	296	71	1	200	
+Dungeons / instances	1836	Baboons Nightclub	DCO6	305	55	1	200	
+Dungeons / instances	1836	Baboons Nightclub	OTPA	301	110	1	200	
+Dungeons / instances	1840	Rompa Bar	DC01	236	141	1	200	
+Dungeons / instances	1840	Rompa Bar	DC02	236	137	1	200	
+Dungeons / instances	1840	Rompa Bar	DC02	239	142	1	200	
+Dungeons / instances	1840	Rompa Bar	DC03	238	139	1	200	
+Dungeons / instances	1840	Rompa Bar	OPMU	246	149	1	200	
+Dungeons / instances	1840	Rompa Bar	QBQD	245	152	100	100	
+Dungeons / instances	1846	McRiid's Office	N024	163	76	175	175	
 Dungeons / instances	1862	The Smugglers Den	CL14	241	212	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL15	252	214	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL15	255	202	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL16	197	185	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL16	197	207	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL16	216	193	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL16	221	181	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL16	251	193	1	200	
-Dungeons / instances	1862	The Smugglers Den	CL16	255	207	1	200	
 Dungeons / instances	1862	The Smugglers Den	CN23	257	235	1	200	
 Dungeons / instances	1862	The Smugglers Den	CN23	265	234	1	200	
 Dungeons / instances	1862	The Smugglers Den	CN23	272	241	1	200	
@@ -37,12 +46,6 @@ Dungeons / instances	1862	The Smugglers Den	DS05	258	171	1	200
 Dungeons / instances	1862	The Smugglers Den	DS05	296	210	1	200	
 Dungeons / instances	1862	The Smugglers Den	DS06	261	171	1	200	
 Dungeons / instances	1862	The Smugglers Den	DS06	285	187	1	200	
-Dungeons / instances	1862	The Smugglers Den	HO08	211	199	1	200	
-Dungeons / instances	1862	The Smugglers Den	HO08	228	222	1	200	
-Dungeons / instances	1862	The Smugglers Den	HO08	230	183	1	200	
-Dungeons / instances	1862	The Smugglers Den	HO08	230	225	1	200	
-Dungeons / instances	1862	The Smugglers Den	HO08	236	183	1	200	
-Dungeons / instances	1862	The Smugglers Den	HO08	242	215	1	200	
 Dungeons / instances	1862	The Smugglers Den	HV05	274	239	1	200	
 Dungeons / instances	1862	The Smugglers Den	HV05	279	204	1	200	
 Dungeons / instances	1862	The Smugglers Den	HV05	279	236	1	200	
@@ -144,6 +147,12 @@ Dungeons / instances	1862	The Smugglers Den	TS04	261	215	1	200
 Dungeons / instances	1862	The Smugglers Den	TS04	278	207	70	120	
 Dungeons / instances	1862	The Smugglers Den	TS04	278	240	70	120	
 Dungeons / instances	1862	The Smugglers Den	TS04	279	196	1	200	
+Dungeons / instances	1886	Versailles Tower	MIAT	170	170	160	160	
+Dungeons / instances	1892	Enjoy it While it Lasts	N032	213	208	49	50	
+Dungeons / instances	1892	Enjoy it While it Lasts	OPBW	212	209	49	50	
+Dungeons / instances	1893	The Cup	VIUE	208	210	200	200	
+Dungeons / instances	1913	Reet Retreat (dng)	BWCM	143	193	100	100	
+Dungeons / instances	1913	Reet Retreat (dng)	SLQU	167	139	160	160	
 Dungeons / instances	1941	Bio MARE	CDBD	105	178	54	54	
 Dungeons / instances	1941	Bio MARE	CDBD	206	163	54	54	
 Dungeons / instances	1941	Bio MARE	CUHB	379	295	80	80	
@@ -161,6 +170,101 @@ Dungeons / instances	1943	Dng: High Level ToTW	RBSO	107	131	165	195
 Dungeons / instances	1943	Dng: High Level ToTW	RBSO	112	105	165	195	
 Dungeons / instances	1943	Dng: High Level ToTW	RBSO	130	156	165	195	
 Dungeons / instances	1943	Dng: High Level ToTW	TCRN	124	143	210	210	
+Dungeons / instances	2020	clan_sup_weapons_shop	CSQW	215	225	180	200	
+Dungeons / instances	2021	clan_sup_armor_shop	CSQA	211	219	180	200	
+Dungeons / instances	2022	clan_sup_pharmacist_shop	CSQP	224	210	180	200	
+Dungeons / instances	2023	clan_sup_implants_shop	CUAE	209	210	180	200	
+Dungeons / instances	2053	omni_sup_implants_shop	OIHG	199	198	180	200	
+Dungeons / instances	2096	4holes Fashion	OMSM	163	230	1	200	
+Dungeons / instances	3000	Omni-1 Entertainment Backyard 1	OTGD	114	150	200	200	
+Dungeons / instances	3001	Omni-1 Entertainment Backyard 2	OTGD	114	150	200	200	
+Dungeons / instances	3002	Omni-1 Entertainment Backyard 3	OTGD	114	150	200	200	
+Dungeons / instances	3003	Omni-1 Entertainment Backyard 4	OTGD	114	150	200	200	
+Dungeons / instances	3004	Omni-1 Entertainment Backyard 5	OTGD	114	150	200	200	
+Dungeons / instances	3005	Omni-1 Entertainment Backyard 6	OTGD	114	150	200	200	
+Dungeons / instances	3006	Omni-1 Entertainment Backyard 7	OTGD	114	150	200	200	
+Dungeons / instances	3007	Omni-1 Entertainment Backyard 8	OTGD	114	150	200	200	
+Dungeons / instances	3008	Omni-1 Entertainment Backyard 9	OTGD	114	150	200	200	
+Dungeons / instances	3009	Omni-1 Entertainment Backyard 10	OTGD	114	150	200	200	
+Dungeons / instances	3010	Omni-1 Entertainment Backyard 11	OTGD	114	150	200	200	
+Dungeons / instances	3011	Omni-1 Entertainment Backyard 12	OTGD	114	150	200	200	
+Dungeons / instances	3012	Omni-1 Entertainment Backyard 13	OTGD	114	150	200	200	
+Dungeons / instances	3013	Omni-1 Entertainment Backyard 14	OTGD	114	150	200	200	
+Dungeons / instances	3014	Omni-1 Entertainment Backyard 15	OTGD	114	150	200	200	
+Dungeons / instances	3015	Omni-1 Entertainment Backyard 16	OTGD	114	150	200	200	
+Dungeons / instances	3016	Omni-1 Entertainment Backyard 17	OTGD	114	150	200	200	
+Dungeons / instances	3017	Omni-1 Entertainment Backyard 18	OTGD	114	150	200	200	
+Dungeons / instances	3018	Omni-1 Entertainment Backyard 19	OTGD	114	150	200	200	
+Dungeons / instances	3019	Omni-1 Entertainment Backyard 20	OTGD	114	150	200	200	
+Dungeons / instances	3020	Omni-1 Trade Backyard 1	OTGD	114	150	200	200	
+Dungeons / instances	3021	Omni-1 Trade Backyard 2	OTGD	114	150	200	200	
+Dungeons / instances	3022	Omni-1 Trade Backyard 3	OTGD	114	150	200	200	
+Dungeons / instances	3023	Omni-1 Trade Backyard 4	OTGD	114	150	200	200	
+Dungeons / instances	3024	Omni-1 Trade Backyard 5	OTGD	114	150	200	200	
+Dungeons / instances	3025	Omni-1 Trade Backyard 6	OTGD	114	150	200	200	
+Dungeons / instances	3026	Omni-1 Trade Backyard 7	OTGD	114	150	200	200	
+Dungeons / instances	3027	Omni-1 Trade Backyard 8	OTGD	114	150	200	200	
+Dungeons / instances	3028	Omni-1 Trade Backyard 9	OTGD	114	150	200	200	
+Dungeons / instances	3029	Omni-1 Trade Backyard 10	OTGD	114	150	200	200	
+Dungeons / instances	3030	Omni-1 Trade Backyard 11	OTGD	114	150	200	200	
+Dungeons / instances	3031	Omni-1 Trade Backyard 12	OTGD	114	150	200	200	
+Dungeons / instances	3032	Omni-1 Trade Backyard 13	OTGD	114	150	200	200	
+Dungeons / instances	3033	Omni-1 Trade Backyard 14	OTGD	114	150	200	200	
+Dungeons / instances	3034	Omni-1 Trade Backyard 15	OTGD	114	150	200	200	
+Dungeons / instances	3035	Omni-1 Trade Backyard 16	OTGD	114	150	200	200	
+Dungeons / instances	3036	Omni-1 Trade Backyard 17	OTGD	114	150	200	200	
+Dungeons / instances	3037	Omni-1 Trade Backyard 18	OTGD	114	150	200	200	
+Dungeons / instances	3038	Omni-1 Trade Backyard 19	OTGD	114	150	200	200	
+Dungeons / instances	3039	Omni-1 Trade Backyard 20	OTGD	114	150	200	200	
+Dungeons / instances	3040	Rome Blue Backyard 1	OTGD	114	150	200	200	
+Dungeons / instances	3041	Rome Blue Backyard 2	OTGD	114	150	200	200	
+Dungeons / instances	3042	Rome Blue Backyard 3	OTGD	114	150	200	200	
+Dungeons / instances	3043	Rome Blue Backyard 4	OTGD	114	150	200	200	
+Dungeons / instances	3044	Rome Blue Backyard 5	OTGD	114	150	200	200	
+Dungeons / instances	3045	Rome Blue Backyard 6	OTGD	114	150	200	200	
+Dungeons / instances	3046	Rome Blue Backyard 7	OTGD	114	150	200	200	
+Dungeons / instances	3047	Rome Blue Backyard 8	OTGD	114	150	200	200	
+Dungeons / instances	3048	Rome Blue Backyard 9	OTGD	114	150	200	200	
+Dungeons / instances	3049	Rome Blue Backyard 10	OTGD	114	150	200	200	
+Dungeons / instances	3050	Rome Green Backyard 1	OTGD	114	150	200	200	
+Dungeons / instances	3051	Rome Green Backyard 2	OTGD	114	150	200	200	
+Dungeons / instances	3052	Rome Green Backyard 3	OTGD	114	150	200	200	
+Dungeons / instances	3053	Rome Green Backyard 4	OTGD	114	150	200	200	
+Dungeons / instances	3054	Rome Green Backyard 5	OTGD	114	150	200	200	
+Dungeons / instances	3055	Rome Green Backyard 6	OTGD	114	150	200	200	
+Dungeons / instances	3056	Rome Green Backyard 7	OTGD	114	150	200	200	
+Dungeons / instances	3057	Rome Green Backyard 8	OTGD	114	150	200	200	
+Dungeons / instances	3058	Rome Green Backyard 9	OTGD	114	150	200	200	
+Dungeons / instances	3059	Rome Green Backyard 10	OTGD	114	150	200	200	
+Dungeons / instances	3060	Newland Backyard 1	NEGD	106	117	200	200	
+Dungeons / instances	3061	Newland Backyard 2	NEGD	106	117	200	200	
+Dungeons / instances	3062	Newland Backyard 3	NEGD	106	117	200	200	
+Dungeons / instances	3063	Newland Backyard 4	NEGD	106	117	200	200	
+Dungeons / instances	3064	Newland Backyard 5	NEGD	106	117	200	200	
+Dungeons / instances	3065	Newland Backyard 6	NEGD	106	117	200	200	
+Dungeons / instances	3066	Newland Backyard 7	NEGD	106	117	200	200	
+Dungeons / instances	3067	Newland Backyard 8	NEGD	106	117	200	200	
+Dungeons / instances	3068	Newland Backyard 9	NEGD	106	117	200	200	
+Dungeons / instances	3069	Newland Backyard 10	NEGD	106	117	200	200	
+Dungeons / instances	3070	Newland Backyard 11	NEGD	106	117	200	200	
+Dungeons / instances	3071	Newland Backyard 12	NEGD	106	117	200	200	
+Dungeons / instances	3080	Borealis Backyard 1	NEGD	106	117	200	200	
+Dungeons / instances	3081	Borealis Backyard 2	NEGD	106	117	200	200	
+Dungeons / instances	3082	Borealis Backyard 3	NEGD	106	117	200	200	
+Dungeons / instances	3083	Borealis Backyard 4	NEGD	106	117	200	200	
+Dungeons / instances	3084	Borealis Backyard 5	NEGD	106	117	200	200	
+Dungeons / instances	3086	Borealis Backyard 7	NEGD	106	117	200	200	
+Dungeons / instances	3087	Borealis Backyard 8	NEGD	106	117	200	200	
+Dungeons / instances	3088	Borealis Backyard 9	NEGD	106	117	200	200	
+Dungeons / instances	3089	Borealis Backyard 10	NEGD	106	117	200	200	
+Dungeons / instances	6007	BS Signup (dng)	10T1	225	196	150	150	
+Dungeons / instances	6007	BS Signup (dng)	15T2	218	189	200	200	
+Dungeons / instances	6007	BS Signup (dng)	17TO	225	182	214	214	
+Dungeons / instances	6007	BS Signup (dng)	1TTO	248	189	30	30	
+Dungeons / instances	6007	BS Signup (dng)	20TO	231	189	220	220	
+Dungeons / instances	6007	BS Signup (dng)	31TO	241	196	60	60	
+Dungeons / instances	6007	BS Signup (dng)	60T1	241	181	100	100	
+Dungeons / instances	6007	BS Signup (dng)	MGOS	235	189	214	214	
 Dungeons / instances	6011	Arid Rift	AGF4	765	228	275	275	
 Dungeons / instances	6011	Arid Rift	AGFP	509	842	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	362	469	250	260	
@@ -173,15 +277,6 @@ Dungeons / instances	6011	Arid Rift	AJFM	414	405	250	260
 Dungeons / instances	6011	Arid Rift	AJFM	419	452	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	420	462	250	260	
 Dungeons / instances	6011	Arid Rift	AJFM	440	448	250	260	
-Dungeons / instances	6011	Arid Rift	AKFL	231	552	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	236	535	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	244	517	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	250	501	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	255	527	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	263	558	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	267	500	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	270	518	250	250	
-Dungeons / instances	6011	Arid Rift	AKFL	288	538	250	250	
 Dungeons / instances	6011	Arid Rift	ANF2	230	570	275	275	
 Dungeons / instances	6011	Arid Rift	ARLA	769	962	240	240	
 Dungeons / instances	6011	Arid Rift	ARLA	774	931	240	240	
@@ -338,15 +433,35 @@ Dungeons / instances	6012	Neretva Canyons	LHKD	967	532	250	260
 Dungeons / instances	6012	Neretva Canyons	LHKD	982	506	250	260	
 Dungeons / instances	6012	Neretva Canyons	LHKD	996	546	250	260	
 Dungeons / instances	6012	Neretva Canyons	LHKD	1111	644	250	260	
-Dungeons / instances	6012	Neretva Canyons	NRRA	1106	646	300	300	
-Dungeons / instances	6012	Neretva Canyons	NRRE	652	538	300	300	
-Dungeons / instances	6012	Neretva Canyons	NRRL	988	522	300	300	
-Dungeons / instances	6012	Neretva Canyons	NTRL	940	349	300	300	
+Dungeons / instances	6014	Inside the Ruin	AKFL	182	148	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	183	250	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	200	130	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	200	270	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	216	149	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	216	251	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	251	184	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	251	215	250	250	
+Dungeons / instances	6014	Inside the Ruin	AKFL	267	200	250	250	
+Dungeons / instances	6014	Inside the Ruin	KPKW	200	231	250	250	
+Dungeons / instances	6014	Inside the Ruin	KPKW	201	170	250	250	
+Dungeons / instances	6014	Inside the Ruin	KPKW	233	200	250	250	
+Dungeons / instances	6014	Inside the Ruin	OLJA	197	127	250	250	
+Dungeons / instances	6017	Teachers' Chamber	TCKA	100	94	300	300	
 Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	430	640	210	210	
 Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	554	786	220	220	
 Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	561	768	220	220	
 Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	578	778	220	220	
 Dungeons / instances	6020	Xan Hub Tower Room 1	UCGU	701	592	220	220	
+Dungeons / instances	6021	Xan Tower	ABXV	568	583	1	200	
+Dungeons / instances	6021	Xan Tower	UCGU	430	640	210	210	
+Dungeons / instances	6021	Xan Tower	UCGU	554	786	220	220	
+Dungeons / instances	6021	Xan Tower	UCGU	561	768	220	220	
+Dungeons / instances	6021	Xan Tower	UCGU	578	778	220	220	
+Dungeons / instances	6026	Pegrama Medical Facility (dng)	S3CE	178	242	300	300	
+Dungeons / instances	6026	Pegrama Medical Facility (dng)	SAC1	164	226	300	300	
+Dungeons / instances	6026	Pegrama Medical Facility (dng)	SAC4	178	226	300	300	
+Dungeons / instances	6026	Pegrama Medical Facility (dng)	SMC2	164	242	300	300	
+Dungeons / instances	6026	Pegrama Medical Facility (dng)	TECN	140	203	300	300	
 Dungeons / instances	6035	Dark Ruins Team	SPGD	295	355	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	250	491	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	266	524	200	200	
@@ -366,18 +481,782 @@ Dungeons / instances	6035	Dark Ruins Team	SWMA	426	544	200	200
 Dungeons / instances	6035	Dark Ruins Team	SWMA	449	480	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	468	452	200	200	
 Dungeons / instances	6035	Dark Ruins Team	SWMA	473	458	200	200	
-Dungeons / instances	6041	Inside the Ruin	AKFL	182	148	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	183	250	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	200	130	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	200	270	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	216	149	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	216	251	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	251	184	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	251	215	250	250	
-Dungeons / instances	6041	Inside the Ruin	AKFL	267	200	250	250	
+Dungeons / instances	6052	Serenity Island Infested by Zix	RXER	1010	1306	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	584	1399	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	586	1374	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	586	1412	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	587	1360	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	588	1429	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	588	1476	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	589	1348	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	589	1438	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	591	1335	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	591	1445	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	593	1408	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	593	1459	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	596	1388	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	596	1470	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	597	1427	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	597	1431	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	598	1412	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	599	1340	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	600	1478	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	601	1460	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	602	1348	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	602	1359	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	602	1367	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	603	1400	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	604	1469	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	604	1522	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	605	1329	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	605	1376	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	609	1413	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	611	1391	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	612	1387	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	613	1328	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	614	1339	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	614	1350	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	616	1357	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	617	1526	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	618	1328	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	619	1317	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	619	1402	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	621	1553	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	626	1322	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	629	1583	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	630	1341	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	637	1327	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	639	1557	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	639	1572	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	642	1542	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	657	1347	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	658	1303	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	665	1331	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	667	1349	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	670	1277	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	670	1321	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	674	1310	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	680	1337	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	681	1326	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	684	1310	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	693	1320	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	693	1345	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	694	1285	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	698	1687	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	698	1701	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	699	1673	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	711	1680	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	712	1701	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	718	1689	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	723	1702	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	725	1669	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	727	1686	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	730	1719	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	731	1697	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	733	1680	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	740	1700	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	750	1716	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	753	1676	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	755	1686	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	758	1716	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	760	1704	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	769	1698	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	776	1694	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	780	1709	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	780	1718	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	798	1703	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	842	1546	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	848	1558	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	861	1553	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	864	1565	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	873	1563	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	878	1556	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	880	1503	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	881	1565	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	881	1571	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	883	1482	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	886	1393	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	887	1367	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	887	1579	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	889	1450	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	890	1562	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	893	1484	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	894	1572	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	896	1500	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	899	1307	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	902	1576	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	903	1360	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	904	1356	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	904	1574	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	907	1433	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	908	1667	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	912	1331	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	917	1676	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	918	1504	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	921	1668	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	921	1671	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	922	1676	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	924	1319	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	924	1495	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	926	1296	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	930	1425	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	931	1358	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	946	1418	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	951	1157	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	953	1397	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	954	1281	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	956	1490	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	958	1505	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	959	1387	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	969	1450	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	970	1491	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	971	1476	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	972	1249	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	981	1204	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	983	1416	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	984	1428	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	984	1451	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	986	1514	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	987	1392	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	989	1421	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	994	1161	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	994	1535	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	996	1413	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1019	1204	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1020	1431	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1022	1453	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1037	1181	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1039	1147	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1039	1209	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1043	1229	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1050	1189	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1051	1447	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1054	1463	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1063	1503	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1068	1122	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1070	1235	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1075	1192	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1076	1118	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1080	1102	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1087	1113	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1090	1076	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1099	1131	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1100	1107	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1102	1099	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1104	1118	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1105	1090	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1108	1173	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1108	1319	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1112	1131	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1113	1100	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1116	1095	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1117	1127	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1122	1116	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1123	1330	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1125	1085	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1128	1112	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1132	1504	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1134	1075	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1135	1492	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1136	1308	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1137	1518	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1138	1083	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1145	1153	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1145	1178	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1145	1535	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1146	1509	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1146	1525	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1150	1497	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1151	1496	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1154	1157	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1154	1335	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1155	1281	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1155	1514	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1156	1486	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1158	1113	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1159	1138	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1160	1509	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1167	1115	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1170	1263	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1171	1152	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1175	1323	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1181	1270	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1185	1257	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1187	1106	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1187	1301	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1192	1286	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1201	1097	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1205	1290	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1206	1317	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1211	1309	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1221	1321	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1224	1307	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1234	1117	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1390	1636	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1393	1603	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1394	1645	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1402	1611	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1404	1359	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1407	1585	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1409	1521	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1410	1627	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1412	1514	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1414	1649	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1415	1331	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1416	1637	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1418	1531	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1419	1620	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1420	1559	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1425	1595	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1426	1490	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1427	1366	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1427	1379	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1428	1567	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1431	1372	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1433	1366	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1436	1547	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1437	1343	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1438	1489	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1438	1644	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1440	1596	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1441	1510	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1444	1613	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1448	1491	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1448	1531	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1450	1532	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1456	1351	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1456	1386	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1458	1563	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1458	1594	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1460	1493	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1463	1550	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1469	1535	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1470	1508	100	100	
+Dungeons / instances	6052	Serenity Island Infested by Zix	VEZI	1482	1368	100	100	
+Dungeons / instances	6061	Engineers' Dugout	GHCM	205	202	300	300	
+Dungeons / instances	6071	Space Nightclub	BOBJ	90	95	300	300	
+Dungeons / instances	6071	Space Nightclub	OBOO	90	105	300	300	
+Dungeons / instances	6071	Space Nightclub	RJIS	99	137	300	300	
+Dungeons / instances	6071	Space Nightclub	RJIS	101	137	300	300	
+Dungeons / instances	6071	Space Nightclub	RJIS	113	66	300	300	
+Dungeons / instances	6071	Space Nightclub	RJIS	115	67	300	300	
+Dungeons / instances	6071	Space Nightclub	RJIS	136	105	300	300	
+Dungeons / instances	6071	Space Nightclub	RJIS	137	103	300	300	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	157	106	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	187	88	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	188	57	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	188	127	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	217	67	100	101	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	217	128	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	226	98	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	226	158	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	238	97	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	248	85	100	110	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	284	91	100	115	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KCEI	285	103	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KZSG	210	104	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KZSG	217	88	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KZSG	224	105	100	125	
+Dungeons / instances	6112	Alien Scoutship 2 (dng)	KZSL	272	104	100	125	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	157	106	155	168	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	187	88	153	157	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	188	57	151	153	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	188	127	160	170	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	210	158	165	170	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	217	67	150	152	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	217	128	160	170	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	226	98	151	171	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	238	97	154	165	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	248	85	153	157	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	284	91	100	115	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KCEI	285	103	152	172	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KZSG	210	104	151	175	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KZSG	217	88	151	175	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KZSG	224	105	151	171	
+Dungeons / instances	6113	Alien Scoutship 3 (dng)	KZSL	272	104	158	168	
+Dungeons / instances	6121	Alien Ship 2 (dng)	RDVT	295	53	200	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	127	105	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	128	275	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	144	275	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	148	245	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	152	115	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	153	159	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	153	169	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	157	108	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	157	205	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	162	120	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	163	166	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	164	157	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	165	114	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	179	229	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	179	236	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	180	195	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	187	116	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	195	224	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	196	242	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	213	246	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	215	236	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	231	168	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	233	155	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	236	153	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	238	246	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	239	155	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	244	161	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	247	205	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	247	235	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	247	264	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	266	94	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	267	145	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	268	125	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	272	199	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	274	190	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	276	236	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	279	203	175	200	
+Dungeons / instances	6123	Alien ship 3 crashed (dng)	1KSD	282	188	175	200	
+Dungeons / instances	6125	Alien ship trap (dng)	GNSP	152	132	1	200	
+Dungeons / instances	6129	Alien Salvage (dng)	KYAR	161	105	1	200	
+Dungeons / instances	6131	ICC Holodeck Alien Training	LE50	177	118	220	220	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	153	214	87	88	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	157	219	86	88	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	159	205	87	87	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	186	196	86	88	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	188	177	86	86	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	196	200	86	88	
+Dungeons / instances	6211	Cyborg Citadel (dng)	COTC	197	220	86	87	
+Dungeons / instances	6300	SBC-Xpm Site Alpha-Romeo 21	DTND	345	541	30	30	
+Dungeons / instances	6301	SBC-Xpm Site Alpha-Romeo 22	DTND	317	536	60	60	
+Dungeons / instances	6302	SBC-Xpm Site Alpha Romeo 23	DTND	319	578	100	100	
+Dungeons / instances	6303	SBC-Xpm Site Alpha Romeo 24	DTND	345	581	150	150	
+Dungeons / instances	6304	SBC-Xpm Site Alpha Romeo 25	DTND	368	556	200	200	
+Dungeons / instances	6305	SBC-Xpm Site Alpha Romeo 26	DTND	342	534	250	250	
+Dungeons / instances	6306	SBC-Xpm Site Alpha Romeo 27	DTND	368	559	300	300	
+Dungeons / instances	6550	Uturn Canyon	SHFU	561	1150	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	572	1120	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	574	1239	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	581	1086	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	584	1149	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	589	1111	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	590	1097	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	593	1199	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	595	1157	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	597	1120	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	606	1109	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	607	1180	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	612	1127	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	614	1113	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	615	1091	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	621	1148	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	621	1199	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	624	1072	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	637	1136	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	654	1188	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	666	1123	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	666	1212	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	674	1188	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	675	1236	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	680	1161	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	682	1205	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	699	1164	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	703	1196	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	704	1231	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	716	1211	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	723	1242	71	75	
+Dungeons / instances	6550	Uturn Canyon	SHFU	724	1182	71	75	
+Dungeons / instances	6550	Uturn Canyon	SL20	373	761	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	373	774	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	424	745	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	446	744	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	487	996	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	488	761	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	495	774	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	500	741	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	517	989	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	626	704	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	633	682	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	652	677	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	656	708	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	657	731	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	697	717	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	699	706	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	701	725	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	720	740	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	743	770	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	768	789	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	771	1199	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	787	1207	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	856	1185	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	872	1168	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	885	1147	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	894	754	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	905	747	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	908	1110	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	914	1009	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	916	726	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	916	1084	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	919	1113	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	920	1099	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	968	1006	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	969	808	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	973	1013	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	992	782	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	997	762	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	1009	720	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	1023	992	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	1047	930	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	1065	924	90	91	
+Dungeons / instances	6550	Uturn Canyon	SL20	1093	898	90	91	
+Dungeons / instances	6551	Uturn Forest	SHFU	581	1086	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	590	1097	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	595	1157	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	606	1109	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	607	1180	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	610	1209	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	612	1127	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	624	1072	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	654	1188	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	666	1123	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	666	1212	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	674	1188	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	682	1205	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	699	1164	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	704	1231	71	75	
+Dungeons / instances	6551	Uturn Forest	SHFU	716	1211	71	75	
+Dungeons / instances	6551	Uturn Forest	SHOU	505	864	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	509	855	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	529	837	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	556	902	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	587	886	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	591	934	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	610	1060	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	614	1151	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	615	917	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	616	1073	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	618	1068	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	623	869	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	624	917	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	632	888	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	643	978	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	646	990	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	647	825	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	667	1000	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	669	851	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	673	939	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	684	956	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	696	875	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	703	929	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	711	845	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	716	1014	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	727	1080	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	738	1032	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	753	952	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	764	995	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	767	858	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	808	1094	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	865	1119	81	85	
+Dungeons / instances	6551	Uturn Forest	SHOU	882	1125	81	85	
+Dungeons / instances	6551	Uturn Forest	SL20	373	761	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	373	774	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	424	745	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	446	744	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	487	996	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	488	761	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	495	774	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	500	741	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	626	704	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	633	682	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	652	677	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	656	708	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	657	731	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	720	740	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	743	770	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	768	789	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	771	1199	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	787	1207	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	856	1185	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	872	1168	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	885	1147	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	894	754	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	905	747	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	908	1110	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	914	1009	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	916	726	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	916	1084	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	919	1113	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	920	1099	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	968	1006	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	969	808	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	973	1013	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	992	782	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	997	762	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	1009	720	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	1023	992	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	1047	930	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	1065	924	90	91	
+Dungeons / instances	6551	Uturn Forest	SL20	1093	898	90	91	
+Dungeons / instances	6553	Arete Landing	3846	3405	835	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3421	812	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3429	800	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3436	887	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3438	835	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3439	847	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3440	861	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3441	861	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3460	802	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3464	859	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3465	850	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3471	832	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3471	858	1	30	
+Dungeons / instances	6553	Arete Landing	3846	3472	852	1	30	
+Dungeons / instances	6553	Arete Landing	ALPG	3488	456	15	15	
+Dungeons / instances	6553	Arete Landing	BSTP	3614	684	25	25	
+Dungeons / instances	6553	Arete Landing	CARP	3372	884	100	100	
+Dungeons / instances	6553	Arete Landing	CMDI	4033	668	7	7	
+Dungeons / instances	6553	Arete Landing	CMDI	4033	677	7	7	
+Dungeons / instances	6553	Arete Landing	CMDI	4040	697	7	7	
+Dungeons / instances	6553	Arete Landing	CMDI	4054	651	7	7	
+Dungeons / instances	6553	Arete Landing	CMDI	4058	678	7	7	
+Dungeons / instances	6553	Arete Landing	CMDI	4104	658	7	7	
+Dungeons / instances	6553	Arete Landing	CMDI	4105	714	7	7	
+Dungeons / instances	6553	Arete Landing	CMVE	3707	454	15	15	
+Dungeons / instances	6553	Arete Landing	CPPS	3382	890	20	20	
+Dungeons / instances	6553	Arete Landing	CPPS	3386	842	20	20	
+Dungeons / instances	6553	Arete Landing	CSPE	3382	842	20	20	
+Dungeons / instances	6553	Arete Landing	CSPE	3385	890	20	20	
+Dungeons / instances	6553	Arete Landing	CSPT	3378	842	20	20	
+Dungeons / instances	6553	Arete Landing	CSPT	3378	890	20	20	
+Dungeons / instances	6553	Arete Landing	FDCS	3372	934	35	35	
+Dungeons / instances	6553	Arete Landing	FMII	3506	943	4	4	
+Dungeons / instances	6553	Arete Landing	FPBY	3440	850	10	10	
+Dungeons / instances	6553	Arete Landing	FRAG	3533	734	10	10	
+Dungeons / instances	6553	Arete Landing	GADP	3717	644	15	15	
+Dungeons / instances	6553	Arete Landing	GAFR	3584	844	3	3	
+Dungeons / instances	6553	Arete Landing	GAFR	3625	877	3	3	
+Dungeons / instances	6553	Arete Landing	GAFR	3637	833	5	5	
+Dungeons / instances	6553	Arete Landing	HX1V	3815	216	10	13	
+Dungeons / instances	6553	Arete Landing	HX1V	3835	289	10	13	
+Dungeons / instances	6553	Arete Landing	HX1V	3836	245	10	13	
+Dungeons / instances	6553	Arete Landing	HX1V	3853	222	10	13	
+Dungeons / instances	6553	Arete Landing	HX1V	3861	249	10	13	
+Dungeons / instances	6553	Arete Landing	HX1V	3886	274	10	13	
+Dungeons / instances	6553	Arete Landing	HX1V	3894	231	10	13	
+Dungeons / instances	6553	Arete Landing	IEGA	3424	888	7	7	
+Dungeons / instances	6553	Arete Landing	IEPA	3408	813	1	30	
+Dungeons / instances	6553	Arete Landing	IESY	3586	845	3	5	
+Dungeons / instances	6553	Arete Landing	IESY	3622	875	3	5	
+Dungeons / instances	6553	Arete Landing	IPPA	3472	885	1	30	
+Dungeons / instances	6553	Arete Landing	IPPC	3379	814	40	40	
+Dungeons / instances	6553	Arete Landing	IPPC	3422	781	40	40	
+Dungeons / instances	6553	Arete Landing	IPPC	3443	902	40	40	
+Dungeons / instances	6553	Arete Landing	IPPC	3467	782	40	40	
+Dungeons / instances	6553	Arete Landing	JNME	3493	866	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3499	918	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3507	931	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3508	892	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3511	864	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3512	924	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3520	940	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3527	952	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3539	942	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3543	890	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3544	889	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3550	906	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3556	916	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3559	926	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3567	919	2	2	
+Dungeons / instances	6553	Arete Landing	JNME	3586	922	2	2	
+Dungeons / instances	6553	Arete Landing	MYCE	3423	846	1	30	
+Dungeons / instances	6553	Arete Landing	ODDD	3370	884	20	20	
+Dungeons / instances	6553	Arete Landing	PO51	3515	904	4	4	
+Dungeons / instances	6553	Arete Landing	PRC2	3545	865	2	2	
+Dungeons / instances	6553	Arete Landing	REGD	3769	565	10	10	
+Dungeons / instances	6553	Arete Landing	REPT	3335	611	10	10	
+Dungeons / instances	6553	Arete Landing	SOCW	4067	667	13	13	
+Dungeons / instances	6553	Arete Landing	STCW	4061	701	13	13	
+Dungeons / instances	6553	Arete Landing	VUFL	3422	866	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3424	856	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3425	818	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3437	803	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3450	812	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3452	865	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3454	874	5	6	
+Dungeons / instances	6553	Arete Landing	VUFL	3501	908	1	2	
+Dungeons / instances	6553	Arete Landing	VUFL	3529	933	1	2	
+Dungeons / instances	6553	Arete Landing	VUFL	3532	908	1	2	
+Dungeons / instances	6553	Arete Landing	VUFL	3552	936	1	2	
+Dungeons / instances	6553	Arete Landing	VUFL	3553	887	1	2	
+Dungeons / instances	6553	Arete Landing	VUFL	3566	862	1	2	
+Dungeons / instances	6553	Arete Landing	VUFL	3568	913	1	2	
+Dungeons / instances	6553	Arete Landing	WSSC	3380	663	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3385	640	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3387	744	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3392	680	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3418	718	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3423	691	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3432	665	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3457	747	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3458	568	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3467	699	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3493	544	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3494	693	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3507	577	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3515	692	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3525	469	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3525	528	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3527	505	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3534	674	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3556	485	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3563	654	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3569	697	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3573	500	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3578	371	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3596	705	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3608	535	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3612	724	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3736	383	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3806	768	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3816	368	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3828	726	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3866	585	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3869	475	5	6	
+Dungeons / instances	6553	Arete Landing	WSSC	3970	668	5	6	
+Dungeons / instances	6553	Arete Landing	WTSO	3536	339	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3553	403	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3559	585	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3566	532	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3579	329	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3582	397	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3590	454	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3616	282	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3617	430	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3621	399	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3622	351	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3650	398	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3662	331	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3676	456	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3697	383	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3697	518	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3716	258	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3731	485	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3733	520	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3738	341	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3765	555	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3767	415	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3783	304	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3835	398	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3839	749	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3854	688	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3857	426	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3880	638	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3885	703	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3911	739	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3913	556	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3931	673	8	13	
+Dungeons / instances	6553	Arete Landing	WTSO	3943	619	8	13	
+Dungeons / instances	6553	Arete Landing	XUDP	3466	629	13	13	
+Dungeons / instances	6553	Arete Landing	YBSH	3426	748	7	7	
+Dungeons / instances	6553	Arete Landing	YODE	3650	715	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3661	688	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3678	714	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3681	665	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3686	698	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3695	576	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3697	612	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3697	674	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3700	742	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3706	712	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3710	662	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3718	577	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3726	728	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3730	684	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3737	635	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3753	692	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3783	581	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3786	666	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3797	615	10	13	
+Dungeons / instances	6553	Arete Landing	YODE	3820	648	10	13	
+Dungeons / instances	7001	Palmiero's Office (dng)	ARVI	228	197	220	220	
+Dungeons / instances	7001	Palmiero's Office (dng)	ARVN	229	202	220	220	
+Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	JUAG	141	87	150	150	
+Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	MLCR	88	78	70	70	
+Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	NREO	100	77	150	150	
+Dungeons / instances	7012	Freelancers Inc. HQ - Old Athen	SNAG	105	57	220	220	
+Dungeons / instances	7018	Tax office lobby [dng]	TFOC	223	90	300	300	
+Dungeons / instances	7019	Tax Office Clan	TXOF	193	178	300	300	
+Dungeons / instances	7020	Tax Office Omni	TXOI	205	108	300	300	
+Dungeons / instances	7092	Unicorn Dungeon	DETT	259	243	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	DETU	234	247	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	DFTE	237	243	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	DFTR	256	243	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	DFTU	262	243	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	DNTE	262	247	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	DNTU	240	243	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UCSC	264	239	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UIAU	255	259	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UIMR	241	259	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UINA	256	252	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UNTU	234	243	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UOSN	241	253	250	250	
+Dungeons / instances	7092	Unicorn Dungeon	UTSN	248	259	250	250	
+Dungeons / instances	7101	Shuttle to ICC (dng)	TPIB	63	59	5	5	
+Dungeons / instances	8009	Crashed Alien Ship	YZWI	49	49	15	15	
+Dungeons / instances	8020	The Pyramid of Home	AFOO	98	276	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	210	112	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	228	69	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	276	73	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	297	142	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	299	213	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	305	181	300	300	
+Dungeons / instances	8020	The Pyramid of Home	ANVF	367	83	300	300	
+Dungeons / instances	8020	The Pyramid of Home	AOOR	32	276	300	300	
+Dungeons / instances	8020	The Pyramid of Home	AWWR	98	70	300	300	
+Dungeons / instances	8020	The Pyramid of Home	AWWR	207	267	300	300	
+Dungeons / instances	8020	The Pyramid of Home	AWWR	225	266	300	300	
+Dungeons / instances	8020	The Pyramid of Home	AWWR	279	92	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	61	70	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	216	246	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	222	89	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	223	225	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	287	82	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	297	228	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	298	201	300	300	
+Dungeons / instances	8020	The Pyramid of Home	BFBU	317	92	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	49	97	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	228	115	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	283	140	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	297	82	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	300	51	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CTSN	307	217	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUEL	209	225	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUEL	287	201	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUEL	336	51	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	96	86	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	125	64	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	192	243	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	211	83	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	240	243	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	283	117	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	291	135	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	304	60	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	306	227	300	300	
+Dungeons / instances	8020	The Pyramid of Home	CUSC	346	124	300	300	
+Dungeons / instances	8020	The Pyramid of Home	SAHO	63	47	300	300	
+Dungeons / instances	8020	The Pyramid of Home	SAHO	309	190	300	300	
+Dungeons / instances	8020	The Pyramid of Home	SAHO	313	213	300	300	
+Dungeons / instances	8020	The Pyramid of Home	SAHO	315	225	300	300	
+Dungeons / instances	8020	The Pyramid of Home	TAGN	216	332	300	300	
+Dungeons / instances	8020	The Pyramid of Home	THCY	273	352	300	300	
+Dungeons / instances	8046	Foundry of Nightmares	TENM	101	163	300	300	
+Dungeons / instances	8050	Foundry of Nightmares	TENM	101	163	300	300	
 Dungeons / instances	9042	Xan Reliquary	KFQM	136	256	220	220	
 Dungeons / instances	9042	Xan Reliquary	LDNI	311	192	220	220	
 Dungeons / instances	9042	Xan Reliquary	OEWG	186	164	200	200	
+Dungeons / instances	9050	Desert Fortress	DSAP	133	180	200	200	
+Dungeons / instances	9050	Desert Fortress	THDS	140	179	220	220	
+Dungeons / instances	9050	Desert Fortress	THDS	140	180	220	220	
+Dungeons / instances	9050	Desert Fortress	THDS	148	180	220	220	
+Dungeons / instances	9050	Desert Fortress	THDS	148	180	220	220	
+Dungeons / instances	9050	Desert Fortress	THDS	164	181	220	220	
+Dungeons / instances	9050	Desert Fortress	THDS	180	181	220	220	
 Dungeons / instances	9061	Temple of Three Winds	SLVT	91	21	7	7	
 Dungeons / instances	9061	Temple of Three Winds	SLVT	101	180	10	10	
 Dungeons / instances	9061	Temple of Three Winds	SLVT	146	122	6	6	
@@ -434,7 +1313,6 @@ Dungeons / instances	9070	Condemned Subway	NTAQ	134	294	250	280
 Dungeons / instances	9070	Condemned Subway	NTAQ	196	319	250	280	
 Dungeons / instances	9070	Condemned Subway	NTAQ	236	301	250	280	
 Dungeons / instances	9070	Condemned Subway	NTAQ	254	61	250	280	
-Dungeons / instances	9070	Condemned Subway	ODCR	94	327	275	275	
 Dungeons / instances	9070	Condemned Subway	OGOQ	218	127	300	300	
 Dungeons / instances	9070	Condemned Subway	PFFC	47	79	6	6	
 Dungeons / instances	9070	Condemned Subway	PFFC	73	151	2	2	
@@ -446,30 +1324,6 @@ Dungeons / instances	9070	Condemned Subway	QYLE	155	128	300	300
 Dungeons / instances	9070	Condemned Subway	QYLE	166	98	300	300	
 Dungeons / instances	9070	Condemned Subway	QYLE	166	116	300	300	
 Dungeons / instances	9070	Condemned Subway	QYLE	182	109	300	300	
-Dungeons / instances	9070	Condemned Subway	SMRN	21	90	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	120	231	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	208	313	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	209	317	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	209	339	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	210	263	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	210	337	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	221	260	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	264	246	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	267	260	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	268	229	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	276	208	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	277	248	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	285	161	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	286	267	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	287	246	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	288	182	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	291	147	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	292	143	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	292	256	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	293	226	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	298	248	240	270	
-Dungeons / instances	9070	Condemned Subway	SMRN	340	262	240	270	
-Dungeons / instances	9070	Condemned Subway	TIPN	130	217	285	285	
 Dungeons / instances	9070	Condemned Subway	VLAN	259	123	300	300	
 Dungeons / instances	9070	Condemned Subway	WFLL	73	219	240	270	
 Dungeons / instances	9070	Condemned Subway	WFLL	80	211	240	270	

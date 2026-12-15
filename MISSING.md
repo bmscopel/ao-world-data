@@ -5,10 +5,10 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Region | Unnamed points | All points | Unnamed % |
 |---|---|---|---|
-| Rubi-Ka | 583 | 6588 | 8.8% |
-| Shadowlands | 2086 | 15329 | 13.6% |
-| Dungeons / instances | 490 | 2181 | 22.5% |
-| **All** | **3159** | **24098** | **13.1%** |
+| Rubi-Ka | 583 | 7000 | 8.3% |
+| Shadowlands | 2086 | 18000 | 11.6% |
+| Dungeons / instances | 1344 | 3798 | 35.4% |
+| **All** | **4013** | **28798** | **13.9%** |
 
 ## Rubi-Ka
 
@@ -119,15 +119,151 @@ Every point is listed with coordinates in `data/missing-spawns.tsv`.
 
 | Playfield | Unnamed points | Biggest spawn codes (points) |
 |---|---|---|
-| The Smugglers Den (1862) | 145 | MN15 (19), MN18 (13), MN08 (13), MN19 (12) |
-| Neretva Canyons (6012) | 142 | DSBP (61), LHKD (35), DIBP (24), DRBP (18) |
-| Condemned Subway (9070) | 106 | SMRN (23), KGLT (15), YIDR (14), CUIS (9) |
-| Arid Rift (6011) | 39 | AJFM (10), AKFL (9), HNQO (9), ARLA (6) |
+| Serenity Island Infested by Zix (6052) | 252 | VEZI (251), RXER (1) |
+| Arete Landing (6553) | 181 | WTSO (33), WSSC (33), YODE (20), JNME (16) |
+| Neretva Canyons (6012) | 138 | DSBP (61), LHKD (35), DIBP (24), DRBP (18) |
+| The Smugglers Den (1862) | 123 | MN15 (19), MN18 (13), MN08 (13), MN19 (12) |
+| Uturn Forest (6551) | 88 | SL20 (39), SHOU (33), SHFU (16) |
+| Condemned Subway (9070) | 81 | KGLT (15), YIDR (14), CUIS (9), NRBN (7) |
+| Uturn Canyon (6550) | 75 | SL20 (43), SHFU (32) |
+| The Pyramid of Home (8020) | 46 | CUSC (10), BFBU (8), ANVF (7), CTSN (6) |
+| Alien ship 3 crashed (dng) (6123) | 38 | 1KSD (38) |
+| Arid Rift (6011) | 30 | AJFM (10), HNQO (9), ARLA (6), AGFP (1) |
 | Dark Ruins Team (6035) | 19 | SWMA (18), SPGD (1) |
+| Alien Scoutship 2 (dng) (6112) | 16 | KCEI (12), KZSG (3), KZSL (1) |
+| Alien Scoutship 3 (dng) (6113) | 16 | KCEI (12), KZSG (3), KZSL (1) |
+| Unicorn Dungeon (7092) | 14 | UOSN (1), UINA (1), UTSN (1), UIMR (1) |
+| Inside the Ruin (6014) | 13 | AKFL (9), KPKW (3), OLJA (1) |
+| Baboons Nightclub (1836) | 11 | DCO6 (2), DC02 (2), DCO5 (1), DC01 (1) |
 | Dng: High Level ToTW (1943) | 9 | RBSO (8), TCRN (1) |
-| Inside the Ruin (6041) | 9 | AKFL (9) |
 | Bio MARE (1941) | 8 | LAZR (3), CDBD (2), SDSD (2), CUHB (1) |
+| BS Signup (dng) (6007) | 8 | 17TO (1), 15T2 (1), 10T1 (1), 20TO (1) |
+| Space Nightclub (6071) | 8 | RJIS (6), BOBJ (1), OBOO (1) |
+| Cyborg Citadel (dng) (6211) | 7 | COTC (7) |
+| Desert Fortress (9050) | 7 | THDS (6), DSAP (1) |
+| Rompa Bar (1840) | 6 | DC02 (2), QBQD (1), OPMU (1), DC01 (1) |
 | Xan Hub Tower Room 1 (6020) | 5 | UCGU (5) |
+| Xan Tower (6021) | 5 | UCGU (4), ABXV (1) |
+| Pegrama Medical Facility (dng) (6026) | 5 | SAC4 (1), S3CE (1), SAC1 (1), SMC2 (1) |
 | Temple of Three Winds (9061) | 5 | SLVT (5) |
+| Freelancers Inc. HQ - Old Athen (7012) | 4 | JUAG (1), SNAG (1), MLCR (1), NREO (1) |
 | Xan Reliquary (9042) | 3 | KFQM (1), LDNI (1), OEWG (1) |
+| Mir shop clan (1136) | 2 | OMSM (1), CMSL (1) |
+| mir shop omni (1137) | 2 | OMSM (1), CMSL (1) |
+| Enjoy it While it Lasts (1892) | 2 | N032 (1), OPBW (1) |
+| Reet Retreat (dng) (1913) | 2 | SLQU (1), BWCM (1) |
+| Palmiero's Office (dng) (7001) | 2 | ARVI (1), ARVN (1) |
+| Neutral Supermarket Basic (1186) | 1 | BWCM (1) |
+| Neutral Supermarket Advanced (1187) | 1 | BWCM (1) |
+| Dancing Atrox Bar (1826) | 1 | DC00 (1) |
+| McRiid's Office (1846) | 1 | N024 (1) |
+| Versailles Tower (1886) | 1 | MIAT (1) |
+| The Cup (1893) | 1 | VIUE (1) |
+| clan_sup_weapons_shop (2020) | 1 | CSQW (1) |
+| clan_sup_armor_shop (2021) | 1 | CSQA (1) |
+| clan_sup_pharmacist_shop (2022) | 1 | CSQP (1) |
+| clan_sup_implants_shop (2023) | 1 | CUAE (1) |
+| omni_sup_implants_shop (2053) | 1 | OIHG (1) |
+| 4holes Fashion (2096) | 1 | OMSM (1) |
+| Omni-1 Entertainment Backyard 1 (3000) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 2 (3001) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 3 (3002) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 4 (3003) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 5 (3004) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 6 (3005) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 7 (3006) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 8 (3007) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 9 (3008) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 10 (3009) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 11 (3010) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 12 (3011) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 13 (3012) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 14 (3013) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 15 (3014) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 16 (3015) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 17 (3016) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 18 (3017) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 19 (3018) | 1 | OTGD (1) |
+| Omni-1 Entertainment Backyard 20 (3019) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 1 (3020) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 2 (3021) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 3 (3022) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 4 (3023) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 5 (3024) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 6 (3025) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 7 (3026) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 8 (3027) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 9 (3028) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 10 (3029) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 11 (3030) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 12 (3031) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 13 (3032) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 14 (3033) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 15 (3034) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 16 (3035) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 17 (3036) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 18 (3037) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 19 (3038) | 1 | OTGD (1) |
+| Omni-1 Trade Backyard 20 (3039) | 1 | OTGD (1) |
+| Rome Blue Backyard 1 (3040) | 1 | OTGD (1) |
+| Rome Blue Backyard 2 (3041) | 1 | OTGD (1) |
+| Rome Blue Backyard 3 (3042) | 1 | OTGD (1) |
+| Rome Blue Backyard 4 (3043) | 1 | OTGD (1) |
+| Rome Blue Backyard 5 (3044) | 1 | OTGD (1) |
+| Rome Blue Backyard 6 (3045) | 1 | OTGD (1) |
+| Rome Blue Backyard 7 (3046) | 1 | OTGD (1) |
+| Rome Blue Backyard 8 (3047) | 1 | OTGD (1) |
+| Rome Blue Backyard 9 (3048) | 1 | OTGD (1) |
+| Rome Blue Backyard 10 (3049) | 1 | OTGD (1) |
+| Rome Green Backyard 1 (3050) | 1 | OTGD (1) |
+| Rome Green Backyard 2 (3051) | 1 | OTGD (1) |
+| Rome Green Backyard 3 (3052) | 1 | OTGD (1) |
+| Rome Green Backyard 4 (3053) | 1 | OTGD (1) |
+| Rome Green Backyard 5 (3054) | 1 | OTGD (1) |
+| Rome Green Backyard 6 (3055) | 1 | OTGD (1) |
+| Rome Green Backyard 7 (3056) | 1 | OTGD (1) |
+| Rome Green Backyard 8 (3057) | 1 | OTGD (1) |
+| Rome Green Backyard 9 (3058) | 1 | OTGD (1) |
+| Rome Green Backyard 10 (3059) | 1 | OTGD (1) |
+| Newland Backyard 1 (3060) | 1 | NEGD (1) |
+| Newland Backyard 2 (3061) | 1 | NEGD (1) |
+| Newland Backyard 3 (3062) | 1 | NEGD (1) |
+| Newland Backyard 4 (3063) | 1 | NEGD (1) |
+| Newland Backyard 5 (3064) | 1 | NEGD (1) |
+| Newland Backyard 6 (3065) | 1 | NEGD (1) |
+| Newland Backyard 7 (3066) | 1 | NEGD (1) |
+| Newland Backyard 8 (3067) | 1 | NEGD (1) |
+| Newland Backyard 9 (3068) | 1 | NEGD (1) |
+| Newland Backyard 10 (3069) | 1 | NEGD (1) |
+| Newland Backyard 11 (3070) | 1 | NEGD (1) |
+| Newland Backyard 12 (3071) | 1 | NEGD (1) |
+| Borealis Backyard 1 (3080) | 1 | NEGD (1) |
+| Borealis Backyard 2 (3081) | 1 | NEGD (1) |
+| Borealis Backyard 3 (3082) | 1 | NEGD (1) |
+| Borealis Backyard 4 (3083) | 1 | NEGD (1) |
+| Borealis Backyard 5 (3084) | 1 | NEGD (1) |
+| Borealis Backyard 7 (3086) | 1 | NEGD (1) |
+| Borealis Backyard 8 (3087) | 1 | NEGD (1) |
+| Borealis Backyard 9 (3088) | 1 | NEGD (1) |
+| Borealis Backyard 10 (3089) | 1 | NEGD (1) |
+| Teachers' Chamber (6017) | 1 | TCKA (1) |
+| Engineers' Dugout (6061) | 1 | GHCM (1) |
+| Alien Ship 2 (dng) (6121) | 1 | RDVT (1) |
+| Alien ship trap (dng) (6125) | 1 | GNSP (1) |
+| Alien Salvage (dng) (6129) | 1 | KYAR (1) |
+| ICC Holodeck Alien Training (6131) | 1 | LE50 (1) |
+| SBC-Xpm Site Alpha-Romeo 21 (6300) | 1 | DTND (1) |
+| SBC-Xpm Site Alpha-Romeo 22 (6301) | 1 | DTND (1) |
+| SBC-Xpm Site Alpha Romeo 23 (6302) | 1 | DTND (1) |
+| SBC-Xpm Site Alpha Romeo 24 (6303) | 1 | DTND (1) |
+| SBC-Xpm Site Alpha Romeo 25 (6304) | 1 | DTND (1) |
+| SBC-Xpm Site Alpha Romeo 26 (6305) | 1 | DTND (1) |
+| SBC-Xpm Site Alpha Romeo 27 (6306) | 1 | DTND (1) |
+| Tax office lobby [dng] (7018) | 1 | TFOC (1) |
+| Tax Office Clan (7019) | 1 | TXOF (1) |
+| Tax Office Omni (7020) | 1 | TXOI (1) |
+| Shuttle to ICC (dng) (7101) | 1 | TPIB (1) |
+| Crashed Alien Ship (8009) | 1 | YZWI (1) |
+| Foundry of Nightmares (8046) | 1 | TENM (1) |
+| Foundry of Nightmares (8050) | 1 | TENM (1) |
 
