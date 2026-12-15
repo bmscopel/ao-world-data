@@ -558,10 +558,6 @@ Dungeons / instances	9070	Condemned Subway	YIDR	308	146	240	270
 Rubi-Ka	120	Camelot	ARLI	85	104	100	120	
 Rubi-Ka	120	Camelot	RILI	89	98	100	120	
 Rubi-Ka	120	Camelot	RILI	121	57	100	120	
-Rubi-Ka	120	Camelot	SCLI	90	138	100	120	
-Rubi-Ka	120	Camelot	SCLI	91	167	100	120	
-Rubi-Ka	120	Camelot	SCLI	107	136	100	120	
-Rubi-Ka	120	Camelot	SCLI	161	87	100	120	
 Rubi-Ka	505	Avalon	CY02	1273	3989	84	85	
 Rubi-Ka	505	Avalon	CY04	1303	3970	101	102	
 Rubi-Ka	505	Avalon	CY04	1320	3905	101	102	
@@ -612,12 +608,10 @@ Rubi-Ka	505	Avalon	PRMF	2115	1359	150	165
 Rubi-Ka	505	Avalon	PRMF	2118	1407	150	165	
 Rubi-Ka	505	Avalon	PRMF	2123	1407	150	165	
 Rubi-Ka	505	Avalon	PRMF	2627	1964	150	165	
-Rubi-Ka	505	Avalon	VTMA	1985	3772	170	175	
 Rubi-Ka	505	Avalon	WBJB	459	2398	150	170	
 Rubi-Ka	540	Old Athen	ARES	523	577	220	220	
 Rubi-Ka	540	Old Athen	CZCT	442	379	220	220	
 Rubi-Ka	545	West Athens	RUMA	205	209	150	150	
-Rubi-Ka	545	West Athens	VACO	357	472	200	200	
 Rubi-Ka	551	Wailing Wastes	AUON	545	538	200	200	
 Rubi-Ka	551	Wailing Wastes	BHMH	982	3299	84	90	dyna-camp boss: Hammerbeasts, boss level 90 (AO-Universe guide)
 Rubi-Ka	551	Wailing Wastes	BHMH	1542	3340	84	90	dyna-camp boss: Hammerbeasts, boss level 90 (AO-Universe guide)
@@ -753,8 +747,6 @@ Rubi-Ka	590	Central Artery Valley	BTMN	2622	2818	156	162	dyna-camp boss: Enigmas
 Rubi-Ka	595	Deep Artery Valley	EI06	1224	1958	165	169	
 Rubi-Ka	595	Deep Artery Valley	EI06	1228	1946	165	169	
 Rubi-Ka	595	Deep Artery Valley	EI06	1228	1970	165	169	
-Rubi-Ka	600	Varmint Woods	BEMN	1021	2739	24	30	dyna-camp boss: Lizards, boss level 30 (AO-Universe guide)
-Rubi-Ka	600	Varmint Woods	BEMN	1737	2657	18	24	dyna-camp boss: Lizards, boss level 20 (AO-Universe guide)
 Rubi-Ka	600	Varmint Woods	BMMB	1700	819	126	132	dyna-camp boss: Bileswarms, boss level 130 (AO-Universe guide)
 Rubi-Ka	600	Varmint Woods	BMMN	3342	2858	36	42	dyna-camp boss: Leets, boss level 40 (AO-Universe guide)
 Rubi-Ka	600	Varmint Woods	BOMS	1021	299	54	60	dyna-camp boss: Rhinomen, boss level 60 (AO-Universe guide)
@@ -842,9 +834,7 @@ Rubi-Ka	615	Southern Fouls Hills	H026	1604	2103	187	195
 Rubi-Ka	615	Southern Fouls Hills	H146	1597	2136	191	199	
 Rubi-Ka	615	Southern Fouls Hills	H158	1597	2134	135	142	
 Rubi-Ka	615	Southern Fouls Hills	H509	1586	2153	240	248	
-Rubi-Ka	620	Eastern Fouls Plains	HEFA	1551	3900	205	205	
 Rubi-Ka	620	Eastern Fouls Plains	NPPF	789	1348	235	245	
-Rubi-Ka	620	Eastern Fouls Plains	PINO	788	1351	235	245	
 Rubi-Ka	625	Milky Way	ABYF	3363	553	83	85	
 Rubi-Ka	625	Milky Way	ABYF	3387	609	83	85	
 Rubi-Ka	625	Milky Way	ABYF	3390	579	83	85	
@@ -1043,7 +1033,6 @@ Rubi-Ka	655	Andromeda	3846	3272	820	1	200
 Rubi-Ka	655	Andromeda	3846	3291	885	1	200	
 Rubi-Ka	655	Andromeda	3846	3293	846	1	200	
 Rubi-Ka	655	Andromeda	ANTB	3235	857	220	220	
-Rubi-Ka	655	Andromeda	ARES	3196	868	220	220	
 Rubi-Ka	655	Andromeda	BGMG	1177	1420	72	78	dyna-camp boss: Snakes, boss level 80 (AO-Universe guide)
 Rubi-Ka	655	Andromeda	BGMG	3016	303	102	108	dyna-camp boss: Snakes, boss level 105 (AO-Universe guide)
 Rubi-Ka	655	Andromeda	BHMH	1696	2743	42	48	dyna-camp boss: Hammerbeasts, boss level 45 (AO-Universe guide)
@@ -1126,8 +1115,6 @@ Rubi-Ka	716	Omni Forest	BZME	780	2964	13	25
 Rubi-Ka	716	Omni Forest	BZME	816	2961	13	25	
 Rubi-Ka	716	Omni Forest	BZME	849	2983	13	25	
 Rubi-Ka	717	Greater Omni Forest	AUON	1229	2760	200	200	
-Rubi-Ka	740	Rome Green	OMUA	227	377	250	250	
-Rubi-Ka	740	Rome Green	OMUA	239	267	250	250	
 Rubi-Ka	750	The Reck	RR07	1511	1886	16	18	
 Rubi-Ka	750	The Reck	RR07	1513	1905	16	18	
 Rubi-Ka	750	The Reck	RR07	1517	1893	16	18	
@@ -1238,9 +1225,6 @@ Shadowlands	4005	Burning Marshes	WCSA	1610	1974	195	205
 Shadowlands	4005	Burning Marshes	WCSA	1640	2009	195	205	
 Shadowlands	4005	Burning Marshes	WCSA	1679	2038	195	205	
 Shadowlands	4310	Nascense Frontier	JHBL	946	1862	75	75	
-Shadowlands	4310	Nascense Frontier	SPHT	966	1628	20	20	
-Shadowlands	4310	Nascense Frontier	SPHT	996	1616	20	20	
-Shadowlands	4310	Nascense Frontier	SPHT	1012	1607	20	20	
 Shadowlands	4312	Nascense Swamp	XAIY	1483	1032	36	38	
 Shadowlands	4312	Nascense Swamp	XAIY	1495	1036	36	38	
 Shadowlands	4312	Nascense Swamp	XAIY	1496	1014	36	38	
@@ -1371,13 +1355,6 @@ Shadowlands	4320	Penumbra Forest	FXNU	1024	123	164	165
 Shadowlands	4320	Penumbra Forest	FXNU	1034	140	164	165	
 Shadowlands	4320	Penumbra Forest	FXNU	1118	240	164	165	
 Shadowlands	4320	Penumbra Forest	FXNU	1118	247	164	165	
-Shadowlands	4320	Penumbra Forest	FYRF	1356	309	160	170	
-Shadowlands	4320	Penumbra Forest	FYRF	1360	304	160	170	
-Shadowlands	4320	Penumbra Forest	FYRF	1361	292	160	170	
-Shadowlands	4320	Penumbra Forest	FYRF	1373	307	160	170	
-Shadowlands	4320	Penumbra Forest	FYRF	1377	287	160	170	
-Shadowlands	4320	Penumbra Forest	FYRF	1383	283	160	170	
-Shadowlands	4320	Penumbra Forest	FYRF	1384	299	160	170	
 Shadowlands	4320	Penumbra Forest	IXXQ	977	206	163	163	
 Shadowlands	4320	Penumbra Forest	IXXQ	990	313	163	163	
 Shadowlands	4320	Penumbra Forest	IXXQ	998	319	163	163	
@@ -2029,8 +2006,6 @@ Shadowlands	4542	Central Elysium	NKEN	973	866	100	100
 Shadowlands	4542	Central Elysium	NKEN	1041	856	100	100	
 Shadowlands	4542	Central Elysium	QBSU	1066	915	65	69	
 Shadowlands	4542	Central Elysium	QBSU	1115	856	65	69	
-Shadowlands	4543	East of Elysium	CIOC	629	586	60	65	
-Shadowlands	4543	East of Elysium	CIOR	626	583	60	65	
 Shadowlands	4543	East of Elysium	ETEL	1134	717	1	200	
 Shadowlands	4543	East of Elysium	ICSH	673	1153	75	85	
 Shadowlands	4543	East of Elysium	ICSH	707	1199	75	85	
@@ -2098,13 +2073,6 @@ Shadowlands	4604	Arrival Hall	JORE	172	166	50	50
 Shadowlands	4604	Arrival Hall	NEOB	195	162	50	50	
 Shadowlands	4604	Arrival Hall	OMIM	185	162	50	50	
 Shadowlands	4605	Inferno	ALEE	3350	1906	195	205	
-Shadowlands	4605	Inferno	ANGA	3391	2699	220	225	
-Shadowlands	4605	Inferno	ANGA	3418	2622	220	225	
-Shadowlands	4605	Inferno	ANGA	3420	2628	220	225	
-Shadowlands	4605	Inferno	ANGA	3423	2622	220	225	
-Shadowlands	4605	Inferno	ANGA	3506	2791	220	225	
-Shadowlands	4605	Inferno	ANGA	3507	2937	220	225	
-Shadowlands	4605	Inferno	ANGA	3550	2771	220	225	
 Shadowlands	4605	Inferno	BGSI	3220	3203	195	205	
 Shadowlands	4605	Inferno	BGSI	3221	3211	195	205	
 Shadowlands	4605	Inferno	BGSI	3227	3207	195	205	
@@ -2124,21 +2092,6 @@ Shadowlands	4605	Inferno	FIMO	3331	1692	230	240
 Shadowlands	4605	Inferno	FIMO	3332	1683	230	240	
 Shadowlands	4605	Inferno	FIMO	3338	1685	230	240	
 Shadowlands	4605	Inferno	FIMO	3341	1692	230	240	
-Shadowlands	4605	Inferno	GDOD	3102	3143	230	240	
-Shadowlands	4605	Inferno	GDOD	3120	3091	230	240	
-Shadowlands	4605	Inferno	GDOD	3128	3161	230	240	
-Shadowlands	4605	Inferno	GDOD	3134	3088	230	240	
-Shadowlands	4605	Inferno	GDOD	3134	3103	230	240	
-Shadowlands	4605	Inferno	GDOD	3137	3181	230	240	
-Shadowlands	4605	Inferno	GDOD	3153	3174	230	240	
-Shadowlands	4605	Inferno	GDOD	3154	3160	230	240	
-Shadowlands	4605	Inferno	GDOD	3156	3136	230	240	
-Shadowlands	4605	Inferno	GDOD	3172	3203	230	240	
-Shadowlands	4605	Inferno	GDOD	3246	3170	230	240	
-Shadowlands	4605	Inferno	GDOD	3250	3153	230	240	
-Shadowlands	4605	Inferno	GDOD	3270	3172	230	240	
-Shadowlands	4605	Inferno	GDOD	3272	3152	230	240	
-Shadowlands	4605	Inferno	GDOD	3293	3176	230	240	
 Shadowlands	4605	Inferno	HEOR	3119	3046	230	240	
 Shadowlands	4605	Inferno	HEOR	3130	3036	230	240	
 Shadowlands	4605	Inferno	HHSI	2051	2195	195	205	
@@ -2200,9 +2153,6 @@ Shadowlands	4605	Inferno	MRLZ	3513	2134	195	205
 Shadowlands	4605	Inferno	MRLZ	3528	2121	195	205	
 Shadowlands	4605	Inferno	MRLZ	3563	2118	195	205	
 Shadowlands	4605	Inferno	MRLZ	3577	2126	195	205	
-Shadowlands	4605	Inferno	MSLI	2048	2475	195	205	
-Shadowlands	4605	Inferno	MSLI	2065	2427	195	205	
-Shadowlands	4605	Inferno	MSLI	2136	2586	195	205	
 Shadowlands	4605	Inferno	MSLZ	2932	1485	195	205	
 Shadowlands	4605	Inferno	MSLZ	2997	1527	195	205	
 Shadowlands	4605	Inferno	MSLZ	3001	1486	195	205	
@@ -3089,7 +3039,6 @@ Shadowlands	4872	Adonis City	JHBL	1488	1160	190	190
 Shadowlands	4872	Adonis City	JHBL	2354	1160	170	170	
 Shadowlands	4872	Adonis City	KEQN	2589	1745	147	150	
 Shadowlands	4872	Adonis City	KEQN	2592	1741	147	150	
-Shadowlands	4872	Adonis City	LRDR	1639	2817	160	160	
 Shadowlands	4872	Adonis City	MODA	987	2573	150	150	
 Shadowlands	4872	Adonis City	MOFX	1502	552	140	145	
 Shadowlands	4872	Adonis City	MOFX	1503	549	140	145	
@@ -3179,8 +3128,7 @@ Shadowlands	4872	Adonis City	RPSP	1621	497	135	140
 Shadowlands	4872	Adonis City	RPSP	1621	503	135	140	
 Shadowlands	4872	Adonis City	RPSP	1637	488	135	140	
 Shadowlands	4872	Adonis City	RPSP	1637	514	135	140	
-Shadowlands	4872	Adonis City	SFSD	1970	2315	155	155	
-Shadowlands	4872	Adonis City	SKDY	1615	2704	160	160	
+Shadowlands	4872	Adonis City	SFSD	1970	2315	155	155	maybe Sinful Soul Dredge: code letters fit, seen 258.0 m away (not confirmed)
 Shadowlands	4872	Adonis City	SNSD	1582	596	160	160	
 Shadowlands	4872	Adonis City	TWKE	1356	984	130	133	
 Shadowlands	4872	Adonis City	TWKE	1414	877	130	133	
@@ -3197,7 +3145,7 @@ Shadowlands	4872	Adonis City	WBJE	1362	868	134	138
 Shadowlands	4872	Adonis City	WBJE	1378	868	134	138	
 Shadowlands	4872	Adonis City	WBJE	1401	867	134	138	
 Shadowlands	4872	Adonis City	WCSU	1530	547	160	160	
-Shadowlands	4872	Adonis City	WKSO	1824	2214	155	155	
+Shadowlands	4872	Adonis City	WKSO	1824	2214	155	155	maybe Wicked Soul Dredge: code letters fit, seen 257.5 m away (not confirmed)
 Shadowlands	4872	Adonis City	XVDY	1359	984	130	133	
 Shadowlands	4872	Adonis City	XVDY	1892	200	130	133	
 Shadowlands	4872	Adonis City	YKNS	1328	918	134	138	
@@ -3220,71 +3168,6 @@ Shadowlands	4880	Upper Scheol	CAOU	1563	1728	105	105
 Shadowlands	4880	Upper Scheol	CFOR	1541	1793	105	105	
 Shadowlands	4880	Upper Scheol	CGOM	1570	1740	105	105	
 Shadowlands	4880	Upper Scheol	CGOP	1554	1728	105	105	
-Shadowlands	4880	Upper Scheol	CICA	1308	1607	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1312	1579	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1318	1593	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1331	1610	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1335	1603	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1342	1567	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1342	1591	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1351	1618	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1354	1506	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1355	1522	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1360	1466	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1362	1490	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1366	1759	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1370	1676	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1373	1701	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1380	1791	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1383	1505	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1384	1693	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1387	1747	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1390	1883	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1391	1492	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1394	1544	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1398	1822	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1399	1534	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1401	1496	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1404	1506	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1405	1831	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1408	1797	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1411	1889	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1413	1559	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1415	1597	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1416	1576	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1418	1883	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1421	1782	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1424	1867	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1428	1564	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1428	1780	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1429	1886	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1429	1921	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1430	1878	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1431	1937	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1434	1578	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1435	1823	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1436	1811	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1443	1783	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1443	1941	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1444	1870	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1445	1809	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1446	1887	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1447	1605	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1447	1822	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1455	1916	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1459	1787	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1462	1863	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1464	1800	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1465	1885	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1467	1911	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1469	1666	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1469	1815	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1470	1654	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1472	1828	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1476	1661	110	120	
-Shadowlands	4880	Upper Scheol	CICA	1476	1850	110	120	
-Shadowlands	4880	Upper Scheol	CNEI	620	775	130	130	
-Shadowlands	4880	Upper Scheol	CRET	683	827	130	130	
 Shadowlands	4880	Upper Scheol	CROA	1539	1744	105	105	
 Shadowlands	4880	Upper Scheol	EDKU	1490	1789	100	100	
 Shadowlands	4880	Upper Scheol	EILE	1559	1785	98	105	
@@ -3340,7 +3223,6 @@ Shadowlands	4881	Lower Scheol	CEOF	1821	1380	115	120
 Shadowlands	4881	Lower Scheol	CEOF	1830	1302	115	120	
 Shadowlands	4881	Lower Scheol	CEOF	1836	1399	115	120	
 Shadowlands	4881	Lower Scheol	CEOF	1842	1372	115	120	
-Shadowlands	4881	Lower Scheol	GSSE	191	1244	130	130	
 Shadowlands	4881	Lower Scheol	SHLE	788	1175	90	100	
 Shadowlands	4881	Lower Scheol	SHLE	789	1171	90	100	
 Shadowlands	4881	Lower Scheol	SHLE	790	1178	90	100	

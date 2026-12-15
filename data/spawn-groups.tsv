@@ -1,12 +1,15 @@
 playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
+120	SCLI	one name	Scarred Lizard:7	7	81.1	capture
 505	1LCS	group	1st Class Defense Private:39, 1st Class Scout Private:22, 1st Class Guard Private:21	82	2.0	capture
 505	GXSA	one name	1st Class Guard Private:1	1	2.0	capture
 505	LHZN	one name	1st Class Scout Private:1	1	2.0	capture
+505	VTMA	one name	Veteran Male Knight Patroller:1	1	93.7	capture
 540	2CIE	group	Probe 2000-1:3, Buckethead Technoscavenger:2, Waste Collector:2, 34-II Handyman:2, Fresh Clan Bodyguard:1, Fresh Clan Doctor:1, Fresh Clan Agent:1	12	5.6	capture
 540	DPJT	one name	Stella Barnes:1	1	0.5	capture
 540	FEHI	one name	Female High Commander:1	1	0.8	capture
 540	MAHI	one name	Male High Commander:1	1	0.4	capture
 545	2CIE	one name	Reet of Paradise:1	1	15.1	capture
+545	VACO	one name	Vanguard Commander:3	3	43.4	capture
 545	WAYS	one name	Warden Ystanes:1	1	0.4	capture
 551	BSPZ	one name	Guard Patroller:1	1	2.0	capture
 551	CUET	one name	Scout Patroller:1	1	2.0	capture
@@ -37,15 +40,19 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 590	BMMT	one name	Nanohead Geniom the Corrupt:1	1	0.1	capture
 590	EI06	one name	Enigma Tree:12	12	0.0	capture
 590	EI07	one name	Enigma Root:20	20	0.0	capture
+600	BEMN	one name	Brightscale the Tormented Agrama:1	1	0.2	capture
 610	SSSY	one name	Security System Deletion Turret:4	4	0.0	capture
 610	SUSY	one name	Security System Deletion Turret:4	4	0.0	capture
+620	HEFA	one name	Hellion Fanatic:1	1	32.7	capture
 620	OTPL	one name	Primus Nanoaddict:1	1	0.2	capture
+620	PINO	one name	Primus Nanoaddict:5	5	37.0	capture
 620	PITH	group	Primus Techwrecker:1, Primus Bully:1	2	0.0	capture
 620	PSMI	group	Primus Scrap Pillager:1, Primus Diversionist:1	2	0.1	capture
 620	TEMX	group	Tertius Scrap Pillager:2, Tertius Nanorobber:1, Tertius Felon:1, Tertius Sharper:1	5	0.2	capture
 620	TETH	one name	Tertius Sharper:1	1	0.4	capture
 630	GOSC	one name	Gouger Scorpiod:1	1	7.6	capture
 630	PNTP	one name	Pendpod Trapper:1	1	21.1	capture
+655	ARES	one name	Arbiter's Guardian:131	131	86.6	capture
 655	FPBY	one name	Food Provider:1	1	0.0	capture
 655	IPPE	one name	ICC Peacekeeper Commander:2	2	1.6	capture
 665	H019	one name	Rookie Clan Martial Artist:1	1	2.9	capture
@@ -60,6 +67,7 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 710	FELI	group	Male Lieutenant:1, Female Lieutenant:1	2	2.8	capture
 710	OBCE	one name	OT Bronto Chef:1	1	0.1	capture
 716	N006	one name	Alex Diminov:1	1	0.8	capture
+740	OMUA	one name	Omni-AF Urban Trooper:13	13	61.9	capture
 750	BMMS	one name	Darkvortex the Lightkiller:1	1	0.8	capture
 750	BSMS	one name	Avenger Krupp the Octopus:1	1	0.2	capture
 750	CDEE	one name	Charred Energy Siphon:1	1	0.0	capture
@@ -76,19 +84,32 @@ playfield	hash	kind	names (name:sightings)	sightings	nearest_sighting_m	source
 1943	SMGA	one name	Sempiternal Guardian:2	2	0.6	capture
 4005	AHVI	group	Ashen Viper:2, Chimera Crawler:1	3	20.4	capture
 4005	BZST	one name	Blazing Spirit:27	27	2.0	capture
+4310	SPHT	one name	Spinetooth Hatchling:1	1	39.1	capture
+4320	FYRF	one name	Frosty Rafter - Marked by Vanya:10	10	203.0	capture
 4320	MXUM	one name	El-Karat:1	1	0.3	capture
 4320	TVJS	group	El-Korat:1, El-Feret - Marked by Vanya:1	2	26.0	capture
 4543	BCHS	group	Sun-Len:4, Yuttos Elysium Geosurvey Dog:1	5	19.6	capture
 4543	CDSI	one name	Cascading Spirit:5	5	0.2	capture
+4543	CIOC	one name	Craig-Or of Protection:3	3	161.3	capture
+4543	CIOR	one name	Craig-Or:2	2	83.8	capture
 4543	PGUS	one name	Craig-Or:2	2	0.2	capture
 4543	QBSU	group	Cama-El:4, Sun-Len:3, Cron-Or:1	8	0.0	capture
+4605	ANGA	one name	Anansi Guardian:54	54	55.0	capture
+4605	GDOD	one name	Guardian of Discord:1	1	24.8	capture
 4605	HSZL	one name	Anansi Serf:3	3	10.5	capture
+4605	MSLI	one name	Marsh Lizard:60	60	6.2	capture
 4697	SROL	one name	Sun-Len:1	1	9.7	capture
 4872	CYGM	one name	Crabby Golem:1	1	0.8	capture
+4872	LRDR	one name	Lurking Dryad:3	3	47.9	capture
 4872	LRDY	one name	Lurking Dryad:1	1	0.2	capture
+4872	SKDY	one name	Skulking Dryad:2	2	67.6	capture
 4872	URAM	one name	Auram-Cur:1	1	6.0	capture
 4872	XQUG	one name	Calan-Cur:1	1	3.7	capture
+4880	CICA	one name	Chimeran Canine:11	11	201.3	capture
+4880	CNEI	one name	Crinkling Eremite:4	4	155.1	capture
+4880	CRET	one name	Crinkling Eremite:4	4	150.8	capture
 4880	SHFF	group	Ercorash:4, Granite Spider:1, Arcorash:1	6	7.7	capture
+4881	GSSE	one name	Gross Spider:2	2	70.5	capture
 6011	COIN	group	Cloaked Scout:1, Kamikaze Duster:1	2	4.7	capture
 6011	DHPZ	one name	Arenae Leader:1	1	0.7	capture
 6011	GRAL	one name	Araneae Vector:8	8	0.2	capture
