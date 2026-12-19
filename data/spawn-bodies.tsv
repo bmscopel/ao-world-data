@@ -449,7 +449,6 @@ playfield	hash	name	monsterdata	sightings	source
 110	7QGB	Guard	26097	4	inferred
 1836	ADDA	Guard	26097	4	inferred
 800	ALGR	Guard	26097	4	inferred
-7001	ARVI	Guard	26097	4	inferred
 7001	ARVN	Guard	26097	4	inferred
 6071	BARL	Guard	26097	4	inferred
 6071	BOBJ	Guard	26097	4	inferred
@@ -1124,6 +1123,7 @@ playfield	hash	name	monsterdata	sightings	source
 545	RORY	Robert Ryan	258663	1	capture
 540	DPJT	Stella Barnes	26137	1	capture
 545	WAYS	Warden Ystanes	26097	1	capture
+7001	ARVI	Arbiter Vincenzo Palmiero	26092	1	capture
 4322	OUWV	Adumbrate Shadow	209136	0	inferred
 4320	ACSX	Anticipating Six	22802	0	inferred
 4541	ARIM	Archbile Imp	209319	0	inferred

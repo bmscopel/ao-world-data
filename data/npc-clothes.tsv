@@ -577,3 +577,5 @@ playfield	name	monsterdata	texture_overrides	unknowns	levels	instances	source
 2161329	Relentless Spirit	217008	head_spirit unredeemed female:235199|unredeemed body:235204	0:0|0:0	220-220	8	capture
 2161329	Wailing Spirit	217022	head_spirit redeemed female:235193|redeemed body :235191	0:0|0:0	220-220	1	capture
 2161329	Watcher Gal Zean-Mara	214072	Material #2b:208957	0:1	220-220	1	capture
+7001	Arbiter Vincenzo Palmiero	26092	Material #468:272342	0:0	220-220	1	capture
+7001	Arbitration Drone	260229	Material #468:272342	0:0	100-100	1	capture

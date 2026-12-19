@@ -1783,3 +1783,4 @@ playfield	name	levels	kind	weapons	item_names	instances	source
 2161329	Wailing Spirit	220-220	natural	OXZQ:238784,238785+XRNC:238781,238782+DVQM:238778,238779+FSYV:238775,238776+IJIW:238772,238773	Elysium_spirit_SL_VeryLow_Kick_001+Elysium_spirit_SL_VeryLow_Punch_001+Elysium_spirit_SL_VeryLow_Ucut_001+Elysium_spirit_SL_VeryLow_lswing_001+Elysium_spirit_SL_VeryLow_rswing_001	1	capture
 2161329	Watcher Gal Zean-Mara	220-220	hand	234638,234639@6	Uriel Staff - Monster	1	capture
 2161329	Watcher Gal Zean-Mara	220-220	natural	DHAS:238627,238628+DSAZ:238624,238625+IQYP:238621,238622+BIVN:238618,238619	Inferno_XLange_SL_Weapon_Low_Uppercut_001+Inferno_XLange_SL_Weapon_Low_2punch_001+Inferno_XLange_SL_Weapon_Low_Kick_001+Inferno_XLange_SL_Weapon_Low_lswing_001	1	capture
+7001	Arbiter Vincenzo Palmiero	220-220	hand	165130,165130@6	Blood Bat	1	capture

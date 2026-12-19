@@ -11,7 +11,7 @@ All files are UTF-8, tab-separated, with one header line.
 | File | Rows | What it holds |
 |---|---|---|
 | data/spawn-names.tsv | 3320 | Spawn hash (per playfield) to NPC name, body (MonsterData) and levels. |
-| data/spawn-groups.tsv | 804 | Spawn points named from Live sightings or guides (documented, 0 sightings); `database` and `inferred` = not seen on this map; several names = the point spawns a group, weighted by sightings. |
+| data/spawn-groups.tsv | 805 | Spawn points named from Live sightings or guides (documented, 0 sightings); `database` and `inferred` = not seen on this map; several names = the point spawns a group, weighted by sightings. |
 | data/mission-npcs.tsv | 27 | NPCs seen inside missions, by mission type (Master of Silence and Master of Nanovoid = Alien Mothership bosses). |
 | data/spawn-bodies.tsv | 1332 | Body (MonsterData) seen for a spawn hash; `inferred` = not seen at that spawn point: deduced from an NPC of the same name, or from identical mob pictures (0 sightings). |
 | data/npcs.tsv | 2588 | Every NPC name seen: bodies (MonsterData), levels and playfields. |
@@ -22,10 +22,10 @@ All files are UTF-8, tab-separated, with one header line.
 | data/npc-weapons.tsv | 112 | Weapon items NPCs attacked with, by name. |
 | data/spawn-weapons.tsv | 491 | Weapons per spawn hash. |
 | data/weapon-pools.tsv | 233 | Weapon loadouts per spawn hash seen on Live: single, pool (one drawn per spawn, weighted by sightings) or dual (both hands). |
-| data/npc-looks.tsv | 1514 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
-| data/npc-clothes.tsv | 578 | Second clothes list of an NPC (named texture overrides), from Live sightings. Many NPCs have all their clothes only here. See "Clothes" below. |
-| data/npc-weapons-seen.tsv | 1784 | Weapons in hand and natural attacks seen on Live, per playfield and name. |
-| data/missing-spawns.tsv | 1708 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
+| data/npc-looks.tsv | 1515 | Clothes (textures), meshes (incl. the item in hand: mesh = the item's stat 209) and head (stat:64) per spawn hash, from Live sightings; most common look where it varies. |
+| data/npc-clothes.tsv | 580 | Second clothes list of an NPC (named texture overrides), from Live sightings. Many NPCs have all their clothes only here. See "Clothes" below. |
+| data/npc-weapons-seen.tsv | 1785 | Weapons in hand and natural attacks seen on Live, per playfield and name. |
+| data/missing-spawns.tsv | 1707 | Stock spawn points with no name yet (region, playfield, hash, x, z, levels, hint: dyna-camp boss family from the AO-Universe dyna-camp guide). Summary in MISSING.md. |
 | data/named-spots.tsv | 93 | Spots of named NPCs. |
 | data/named-bosses.tsv | 100 | Named / dyna bosses: names ('/'-separated), coords ('x z' pairs), level, respawn. |
 | data/dyna-boss-names.tsv | 10 | Dyna-camp boss names seen on Live per family. The camp keeps its boss, but its name changes at each spawn. These are not the full name lists. |

@@ -56,8 +56,6 @@ APOT	Apprentice OT Nano-Technician	textures	0:9264 1:21826 2:21818 3:21821 4:218
 AQPY	Advanced Quality Pharmacist	meshes	1:7777:0:2	capture
 AQPY	Advanced Quality Pharmacist	stat:64	40151	capture
 AQPY	Advanced Quality Pharmacist	textures	1:30862 2:40903 3:30839 4:30886	capture
-ARVI	Guard	stat:64	40111	capture
-ARVI	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
 ARVN	Guard	stat:64	40111	capture
 ARVN	Guard	textures	1:30848 2:42260 3:30831 4:42261	capture
 ASAN	Ash Andersen	textures	1:21825 2:15807 3:21820 4:21832	capture
@@ -1513,3 +1511,6 @@ SNGU	Sentinel Guard	textures	1:31605 2:31607 3:31606 4:31608	capture
 SNGU	Sentinel Guard	meshes	0:31604:0:2|1:96307:0:2	capture
 SNGU	Sentinel Guard	stat:64	40694	capture
 KMZU	Sentinel Sharpshooter	meshes	0:31604:0:2|1:96307:0:2	capture
+ARVI	Arbiter Vincenzo Palmiero	stat:64	40694	capture
+ARVI	Arbiter Vincenzo Palmiero	textures	0:286229 1:286227 2:286228 3:286226 4:286225	capture
+ARVI	Arbiter Vincenzo Palmiero	meshes	0:268360:246944:2 1:7826:0:2 3:286446:0:0	capture
